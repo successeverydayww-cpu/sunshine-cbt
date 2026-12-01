@@ -1,0 +1,4183 @@
+{
+ "code": "ABE 102",
+ "title": "Introduction to Agricultural and Biosystems Engineering",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "Scope of Agricultural and Biosystems Engineering",
+  "Farm Power and Machinery",
+  "Soil and Water Engineering",
+  "Irrigation and Drainage Systems",
+  "Farm Structures and Environmental Control",
+  "Post-Harvest Processing and Storage",
+  "Renewable Energy in Agriculture",
+  "Biosystems and Precision Agriculture"
+ ],
+ "items": [
+  {
+   "q": "In the study of Renewable Energy in Agriculture, Renewable energy refers to",
+   "o": [
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "an instrument used to measure the moisture content of grain quickly at intake or in store",
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical"
+   ],
+   "a": 2,
+   "s": "Renewable energy: energy obtained from sources that are naturally replenished such as sun, wind and biomass. The other options describe Grain moisture meter, Farm power, Biosystems engineering. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Scope of Agricultural and Biosystems Engineering, Biosystems engineering refers to",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "a structure that uses solar radiation and air movement to dry produce without fuel",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed"
+   ],
+   "a": 3,
+   "s": "Biosystems engineering: engineering that treats living systems and their environments as integrated systems to be designed and managed. The other options describe Solar dryer, Agricultural engineering, Tractor power take-off. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Grain moisture meter is best described as",
+   "o": [
+    "a machine that cuts, threshes and cleans grain in a single operation in the field",
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass",
+    "an instrument used to measure the moisture content of grain quickly at intake or in store",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 2,
+   "s": "Grain moisture meter: an instrument used to measure the moisture content of grain quickly at intake or in store. The other options describe Agricultural engineering, Combine harvester, Renewable energy. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Remote sensing.",
+   "o": [
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the collection of information about a field or crop from a distance without physical contact",
+    "the pulling force required by an implement to move through the soil during tillage"
+   ],
+   "a": 2,
+   "s": "Remote sensing: the collection of information about a field or crop from a distance without physical contact. The other options describe Draft, Tractor power take-off, Biosystems engineering. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Moisture content is best described as",
+   "o": [
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the amount of water present in a produce expressed as a percentage of its mass",
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion"
+   ],
+   "a": 2,
+   "s": "Moisture content: the amount of water present in a produce expressed as a percentage of its mass. The other options describe Runoff, Plough, Soil conservation structure. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Hermetic storage.",
+   "o": [
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the operations carried out on produce after harvest to prepare it for storage or market",
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "the removal of moisture from produce to a safe level for storage"
+   ],
+   "a": 2,
+   "s": "Hermetic storage: storage in an airtight container that deprives insects of oxygen and prevents re-infestation. The other options describe Drying, Post-harvest processing, Biosystems engineering. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Soil and Water Engineering, Soil conservation structure means",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the downward entry of water into the soil surface",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "a method in which water flows over the soil surface by gravity to reach the crop"
+   ],
+   "a": 0,
+   "s": "Soil conservation structure: a built barrier or channel such as a terrace that slows water flow and prevents erosion. The other options describe Infiltration, Draft, Surface irrigation. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Calibration of sprayer.",
+   "o": [
+    "a system that delivers water slowly and directly to the root zone through emitters",
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare"
+   ],
+   "a": 3,
+   "s": "Calibration of sprayer: the process of adjusting nozzle output and speed so a known dose is applied per hectare. The other options describe Sprinkler irrigation, Agricultural engineering, Drip irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Tillage.",
+   "o": [
+    "the control of machines and processes by devices that operate with minimal human intervention",
+    "the mechanical manipulation of soil to prepare a seedbed or control weeds",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a building or facility on the farm designed for storage, livestock or equipment protection"
+   ],
+   "a": 1,
+   "s": "Tillage: the mechanical manipulation of soil to prepare a seedbed or control weeds. The other options describe Automation, Farm structure, Biosystems engineering. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Farm power?",
+   "o": [
+    "a device that measures a physical quantity such as moisture or temperature and converts it to a signal",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a satellite system that gives the accurate location of equipment or points in a field",
+    "the pulling force required by an implement to move through the soil during tillage"
+   ],
+   "a": 1,
+   "s": "Farm power: the energy source used to perform farm operations, whether human, animal, mechanical or electrical. The other options describe Draft, Global positioning system, Sensor. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Biosystems and Precision Agriculture, Precision agriculture means",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a combustible gas produced when bacteria digest organic waste in the absence of oxygen",
+    "the management of a field at small scale using data, sensors and positioning to apply inputs where needed"
+   ],
+   "a": 3,
+   "s": "Precision agriculture: the management of a field at small scale using data, sensors and positioning to apply inputs where needed. The other options describe Tractor power take-off, Biogas, Farm power. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Agricultural engineering is best described as",
+   "o": [
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements"
+   ],
+   "a": 1,
+   "s": "Agricultural engineering: the branch of engineering that applies engineering principles to agricultural production and processing. The other options describe Tractor power take-off, Farm power, Draft. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Surface irrigation is best described as",
+   "o": [
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "a method in which water flows over the soil surface by gravity to reach the crop",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface"
+   ],
+   "a": 2,
+   "s": "Surface irrigation: a method in which water flows over the soil surface by gravity to reach the crop. The other options describe Plough, Draft, Runoff. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Irrigation and Drainage Systems, Calibration of sprayer means",
+   "o": [
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "a system that delivers water slowly and directly to the root zone through emitters",
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare"
+   ],
+   "a": 3,
+   "s": "Calibration of sprayer: the process of adjusting nozzle output and speed so a known dose is applied per hectare. The other options describe Drip irrigation, Irrigation, Agricultural engineering. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Storage loss is best described as",
+   "o": [
+    "a machine that separates grain from the harvested ear or pod after the crop is cut",
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the reduction in quantity or quality of produce that occurs while it is held in store"
+   ],
+   "a": 3,
+   "s": "Storage loss: the reduction in quantity or quality of produce that occurs while it is held in store. The other options describe Biosystems engineering, Thresher, Hermetic storage. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Biogas.",
+   "o": [
+    "a combustible gas produced when bacteria digest organic waste in the absence of oxygen",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the management of a field at small scale using data, sensors and positioning to apply inputs where needed"
+   ],
+   "a": 0,
+   "s": "Biogas: a combustible gas produced when bacteria digest organic waste in the absence of oxygen. The other options describe Precision agriculture, Farm power, Biosystems engineering. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Drip irrigation.",
+   "o": [
+    "a system that delivers water slowly and directly to the root zone through emitters",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare",
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing"
+   ],
+   "a": 0,
+   "s": "Drip irrigation: a system that delivers water slowly and directly to the root zone through emitters. The other options describe Irrigation, Harrow, Calibration of sprayer. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Precision agriculture.",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the management of a field at small scale using data, sensors and positioning to apply inputs where needed",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed"
+   ],
+   "a": 1,
+   "s": "Precision agriculture: the management of a field at small scale using data, sensors and positioning to apply inputs where needed. The other options describe Agricultural engineering, Biosystems engineering, Tractor power take-off. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Sprinkler irrigation.",
+   "o": [
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "a system that delivers water slowly and directly to the root zone through emitters"
+   ],
+   "a": 2,
+   "s": "Sprinkler irrigation: a system that sprays water into the air through nozzles so it falls like rain on the crop. The other options describe Agricultural engineering, Irrigation, Drip irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Irrigation and Drainage Systems, Irrigation efficiency means",
+   "o": [
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare",
+    "the proportion of applied water that is actually used by the crop and not lost in transit",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide"
+   ],
+   "a": 1,
+   "s": "Irrigation efficiency: the proportion of applied water that is actually used by the crop and not lost in transit. The other options describe Calibration of sprayer, Agricultural engineering, Irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Farm Power and Machinery, Global positioning system means",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "a device that measures a physical quantity such as moisture or temperature and converts it to a signal",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "a satellite system that gives the accurate location of equipment or points in a field"
+   ],
+   "a": 3,
+   "s": "Global positioning system: a satellite system that gives the accurate location of equipment or points in a field. The other options describe Sensor, Tractor power take-off, Draft. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Irrigation efficiency.",
+   "o": [
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare",
+    "the proportion of applied water that is actually used by the crop and not lost in transit",
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing"
+   ],
+   "a": 2,
+   "s": "Irrigation efficiency: the proportion of applied water that is actually used by the crop and not lost in transit. The other options describe Calibration of sprayer, Agricultural engineering, Harrow. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Renewable energy.",
+   "o": [
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "a machine that cuts, threshes and cleans grain in a single operation in the field",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass"
+   ],
+   "a": 3,
+   "s": "Renewable energy: energy obtained from sources that are naturally replenished such as sun, wind and biomass. The other options describe Combine harvester, Agricultural engineering, Biosystems engineering. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Drying is best described as",
+   "o": [
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the removal of moisture from produce to a safe level for storage",
+    "the operations carried out on produce after harvest to prepare it for storage or market"
+   ],
+   "a": 2,
+   "s": "Drying: the removal of moisture from produce to a safe level for storage. The other options describe Hermetic storage, Post-harvest processing, Biosystems engineering. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Soil and water engineering?",
+   "o": [
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the design of structures and practices that control soil movement and water on farmland"
+   ],
+   "a": 3,
+   "s": "Soil and water engineering: the design of structures and practices that control soil movement and water on farmland. The other options describe Draft, Runoff, Plough. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Sensor.",
+   "o": [
+    "a device that measures a physical quantity such as moisture or temperature and converts it to a signal",
+    "a satellite system that gives the accurate location of equipment or points in a field",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 0,
+   "s": "Sensor: a device that measures a physical quantity such as moisture or temperature and converts it to a signal. The other options describe Global positioning system, Agricultural engineering, Draft. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Renewable Energy in Agriculture, Grain moisture meter means",
+   "o": [
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass",
+    "an instrument used to measure the moisture content of grain quickly at intake or in store",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical"
+   ],
+   "a": 1,
+   "s": "Grain moisture meter: an instrument used to measure the moisture content of grain quickly at intake or in store. The other options describe Renewable energy, Biosystems engineering, Farm power. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Tractor power take-off is best described as",
+   "o": [
+    "the pulling force required by an implement to move through the soil during tillage",
+    "a satellite system that gives the accurate location of equipment or points in a field",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements"
+   ],
+   "a": 3,
+   "s": "Tractor power take-off: a splined shaft on a tractor that transmits engine power to drive attached implements. The other options describe Biosystems engineering, Draft, Global positioning system. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Farm Power and Machinery, Sensor means",
+   "o": [
+    "the pulling force required by an implement to move through the soil during tillage",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a satellite system that gives the accurate location of equipment or points in a field",
+    "a device that measures a physical quantity such as moisture or temperature and converts it to a signal"
+   ],
+   "a": 3,
+   "s": "Sensor: a device that measures a physical quantity such as moisture or temperature and converts it to a signal. The other options describe Draft, Global positioning system, Biosystems engineering. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Draft.",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "a method in which water flows over the soil surface by gravity to reach the crop"
+   ],
+   "a": 1,
+   "s": "Draft: the pulling force required by an implement to move through the soil during tillage. The other options describe Soil conservation structure, Surface irrigation, Plough. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Variable rate application.",
+   "o": [
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass",
+    "an instrument used to measure the moisture content of grain quickly at intake or in store",
+    "a machine that cuts, threshes and cleans grain in a single operation in the field",
+    "the automatic adjustment of input dose across a field according to measured need"
+   ],
+   "a": 3,
+   "s": "Variable rate application: the automatic adjustment of input dose across a field according to measured need. The other options describe Grain moisture meter, Combine harvester, Renewable energy. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Biogas.",
+   "o": [
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a combustible gas produced when bacteria digest organic waste in the absence of oxygen",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop"
+   ],
+   "a": 1,
+   "s": "Biogas: a combustible gas produced when bacteria digest organic waste in the absence of oxygen. The other options describe Sprayer, Farm power, Biosystems engineering. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Variable rate application.",
+   "o": [
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the automatic adjustment of input dose across a field according to measured need",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass"
+   ],
+   "a": 1,
+   "s": "Variable rate application: the automatic adjustment of input dose across a field according to measured need. The other options describe Agricultural engineering, Renewable energy, Farm power. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Irrigation?",
+   "o": [
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "the proportion of applied water that is actually used by the crop and not lost in transit",
+    "a system that delivers water slowly and directly to the root zone through emitters"
+   ],
+   "a": 1,
+   "s": "Irrigation: the controlled application of water to crops to supply the moisture rainfall does not provide. The other options describe Sprinkler irrigation, Drip irrigation, Irrigation efficiency. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Drip irrigation?",
+   "o": [
+    "a system that delivers water slowly and directly to the root zone through emitters",
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "the proportion of applied water that is actually used by the crop and not lost in transit",
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing"
+   ],
+   "a": 0,
+   "s": "Drip irrigation: a system that delivers water slowly and directly to the root zone through emitters. The other options describe Harrow, Irrigation efficiency, Sprinkler irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Grain moisture meter.",
+   "o": [
+    "the automatic adjustment of input dose across a field according to measured need",
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass",
+    "an instrument used to measure the moisture content of grain quickly at intake or in store",
+    "a machine that cuts, threshes and cleans grain in a single operation in the field"
+   ],
+   "a": 2,
+   "s": "Grain moisture meter: an instrument used to measure the moisture content of grain quickly at intake or in store. The other options describe Renewable energy, Variable rate application, Combine harvester. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Irrigation and Drainage Systems, Irrigation means",
+   "o": [
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare",
+    "a system that delivers water slowly and directly to the root zone through emitters"
+   ],
+   "a": 0,
+   "s": "Irrigation: the controlled application of water to crops to supply the moisture rainfall does not provide. The other options describe Sprinkler irrigation, Drip irrigation, Calibration of sprayer. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Water table is best described as",
+   "o": [
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the design of structures and practices that control soil movement and water on farmland",
+    "the upper level below which the soil is fully saturated with water",
+    "the downward entry of water into the soil surface"
+   ],
+   "a": 2,
+   "s": "Water table: the upper level below which the soil is fully saturated with water. The other options describe Plough, Soil and water engineering, Infiltration. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Biogas?",
+   "o": [
+    "a combustible gas produced when bacteria digest organic waste in the absence of oxygen",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 0,
+   "s": "Biogas: a combustible gas produced when bacteria digest organic waste in the absence of oxygen. The other options describe Agricultural engineering, Biosystems engineering, Tractor power take-off. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Plough is best described as",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the downward entry of water into the soil surface",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil"
+   ],
+   "a": 1,
+   "s": "Plough: a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface. The other options describe Infiltration, Soil conservation structure, Runoff. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Soil and Water Engineering, Plough means",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the downward entry of water into the soil surface",
+    "the design of structures and practices that control soil movement and water on farmland"
+   ],
+   "a": 1,
+   "s": "Plough: a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface. The other options describe Soil and water engineering, Infiltration, Soil conservation structure. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Water table.",
+   "o": [
+    "the upper level below which the soil is fully saturated with water",
+    "the design of structures and practices that control soil movement and water on farmland",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil"
+   ],
+   "a": 0,
+   "s": "Water table: the upper level below which the soil is fully saturated with water. The other options describe Draft, Runoff, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Irrigation and Drainage Systems, Drip irrigation means",
+   "o": [
+    "a system that delivers water slowly and directly to the root zone through emitters",
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 0,
+   "s": "Drip irrigation: a system that delivers water slowly and directly to the root zone through emitters. The other options describe Irrigation, Agricultural engineering, Calibration of sprayer. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Agricultural engineering?",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 3,
+   "s": "Agricultural engineering: the branch of engineering that applies engineering principles to agricultural production and processing. The other options describe Tractor power take-off, Biosystems engineering, Draft. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Calibration of sprayer?",
+   "o": [
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare",
+    "the proportion of applied water that is actually used by the crop and not lost in transit"
+   ],
+   "a": 2,
+   "s": "Calibration of sprayer: the process of adjusting nozzle output and speed so a known dose is applied per hectare. The other options describe Agricultural engineering, Harrow, Irrigation efficiency. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Agricultural engineering.",
+   "o": [
+    "the collection of information about a field or crop from a distance without physical contact",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed"
+   ],
+   "a": 2,
+   "s": "Agricultural engineering: the branch of engineering that applies engineering principles to agricultural production and processing. The other options describe Biosystems engineering, Farm power, Remote sensing. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Post-harvest processing.",
+   "o": [
+    "the operations carried out on produce after harvest to prepare it for storage or market",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a machine that separates grain from the harvested ear or pod after the crop is cut",
+    "the reduction in quantity or quality of produce that occurs while it is held in store"
+   ],
+   "a": 0,
+   "s": "Post-harvest processing: the operations carried out on produce after harvest to prepare it for storage or market. The other options describe Storage loss, Biosystems engineering, Thresher. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Irrigation and Drainage Systems, Sprinkler irrigation refers to",
+   "o": [
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "a system that delivers water slowly and directly to the root zone through emitters",
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing"
+   ],
+   "a": 0,
+   "s": "Sprinkler irrigation: a system that sprays water into the air through nozzles so it falls like rain on the crop. The other options describe Drip irrigation, Harrow, Irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Drying.",
+   "o": [
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the removal of moisture from produce to a safe level for storage",
+    "the reduction in quantity or quality of produce that occurs while it is held in store"
+   ],
+   "a": 2,
+   "s": "Drying: the removal of moisture from produce to a safe level for storage. The other options describe Storage loss, Biosystems engineering, Agricultural engineering. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "simple"
+  },
+  {
+   "q": "Remote sensing is best described as",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the collection of information about a field or crop from a distance without physical contact"
+   ],
+   "a": 3,
+   "s": "Remote sensing: the collection of information about a field or crop from a distance without physical contact. The other options describe Biosystems engineering, Tractor power take-off, Farm power. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Farm power.",
+   "o": [
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "a device that measures a physical quantity such as moisture or temperature and converts it to a signal",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed"
+   ],
+   "a": 0,
+   "s": "Farm power: the energy source used to perform farm operations, whether human, animal, mechanical or electrical. The other options describe Tractor power take-off, Biosystems engineering, Sensor. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Surface irrigation.",
+   "o": [
+    "the downward entry of water into the soil surface",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the design of structures and practices that control soil movement and water on farmland",
+    "a method in which water flows over the soil surface by gravity to reach the crop"
+   ],
+   "a": 3,
+   "s": "Surface irrigation: a method in which water flows over the soil surface by gravity to reach the crop. The other options describe Draft, Infiltration, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Farm structure?",
+   "o": [
+    "the regulation of temperature, humidity and ventilation inside a livestock or storage building",
+    "the control of machines and processes by devices that operate with minimal human intervention",
+    "a building or facility on the farm designed for storage, livestock or equipment protection",
+    "the mechanical manipulation of soil to prepare a seedbed or control weeds"
+   ],
+   "a": 2,
+   "s": "Farm structure: a building or facility on the farm designed for storage, livestock or equipment protection. The other options describe Automation, Environmental control in housing, Tillage. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Renewable Energy in Agriculture, Variable rate application means",
+   "o": [
+    "an instrument used to measure the moisture content of grain quickly at intake or in store",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the automatic adjustment of input dose across a field according to measured need",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical"
+   ],
+   "a": 2,
+   "s": "Variable rate application: the automatic adjustment of input dose across a field according to measured need. The other options describe Grain moisture meter, Biosystems engineering, Farm power. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Soil and Water Engineering, Soil conservation structure refers to",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "a method in which water flows over the soil surface by gravity to reach the crop",
+    "the downward entry of water into the soil surface",
+    "the design of structures and practices that control soil movement and water on farmland"
+   ],
+   "a": 0,
+   "s": "Soil conservation structure: a built barrier or channel such as a terrace that slows water flow and prevents erosion. The other options describe Soil and water engineering, Surface irrigation, Infiltration. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Farm Structures and Environmental Control, Tillage refers to",
+   "o": [
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the mechanical manipulation of soil to prepare a seedbed or control weeds",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the control of machines and processes by devices that operate with minimal human intervention"
+   ],
+   "a": 1,
+   "s": "Tillage: the mechanical manipulation of soil to prepare a seedbed or control weeds. The other options describe Farm power, Automation, Biosystems engineering. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Post-Harvest Processing and Storage, Storage loss refers to",
+   "o": [
+    "the reduction in quantity or quality of produce that occurs while it is held in store",
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the operations carried out on produce after harvest to prepare it for storage or market"
+   ],
+   "a": 0,
+   "s": "Storage loss: the reduction in quantity or quality of produce that occurs while it is held in store. The other options describe Hermetic storage, Post-harvest processing, Biosystems engineering. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Renewable Energy in Agriculture, Combine harvester refers to",
+   "o": [
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a machine that cuts, threshes and cleans grain in a single operation in the field",
+    "the automatic adjustment of input dose across a field according to measured need"
+   ],
+   "a": 2,
+   "s": "Combine harvester: a machine that cuts, threshes and cleans grain in a single operation in the field. The other options describe Variable rate application, Renewable energy, Farm power. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "simple"
+  },
+  {
+   "q": "Sensor is best described as",
+   "o": [
+    "a device that measures a physical quantity such as moisture or temperature and converts it to a signal",
+    "a satellite system that gives the accurate location of equipment or points in a field",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical"
+   ],
+   "a": 0,
+   "s": "Sensor: a device that measures a physical quantity such as moisture or temperature and converts it to a signal. The other options describe Farm power, Agricultural engineering, Global positioning system. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Soil and Water Engineering, Infiltration means",
+   "o": [
+    "the design of structures and practices that control soil movement and water on farmland",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the downward entry of water into the soil surface",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil"
+   ],
+   "a": 2,
+   "s": "Infiltration: the downward entry of water into the soil surface. The other options describe Draft, Soil and water engineering, Runoff. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Post-harvest processing is best described as",
+   "o": [
+    "the removal of moisture from produce to a safe level for storage",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "the operations carried out on produce after harvest to prepare it for storage or market"
+   ],
+   "a": 3,
+   "s": "Post-harvest processing: the operations carried out on produce after harvest to prepare it for storage or market. The other options describe Hermetic storage, Agricultural engineering, Drying. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Soil conservation structure.",
+   "o": [
+    "the pulling force required by an implement to move through the soil during tillage",
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "a method in which water flows over the soil surface by gravity to reach the crop"
+   ],
+   "a": 1,
+   "s": "Soil conservation structure: a built barrier or channel such as a terrace that slows water flow and prevents erosion. The other options describe Draft, Runoff, Surface irrigation. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Surface irrigation.",
+   "o": [
+    "a method in which water flows over the soil surface by gravity to reach the crop",
+    "the design of structures and practices that control soil movement and water on farmland",
+    "the downward entry of water into the soil surface",
+    "the pulling force required by an implement to move through the soil during tillage"
+   ],
+   "a": 0,
+   "s": "Surface irrigation: a method in which water flows over the soil surface by gravity to reach the crop. The other options describe Soil and water engineering, Infiltration, Draft. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Farm structure.",
+   "o": [
+    "the control of machines and processes by devices that operate with minimal human intervention",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "a building or facility on the farm designed for storage, livestock or equipment protection"
+   ],
+   "a": 3,
+   "s": "Farm structure: a building or facility on the farm designed for storage, livestock or equipment protection. The other options describe Biosystems engineering, Automation, Agricultural engineering. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Soil and Water Engineering, Runoff refers to",
+   "o": [
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "a method in which water flows over the soil surface by gravity to reach the crop",
+    "the design of structures and practices that control soil movement and water on farmland",
+    "the downward entry of water into the soil surface"
+   ],
+   "a": 0,
+   "s": "Runoff: the portion of rainfall that flows over the land surface instead of infiltrating the soil. The other options describe Infiltration, Surface irrigation, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Moisture content.",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the amount of water present in a produce expressed as a percentage of its mass",
+    "the downward entry of water into the soil surface",
+    "the design of structures and practices that control soil movement and water on farmland"
+   ],
+   "a": 1,
+   "s": "Moisture content: the amount of water present in a produce expressed as a percentage of its mass. The other options describe Soil conservation structure, Soil and water engineering, Infiltration. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Water table?",
+   "o": [
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "the upper level below which the soil is fully saturated with water",
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface"
+   ],
+   "a": 1,
+   "s": "Water table: the upper level below which the soil is fully saturated with water. The other options describe Plough, Runoff, Soil conservation structure. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Tillage?",
+   "o": [
+    "the mechanical manipulation of soil to prepare a seedbed or control weeds",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical"
+   ],
+   "a": 0,
+   "s": "Tillage: the mechanical manipulation of soil to prepare a seedbed or control weeds. The other options describe Agricultural engineering, Farm power, Biosystems engineering. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Farm Structures and Environmental Control, Automation means",
+   "o": [
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the control of machines and processes by devices that operate with minimal human intervention",
+    "the regulation of temperature, humidity and ventilation inside a livestock or storage building"
+   ],
+   "a": 2,
+   "s": "Automation: the control of machines and processes by devices that operate with minimal human intervention. The other options describe Farm power, Biosystems engineering, Environmental control in housing. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Automation.",
+   "o": [
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the mechanical manipulation of soil to prepare a seedbed or control weeds",
+    "the control of machines and processes by devices that operate with minimal human intervention"
+   ],
+   "a": 3,
+   "s": "Automation: the control of machines and processes by devices that operate with minimal human intervention. The other options describe Biosystems engineering, Agricultural engineering, Tillage. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Soil and Water Engineering, Moisture content means",
+   "o": [
+    "the downward entry of water into the soil surface",
+    "the amount of water present in a produce expressed as a percentage of its mass",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the design of structures and practices that control soil movement and water on farmland"
+   ],
+   "a": 1,
+   "s": "Moisture content: the amount of water present in a produce expressed as a percentage of its mass. The other options describe Infiltration, Plough, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Farm Structures and Environmental Control, Environmental control in housing means",
+   "o": [
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a building or facility on the farm designed for storage, livestock or equipment protection",
+    "the control of machines and processes by devices that operate with minimal human intervention",
+    "the regulation of temperature, humidity and ventilation inside a livestock or storage building"
+   ],
+   "a": 3,
+   "s": "Environmental control in housing: the regulation of temperature, humidity and ventilation inside a livestock or storage building. The other options describe Farm structure, Automation, Farm power. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Draft.",
+   "o": [
+    "the design of structures and practices that control soil movement and water on farmland",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the downward entry of water into the soil surface",
+    "the pulling force required by an implement to move through the soil during tillage"
+   ],
+   "a": 3,
+   "s": "Draft: the pulling force required by an implement to move through the soil during tillage. The other options describe Infiltration, Plough, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Farm power is best described as",
+   "o": [
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "a satellite system that gives the accurate location of equipment or points in a field"
+   ],
+   "a": 1,
+   "s": "Farm power: the energy source used to perform farm operations, whether human, animal, mechanical or electrical. The other options describe Global positioning system, Biosystems engineering, Agricultural engineering. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Farm Structures and Environmental Control, Automation refers to",
+   "o": [
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the control of machines and processes by devices that operate with minimal human intervention",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a building or facility on the farm designed for storage, livestock or equipment protection"
+   ],
+   "a": 1,
+   "s": "Automation: the control of machines and processes by devices that operate with minimal human intervention. The other options describe Biosystems engineering, Farm power, Farm structure. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "simple"
+  },
+  {
+   "q": "Global positioning system is best described as",
+   "o": [
+    "a satellite system that gives the accurate location of equipment or points in a field",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical"
+   ],
+   "a": 0,
+   "s": "Global positioning system: a satellite system that gives the accurate location of equipment or points in a field. The other options describe Draft, Farm power, Tractor power take-off. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Soil and Water Engineering, Drainage means",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the removal of excess soil water through open channels or buried pipes",
+    "the design of structures and practices that control soil movement and water on farmland",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil"
+   ],
+   "a": 1,
+   "s": "Drainage: the removal of excess soil water through open channels or buried pipes. The other options describe Soil conservation structure, Runoff, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Solar dryer?",
+   "o": [
+    "a structure that uses solar radiation and air movement to dry produce without fuel",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 0,
+   "s": "Solar dryer: a structure that uses solar radiation and air movement to dry produce without fuel. The other options describe Farm power, Draft, Agricultural engineering. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Harrow?",
+   "o": [
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing",
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "the proportion of applied water that is actually used by the crop and not lost in transit"
+   ],
+   "a": 0,
+   "s": "Harrow: a secondary tillage implement that breaks clods and levels the seedbed after ploughing. The other options describe Irrigation efficiency, Irrigation, Sprinkler irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Thresher?",
+   "o": [
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the operations carried out on produce after harvest to prepare it for storage or market",
+    "a machine that separates grain from the harvested ear or pod after the crop is cut",
+    "the reduction in quantity or quality of produce that occurs while it is held in store"
+   ],
+   "a": 2,
+   "s": "Thresher: a machine that separates grain from the harvested ear or pod after the crop is cut. The other options describe Post-harvest processing, Storage loss, Agricultural engineering. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Environmental control in housing.",
+   "o": [
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the regulation of temperature, humidity and ventilation inside a livestock or storage building",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed"
+   ],
+   "a": 2,
+   "s": "Environmental control in housing: the regulation of temperature, humidity and ventilation inside a livestock or storage building. The other options describe Agricultural engineering, Biosystems engineering, Farm power. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Biosystems engineering.",
+   "o": [
+    "a structure that uses solar radiation and air movement to dry produce without fuel",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 1,
+   "s": "Biosystems engineering: engineering that treats living systems and their environments as integrated systems to be designed and managed. The other options describe Farm power, Agricultural engineering, Solar dryer. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Renewable Energy in Agriculture, Combine harvester means",
+   "o": [
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "an instrument used to measure the moisture content of grain quickly at intake or in store",
+    "a machine that cuts, threshes and cleans grain in a single operation in the field",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical"
+   ],
+   "a": 2,
+   "s": "Combine harvester: a machine that cuts, threshes and cleans grain in a single operation in the field. The other options describe Farm power, Biosystems engineering, Grain moisture meter. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Hermetic storage?",
+   "o": [
+    "a machine that separates grain from the harvested ear or pod after the crop is cut",
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "the reduction in quantity or quality of produce that occurs while it is held in store",
+    "the removal of moisture from produce to a safe level for storage"
+   ],
+   "a": 1,
+   "s": "Hermetic storage: storage in an airtight container that deprives insects of oxygen and prevents re-infestation. The other options describe Drying, Storage loss, Thresher. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Irrigation and Drainage Systems, Harrow means",
+   "o": [
+    "the proportion of applied water that is actually used by the crop and not lost in transit",
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing",
+    "a system that delivers water slowly and directly to the root zone through emitters",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide"
+   ],
+   "a": 1,
+   "s": "Harrow: a secondary tillage implement that breaks clods and levels the seedbed after ploughing. The other options describe Irrigation efficiency, Drip irrigation, Irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "Infiltration is best described as",
+   "o": [
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "the downward entry of water into the soil surface"
+   ],
+   "a": 3,
+   "s": "Infiltration: the downward entry of water into the soil surface. The other options describe Runoff, Soil conservation structure, Plough. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Post-harvest processing.",
+   "o": [
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "a machine that separates grain from the harvested ear or pod after the crop is cut",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the operations carried out on produce after harvest to prepare it for storage or market"
+   ],
+   "a": 3,
+   "s": "Post-harvest processing: the operations carried out on produce after harvest to prepare it for storage or market. The other options describe Hermetic storage, Biosystems engineering, Thresher. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Renewable energy is best described as",
+   "o": [
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass",
+    "an instrument used to measure the moisture content of grain quickly at intake or in store",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "a machine that cuts, threshes and cleans grain in a single operation in the field"
+   ],
+   "a": 0,
+   "s": "Renewable energy: energy obtained from sources that are naturally replenished such as sun, wind and biomass. The other options describe Agricultural engineering, Combine harvester, Grain moisture meter. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Hermetic storage is best described as",
+   "o": [
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "a machine that separates grain from the harvested ear or pod after the crop is cut",
+    "the reduction in quantity or quality of produce that occurs while it is held in store",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 0,
+   "s": "Hermetic storage: storage in an airtight container that deprives insects of oxygen and prevents re-infestation. The other options describe Agricultural engineering, Storage loss, Thresher. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Environmental control in housing is best described as",
+   "o": [
+    "a building or facility on the farm designed for storage, livestock or equipment protection",
+    "the control of machines and processes by devices that operate with minimal human intervention",
+    "the mechanical manipulation of soil to prepare a seedbed or control weeds",
+    "the regulation of temperature, humidity and ventilation inside a livestock or storage building"
+   ],
+   "a": 3,
+   "s": "Environmental control in housing: the regulation of temperature, humidity and ventilation inside a livestock or storage building. The other options describe Automation, Tillage, Farm structure. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Soil and water engineering.",
+   "o": [
+    "the design of structures and practices that control soil movement and water on farmland",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the downward entry of water into the soil surface"
+   ],
+   "a": 0,
+   "s": "Soil and water engineering: the design of structures and practices that control soil movement and water on farmland. The other options describe Plough, Infiltration, Soil conservation structure. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Sprayer?",
+   "o": [
+    "equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop",
+    "a combustible gas produced when bacteria digest organic waste in the absence of oxygen",
+    "the management of a field at small scale using data, sensors and positioning to apply inputs where needed",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements"
+   ],
+   "a": 0,
+   "s": "Sprayer: equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop. The other options describe Precision agriculture, Tractor power take-off, Biogas. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Sprayer.",
+   "o": [
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements"
+   ],
+   "a": 2,
+   "s": "Sprayer: equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop. The other options describe Agricultural engineering, Farm power, Tractor power take-off. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Biosystems engineering.",
+   "o": [
+    "the collection of information about a field or crop from a distance without physical contact",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 2,
+   "s": "Biosystems engineering: engineering that treats living systems and their environments as integrated systems to be designed and managed. The other options describe Remote sensing, Draft, Agricultural engineering. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Harrow.",
+   "o": [
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing",
+    "the proportion of applied water that is actually used by the crop and not lost in transit",
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 0,
+   "s": "Harrow: a secondary tillage implement that breaks clods and levels the seedbed after ploughing. The other options describe Irrigation efficiency, Agricultural engineering, Sprinkler irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Scope of Agricultural and Biosystems Engineering, Remote sensing refers to",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the collection of information about a field or crop from a distance without physical contact",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "a structure that uses solar radiation and air movement to dry produce without fuel"
+   ],
+   "a": 1,
+   "s": "Remote sensing: the collection of information about a field or crop from a distance without physical contact. The other options describe Agricultural engineering, Solar dryer, Tractor power take-off. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Farm Power and Machinery, Tractor power take-off means",
+   "o": [
+    "a device that measures a physical quantity such as moisture or temperature and converts it to a signal",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "a satellite system that gives the accurate location of equipment or points in a field",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements"
+   ],
+   "a": 3,
+   "s": "Tractor power take-off: a splined shaft on a tractor that transmits engine power to drive attached implements. The other options describe Agricultural engineering, Sensor, Global positioning system. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Soil and Water Engineering, Runoff means",
+   "o": [
+    "a method in which water flows over the soil surface by gravity to reach the crop",
+    "the downward entry of water into the soil surface",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "the design of structures and practices that control soil movement and water on farmland"
+   ],
+   "a": 2,
+   "s": "Runoff: the portion of rainfall that flows over the land surface instead of infiltrating the soil. The other options describe Infiltration, Surface irrigation, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Scope of Agricultural and Biosystems Engineering, Solar dryer refers to",
+   "o": [
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a structure that uses solar radiation and air movement to dry produce without fuel",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 1,
+   "s": "Solar dryer: a structure that uses solar radiation and air movement to dry produce without fuel. The other options describe Tractor power take-off, Agricultural engineering, Biosystems engineering. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Combine harvester.",
+   "o": [
+    "energy obtained from sources that are naturally replenished such as sun, wind and biomass",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a machine that cuts, threshes and cleans grain in a single operation in the field",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed"
+   ],
+   "a": 2,
+   "s": "Combine harvester: a machine that cuts, threshes and cleans grain in a single operation in the field. The other options describe Renewable energy, Farm power, Biosystems engineering. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Irrigation.",
+   "o": [
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare",
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "a system that delivers water slowly and directly to the root zone through emitters",
+    "the proportion of applied water that is actually used by the crop and not lost in transit"
+   ],
+   "a": 1,
+   "s": "Irrigation: the controlled application of water to crops to supply the moisture rainfall does not provide. The other options describe Irrigation efficiency, Calibration of sprayer, Drip irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Infiltration.",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the downward entry of water into the soil surface",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "the design of structures and practices that control soil movement and water on farmland"
+   ],
+   "a": 1,
+   "s": "Infiltration: the downward entry of water into the soil surface. The other options describe Runoff, Soil conservation structure, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Post-Harvest Processing and Storage, Thresher means",
+   "o": [
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a machine that separates grain from the harvested ear or pod after the crop is cut"
+   ],
+   "a": 3,
+   "s": "Thresher: a machine that separates grain from the harvested ear or pod after the crop is cut. The other options describe Biosystems engineering, Agricultural engineering, Hermetic storage. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Farm structure.",
+   "o": [
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the mechanical manipulation of soil to prepare a seedbed or control weeds",
+    "a building or facility on the farm designed for storage, livestock or equipment protection"
+   ],
+   "a": 3,
+   "s": "Farm structure: a building or facility on the farm designed for storage, livestock or equipment protection. The other options describe Biosystems engineering, Tillage, Farm power. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Drainage is best described as",
+   "o": [
+    "the removal of excess soil water through open channels or buried pipes",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface"
+   ],
+   "a": 0,
+   "s": "Drainage: the removal of excess soil water through open channels or buried pipes. The other options describe Plough, Draft, Runoff. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Sprayer.",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop",
+    "a combustible gas produced when bacteria digest organic waste in the absence of oxygen",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 1,
+   "s": "Sprayer: equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop. The other options describe Agricultural engineering, Tractor power take-off, Biogas. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Tractor power take-off.",
+   "o": [
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "a satellite system that gives the accurate location of equipment or points in a field"
+   ],
+   "a": 0,
+   "s": "Tractor power take-off: a splined shaft on a tractor that transmits engine power to drive attached implements. The other options describe Global positioning system, Farm power, Biosystems engineering. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Global positioning system.",
+   "o": [
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "a satellite system that gives the accurate location of equipment or points in a field"
+   ],
+   "a": 3,
+   "s": "Global positioning system: a satellite system that gives the accurate location of equipment or points in a field. The other options describe Biosystems engineering, Draft, Farm power. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Runoff.",
+   "o": [
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the downward entry of water into the soil surface",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil"
+   ],
+   "a": 3,
+   "s": "Runoff: the portion of rainfall that flows over the land surface instead of infiltrating the soil. The other options describe Infiltration, Plough, Draft. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Draft?",
+   "o": [
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the pulling force required by an implement to move through the soil during tillage",
+    "the downward entry of water into the soil surface",
+    "a method in which water flows over the soil surface by gravity to reach the crop"
+   ],
+   "a": 1,
+   "s": "Draft: the pulling force required by an implement to move through the soil during tillage. The other options describe Infiltration, Soil conservation structure, Surface irrigation. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Post-Harvest Processing and Storage, Storage loss means",
+   "o": [
+    "the reduction in quantity or quality of produce that occurs while it is held in store",
+    "the removal of moisture from produce to a safe level for storage",
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "a machine that separates grain from the harvested ear or pod after the crop is cut"
+   ],
+   "a": 0,
+   "s": "Storage loss: the reduction in quantity or quality of produce that occurs while it is held in store. The other options describe Hermetic storage, Drying, Thresher. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Precision agriculture.",
+   "o": [
+    "equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop",
+    "the management of a field at small scale using data, sensors and positioning to apply inputs where needed",
+    "a splined shaft on a tractor that transmits engine power to drive attached implements",
+    "the branch of engineering that applies engineering principles to agricultural production and processing"
+   ],
+   "a": 1,
+   "s": "Precision agriculture: the management of a field at small scale using data, sensors and positioning to apply inputs where needed. The other options describe Tractor power take-off, Agricultural engineering, Sprayer. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Thresher.",
+   "o": [
+    "the operations carried out on produce after harvest to prepare it for storage or market",
+    "a machine that separates grain from the harvested ear or pod after the crop is cut",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation"
+   ],
+   "a": 1,
+   "s": "Thresher: a machine that separates grain from the harvested ear or pod after the crop is cut. The other options describe Post-harvest processing, Hermetic storage, Biosystems engineering. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Soil and water engineering.",
+   "o": [
+    "the pulling force required by an implement to move through the soil during tillage",
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the design of structures and practices that control soil movement and water on farmland",
+    "the downward entry of water into the soil surface"
+   ],
+   "a": 2,
+   "s": "Soil and water engineering: the design of structures and practices that control soil movement and water on farmland. The other options describe Draft, Soil conservation structure, Infiltration. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Drying?",
+   "o": [
+    "the removal of moisture from produce to a safe level for storage",
+    "storage in an airtight container that deprives insects of oxygen and prevents re-infestation",
+    "the operations carried out on produce after harvest to prepare it for storage or market",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed"
+   ],
+   "a": 0,
+   "s": "Drying: the removal of moisture from produce to a safe level for storage. The other options describe Biosystems engineering, Hermetic storage, Post-harvest processing. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Drainage?",
+   "o": [
+    "the removal of excess soil water through open channels or buried pipes",
+    "a built barrier or channel such as a terrace that slows water flow and prevents erosion",
+    "the portion of rainfall that flows over the land surface instead of infiltrating the soil",
+    "the pulling force required by an implement to move through the soil during tillage"
+   ],
+   "a": 0,
+   "s": "Drainage: the removal of excess soil water through open channels or buried pipes. The other options describe Draft, Runoff, Soil conservation structure. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Irrigation and Drainage Systems, Sprinkler irrigation means",
+   "o": [
+    "the controlled application of water to crops to supply the moisture rainfall does not provide",
+    "a secondary tillage implement that breaks clods and levels the seedbed after ploughing",
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop",
+    "a system that delivers water slowly and directly to the root zone through emitters"
+   ],
+   "a": 2,
+   "s": "Sprinkler irrigation: a system that sprays water into the air through nozzles so it falls like rain on the crop. The other options describe Irrigation, Drip irrigation, Harrow. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Irrigation efficiency.",
+   "o": [
+    "the process of adjusting nozzle output and speed so a known dose is applied per hectare",
+    "the branch of engineering that applies engineering principles to agricultural production and processing",
+    "the proportion of applied water that is actually used by the crop and not lost in transit",
+    "a system that sprays water into the air through nozzles so it falls like rain on the crop"
+   ],
+   "a": 2,
+   "s": "Irrigation efficiency: the proportion of applied water that is actually used by the crop and not lost in transit. The other options describe Calibration of sprayer, Agricultural engineering, Sprinkler irrigation. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Solar dryer.",
+   "o": [
+    "the collection of information about a field or crop from a distance without physical contact",
+    "engineering that treats living systems and their environments as integrated systems to be designed and managed",
+    "the energy source used to perform farm operations, whether human, animal, mechanical or electrical",
+    "a structure that uses solar radiation and air movement to dry produce without fuel"
+   ],
+   "a": 3,
+   "s": "Solar dryer: a structure that uses solar radiation and air movement to dry produce without fuel. The other options describe Remote sensing, Biosystems engineering, Farm power. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Plough.",
+   "o": [
+    "a method in which water flows over the soil surface by gravity to reach the crop",
+    "a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface",
+    "the design of structures and practices that control soil movement and water on farmland",
+    "the pulling force required by an implement to move through the soil during tillage"
+   ],
+   "a": 1,
+   "s": "Plough: a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface. The other options describe Draft, Surface irrigation, Soil and water engineering. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the amount of water present in a produce expressed as a percentage of its mass.",
+   "o": [
+    "Soil and water engineering",
+    "Runoff",
+    "Moisture content",
+    "Plough"
+   ],
+   "a": 2,
+   "s": "Moisture content: the amount of water present in a produce expressed as a percentage of its mass. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the portion of rainfall that flows over the land surface instead of infiltrating the soil?",
+   "o": [
+    "Soil and water engineering",
+    "Runoff",
+    "Infiltration",
+    "Draft"
+   ],
+   "a": 1,
+   "s": "Runoff: the portion of rainfall that flows over the land surface instead of infiltrating the soil. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the control of machines and processes by devices that operate with minimal human intervention”",
+   "o": [
+    "Tillage",
+    "Automation",
+    "Agricultural engineering",
+    "Farm structure"
+   ],
+   "a": 1,
+   "s": "Automation: the control of machines and processes by devices that operate with minimal human intervention. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the upper level below which the soil is fully saturated with water?",
+   "o": [
+    "Water table",
+    "Soil and water engineering",
+    "Soil conservation structure",
+    "Draft"
+   ],
+   "a": 0,
+   "s": "Water table: the upper level below which the soil is fully saturated with water. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the mechanical manipulation of soil to prepare a seedbed or control weeds”",
+   "o": [
+    "Agricultural engineering",
+    "Automation",
+    "Farm structure",
+    "Tillage"
+   ],
+   "a": 3,
+   "s": "Tillage: the mechanical manipulation of soil to prepare a seedbed or control weeds. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an instrument used to measure the moisture content of grain quickly at intake or in store?",
+   "o": [
+    "Grain moisture meter",
+    "Agricultural engineering",
+    "Combine harvester",
+    "Biosystems engineering"
+   ],
+   "a": 0,
+   "s": "Grain moisture meter: an instrument used to measure the moisture content of grain quickly at intake or in store. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "“a built barrier or channel such as a terrace that slows water flow and prevents erosion” is the definition of",
+   "o": [
+    "Soil and water engineering",
+    "Soil conservation structure",
+    "Runoff",
+    "Draft"
+   ],
+   "a": 1,
+   "s": "Soil conservation structure: a built barrier or channel such as a terrace that slows water flow and prevents erosion. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a splined shaft on a tractor that transmits engine power to drive attached implements.",
+   "o": [
+    "Sensor",
+    "Farm power",
+    "Draft",
+    "Tractor power take-off"
+   ],
+   "a": 3,
+   "s": "Tractor power take-off: a splined shaft on a tractor that transmits engine power to drive attached implements. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the controlled application of water to crops to supply the moisture rainfall does not provide?",
+   "o": [
+    "Drip irrigation",
+    "Harrow",
+    "Irrigation",
+    "Sprinkler irrigation"
+   ],
+   "a": 2,
+   "s": "Irrigation: the controlled application of water to crops to supply the moisture rainfall does not provide. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "“the control of machines and processes by devices that operate with minimal human intervention” is the definition of",
+   "o": [
+    "Biosystems engineering",
+    "Tillage",
+    "Farm power",
+    "Automation"
+   ],
+   "a": 3,
+   "s": "Automation: the control of machines and processes by devices that operate with minimal human intervention. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "“the upper level below which the soil is fully saturated with water” is the definition of",
+   "o": [
+    "Plough",
+    "Infiltration",
+    "Water table",
+    "Soil conservation structure"
+   ],
+   "a": 2,
+   "s": "Water table: the upper level below which the soil is fully saturated with water. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a satellite system that gives the accurate location of equipment or points in a field.",
+   "o": [
+    "Sensor",
+    "Farm power",
+    "Agricultural engineering",
+    "Global positioning system"
+   ],
+   "a": 3,
+   "s": "Global positioning system: a satellite system that gives the accurate location of equipment or points in a field. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "medium"
+  },
+  {
+   "q": "“a machine that separates grain from the harvested ear or pod after the crop is cut” is the definition of",
+   "o": [
+    "Thresher",
+    "Biosystems engineering",
+    "Drying",
+    "Agricultural engineering"
+   ],
+   "a": 0,
+   "s": "Thresher: a machine that separates grain from the harvested ear or pod after the crop is cut. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "“a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface” is the definition of",
+   "o": [
+    "Soil conservation structure",
+    "Infiltration",
+    "Plough",
+    "Runoff"
+   ],
+   "a": 2,
+   "s": "Plough: a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means energy obtained from sources that are naturally replenished such as sun, wind and biomass?",
+   "o": [
+    "Grain moisture meter",
+    "Variable rate application",
+    "Renewable energy",
+    "Biosystems engineering"
+   ],
+   "a": 2,
+   "s": "Renewable energy: energy obtained from sources that are naturally replenished such as sun, wind and biomass. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a building or facility on the farm designed for storage, livestock or equipment protection” describes which of the following?",
+   "o": [
+    "Farm structure",
+    "Environmental control in housing",
+    "Farm power",
+    "Tillage"
+   ],
+   "a": 0,
+   "s": "Farm structure: a building or facility on the farm designed for storage, livestock or equipment protection. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "“the pulling force required by an implement to move through the soil during tillage” is the definition of",
+   "o": [
+    "Surface irrigation",
+    "Draft",
+    "Soil and water engineering",
+    "Soil conservation structure"
+   ],
+   "a": 1,
+   "s": "Draft: the pulling force required by an implement to move through the soil during tillage. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an instrument used to measure the moisture content of grain quickly at intake or in store.",
+   "o": [
+    "Grain moisture meter",
+    "Biosystems engineering",
+    "Variable rate application",
+    "Combine harvester"
+   ],
+   "a": 0,
+   "s": "Grain moisture meter: an instrument used to measure the moisture content of grain quickly at intake or in store. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "“storage in an airtight container that deprives insects of oxygen and prevents re-infestation” is the definition of",
+   "o": [
+    "Hermetic storage",
+    "Drying",
+    "Agricultural engineering",
+    "Storage loss"
+   ],
+   "a": 0,
+   "s": "Hermetic storage: storage in an airtight container that deprives insects of oxygen and prevents re-infestation. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the proportion of applied water that is actually used by the crop and not lost in transit.",
+   "o": [
+    "Agricultural engineering",
+    "Irrigation efficiency",
+    "Harrow",
+    "Calibration of sprayer"
+   ],
+   "a": 1,
+   "s": "Irrigation efficiency: the proportion of applied water that is actually used by the crop and not lost in transit. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the removal of excess soil water through open channels or buried pipes?",
+   "o": [
+    "Plough",
+    "Soil conservation structure",
+    "Runoff",
+    "Drainage"
+   ],
+   "a": 3,
+   "s": "Drainage: the removal of excess soil water through open channels or buried pipes. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop”",
+   "o": [
+    "Tractor power take-off",
+    "Sprayer",
+    "Precision agriculture",
+    "Biogas"
+   ],
+   "a": 1,
+   "s": "Sprayer: equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a splined shaft on a tractor that transmits engine power to drive attached implements”",
+   "o": [
+    "Farm power",
+    "Sensor",
+    "Agricultural engineering",
+    "Tractor power take-off"
+   ],
+   "a": 3,
+   "s": "Tractor power take-off: a splined shaft on a tractor that transmits engine power to drive attached implements. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a building or facility on the farm designed for storage, livestock or equipment protection?",
+   "o": [
+    "Environmental control in housing",
+    "Farm structure",
+    "Biosystems engineering",
+    "Farm power"
+   ],
+   "a": 1,
+   "s": "Farm structure: a building or facility on the farm designed for storage, livestock or equipment protection. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface?",
+   "o": [
+    "Plough",
+    "Surface irrigation",
+    "Infiltration",
+    "Draft"
+   ],
+   "a": 0,
+   "s": "Plough: a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as storage in an airtight container that deprives insects of oxygen and prevents re-infestation.",
+   "o": [
+    "Storage loss",
+    "Hermetic storage",
+    "Agricultural engineering",
+    "Drying"
+   ],
+   "a": 1,
+   "s": "Hermetic storage: storage in an airtight container that deprives insects of oxygen and prevents re-infestation. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a machine that separates grain from the harvested ear or pod after the crop is cut”",
+   "o": [
+    "Agricultural engineering",
+    "Thresher",
+    "Drying",
+    "Post-harvest processing"
+   ],
+   "a": 1,
+   "s": "Thresher: a machine that separates grain from the harvested ear or pod after the crop is cut. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the removal of moisture from produce to a safe level for storage.",
+   "o": [
+    "Storage loss",
+    "Drying",
+    "Post-harvest processing",
+    "Hermetic storage"
+   ],
+   "a": 1,
+   "s": "Drying: the removal of moisture from produce to a safe level for storage. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the removal of moisture from produce to a safe level for storage?",
+   "o": [
+    "Agricultural engineering",
+    "Storage loss",
+    "Post-harvest processing",
+    "Drying"
+   ],
+   "a": 3,
+   "s": "Drying: the removal of moisture from produce to a safe level for storage. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the downward entry of water into the soil surface?",
+   "o": [
+    "Soil conservation structure",
+    "Soil and water engineering",
+    "Draft",
+    "Infiltration"
+   ],
+   "a": 3,
+   "s": "Infiltration: the downward entry of water into the soil surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the management of a field at small scale using data, sensors and positioning to apply inputs where needed?",
+   "o": [
+    "Precision agriculture",
+    "Tractor power take-off",
+    "Sprayer",
+    "Farm power"
+   ],
+   "a": 0,
+   "s": "Precision agriculture: the management of a field at small scale using data, sensors and positioning to apply inputs where needed. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the mechanical manipulation of soil to prepare a seedbed or control weeds.",
+   "o": [
+    "Automation",
+    "Tillage",
+    "Agricultural engineering",
+    "Environmental control in housing"
+   ],
+   "a": 1,
+   "s": "Tillage: the mechanical manipulation of soil to prepare a seedbed or control weeds. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a method in which water flows over the soil surface by gravity to reach the crop”",
+   "o": [
+    "Soil conservation structure",
+    "Surface irrigation",
+    "Plough",
+    "Runoff"
+   ],
+   "a": 1,
+   "s": "Surface irrigation: a method in which water flows over the soil surface by gravity to reach the crop. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the upper level below which the soil is fully saturated with water.",
+   "o": [
+    "Water table",
+    "Infiltration",
+    "Soil and water engineering",
+    "Plough"
+   ],
+   "a": 0,
+   "s": "Water table: the upper level below which the soil is fully saturated with water. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a combustible gas produced when bacteria digest organic waste in the absence of oxygen”",
+   "o": [
+    "Biogas",
+    "Agricultural engineering",
+    "Precision agriculture",
+    "Farm power"
+   ],
+   "a": 0,
+   "s": "Biogas: a combustible gas produced when bacteria digest organic waste in the absence of oxygen. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "medium"
+  },
+  {
+   "q": "“the process of adjusting nozzle output and speed so a known dose is applied per hectare” is the definition of",
+   "o": [
+    "Drip irrigation",
+    "Irrigation efficiency",
+    "Calibration of sprayer",
+    "Sprinkler irrigation"
+   ],
+   "a": 2,
+   "s": "Calibration of sprayer: the process of adjusting nozzle output and speed so a known dose is applied per hectare. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the mechanical manipulation of soil to prepare a seedbed or control weeds?",
+   "o": [
+    "Biosystems engineering",
+    "Farm structure",
+    "Tillage",
+    "Agricultural engineering"
+   ],
+   "a": 2,
+   "s": "Tillage: the mechanical manipulation of soil to prepare a seedbed or control weeds. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a building or facility on the farm designed for storage, livestock or equipment protection”",
+   "o": [
+    "Automation",
+    "Farm structure",
+    "Tillage",
+    "Agricultural engineering"
+   ],
+   "a": 1,
+   "s": "Farm structure: a building or facility on the farm designed for storage, livestock or equipment protection. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a system that delivers water slowly and directly to the root zone through emitters.",
+   "o": [
+    "Harrow",
+    "Calibration of sprayer",
+    "Drip irrigation",
+    "Irrigation efficiency"
+   ],
+   "a": 2,
+   "s": "Drip irrigation: a system that delivers water slowly and directly to the root zone through emitters. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the branch of engineering that applies engineering principles to agricultural production and processing” describes which of the following?",
+   "o": [
+    "Tractor power take-off",
+    "Solar dryer",
+    "Agricultural engineering",
+    "Remote sensing"
+   ],
+   "a": 2,
+   "s": "Agricultural engineering: the branch of engineering that applies engineering principles to agricultural production and processing. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a structure that uses solar radiation and air movement to dry produce without fuel?",
+   "o": [
+    "Biosystems engineering",
+    "Solar dryer",
+    "Tractor power take-off",
+    "Farm power"
+   ],
+   "a": 1,
+   "s": "Solar dryer: a structure that uses solar radiation and air movement to dry produce without fuel. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a machine that separates grain from the harvested ear or pod after the crop is cut?",
+   "o": [
+    "Drying",
+    "Thresher",
+    "Biosystems engineering",
+    "Agricultural engineering"
+   ],
+   "a": 1,
+   "s": "Thresher: a machine that separates grain from the harvested ear or pod after the crop is cut. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the removal of excess soil water through open channels or buried pipes”",
+   "o": [
+    "Infiltration",
+    "Soil conservation structure",
+    "Draft",
+    "Drainage"
+   ],
+   "a": 3,
+   "s": "Drainage: the removal of excess soil water through open channels or buried pipes. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the controlled application of water to crops to supply the moisture rainfall does not provide.",
+   "o": [
+    "Calibration of sprayer",
+    "Irrigation",
+    "Drip irrigation",
+    "Irrigation efficiency"
+   ],
+   "a": 1,
+   "s": "Irrigation: the controlled application of water to crops to supply the moisture rainfall does not provide. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a splined shaft on a tractor that transmits engine power to drive attached implements?",
+   "o": [
+    "Agricultural engineering",
+    "Sensor",
+    "Tractor power take-off",
+    "Farm power"
+   ],
+   "a": 2,
+   "s": "Tractor power take-off: a splined shaft on a tractor that transmits engine power to drive attached implements. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a device that measures a physical quantity such as moisture or temperature and converts it to a signal?",
+   "o": [
+    "Farm power",
+    "Draft",
+    "Sensor",
+    "Global positioning system"
+   ],
+   "a": 2,
+   "s": "Sensor: a device that measures a physical quantity such as moisture or temperature and converts it to a signal. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "difficult"
+  },
+  {
+   "q": "“a method in which water flows over the soil surface by gravity to reach the crop” is the definition of",
+   "o": [
+    "Surface irrigation",
+    "Plough",
+    "Infiltration",
+    "Runoff"
+   ],
+   "a": 0,
+   "s": "Surface irrigation: a method in which water flows over the soil surface by gravity to reach the crop. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a secondary tillage implement that breaks clods and levels the seedbed after ploughing”",
+   "o": [
+    "Irrigation efficiency",
+    "Drip irrigation",
+    "Calibration of sprayer",
+    "Harrow"
+   ],
+   "a": 3,
+   "s": "Harrow: a secondary tillage implement that breaks clods and levels the seedbed after ploughing. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the controlled application of water to crops to supply the moisture rainfall does not provide” is the definition of",
+   "o": [
+    "Drip irrigation",
+    "Calibration of sprayer",
+    "Agricultural engineering",
+    "Irrigation"
+   ],
+   "a": 3,
+   "s": "Irrigation: the controlled application of water to crops to supply the moisture rainfall does not provide. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the operations carried out on produce after harvest to prepare it for storage or market”",
+   "o": [
+    "Storage loss",
+    "Post-harvest processing",
+    "Thresher",
+    "Drying"
+   ],
+   "a": 1,
+   "s": "Post-harvest processing: the operations carried out on produce after harvest to prepare it for storage or market. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the automatic adjustment of input dose across a field according to measured need”",
+   "o": [
+    "Combine harvester",
+    "Variable rate application",
+    "Biosystems engineering",
+    "Agricultural engineering"
+   ],
+   "a": 1,
+   "s": "Variable rate application: the automatic adjustment of input dose across a field according to measured need. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "“a device that measures a physical quantity such as moisture or temperature and converts it to a signal” is the definition of",
+   "o": [
+    "Agricultural engineering",
+    "Global positioning system",
+    "Sensor",
+    "Draft"
+   ],
+   "a": 2,
+   "s": "Sensor: a device that measures a physical quantity such as moisture or temperature and converts it to a signal. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "difficult"
+  },
+  {
+   "q": "“the mechanical manipulation of soil to prepare a seedbed or control weeds” is the definition of",
+   "o": [
+    "Farm power",
+    "Environmental control in housing",
+    "Tillage",
+    "Agricultural engineering"
+   ],
+   "a": 2,
+   "s": "Tillage: the mechanical manipulation of soil to prepare a seedbed or control weeds. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the automatic adjustment of input dose across a field according to measured need” describes which of the following?",
+   "o": [
+    "Variable rate application",
+    "Biosystems engineering",
+    "Combine harvester",
+    "Agricultural engineering"
+   ],
+   "a": 0,
+   "s": "Variable rate application: the automatic adjustment of input dose across a field according to measured need. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the energy source used to perform farm operations, whether human, animal, mechanical or electrical?",
+   "o": [
+    "Farm power",
+    "Sensor",
+    "Draft",
+    "Tractor power take-off"
+   ],
+   "a": 0,
+   "s": "Farm power: the energy source used to perform farm operations, whether human, animal, mechanical or electrical. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the mechanical manipulation of soil to prepare a seedbed or control weeds” describes which of the following?",
+   "o": [
+    "Automation",
+    "Biosystems engineering",
+    "Environmental control in housing",
+    "Tillage"
+   ],
+   "a": 3,
+   "s": "Tillage: the mechanical manipulation of soil to prepare a seedbed or control weeds. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “energy obtained from sources that are naturally replenished such as sun, wind and biomass” describes which of the following?",
+   "o": [
+    "Biosystems engineering",
+    "Agricultural engineering",
+    "Renewable energy",
+    "Farm power"
+   ],
+   "a": 2,
+   "s": "Renewable energy: energy obtained from sources that are naturally replenished such as sun, wind and biomass. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the operations carried out on produce after harvest to prepare it for storage or market?",
+   "o": [
+    "Biosystems engineering",
+    "Post-harvest processing",
+    "Agricultural engineering",
+    "Drying"
+   ],
+   "a": 1,
+   "s": "Post-harvest processing: the operations carried out on produce after harvest to prepare it for storage or market. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of adjusting nozzle output and speed so a known dose is applied per hectare”",
+   "o": [
+    "Calibration of sprayer",
+    "Irrigation efficiency",
+    "Harrow",
+    "Irrigation"
+   ],
+   "a": 0,
+   "s": "Calibration of sprayer: the process of adjusting nozzle output and speed so a known dose is applied per hectare. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the management of a field at small scale using data, sensors and positioning to apply inputs where needed” describes which of the following?",
+   "o": [
+    "Agricultural engineering",
+    "Precision agriculture",
+    "Biogas",
+    "Farm power"
+   ],
+   "a": 1,
+   "s": "Precision agriculture: the management of a field at small scale using data, sensors and positioning to apply inputs where needed. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the management of a field at small scale using data, sensors and positioning to apply inputs where needed”",
+   "o": [
+    "Agricultural engineering",
+    "Biogas",
+    "Precision agriculture",
+    "Tractor power take-off"
+   ],
+   "a": 2,
+   "s": "Precision agriculture: the management of a field at small scale using data, sensors and positioning to apply inputs where needed. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the amount of water present in a produce expressed as a percentage of its mass” is the definition of",
+   "o": [
+    "Soil conservation structure",
+    "Moisture content",
+    "Runoff",
+    "Draft"
+   ],
+   "a": 1,
+   "s": "Moisture content: the amount of water present in a produce expressed as a percentage of its mass. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the regulation of temperature, humidity and ventilation inside a livestock or storage building” describes which of the following?",
+   "o": [
+    "Farm structure",
+    "Biosystems engineering",
+    "Environmental control in housing",
+    "Tillage"
+   ],
+   "a": 2,
+   "s": "Environmental control in housing: the regulation of temperature, humidity and ventilation inside a livestock or storage building. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the control of machines and processes by devices that operate with minimal human intervention” describes which of the following?",
+   "o": [
+    "Environmental control in housing",
+    "Tillage",
+    "Agricultural engineering",
+    "Automation"
+   ],
+   "a": 3,
+   "s": "Automation: the control of machines and processes by devices that operate with minimal human intervention. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a structure that uses solar radiation and air movement to dry produce without fuel” describes which of the following?",
+   "o": [
+    "Draft",
+    "Agricultural engineering",
+    "Solar dryer",
+    "Biosystems engineering"
+   ],
+   "a": 2,
+   "s": "Solar dryer: a structure that uses solar radiation and air movement to dry produce without fuel. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of engineering that applies engineering principles to agricultural production and processing?",
+   "o": [
+    "Remote sensing",
+    "Solar dryer",
+    "Draft",
+    "Agricultural engineering"
+   ],
+   "a": 3,
+   "s": "Agricultural engineering: the branch of engineering that applies engineering principles to agricultural production and processing. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the portion of rainfall that flows over the land surface instead of infiltrating the soil” describes which of the following?",
+   "o": [
+    "Plough",
+    "Runoff",
+    "Soil and water engineering",
+    "Soil conservation structure"
+   ],
+   "a": 1,
+   "s": "Runoff: the portion of rainfall that flows over the land surface instead of infiltrating the soil. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the proportion of applied water that is actually used by the crop and not lost in transit?",
+   "o": [
+    "Irrigation efficiency",
+    "Irrigation",
+    "Calibration of sprayer",
+    "Drip irrigation"
+   ],
+   "a": 0,
+   "s": "Irrigation efficiency: the proportion of applied water that is actually used by the crop and not lost in transit. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a secondary tillage implement that breaks clods and levels the seedbed after ploughing.",
+   "o": [
+    "Irrigation efficiency",
+    "Drip irrigation",
+    "Sprinkler irrigation",
+    "Harrow"
+   ],
+   "a": 3,
+   "s": "Harrow: a secondary tillage implement that breaks clods and levels the seedbed after ploughing. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface” describes which of the following?",
+   "o": [
+    "Plough",
+    "Infiltration",
+    "Soil and water engineering",
+    "Surface irrigation"
+   ],
+   "a": 0,
+   "s": "Plough: a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“a system that delivers water slowly and directly to the root zone through emitters” is the definition of",
+   "o": [
+    "Agricultural engineering",
+    "Sprinkler irrigation",
+    "Irrigation",
+    "Drip irrigation"
+   ],
+   "a": 3,
+   "s": "Drip irrigation: a system that delivers water slowly and directly to the root zone through emitters. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a splined shaft on a tractor that transmits engine power to drive attached implements” describes which of the following?",
+   "o": [
+    "Agricultural engineering",
+    "Tractor power take-off",
+    "Farm power",
+    "Draft"
+   ],
+   "a": 1,
+   "s": "Tractor power take-off: a splined shaft on a tractor that transmits engine power to drive attached implements. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the automatic adjustment of input dose across a field according to measured need?",
+   "o": [
+    "Combine harvester",
+    "Farm power",
+    "Variable rate application",
+    "Agricultural engineering"
+   ],
+   "a": 2,
+   "s": "Variable rate application: the automatic adjustment of input dose across a field according to measured need. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a built barrier or channel such as a terrace that slows water flow and prevents erosion.",
+   "o": [
+    "Plough",
+    "Soil conservation structure",
+    "Surface irrigation",
+    "Infiltration"
+   ],
+   "a": 1,
+   "s": "Soil conservation structure: a built barrier or channel such as a terrace that slows water flow and prevents erosion. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the collection of information about a field or crop from a distance without physical contact”",
+   "o": [
+    "Remote sensing",
+    "Agricultural engineering",
+    "Biosystems engineering",
+    "Draft"
+   ],
+   "a": 0,
+   "s": "Remote sensing: the collection of information about a field or crop from a distance without physical contact. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the removal of moisture from produce to a safe level for storage” describes which of the following?",
+   "o": [
+    "Thresher",
+    "Drying",
+    "Biosystems engineering",
+    "Hermetic storage"
+   ],
+   "a": 1,
+   "s": "Drying: the removal of moisture from produce to a safe level for storage. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a machine that cuts, threshes and cleans grain in a single operation in the field.",
+   "o": [
+    "Agricultural engineering",
+    "Combine harvester",
+    "Farm power",
+    "Grain moisture meter"
+   ],
+   "a": 1,
+   "s": "Combine harvester: a machine that cuts, threshes and cleans grain in a single operation in the field. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "“a system that sprays water into the air through nozzles so it falls like rain on the crop” is the definition of",
+   "o": [
+    "Sprinkler irrigation",
+    "Calibration of sprayer",
+    "Agricultural engineering",
+    "Irrigation efficiency"
+   ],
+   "a": 0,
+   "s": "Sprinkler irrigation: a system that sprays water into the air through nozzles so it falls like rain on the crop. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the energy source used to perform farm operations, whether human, animal, mechanical or electrical” is the definition of",
+   "o": [
+    "Agricultural engineering",
+    "Biosystems engineering",
+    "Farm power",
+    "Tractor power take-off"
+   ],
+   "a": 2,
+   "s": "Farm power: the energy source used to perform farm operations, whether human, animal, mechanical or electrical. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the removal of excess soil water through open channels or buried pipes.",
+   "o": [
+    "Drainage",
+    "Plough",
+    "Runoff",
+    "Infiltration"
+   ],
+   "a": 0,
+   "s": "Drainage: the removal of excess soil water through open channels or buried pipes. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “engineering that treats living systems and their environments as integrated systems to be designed and managed” describes which of the following?",
+   "o": [
+    "Solar dryer",
+    "Biosystems engineering",
+    "Tractor power take-off",
+    "Draft"
+   ],
+   "a": 1,
+   "s": "Biosystems engineering: engineering that treats living systems and their environments as integrated systems to be designed and managed. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the proportion of applied water that is actually used by the crop and not lost in transit” describes which of the following?",
+   "o": [
+    "Sprinkler irrigation",
+    "Drip irrigation",
+    "Irrigation efficiency",
+    "Harrow"
+   ],
+   "a": 2,
+   "s": "Irrigation efficiency: the proportion of applied water that is actually used by the crop and not lost in transit. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a satellite system that gives the accurate location of equipment or points in a field” describes which of the following?",
+   "o": [
+    "Global positioning system",
+    "Biosystems engineering",
+    "Sensor",
+    "Agricultural engineering"
+   ],
+   "a": 0,
+   "s": "Global positioning system: a satellite system that gives the accurate location of equipment or points in a field. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the pulling force required by an implement to move through the soil during tillage?",
+   "o": [
+    "Draft",
+    "Infiltration",
+    "Surface irrigation",
+    "Soil and water engineering"
+   ],
+   "a": 0,
+   "s": "Draft: the pulling force required by an implement to move through the soil during tillage. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the portion of rainfall that flows over the land surface instead of infiltrating the soil”",
+   "o": [
+    "Infiltration",
+    "Runoff",
+    "Surface irrigation",
+    "Soil and water engineering"
+   ],
+   "a": 1,
+   "s": "Runoff: the portion of rainfall that flows over the land surface instead of infiltrating the soil. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the branch of engineering that applies engineering principles to agricultural production and processing” is the definition of",
+   "o": [
+    "Draft",
+    "Farm power",
+    "Remote sensing",
+    "Agricultural engineering"
+   ],
+   "a": 3,
+   "s": "Agricultural engineering: the branch of engineering that applies engineering principles to agricultural production and processing. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the automatic adjustment of input dose across a field according to measured need” is the definition of",
+   "o": [
+    "Farm power",
+    "Combine harvester",
+    "Variable rate application",
+    "Grain moisture meter"
+   ],
+   "a": 2,
+   "s": "Variable rate application: the automatic adjustment of input dose across a field according to measured need. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface”",
+   "o": [
+    "Draft",
+    "Soil conservation structure",
+    "Runoff",
+    "Plough"
+   ],
+   "a": 3,
+   "s": "Plough: a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop” describes which of the following?",
+   "o": [
+    "Tractor power take-off",
+    "Biogas",
+    "Agricultural engineering",
+    "Sprayer"
+   ],
+   "a": 3,
+   "s": "Sprayer: equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process of adjusting nozzle output and speed so a known dose is applied per hectare.",
+   "o": [
+    "Drip irrigation",
+    "Harrow",
+    "Sprinkler irrigation",
+    "Calibration of sprayer"
+   ],
+   "a": 3,
+   "s": "Calibration of sprayer: the process of adjusting nozzle output and speed so a known dose is applied per hectare. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a built barrier or channel such as a terrace that slows water flow and prevents erosion”",
+   "o": [
+    "Soil conservation structure",
+    "Soil and water engineering",
+    "Plough",
+    "Runoff"
+   ],
+   "a": 0,
+   "s": "Soil conservation structure: a built barrier or channel such as a terrace that slows water flow and prevents erosion. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the controlled application of water to crops to supply the moisture rainfall does not provide”",
+   "o": [
+    "Sprinkler irrigation",
+    "Irrigation",
+    "Calibration of sprayer",
+    "Irrigation efficiency"
+   ],
+   "a": 1,
+   "s": "Irrigation: the controlled application of water to crops to supply the moisture rainfall does not provide. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the collection of information about a field or crop from a distance without physical contact” is the definition of",
+   "o": [
+    "Draft",
+    "Solar dryer",
+    "Agricultural engineering",
+    "Remote sensing"
+   ],
+   "a": 3,
+   "s": "Remote sensing: the collection of information about a field or crop from a distance without physical contact. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the management of a field at small scale using data, sensors and positioning to apply inputs where needed” is the definition of",
+   "o": [
+    "Farm power",
+    "Agricultural engineering",
+    "Biogas",
+    "Precision agriculture"
+   ],
+   "a": 3,
+   "s": "Precision agriculture: the management of a field at small scale using data, sensors and positioning to apply inputs where needed. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the regulation of temperature, humidity and ventilation inside a livestock or storage building?",
+   "o": [
+    "Environmental control in housing",
+    "Agricultural engineering",
+    "Automation",
+    "Tillage"
+   ],
+   "a": 0,
+   "s": "Environmental control in housing: the regulation of temperature, humidity and ventilation inside a livestock or storage building. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a combustible gas produced when bacteria digest organic waste in the absence of oxygen” describes which of the following?",
+   "o": [
+    "Tractor power take-off",
+    "Precision agriculture",
+    "Agricultural engineering",
+    "Biogas"
+   ],
+   "a": 3,
+   "s": "Biogas: a combustible gas produced when bacteria digest organic waste in the absence of oxygen. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the design of structures and practices that control soil movement and water on farmland” describes which of the following?",
+   "o": [
+    "Soil and water engineering",
+    "Plough",
+    "Draft",
+    "Infiltration"
+   ],
+   "a": 0,
+   "s": "Soil and water engineering: the design of structures and practices that control soil movement and water on farmland. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the reduction in quantity or quality of produce that occurs while it is held in store.",
+   "o": [
+    "Thresher",
+    "Agricultural engineering",
+    "Storage loss",
+    "Hermetic storage"
+   ],
+   "a": 2,
+   "s": "Storage loss: the reduction in quantity or quality of produce that occurs while it is held in store. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an instrument used to measure the moisture content of grain quickly at intake or in store”",
+   "o": [
+    "Biosystems engineering",
+    "Agricultural engineering",
+    "Grain moisture meter",
+    "Variable rate application"
+   ],
+   "a": 2,
+   "s": "Grain moisture meter: an instrument used to measure the moisture content of grain quickly at intake or in store. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a system that sprays water into the air through nozzles so it falls like rain on the crop.",
+   "o": [
+    "Calibration of sprayer",
+    "Agricultural engineering",
+    "Sprinkler irrigation",
+    "Harrow"
+   ],
+   "a": 2,
+   "s": "Sprinkler irrigation: a system that sprays water into the air through nozzles so it falls like rain on the crop. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the downward entry of water into the soil surface”",
+   "o": [
+    "Draft",
+    "Infiltration",
+    "Soil and water engineering",
+    "Runoff"
+   ],
+   "a": 1,
+   "s": "Infiltration: the downward entry of water into the soil surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“a secondary tillage implement that breaks clods and levels the seedbed after ploughing” is the definition of",
+   "o": [
+    "Harrow",
+    "Drip irrigation",
+    "Irrigation efficiency",
+    "Irrigation"
+   ],
+   "a": 0,
+   "s": "Harrow: a secondary tillage implement that breaks clods and levels the seedbed after ploughing. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the design of structures and practices that control soil movement and water on farmland”",
+   "o": [
+    "Draft",
+    "Runoff",
+    "Soil and water engineering",
+    "Soil conservation structure"
+   ],
+   "a": 2,
+   "s": "Soil and water engineering: the design of structures and practices that control soil movement and water on farmland. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a system that sprays water into the air through nozzles so it falls like rain on the crop”",
+   "o": [
+    "Agricultural engineering",
+    "Drip irrigation",
+    "Calibration of sprayer",
+    "Sprinkler irrigation"
+   ],
+   "a": 3,
+   "s": "Sprinkler irrigation: a system that sprays water into the air through nozzles so it falls like rain on the crop. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a system that sprays water into the air through nozzles so it falls like rain on the crop” describes which of the following?",
+   "o": [
+    "Harrow",
+    "Sprinkler irrigation",
+    "Irrigation efficiency",
+    "Calibration of sprayer"
+   ],
+   "a": 1,
+   "s": "Sprinkler irrigation: a system that sprays water into the air through nozzles so it falls like rain on the crop. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface.",
+   "o": [
+    "Runoff",
+    "Plough",
+    "Surface irrigation",
+    "Soil conservation structure"
+   ],
+   "a": 1,
+   "s": "Plough: a primary tillage implement that cuts and inverts the soil to bury weeds and loosen the surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the design of structures and practices that control soil movement and water on farmland?",
+   "o": [
+    "Runoff",
+    "Soil and water engineering",
+    "Plough",
+    "Soil conservation structure"
+   ],
+   "a": 1,
+   "s": "Soil and water engineering: the design of structures and practices that control soil movement and water on farmland. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a method in which water flows over the soil surface by gravity to reach the crop.",
+   "o": [
+    "Runoff",
+    "Soil conservation structure",
+    "Surface irrigation",
+    "Draft"
+   ],
+   "a": 2,
+   "s": "Surface irrigation: a method in which water flows over the soil surface by gravity to reach the crop. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an instrument used to measure the moisture content of grain quickly at intake or in store” describes which of the following?",
+   "o": [
+    "Renewable energy",
+    "Grain moisture meter",
+    "Agricultural engineering",
+    "Variable rate application"
+   ],
+   "a": 1,
+   "s": "Grain moisture meter: an instrument used to measure the moisture content of grain quickly at intake or in store. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the control of machines and processes by devices that operate with minimal human intervention.",
+   "o": [
+    "Environmental control in housing",
+    "Automation",
+    "Farm structure",
+    "Tillage"
+   ],
+   "a": 1,
+   "s": "Automation: the control of machines and processes by devices that operate with minimal human intervention. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the design of structures and practices that control soil movement and water on farmland.",
+   "o": [
+    "Plough",
+    "Surface irrigation",
+    "Soil conservation structure",
+    "Soil and water engineering"
+   ],
+   "a": 3,
+   "s": "Soil and water engineering: the design of structures and practices that control soil movement and water on farmland. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“engineering that treats living systems and their environments as integrated systems to be designed and managed” is the definition of",
+   "o": [
+    "Biosystems engineering",
+    "Farm power",
+    "Agricultural engineering",
+    "Solar dryer"
+   ],
+   "a": 0,
+   "s": "Biosystems engineering: engineering that treats living systems and their environments as integrated systems to be designed and managed. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the collection of information about a field or crop from a distance without physical contact” describes which of the following?",
+   "o": [
+    "Remote sensing",
+    "Biosystems engineering",
+    "Agricultural engineering",
+    "Draft"
+   ],
+   "a": 0,
+   "s": "Remote sensing: the collection of information about a field or crop from a distance without physical contact. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as engineering that treats living systems and their environments as integrated systems to be designed and managed.",
+   "o": [
+    "Agricultural engineering",
+    "Biosystems engineering",
+    "Solar dryer",
+    "Tractor power take-off"
+   ],
+   "a": 1,
+   "s": "Biosystems engineering: engineering that treats living systems and their environments as integrated systems to be designed and managed. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of engineering that applies engineering principles to agricultural production and processing.",
+   "o": [
+    "Farm power",
+    "Agricultural engineering",
+    "Tractor power take-off",
+    "Biosystems engineering"
+   ],
+   "a": 1,
+   "s": "Agricultural engineering: the branch of engineering that applies engineering principles to agricultural production and processing. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a combustible gas produced when bacteria digest organic waste in the absence of oxygen?",
+   "o": [
+    "Tractor power take-off",
+    "Precision agriculture",
+    "Biosystems engineering",
+    "Biogas"
+   ],
+   "a": 3,
+   "s": "Biogas: a combustible gas produced when bacteria digest organic waste in the absence of oxygen. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the reduction in quantity or quality of produce that occurs while it is held in store” describes which of the following?",
+   "o": [
+    "Thresher",
+    "Agricultural engineering",
+    "Post-harvest processing",
+    "Storage loss"
+   ],
+   "a": 3,
+   "s": "Storage loss: the reduction in quantity or quality of produce that occurs while it is held in store. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the regulation of temperature, humidity and ventilation inside a livestock or storage building.",
+   "o": [
+    "Automation",
+    "Agricultural engineering",
+    "Farm structure",
+    "Environmental control in housing"
+   ],
+   "a": 3,
+   "s": "Environmental control in housing: the regulation of temperature, humidity and ventilation inside a livestock or storage building. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a secondary tillage implement that breaks clods and levels the seedbed after ploughing” describes which of the following?",
+   "o": [
+    "Irrigation efficiency",
+    "Drip irrigation",
+    "Harrow",
+    "Calibration of sprayer"
+   ],
+   "a": 2,
+   "s": "Harrow: a secondary tillage implement that breaks clods and levels the seedbed after ploughing. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a structure that uses solar radiation and air movement to dry produce without fuel”",
+   "o": [
+    "Agricultural engineering",
+    "Tractor power take-off",
+    "Biosystems engineering",
+    "Solar dryer"
+   ],
+   "a": 3,
+   "s": "Solar dryer: a structure that uses solar radiation and air movement to dry produce without fuel. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the downward entry of water into the soil surface” describes which of the following?",
+   "o": [
+    "Plough",
+    "Soil conservation structure",
+    "Infiltration",
+    "Runoff"
+   ],
+   "a": 2,
+   "s": "Infiltration: the downward entry of water into the soil surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a device that measures a physical quantity such as moisture or temperature and converts it to a signal.",
+   "o": [
+    "Biosystems engineering",
+    "Farm power",
+    "Sensor",
+    "Agricultural engineering"
+   ],
+   "a": 2,
+   "s": "Sensor: a device that measures a physical quantity such as moisture or temperature and converts it to a signal. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “storage in an airtight container that deprives insects of oxygen and prevents re-infestation” describes which of the following?",
+   "o": [
+    "Hermetic storage",
+    "Thresher",
+    "Biosystems engineering",
+    "Agricultural engineering"
+   ],
+   "a": 0,
+   "s": "Hermetic storage: storage in an airtight container that deprives insects of oxygen and prevents re-infestation. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a method in which water flows over the soil surface by gravity to reach the crop?",
+   "o": [
+    "Runoff",
+    "Surface irrigation",
+    "Draft",
+    "Soil and water engineering"
+   ],
+   "a": 1,
+   "s": "Surface irrigation: a method in which water flows over the soil surface by gravity to reach the crop. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a built barrier or channel such as a terrace that slows water flow and prevents erosion” describes which of the following?",
+   "o": [
+    "Draft",
+    "Soil and water engineering",
+    "Infiltration",
+    "Soil conservation structure"
+   ],
+   "a": 3,
+   "s": "Soil conservation structure: a built barrier or channel such as a terrace that slows water flow and prevents erosion. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the operations carried out on produce after harvest to prepare it for storage or market” is the definition of",
+   "o": [
+    "Hermetic storage",
+    "Thresher",
+    "Drying",
+    "Post-harvest processing"
+   ],
+   "a": 3,
+   "s": "Post-harvest processing: the operations carried out on produce after harvest to prepare it for storage or market. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the pulling force required by an implement to move through the soil during tillage.",
+   "o": [
+    "Draft",
+    "Surface irrigation",
+    "Infiltration",
+    "Runoff"
+   ],
+   "a": 0,
+   "s": "Draft: the pulling force required by an implement to move through the soil during tillage. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the portion of rainfall that flows over the land surface instead of infiltrating the soil.",
+   "o": [
+    "Soil and water engineering",
+    "Soil conservation structure",
+    "Runoff",
+    "Draft"
+   ],
+   "a": 2,
+   "s": "Runoff: the portion of rainfall that flows over the land surface instead of infiltrating the soil. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the collection of information about a field or crop from a distance without physical contact?",
+   "o": [
+    "Tractor power take-off",
+    "Farm power",
+    "Remote sensing",
+    "Solar dryer"
+   ],
+   "a": 2,
+   "s": "Remote sensing: the collection of information about a field or crop from a distance without physical contact. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the regulation of temperature, humidity and ventilation inside a livestock or storage building”",
+   "o": [
+    "Biosystems engineering",
+    "Agricultural engineering",
+    "Farm structure",
+    "Environmental control in housing"
+   ],
+   "a": 3,
+   "s": "Environmental control in housing: the regulation of temperature, humidity and ventilation inside a livestock or storage building. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "very difficult"
+  },
+  {
+   "q": "“equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop” is the definition of",
+   "o": [
+    "Sprayer",
+    "Farm power",
+    "Precision agriculture",
+    "Biogas"
+   ],
+   "a": 0,
+   "s": "Sprayer: equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the removal of moisture from produce to a safe level for storage” is the definition of",
+   "o": [
+    "Drying",
+    "Thresher",
+    "Hermetic storage",
+    "Biosystems engineering"
+   ],
+   "a": 0,
+   "s": "Drying: the removal of moisture from produce to a safe level for storage. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the removal of excess soil water through open channels or buried pipes” is the definition of",
+   "o": [
+    "Soil conservation structure",
+    "Draft",
+    "Drainage",
+    "Soil and water engineering"
+   ],
+   "a": 2,
+   "s": "Drainage: the removal of excess soil water through open channels or buried pipes. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a satellite system that gives the accurate location of equipment or points in a field”",
+   "o": [
+    "Farm power",
+    "Agricultural engineering",
+    "Biosystems engineering",
+    "Global positioning system"
+   ],
+   "a": 3,
+   "s": "Global positioning system: a satellite system that gives the accurate location of equipment or points in a field. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a device that measures a physical quantity such as moisture or temperature and converts it to a signal”",
+   "o": [
+    "Sensor",
+    "Farm power",
+    "Global positioning system",
+    "Agricultural engineering"
+   ],
+   "a": 0,
+   "s": "Sensor: a device that measures a physical quantity such as moisture or temperature and converts it to a signal. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a method in which water flows over the soil surface by gravity to reach the crop” describes which of the following?",
+   "o": [
+    "Plough",
+    "Soil and water engineering",
+    "Draft",
+    "Surface irrigation"
+   ],
+   "a": 3,
+   "s": "Surface irrigation: a method in which water flows over the soil surface by gravity to reach the crop. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an instrument used to measure the moisture content of grain quickly at intake or in store” is the definition of",
+   "o": [
+    "Variable rate application",
+    "Combine harvester",
+    "Renewable energy",
+    "Grain moisture meter"
+   ],
+   "a": 3,
+   "s": "Grain moisture meter: an instrument used to measure the moisture content of grain quickly at intake or in store. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a machine that separates grain from the harvested ear or pod after the crop is cut.",
+   "o": [
+    "Agricultural engineering",
+    "Storage loss",
+    "Thresher",
+    "Drying"
+   ],
+   "a": 2,
+   "s": "Thresher: a machine that separates grain from the harvested ear or pod after the crop is cut. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the energy source used to perform farm operations, whether human, animal, mechanical or electrical”",
+   "o": [
+    "Farm power",
+    "Biosystems engineering",
+    "Global positioning system",
+    "Draft"
+   ],
+   "a": 0,
+   "s": "Farm power: the energy source used to perform farm operations, whether human, animal, mechanical or electrical. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop.",
+   "o": [
+    "Sprayer",
+    "Farm power",
+    "Agricultural engineering",
+    "Tractor power take-off"
+   ],
+   "a": 0,
+   "s": "Sprayer: equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the energy source used to perform farm operations, whether human, animal, mechanical or electrical” describes which of the following?",
+   "o": [
+    "Tractor power take-off",
+    "Farm power",
+    "Global positioning system",
+    "Draft"
+   ],
+   "a": 1,
+   "s": "Farm power: the energy source used to perform farm operations, whether human, animal, mechanical or electrical. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the downward entry of water into the soil surface” is the definition of",
+   "o": [
+    "Soil and water engineering",
+    "Draft",
+    "Surface irrigation",
+    "Infiltration"
+   ],
+   "a": 3,
+   "s": "Infiltration: the downward entry of water into the soil surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the operations carried out on produce after harvest to prepare it for storage or market” describes which of the following?",
+   "o": [
+    "Post-harvest processing",
+    "Biosystems engineering",
+    "Thresher",
+    "Hermetic storage"
+   ],
+   "a": 0,
+   "s": "Post-harvest processing: the operations carried out on produce after harvest to prepare it for storage or market. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a machine that cuts, threshes and cleans grain in a single operation in the field” describes which of the following?",
+   "o": [
+    "Combine harvester",
+    "Farm power",
+    "Renewable energy",
+    "Grain moisture meter"
+   ],
+   "a": 0,
+   "s": "Combine harvester: a machine that cuts, threshes and cleans grain in a single operation in the field. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means engineering that treats living systems and their environments as integrated systems to be designed and managed?",
+   "o": [
+    "Solar dryer",
+    "Biosystems engineering",
+    "Agricultural engineering",
+    "Tractor power take-off"
+   ],
+   "a": 1,
+   "s": "Biosystems engineering: engineering that treats living systems and their environments as integrated systems to be designed and managed. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a system that delivers water slowly and directly to the root zone through emitters” describes which of the following?",
+   "o": [
+    "Irrigation efficiency",
+    "Drip irrigation",
+    "Calibration of sprayer",
+    "Sprinkler irrigation"
+   ],
+   "a": 1,
+   "s": "Drip irrigation: a system that delivers water slowly and directly to the root zone through emitters. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the control of machines and processes by devices that operate with minimal human intervention?",
+   "o": [
+    "Farm structure",
+    "Biosystems engineering",
+    "Automation",
+    "Agricultural engineering"
+   ],
+   "a": 2,
+   "s": "Automation: the control of machines and processes by devices that operate with minimal human intervention. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the amount of water present in a produce expressed as a percentage of its mass” describes which of the following?",
+   "o": [
+    "Draft",
+    "Soil conservation structure",
+    "Plough",
+    "Moisture content"
+   ],
+   "a": 3,
+   "s": "Moisture content: the amount of water present in a produce expressed as a percentage of its mass. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a building or facility on the farm designed for storage, livestock or equipment protection” is the definition of",
+   "o": [
+    "Environmental control in housing",
+    "Biosystems engineering",
+    "Farm structure",
+    "Tillage"
+   ],
+   "a": 2,
+   "s": "Farm structure: a building or facility on the farm designed for storage, livestock or equipment protection. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a machine that separates grain from the harvested ear or pod after the crop is cut” describes which of the following?",
+   "o": [
+    "Hermetic storage",
+    "Thresher",
+    "Storage loss",
+    "Post-harvest processing"
+   ],
+   "a": 1,
+   "s": "Thresher: a machine that separates grain from the harvested ear or pod after the crop is cut. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a splined shaft on a tractor that transmits engine power to drive attached implements” is the definition of",
+   "o": [
+    "Draft",
+    "Sensor",
+    "Tractor power take-off",
+    "Farm power"
+   ],
+   "a": 2,
+   "s": "Tractor power take-off: a splined shaft on a tractor that transmits engine power to drive attached implements. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a satellite system that gives the accurate location of equipment or points in a field?",
+   "o": [
+    "Agricultural engineering",
+    "Global positioning system",
+    "Draft",
+    "Biosystems engineering"
+   ],
+   "a": 1,
+   "s": "Global positioning system: a satellite system that gives the accurate location of equipment or points in a field. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a structure that uses solar radiation and air movement to dry produce without fuel” is the definition of",
+   "o": [
+    "Farm power",
+    "Solar dryer",
+    "Tractor power take-off",
+    "Draft"
+   ],
+   "a": 1,
+   "s": "Solar dryer: a structure that uses solar radiation and air movement to dry produce without fuel. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the downward entry of water into the soil surface.",
+   "o": [
+    "Soil and water engineering",
+    "Soil conservation structure",
+    "Plough",
+    "Infiltration"
+   ],
+   "a": 3,
+   "s": "Infiltration: the downward entry of water into the soil surface. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the regulation of temperature, humidity and ventilation inside a livestock or storage building” is the definition of",
+   "o": [
+    "Biosystems engineering",
+    "Environmental control in housing",
+    "Tillage",
+    "Farm structure"
+   ],
+   "a": 1,
+   "s": "Environmental control in housing: the regulation of temperature, humidity and ventilation inside a livestock or storage building. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the proportion of applied water that is actually used by the crop and not lost in transit”",
+   "o": [
+    "Irrigation efficiency",
+    "Irrigation",
+    "Sprinkler irrigation",
+    "Agricultural engineering"
+   ],
+   "a": 0,
+   "s": "Irrigation efficiency: the proportion of applied water that is actually used by the crop and not lost in transit. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the upper level below which the soil is fully saturated with water” describes which of the following?",
+   "o": [
+    "Plough",
+    "Water table",
+    "Soil conservation structure",
+    "Soil and water engineering"
+   ],
+   "a": 1,
+   "s": "Water table: the upper level below which the soil is fully saturated with water. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a combustible gas produced when bacteria digest organic waste in the absence of oxygen” is the definition of",
+   "o": [
+    "Agricultural engineering",
+    "Farm power",
+    "Tractor power take-off",
+    "Biogas"
+   ],
+   "a": 3,
+   "s": "Biogas: a combustible gas produced when bacteria digest organic waste in the absence of oxygen. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the design of structures and practices that control soil movement and water on farmland” is the definition of",
+   "o": [
+    "Runoff",
+    "Plough",
+    "Soil and water engineering",
+    "Surface irrigation"
+   ],
+   "a": 2,
+   "s": "Soil and water engineering: the design of structures and practices that control soil movement and water on farmland. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a building or facility on the farm designed for storage, livestock or equipment protection.",
+   "o": [
+    "Agricultural engineering",
+    "Farm power",
+    "Farm structure",
+    "Tillage"
+   ],
+   "a": 2,
+   "s": "Farm structure: a building or facility on the farm designed for storage, livestock or equipment protection. Topic: Farm Structures and Environmental Control.",
+   "t": "Farm Structures and Environmental Control",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the proportion of applied water that is actually used by the crop and not lost in transit” is the definition of",
+   "o": [
+    "Sprinkler irrigation",
+    "Drip irrigation",
+    "Agricultural engineering",
+    "Irrigation efficiency"
+   ],
+   "a": 3,
+   "s": "Irrigation efficiency: the proportion of applied water that is actually used by the crop and not lost in transit. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the pulling force required by an implement to move through the soil during tillage” describes which of the following?",
+   "o": [
+    "Runoff",
+    "Surface irrigation",
+    "Draft",
+    "Plough"
+   ],
+   "a": 2,
+   "s": "Draft: the pulling force required by an implement to move through the soil during tillage. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of engineering that applies engineering principles to agricultural production and processing”",
+   "o": [
+    "Farm power",
+    "Biosystems engineering",
+    "Agricultural engineering",
+    "Remote sensing"
+   ],
+   "a": 2,
+   "s": "Agricultural engineering: the branch of engineering that applies engineering principles to agricultural production and processing. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the portion of rainfall that flows over the land surface instead of infiltrating the soil” is the definition of",
+   "o": [
+    "Runoff",
+    "Soil conservation structure",
+    "Draft",
+    "Infiltration"
+   ],
+   "a": 0,
+   "s": "Runoff: the portion of rainfall that flows over the land surface instead of infiltrating the soil. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a secondary tillage implement that breaks clods and levels the seedbed after ploughing?",
+   "o": [
+    "Harrow",
+    "Irrigation efficiency",
+    "Calibration of sprayer",
+    "Drip irrigation"
+   ],
+   "a": 0,
+   "s": "Harrow: a secondary tillage implement that breaks clods and levels the seedbed after ploughing. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a machine that cuts, threshes and cleans grain in a single operation in the field”",
+   "o": [
+    "Combine harvester",
+    "Agricultural engineering",
+    "Grain moisture meter",
+    "Biosystems engineering"
+   ],
+   "a": 0,
+   "s": "Combine harvester: a machine that cuts, threshes and cleans grain in a single operation in the field. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a system that delivers water slowly and directly to the root zone through emitters?",
+   "o": [
+    "Harrow",
+    "Calibration of sprayer",
+    "Drip irrigation",
+    "Irrigation efficiency"
+   ],
+   "a": 2,
+   "s": "Drip irrigation: a system that delivers water slowly and directly to the root zone through emitters. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop?",
+   "o": [
+    "Sprayer",
+    "Farm power",
+    "Tractor power take-off",
+    "Biogas"
+   ],
+   "a": 0,
+   "s": "Sprayer: equipment that breaks a liquid chemical into fine droplets and applies it evenly to a crop. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a combustible gas produced when bacteria digest organic waste in the absence of oxygen.",
+   "o": [
+    "Tractor power take-off",
+    "Biogas",
+    "Sprayer",
+    "Biosystems engineering"
+   ],
+   "a": 1,
+   "s": "Biogas: a combustible gas produced when bacteria digest organic waste in the absence of oxygen. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “storage in an airtight container that deprives insects of oxygen and prevents re-infestation”",
+   "o": [
+    "Post-harvest processing",
+    "Agricultural engineering",
+    "Hermetic storage",
+    "Biosystems engineering"
+   ],
+   "a": 2,
+   "s": "Hermetic storage: storage in an airtight container that deprives insects of oxygen and prevents re-infestation. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the operations carried out on produce after harvest to prepare it for storage or market.",
+   "o": [
+    "Biosystems engineering",
+    "Drying",
+    "Post-harvest processing",
+    "Agricultural engineering"
+   ],
+   "a": 2,
+   "s": "Post-harvest processing: the operations carried out on produce after harvest to prepare it for storage or market. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the removal of excess soil water through open channels or buried pipes” describes which of the following?",
+   "o": [
+    "Infiltration",
+    "Runoff",
+    "Draft",
+    "Drainage"
+   ],
+   "a": 3,
+   "s": "Drainage: the removal of excess soil water through open channels or buried pipes. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the process of adjusting nozzle output and speed so a known dose is applied per hectare” describes which of the following?",
+   "o": [
+    "Irrigation",
+    "Calibration of sprayer",
+    "Harrow",
+    "Drip irrigation"
+   ],
+   "a": 1,
+   "s": "Calibration of sprayer: the process of adjusting nozzle output and speed so a known dose is applied per hectare. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a machine that cuts, threshes and cleans grain in a single operation in the field?",
+   "o": [
+    "Combine harvester",
+    "Biosystems engineering",
+    "Renewable energy",
+    "Farm power"
+   ],
+   "a": 0,
+   "s": "Combine harvester: a machine that cuts, threshes and cleans grain in a single operation in the field. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a structure that uses solar radiation and air movement to dry produce without fuel.",
+   "o": [
+    "Remote sensing",
+    "Agricultural engineering",
+    "Tractor power take-off",
+    "Solar dryer"
+   ],
+   "a": 3,
+   "s": "Solar dryer: a structure that uses solar radiation and air movement to dry produce without fuel. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the automatic adjustment of input dose across a field according to measured need.",
+   "o": [
+    "Agricultural engineering",
+    "Combine harvester",
+    "Variable rate application",
+    "Renewable energy"
+   ],
+   "a": 2,
+   "s": "Variable rate application: the automatic adjustment of input dose across a field according to measured need. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “energy obtained from sources that are naturally replenished such as sun, wind and biomass”",
+   "o": [
+    "Grain moisture meter",
+    "Variable rate application",
+    "Renewable energy",
+    "Biosystems engineering"
+   ],
+   "a": 2,
+   "s": "Renewable energy: energy obtained from sources that are naturally replenished such as sun, wind and biomass. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as energy obtained from sources that are naturally replenished such as sun, wind and biomass.",
+   "o": [
+    "Renewable energy",
+    "Grain moisture meter",
+    "Biosystems engineering",
+    "Variable rate application"
+   ],
+   "a": 0,
+   "s": "Renewable energy: energy obtained from sources that are naturally replenished such as sun, wind and biomass. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the controlled application of water to crops to supply the moisture rainfall does not provide” describes which of the following?",
+   "o": [
+    "Drip irrigation",
+    "Sprinkler irrigation",
+    "Irrigation efficiency",
+    "Irrigation"
+   ],
+   "a": 3,
+   "s": "Irrigation: the controlled application of water to crops to supply the moisture rainfall does not provide. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a device that measures a physical quantity such as moisture or temperature and converts it to a signal” describes which of the following?",
+   "o": [
+    "Farm power",
+    "Agricultural engineering",
+    "Sensor",
+    "Biosystems engineering"
+   ],
+   "a": 2,
+   "s": "Sensor: a device that measures a physical quantity such as moisture or temperature and converts it to a signal. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the reduction in quantity or quality of produce that occurs while it is held in store” is the definition of",
+   "o": [
+    "Agricultural engineering",
+    "Storage loss",
+    "Biosystems engineering",
+    "Hermetic storage"
+   ],
+   "a": 1,
+   "s": "Storage loss: the reduction in quantity or quality of produce that occurs while it is held in store. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a built barrier or channel such as a terrace that slows water flow and prevents erosion?",
+   "o": [
+    "Plough",
+    "Infiltration",
+    "Soil and water engineering",
+    "Soil conservation structure"
+   ],
+   "a": 3,
+   "s": "Soil conservation structure: a built barrier or channel such as a terrace that slows water flow and prevents erosion. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means storage in an airtight container that deprives insects of oxygen and prevents re-infestation?",
+   "o": [
+    "Hermetic storage",
+    "Drying",
+    "Biosystems engineering",
+    "Thresher"
+   ],
+   "a": 0,
+   "s": "Hermetic storage: storage in an airtight container that deprives insects of oxygen and prevents re-infestation. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the amount of water present in a produce expressed as a percentage of its mass”",
+   "o": [
+    "Draft",
+    "Soil and water engineering",
+    "Soil conservation structure",
+    "Moisture content"
+   ],
+   "a": 3,
+   "s": "Moisture content: the amount of water present in a produce expressed as a percentage of its mass. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the collection of information about a field or crop from a distance without physical contact.",
+   "o": [
+    "Solar dryer",
+    "Remote sensing",
+    "Farm power",
+    "Agricultural engineering"
+   ],
+   "a": 1,
+   "s": "Remote sensing: the collection of information about a field or crop from a distance without physical contact. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the amount of water present in a produce expressed as a percentage of its mass?",
+   "o": [
+    "Infiltration",
+    "Plough",
+    "Soil conservation structure",
+    "Moisture content"
+   ],
+   "a": 3,
+   "s": "Moisture content: the amount of water present in a produce expressed as a percentage of its mass. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“energy obtained from sources that are naturally replenished such as sun, wind and biomass” is the definition of",
+   "o": [
+    "Variable rate application",
+    "Renewable energy",
+    "Biosystems engineering",
+    "Farm power"
+   ],
+   "a": 1,
+   "s": "Renewable energy: energy obtained from sources that are naturally replenished such as sun, wind and biomass. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the upper level below which the soil is fully saturated with water”",
+   "o": [
+    "Plough",
+    "Soil and water engineering",
+    "Soil conservation structure",
+    "Water table"
+   ],
+   "a": 3,
+   "s": "Water table: the upper level below which the soil is fully saturated with water. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pulling force required by an implement to move through the soil during tillage”",
+   "o": [
+    "Soil and water engineering",
+    "Draft",
+    "Soil conservation structure",
+    "Runoff"
+   ],
+   "a": 1,
+   "s": "Draft: the pulling force required by an implement to move through the soil during tillage. Topic: Soil and Water Engineering.",
+   "t": "Soil and Water Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of adjusting nozzle output and speed so a known dose is applied per hectare?",
+   "o": [
+    "Calibration of sprayer",
+    "Agricultural engineering",
+    "Drip irrigation",
+    "Sprinkler irrigation"
+   ],
+   "a": 0,
+   "s": "Calibration of sprayer: the process of adjusting nozzle output and speed so a known dose is applied per hectare. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the removal of moisture from produce to a safe level for storage”",
+   "o": [
+    "Storage loss",
+    "Biosystems engineering",
+    "Drying",
+    "Thresher"
+   ],
+   "a": 2,
+   "s": "Drying: the removal of moisture from produce to a safe level for storage. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “engineering that treats living systems and their environments as integrated systems to be designed and managed”",
+   "o": [
+    "Solar dryer",
+    "Draft",
+    "Biosystems engineering",
+    "Farm power"
+   ],
+   "a": 2,
+   "s": "Biosystems engineering: engineering that treats living systems and their environments as integrated systems to be designed and managed. Topic: Scope of Agricultural and Biosystems Engineering.",
+   "t": "Scope of Agricultural and Biosystems Engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a machine that cuts, threshes and cleans grain in a single operation in the field” is the definition of",
+   "o": [
+    "Combine harvester",
+    "Farm power",
+    "Variable rate application",
+    "Renewable energy"
+   ],
+   "a": 0,
+   "s": "Combine harvester: a machine that cuts, threshes and cleans grain in a single operation in the field. Topic: Renewable Energy in Agriculture.",
+   "t": "Renewable Energy in Agriculture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a satellite system that gives the accurate location of equipment or points in a field” is the definition of",
+   "o": [
+    "Agricultural engineering",
+    "Tractor power take-off",
+    "Biosystems engineering",
+    "Global positioning system"
+   ],
+   "a": 3,
+   "s": "Global positioning system: a satellite system that gives the accurate location of equipment or points in a field. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the energy source used to perform farm operations, whether human, animal, mechanical or electrical.",
+   "o": [
+    "Sensor",
+    "Farm power",
+    "Biosystems engineering",
+    "Agricultural engineering"
+   ],
+   "a": 1,
+   "s": "Farm power: the energy source used to perform farm operations, whether human, animal, mechanical or electrical. Topic: Farm Power and Machinery.",
+   "t": "Farm Power and Machinery",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a system that sprays water into the air through nozzles so it falls like rain on the crop?",
+   "o": [
+    "Drip irrigation",
+    "Sprinkler irrigation",
+    "Harrow",
+    "Irrigation"
+   ],
+   "a": 1,
+   "s": "Sprinkler irrigation: a system that sprays water into the air through nozzles so it falls like rain on the crop. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the reduction in quantity or quality of produce that occurs while it is held in store?",
+   "o": [
+    "Hermetic storage",
+    "Drying",
+    "Agricultural engineering",
+    "Storage loss"
+   ],
+   "a": 3,
+   "s": "Storage loss: the reduction in quantity or quality of produce that occurs while it is held in store. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reduction in quantity or quality of produce that occurs while it is held in store”",
+   "o": [
+    "Agricultural engineering",
+    "Storage loss",
+    "Drying",
+    "Biosystems engineering"
+   ],
+   "a": 1,
+   "s": "Storage loss: the reduction in quantity or quality of produce that occurs while it is held in store. Topic: Post-Harvest Processing and Storage.",
+   "t": "Post-Harvest Processing and Storage",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a system that delivers water slowly and directly to the root zone through emitters”",
+   "o": [
+    "Irrigation",
+    "Drip irrigation",
+    "Calibration of sprayer",
+    "Irrigation efficiency"
+   ],
+   "a": 1,
+   "s": "Drip irrigation: a system that delivers water slowly and directly to the root zone through emitters. Topic: Irrigation and Drainage Systems.",
+   "t": "Irrigation and Drainage Systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the management of a field at small scale using data, sensors and positioning to apply inputs where needed.",
+   "o": [
+    "Tractor power take-off",
+    "Biosystems engineering",
+    "Sprayer",
+    "Precision agriculture"
+   ],
+   "a": 3,
+   "s": "Precision agriculture: the management of a field at small scale using data, sensors and positioning to apply inputs where needed. Topic: Biosystems and Precision Agriculture.",
+   "t": "Biosystems and Precision Agriculture",
+   "d": "very difficult"
+  }
+ ]
+}
