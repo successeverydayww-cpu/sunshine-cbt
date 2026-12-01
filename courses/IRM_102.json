@@ -1,0 +1,4183 @@
+{
+ "code": "IRM 102",
+ "title": "Introduction to Information Science",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "Concepts of Information and Information Science",
+  "History and Development of Information Science",
+  "Information Creation, Storage and Retrieval",
+  "Information Users and Information Needs",
+  "Information Institutions: Libraries, Archives and Data Centres",
+  "Information and Communication Technologies",
+  "Information Society and Information Policy",
+  "Research Methods in Information Science"
+ ],
+ "items": [
+  {
+   "q": "In the study of Research Methods in Information Science, Digital library refers to",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the practice of making research outputs freely available online without subscription",
+    "a collection of information resources stored and accessed electronically",
+    "information that has been absorbed, understood and integrated with what a person already knows"
+   ],
+   "a": 2,
+   "s": "Digital library: a collection of information resources stored and accessed electronically. The other options describe Open access, Knowledge, Data. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Institutions: Libraries, Archives and Data Centres, Data refers to",
+   "o": [
+    "a written set of questions used to gather data from respondents",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "data that describes other data, such as title, author and date of an item",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 3,
+   "s": "Data: raw facts and figures that have not yet been interpreted or organised. The other options describe Metadata, Information, Questionnaire. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Bibliometrics is best described as",
+   "o": [
+    "any recorded source from which information can be obtained",
+    "the process of selecting and obtaining information materials for a collection",
+    "the quantitative study of patterns in published literature and its use",
+    "the gap between those who have access to information technology and those who do not"
+   ],
+   "a": 2,
+   "s": "Bibliometrics: the quantitative study of patterns in published literature and its use. The other options describe Digital divide, Information resource, Acquisition. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Copyright.",
+   "o": [
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the legal right of an author to control the copying and use of his work",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 2,
+   "s": "Copyright: the legal right of an author to control the copying and use of his work. The other options describe Data, Information, Grey literature. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Data centre is best described as",
+   "o": [
+    "the systematic procedure used to collect and analyse data in a study",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "a facility that houses computing equipment and the data it processes and stores",
+    "information that has been absorbed, understood and integrated with what a person already knows"
+   ],
+   "a": 2,
+   "s": "Data centre: a facility that houses computing equipment and the data it processes and stores. The other options describe Research method, Data, Knowledge. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Digitisation.",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "a brief accurate summary of the content of a document",
+    "the conversion of physical documents into electronic form",
+    "a society in which the creation and use of information is the main source of economic activity"
+   ],
+   "a": 2,
+   "s": "Digitisation: the conversion of physical documents into electronic form. The other options describe Information society, Abstract, Data. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Creation, Storage and Retrieval, Indexing means",
+   "o": [
+    "the assignment of terms that describe the subject content of a document for retrieval",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 0,
+   "s": "Indexing: the assignment of terms that describe the subject content of a document for retrieval. The other options describe Information, Information science, Data. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Information life cycle.",
+   "o": [
+    "the process of locating stored information that answers a specific query",
+    "the assignment of terms that describe the subject content of a document for retrieval",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the stages through which information passes from creation to use and eventual disposal"
+   ],
+   "a": 3,
+   "s": "Information life cycle: the stages through which information passes from creation to use and eventual disposal. The other options describe Indexing, Data, Information retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Information resource.",
+   "o": [
+    "the gap between those who have access to information technology and those who do not",
+    "any recorded source from which information can be obtained",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the process of selecting and obtaining information materials for a collection"
+   ],
+   "a": 1,
+   "s": "Information resource: any recorded source from which information can be obtained. The other options describe Digital divide, Acquisition, Information. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Knowledge?",
+   "o": [
+    "the global network of interconnected computers that carries information services",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "the gap in a person's knowledge that drives him to seek information",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 1,
+   "s": "Knowledge: information that has been absorbed, understood and integrated with what a person already knows. The other options describe Data, Information need, Internet. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Society and Information Policy, Information society means",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a brief accurate summary of the content of a document",
+    "a society in which the creation and use of information is the main source of economic activity"
+   ],
+   "a": 3,
+   "s": "Information society: a society in which the creation and use of information is the main source of economic activity. The other options describe Data, Abstract, Information. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "Information is best described as",
+   "o": [
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the systematic procedure used to collect and analyse data in a study",
+    "a written set of questions used to gather data from respondents"
+   ],
+   "a": 1,
+   "s": "Information: data that has been processed and organised so that it has meaning and use to a person. The other options describe Questionnaire, Research method, Knowledge. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Information retrieval is best described as",
+   "o": [
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information",
+    "the assignment of terms that describe the subject content of a document for retrieval",
+    "the process of locating stored information that answers a specific query",
+    "the systematic collection and organisation of documents for later retrieval"
+   ],
+   "a": 2,
+   "s": "Information retrieval: the process of locating stored information that answers a specific query. The other options describe Documentation, Information science, Indexing. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Creation, Storage and Retrieval, Information life cycle means",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the systematic collection and organisation of documents for later retrieval",
+    "the process of locating stored information that answers a specific query",
+    "the stages through which information passes from creation to use and eventual disposal"
+   ],
+   "a": 3,
+   "s": "Information life cycle: the stages through which information passes from creation to use and eventual disposal. The other options describe Information retrieval, Documentation, Data. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Information and communication technology is best described as",
+   "o": [
+    "an original record or first-hand account that provides direct evidence on a subject",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "the technologies used to create, store, process and transmit information electronically"
+   ],
+   "a": 3,
+   "s": "Information and communication technology: the technologies used to create, store, process and transmit information electronically. The other options describe Knowledge, Primary source, Information. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Internet.",
+   "o": [
+    "the global network of interconnected computers that carries information services",
+    "the legal right of an author to control the copying and use of his work",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "material produced outside commercial publishing such as reports, theses and conference papers"
+   ],
+   "a": 0,
+   "s": "Internet: the global network of interconnected computers that carries information services. The other options describe Grey literature, Information, Copyright. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Metadata.",
+   "o": [
+    "data that describes other data, such as title, author and date of an item",
+    "a facility that houses computing equipment and the data it processes and stores",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 0,
+   "s": "Metadata: data that describes other data, such as title, author and date of an item. The other options describe Data centre, Information, Data. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Information society.",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "a society in which the creation and use of information is the main source of economic activity",
+    "the conversion of physical documents into electronic form",
+    "the laws and guidelines a government sets for the creation and use of information"
+   ],
+   "a": 1,
+   "s": "Information society: a society in which the creation and use of information is the main source of economic activity. The other options describe Digitisation, Information policy, Data. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Database.",
+   "o": [
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "the practice of making research outputs freely available online without subscription",
+    "an organised collection of records that can be searched and updated electronically",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 2,
+   "s": "Database: an organised collection of records that can be searched and updated electronically. The other options describe Knowledge, Open access, Information. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Concepts of Information and Information Science, Information need means",
+   "o": [
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "the gap in a person's knowledge that drives him to seek information",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the global network of interconnected computers that carries information services"
+   ],
+   "a": 1,
+   "s": "Information need: the gap in a person's knowledge that drives him to seek information. The other options describe Grey literature, Data, Internet. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of History and Development of Information Science, Digital divide means",
+   "o": [
+    "the process of selecting and obtaining information materials for a collection",
+    "the ability to recognise a need for information and to locate, evaluate and use it effectively",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the gap between those who have access to information technology and those who do not"
+   ],
+   "a": 3,
+   "s": "Digital divide: the gap between those who have access to information technology and those who do not. The other options describe Information literacy, Acquisition, Data. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Information need.",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "the gap in a person's knowledge that drives him to seek information",
+    "information that has been absorbed, understood and integrated with what a person already knows"
+   ],
+   "a": 2,
+   "s": "Information need: the gap in a person's knowledge that drives him to seek information. The other options describe Grey literature, Data, Knowledge. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Digital library.",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a source that points to and summarises primary and secondary sources, such as an index",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "a collection of information resources stored and accessed electronically"
+   ],
+   "a": 3,
+   "s": "Digital library: a collection of information resources stored and accessed electronically. The other options describe Tertiary source, Information, Data. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Reference service is best described as",
+   "o": [
+    "research that examines the information needs and behaviour of a group of users",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the personal help given to users in finding information they need",
+    "the description of an information item so that it can be identified and located"
+   ],
+   "a": 2,
+   "s": "Reference service: the personal help given to users in finding information they need. The other options describe User study, Cataloguing, Information. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Acquisition?",
+   "o": [
+    "the ability to recognise a need for information and to locate, evaluate and use it effectively",
+    "the gap between those who have access to information technology and those who do not",
+    "any recorded source from which information can be obtained",
+    "the process of selecting and obtaining information materials for a collection"
+   ],
+   "a": 3,
+   "s": "Acquisition: the process of selecting and obtaining information materials for a collection. The other options describe Information resource, Digital divide, Information literacy. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Research method.",
+   "o": [
+    "the systematic procedure used to collect and analyse data in a study",
+    "data that describes other data, such as title, author and date of an item",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "a facility that houses computing equipment and the data it processes and stores"
+   ],
+   "a": 0,
+   "s": "Research method: the systematic procedure used to collect and analyse data in a study. The other options describe Metadata, Data centre, Knowledge. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of History and Development of Information Science, Bibliometrics means",
+   "o": [
+    "the process of selecting and obtaining information materials for a collection",
+    "the quantitative study of patterns in published literature and its use",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 1,
+   "s": "Bibliometrics: the quantitative study of patterns in published literature and its use. The other options describe Acquisition, Information, Data. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Information science is best described as",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the stages through which information passes from creation to use and eventual disposal",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information"
+   ],
+   "a": 3,
+   "s": "Information science: the discipline that studies the collection, organisation, storage, retrieval and use of recorded information. The other options describe Information, Data, Information life cycle. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Institutions: Libraries, Archives and Data Centres, Research method means",
+   "o": [
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "a written set of questions used to gather data from respondents",
+    "data that describes other data, such as title, author and date of an item",
+    "the systematic procedure used to collect and analyse data in a study"
+   ],
+   "a": 3,
+   "s": "Research method: the systematic procedure used to collect and analyse data in a study. The other options describe Knowledge, Metadata, Questionnaire. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Documentation.",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the systematic collection and organisation of documents for later retrieval",
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 1,
+   "s": "Documentation: the systematic collection and organisation of documents for later retrieval. The other options describe Information, Data, Information science. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Information policy.",
+   "o": [
+    "a brief accurate summary of the content of a document",
+    "the conversion of physical documents into electronic form",
+    "a work that interprets, analyses or reorganises information from primary sources",
+    "the laws and guidelines a government sets for the creation and use of information"
+   ],
+   "a": 3,
+   "s": "Information policy: the laws and guidelines a government sets for the creation and use of information. The other options describe Digitisation, Secondary source, Abstract. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Internet.",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the global network of interconnected computers that carries information services",
+    "the legal right of an author to control the copying and use of his work",
+    "information that has been absorbed, understood and integrated with what a person already knows"
+   ],
+   "a": 1,
+   "s": "Internet: the global network of interconnected computers that carries information services. The other options describe Knowledge, Information, Copyright. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Information policy.",
+   "o": [
+    "a society in which the creation and use of information is the main source of economic activity",
+    "the laws and guidelines a government sets for the creation and use of information",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "a brief accurate summary of the content of a document"
+   ],
+   "a": 1,
+   "s": "Information policy: the laws and guidelines a government sets for the creation and use of information. The other options describe Information society, Abstract, Data. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Abstract?",
+   "o": [
+    "a society in which the creation and use of information is the main source of economic activity",
+    "a brief accurate summary of the content of a document",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the laws and guidelines a government sets for the creation and use of information"
+   ],
+   "a": 1,
+   "s": "Abstract: a brief accurate summary of the content of a document. The other options describe Information society, Information policy, Information. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Metadata?",
+   "o": [
+    "data that describes other data, such as title, author and date of an item",
+    "the systematic procedure used to collect and analyse data in a study",
+    "a written set of questions used to gather data from respondents",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 0,
+   "s": "Metadata: data that describes other data, such as title, author and date of an item. The other options describe Information, Questionnaire, Research method. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Bibliometrics.",
+   "o": [
+    "the ability to recognise a need for information and to locate, evaluate and use it effectively",
+    "the process of selecting and obtaining information materials for a collection",
+    "the quantitative study of patterns in published literature and its use",
+    "any recorded source from which information can be obtained"
+   ],
+   "a": 2,
+   "s": "Bibliometrics: the quantitative study of patterns in published literature and its use. The other options describe Acquisition, Information literacy, Information resource. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Society and Information Policy, Abstract means",
+   "o": [
+    "a brief accurate summary of the content of a document",
+    "a society in which the creation and use of information is the main source of economic activity",
+    "the conversion of physical documents into electronic form",
+    "the laws and guidelines a government sets for the creation and use of information"
+   ],
+   "a": 0,
+   "s": "Abstract: a brief accurate summary of the content of a document. The other options describe Information society, Information policy, Digitisation. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "Information literacy is best described as",
+   "o": [
+    "the process of selecting and obtaining information materials for a collection",
+    "the gap between those who have access to information technology and those who do not",
+    "the ability to recognise a need for information and to locate, evaluate and use it effectively",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 2,
+   "s": "Information literacy: the ability to recognise a need for information and to locate, evaluate and use it effectively. The other options describe Acquisition, Digital divide, Information. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Internet?",
+   "o": [
+    "the global network of interconnected computers that carries information services",
+    "the legal right of an author to control the copying and use of his work",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the gap in a person's knowledge that drives him to seek information"
+   ],
+   "a": 0,
+   "s": "Internet: the global network of interconnected computers that carries information services. The other options describe Information need, Copyright, Data. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Document is best described as",
+   "o": [
+    "the personal help given to users in finding information they need",
+    "a recorded carrier of information in any format, print or electronic",
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "research that examines the information needs and behaviour of a group of users"
+   ],
+   "a": 1,
+   "s": "Document: a recorded carrier of information in any format, print or electronic. The other options describe Library, Reference service, User study. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Users and Information Needs, Document means",
+   "o": [
+    "the personal help given to users in finding information they need",
+    "a recorded carrier of information in any format, print or electronic",
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "the ways in which people search for and use information to meet their needs"
+   ],
+   "a": 1,
+   "s": "Document: a recorded carrier of information in any format, print or electronic. The other options describe Information seeking behaviour, Library, Reference service. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Information literacy.",
+   "o": [
+    "the ability to recognise a need for information and to locate, evaluate and use it effectively",
+    "the gap between those who have access to information technology and those who do not",
+    "any recorded source from which information can be obtained",
+    "the quantitative study of patterns in published literature and its use"
+   ],
+   "a": 0,
+   "s": "Information literacy: the ability to recognise a need for information and to locate, evaluate and use it effectively. The other options describe Information resource, Bibliometrics, Digital divide. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Institutions: Libraries, Archives and Data Centres, Metadata means",
+   "o": [
+    "data that describes other data, such as title, author and date of an item",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "a facility that houses computing equipment and the data it processes and stores",
+    "information that has been absorbed, understood and integrated with what a person already knows"
+   ],
+   "a": 0,
+   "s": "Metadata: data that describes other data, such as title, author and date of an item. The other options describe Data centre, Knowledge, Data. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Information?",
+   "o": [
+    "a written set of questions used to gather data from respondents",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 3,
+   "s": "Information: data that has been processed and organised so that it has meaning and use to a person. The other options describe Questionnaire, Data, Knowledge. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Information life cycle?",
+   "o": [
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the stages through which information passes from creation to use and eventual disposal",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 2,
+   "s": "Information life cycle: the stages through which information passes from creation to use and eventual disposal. The other options describe Data, Information science, Information. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Information.",
+   "o": [
+    "a facility that houses computing equipment and the data it processes and stores",
+    "the systematic procedure used to collect and analyse data in a study",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 2,
+   "s": "Information: data that has been processed and organised so that it has meaning and use to a person. The other options describe Data, Research method, Data centre. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Archive.",
+   "o": [
+    "a repository that preserves unique records created in the course of an organisation's work",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "an original record or first-hand account that provides direct evidence on a subject",
+    "the technologies used to create, store, process and transmit information electronically"
+   ],
+   "a": 0,
+   "s": "Archive: a repository that preserves unique records created in the course of an organisation's work. The other options describe Information and communication technology, Knowledge, Primary source. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Research Methods in Information Science, Database refers to",
+   "o": [
+    "an organised collection of records that can be searched and updated electronically",
+    "the practice of making research outputs freely available online without subscription",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a source that points to and summarises primary and secondary sources, such as an index"
+   ],
+   "a": 0,
+   "s": "Database: an organised collection of records that can be searched and updated electronically. The other options describe Information, Tertiary source, Open access. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Reference service.",
+   "o": [
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the personal help given to users in finding information they need",
+    "the ways in which people search for and use information to meet their needs"
+   ],
+   "a": 2,
+   "s": "Reference service: the personal help given to users in finding information they need. The other options describe Information seeking behaviour, Information, Library. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "Copyright is best described as",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "the global network of interconnected computers that carries information services",
+    "the legal right of an author to control the copying and use of his work"
+   ],
+   "a": 3,
+   "s": "Copyright: the legal right of an author to control the copying and use of his work. The other options describe Grey literature, Information, Internet. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Knowledge.",
+   "o": [
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "the global network of interconnected computers that carries information services",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 0,
+   "s": "Knowledge: information that has been absorbed, understood and integrated with what a person already knows. The other options describe Grey literature, Information, Internet. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Information retrieval.",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information",
+    "the stages through which information passes from creation to use and eventual disposal",
+    "the process of locating stored information that answers a specific query"
+   ],
+   "a": 3,
+   "s": "Information retrieval: the process of locating stored information that answers a specific query. The other options describe Information science, Information, Information life cycle. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes User study?",
+   "o": [
+    "the description of an information item so that it can be identified and located",
+    "the ways in which people search for and use information to meet their needs",
+    "research that examines the information needs and behaviour of a group of users",
+    "a recorded carrier of information in any format, print or electronic"
+   ],
+   "a": 2,
+   "s": "User study: research that examines the information needs and behaviour of a group of users. The other options describe Information seeking behaviour, Cataloguing, Document. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Society and Information Policy, Information policy means",
+   "o": [
+    "the conversion of physical documents into electronic form",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the laws and guidelines a government sets for the creation and use of information",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 2,
+   "s": "Information policy: the laws and guidelines a government sets for the creation and use of information. The other options describe Digitisation, Information, Data. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Creation, Storage and Retrieval, Indexing refers to",
+   "o": [
+    "the assignment of terms that describe the subject content of a document for retrieval",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the stages through which information passes from creation to use and eventual disposal"
+   ],
+   "a": 0,
+   "s": "Indexing: the assignment of terms that describe the subject content of a document for retrieval. The other options describe Information life cycle, Data, Information. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of History and Development of Information Science, Information resource refers to",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "any recorded source from which information can be obtained",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the gap between those who have access to information technology and those who do not"
+   ],
+   "a": 1,
+   "s": "Information resource: any recorded source from which information can be obtained. The other options describe Data, Digital divide, Information. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information and Communication Technologies, Information and communication technology refers to",
+   "o": [
+    "the technologies used to create, store, process and transmit information electronically",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "the arrangement of materials into subject groups according to a scheme"
+   ],
+   "a": 0,
+   "s": "Information and communication technology: the technologies used to create, store, process and transmit information electronically. The other options describe Information, Classification, Knowledge. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Research Methods in Information Science, Tertiary source refers to",
+   "o": [
+    "an organised collection of records that can be searched and updated electronically",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "a source that points to and summarises primary and secondary sources, such as an index",
+    "a collection of information resources stored and accessed electronically"
+   ],
+   "a": 2,
+   "s": "Tertiary source: a source that points to and summarises primary and secondary sources, such as an index. The other options describe Digital library, Database, Knowledge. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Research method is best described as",
+   "o": [
+    "the systematic procedure used to collect and analyse data in a study",
+    "data that describes other data, such as title, author and date of an item",
+    "a facility that houses computing equipment and the data it processes and stores",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 0,
+   "s": "Research method: the systematic procedure used to collect and analyse data in a study. The other options describe Information, Data centre, Metadata. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information and Communication Technologies, Classification means",
+   "o": [
+    "the technologies used to create, store, process and transmit information electronically",
+    "an original record or first-hand account that provides direct evidence on a subject",
+    "the arrangement of materials into subject groups according to a scheme",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 2,
+   "s": "Classification: the arrangement of materials into subject groups according to a scheme. The other options describe Primary source, Information and communication technology, Information. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "simple"
+  },
+  {
+   "q": "Archive is best described as",
+   "o": [
+    "the arrangement of materials into subject groups according to a scheme",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a repository that preserves unique records created in the course of an organisation's work"
+   ],
+   "a": 3,
+   "s": "Archive: a repository that preserves unique records created in the course of an organisation's work. The other options describe Information, Data, Classification. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Indexing.",
+   "o": [
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information",
+    "the assignment of terms that describe the subject content of a document for retrieval",
+    "the process of locating stored information that answers a specific query",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 1,
+   "s": "Indexing: the assignment of terms that describe the subject content of a document for retrieval. The other options describe Information science, Information retrieval, Data. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Information retrieval.",
+   "o": [
+    "the process of locating stored information that answers a specific query",
+    "the stages through which information passes from creation to use and eventual disposal",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information"
+   ],
+   "a": 0,
+   "s": "Information retrieval: the process of locating stored information that answers a specific query. The other options describe Information life cycle, Information, Information science. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines User study.",
+   "o": [
+    "the ways in which people search for and use information to meet their needs",
+    "the personal help given to users in finding information they need",
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "research that examines the information needs and behaviour of a group of users"
+   ],
+   "a": 3,
+   "s": "User study: research that examines the information needs and behaviour of a group of users. The other options describe Reference service, Information seeking behaviour, Library. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Users and Information Needs, Cataloguing refers to",
+   "o": [
+    "the description of an information item so that it can be identified and located",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "research that examines the information needs and behaviour of a group of users",
+    "an institution that collects, organises and provides access to recorded information for its users"
+   ],
+   "a": 0,
+   "s": "Cataloguing: the description of an information item so that it can be identified and located. The other options describe Library, Information, User study. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Data centre.",
+   "o": [
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "a facility that houses computing equipment and the data it processes and stores",
+    "a written set of questions used to gather data from respondents",
+    "data that describes other data, such as title, author and date of an item"
+   ],
+   "a": 1,
+   "s": "Data centre: a facility that houses computing equipment and the data it processes and stores. The other options describe Knowledge, Metadata, Questionnaire. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Information literacy?",
+   "o": [
+    "the quantitative study of patterns in published literature and its use",
+    "the ability to recognise a need for information and to locate, evaluate and use it effectively",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the process of selecting and obtaining information materials for a collection"
+   ],
+   "a": 1,
+   "s": "Information literacy: the ability to recognise a need for information and to locate, evaluate and use it effectively. The other options describe Acquisition, Bibliometrics, Data. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Information resource?",
+   "o": [
+    "any recorded source from which information can be obtained",
+    "the quantitative study of patterns in published literature and its use",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 0,
+   "s": "Information resource: any recorded source from which information can be obtained. The other options describe Bibliometrics, Data, Information. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Institutions: Libraries, Archives and Data Centres, Questionnaire means",
+   "o": [
+    "the systematic procedure used to collect and analyse data in a study",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "a written set of questions used to gather data from respondents",
+    "data that describes other data, such as title, author and date of an item"
+   ],
+   "a": 2,
+   "s": "Questionnaire: a written set of questions used to gather data from respondents. The other options describe Knowledge, Research method, Metadata. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Questionnaire.",
+   "o": [
+    "the systematic procedure used to collect and analyse data in a study",
+    "a facility that houses computing equipment and the data it processes and stores",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a written set of questions used to gather data from respondents"
+   ],
+   "a": 3,
+   "s": "Questionnaire: a written set of questions used to gather data from respondents. The other options describe Research method, Data centre, Information. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Institutions: Libraries, Archives and Data Centres, Data centre means",
+   "o": [
+    "a written set of questions used to gather data from respondents",
+    "a facility that houses computing equipment and the data it processes and stores",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "data that describes other data, such as title, author and date of an item"
+   ],
+   "a": 1,
+   "s": "Data centre: a facility that houses computing equipment and the data it processes and stores. The other options describe Questionnaire, Data, Metadata. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Users and Information Needs, Library means",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the description of an information item so that it can be identified and located",
+    "the ways in which people search for and use information to meet their needs",
+    "an institution that collects, organises and provides access to recorded information for its users"
+   ],
+   "a": 3,
+   "s": "Library: an institution that collects, organises and provides access to recorded information for its users. The other options describe Cataloguing, Information seeking behaviour, Information. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Documentation.",
+   "o": [
+    "the stages through which information passes from creation to use and eventual disposal",
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information",
+    "the process of locating stored information that answers a specific query",
+    "the systematic collection and organisation of documents for later retrieval"
+   ],
+   "a": 3,
+   "s": "Documentation: the systematic collection and organisation of documents for later retrieval. The other options describe Information retrieval, Information science, Information life cycle. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "simple"
+  },
+  {
+   "q": "Knowledge is best described as",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "the legal right of an author to control the copying and use of his work",
+    "the gap in a person's knowledge that drives him to seek information"
+   ],
+   "a": 1,
+   "s": "Knowledge: information that has been absorbed, understood and integrated with what a person already knows. The other options describe Information need, Information, Copyright. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Institutions: Libraries, Archives and Data Centres, Questionnaire refers to",
+   "o": [
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "a written set of questions used to gather data from respondents",
+    "the systematic procedure used to collect and analyse data in a study",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 1,
+   "s": "Questionnaire: a written set of questions used to gather data from respondents. The other options describe Research method, Knowledge, Data. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "simple"
+  },
+  {
+   "q": "Digital divide is best described as",
+   "o": [
+    "the gap between those who have access to information technology and those who do not",
+    "the process of selecting and obtaining information materials for a collection",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "any recorded source from which information can be obtained"
+   ],
+   "a": 0,
+   "s": "Digital divide: the gap between those who have access to information technology and those who do not. The other options describe Data, Information resource, Acquisition. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Information Users and Information Needs, Information seeking behaviour means",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the ways in which people search for and use information to meet their needs",
+    "research that examines the information needs and behaviour of a group of users",
+    "an institution that collects, organises and provides access to recorded information for its users"
+   ],
+   "a": 1,
+   "s": "Information seeking behaviour: the ways in which people search for and use information to meet their needs. The other options describe Information, Library, User study. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Open access?",
+   "o": [
+    "the practice of making research outputs freely available online without subscription",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a source that points to and summarises primary and secondary sources, such as an index"
+   ],
+   "a": 0,
+   "s": "Open access: the practice of making research outputs freely available online without subscription. The other options describe Information, Knowledge, Tertiary source. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Primary source?",
+   "o": [
+    "an original record or first-hand account that provides direct evidence on a subject",
+    "the technologies used to create, store, process and transmit information electronically",
+    "a repository that preserves unique records created in the course of an organisation's work",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 0,
+   "s": "Primary source: an original record or first-hand account that provides direct evidence on a subject. The other options describe Data, Archive, Information and communication technology. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Secondary source?",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a brief accurate summary of the content of a document",
+    "a work that interprets, analyses or reorganises information from primary sources",
+    "a society in which the creation and use of information is the main source of economic activity"
+   ],
+   "a": 2,
+   "s": "Secondary source: a work that interprets, analyses or reorganises information from primary sources. The other options describe Abstract, Information society, Information. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Library.",
+   "o": [
+    "research that examines the information needs and behaviour of a group of users",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "the personal help given to users in finding information they need"
+   ],
+   "a": 2,
+   "s": "Library: an institution that collects, organises and provides access to recorded information for its users. The other options describe User study, Reference service, Information. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Data.",
+   "o": [
+    "data that describes other data, such as title, author and date of an item",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the systematic procedure used to collect and analyse data in a study",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 1,
+   "s": "Data: raw facts and figures that have not yet been interpreted or organised. The other options describe Research method, Information, Metadata. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Research Methods in Information Science, Tertiary source means",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the practice of making research outputs freely available online without subscription",
+    "a source that points to and summarises primary and secondary sources, such as an index",
+    "information that has been absorbed, understood and integrated with what a person already knows"
+   ],
+   "a": 2,
+   "s": "Tertiary source: a source that points to and summarises primary and secondary sources, such as an index. The other options describe Knowledge, Data, Open access. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Digitisation?",
+   "o": [
+    "a work that interprets, analyses or reorganises information from primary sources",
+    "the conversion of physical documents into electronic form",
+    "the laws and guidelines a government sets for the creation and use of information",
+    "a society in which the creation and use of information is the main source of economic activity"
+   ],
+   "a": 1,
+   "s": "Digitisation: the conversion of physical documents into electronic form. The other options describe Information society, Information policy, Secondary source. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Information and Communication Technologies, Primary source means",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "an original record or first-hand account that provides direct evidence on a subject",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a repository that preserves unique records created in the course of an organisation's work"
+   ],
+   "a": 1,
+   "s": "Primary source: an original record or first-hand account that provides direct evidence on a subject. The other options describe Data, Information, Archive. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "medium"
+  },
+  {
+   "q": "Classification is best described as",
+   "o": [
+    "a repository that preserves unique records created in the course of an organisation's work",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the arrangement of materials into subject groups according to a scheme"
+   ],
+   "a": 3,
+   "s": "Classification: the arrangement of materials into subject groups according to a scheme. The other options describe Information, Data, Archive. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Archive.",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "an original record or first-hand account that provides direct evidence on a subject",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "a repository that preserves unique records created in the course of an organisation's work"
+   ],
+   "a": 3,
+   "s": "Archive: a repository that preserves unique records created in the course of an organisation's work. The other options describe Information, Knowledge, Primary source. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "medium"
+  },
+  {
+   "q": "Digital library is best described as",
+   "o": [
+    "a collection of information resources stored and accessed electronically",
+    "the practice of making research outputs freely available online without subscription",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a source that points to and summarises primary and secondary sources, such as an index"
+   ],
+   "a": 0,
+   "s": "Digital library: a collection of information resources stored and accessed electronically. The other options describe Information, Tertiary source, Open access. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Digitisation is best described as",
+   "o": [
+    "the conversion of physical documents into electronic form",
+    "a work that interprets, analyses or reorganises information from primary sources",
+    "the laws and guidelines a government sets for the creation and use of information",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 0,
+   "s": "Digitisation: the conversion of physical documents into electronic form. The other options describe Information, Information policy, Secondary source. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Library is best described as",
+   "o": [
+    "the description of an information item so that it can be identified and located",
+    "the ways in which people search for and use information to meet their needs",
+    "a recorded carrier of information in any format, print or electronic",
+    "an institution that collects, organises and provides access to recorded information for its users"
+   ],
+   "a": 3,
+   "s": "Library: an institution that collects, organises and provides access to recorded information for its users. The other options describe Information seeking behaviour, Document, Cataloguing. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Acquisition.",
+   "o": [
+    "the process of selecting and obtaining information materials for a collection",
+    "the ability to recognise a need for information and to locate, evaluate and use it effectively",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the quantitative study of patterns in published literature and its use"
+   ],
+   "a": 0,
+   "s": "Acquisition: the process of selecting and obtaining information materials for a collection. The other options describe Information literacy, Bibliometrics, Information. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Grey literature?",
+   "o": [
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "the gap in a person's knowledge that drives him to seek information",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 0,
+   "s": "Grey literature: material produced outside commercial publishing such as reports, theses and conference papers. The other options describe Information need, Data, Knowledge. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Grey literature.",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the global network of interconnected computers that carries information services",
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 2,
+   "s": "Grey literature: material produced outside commercial publishing such as reports, theses and conference papers. The other options describe Internet, Information, Data. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Data.",
+   "o": [
+    "a facility that houses computing equipment and the data it processes and stores",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 2,
+   "s": "Data: raw facts and figures that have not yet been interpreted or organised. The other options describe Data centre, Knowledge, Information. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Primary source.",
+   "o": [
+    "an original record or first-hand account that provides direct evidence on a subject",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the technologies used to create, store, process and transmit information electronically",
+    "information that has been absorbed, understood and integrated with what a person already knows"
+   ],
+   "a": 0,
+   "s": "Primary source: an original record or first-hand account that provides direct evidence on a subject. The other options describe Data, Knowledge, Information and communication technology. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Concepts of Information and Information Science, Copyright refers to",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the legal right of an author to control the copying and use of his work",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "the gap in a person's knowledge that drives him to seek information"
+   ],
+   "a": 1,
+   "s": "Copyright: the legal right of an author to control the copying and use of his work. The other options describe Knowledge, Information need, Information. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Information Creation, Storage and Retrieval, Information science means",
+   "o": [
+    "the assignment of terms that describe the subject content of a document for retrieval",
+    "the process of locating stored information that answers a specific query",
+    "the stages through which information passes from creation to use and eventual disposal",
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information"
+   ],
+   "a": 3,
+   "s": "Information science: the discipline that studies the collection, organisation, storage, retrieval and use of recorded information. The other options describe Information retrieval, Indexing, Information life cycle. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Information Users and Information Needs, Cataloguing means",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "the description of an information item so that it can be identified and located",
+    "research that examines the information needs and behaviour of a group of users"
+   ],
+   "a": 2,
+   "s": "Cataloguing: the description of an information item so that it can be identified and located. The other options describe Library, Information, User study. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Research Methods in Information Science, Open access refers to",
+   "o": [
+    "an organised collection of records that can be searched and updated electronically",
+    "the practice of making research outputs freely available online without subscription",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "a source that points to and summarises primary and secondary sources, such as an index"
+   ],
+   "a": 1,
+   "s": "Open access: the practice of making research outputs freely available online without subscription. The other options describe Data, Tertiary source, Database. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Tertiary source.",
+   "o": [
+    "an organised collection of records that can be searched and updated electronically",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "a source that points to and summarises primary and secondary sources, such as an index",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 2,
+   "s": "Tertiary source: a source that points to and summarises primary and secondary sources, such as an index. The other options describe Database, Knowledge, Data. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Abstract.",
+   "o": [
+    "the conversion of physical documents into electronic form",
+    "a brief accurate summary of the content of a document",
+    "the laws and guidelines a government sets for the creation and use of information",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 1,
+   "s": "Abstract: a brief accurate summary of the content of a document. The other options describe Information, Digitisation, Information policy. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Classification.",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the arrangement of materials into subject groups according to a scheme",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the technologies used to create, store, process and transmit information electronically"
+   ],
+   "a": 1,
+   "s": "Classification: the arrangement of materials into subject groups according to a scheme. The other options describe Information, Data, Information and communication technology. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Information Society and Information Policy, Secondary source means",
+   "o": [
+    "the laws and guidelines a government sets for the creation and use of information",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "a work that interprets, analyses or reorganises information from primary sources"
+   ],
+   "a": 3,
+   "s": "Secondary source: a work that interprets, analyses or reorganises information from primary sources. The other options describe Data, Information, Information policy. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains User study.",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the personal help given to users in finding information they need",
+    "a recorded carrier of information in any format, print or electronic",
+    "research that examines the information needs and behaviour of a group of users"
+   ],
+   "a": 3,
+   "s": "User study: research that examines the information needs and behaviour of a group of users. The other options describe Reference service, Document, Information. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Information seeking behaviour is best described as",
+   "o": [
+    "the ways in which people search for and use information to meet their needs",
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "a recorded carrier of information in any format, print or electronic",
+    "the description of an information item so that it can be identified and located"
+   ],
+   "a": 0,
+   "s": "Information seeking behaviour: the ways in which people search for and use information to meet their needs. The other options describe Cataloguing, Document, Library. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Grey literature.",
+   "o": [
+    "raw facts and figures that have not yet been interpreted or organised",
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "information that has been absorbed, understood and integrated with what a person already knows",
+    "the global network of interconnected computers that carries information services"
+   ],
+   "a": 1,
+   "s": "Grey literature: material produced outside commercial publishing such as reports, theses and conference papers. The other options describe Internet, Data, Knowledge. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Information science.",
+   "o": [
+    "the discipline that studies the collection, organisation, storage, retrieval and use of recorded information",
+    "the systematic collection and organisation of documents for later retrieval",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the stages through which information passes from creation to use and eventual disposal"
+   ],
+   "a": 0,
+   "s": "Information science: the discipline that studies the collection, organisation, storage, retrieval and use of recorded information. The other options describe Information life cycle, Documentation, Information. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Digital divide.",
+   "o": [
+    "any recorded source from which information can be obtained",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the gap between those who have access to information technology and those who do not"
+   ],
+   "a": 3,
+   "s": "Digital divide: the gap between those who have access to information technology and those who do not. The other options describe Information, Data, Information resource. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Cataloguing.",
+   "o": [
+    "the ways in which people search for and use information to meet their needs",
+    "a recorded carrier of information in any format, print or electronic",
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "the description of an information item so that it can be identified and located"
+   ],
+   "a": 3,
+   "s": "Cataloguing: the description of an information item so that it can be identified and located. The other options describe Library, Information seeking behaviour, Document. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Documentation?",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the systematic collection and organisation of documents for later retrieval",
+    "the process of locating stored information that answers a specific query",
+    "raw facts and figures that have not yet been interpreted or organised"
+   ],
+   "a": 1,
+   "s": "Documentation: the systematic collection and organisation of documents for later retrieval. The other options describe Information retrieval, Information, Data. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Information and Communication Technologies, Information and communication technology means",
+   "o": [
+    "the technologies used to create, store, process and transmit information electronically",
+    "a repository that preserves unique records created in the course of an organisation's work",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "an original record or first-hand account that provides direct evidence on a subject"
+   ],
+   "a": 0,
+   "s": "Information and communication technology: the technologies used to create, store, process and transmit information electronically. The other options describe Information, Archive, Primary source. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Information society.",
+   "o": [
+    "a work that interprets, analyses or reorganises information from primary sources",
+    "a society in which the creation and use of information is the main source of economic activity",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the conversion of physical documents into electronic form"
+   ],
+   "a": 1,
+   "s": "Information society: a society in which the creation and use of information is the main source of economic activity. The other options describe Data, Digitisation, Secondary source. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Secondary source.",
+   "o": [
+    "a brief accurate summary of the content of a document",
+    "a work that interprets, analyses or reorganises information from primary sources",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the laws and guidelines a government sets for the creation and use of information"
+   ],
+   "a": 1,
+   "s": "Secondary source: a work that interprets, analyses or reorganises information from primary sources. The other options describe Abstract, Information policy, Data. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Acquisition.",
+   "o": [
+    "any recorded source from which information can be obtained",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the process of selecting and obtaining information materials for a collection",
+    "the quantitative study of patterns in published literature and its use"
+   ],
+   "a": 2,
+   "s": "Acquisition: the process of selecting and obtaining information materials for a collection. The other options describe Information resource, Information, Bibliometrics. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Reference service?",
+   "o": [
+    "the personal help given to users in finding information they need",
+    "research that examines the information needs and behaviour of a group of users",
+    "the description of an information item so that it can be identified and located",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 0,
+   "s": "Reference service: the personal help given to users in finding information they need. The other options describe Information, User study, Cataloguing. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Information seeking behaviour?",
+   "o": [
+    "the ways in which people search for and use information to meet their needs",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "an institution that collects, organises and provides access to recorded information for its users",
+    "a recorded carrier of information in any format, print or electronic"
+   ],
+   "a": 0,
+   "s": "Information seeking behaviour: the ways in which people search for and use information to meet their needs. The other options describe Document, Library, Information. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Research Methods in Information Science, Database means",
+   "o": [
+    "the practice of making research outputs freely available online without subscription",
+    "a source that points to and summarises primary and secondary sources, such as an index",
+    "an organised collection of records that can be searched and updated electronically",
+    "data that has been processed and organised so that it has meaning and use to a person"
+   ],
+   "a": 2,
+   "s": "Database: an organised collection of records that can be searched and updated electronically. The other options describe Open access, Information, Tertiary source. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Information need.",
+   "o": [
+    "material produced outside commercial publishing such as reports, theses and conference papers",
+    "raw facts and figures that have not yet been interpreted or organised",
+    "the gap in a person's knowledge that drives him to seek information",
+    "the legal right of an author to control the copying and use of his work"
+   ],
+   "a": 2,
+   "s": "Information need: the gap in a person's knowledge that drives him to seek information. The other options describe Grey literature, Data, Copyright. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Open access.",
+   "o": [
+    "a collection of information resources stored and accessed electronically",
+    "an organised collection of records that can be searched and updated electronically",
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "the practice of making research outputs freely available online without subscription"
+   ],
+   "a": 3,
+   "s": "Open access: the practice of making research outputs freely available online without subscription. The other options describe Digital library, Database, Information. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Document.",
+   "o": [
+    "data that has been processed and organised so that it has meaning and use to a person",
+    "a recorded carrier of information in any format, print or electronic",
+    "the ways in which people search for and use information to meet their needs",
+    "the description of an information item so that it can be identified and located"
+   ],
+   "a": 1,
+   "s": "Document: a recorded carrier of information in any format, print or electronic. The other options describe Cataloguing, Information, Information seeking behaviour. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a facility that houses computing equipment and the data it processes and stores.",
+   "o": [
+    "Metadata",
+    "Research method",
+    "Data centre",
+    "Data"
+   ],
+   "a": 2,
+   "s": "Data centre: a facility that houses computing equipment and the data it processes and stores. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the description of an information item so that it can be identified and located?",
+   "o": [
+    "User study",
+    "Cataloguing",
+    "Library",
+    "Document"
+   ],
+   "a": 1,
+   "s": "Cataloguing: the description of an information item so that it can be identified and located. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a written set of questions used to gather data from respondents”",
+   "o": [
+    "Information",
+    "Questionnaire",
+    "Data centre",
+    "Data"
+   ],
+   "a": 1,
+   "s": "Questionnaire: a written set of questions used to gather data from respondents. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the ability to recognise a need for information and to locate, evaluate and use it effectively?",
+   "o": [
+    "Information literacy",
+    "Digital divide",
+    "Data",
+    "Information resource"
+   ],
+   "a": 0,
+   "s": "Information literacy: the ability to recognise a need for information and to locate, evaluate and use it effectively. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “any recorded source from which information can be obtained”",
+   "o": [
+    "Bibliometrics",
+    "Digital divide",
+    "Acquisition",
+    "Information resource"
+   ],
+   "a": 3,
+   "s": "Information resource: any recorded source from which information can be obtained. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the quantitative study of patterns in published literature and its use?",
+   "o": [
+    "Bibliometrics",
+    "Digital divide",
+    "Information resource",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Bibliometrics: the quantitative study of patterns in published literature and its use. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "“the assignment of terms that describe the subject content of a document for retrieval” is the definition of",
+   "o": [
+    "Information life cycle",
+    "Indexing",
+    "Information retrieval",
+    "Information science"
+   ],
+   "a": 1,
+   "s": "Indexing: the assignment of terms that describe the subject content of a document for retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the discipline that studies the collection, organisation, storage, retrieval and use of recorded information.",
+   "o": [
+    "Indexing",
+    "Documentation",
+    "Data",
+    "Information science"
+   ],
+   "a": 3,
+   "s": "Information science: the discipline that studies the collection, organisation, storage, retrieval and use of recorded information. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a brief accurate summary of the content of a document?",
+   "o": [
+    "Information policy",
+    "Secondary source",
+    "Abstract",
+    "Information society"
+   ],
+   "a": 2,
+   "s": "Abstract: a brief accurate summary of the content of a document. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "“a written set of questions used to gather data from respondents” is the definition of",
+   "o": [
+    "Research method",
+    "Information",
+    "Knowledge",
+    "Questionnaire"
+   ],
+   "a": 3,
+   "s": "Questionnaire: a written set of questions used to gather data from respondents. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "medium"
+  },
+  {
+   "q": "“the ability to recognise a need for information and to locate, evaluate and use it effectively” is the definition of",
+   "o": [
+    "Acquisition",
+    "Information",
+    "Information literacy",
+    "Data"
+   ],
+   "a": 2,
+   "s": "Information literacy: the ability to recognise a need for information and to locate, evaluate and use it effectively. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the gap between those who have access to information technology and those who do not.",
+   "o": [
+    "Information literacy",
+    "Information resource",
+    "Bibliometrics",
+    "Digital divide"
+   ],
+   "a": 3,
+   "s": "Digital divide: the gap between those who have access to information technology and those who do not. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "“a work that interprets, analyses or reorganises information from primary sources” is the definition of",
+   "o": [
+    "Secondary source",
+    "Data",
+    "Digitisation",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Secondary source: a work that interprets, analyses or reorganises information from primary sources. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "“a recorded carrier of information in any format, print or electronic” is the definition of",
+   "o": [
+    "Reference service",
+    "Library",
+    "Document",
+    "User study"
+   ],
+   "a": 2,
+   "s": "Document: a recorded carrier of information in any format, print or electronic. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a collection of information resources stored and accessed electronically?",
+   "o": [
+    "Open access",
+    "Database",
+    "Digital library",
+    "Data"
+   ],
+   "a": 2,
+   "s": "Digital library: a collection of information resources stored and accessed electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “research that examines the information needs and behaviour of a group of users” describes which of the following?",
+   "o": [
+    "User study",
+    "Cataloguing",
+    "Information",
+    "Document"
+   ],
+   "a": 0,
+   "s": "User study: research that examines the information needs and behaviour of a group of users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "“the systematic collection and organisation of documents for later retrieval” is the definition of",
+   "o": [
+    "Data",
+    "Documentation",
+    "Information life cycle",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Documentation: the systematic collection and organisation of documents for later retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the quantitative study of patterns in published literature and its use.",
+   "o": [
+    "Bibliometrics",
+    "Information",
+    "Information literacy",
+    "Information resource"
+   ],
+   "a": 0,
+   "s": "Bibliometrics: the quantitative study of patterns in published literature and its use. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "“the conversion of physical documents into electronic form” is the definition of",
+   "o": [
+    "Digitisation",
+    "Information society",
+    "Information",
+    "Information policy"
+   ],
+   "a": 0,
+   "s": "Digitisation: the conversion of physical documents into electronic form. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the gap in a person's knowledge that drives him to seek information.",
+   "o": [
+    "Data",
+    "Information need",
+    "Knowledge",
+    "Grey literature"
+   ],
+   "a": 1,
+   "s": "Information need: the gap in a person's knowledge that drives him to seek information. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the ways in which people search for and use information to meet their needs?",
+   "o": [
+    "Cataloguing",
+    "Information",
+    "Library",
+    "Information seeking behaviour"
+   ],
+   "a": 3,
+   "s": "Information seeking behaviour: the ways in which people search for and use information to meet their needs. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “material produced outside commercial publishing such as reports, theses and conference papers”",
+   "o": [
+    "Data",
+    "Grey literature",
+    "Information need",
+    "Knowledge"
+   ],
+   "a": 1,
+   "s": "Grey literature: material produced outside commercial publishing such as reports, theses and conference papers. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the discipline that studies the collection, organisation, storage, retrieval and use of recorded information”",
+   "o": [
+    "Documentation",
+    "Indexing",
+    "Information retrieval",
+    "Information science"
+   ],
+   "a": 3,
+   "s": "Information science: the discipline that studies the collection, organisation, storage, retrieval and use of recorded information. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means research that examines the information needs and behaviour of a group of users?",
+   "o": [
+    "Cataloguing",
+    "User study",
+    "Reference service",
+    "Information"
+   ],
+   "a": 1,
+   "s": "User study: research that examines the information needs and behaviour of a group of users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a recorded carrier of information in any format, print or electronic?",
+   "o": [
+    "Document",
+    "Information",
+    "Library",
+    "Cataloguing"
+   ],
+   "a": 0,
+   "s": "Document: a recorded carrier of information in any format, print or electronic. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the conversion of physical documents into electronic form.",
+   "o": [
+    "Information policy",
+    "Digitisation",
+    "Information",
+    "Information society"
+   ],
+   "a": 1,
+   "s": "Digitisation: the conversion of physical documents into electronic form. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a work that interprets, analyses or reorganises information from primary sources”",
+   "o": [
+    "Information",
+    "Secondary source",
+    "Digitisation",
+    "Abstract"
+   ],
+   "a": 1,
+   "s": "Secondary source: a work that interprets, analyses or reorganises information from primary sources. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the personal help given to users in finding information they need.",
+   "o": [
+    "Information seeking behaviour",
+    "Reference service",
+    "Cataloguing",
+    "User study"
+   ],
+   "a": 1,
+   "s": "Reference service: the personal help given to users in finding information they need. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the personal help given to users in finding information they need?",
+   "o": [
+    "Library",
+    "Information seeking behaviour",
+    "Cataloguing",
+    "Reference service"
+   ],
+   "a": 3,
+   "s": "Reference service: the personal help given to users in finding information they need. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of materials into subject groups according to a scheme?",
+   "o": [
+    "Data",
+    "Information and communication technology",
+    "Primary source",
+    "Classification"
+   ],
+   "a": 3,
+   "s": "Classification: the arrangement of materials into subject groups according to a scheme. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a society in which the creation and use of information is the main source of economic activity?",
+   "o": [
+    "Information society",
+    "Data",
+    "Secondary source",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Information society: a society in which the creation and use of information is the main source of economic activity. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as any recorded source from which information can be obtained.",
+   "o": [
+    "Digital divide",
+    "Information resource",
+    "Bibliometrics",
+    "Information literacy"
+   ],
+   "a": 1,
+   "s": "Information resource: any recorded source from which information can be obtained. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of locating stored information that answers a specific query”",
+   "o": [
+    "Data",
+    "Information retrieval",
+    "Documentation",
+    "Indexing"
+   ],
+   "a": 1,
+   "s": "Information retrieval: the process of locating stored information that answers a specific query. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the ability to recognise a need for information and to locate, evaluate and use it effectively.",
+   "o": [
+    "Information literacy",
+    "Information",
+    "Digital divide",
+    "Acquisition"
+   ],
+   "a": 0,
+   "s": "Information literacy: the ability to recognise a need for information and to locate, evaluate and use it effectively. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the global network of interconnected computers that carries information services”",
+   "o": [
+    "Internet",
+    "Information need",
+    "Grey literature",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Internet: the global network of interconnected computers that carries information services. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "“the stages through which information passes from creation to use and eventual disposal” is the definition of",
+   "o": [
+    "Information retrieval",
+    "Information",
+    "Information life cycle",
+    "Indexing"
+   ],
+   "a": 2,
+   "s": "Information life cycle: the stages through which information passes from creation to use and eventual disposal. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means any recorded source from which information can be obtained?",
+   "o": [
+    "Information",
+    "Acquisition",
+    "Information resource",
+    "Bibliometrics"
+   ],
+   "a": 2,
+   "s": "Information resource: any recorded source from which information can be obtained. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “research that examines the information needs and behaviour of a group of users”",
+   "o": [
+    "Information seeking behaviour",
+    "User study",
+    "Document",
+    "Library"
+   ],
+   "a": 1,
+   "s": "User study: research that examines the information needs and behaviour of a group of users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as data that describes other data, such as title, author and date of an item.",
+   "o": [
+    "Information",
+    "Data",
+    "Metadata",
+    "Questionnaire"
+   ],
+   "a": 2,
+   "s": "Metadata: data that describes other data, such as title, author and date of an item. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “data that has been processed and organised so that it has meaning and use to a person” describes which of the following?",
+   "o": [
+    "Questionnaire",
+    "Metadata",
+    "Information",
+    "Data centre"
+   ],
+   "a": 2,
+   "s": "Information: data that has been processed and organised so that it has meaning and use to a person. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the practice of making research outputs freely available online without subscription?",
+   "o": [
+    "Database",
+    "Open access",
+    "Data",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Open access: the practice of making research outputs freely available online without subscription. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a work that interprets, analyses or reorganises information from primary sources?",
+   "o": [
+    "Digitisation",
+    "Secondary source",
+    "Data",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Secondary source: a work that interprets, analyses or reorganises information from primary sources. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ways in which people search for and use information to meet their needs”",
+   "o": [
+    "Reference service",
+    "Information",
+    "Document",
+    "Information seeking behaviour"
+   ],
+   "a": 3,
+   "s": "Information seeking behaviour: the ways in which people search for and use information to meet their needs. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a brief accurate summary of the content of a document.",
+   "o": [
+    "Digitisation",
+    "Abstract",
+    "Information policy",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Abstract: a brief accurate summary of the content of a document. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the discipline that studies the collection, organisation, storage, retrieval and use of recorded information?",
+   "o": [
+    "Information retrieval",
+    "Indexing",
+    "Information science",
+    "Documentation"
+   ],
+   "a": 2,
+   "s": "Information science: the discipline that studies the collection, organisation, storage, retrieval and use of recorded information. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the systematic procedure used to collect and analyse data in a study?",
+   "o": [
+    "Information",
+    "Knowledge",
+    "Research method",
+    "Metadata"
+   ],
+   "a": 2,
+   "s": "Research method: the systematic procedure used to collect and analyse data in a study. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process of locating stored information that answers a specific query” is the definition of",
+   "o": [
+    "Information retrieval",
+    "Documentation",
+    "Information",
+    "Indexing"
+   ],
+   "a": 0,
+   "s": "Information retrieval: the process of locating stored information that answers a specific query. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an original record or first-hand account that provides direct evidence on a subject”",
+   "o": [
+    "Data",
+    "Information",
+    "Classification",
+    "Primary source"
+   ],
+   "a": 3,
+   "s": "Primary source: an original record or first-hand account that provides direct evidence on a subject. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "“a brief accurate summary of the content of a document” is the definition of",
+   "o": [
+    "Information policy",
+    "Digitisation",
+    "Data",
+    "Abstract"
+   ],
+   "a": 3,
+   "s": "Abstract: a brief accurate summary of the content of a document. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a repository that preserves unique records created in the course of an organisation's work”",
+   "o": [
+    "Information and communication technology",
+    "Archive",
+    "Primary source",
+    "Classification"
+   ],
+   "a": 1,
+   "s": "Archive: a repository that preserves unique records created in the course of an organisation's work. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the laws and guidelines a government sets for the creation and use of information”",
+   "o": [
+    "Secondary source",
+    "Information policy",
+    "Information",
+    "Information society"
+   ],
+   "a": 1,
+   "s": "Information policy: the laws and guidelines a government sets for the creation and use of information. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "“the systematic procedure used to collect and analyse data in a study” is the definition of",
+   "o": [
+    "Data centre",
+    "Metadata",
+    "Research method",
+    "Knowledge"
+   ],
+   "a": 2,
+   "s": "Research method: the systematic procedure used to collect and analyse data in a study. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "“any recorded source from which information can be obtained” is the definition of",
+   "o": [
+    "Data",
+    "Information literacy",
+    "Information resource",
+    "Bibliometrics"
+   ],
+   "a": 2,
+   "s": "Information resource: any recorded source from which information can be obtained. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the laws and guidelines a government sets for the creation and use of information” describes which of the following?",
+   "o": [
+    "Information policy",
+    "Information",
+    "Secondary source",
+    "Information society"
+   ],
+   "a": 0,
+   "s": "Information policy: the laws and guidelines a government sets for the creation and use of information. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means information that has been absorbed, understood and integrated with what a person already knows?",
+   "o": [
+    "Knowledge",
+    "Internet",
+    "Data",
+    "Grey literature"
+   ],
+   "a": 0,
+   "s": "Knowledge: information that has been absorbed, understood and integrated with what a person already knows. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “any recorded source from which information can be obtained” describes which of the following?",
+   "o": [
+    "Digital divide",
+    "Information",
+    "Information literacy",
+    "Information resource"
+   ],
+   "a": 3,
+   "s": "Information resource: any recorded source from which information can be obtained. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a collection of information resources stored and accessed electronically” describes which of the following?",
+   "o": [
+    "Data",
+    "Information",
+    "Digital library",
+    "Knowledge"
+   ],
+   "a": 2,
+   "s": "Digital library: a collection of information resources stored and accessed electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a repository that preserves unique records created in the course of an organisation's work?",
+   "o": [
+    "Knowledge",
+    "Archive",
+    "Data",
+    "Classification"
+   ],
+   "a": 1,
+   "s": "Archive: a repository that preserves unique records created in the course of an organisation's work. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stages through which information passes from creation to use and eventual disposal”",
+   "o": [
+    "Information life cycle",
+    "Information",
+    "Information science",
+    "Documentation"
+   ],
+   "a": 0,
+   "s": "Information life cycle: the stages through which information passes from creation to use and eventual disposal. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a society in which the creation and use of information is the main source of economic activity” describes which of the following?",
+   "o": [
+    "Digitisation",
+    "Information society",
+    "Abstract",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Information society: a society in which the creation and use of information is the main source of economic activity. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a society in which the creation and use of information is the main source of economic activity”",
+   "o": [
+    "Digitisation",
+    "Abstract",
+    "Information society",
+    "Data"
+   ],
+   "a": 2,
+   "s": "Information society: a society in which the creation and use of information is the main source of economic activity. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "“a facility that houses computing equipment and the data it processes and stores” is the definition of",
+   "o": [
+    "Knowledge",
+    "Data centre",
+    "Research method",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Data centre: a facility that houses computing equipment and the data it processes and stores. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an institution that collects, organises and provides access to recorded information for its users” describes which of the following?",
+   "o": [
+    "Cataloguing",
+    "Reference service",
+    "Library",
+    "Document"
+   ],
+   "a": 2,
+   "s": "Library: an institution that collects, organises and provides access to recorded information for its users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a written set of questions used to gather data from respondents” describes which of the following?",
+   "o": [
+    "Metadata",
+    "Information",
+    "Data centre",
+    "Questionnaire"
+   ],
+   "a": 3,
+   "s": "Questionnaire: a written set of questions used to gather data from respondents. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the practice of making research outputs freely available online without subscription” describes which of the following?",
+   "o": [
+    "Knowledge",
+    "Tertiary source",
+    "Open access",
+    "Database"
+   ],
+   "a": 2,
+   "s": "Open access: the practice of making research outputs freely available online without subscription. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means data that has been processed and organised so that it has meaning and use to a person?",
+   "o": [
+    "Data centre",
+    "Metadata",
+    "Knowledge",
+    "Information"
+   ],
+   "a": 3,
+   "s": "Information: data that has been processed and organised so that it has meaning and use to a person. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the description of an information item so that it can be identified and located” describes which of the following?",
+   "o": [
+    "Information seeking behaviour",
+    "Cataloguing",
+    "User study",
+    "Reference service"
+   ],
+   "a": 1,
+   "s": "Cataloguing: the description of an information item so that it can be identified and located. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the gap in a person's knowledge that drives him to seek information?",
+   "o": [
+    "Information need",
+    "Internet",
+    "Grey literature",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Information need: the gap in a person's knowledge that drives him to seek information. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an original record or first-hand account that provides direct evidence on a subject.",
+   "o": [
+    "Data",
+    "Information",
+    "Information and communication technology",
+    "Primary source"
+   ],
+   "a": 3,
+   "s": "Primary source: an original record or first-hand account that provides direct evidence on a subject. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a recorded carrier of information in any format, print or electronic” describes which of the following?",
+   "o": [
+    "Document",
+    "Library",
+    "Information seeking behaviour",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Document: a recorded carrier of information in any format, print or electronic. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "“data that describes other data, such as title, author and date of an item” is the definition of",
+   "o": [
+    "Knowledge",
+    "Research method",
+    "Data centre",
+    "Metadata"
+   ],
+   "a": 3,
+   "s": "Metadata: data that describes other data, such as title, author and date of an item. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the discipline that studies the collection, organisation, storage, retrieval and use of recorded information” describes which of the following?",
+   "o": [
+    "Information retrieval",
+    "Information science",
+    "Documentation",
+    "Data"
+   ],
+   "a": 1,
+   "s": "Information science: the discipline that studies the collection, organisation, storage, retrieval and use of recorded information. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the laws and guidelines a government sets for the creation and use of information?",
+   "o": [
+    "Secondary source",
+    "Data",
+    "Information policy",
+    "Information society"
+   ],
+   "a": 2,
+   "s": "Information policy: the laws and guidelines a government sets for the creation and use of information. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the assignment of terms that describe the subject content of a document for retrieval.",
+   "o": [
+    "Documentation",
+    "Indexing",
+    "Data",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Indexing: the assignment of terms that describe the subject content of a document for retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the legal right of an author to control the copying and use of his work”",
+   "o": [
+    "Copyright",
+    "Knowledge",
+    "Grey literature",
+    "Data"
+   ],
+   "a": 0,
+   "s": "Copyright: the legal right of an author to control the copying and use of his work. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the personal help given to users in finding information they need” describes which of the following?",
+   "o": [
+    "Document",
+    "Reference service",
+    "Information",
+    "User study"
+   ],
+   "a": 1,
+   "s": "Reference service: the personal help given to users in finding information they need. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a source that points to and summarises primary and secondary sources, such as an index.",
+   "o": [
+    "Information",
+    "Tertiary source",
+    "Knowledge",
+    "Open access"
+   ],
+   "a": 1,
+   "s": "Tertiary source: a source that points to and summarises primary and secondary sources, such as an index. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "“an organised collection of records that can be searched and updated electronically” is the definition of",
+   "o": [
+    "Database",
+    "Digital library",
+    "Knowledge",
+    "Data"
+   ],
+   "a": 0,
+   "s": "Database: an organised collection of records that can be searched and updated electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "“information that has been absorbed, understood and integrated with what a person already knows” is the definition of",
+   "o": [
+    "Copyright",
+    "Information",
+    "Knowledge",
+    "Grey literature"
+   ],
+   "a": 2,
+   "s": "Knowledge: information that has been absorbed, understood and integrated with what a person already knows. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ways in which people search for and use information to meet their needs.",
+   "o": [
+    "Information seeking behaviour",
+    "Cataloguing",
+    "Library",
+    "Reference service"
+   ],
+   "a": 0,
+   "s": "Information seeking behaviour: the ways in which people search for and use information to meet their needs. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “raw facts and figures that have not yet been interpreted or organised” describes which of the following?",
+   "o": [
+    "Metadata",
+    "Data",
+    "Questionnaire",
+    "Knowledge"
+   ],
+   "a": 1,
+   "s": "Data: raw facts and figures that have not yet been interpreted or organised. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the gap in a person's knowledge that drives him to seek information” describes which of the following?",
+   "o": [
+    "Copyright",
+    "Information",
+    "Information need",
+    "Knowledge"
+   ],
+   "a": 2,
+   "s": "Information need: the gap in a person's knowledge that drives him to seek information. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the gap between those who have access to information technology and those who do not” describes which of the following?",
+   "o": [
+    "Digital divide",
+    "Information",
+    "Information literacy",
+    "Bibliometrics"
+   ],
+   "a": 0,
+   "s": "Digital divide: the gap between those who have access to information technology and those who do not. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the systematic collection and organisation of documents for later retrieval?",
+   "o": [
+    "Documentation",
+    "Information retrieval",
+    "Data",
+    "Information life cycle"
+   ],
+   "a": 0,
+   "s": "Documentation: the systematic collection and organisation of documents for later retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the description of an information item so that it can be identified and located”",
+   "o": [
+    "Library",
+    "Cataloguing",
+    "Information",
+    "User study"
+   ],
+   "a": 1,
+   "s": "Cataloguing: the description of an information item so that it can be identified and located. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "“data that has been processed and organised so that it has meaning and use to a person” is the definition of",
+   "o": [
+    "Knowledge",
+    "Research method",
+    "Data centre",
+    "Information"
+   ],
+   "a": 3,
+   "s": "Information: data that has been processed and organised so that it has meaning and use to a person. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "“the laws and guidelines a government sets for the creation and use of information” is the definition of",
+   "o": [
+    "Data",
+    "Secondary source",
+    "Information policy",
+    "Digitisation"
+   ],
+   "a": 2,
+   "s": "Information policy: the laws and guidelines a government sets for the creation and use of information. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a recorded carrier of information in any format, print or electronic”",
+   "o": [
+    "Cataloguing",
+    "Reference service",
+    "User study",
+    "Document"
+   ],
+   "a": 3,
+   "s": "Document: a recorded carrier of information in any format, print or electronic. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “material produced outside commercial publishing such as reports, theses and conference papers” describes which of the following?",
+   "o": [
+    "Data",
+    "Knowledge",
+    "Internet",
+    "Grey literature"
+   ],
+   "a": 3,
+   "s": "Grey literature: material produced outside commercial publishing such as reports, theses and conference papers. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the stages through which information passes from creation to use and eventual disposal.",
+   "o": [
+    "Information retrieval",
+    "Information science",
+    "Indexing",
+    "Information life cycle"
+   ],
+   "a": 3,
+   "s": "Information life cycle: the stages through which information passes from creation to use and eventual disposal. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the assignment of terms that describe the subject content of a document for retrieval”",
+   "o": [
+    "Indexing",
+    "Information life cycle",
+    "Documentation",
+    "Information retrieval"
+   ],
+   "a": 0,
+   "s": "Indexing: the assignment of terms that describe the subject content of a document for retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a brief accurate summary of the content of a document”",
+   "o": [
+    "Information society",
+    "Abstract",
+    "Digitisation",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Abstract: a brief accurate summary of the content of a document. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "“the legal right of an author to control the copying and use of his work” is the definition of",
+   "o": [
+    "Data",
+    "Information need",
+    "Knowledge",
+    "Copyright"
+   ],
+   "a": 3,
+   "s": "Copyright: the legal right of an author to control the copying and use of his work. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "“a society in which the creation and use of information is the main source of economic activity” is the definition of",
+   "o": [
+    "Information",
+    "Digitisation",
+    "Abstract",
+    "Information society"
+   ],
+   "a": 3,
+   "s": "Information society: a society in which the creation and use of information is the main source of economic activity. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an institution that collects, organises and provides access to recorded information for its users?",
+   "o": [
+    "Library",
+    "User study",
+    "Information seeking behaviour",
+    "Document"
+   ],
+   "a": 0,
+   "s": "Library: an institution that collects, organises and provides access to recorded information for its users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the global network of interconnected computers that carries information services” describes which of the following?",
+   "o": [
+    "Data",
+    "Grey literature",
+    "Information need",
+    "Internet"
+   ],
+   "a": 3,
+   "s": "Internet: the global network of interconnected computers that carries information services. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of selecting and obtaining information materials for a collection” describes which of the following?",
+   "o": [
+    "Acquisition",
+    "Information literacy",
+    "Information resource",
+    "Bibliometrics"
+   ],
+   "a": 0,
+   "s": "Acquisition: the process of selecting and obtaining information materials for a collection. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the technologies used to create, store, process and transmit information electronically.",
+   "o": [
+    "Primary source",
+    "Data",
+    "Information and communication technology",
+    "Information"
+   ],
+   "a": 2,
+   "s": "Information and communication technology: the technologies used to create, store, process and transmit information electronically. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the quantitative study of patterns in published literature and its use”",
+   "o": [
+    "Information",
+    "Digital divide",
+    "Bibliometrics",
+    "Information literacy"
+   ],
+   "a": 2,
+   "s": "Bibliometrics: the quantitative study of patterns in published literature and its use. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an organised collection of records that can be searched and updated electronically.",
+   "o": [
+    "Digital library",
+    "Knowledge",
+    "Database",
+    "Tertiary source"
+   ],
+   "a": 2,
+   "s": "Database: an organised collection of records that can be searched and updated electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of materials into subject groups according to a scheme”",
+   "o": [
+    "Primary source",
+    "Classification",
+    "Information and communication technology",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Classification: the arrangement of materials into subject groups according to a scheme. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "“an original record or first-hand account that provides direct evidence on a subject” is the definition of",
+   "o": [
+    "Primary source",
+    "Information",
+    "Data",
+    "Archive"
+   ],
+   "a": 0,
+   "s": "Primary source: an original record or first-hand account that provides direct evidence on a subject. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of selecting and obtaining information materials for a collection”",
+   "o": [
+    "Information resource",
+    "Digital divide",
+    "Acquisition",
+    "Information"
+   ],
+   "a": 2,
+   "s": "Acquisition: the process of selecting and obtaining information materials for a collection. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an organised collection of records that can be searched and updated electronically”",
+   "o": [
+    "Knowledge",
+    "Information",
+    "Digital library",
+    "Database"
+   ],
+   "a": 3,
+   "s": "Database: an organised collection of records that can be searched and updated electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an organised collection of records that can be searched and updated electronically” describes which of the following?",
+   "o": [
+    "Tertiary source",
+    "Database",
+    "Data",
+    "Digital library"
+   ],
+   "a": 1,
+   "s": "Database: an organised collection of records that can be searched and updated electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a recorded carrier of information in any format, print or electronic.",
+   "o": [
+    "User study",
+    "Document",
+    "Information",
+    "Reference service"
+   ],
+   "a": 1,
+   "s": "Document: a recorded carrier of information in any format, print or electronic. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of selecting and obtaining information materials for a collection?",
+   "o": [
+    "Digital divide",
+    "Acquisition",
+    "Information literacy",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Acquisition: the process of selecting and obtaining information materials for a collection. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process of locating stored information that answers a specific query.",
+   "o": [
+    "Indexing",
+    "Data",
+    "Information retrieval",
+    "Information science"
+   ],
+   "a": 2,
+   "s": "Information retrieval: the process of locating stored information that answers a specific query. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the quantitative study of patterns in published literature and its use” describes which of the following?",
+   "o": [
+    "Acquisition",
+    "Bibliometrics",
+    "Digital divide",
+    "Information literacy"
+   ],
+   "a": 1,
+   "s": "Bibliometrics: the quantitative study of patterns in published literature and its use. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a written set of questions used to gather data from respondents.",
+   "o": [
+    "Metadata",
+    "Questionnaire",
+    "Data",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Questionnaire: a written set of questions used to gather data from respondents. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process of selecting and obtaining information materials for a collection.",
+   "o": [
+    "Information literacy",
+    "Data",
+    "Information",
+    "Acquisition"
+   ],
+   "a": 3,
+   "s": "Acquisition: the process of selecting and obtaining information materials for a collection. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "“raw facts and figures that have not yet been interpreted or organised” is the definition of",
+   "o": [
+    "Data",
+    "Research method",
+    "Information",
+    "Metadata"
+   ],
+   "a": 0,
+   "s": "Data: raw facts and figures that have not yet been interpreted or organised. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the legal right of an author to control the copying and use of his work” describes which of the following?",
+   "o": [
+    "Copyright",
+    "Grey literature",
+    "Knowledge",
+    "Data"
+   ],
+   "a": 0,
+   "s": "Copyright: the legal right of an author to control the copying and use of his work. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as raw facts and figures that have not yet been interpreted or organised.",
+   "o": [
+    "Information",
+    "Data",
+    "Metadata",
+    "Questionnaire"
+   ],
+   "a": 1,
+   "s": "Data: raw facts and figures that have not yet been interpreted or organised. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as data that has been processed and organised so that it has meaning and use to a person.",
+   "o": [
+    "Research method",
+    "Information",
+    "Questionnaire",
+    "Data"
+   ],
+   "a": 1,
+   "s": "Information: data that has been processed and organised so that it has meaning and use to a person. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the global network of interconnected computers that carries information services?",
+   "o": [
+    "Data",
+    "Grey literature",
+    "Copyright",
+    "Internet"
+   ],
+   "a": 3,
+   "s": "Internet: the global network of interconnected computers that carries information services. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the technologies used to create, store, process and transmit information electronically” describes which of the following?",
+   "o": [
+    "Primary source",
+    "Data",
+    "Classification",
+    "Information and communication technology"
+   ],
+   "a": 3,
+   "s": "Information and communication technology: the technologies used to create, store, process and transmit information electronically. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an institution that collects, organises and provides access to recorded information for its users.",
+   "o": [
+    "Information seeking behaviour",
+    "User study",
+    "Cataloguing",
+    "Library"
+   ],
+   "a": 3,
+   "s": "Library: an institution that collects, organises and provides access to recorded information for its users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an original record or first-hand account that provides direct evidence on a subject” describes which of the following?",
+   "o": [
+    "Data",
+    "Information",
+    "Primary source",
+    "Classification"
+   ],
+   "a": 2,
+   "s": "Primary source: an original record or first-hand account that provides direct evidence on a subject. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the practice of making research outputs freely available online without subscription”",
+   "o": [
+    "Tertiary source",
+    "Data",
+    "Database",
+    "Open access"
+   ],
+   "a": 3,
+   "s": "Open access: the practice of making research outputs freely available online without subscription. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the arrangement of materials into subject groups according to a scheme” describes which of the following?",
+   "o": [
+    "Archive",
+    "Data",
+    "Classification",
+    "Information"
+   ],
+   "a": 2,
+   "s": "Classification: the arrangement of materials into subject groups according to a scheme. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the systematic procedure used to collect and analyse data in a study.",
+   "o": [
+    "Questionnaire",
+    "Information",
+    "Research method",
+    "Data centre"
+   ],
+   "a": 2,
+   "s": "Research method: the systematic procedure used to collect and analyse data in a study. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the conversion of physical documents into electronic form” describes which of the following?",
+   "o": [
+    "Digitisation",
+    "Secondary source",
+    "Data",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Digitisation: the conversion of physical documents into electronic form. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of locating stored information that answers a specific query?",
+   "o": [
+    "Indexing",
+    "Information retrieval",
+    "Information science",
+    "Information life cycle"
+   ],
+   "a": 1,
+   "s": "Information retrieval: the process of locating stored information that answers a specific query. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the assignment of terms that describe the subject content of a document for retrieval” describes which of the following?",
+   "o": [
+    "Information science",
+    "Information life cycle",
+    "Information",
+    "Indexing"
+   ],
+   "a": 3,
+   "s": "Indexing: the assignment of terms that describe the subject content of a document for retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a repository that preserves unique records created in the course of an organisation's work” is the definition of",
+   "o": [
+    "Information",
+    "Primary source",
+    "Classification",
+    "Archive"
+   ],
+   "a": 3,
+   "s": "Archive: a repository that preserves unique records created in the course of an organisation's work. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the systematic collection and organisation of documents for later retrieval.",
+   "o": [
+    "Documentation",
+    "Data",
+    "Information retrieval",
+    "Indexing"
+   ],
+   "a": 0,
+   "s": "Documentation: the systematic collection and organisation of documents for later retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the description of an information item so that it can be identified and located.",
+   "o": [
+    "User study",
+    "Reference service",
+    "Cataloguing",
+    "Document"
+   ],
+   "a": 2,
+   "s": "Cataloguing: the description of an information item so that it can be identified and located. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the legal right of an author to control the copying and use of his work?",
+   "o": [
+    "Information",
+    "Internet",
+    "Copyright",
+    "Information need"
+   ],
+   "a": 2,
+   "s": "Copyright: the legal right of an author to control the copying and use of his work. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an institution that collects, organises and provides access to recorded information for its users”",
+   "o": [
+    "Reference service",
+    "User study",
+    "Cataloguing",
+    "Library"
+   ],
+   "a": 3,
+   "s": "Library: an institution that collects, organises and provides access to recorded information for its users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“material produced outside commercial publishing such as reports, theses and conference papers” is the definition of",
+   "o": [
+    "Grey literature",
+    "Information",
+    "Information need",
+    "Knowledge"
+   ],
+   "a": 0,
+   "s": "Grey literature: material produced outside commercial publishing such as reports, theses and conference papers. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the personal help given to users in finding information they need” is the definition of",
+   "o": [
+    "Reference service",
+    "Document",
+    "User study",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Reference service: the personal help given to users in finding information they need. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the ways in which people search for and use information to meet their needs” is the definition of",
+   "o": [
+    "Information",
+    "Document",
+    "Information seeking behaviour",
+    "User study"
+   ],
+   "a": 2,
+   "s": "Information seeking behaviour: the ways in which people search for and use information to meet their needs. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the gap between those who have access to information technology and those who do not”",
+   "o": [
+    "Information resource",
+    "Bibliometrics",
+    "Information",
+    "Digital divide"
+   ],
+   "a": 3,
+   "s": "Digital divide: the gap between those who have access to information technology and those who do not. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the systematic procedure used to collect and analyse data in a study”",
+   "o": [
+    "Research method",
+    "Information",
+    "Metadata",
+    "Data centre"
+   ],
+   "a": 0,
+   "s": "Research method: the systematic procedure used to collect and analyse data in a study. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the process of locating stored information that answers a specific query” describes which of the following?",
+   "o": [
+    "Documentation",
+    "Information life cycle",
+    "Information science",
+    "Information retrieval"
+   ],
+   "a": 3,
+   "s": "Information retrieval: the process of locating stored information that answers a specific query. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the quantitative study of patterns in published literature and its use” is the definition of",
+   "o": [
+    "Information literacy",
+    "Information resource",
+    "Acquisition",
+    "Bibliometrics"
+   ],
+   "a": 3,
+   "s": "Bibliometrics: the quantitative study of patterns in published literature and its use. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a work that interprets, analyses or reorganises information from primary sources.",
+   "o": [
+    "Information",
+    "Information society",
+    "Secondary source",
+    "Digitisation"
+   ],
+   "a": 2,
+   "s": "Secondary source: a work that interprets, analyses or reorganises information from primary sources. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “information that has been absorbed, understood and integrated with what a person already knows”",
+   "o": [
+    "Knowledge",
+    "Information",
+    "Information need",
+    "Data"
+   ],
+   "a": 0,
+   "s": "Knowledge: information that has been absorbed, understood and integrated with what a person already knows. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as material produced outside commercial publishing such as reports, theses and conference papers.",
+   "o": [
+    "Grey literature",
+    "Information",
+    "Internet",
+    "Data"
+   ],
+   "a": 0,
+   "s": "Grey literature: material produced outside commercial publishing such as reports, theses and conference papers. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “information that has been absorbed, understood and integrated with what a person already knows” describes which of the following?",
+   "o": [
+    "Grey literature",
+    "Knowledge",
+    "Information need",
+    "Data"
+   ],
+   "a": 1,
+   "s": "Knowledge: information that has been absorbed, understood and integrated with what a person already knows. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the arrangement of materials into subject groups according to a scheme” is the definition of",
+   "o": [
+    "Information and communication technology",
+    "Primary source",
+    "Knowledge",
+    "Classification"
+   ],
+   "a": 3,
+   "s": "Classification: the arrangement of materials into subject groups according to a scheme. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a repository that preserves unique records created in the course of an organisation's work” describes which of the following?",
+   "o": [
+    "Archive",
+    "Knowledge",
+    "Primary source",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Archive: a repository that preserves unique records created in the course of an organisation's work. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a source that points to and summarises primary and secondary sources, such as an index” describes which of the following?",
+   "o": [
+    "Tertiary source",
+    "Knowledge",
+    "Database",
+    "Open access"
+   ],
+   "a": 0,
+   "s": "Tertiary source: a source that points to and summarises primary and secondary sources, such as an index. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means raw facts and figures that have not yet been interpreted or organised?",
+   "o": [
+    "Metadata",
+    "Data",
+    "Information",
+    "Questionnaire"
+   ],
+   "a": 1,
+   "s": "Data: raw facts and figures that have not yet been interpreted or organised. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “data that describes other data, such as title, author and date of an item” describes which of the following?",
+   "o": [
+    "Questionnaire",
+    "Metadata",
+    "Data",
+    "Research method"
+   ],
+   "a": 1,
+   "s": "Metadata: data that describes other data, such as title, author and date of an item. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a written set of questions used to gather data from respondents?",
+   "o": [
+    "Data",
+    "Research method",
+    "Questionnaire",
+    "Data centre"
+   ],
+   "a": 2,
+   "s": "Questionnaire: a written set of questions used to gather data from respondents. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a facility that houses computing equipment and the data it processes and stores” describes which of the following?",
+   "o": [
+    "Information",
+    "Knowledge",
+    "Data",
+    "Data centre"
+   ],
+   "a": 3,
+   "s": "Data centre: a facility that houses computing equipment and the data it processes and stores. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“research that examines the information needs and behaviour of a group of users” is the definition of",
+   "o": [
+    "Cataloguing",
+    "Reference service",
+    "User study",
+    "Document"
+   ],
+   "a": 2,
+   "s": "User study: research that examines the information needs and behaviour of a group of users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a work that interprets, analyses or reorganises information from primary sources” describes which of the following?",
+   "o": [
+    "Information policy",
+    "Secondary source",
+    "Information society",
+    "Abstract"
+   ],
+   "a": 1,
+   "s": "Secondary source: a work that interprets, analyses or reorganises information from primary sources. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the discipline that studies the collection, organisation, storage, retrieval and use of recorded information” is the definition of",
+   "o": [
+    "Data",
+    "Indexing",
+    "Information science",
+    "Documentation"
+   ],
+   "a": 2,
+   "s": "Information science: the discipline that studies the collection, organisation, storage, retrieval and use of recorded information. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the gap between those who have access to information technology and those who do not?",
+   "o": [
+    "Bibliometrics",
+    "Digital divide",
+    "Data",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Digital divide: the gap between those who have access to information technology and those who do not. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the practice of making research outputs freely available online without subscription” is the definition of",
+   "o": [
+    "Information",
+    "Open access",
+    "Data",
+    "Knowledge"
+   ],
+   "a": 1,
+   "s": "Open access: the practice of making research outputs freely available online without subscription. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement of materials into subject groups according to a scheme.",
+   "o": [
+    "Information and communication technology",
+    "Data",
+    "Archive",
+    "Classification"
+   ],
+   "a": 3,
+   "s": "Classification: the arrangement of materials into subject groups according to a scheme. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an institution that collects, organises and provides access to recorded information for its users” is the definition of",
+   "o": [
+    "Reference service",
+    "Library",
+    "Document",
+    "Cataloguing"
+   ],
+   "a": 1,
+   "s": "Library: an institution that collects, organises and provides access to recorded information for its users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the gap in a person's knowledge that drives him to seek information”",
+   "o": [
+    "Information need",
+    "Internet",
+    "Copyright",
+    "Data"
+   ],
+   "a": 0,
+   "s": "Information need: the gap in a person's knowledge that drives him to seek information. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ability to recognise a need for information and to locate, evaluate and use it effectively” describes which of the following?",
+   "o": [
+    "Acquisition",
+    "Information literacy",
+    "Data",
+    "Digital divide"
+   ],
+   "a": 1,
+   "s": "Information literacy: the ability to recognise a need for information and to locate, evaluate and use it effectively. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the global network of interconnected computers that carries information services” is the definition of",
+   "o": [
+    "Information need",
+    "Information",
+    "Data",
+    "Internet"
+   ],
+   "a": 3,
+   "s": "Internet: the global network of interconnected computers that carries information services. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the process of selecting and obtaining information materials for a collection” is the definition of",
+   "o": [
+    "Digital divide",
+    "Information literacy",
+    "Acquisition",
+    "Data"
+   ],
+   "a": 2,
+   "s": "Acquisition: the process of selecting and obtaining information materials for a collection. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as research that examines the information needs and behaviour of a group of users.",
+   "o": [
+    "Library",
+    "Information",
+    "User study",
+    "Document"
+   ],
+   "a": 2,
+   "s": "User study: research that examines the information needs and behaviour of a group of users. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the gap in a person's knowledge that drives him to seek information” is the definition of",
+   "o": [
+    "Copyright",
+    "Information",
+    "Data",
+    "Information need"
+   ],
+   "a": 3,
+   "s": "Information need: the gap in a person's knowledge that drives him to seek information. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the systematic collection and organisation of documents for later retrieval” describes which of the following?",
+   "o": [
+    "Indexing",
+    "Data",
+    "Documentation",
+    "Information science"
+   ],
+   "a": 2,
+   "s": "Documentation: the systematic collection and organisation of documents for later retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “data that has been processed and organised so that it has meaning and use to a person”",
+   "o": [
+    "Research method",
+    "Data",
+    "Information",
+    "Data centre"
+   ],
+   "a": 2,
+   "s": "Information: data that has been processed and organised so that it has meaning and use to a person. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the description of an information item so that it can be identified and located” is the definition of",
+   "o": [
+    "Cataloguing",
+    "Reference service",
+    "Document",
+    "Library"
+   ],
+   "a": 0,
+   "s": "Cataloguing: the description of an information item so that it can be identified and located. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an original record or first-hand account that provides direct evidence on a subject?",
+   "o": [
+    "Primary source",
+    "Data",
+    "Classification",
+    "Information"
+   ],
+   "a": 0,
+   "s": "Primary source: an original record or first-hand account that provides direct evidence on a subject. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a source that points to and summarises primary and secondary sources, such as an index”",
+   "o": [
+    "Tertiary source",
+    "Information",
+    "Open access",
+    "Data"
+   ],
+   "a": 0,
+   "s": "Tertiary source: a source that points to and summarises primary and secondary sources, such as an index. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means data that describes other data, such as title, author and date of an item?",
+   "o": [
+    "Information",
+    "Data",
+    "Metadata",
+    "Questionnaire"
+   ],
+   "a": 2,
+   "s": "Metadata: data that describes other data, such as title, author and date of an item. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means material produced outside commercial publishing such as reports, theses and conference papers?",
+   "o": [
+    "Grey literature",
+    "Information",
+    "Data",
+    "Knowledge"
+   ],
+   "a": 0,
+   "s": "Grey literature: material produced outside commercial publishing such as reports, theses and conference papers. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the global network of interconnected computers that carries information services.",
+   "o": [
+    "Data",
+    "Internet",
+    "Knowledge",
+    "Copyright"
+   ],
+   "a": 1,
+   "s": "Internet: the global network of interconnected computers that carries information services. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the conversion of physical documents into electronic form”",
+   "o": [
+    "Abstract",
+    "Information",
+    "Digitisation",
+    "Data"
+   ],
+   "a": 2,
+   "s": "Digitisation: the conversion of physical documents into electronic form. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a repository that preserves unique records created in the course of an organisation's work.",
+   "o": [
+    "Knowledge",
+    "Classification",
+    "Archive",
+    "Data"
+   ],
+   "a": 2,
+   "s": "Archive: a repository that preserves unique records created in the course of an organisation's work. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ways in which people search for and use information to meet their needs” describes which of the following?",
+   "o": [
+    "Reference service",
+    "Library",
+    "Document",
+    "Information seeking behaviour"
+   ],
+   "a": 3,
+   "s": "Information seeking behaviour: the ways in which people search for and use information to meet their needs. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the stages through which information passes from creation to use and eventual disposal” describes which of the following?",
+   "o": [
+    "Documentation",
+    "Information life cycle",
+    "Information science",
+    "Information retrieval"
+   ],
+   "a": 1,
+   "s": "Information life cycle: the stages through which information passes from creation to use and eventual disposal. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a source that points to and summarises primary and secondary sources, such as an index?",
+   "o": [
+    "Tertiary source",
+    "Data",
+    "Database",
+    "Knowledge"
+   ],
+   "a": 0,
+   "s": "Tertiary source: a source that points to and summarises primary and secondary sources, such as an index. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the practice of making research outputs freely available online without subscription.",
+   "o": [
+    "Digital library",
+    "Tertiary source",
+    "Data",
+    "Open access"
+   ],
+   "a": 3,
+   "s": "Open access: the practice of making research outputs freely available online without subscription. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the laws and guidelines a government sets for the creation and use of information.",
+   "o": [
+    "Information society",
+    "Secondary source",
+    "Information policy",
+    "Abstract"
+   ],
+   "a": 2,
+   "s": "Information policy: the laws and guidelines a government sets for the creation and use of information. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a collection of information resources stored and accessed electronically”",
+   "o": [
+    "Open access",
+    "Database",
+    "Digital library",
+    "Data"
+   ],
+   "a": 2,
+   "s": "Digital library: a collection of information resources stored and accessed electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a collection of information resources stored and accessed electronically.",
+   "o": [
+    "Digital library",
+    "Open access",
+    "Data",
+    "Database"
+   ],
+   "a": 0,
+   "s": "Digital library: a collection of information resources stored and accessed electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a brief accurate summary of the content of a document” describes which of the following?",
+   "o": [
+    "Information policy",
+    "Information society",
+    "Information",
+    "Abstract"
+   ],
+   "a": 3,
+   "s": "Abstract: a brief accurate summary of the content of a document. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the systematic procedure used to collect and analyse data in a study” describes which of the following?",
+   "o": [
+    "Information",
+    "Data centre",
+    "Research method",
+    "Questionnaire"
+   ],
+   "a": 2,
+   "s": "Research method: the systematic procedure used to collect and analyse data in a study. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the technologies used to create, store, process and transmit information electronically” is the definition of",
+   "o": [
+    "Data",
+    "Information and communication technology",
+    "Knowledge",
+    "Information"
+   ],
+   "a": 1,
+   "s": "Information and communication technology: the technologies used to create, store, process and transmit information electronically. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the assignment of terms that describe the subject content of a document for retrieval?",
+   "o": [
+    "Documentation",
+    "Information",
+    "Information life cycle",
+    "Indexing"
+   ],
+   "a": 3,
+   "s": "Indexing: the assignment of terms that describe the subject content of a document for retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the conversion of physical documents into electronic form?",
+   "o": [
+    "Digitisation",
+    "Information society",
+    "Data",
+    "Secondary source"
+   ],
+   "a": 0,
+   "s": "Digitisation: the conversion of physical documents into electronic form. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a facility that houses computing equipment and the data it processes and stores”",
+   "o": [
+    "Information",
+    "Metadata",
+    "Knowledge",
+    "Data centre"
+   ],
+   "a": 3,
+   "s": "Data centre: a facility that houses computing equipment and the data it processes and stores. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the legal right of an author to control the copying and use of his work.",
+   "o": [
+    "Information need",
+    "Copyright",
+    "Internet",
+    "Knowledge"
+   ],
+   "a": 1,
+   "s": "Copyright: the legal right of an author to control the copying and use of his work. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a facility that houses computing equipment and the data it processes and stores?",
+   "o": [
+    "Questionnaire",
+    "Data",
+    "Knowledge",
+    "Data centre"
+   ],
+   "a": 3,
+   "s": "Data centre: a facility that houses computing equipment and the data it processes and stores. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a collection of information resources stored and accessed electronically” is the definition of",
+   "o": [
+    "Database",
+    "Digital library",
+    "Data",
+    "Knowledge"
+   ],
+   "a": 1,
+   "s": "Digital library: a collection of information resources stored and accessed electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability to recognise a need for information and to locate, evaluate and use it effectively”",
+   "o": [
+    "Acquisition",
+    "Digital divide",
+    "Data",
+    "Information literacy"
+   ],
+   "a": 3,
+   "s": "Information literacy: the ability to recognise a need for information and to locate, evaluate and use it effectively. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the systematic collection and organisation of documents for later retrieval”",
+   "o": [
+    "Information life cycle",
+    "Documentation",
+    "Information",
+    "Indexing"
+   ],
+   "a": 1,
+   "s": "Documentation: the systematic collection and organisation of documents for later retrieval. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the stages through which information passes from creation to use and eventual disposal?",
+   "o": [
+    "Information life cycle",
+    "Data",
+    "Information retrieval",
+    "Indexing"
+   ],
+   "a": 0,
+   "s": "Information life cycle: the stages through which information passes from creation to use and eventual disposal. Topic: Information Creation, Storage and Retrieval.",
+   "t": "Information Creation, Storage and Retrieval",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the personal help given to users in finding information they need”",
+   "o": [
+    "Information seeking behaviour",
+    "Information",
+    "Reference service",
+    "Document"
+   ],
+   "a": 2,
+   "s": "Reference service: the personal help given to users in finding information they need. Topic: Information Users and Information Needs.",
+   "t": "Information Users and Information Needs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “raw facts and figures that have not yet been interpreted or organised”",
+   "o": [
+    "Metadata",
+    "Knowledge",
+    "Data",
+    "Research method"
+   ],
+   "a": 2,
+   "s": "Data: raw facts and figures that have not yet been interpreted or organised. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a source that points to and summarises primary and secondary sources, such as an index” is the definition of",
+   "o": [
+    "Tertiary source",
+    "Knowledge",
+    "Digital library",
+    "Database"
+   ],
+   "a": 0,
+   "s": "Tertiary source: a source that points to and summarises primary and secondary sources, such as an index. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the gap between those who have access to information technology and those who do not” is the definition of",
+   "o": [
+    "Bibliometrics",
+    "Acquisition",
+    "Information",
+    "Digital divide"
+   ],
+   "a": 3,
+   "s": "Digital divide: the gap between those who have access to information technology and those who do not. Topic: History and Development of Information Science.",
+   "t": "History and Development of Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as information that has been absorbed, understood and integrated with what a person already knows.",
+   "o": [
+    "Internet",
+    "Knowledge",
+    "Information",
+    "Copyright"
+   ],
+   "a": 1,
+   "s": "Knowledge: information that has been absorbed, understood and integrated with what a person already knows. Topic: Concepts of Information and Information Science.",
+   "t": "Concepts of Information and Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an organised collection of records that can be searched and updated electronically?",
+   "o": [
+    "Information",
+    "Database",
+    "Tertiary source",
+    "Open access"
+   ],
+   "a": 1,
+   "s": "Database: an organised collection of records that can be searched and updated electronically. Topic: Research Methods in Information Science.",
+   "t": "Research Methods in Information Science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the technologies used to create, store, process and transmit information electronically?",
+   "o": [
+    "Information",
+    "Archive",
+    "Data",
+    "Information and communication technology"
+   ],
+   "a": 3,
+   "s": "Information and communication technology: the technologies used to create, store, process and transmit information electronically. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the technologies used to create, store, process and transmit information electronically”",
+   "o": [
+    "Data",
+    "Information and communication technology",
+    "Archive",
+    "Knowledge"
+   ],
+   "a": 1,
+   "s": "Information and communication technology: the technologies used to create, store, process and transmit information electronically. Topic: Information and Communication Technologies.",
+   "t": "Information and Communication Technologies",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “data that describes other data, such as title, author and date of an item”",
+   "o": [
+    "Data centre",
+    "Metadata",
+    "Data",
+    "Questionnaire"
+   ],
+   "a": 1,
+   "s": "Metadata: data that describes other data, such as title, author and date of an item. Topic: Information Institutions: Libraries, Archives and Data Centres.",
+   "t": "Information Institutions: Libraries, Archives and Data Centres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a society in which the creation and use of information is the main source of economic activity.",
+   "o": [
+    "Data",
+    "Information policy",
+    "Secondary source",
+    "Information society"
+   ],
+   "a": 3,
+   "s": "Information society: a society in which the creation and use of information is the main source of economic activity. Topic: Information Society and Information Policy.",
+   "t": "Information Society and Information Policy",
+   "d": "very difficult"
+  }
+ ]
+}
