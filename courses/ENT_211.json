@@ -1,0 +1,4391 @@
+{
+ "code": "ENT 211",
+ "title": "Entrepreneurship and Innovation",
+ "count": 336,
+ "tiers": {
+  "simple": 84,
+  "medium": 84,
+  "difficult": 84,
+  "very difficult": 84
+ },
+ "topics": [
+  "Concepts of entrepreneurship and the entrepreneur",
+  "Opportunity identification and idea generation",
+  "Business planning and the business plan",
+  "Forms of business ownership and registration in Nigeria",
+  "Small business finance and record keeping",
+  "Marketing and customer acquisition for small ventures",
+  "Innovation, creativity and technology in business",
+  "Business ethics, risk and sustainability"
+ ],
+ "items": [
+  {
+   "q": "Corporate social responsibility is best described as",
+   "o": [
+    "the quality of being honest and consistent in business dealings",
+    "the moral principles that guide how a business behaves towards people",
+    "a contract that protects a business against specified losses in return for a premium",
+    "a business's duty to act in the interest of society and the environment"
+   ],
+   "a": 3,
+   "s": "Corporate social responsibility: a business's duty to act in the interest of society and the environment. The other options describe Insurance, Integrity, Business ethics.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Target market.",
+   "o": [
+    "the group of customers a business aims to serve",
+    "the combination of product, price, place and promotion used to reach customers",
+    "dividing a market into groups of customers with similar needs",
+    "promotion that spreads when satisfied customers tell other people"
+   ],
+   "a": 0,
+   "s": "Target market: the group of customers a business aims to serve. The other options describe Marketing mix, Word-of-mouth marketing, Market segmentation.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "simple"
+  },
+  {
+   "q": "In Forms of business ownership and registration in Nigeria, Business name registration is best described as",
+   "o": [
+    "a business owned by two or more people who share profit and liability",
+    "a business owned and run by one person who is personally liable for its debts",
+    "the process of registering a trading name for a sole trader or partnership",
+    "a company whose owners are not personally liable for its debts beyond their shares"
+   ],
+   "a": 2,
+   "s": "Business name registration: the process of registering a trading name for a sole trader or partnership. The other options describe Partnership, Limited liability company, Sole proprietorship.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines SWOT analysis.",
+   "o": [
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "a group method of producing many ideas without judging them at first",
+    "the process of choosing the most workable ideas from a list of many",
+    "the use of a customer's difficulty as the starting point for a business idea"
+   ],
+   "a": 0,
+   "s": "SWOT analysis: the study of a venture's strengths, weaknesses, opportunities and threats. The other options describe Brainstorming, Problem solving, Idea screening.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Integrity.",
+   "o": [
+    "identifying, assessing and reducing the threats to a business",
+    "running a business in a way that meets present needs without harming the future",
+    "the quality of being honest and consistent in business dealings",
+    "a business's duty to act in the interest of society and the environment"
+   ],
+   "a": 2,
+   "s": "Integrity: the quality of being honest and consistent in business dealings. The other options describe Risk management, Sustainability, Corporate social responsibility.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "In Business ethics, risk and sustainability, Sustainability is best described as",
+   "o": [
+    "running a business in a way that meets present needs without harming the future",
+    "identifying, assessing and reducing the threats to a business",
+    "the moral principles that guide how a business behaves towards people",
+    "a business's duty to act in the interest of society and the environment"
+   ],
+   "a": 0,
+   "s": "Sustainability: running a business in a way that meets present needs without harming the future. The other options describe Business ethics, Risk management, Corporate social responsibility.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "Word-of-mouth marketing is best described as",
+   "o": [
+    "promotion that spreads when satisfied customers tell other people",
+    "the group of customers a business aims to serve",
+    "creating a name, symbol and image that identifies a product",
+    "dividing a market into groups of customers with similar needs"
+   ],
+   "a": 0,
+   "s": "Word-of-mouth marketing: promotion that spreads when satisfied customers tell other people. The other options describe Target market, Market segmentation, Branding.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Business plan.",
+   "o": [
+    "a written document that describes a business, its market, its operations and its finances",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the part of a business plan that explains how customers will be reached",
+    "an estimate of future income, costs and profit contained in a business plan"
+   ],
+   "a": 0,
+   "s": "Business plan: a written document that describes a business, its market, its operations and its finances. The other options describe Financial projection, Entrepreneurship, Marketing plan.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Risk management.",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "a contract that protects a business against specified losses in return for a premium",
+    "the moral principles that guide how a business behaves towards people",
+    "identifying, assessing and reducing the threats to a business"
+   ],
+   "a": 3,
+   "s": "Risk management: identifying, assessing and reducing the threats to a business. The other options describe Business ethics, Insurance, Entrepreneurship.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Marketing and customer acquisition for small ventures, E-commerce refers to",
+   "o": [
+    "dividing a market into groups of customers with similar needs",
+    "promotion that spreads when satisfied customers tell other people",
+    "the buying and selling of goods and services over the internet",
+    "creating a name, symbol and image that identifies a product"
+   ],
+   "a": 2,
+   "s": "E-commerce: the buying and selling of goods and services over the internet. The other options describe Word-of-mouth marketing, Market segmentation, Branding.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Executive summary?",
+   "o": [
+    "the short opening section that sums up the whole business plan",
+    "the part of a business plan that explains how customers will be reached",
+    "the section that explains how a business will produce its goods or services",
+    "a short statement of why a business exists and what it does"
+   ],
+   "a": 0,
+   "s": "Executive summary: the short opening section that sums up the whole business plan. The other options describe Marketing plan, Mission statement, Operations plan.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Equity financing.",
+   "o": [
+    "the level of sales at which total revenue equals total cost",
+    "raising money by selling a share of ownership in the business",
+    "the money needed to begin a business before it earns revenue",
+    "the money a business uses for its day-to-day operations"
+   ],
+   "a": 1,
+   "s": "Equity financing: raising money by selling a share of ownership in the business. The other options describe Break-even point, Start-up capital, Working capital.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Problem solving?",
+   "o": [
+    "a group method of producing many ideas without judging them at first",
+    "an unmet need or gap in the market that can be turned into profit",
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "the use of a customer's difficulty as the starting point for a business idea"
+   ],
+   "a": 3,
+   "s": "Problem solving: the use of a customer's difficulty as the starting point for a business idea. The other options describe Feasibility study, Brainstorming, Business opportunity.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Business ethics, risk and sustainability, Integrity refers to",
+   "o": [
+    "the moral principles that guide how a business behaves towards people",
+    "identifying, assessing and reducing the threats to a business",
+    "the quality of being honest and consistent in business dealings",
+    "a contract that protects a business against specified losses in return for a premium"
+   ],
+   "a": 2,
+   "s": "Integrity: the quality of being honest and consistent in business dealings. The other options describe Risk management, Insurance, Business ethics.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "In Marketing and customer acquisition for small ventures, Branding is best described as",
+   "o": [
+    "the group of customers a business aims to serve",
+    "creating a name, symbol and image that identifies a product",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "dividing a market into groups of customers with similar needs"
+   ],
+   "a": 1,
+   "s": "Branding: creating a name, symbol and image that identifies a product. The other options describe Market segmentation, Target market, Entrepreneurship.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Innovation?",
+   "o": [
+    "an organisation that supports start-ups with space, advice and contacts",
+    "the introduction of a new or improved product, process or method",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "a new product that displaces established products by serving a market differently"
+   ],
+   "a": 1,
+   "s": "Innovation: the introduction of a new or improved product, process or method. The other options describe Incubator, Disruptive innovation, Intellectual property.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Debt financing.",
+   "o": [
+    "raising money by borrowing that must be repaid with interest",
+    "the level of sales at which total revenue equals total cost",
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "the money a business uses for its day-to-day operations"
+   ],
+   "a": 0,
+   "s": "Debt financing: raising money by borrowing that must be repaid with interest. The other options describe Microfinance bank, Working capital, Break-even point.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Business planning and the business plan, Operations plan refers to",
+   "o": [
+    "the section that explains how a business will produce its goods or services",
+    "a short statement of why a business exists and what it does",
+    "an estimate of future income, costs and profit contained in a business plan",
+    "a written document that describes a business, its market, its operations and its finances"
+   ],
+   "a": 0,
+   "s": "Operations plan: the section that explains how a business will produce its goods or services. The other options describe Mission statement, Financial projection, Business plan.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "In Business planning and the business plan, Financial projection is best described as",
+   "o": [
+    "a written document that describes a business, its market, its operations and its finances",
+    "the section that explains how a business will produce its goods or services",
+    "an estimate of future income, costs and profit contained in a business plan",
+    "the short opening section that sums up the whole business plan"
+   ],
+   "a": 2,
+   "s": "Financial projection: an estimate of future income, costs and profit contained in a business plan. The other options describe Business plan, Executive summary, Operations plan.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "In Business planning and the business plan, Mission statement is best described as",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the short opening section that sums up the whole business plan",
+    "a short statement of why a business exists and what it does",
+    "the section that explains how a business will produce its goods or services"
+   ],
+   "a": 2,
+   "s": "Mission statement: a short statement of why a business exists and what it does. The other options describe Operations plan, Entrepreneurship, Executive summary.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Innovation.",
+   "o": [
+    "the introduction of a new or improved product, process or method",
+    "the introduction of a better way of producing or delivering a product",
+    "the ability to produce new and useful ideas",
+    "an organisation that supports start-ups with space, advice and contacts"
+   ],
+   "a": 0,
+   "s": "Innovation: the introduction of a new or improved product, process or method. The other options describe Incubator, Creativity, Process innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Mission statement?",
+   "o": [
+    "the part of a business plan that explains how customers will be reached",
+    "the short opening section that sums up the whole business plan",
+    "a written document that describes a business, its market, its operations and its finances",
+    "a short statement of why a business exists and what it does"
+   ],
+   "a": 3,
+   "s": "Mission statement: a short statement of why a business exists and what it does. The other options describe Marketing plan, Business plan, Executive summary.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Brainstorming.",
+   "o": [
+    "a need that existing products or services do not satisfy",
+    "a group method of producing many ideas without judging them at first",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "an assessment of whether a business idea is practical and likely to succeed"
+   ],
+   "a": 1,
+   "s": "Brainstorming: a group method of producing many ideas without judging them at first. The other options describe Feasibility study, SWOT analysis, Market gap.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Concepts of entrepreneurship and the entrepreneur, Corporate entrepreneurship refers to",
+   "o": [
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "starting a business because there is no better option for earning a living",
+    "starting a business to take advantage of a gap or need seen in the market",
+    "the creation of new ventures or renewal inside an established company"
+   ],
+   "a": 3,
+   "s": "Corporate entrepreneurship: the creation of new ventures or renewal inside an established company. The other options describe Opportunity entrepreneurship, Creative destruction, Necessity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Necessity entrepreneurship?",
+   "o": [
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "starting a business because there is no better option for earning a living",
+    "the creation of new ventures or renewal inside an established company",
+    "starting a business to take advantage of a gap or need seen in the market"
+   ],
+   "a": 1,
+   "s": "Necessity entrepreneurship: starting a business because there is no better option for earning a living. The other options describe Corporate entrepreneurship, Creative destruction, Opportunity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "In Innovation, creativity and technology in business, Process innovation is best described as",
+   "o": [
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "the introduction of a better way of producing or delivering a product",
+    "a new product that displaces established products by serving a market differently",
+    "the ability to produce new and useful ideas"
+   ],
+   "a": 1,
+   "s": "Process innovation: the introduction of a better way of producing or delivering a product. The other options describe Intellectual property, Disruptive innovation, Creativity.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Insurance?",
+   "o": [
+    "a contract that protects a business against specified losses in return for a premium",
+    "identifying, assessing and reducing the threats to a business",
+    "the quality of being honest and consistent in business dealings",
+    "a business's duty to act in the interest of society and the environment"
+   ],
+   "a": 0,
+   "s": "Insurance: a contract that protects a business against specified losses in return for a premium. The other options describe Risk management, Integrity, Corporate social responsibility.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Cooperative society.",
+   "o": [
+    "a business owned by two or more people who share profit and liability",
+    "an arrangement in which two or more parties pool resources for one project",
+    "a business owned and run by its members for their common benefit",
+    "the Nigerian body that registers companies and business names"
+   ],
+   "a": 2,
+   "s": "Cooperative society: a business owned and run by its members for their common benefit. The other options describe Partnership, Joint venture, Corporate Affairs Commission.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Product innovation.",
+   "o": [
+    "the introduction of a new or improved good or service",
+    "the introduction of a better way of producing or delivering a product",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "the introduction of a new or improved product, process or method"
+   ],
+   "a": 0,
+   "s": "Product innovation: the introduction of a new or improved good or service. The other options describe Process innovation, Innovation, Intellectual property.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Sole proprietorship?",
+   "o": [
+    "a business owned and run by one person who is personally liable for its debts",
+    "a business owned by two or more people who share profit and liability",
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "the Nigerian body that registers companies and business names"
+   ],
+   "a": 0,
+   "s": "Sole proprietorship: a business owned and run by one person who is personally liable for its debts. The other options describe Corporate Affairs Commission, Partnership, Limited liability company.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Forms of business ownership and registration in Nigeria, Sole proprietorship refers to",
+   "o": [
+    "the Nigerian body that registers companies and business names",
+    "a business owned and run by one person who is personally liable for its debts",
+    "the process of registering a trading name for a sole trader or partnership",
+    "a business owned by two or more people who share profit and liability"
+   ],
+   "a": 1,
+   "s": "Sole proprietorship: a business owned and run by one person who is personally liable for its debts. The other options describe Partnership, Corporate Affairs Commission, Business name registration.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Concepts of entrepreneurship and the entrepreneur, Creative destruction refers to",
+   "o": [
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "starting a business because there is no better option for earning a living",
+    "starting a business to take advantage of a gap or need seen in the market"
+   ],
+   "a": 0,
+   "s": "Creative destruction: Schumpeter's idea that new innovations replace old industries and methods. The other options describe Necessity entrepreneurship, Entrepreneurship, Opportunity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "Entrepreneur is best described as",
+   "o": [
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "a person who starts a business and takes on its risk in the hope of profit",
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "the process of identifying an opportunity and organising resources to create a new venture"
+   ],
+   "a": 1,
+   "s": "Entrepreneur: a person who starts a business and takes on its risk in the hope of profit. The other options describe Creative destruction, Entrepreneurship, Intrapreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Word-of-mouth marketing.",
+   "o": [
+    "dividing a market into groups of customers with similar needs",
+    "the combination of product, price, place and promotion used to reach customers",
+    "the buying and selling of goods and services over the internet",
+    "promotion that spreads when satisfied customers tell other people"
+   ],
+   "a": 3,
+   "s": "Word-of-mouth marketing: promotion that spreads when satisfied customers tell other people. The other options describe Market segmentation, E-commerce, Marketing mix.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "simple"
+  },
+  {
+   "q": "Cash flow statement is best described as",
+   "o": [
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "raising money by selling a share of ownership in the business",
+    "the money a business uses for its day-to-day operations",
+    "a record of the money that comes into and goes out of a business"
+   ],
+   "a": 3,
+   "s": "Cash flow statement: a record of the money that comes into and goes out of a business. The other options describe Working capital, Microfinance bank, Equity financing.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "In Opportunity identification and idea generation, Business opportunity is best described as",
+   "o": [
+    "an unmet need or gap in the market that can be turned into profit",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "the use of a customer's difficulty as the starting point for a business idea",
+    "the process of choosing the most workable ideas from a list of many"
+   ],
+   "a": 0,
+   "s": "Business opportunity: an unmet need or gap in the market that can be turned into profit. The other options describe Idea screening, SWOT analysis, Problem solving.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Opportunity entrepreneurship is best described as",
+   "o": [
+    "starting a business to take advantage of a gap or need seen in the market",
+    "starting a business because there is no better option for earning a living",
+    "the creation of new ventures or renewal inside an established company",
+    "Schumpeter's idea that new innovations replace old industries and methods"
+   ],
+   "a": 0,
+   "s": "Opportunity entrepreneurship: starting a business to take advantage of a gap or need seen in the market. The other options describe Necessity entrepreneurship, Creative destruction, Corporate entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Change agent?",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "a person who starts a business and takes on its risk in the hope of profit",
+    "a person who brings new ways of doing things into a community or market",
+    "starting a business because there is no better option for earning a living"
+   ],
+   "a": 2,
+   "s": "Change agent: a person who brings new ways of doing things into a community or market. The other options describe Entrepreneurship, Entrepreneur, Necessity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "Operations plan is best described as",
+   "o": [
+    "the short opening section that sums up the whole business plan",
+    "an estimate of future income, costs and profit contained in a business plan",
+    "the section that explains how a business will produce its goods or services",
+    "a written document that describes a business, its market, its operations and its finances"
+   ],
+   "a": 2,
+   "s": "Operations plan: the section that explains how a business will produce its goods or services. The other options describe Business plan, Executive summary, Financial projection.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Cash flow statement?",
+   "o": [
+    "the money needed to begin a business before it earns revenue",
+    "a record of the money that comes into and goes out of a business",
+    "the level of sales at which total revenue equals total cost",
+    "raising money by borrowing that must be repaid with interest"
+   ],
+   "a": 1,
+   "s": "Cash flow statement: a record of the money that comes into and goes out of a business. The other options describe Start-up capital, Debt financing, Break-even point.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Feasibility study?",
+   "o": [
+    "the use of a customer's difficulty as the starting point for a business idea",
+    "the process of choosing the most workable ideas from a list of many",
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "a need that existing products or services do not satisfy"
+   ],
+   "a": 2,
+   "s": "Feasibility study: an assessment of whether a business idea is practical and likely to succeed. The other options describe Problem solving, Market gap, Idea screening.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Joint venture.",
+   "o": [
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "an arrangement in which two or more parties pool resources for one project",
+    "the process of registering a trading name for a sole trader or partnership",
+    "the Nigerian body that registers companies and business names"
+   ],
+   "a": 1,
+   "s": "Joint venture: an arrangement in which two or more parties pool resources for one project. The other options describe Limited liability company, Business name registration, Corporate Affairs Commission.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Creative destruction.",
+   "o": [
+    "starting a business to take advantage of a gap or need seen in the market",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "starting a business because there is no better option for earning a living"
+   ],
+   "a": 2,
+   "s": "Creative destruction: Schumpeter's idea that new innovations replace old industries and methods. The other options describe Entrepreneurship, Opportunity entrepreneurship, Necessity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Entrepreneurship?",
+   "o": [
+    "starting a business because there is no better option for earning a living",
+    "a person who starts a business and takes on its risk in the hope of profit",
+    "starting a business to take advantage of a gap or need seen in the market",
+    "the process of identifying an opportunity and organising resources to create a new venture"
+   ],
+   "a": 3,
+   "s": "Entrepreneurship: the process of identifying an opportunity and organising resources to create a new venture. The other options describe Necessity entrepreneurship, Entrepreneur, Opportunity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "Business plan is best described as",
+   "o": [
+    "a written document that describes a business, its market, its operations and its finances",
+    "a short statement of why a business exists and what it does",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the short opening section that sums up the whole business plan"
+   ],
+   "a": 0,
+   "s": "Business plan: a written document that describes a business, its market, its operations and its finances. The other options describe Executive summary, Entrepreneurship, Mission statement.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Marketing plan.",
+   "o": [
+    "a written document that describes a business, its market, its operations and its finances",
+    "a short statement of why a business exists and what it does",
+    "the section that explains how a business will produce its goods or services",
+    "the part of a business plan that explains how customers will be reached"
+   ],
+   "a": 3,
+   "s": "Marketing plan: the part of a business plan that explains how customers will be reached. The other options describe Operations plan, Mission statement, Business plan.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Feasibility study.",
+   "o": [
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "the process of choosing the most workable ideas from a list of many",
+    "an unmet need or gap in the market that can be turned into profit"
+   ],
+   "a": 0,
+   "s": "Feasibility study: an assessment of whether a business idea is practical and likely to succeed. The other options describe Idea screening, SWOT analysis, Business opportunity.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Risk management.",
+   "o": [
+    "identifying, assessing and reducing the threats to a business",
+    "the moral principles that guide how a business behaves towards people",
+    "running a business in a way that meets present needs without harming the future",
+    "a business's duty to act in the interest of society and the environment"
+   ],
+   "a": 0,
+   "s": "Risk management: identifying, assessing and reducing the threats to a business. The other options describe Corporate social responsibility, Business ethics, Sustainability.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "Insurance is best described as",
+   "o": [
+    "identifying, assessing and reducing the threats to a business",
+    "a business's duty to act in the interest of society and the environment",
+    "the quality of being honest and consistent in business dealings",
+    "a contract that protects a business against specified losses in return for a premium"
+   ],
+   "a": 3,
+   "s": "Insurance: a contract that protects a business against specified losses in return for a premium. The other options describe Integrity, Risk management, Corporate social responsibility.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "In Opportunity identification and idea generation, Market gap is best described as",
+   "o": [
+    "an unmet need or gap in the market that can be turned into profit",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "a need that existing products or services do not satisfy",
+    "the use of a customer's difficulty as the starting point for a business idea"
+   ],
+   "a": 2,
+   "s": "Market gap: a need that existing products or services do not satisfy. The other options describe Problem solving, Business opportunity, SWOT analysis.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Marketing plan?",
+   "o": [
+    "the part of a business plan that explains how customers will be reached",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the section that explains how a business will produce its goods or services",
+    "a written document that describes a business, its market, its operations and its finances"
+   ],
+   "a": 0,
+   "s": "Marketing plan: the part of a business plan that explains how customers will be reached. The other options describe Entrepreneurship, Operations plan, Business plan.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Forms of business ownership and registration in Nigeria, Partnership refers to",
+   "o": [
+    "the Nigerian body that registers companies and business names",
+    "a business owned by two or more people who share profit and liability",
+    "a business owned and run by one person who is personally liable for its debts",
+    "a business owned and run by its members for their common benefit"
+   ],
+   "a": 1,
+   "s": "Partnership: a business owned by two or more people who share profit and liability. The other options describe Corporate Affairs Commission, Sole proprietorship, Cooperative society.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Partnership?",
+   "o": [
+    "an arrangement in which two or more parties pool resources for one project",
+    "the Nigerian body that registers companies and business names",
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "a business owned by two or more people who share profit and liability"
+   ],
+   "a": 3,
+   "s": "Partnership: a business owned by two or more people who share profit and liability. The other options describe Limited liability company, Joint venture, Corporate Affairs Commission.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "In Opportunity identification and idea generation, Problem solving is best described as",
+   "o": [
+    "a need that existing products or services do not satisfy",
+    "the use of a customer's difficulty as the starting point for a business idea",
+    "the process of choosing the most workable ideas from a list of many",
+    "the study of a venture's strengths, weaknesses, opportunities and threats"
+   ],
+   "a": 1,
+   "s": "Problem solving: the use of a customer's difficulty as the starting point for a business idea. The other options describe Idea screening, SWOT analysis, Market gap.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Intellectual property.",
+   "o": [
+    "the introduction of a new or improved good or service",
+    "the ability to produce new and useful ideas",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "the introduction of a new or improved product, process or method"
+   ],
+   "a": 2,
+   "s": "Intellectual property: creations of the mind that the law protects, such as patents and trademarks. The other options describe Creativity, Product innovation, Innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Necessity entrepreneurship.",
+   "o": [
+    "a person who starts a business and takes on its risk in the hope of profit",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the creation of new ventures or renewal inside an established company",
+    "starting a business because there is no better option for earning a living"
+   ],
+   "a": 3,
+   "s": "Necessity entrepreneurship: starting a business because there is no better option for earning a living. The other options describe Corporate entrepreneurship, Entrepreneurship, Entrepreneur.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "simple"
+  },
+  {
+   "q": "Break-even point is best described as",
+   "o": [
+    "the money needed to begin a business before it earns revenue",
+    "raising money by borrowing that must be repaid with interest",
+    "a record of the money that comes into and goes out of a business",
+    "the level of sales at which total revenue equals total cost"
+   ],
+   "a": 3,
+   "s": "Break-even point: the level of sales at which total revenue equals total cost. The other options describe Cash flow statement, Start-up capital, Debt financing.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Sustainability.",
+   "o": [
+    "a business's duty to act in the interest of society and the environment",
+    "identifying, assessing and reducing the threats to a business",
+    "running a business in a way that meets present needs without harming the future",
+    "a contract that protects a business against specified losses in return for a premium"
+   ],
+   "a": 2,
+   "s": "Sustainability: running a business in a way that meets present needs without harming the future. The other options describe Corporate social responsibility, Insurance, Risk management.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "In Innovation, creativity and technology in business, Intellectual property is best described as",
+   "o": [
+    "the ability to produce new and useful ideas",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "a new product that displaces established products by serving a market differently",
+    "an organisation that supports start-ups with space, advice and contacts"
+   ],
+   "a": 1,
+   "s": "Intellectual property: creations of the mind that the law protects, such as patents and trademarks. The other options describe Creativity, Disruptive innovation, Incubator.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Innovation, creativity and technology in business, Process innovation refers to",
+   "o": [
+    "the introduction of a new or improved product, process or method",
+    "the ability to produce new and useful ideas",
+    "the introduction of a better way of producing or delivering a product",
+    "a new product that displaces established products by serving a market differently"
+   ],
+   "a": 2,
+   "s": "Process innovation: the introduction of a better way of producing or delivering a product. The other options describe Creativity, Disruptive innovation, Innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Innovation, creativity and technology in business, Product innovation refers to",
+   "o": [
+    "an organisation that supports start-ups with space, advice and contacts",
+    "the introduction of a new or improved good or service",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "the introduction of a better way of producing or delivering a product"
+   ],
+   "a": 1,
+   "s": "Product innovation: the introduction of a new or improved good or service. The other options describe Process innovation, Intellectual property, Incubator.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Marketing and customer acquisition for small ventures, Marketing mix refers to",
+   "o": [
+    "promotion that spreads when satisfied customers tell other people",
+    "the combination of product, price, place and promotion used to reach customers",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "creating a name, symbol and image that identifies a product"
+   ],
+   "a": 1,
+   "s": "Marketing mix: the combination of product, price, place and promotion used to reach customers. The other options describe Branding, Entrepreneurship, Word-of-mouth marketing.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "simple"
+  },
+  {
+   "q": "In Forms of business ownership and registration in Nigeria, Sole proprietorship is best described as",
+   "o": [
+    "the process of registering a trading name for a sole trader or partnership",
+    "a business owned by two or more people who share profit and liability",
+    "the Nigerian body that registers companies and business names",
+    "a business owned and run by one person who is personally liable for its debts"
+   ],
+   "a": 3,
+   "s": "Sole proprietorship: a business owned and run by one person who is personally liable for its debts. The other options describe Partnership, Corporate Affairs Commission, Business name registration.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "In Small business finance and record keeping, Microfinance bank is best described as",
+   "o": [
+    "the level of sales at which total revenue equals total cost",
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "raising money by borrowing that must be repaid with interest",
+    "the money needed to begin a business before it earns revenue"
+   ],
+   "a": 1,
+   "s": "Microfinance bank: a financial institution that gives small loans to small businesses and low-income people. The other options describe Debt financing, Start-up capital, Break-even point.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Start-up capital?",
+   "o": [
+    "the money a business uses for its day-to-day operations",
+    "a record of the money that comes into and goes out of a business",
+    "the money needed to begin a business before it earns revenue",
+    "the level of sales at which total revenue equals total cost"
+   ],
+   "a": 2,
+   "s": "Start-up capital: the money needed to begin a business before it earns revenue. The other options describe Break-even point, Cash flow statement, Working capital.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Market gap?",
+   "o": [
+    "an unmet need or gap in the market that can be turned into profit",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "a need that existing products or services do not satisfy",
+    "an assessment of whether a business idea is practical and likely to succeed"
+   ],
+   "a": 2,
+   "s": "Market gap: a need that existing products or services do not satisfy. The other options describe Business opportunity, SWOT analysis, Feasibility study.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Innovation.",
+   "o": [
+    "an organisation that supports start-ups with space, advice and contacts",
+    "a new product that displaces established products by serving a market differently",
+    "the introduction of a new or improved good or service",
+    "the introduction of a new or improved product, process or method"
+   ],
+   "a": 3,
+   "s": "Innovation: the introduction of a new or improved product, process or method. The other options describe Incubator, Product innovation, Disruptive innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Forms of business ownership and registration in Nigeria, Limited liability company refers to",
+   "o": [
+    "the process of registering a trading name for a sole trader or partnership",
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "a business owned and run by its members for their common benefit",
+    "a business owned by two or more people who share profit and liability"
+   ],
+   "a": 1,
+   "s": "Limited liability company: a company whose owners are not personally liable for its debts beyond their shares. The other options describe Business name registration, Partnership, Cooperative society.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Problem solving is best described as",
+   "o": [
+    "the use of a customer's difficulty as the starting point for a business idea",
+    "a group method of producing many ideas without judging them at first",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "the process of choosing the most workable ideas from a list of many"
+   ],
+   "a": 0,
+   "s": "Problem solving: the use of a customer's difficulty as the starting point for a business idea. The other options describe SWOT analysis, Idea screening, Brainstorming.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Intellectual property is best described as",
+   "o": [
+    "the introduction of a new or improved product, process or method",
+    "the ability to produce new and useful ideas",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "the introduction of a better way of producing or delivering a product"
+   ],
+   "a": 2,
+   "s": "Intellectual property: creations of the mind that the law protects, such as patents and trademarks. The other options describe Process innovation, Innovation, Creativity.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Corporate social responsibility?",
+   "o": [
+    "a contract that protects a business against specified losses in return for a premium",
+    "the quality of being honest and consistent in business dealings",
+    "the moral principles that guide how a business behaves towards people",
+    "a business's duty to act in the interest of society and the environment"
+   ],
+   "a": 3,
+   "s": "Corporate social responsibility: a business's duty to act in the interest of society and the environment. The other options describe Integrity, Insurance, Business ethics.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Opportunity identification and idea generation, Market gap refers to",
+   "o": [
+    "a need that existing products or services do not satisfy",
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "an unmet need or gap in the market that can be turned into profit",
+    "the study of a venture's strengths, weaknesses, opportunities and threats"
+   ],
+   "a": 0,
+   "s": "Market gap: a need that existing products or services do not satisfy. The other options describe SWOT analysis, Business opportunity, Feasibility study.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "E-commerce is best described as",
+   "o": [
+    "the combination of product, price, place and promotion used to reach customers",
+    "dividing a market into groups of customers with similar needs",
+    "the group of customers a business aims to serve",
+    "the buying and selling of goods and services over the internet"
+   ],
+   "a": 3,
+   "s": "E-commerce: the buying and selling of goods and services over the internet. The other options describe Marketing mix, Target market, Market segmentation.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "simple"
+  },
+  {
+   "q": "In Innovation, creativity and technology in business, Incubator is best described as",
+   "o": [
+    "the introduction of a better way of producing or delivering a product",
+    "an organisation that supports start-ups with space, advice and contacts",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "the introduction of a new or improved product, process or method"
+   ],
+   "a": 1,
+   "s": "Incubator: an organisation that supports start-ups with space, advice and contacts. The other options describe Intellectual property, Process innovation, Innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "In Small business finance and record keeping, Equity financing is best described as",
+   "o": [
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "the money a business uses for its day-to-day operations",
+    "the money needed to begin a business before it earns revenue",
+    "raising money by selling a share of ownership in the business"
+   ],
+   "a": 3,
+   "s": "Equity financing: raising money by selling a share of ownership in the business. The other options describe Working capital, Microfinance bank, Start-up capital.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Idea screening.",
+   "o": [
+    "the process of choosing the most workable ideas from a list of many",
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "an unmet need or gap in the market that can be turned into profit"
+   ],
+   "a": 0,
+   "s": "Idea screening: the process of choosing the most workable ideas from a list of many. The other options describe Business opportunity, Feasibility study, SWOT analysis.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Business opportunity is best described as",
+   "o": [
+    "a need that existing products or services do not satisfy",
+    "the process of choosing the most workable ideas from a list of many",
+    "a group method of producing many ideas without judging them at first",
+    "an unmet need or gap in the market that can be turned into profit"
+   ],
+   "a": 3,
+   "s": "Business opportunity: an unmet need or gap in the market that can be turned into profit. The other options describe Idea screening, Brainstorming, Market gap.",
+   "t": "Opportunity identification and idea generation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Operations plan.",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "an estimate of future income, costs and profit contained in a business plan",
+    "a short statement of why a business exists and what it does",
+    "the section that explains how a business will produce its goods or services"
+   ],
+   "a": 3,
+   "s": "Operations plan: the section that explains how a business will produce its goods or services. The other options describe Entrepreneurship, Financial projection, Mission statement.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Working capital.",
+   "o": [
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "the level of sales at which total revenue equals total cost",
+    "the money a business uses for its day-to-day operations",
+    "a record of the money that comes into and goes out of a business"
+   ],
+   "a": 2,
+   "s": "Working capital: the money a business uses for its day-to-day operations. The other options describe Microfinance bank, Cash flow statement, Break-even point.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Business planning and the business plan, Executive summary refers to",
+   "o": [
+    "the short opening section that sums up the whole business plan",
+    "a written document that describes a business, its market, its operations and its finances",
+    "a short statement of why a business exists and what it does",
+    "the section that explains how a business will produce its goods or services"
+   ],
+   "a": 0,
+   "s": "Executive summary: the short opening section that sums up the whole business plan. The other options describe Mission statement, Operations plan, Business plan.",
+   "t": "Business planning and the business plan",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Forms of business ownership and registration in Nigeria, Corporate Affairs Commission refers to",
+   "o": [
+    "an arrangement in which two or more parties pool resources for one project",
+    "the Nigerian body that registers companies and business names",
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "a business owned and run by its members for their common benefit"
+   ],
+   "a": 1,
+   "s": "Corporate Affairs Commission: the Nigerian body that registers companies and business names. The other options describe Joint venture, Cooperative society, Limited liability company.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Profit.",
+   "o": [
+    "the money needed to begin a business before it earns revenue",
+    "the amount left after all costs are deducted from revenue",
+    "raising money by borrowing that must be repaid with interest",
+    "raising money by selling a share of ownership in the business"
+   ],
+   "a": 1,
+   "s": "Profit: the amount left after all costs are deducted from revenue. The other options describe Equity financing, Debt financing, Start-up capital.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Working capital is best described as",
+   "o": [
+    "raising money by selling a share of ownership in the business",
+    "raising money by borrowing that must be repaid with interest",
+    "the money needed to begin a business before it earns revenue",
+    "the money a business uses for its day-to-day operations"
+   ],
+   "a": 3,
+   "s": "Working capital: the money a business uses for its day-to-day operations. The other options describe Debt financing, Start-up capital, Equity financing.",
+   "t": "Small business finance and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Creativity.",
+   "o": [
+    "the introduction of a new or improved product, process or method",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "the introduction of a new or improved good or service",
+    "the ability to produce new and useful ideas"
+   ],
+   "a": 3,
+   "s": "Creativity: the ability to produce new and useful ideas. The other options describe Intellectual property, Product innovation, Innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "simple"
+  },
+  {
+   "q": "In Business planning and the business plan, Executive summary is best described as",
+   "o": [
+    "an estimate of future income, costs and profit contained in a business plan",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the part of a business plan that explains how customers will be reached",
+    "the short opening section that sums up the whole business plan"
+   ],
+   "a": 3,
+   "s": "Executive summary: the short opening section that sums up the whole business plan. The other options describe Entrepreneurship, Financial projection, Marketing plan.",
+   "t": "Business planning and the business plan",
+   "d": "medium"
+  },
+  {
+   "q": "Corporate Affairs Commission is best described as",
+   "o": [
+    "the Nigerian body that registers companies and business names",
+    "a business owned and run by its members for their common benefit",
+    "the process of registering a trading name for a sole trader or partnership",
+    "a business owned and run by one person who is personally liable for its debts"
+   ],
+   "a": 0,
+   "s": "Corporate Affairs Commission: the Nigerian body that registers companies and business names. The other options describe Cooperative society, Sole proprietorship, Business name registration.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "In Business ethics, risk and sustainability, Integrity is best described as",
+   "o": [
+    "a business's duty to act in the interest of society and the environment",
+    "the quality of being honest and consistent in business dealings",
+    "running a business in a way that meets present needs without harming the future",
+    "the moral principles that guide how a business behaves towards people"
+   ],
+   "a": 1,
+   "s": "Integrity: the quality of being honest and consistent in business dealings. The other options describe Sustainability, Business ethics, Corporate social responsibility.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "medium"
+  },
+  {
+   "q": "In Marketing and customer acquisition for small ventures, Word-of-mouth marketing is best described as",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "promotion that spreads when satisfied customers tell other people",
+    "dividing a market into groups of customers with similar needs",
+    "creating a name, symbol and image that identifies a product"
+   ],
+   "a": 1,
+   "s": "Word-of-mouth marketing: promotion that spreads when satisfied customers tell other people. The other options describe Market segmentation, Branding, Entrepreneurship.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Opportunity entrepreneurship.",
+   "o": [
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "starting a business to take advantage of a gap or need seen in the market",
+    "the process of identifying an opportunity and organising resources to create a new venture"
+   ],
+   "a": 2,
+   "s": "Opportunity entrepreneurship: starting a business to take advantage of a gap or need seen in the market. The other options describe Intrapreneurship, Entrepreneurship, Creative destruction.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Marketing mix.",
+   "o": [
+    "dividing a market into groups of customers with similar needs",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the combination of product, price, place and promotion used to reach customers",
+    "creating a name, symbol and image that identifies a product"
+   ],
+   "a": 2,
+   "s": "Marketing mix: the combination of product, price, place and promotion used to reach customers. The other options describe Branding, Entrepreneurship, Market segmentation.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Branding.",
+   "o": [
+    "the buying and selling of goods and services over the internet",
+    "dividing a market into groups of customers with similar needs",
+    "promotion that spreads when satisfied customers tell other people",
+    "creating a name, symbol and image that identifies a product"
+   ],
+   "a": 3,
+   "s": "Branding: creating a name, symbol and image that identifies a product. The other options describe Market segmentation, E-commerce, Word-of-mouth marketing.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "Risk-taker is best described as",
+   "o": [
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "the characteristic of accepting uncertainty in the hope of a return",
+    "starting a business because there is no better option for earning a living",
+    "a person who starts a business and takes on its risk in the hope of profit"
+   ],
+   "a": 1,
+   "s": "Risk-taker: the characteristic of accepting uncertainty in the hope of a return. The other options describe Intrapreneurship, Necessity entrepreneurship, Entrepreneur.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes SWOT analysis?",
+   "o": [
+    "a group method of producing many ideas without judging them at first",
+    "a need that existing products or services do not satisfy",
+    "an unmet need or gap in the market that can be turned into profit",
+    "the study of a venture's strengths, weaknesses, opportunities and threats"
+   ],
+   "a": 3,
+   "s": "SWOT analysis: the study of a venture's strengths, weaknesses, opportunities and threats. The other options describe Business opportunity, Market gap, Brainstorming.",
+   "t": "Opportunity identification and idea generation",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains SWOT analysis.",
+   "o": [
+    "an unmet need or gap in the market that can be turned into profit",
+    "the process of choosing the most workable ideas from a list of many",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "the use of a customer's difficulty as the starting point for a business idea"
+   ],
+   "a": 2,
+   "s": "SWOT analysis: the study of a venture's strengths, weaknesses, opportunities and threats. The other options describe Business opportunity, Idea screening, Problem solving.",
+   "t": "Opportunity identification and idea generation",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains E-commerce.",
+   "o": [
+    "the combination of product, price, place and promotion used to reach customers",
+    "creating a name, symbol and image that identifies a product",
+    "promotion that spreads when satisfied customers tell other people",
+    "the buying and selling of goods and services over the internet"
+   ],
+   "a": 3,
+   "s": "E-commerce: the buying and selling of goods and services over the internet. The other options describe Word-of-mouth marketing, Marketing mix, Branding.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Small business finance and record keeping, Break-even point refers to",
+   "o": [
+    "the level of sales at which total revenue equals total cost",
+    "raising money by borrowing that must be repaid with interest",
+    "a record of the money that comes into and goes out of a business",
+    "the money a business uses for its day-to-day operations"
+   ],
+   "a": 0,
+   "s": "Break-even point: the level of sales at which total revenue equals total cost. The other options describe Debt financing, Working capital, Cash flow statement.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Start-up capital.",
+   "o": [
+    "raising money by borrowing that must be repaid with interest",
+    "the level of sales at which total revenue equals total cost",
+    "the money needed to begin a business before it earns revenue",
+    "raising money by selling a share of ownership in the business"
+   ],
+   "a": 2,
+   "s": "Start-up capital: the money needed to begin a business before it earns revenue. The other options describe Equity financing, Debt financing, Break-even point.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "In Small business finance and record keeping, Debt financing is best described as",
+   "o": [
+    "the money a business uses for its day-to-day operations",
+    "raising money by borrowing that must be repaid with interest",
+    "a record of the money that comes into and goes out of a business",
+    "raising money by selling a share of ownership in the business"
+   ],
+   "a": 1,
+   "s": "Debt financing: raising money by borrowing that must be repaid with interest. The other options describe Equity financing, Working capital, Cash flow statement.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Corporate entrepreneurship is best described as",
+   "o": [
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "the creation of new ventures or renewal inside an established company",
+    "starting a business because there is no better option for earning a living",
+    "Schumpeter's idea that new innovations replace old industries and methods"
+   ],
+   "a": 1,
+   "s": "Corporate entrepreneurship: the creation of new ventures or renewal inside an established company. The other options describe Intrapreneurship, Creative destruction, Necessity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Insurance.",
+   "o": [
+    "a contract that protects a business against specified losses in return for a premium",
+    "identifying, assessing and reducing the threats to a business",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "running a business in a way that meets present needs without harming the future"
+   ],
+   "a": 0,
+   "s": "Insurance: a contract that protects a business against specified losses in return for a premium. The other options describe Entrepreneurship, Risk management, Sustainability.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "medium"
+  },
+  {
+   "q": "Target market is best described as",
+   "o": [
+    "creating a name, symbol and image that identifies a product",
+    "the group of customers a business aims to serve",
+    "the buying and selling of goods and services over the internet",
+    "promotion that spreads when satisfied customers tell other people"
+   ],
+   "a": 1,
+   "s": "Target market: the group of customers a business aims to serve. The other options describe Word-of-mouth marketing, E-commerce, Branding.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Joint venture.",
+   "o": [
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "a business owned by two or more people who share profit and liability",
+    "an arrangement in which two or more parties pool resources for one project",
+    "a business owned and run by one person who is personally liable for its debts"
+   ],
+   "a": 2,
+   "s": "Joint venture: an arrangement in which two or more parties pool resources for one project. The other options describe Limited liability company, Sole proprietorship, Partnership.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Marketing and customer acquisition for small ventures, Target market refers to",
+   "o": [
+    "creating a name, symbol and image that identifies a product",
+    "dividing a market into groups of customers with similar needs",
+    "the group of customers a business aims to serve",
+    "the process of identifying an opportunity and organising resources to create a new venture"
+   ],
+   "a": 2,
+   "s": "Target market: the group of customers a business aims to serve. The other options describe Entrepreneurship, Market segmentation, Branding.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Business ethics?",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "a business's duty to act in the interest of society and the environment",
+    "a contract that protects a business against specified losses in return for a premium",
+    "the moral principles that guide how a business behaves towards people"
+   ],
+   "a": 3,
+   "s": "Business ethics: the moral principles that guide how a business behaves towards people. The other options describe Corporate social responsibility, Entrepreneurship, Insurance.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "medium"
+  },
+  {
+   "q": "Market segmentation is best described as",
+   "o": [
+    "the group of customers a business aims to serve",
+    "dividing a market into groups of customers with similar needs",
+    "creating a name, symbol and image that identifies a product",
+    "the process of identifying an opportunity and organising resources to create a new venture"
+   ],
+   "a": 1,
+   "s": "Market segmentation: dividing a market into groups of customers with similar needs. The other options describe Entrepreneurship, Target market, Branding.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "In Opportunity identification and idea generation, Idea screening is best described as",
+   "o": [
+    "the process of choosing the most workable ideas from a list of many",
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "a group method of producing many ideas without judging them at first",
+    "an unmet need or gap in the market that can be turned into profit"
+   ],
+   "a": 0,
+   "s": "Idea screening: the process of choosing the most workable ideas from a list of many. The other options describe Feasibility study, Brainstorming, Business opportunity.",
+   "t": "Opportunity identification and idea generation",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Business name registration.",
+   "o": [
+    "a business owned by two or more people who share profit and liability",
+    "the Nigerian body that registers companies and business names",
+    "the process of registering a trading name for a sole trader or partnership",
+    "a business owned and run by one person who is personally liable for its debts"
+   ],
+   "a": 2,
+   "s": "Business name registration: the process of registering a trading name for a sole trader or partnership. The other options describe Corporate Affairs Commission, Partnership, Sole proprietorship.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Disruptive innovation?",
+   "o": [
+    "a new product that displaces established products by serving a market differently",
+    "the introduction of a new or improved product, process or method",
+    "the introduction of a new or improved good or service",
+    "the introduction of a better way of producing or delivering a product"
+   ],
+   "a": 0,
+   "s": "Disruptive innovation: a new product that displaces established products by serving a market differently. The other options describe Process innovation, Innovation, Product innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Profit.",
+   "o": [
+    "the amount left after all costs are deducted from revenue",
+    "the money a business uses for its day-to-day operations",
+    "raising money by borrowing that must be repaid with interest",
+    "the money needed to begin a business before it earns revenue"
+   ],
+   "a": 0,
+   "s": "Profit: the amount left after all costs are deducted from revenue. The other options describe Debt financing, Start-up capital, Working capital.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Entrepreneur.",
+   "o": [
+    "a person who starts a business and takes on its risk in the hope of profit",
+    "starting a business to take advantage of a gap or need seen in the market",
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "the process of identifying an opportunity and organising resources to create a new venture"
+   ],
+   "a": 0,
+   "s": "Entrepreneur: a person who starts a business and takes on its risk in the hope of profit. The other options describe Intrapreneurship, Opportunity entrepreneurship, Entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "In Innovation, creativity and technology in business, Creativity is best described as",
+   "o": [
+    "the ability to produce new and useful ideas",
+    "the introduction of a new or improved product, process or method",
+    "a new product that displaces established products by serving a market differently",
+    "an organisation that supports start-ups with space, advice and contacts"
+   ],
+   "a": 0,
+   "s": "Creativity: the ability to produce new and useful ideas. The other options describe Incubator, Innovation, Disruptive innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "In Innovation, creativity and technology in business, Product innovation is best described as",
+   "o": [
+    "the ability to produce new and useful ideas",
+    "creations of the mind that the law protects, such as patents and trademarks",
+    "the introduction of a new or improved good or service",
+    "an organisation that supports start-ups with space, advice and contacts"
+   ],
+   "a": 2,
+   "s": "Product innovation: the introduction of a new or improved good or service. The other options describe Creativity, Intellectual property, Incubator.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Brainstorming?",
+   "o": [
+    "the process of choosing the most workable ideas from a list of many",
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "a group method of producing many ideas without judging them at first"
+   ],
+   "a": 3,
+   "s": "Brainstorming: a group method of producing many ideas without judging them at first. The other options describe SWOT analysis, Feasibility study, Idea screening.",
+   "t": "Opportunity identification and idea generation",
+   "d": "medium"
+  },
+  {
+   "q": "In Forms of business ownership and registration in Nigeria, Cooperative society is best described as",
+   "o": [
+    "a business owned by two or more people who share profit and liability",
+    "a business owned and run by its members for their common benefit",
+    "an arrangement in which two or more parties pool resources for one project",
+    "a company whose owners are not personally liable for its debts beyond their shares"
+   ],
+   "a": 1,
+   "s": "Cooperative society: a business owned and run by its members for their common benefit. The other options describe Partnership, Joint venture, Limited liability company.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "In Small business finance and record keeping, Working capital is best described as",
+   "o": [
+    "the level of sales at which total revenue equals total cost",
+    "raising money by selling a share of ownership in the business",
+    "raising money by borrowing that must be repaid with interest",
+    "the money a business uses for its day-to-day operations"
+   ],
+   "a": 3,
+   "s": "Working capital: the money a business uses for its day-to-day operations. The other options describe Equity financing, Debt financing, Break-even point.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "In Marketing and customer acquisition for small ventures, Market segmentation is best described as",
+   "o": [
+    "the buying and selling of goods and services over the internet",
+    "dividing a market into groups of customers with similar needs",
+    "the combination of product, price, place and promotion used to reach customers",
+    "creating a name, symbol and image that identifies a product"
+   ],
+   "a": 1,
+   "s": "Market segmentation: dividing a market into groups of customers with similar needs. The other options describe Marketing mix, E-commerce, Branding.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "Sustainability is best described as",
+   "o": [
+    "a business's duty to act in the interest of society and the environment",
+    "running a business in a way that meets present needs without harming the future",
+    "the moral principles that guide how a business behaves towards people",
+    "the quality of being honest and consistent in business dealings"
+   ],
+   "a": 1,
+   "s": "Sustainability: running a business in a way that meets present needs without harming the future. The other options describe Corporate social responsibility, Integrity, Business ethics.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "medium"
+  },
+  {
+   "q": "Creative destruction is best described as",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "a person who starts a business and takes on its risk in the hope of profit",
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "Schumpeter's idea that new innovations replace old industries and methods"
+   ],
+   "a": 3,
+   "s": "Creative destruction: Schumpeter's idea that new innovations replace old industries and methods. The other options describe Intrapreneurship, Entrepreneur, Entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Corporate entrepreneurship.",
+   "o": [
+    "starting a business because there is no better option for earning a living",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the creation of new ventures or renewal inside an established company",
+    "starting a business to take advantage of a gap or need seen in the market"
+   ],
+   "a": 2,
+   "s": "Corporate entrepreneurship: the creation of new ventures or renewal inside an established company. The other options describe Entrepreneurship, Opportunity entrepreneurship, Necessity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Partnership.",
+   "o": [
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "an arrangement in which two or more parties pool resources for one project",
+    "a business owned by two or more people who share profit and liability",
+    "a business owned and run by one person who is personally liable for its debts"
+   ],
+   "a": 2,
+   "s": "Partnership: a business owned by two or more people who share profit and liability. The other options describe Sole proprietorship, Limited liability company, Joint venture.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Business ethics is best described as",
+   "o": [
+    "the moral principles that guide how a business behaves towards people",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "running a business in a way that meets present needs without harming the future",
+    "a contract that protects a business against specified losses in return for a premium"
+   ],
+   "a": 0,
+   "s": "Business ethics: the moral principles that guide how a business behaves towards people. The other options describe Sustainability, Entrepreneurship, Insurance.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "medium"
+  },
+  {
+   "q": "In Business ethics, risk and sustainability, Risk management is best described as",
+   "o": [
+    "running a business in a way that meets present needs without harming the future",
+    "identifying, assessing and reducing the threats to a business",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the moral principles that guide how a business behaves towards people"
+   ],
+   "a": 1,
+   "s": "Risk management: identifying, assessing and reducing the threats to a business. The other options describe Entrepreneurship, Sustainability, Business ethics.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Cooperative society.",
+   "o": [
+    "an arrangement in which two or more parties pool resources for one project",
+    "a business owned by two or more people who share profit and liability",
+    "a business owned and run by its members for their common benefit",
+    "a business owned and run by one person who is personally liable for its debts"
+   ],
+   "a": 2,
+   "s": "Cooperative society: a business owned and run by its members for their common benefit. The other options describe Partnership, Joint venture, Sole proprietorship.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Limited liability company?",
+   "o": [
+    "a business owned by two or more people who share profit and liability",
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "the process of registering a trading name for a sole trader or partnership",
+    "a business owned and run by its members for their common benefit"
+   ],
+   "a": 1,
+   "s": "Limited liability company: a company whose owners are not personally liable for its debts beyond their shares. The other options describe Cooperative society, Business name registration, Partnership.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Business plan.",
+   "o": [
+    "the short opening section that sums up the whole business plan",
+    "an estimate of future income, costs and profit contained in a business plan",
+    "the section that explains how a business will produce its goods or services",
+    "a written document that describes a business, its market, its operations and its finances"
+   ],
+   "a": 3,
+   "s": "Business plan: a written document that describes a business, its market, its operations and its finances. The other options describe Financial projection, Executive summary, Operations plan.",
+   "t": "Business planning and the business plan",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Cash flow statement.",
+   "o": [
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "the level of sales at which total revenue equals total cost",
+    "a record of the money that comes into and goes out of a business",
+    "raising money by selling a share of ownership in the business"
+   ],
+   "a": 2,
+   "s": "Cash flow statement: a record of the money that comes into and goes out of a business. The other options describe Equity financing, Break-even point, Microfinance bank.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "In Business ethics, risk and sustainability, Business ethics is best described as",
+   "o": [
+    "running a business in a way that meets present needs without harming the future",
+    "the moral principles that guide how a business behaves towards people",
+    "a contract that protects a business against specified losses in return for a premium",
+    "the quality of being honest and consistent in business dealings"
+   ],
+   "a": 1,
+   "s": "Business ethics: the moral principles that guide how a business behaves towards people. The other options describe Integrity, Insurance, Sustainability.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Corporate social responsibility.",
+   "o": [
+    "running a business in a way that meets present needs without harming the future",
+    "a business's duty to act in the interest of society and the environment",
+    "the quality of being honest and consistent in business dealings",
+    "a contract that protects a business against specified losses in return for a premium"
+   ],
+   "a": 1,
+   "s": "Corporate social responsibility: a business's duty to act in the interest of society and the environment. The other options describe Integrity, Insurance, Sustainability.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "medium"
+  },
+  {
+   "q": "In Opportunity identification and idea generation, Brainstorming is best described as",
+   "o": [
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "a group method of producing many ideas without judging them at first",
+    "an unmet need or gap in the market that can be turned into profit",
+    "an assessment of whether a business idea is practical and likely to succeed"
+   ],
+   "a": 1,
+   "s": "Brainstorming: a group method of producing many ideas without judging them at first. The other options describe SWOT analysis, Feasibility study, Business opportunity.",
+   "t": "Opportunity identification and idea generation",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Concepts of entrepreneurship and the entrepreneur, Change agent refers to",
+   "o": [
+    "a person who brings new ways of doing things into a community or market",
+    "the creation of new ventures or renewal inside an established company",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation"
+   ],
+   "a": 0,
+   "s": "Change agent: a person who brings new ways of doing things into a community or market. The other options describe Entrepreneurship, Corporate entrepreneurship, Intrapreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Risk-taker.",
+   "o": [
+    "a person who starts a business and takes on its risk in the hope of profit",
+    "the characteristic of accepting uncertainty in the hope of a return",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "Schumpeter's idea that new innovations replace old industries and methods"
+   ],
+   "a": 1,
+   "s": "Risk-taker: the characteristic of accepting uncertainty in the hope of a return. The other options describe Entrepreneurship, Entrepreneur, Creative destruction.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Market segmentation.",
+   "o": [
+    "dividing a market into groups of customers with similar needs",
+    "the buying and selling of goods and services over the internet",
+    "promotion that spreads when satisfied customers tell other people",
+    "the group of customers a business aims to serve"
+   ],
+   "a": 0,
+   "s": "Market segmentation: dividing a market into groups of customers with similar needs. The other options describe Target market, Word-of-mouth marketing, E-commerce.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Innovation, creativity and technology in business, Disruptive innovation refers to",
+   "o": [
+    "the introduction of a new or improved product, process or method",
+    "the introduction of a better way of producing or delivering a product",
+    "a new product that displaces established products by serving a market differently",
+    "the ability to produce new and useful ideas"
+   ],
+   "a": 2,
+   "s": "Disruptive innovation: a new product that displaces established products by serving a market differently. The other options describe Process innovation, Creativity, Innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Corporate Affairs Commission?",
+   "o": [
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "a business owned and run by one person who is personally liable for its debts",
+    "a business owned and run by its members for their common benefit",
+    "the Nigerian body that registers companies and business names"
+   ],
+   "a": 3,
+   "s": "Corporate Affairs Commission: the Nigerian body that registers companies and business names. The other options describe Cooperative society, Sole proprietorship, Limited liability company.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Equity financing is best described as",
+   "o": [
+    "raising money by selling a share of ownership in the business",
+    "a record of the money that comes into and goes out of a business",
+    "the money a business uses for its day-to-day operations",
+    "the money needed to begin a business before it earns revenue"
+   ],
+   "a": 0,
+   "s": "Equity financing: raising money by selling a share of ownership in the business. The other options describe Cash flow statement, Working capital, Start-up capital.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Business planning and the business plan, Mission statement refers to",
+   "o": [
+    "the part of a business plan that explains how customers will be reached",
+    "the section that explains how a business will produce its goods or services",
+    "a short statement of why a business exists and what it does",
+    "a written document that describes a business, its market, its operations and its finances"
+   ],
+   "a": 2,
+   "s": "Mission statement: a short statement of why a business exists and what it does. The other options describe Operations plan, Marketing plan, Business plan.",
+   "t": "Business planning and the business plan",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Branding.",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the group of customers a business aims to serve",
+    "creating a name, symbol and image that identifies a product",
+    "promotion that spreads when satisfied customers tell other people"
+   ],
+   "a": 2,
+   "s": "Branding: creating a name, symbol and image that identifies a product. The other options describe Target market, Entrepreneurship, Word-of-mouth marketing.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "Microfinance bank is best described as",
+   "o": [
+    "raising money by selling a share of ownership in the business",
+    "raising money by borrowing that must be repaid with interest",
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "the money a business uses for its day-to-day operations"
+   ],
+   "a": 2,
+   "s": "Microfinance bank: a financial institution that gives small loans to small businesses and low-income people. The other options describe Equity financing, Debt financing, Working capital.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Incubator is best described as",
+   "o": [
+    "a new product that displaces established products by serving a market differently",
+    "the introduction of a new or improved product, process or method",
+    "the introduction of a better way of producing or delivering a product",
+    "an organisation that supports start-ups with space, advice and contacts"
+   ],
+   "a": 3,
+   "s": "Incubator: an organisation that supports start-ups with space, advice and contacts. The other options describe Process innovation, Disruptive innovation, Innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Concepts of entrepreneurship and the entrepreneur, Opportunity entrepreneurship refers to",
+   "o": [
+    "starting a business to take advantage of a gap or need seen in the market",
+    "starting a business because there is no better option for earning a living",
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "the creation of new ventures or renewal inside an established company"
+   ],
+   "a": 0,
+   "s": "Opportunity entrepreneurship: starting a business to take advantage of a gap or need seen in the market. The other options describe Corporate entrepreneurship, Necessity entrepreneurship, Intrapreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Process innovation is best described as",
+   "o": [
+    "a new product that displaces established products by serving a market differently",
+    "the introduction of a better way of producing or delivering a product",
+    "the introduction of a new or improved product, process or method",
+    "the ability to produce new and useful ideas"
+   ],
+   "a": 1,
+   "s": "Process innovation: the introduction of a better way of producing or delivering a product. The other options describe Innovation, Disruptive innovation, Creativity.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "In Small business finance and record keeping, Profit is best described as",
+   "o": [
+    "the amount left after all costs are deducted from revenue",
+    "raising money by selling a share of ownership in the business",
+    "the money needed to begin a business before it earns revenue",
+    "a record of the money that comes into and goes out of a business"
+   ],
+   "a": 0,
+   "s": "Profit: the amount left after all costs are deducted from revenue. The other options describe Start-up capital, Equity financing, Cash flow statement.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Necessity entrepreneurship.",
+   "o": [
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "starting a business because there is no better option for earning a living",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "starting a business to take advantage of a gap or need seen in the market"
+   ],
+   "a": 1,
+   "s": "Necessity entrepreneurship: starting a business because there is no better option for earning a living. The other options describe Creative destruction, Opportunity entrepreneurship, Entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Financial projection is best described as",
+   "o": [
+    "an estimate of future income, costs and profit contained in a business plan",
+    "the short opening section that sums up the whole business plan",
+    "the part of a business plan that explains how customers will be reached",
+    "a short statement of why a business exists and what it does"
+   ],
+   "a": 0,
+   "s": "Financial projection: an estimate of future income, costs and profit contained in a business plan. The other options describe Marketing plan, Executive summary, Mission statement.",
+   "t": "Business planning and the business plan",
+   "d": "medium"
+  },
+  {
+   "q": "In Concepts of entrepreneurship and the entrepreneur, Change agent is best described as",
+   "o": [
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "a person who brings new ways of doing things into a community or market",
+    "a person who starts a business and takes on its risk in the hope of profit"
+   ],
+   "a": 2,
+   "s": "Change agent: a person who brings new ways of doing things into a community or market. The other options describe Creative destruction, Intrapreneurship, Entrepreneur.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Feasibility study.",
+   "o": [
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "the use of a customer's difficulty as the starting point for a business idea",
+    "a need that existing products or services do not satisfy",
+    "the process of choosing the most workable ideas from a list of many"
+   ],
+   "a": 0,
+   "s": "Feasibility study: an assessment of whether a business idea is practical and likely to succeed. The other options describe Market gap, Idea screening, Problem solving.",
+   "t": "Opportunity identification and idea generation",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Intrapreneurship.",
+   "o": [
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "the creation of new ventures or renewal inside an established company"
+   ],
+   "a": 0,
+   "s": "Intrapreneurship: entrepreneurial behaviour carried out by an employee inside an existing organisation. The other options describe Creative destruction, Corporate entrepreneurship, Entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Business name registration is best described as",
+   "o": [
+    "an arrangement in which two or more parties pool resources for one project",
+    "the process of registering a trading name for a sole trader or partnership",
+    "the Nigerian body that registers companies and business names",
+    "a business owned and run by its members for their common benefit"
+   ],
+   "a": 1,
+   "s": "Business name registration: the process of registering a trading name for a sole trader or partnership. The other options describe Cooperative society, Joint venture, Corporate Affairs Commission.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Limited liability company is best described as",
+   "o": [
+    "the process of registering a trading name for a sole trader or partnership",
+    "a business owned and run by one person who is personally liable for its debts",
+    "a business owned by two or more people who share profit and liability",
+    "a company whose owners are not personally liable for its debts beyond their shares"
+   ],
+   "a": 3,
+   "s": "Limited liability company: a company whose owners are not personally liable for its debts beyond their shares. The other options describe Business name registration, Sole proprietorship, Partnership.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Innovation, creativity and technology in business, Creativity refers to",
+   "o": [
+    "a new product that displaces established products by serving a market differently",
+    "the introduction of a new or improved good or service",
+    "the ability to produce new and useful ideas",
+    "the introduction of a new or improved product, process or method"
+   ],
+   "a": 2,
+   "s": "Creativity: the ability to produce new and useful ideas. The other options describe Disruptive innovation, Product innovation, Innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Idea screening?",
+   "o": [
+    "the study of a venture's strengths, weaknesses, opportunities and threats",
+    "the process of choosing the most workable ideas from a list of many",
+    "a group method of producing many ideas without judging them at first",
+    "an unmet need or gap in the market that can be turned into profit"
+   ],
+   "a": 1,
+   "s": "Idea screening: the process of choosing the most workable ideas from a list of many. The other options describe SWOT analysis, Brainstorming, Business opportunity.",
+   "t": "Opportunity identification and idea generation",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Entrepreneurship.",
+   "o": [
+    "the creation of new ventures or renewal inside an established company",
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "a person who starts a business and takes on its risk in the hope of profit"
+   ],
+   "a": 2,
+   "s": "Entrepreneurship: the process of identifying an opportunity and organising resources to create a new venture. The other options describe Entrepreneur, Creative destruction, Corporate entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Marketing mix?",
+   "o": [
+    "the combination of product, price, place and promotion used to reach customers",
+    "promotion that spreads when satisfied customers tell other people",
+    "dividing a market into groups of customers with similar needs",
+    "creating a name, symbol and image that identifies a product"
+   ],
+   "a": 0,
+   "s": "Marketing mix: the combination of product, price, place and promotion used to reach customers. The other options describe Market segmentation, Branding, Word-of-mouth marketing.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Incubator.",
+   "o": [
+    "the introduction of a new or improved good or service",
+    "the introduction of a new or improved product, process or method",
+    "a new product that displaces established products by serving a market differently",
+    "an organisation that supports start-ups with space, advice and contacts"
+   ],
+   "a": 3,
+   "s": "Incubator: an organisation that supports start-ups with space, advice and contacts. The other options describe Innovation, Product innovation, Disruptive innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Concepts of entrepreneurship and the entrepreneur, Entrepreneur refers to",
+   "o": [
+    "the creation of new ventures or renewal inside an established company",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "a person who starts a business and takes on its risk in the hope of profit"
+   ],
+   "a": 3,
+   "s": "Entrepreneur: a person who starts a business and takes on its risk in the hope of profit. The other options describe Corporate entrepreneurship, Creative destruction, Entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "In Small business finance and record keeping, Break-even point is best described as",
+   "o": [
+    "the level of sales at which total revenue equals total cost",
+    "raising money by selling a share of ownership in the business",
+    "raising money by borrowing that must be repaid with interest",
+    "the money needed to begin a business before it earns revenue"
+   ],
+   "a": 0,
+   "s": "Break-even point: the level of sales at which total revenue equals total cost. The other options describe Debt financing, Equity financing, Start-up capital.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Disruptive innovation is best described as",
+   "o": [
+    "the introduction of a new or improved product, process or method",
+    "the introduction of a new or improved good or service",
+    "an organisation that supports start-ups with space, advice and contacts",
+    "a new product that displaces established products by serving a market differently"
+   ],
+   "a": 3,
+   "s": "Disruptive innovation: a new product that displaces established products by serving a market differently. The other options describe Innovation, Incubator, Product innovation.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "medium"
+  },
+  {
+   "q": "Entrepreneurship is best described as",
+   "o": [
+    "starting a business to take advantage of a gap or need seen in the market",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "starting a business because there is no better option for earning a living"
+   ],
+   "a": 1,
+   "s": "Entrepreneurship: the process of identifying an opportunity and organising resources to create a new venture. The other options describe Necessity entrepreneurship, Creative destruction, Opportunity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Small business finance and record keeping, Debt financing refers to",
+   "o": [
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "the money a business uses for its day-to-day operations",
+    "a record of the money that comes into and goes out of a business",
+    "raising money by borrowing that must be repaid with interest"
+   ],
+   "a": 3,
+   "s": "Debt financing: raising money by borrowing that must be repaid with interest. The other options describe Working capital, Microfinance bank, Cash flow statement.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "In Forms of business ownership and registration in Nigeria, Joint venture is best described as",
+   "o": [
+    "a company whose owners are not personally liable for its debts beyond their shares",
+    "a business owned and run by its members for their common benefit",
+    "the Nigerian body that registers companies and business names",
+    "an arrangement in which two or more parties pool resources for one project"
+   ],
+   "a": 3,
+   "s": "Joint venture: an arrangement in which two or more parties pool resources for one project. The other options describe Limited liability company, Cooperative society, Corporate Affairs Commission.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Microfinance bank.",
+   "o": [
+    "the money needed to begin a business before it earns revenue",
+    "the level of sales at which total revenue equals total cost",
+    "the money a business uses for its day-to-day operations",
+    "a financial institution that gives small loans to small businesses and low-income people"
+   ],
+   "a": 3,
+   "s": "Microfinance bank: a financial institution that gives small loans to small businesses and low-income people. The other options describe Working capital, Break-even point, Start-up capital.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Intrapreneurship is best described as",
+   "o": [
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the creation of new ventures or renewal inside an established company",
+    "starting a business because there is no better option for earning a living",
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation"
+   ],
+   "a": 3,
+   "s": "Intrapreneurship: entrepreneurial behaviour carried out by an employee inside an existing organisation. The other options describe Entrepreneurship, Corporate entrepreneurship, Necessity entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Financial projection.",
+   "o": [
+    "the part of a business plan that explains how customers will be reached",
+    "the section that explains how a business will produce its goods or services",
+    "an estimate of future income, costs and profit contained in a business plan",
+    "the short opening section that sums up the whole business plan"
+   ],
+   "a": 2,
+   "s": "Financial projection: an estimate of future income, costs and profit contained in a business plan. The other options describe Operations plan, Marketing plan, Executive summary.",
+   "t": "Business planning and the business plan",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Concepts of entrepreneurship and the entrepreneur, Intrapreneurship refers to",
+   "o": [
+    "Schumpeter's idea that new innovations replace old industries and methods",
+    "starting a business because there is no better option for earning a living",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "entrepreneurial behaviour carried out by an employee inside an existing organisation"
+   ],
+   "a": 3,
+   "s": "Intrapreneurship: entrepreneurial behaviour carried out by an employee inside an existing organisation. The other options describe Creative destruction, Necessity entrepreneurship, Entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Business opportunity.",
+   "o": [
+    "a group method of producing many ideas without judging them at first",
+    "an unmet need or gap in the market that can be turned into profit",
+    "an assessment of whether a business idea is practical and likely to succeed",
+    "the study of a venture's strengths, weaknesses, opportunities and threats"
+   ],
+   "a": 1,
+   "s": "Business opportunity: an unmet need or gap in the market that can be turned into profit. The other options describe Brainstorming, Feasibility study, SWOT analysis.",
+   "t": "Opportunity identification and idea generation",
+   "d": "medium"
+  },
+  {
+   "q": "Marketing plan is best described as",
+   "o": [
+    "a written document that describes a business, its market, its operations and its finances",
+    "the part of a business plan that explains how customers will be reached",
+    "an estimate of future income, costs and profit contained in a business plan",
+    "the process of identifying an opportunity and organising resources to create a new venture"
+   ],
+   "a": 1,
+   "s": "Marketing plan: the part of a business plan that explains how customers will be reached. The other options describe Business plan, Financial projection, Entrepreneurship.",
+   "t": "Business planning and the business plan",
+   "d": "medium"
+  },
+  {
+   "q": "In Concepts of entrepreneurship and the entrepreneur, Risk-taker is best described as",
+   "o": [
+    "starting a business because there is no better option for earning a living",
+    "the process of identifying an opportunity and organising resources to create a new venture",
+    "the creation of new ventures or renewal inside an established company",
+    "the characteristic of accepting uncertainty in the hope of a return"
+   ],
+   "a": 3,
+   "s": "Risk-taker: the characteristic of accepting uncertainty in the hope of a return. The other options describe Necessity entrepreneurship, Entrepreneurship, Corporate entrepreneurship.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Start-up capital.",
+   "o": [
+    "a financial institution that gives small loans to small businesses and low-income people",
+    "the level of sales at which total revenue equals total cost",
+    "a record of the money that comes into and goes out of a business",
+    "the money needed to begin a business before it earns revenue"
+   ],
+   "a": 3,
+   "s": "Start-up capital: the money needed to begin a business before it earns revenue. The other options describe Cash flow statement, Microfinance bank, Break-even point.",
+   "t": "Small business finance and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “raising money by selling a share of ownership in the business” describes which of the following?",
+   "o": [
+    "Equity financing",
+    "Break-even point",
+    "Start-up capital",
+    "Debt financing"
+   ],
+   "a": 0,
+   "s": "Equity financing: raising money by selling a share of ownership in the business.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “raising money by borrowing that must be repaid with interest” describes which of the following?",
+   "o": [
+    "Debt financing",
+    "Break-even point",
+    "Working capital",
+    "Microfinance bank"
+   ],
+   "a": 0,
+   "s": "Debt financing: raising money by borrowing that must be repaid with interest.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "“Schumpeter's idea that new innovations replace old industries and methods” is the definition of",
+   "o": [
+    "Entrepreneur",
+    "Creative destruction",
+    "Opportunity entrepreneurship",
+    "Entrepreneurship"
+   ],
+   "a": 1,
+   "s": "Creative destruction: Schumpeter's idea that new innovations replace old industries and methods.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an estimate of future income, costs and profit contained in a business plan”",
+   "o": [
+    "Financial projection",
+    "Business plan",
+    "Executive summary",
+    "Operations plan"
+   ],
+   "a": 0,
+   "s": "Financial projection: an estimate of future income, costs and profit contained in a business plan.",
+   "t": "Business planning and the business plan",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the money needed to begin a business before it earns revenue” describes which of the following?",
+   "o": [
+    "Debt financing",
+    "Start-up capital",
+    "Cash flow statement",
+    "Working capital"
+   ],
+   "a": 1,
+   "s": "Start-up capital: the money needed to begin a business before it earns revenue.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a business owned and run by one person who is personally liable for its debts.",
+   "o": [
+    "Sole proprietorship",
+    "Cooperative society",
+    "Joint venture",
+    "Business name registration"
+   ],
+   "a": 0,
+   "s": "Sole proprietorship: a business owned and run by one person who is personally liable for its debts.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the introduction of a better way of producing or delivering a product?",
+   "o": [
+    "Process innovation",
+    "Product innovation",
+    "Disruptive innovation",
+    "Innovation"
+   ],
+   "a": 0,
+   "s": "Process innovation: the introduction of a better way of producing or delivering a product.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “promotion that spreads when satisfied customers tell other people” describes which of the following?",
+   "o": [
+    "Marketing mix",
+    "Word-of-mouth marketing",
+    "Entrepreneurship",
+    "Market segmentation"
+   ],
+   "a": 1,
+   "s": "Word-of-mouth marketing: promotion that spreads when satisfied customers tell other people.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "“promotion that spreads when satisfied customers tell other people” is the definition of",
+   "o": [
+    "Market segmentation",
+    "Word-of-mouth marketing",
+    "Target market",
+    "E-commerce"
+   ],
+   "a": 1,
+   "s": "Word-of-mouth marketing: promotion that spreads when satisfied customers tell other people.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "“an estimate of future income, costs and profit contained in a business plan” is the definition of",
+   "o": [
+    "Mission statement",
+    "Marketing plan",
+    "Financial projection",
+    "Business plan"
+   ],
+   "a": 2,
+   "s": "Financial projection: an estimate of future income, costs and profit contained in a business plan.",
+   "t": "Business planning and the business plan",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means creating a name, symbol and image that identifies a product?",
+   "o": [
+    "Entrepreneurship",
+    "Marketing mix",
+    "Branding",
+    "Target market"
+   ],
+   "a": 2,
+   "s": "Branding: creating a name, symbol and image that identifies a product.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the study of a venture's strengths, weaknesses, opportunities and threats” describes which of the following?",
+   "o": [
+    "SWOT analysis",
+    "Brainstorming",
+    "Business opportunity",
+    "Problem solving"
+   ],
+   "a": 0,
+   "s": "SWOT analysis: the study of a venture's strengths, weaknesses, opportunities and threats.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the Nigerian body that registers companies and business names”",
+   "o": [
+    "Partnership",
+    "Joint venture",
+    "Cooperative society",
+    "Corporate Affairs Commission"
+   ],
+   "a": 3,
+   "s": "Corporate Affairs Commission: the Nigerian body that registers companies and business names.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "“a written document that describes a business, its market, its operations and its finances” is the definition of",
+   "o": [
+    "Entrepreneurship",
+    "Financial projection",
+    "Business plan",
+    "Marketing plan"
+   ],
+   "a": 2,
+   "s": "Business plan: a written document that describes a business, its market, its operations and its finances.",
+   "t": "Business planning and the business plan",
+   "d": "difficult"
+  },
+  {
+   "q": "“the creation of new ventures or renewal inside an established company” is the definition of",
+   "o": [
+    "Creative destruction",
+    "Opportunity entrepreneurship",
+    "Entrepreneur",
+    "Corporate entrepreneurship"
+   ],
+   "a": 3,
+   "s": "Corporate entrepreneurship: the creation of new ventures or renewal inside an established company.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the buying and selling of goods and services over the internet.",
+   "o": [
+    "E-commerce",
+    "Target market",
+    "Entrepreneurship",
+    "Marketing mix"
+   ],
+   "a": 0,
+   "s": "E-commerce: the buying and selling of goods and services over the internet.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "“running a business in a way that meets present needs without harming the future” is the definition of",
+   "o": [
+    "Sustainability",
+    "Corporate social responsibility",
+    "Entrepreneurship",
+    "Integrity"
+   ],
+   "a": 0,
+   "s": "Sustainability: running a business in a way that meets present needs without harming the future.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an arrangement in which two or more parties pool resources for one project.",
+   "o": [
+    "Corporate Affairs Commission",
+    "Joint venture",
+    "Business name registration",
+    "Limited liability company"
+   ],
+   "a": 1,
+   "s": "Joint venture: an arrangement in which two or more parties pool resources for one project.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a person who brings new ways of doing things into a community or market.",
+   "o": [
+    "Change agent",
+    "Creative destruction",
+    "Entrepreneurship",
+    "Corporate entrepreneurship"
+   ],
+   "a": 0,
+   "s": "Change agent: a person who brings new ways of doing things into a community or market.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the group of customers a business aims to serve?",
+   "o": [
+    "Market segmentation",
+    "Marketing mix",
+    "Entrepreneurship",
+    "Target market"
+   ],
+   "a": 3,
+   "s": "Target market: the group of customers a business aims to serve.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "“the short opening section that sums up the whole business plan” is the definition of",
+   "o": [
+    "Operations plan",
+    "Executive summary",
+    "Financial projection",
+    "Marketing plan"
+   ],
+   "a": 1,
+   "s": "Executive summary: the short opening section that sums up the whole business plan.",
+   "t": "Business planning and the business plan",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process of identifying an opportunity and organising resources to create a new venture” is the definition of",
+   "o": [
+    "Opportunity entrepreneurship",
+    "Creative destruction",
+    "Corporate entrepreneurship",
+    "Entrepreneurship"
+   ],
+   "a": 3,
+   "s": "Entrepreneurship: the process of identifying an opportunity and organising resources to create a new venture.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a person who starts a business and takes on its risk in the hope of profit?",
+   "o": [
+    "Necessity entrepreneurship",
+    "Entrepreneurship",
+    "Intrapreneurship",
+    "Entrepreneur"
+   ],
+   "a": 3,
+   "s": "Entrepreneur: a person who starts a business and takes on its risk in the hope of profit.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a company whose owners are not personally liable for its debts beyond their shares?",
+   "o": [
+    "Joint venture",
+    "Limited liability company",
+    "Corporate Affairs Commission",
+    "Business name registration"
+   ],
+   "a": 1,
+   "s": "Limited liability company: a company whose owners are not personally liable for its debts beyond their shares.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the money needed to begin a business before it earns revenue”",
+   "o": [
+    "Start-up capital",
+    "Microfinance bank",
+    "Cash flow statement",
+    "Working capital"
+   ],
+   "a": 0,
+   "s": "Start-up capital: the money needed to begin a business before it earns revenue.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as starting a business because there is no better option for earning a living.",
+   "o": [
+    "Necessity entrepreneurship",
+    "Opportunity entrepreneurship",
+    "Corporate entrepreneurship",
+    "Intrapreneurship"
+   ],
+   "a": 0,
+   "s": "Necessity entrepreneurship: starting a business because there is no better option for earning a living.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "“the introduction of a new or improved product, process or method” is the definition of",
+   "o": [
+    "Disruptive innovation",
+    "Innovation",
+    "Creativity",
+    "Incubator"
+   ],
+   "a": 1,
+   "s": "Innovation: the introduction of a new or improved product, process or method.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a contract that protects a business against specified losses in return for a premium”",
+   "o": [
+    "Insurance",
+    "Sustainability",
+    "Business ethics",
+    "Risk management"
+   ],
+   "a": 0,
+   "s": "Insurance: a contract that protects a business against specified losses in return for a premium.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an organisation that supports start-ups with space, advice and contacts?",
+   "o": [
+    "Product innovation",
+    "Incubator",
+    "Disruptive innovation",
+    "Intellectual property"
+   ],
+   "a": 1,
+   "s": "Incubator: an organisation that supports start-ups with space, advice and contacts.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the section that explains how a business will produce its goods or services.",
+   "o": [
+    "Financial projection",
+    "Business plan",
+    "Mission statement",
+    "Operations plan"
+   ],
+   "a": 3,
+   "s": "Operations plan: the section that explains how a business will produce its goods or services.",
+   "t": "Business planning and the business plan",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means raising money by borrowing that must be repaid with interest?",
+   "o": [
+    "Debt financing",
+    "Cash flow statement",
+    "Working capital",
+    "Start-up capital"
+   ],
+   "a": 0,
+   "s": "Debt financing: raising money by borrowing that must be repaid with interest.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "“the characteristic of accepting uncertainty in the hope of a return” is the definition of",
+   "o": [
+    "Necessity entrepreneurship",
+    "Entrepreneur",
+    "Entrepreneurship",
+    "Risk-taker"
+   ],
+   "a": 3,
+   "s": "Risk-taker: the characteristic of accepting uncertainty in the hope of a return.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an unmet need or gap in the market that can be turned into profit?",
+   "o": [
+    "Business opportunity",
+    "Market gap",
+    "Problem solving",
+    "Idea screening"
+   ],
+   "a": 0,
+   "s": "Business opportunity: an unmet need or gap in the market that can be turned into profit.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the buying and selling of goods and services over the internet” is the definition of",
+   "o": [
+    "Market segmentation",
+    "Branding",
+    "Target market",
+    "E-commerce"
+   ],
+   "a": 3,
+   "s": "E-commerce: the buying and selling of goods and services over the internet.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of choosing the most workable ideas from a list of many?",
+   "o": [
+    "Idea screening",
+    "Business opportunity",
+    "Feasibility study",
+    "Problem solving"
+   ],
+   "a": 0,
+   "s": "Idea screening: the process of choosing the most workable ideas from a list of many.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of choosing the most workable ideas from a list of many”",
+   "o": [
+    "Idea screening",
+    "Market gap",
+    "Business opportunity",
+    "SWOT analysis"
+   ],
+   "a": 0,
+   "s": "Idea screening: the process of choosing the most workable ideas from a list of many.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a group method of producing many ideas without judging them at first” describes which of the following?",
+   "o": [
+    "Feasibility study",
+    "Brainstorming",
+    "Market gap",
+    "Business opportunity"
+   ],
+   "a": 1,
+   "s": "Brainstorming: a group method of producing many ideas without judging them at first.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "“a need that existing products or services do not satisfy” is the definition of",
+   "o": [
+    "Business opportunity",
+    "SWOT analysis",
+    "Market gap",
+    "Brainstorming"
+   ],
+   "a": 2,
+   "s": "Market gap: a need that existing products or services do not satisfy.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “starting a business because there is no better option for earning a living” describes which of the following?",
+   "o": [
+    "Intrapreneurship",
+    "Opportunity entrepreneurship",
+    "Necessity entrepreneurship",
+    "Entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Necessity entrepreneurship: starting a business because there is no better option for earning a living.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the section that explains how a business will produce its goods or services?",
+   "o": [
+    "Operations plan",
+    "Executive summary",
+    "Financial projection",
+    "Marketing plan"
+   ],
+   "a": 0,
+   "s": "Operations plan: the section that explains how a business will produce its goods or services.",
+   "t": "Business planning and the business plan",
+   "d": "difficult"
+  },
+  {
+   "q": "“the introduction of a new or improved good or service” is the definition of",
+   "o": [
+    "Process innovation",
+    "Innovation",
+    "Creativity",
+    "Product innovation"
+   ],
+   "a": 3,
+   "s": "Product innovation: the introduction of a new or improved good or service.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a written document that describes a business, its market, its operations and its finances?",
+   "o": [
+    "Mission statement",
+    "Executive summary",
+    "Financial projection",
+    "Business plan"
+   ],
+   "a": 3,
+   "s": "Business plan: a written document that describes a business, its market, its operations and its finances.",
+   "t": "Business planning and the business plan",
+   "d": "difficult"
+  },
+  {
+   "q": "“a financial institution that gives small loans to small businesses and low-income people” is the definition of",
+   "o": [
+    "Debt financing",
+    "Cash flow statement",
+    "Microfinance bank",
+    "Equity financing"
+   ],
+   "a": 2,
+   "s": "Microfinance bank: a financial institution that gives small loans to small businesses and low-income people.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "“an organisation that supports start-ups with space, advice and contacts” is the definition of",
+   "o": [
+    "Creativity",
+    "Disruptive innovation",
+    "Incubator",
+    "Process innovation"
+   ],
+   "a": 2,
+   "s": "Incubator: an organisation that supports start-ups with space, advice and contacts.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “creations of the mind that the law protects, such as patents and trademarks” describes which of the following?",
+   "o": [
+    "Creativity",
+    "Intellectual property",
+    "Process innovation",
+    "Product innovation"
+   ],
+   "a": 1,
+   "s": "Intellectual property: creations of the mind that the law protects, such as patents and trademarks.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the Nigerian body that registers companies and business names.",
+   "o": [
+    "Corporate Affairs Commission",
+    "Joint venture",
+    "Cooperative society",
+    "Sole proprietorship"
+   ],
+   "a": 0,
+   "s": "Corporate Affairs Commission: the Nigerian body that registers companies and business names.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a business's duty to act in the interest of society and the environment.",
+   "o": [
+    "Insurance",
+    "Business ethics",
+    "Corporate social responsibility",
+    "Entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Corporate social responsibility: a business's duty to act in the interest of society and the environment.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “starting a business because there is no better option for earning a living”",
+   "o": [
+    "Entrepreneur",
+    "Necessity entrepreneurship",
+    "Creative destruction",
+    "Intrapreneurship"
+   ],
+   "a": 1,
+   "s": "Necessity entrepreneurship: starting a business because there is no better option for earning a living.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the introduction of a new or improved good or service”",
+   "o": [
+    "Product innovation",
+    "Innovation",
+    "Disruptive innovation",
+    "Process innovation"
+   ],
+   "a": 0,
+   "s": "Product innovation: the introduction of a new or improved good or service.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a business owned and run by its members for their common benefit.",
+   "o": [
+    "Joint venture",
+    "Cooperative society",
+    "Sole proprietorship",
+    "Partnership"
+   ],
+   "a": 1,
+   "s": "Cooperative society: a business owned and run by its members for their common benefit.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “promotion that spreads when satisfied customers tell other people”",
+   "o": [
+    "Entrepreneurship",
+    "E-commerce",
+    "Target market",
+    "Word-of-mouth marketing"
+   ],
+   "a": 3,
+   "s": "Word-of-mouth marketing: promotion that spreads when satisfied customers tell other people.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "“the money a business uses for its day-to-day operations” is the definition of",
+   "o": [
+    "Cash flow statement",
+    "Working capital",
+    "Start-up capital",
+    "Equity financing"
+   ],
+   "a": 1,
+   "s": "Working capital: the money a business uses for its day-to-day operations.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a person who brings new ways of doing things into a community or market?",
+   "o": [
+    "Change agent",
+    "Entrepreneur",
+    "Necessity entrepreneurship",
+    "Creative destruction"
+   ],
+   "a": 0,
+   "s": "Change agent: a person who brings new ways of doing things into a community or market.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a person who brings new ways of doing things into a community or market”",
+   "o": [
+    "Change agent",
+    "Intrapreneurship",
+    "Entrepreneur",
+    "Creative destruction"
+   ],
+   "a": 0,
+   "s": "Change agent: a person who brings new ways of doing things into a community or market.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the quality of being honest and consistent in business dealings” describes which of the following?",
+   "o": [
+    "Risk management",
+    "Entrepreneurship",
+    "Integrity",
+    "Corporate social responsibility"
+   ],
+   "a": 2,
+   "s": "Integrity: the quality of being honest and consistent in business dealings.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of a venture's strengths, weaknesses, opportunities and threats?",
+   "o": [
+    "Market gap",
+    "SWOT analysis",
+    "Brainstorming",
+    "Idea screening"
+   ],
+   "a": 1,
+   "s": "SWOT analysis: the study of a venture's strengths, weaknesses, opportunities and threats.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the introduction of a new or improved product, process or method”",
+   "o": [
+    "Intellectual property",
+    "Product innovation",
+    "Incubator",
+    "Innovation"
+   ],
+   "a": 3,
+   "s": "Innovation: the introduction of a new or improved product, process or method.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the characteristic of accepting uncertainty in the hope of a return”",
+   "o": [
+    "Risk-taker",
+    "Corporate entrepreneurship",
+    "Entrepreneur",
+    "Entrepreneurship"
+   ],
+   "a": 0,
+   "s": "Risk-taker: the characteristic of accepting uncertainty in the hope of a return.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a business owned and run by one person who is personally liable for its debts?",
+   "o": [
+    "Cooperative society",
+    "Sole proprietorship",
+    "Limited liability company",
+    "Business name registration"
+   ],
+   "a": 1,
+   "s": "Sole proprietorship: a business owned and run by one person who is personally liable for its debts.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as creating a name, symbol and image that identifies a product.",
+   "o": [
+    "Target market",
+    "Entrepreneurship",
+    "Marketing mix",
+    "Branding"
+   ],
+   "a": 3,
+   "s": "Branding: creating a name, symbol and image that identifies a product.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a business owned and run by its members for their common benefit” describes which of the following?",
+   "o": [
+    "Corporate Affairs Commission",
+    "Business name registration",
+    "Cooperative society",
+    "Sole proprietorship"
+   ],
+   "a": 2,
+   "s": "Cooperative society: a business owned and run by its members for their common benefit.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “running a business in a way that meets present needs without harming the future” describes which of the following?",
+   "o": [
+    "Risk management",
+    "Entrepreneurship",
+    "Sustainability",
+    "Business ethics"
+   ],
+   "a": 2,
+   "s": "Sustainability: running a business in a way that meets present needs without harming the future.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the combination of product, price, place and promotion used to reach customers” describes which of the following?",
+   "o": [
+    "Marketing mix",
+    "Branding",
+    "E-commerce",
+    "Word-of-mouth marketing"
+   ],
+   "a": 0,
+   "s": "Marketing mix: the combination of product, price, place and promotion used to reach customers.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as raising money by borrowing that must be repaid with interest.",
+   "o": [
+    "Debt financing",
+    "Cash flow statement",
+    "Microfinance bank",
+    "Start-up capital"
+   ],
+   "a": 0,
+   "s": "Debt financing: raising money by borrowing that must be repaid with interest.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of a customer's difficulty as the starting point for a business idea?",
+   "o": [
+    "Business opportunity",
+    "Market gap",
+    "Problem solving",
+    "Feasibility study"
+   ],
+   "a": 2,
+   "s": "Problem solving: the use of a customer's difficulty as the starting point for a business idea.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of identifying an opportunity and organising resources to create a new venture” describes which of the following?",
+   "o": [
+    "Necessity entrepreneurship",
+    "Intrapreneurship",
+    "Entrepreneurship",
+    "Corporate entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Entrepreneurship: the process of identifying an opportunity and organising resources to create a new venture.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process of identifying an opportunity and organising resources to create a new venture.",
+   "o": [
+    "Creative destruction",
+    "Entrepreneurship",
+    "Necessity entrepreneurship",
+    "Entrepreneur"
+   ],
+   "a": 1,
+   "s": "Entrepreneurship: the process of identifying an opportunity and organising resources to create a new venture.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "“a group method of producing many ideas without judging them at first” is the definition of",
+   "o": [
+    "Brainstorming",
+    "SWOT analysis",
+    "Market gap",
+    "Feasibility study"
+   ],
+   "a": 0,
+   "s": "Brainstorming: a group method of producing many ideas without judging them at first.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a need that existing products or services do not satisfy?",
+   "o": [
+    "Market gap",
+    "Feasibility study",
+    "Business opportunity",
+    "SWOT analysis"
+   ],
+   "a": 0,
+   "s": "Market gap: a need that existing products or services do not satisfy.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “dividing a market into groups of customers with similar needs”",
+   "o": [
+    "Branding",
+    "Entrepreneurship",
+    "Market segmentation",
+    "Word-of-mouth marketing"
+   ],
+   "a": 2,
+   "s": "Market segmentation: dividing a market into groups of customers with similar needs.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the combination of product, price, place and promotion used to reach customers.",
+   "o": [
+    "Marketing mix",
+    "Target market",
+    "Branding",
+    "Entrepreneurship"
+   ],
+   "a": 0,
+   "s": "Marketing mix: the combination of product, price, place and promotion used to reach customers.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the moral principles that guide how a business behaves towards people” describes which of the following?",
+   "o": [
+    "Entrepreneurship",
+    "Integrity",
+    "Business ethics",
+    "Corporate social responsibility"
+   ],
+   "a": 2,
+   "s": "Business ethics: the moral principles that guide how a business behaves towards people.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "“a person who starts a business and takes on its risk in the hope of profit” is the definition of",
+   "o": [
+    "Corporate entrepreneurship",
+    "Opportunity entrepreneurship",
+    "Entrepreneur",
+    "Entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Entrepreneur: a person who starts a business and takes on its risk in the hope of profit.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a short statement of why a business exists and what it does” describes which of the following?",
+   "o": [
+    "Business plan",
+    "Operations plan",
+    "Mission statement",
+    "Marketing plan"
+   ],
+   "a": 2,
+   "s": "Mission statement: a short statement of why a business exists and what it does.",
+   "t": "Business planning and the business plan",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “raising money by selling a share of ownership in the business”",
+   "o": [
+    "Debt financing",
+    "Equity financing",
+    "Start-up capital",
+    "Working capital"
+   ],
+   "a": 1,
+   "s": "Equity financing: raising money by selling a share of ownership in the business.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "“starting a business to take advantage of a gap or need seen in the market” is the definition of",
+   "o": [
+    "Intrapreneurship",
+    "Opportunity entrepreneurship",
+    "Creative destruction",
+    "Entrepreneurship"
+   ],
+   "a": 1,
+   "s": "Opportunity entrepreneurship: starting a business to take advantage of a gap or need seen in the market.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a record of the money that comes into and goes out of a business” describes which of the following?",
+   "o": [
+    "Equity financing",
+    "Cash flow statement",
+    "Working capital",
+    "Debt financing"
+   ],
+   "a": 1,
+   "s": "Cash flow statement: a record of the money that comes into and goes out of a business.",
+   "t": "Small business finance and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "“a contract that protects a business against specified losses in return for a premium” is the definition of",
+   "o": [
+    "Business ethics",
+    "Risk management",
+    "Insurance",
+    "Sustainability"
+   ],
+   "a": 2,
+   "s": "Insurance: a contract that protects a business against specified losses in return for a premium.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the moral principles that guide how a business behaves towards people.",
+   "o": [
+    "Sustainability",
+    "Integrity",
+    "Risk management",
+    "Business ethics"
+   ],
+   "a": 3,
+   "s": "Business ethics: the moral principles that guide how a business behaves towards people.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as entrepreneurial behaviour carried out by an employee inside an existing organisation.",
+   "o": [
+    "Intrapreneurship",
+    "Entrepreneurship",
+    "Corporate entrepreneurship",
+    "Necessity entrepreneurship"
+   ],
+   "a": 0,
+   "s": "Intrapreneurship: entrepreneurial behaviour carried out by an employee inside an existing organisation.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability to produce new and useful ideas”",
+   "o": [
+    "Disruptive innovation",
+    "Creativity",
+    "Incubator",
+    "Innovation"
+   ],
+   "a": 1,
+   "s": "Creativity: the ability to produce new and useful ideas. It falls under the topic Innovation, creativity and technology in business.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of choosing the most workable ideas from a list of many” describes which of the following?",
+   "o": [
+    "Problem solving",
+    "Feasibility study",
+    "SWOT analysis",
+    "Idea screening"
+   ],
+   "a": 3,
+   "s": "Idea screening: the process of choosing the most workable ideas from a list of many.",
+   "t": "Opportunity identification and idea generation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the quality of being honest and consistent in business dealings”",
+   "o": [
+    "Sustainability",
+    "Entrepreneurship",
+    "Integrity",
+    "Business ethics"
+   ],
+   "a": 2,
+   "s": "Integrity: the quality of being honest and consistent in business dealings.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a contract that protects a business against specified losses in return for a premium” describes which of the following?",
+   "o": [
+    "Sustainability",
+    "Insurance",
+    "Corporate social responsibility",
+    "Integrity"
+   ],
+   "a": 1,
+   "s": "Insurance: a contract that protects a business against specified losses in return for a premium.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a new product that displaces established products by serving a market differently”",
+   "o": [
+    "Incubator",
+    "Innovation",
+    "Disruptive innovation",
+    "Process innovation"
+   ],
+   "a": 2,
+   "s": "Disruptive innovation: a new product that displaces established products by serving a market differently.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the introduction of a better way of producing or delivering a product.",
+   "o": [
+    "Process innovation",
+    "Product innovation",
+    "Intellectual property",
+    "Disruptive innovation"
+   ],
+   "a": 0,
+   "s": "Process innovation: the introduction of a better way of producing or delivering a product.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the group of customers a business aims to serve” describes which of the following?",
+   "o": [
+    "Word-of-mouth marketing",
+    "Target market",
+    "Branding",
+    "Entrepreneurship"
+   ],
+   "a": 1,
+   "s": "Target market: the group of customers a business aims to serve.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an arrangement in which two or more parties pool resources for one project?",
+   "o": [
+    "Corporate Affairs Commission",
+    "Partnership",
+    "Joint venture",
+    "Business name registration"
+   ],
+   "a": 2,
+   "s": "Joint venture: an arrangement in which two or more parties pool resources for one project.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the money needed to begin a business before it earns revenue?",
+   "o": [
+    "Start-up capital",
+    "Equity financing",
+    "Debt financing",
+    "Working capital"
+   ],
+   "a": 0,
+   "s": "Start-up capital: the money needed to begin a business before it earns revenue.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the level of sales at which total revenue equals total cost?",
+   "o": [
+    "Debt financing",
+    "Equity financing",
+    "Microfinance bank",
+    "Break-even point"
+   ],
+   "a": 3,
+   "s": "Break-even point: the level of sales at which total revenue equals total cost.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the section that explains how a business will produce its goods or services” describes which of the following?",
+   "o": [
+    "Business plan",
+    "Marketing plan",
+    "Operations plan",
+    "Executive summary"
+   ],
+   "a": 2,
+   "s": "Operations plan: the section that explains how a business will produce its goods or services.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a business's duty to act in the interest of society and the environment” describes which of the following?",
+   "o": [
+    "Entrepreneurship",
+    "Insurance",
+    "Corporate social responsibility",
+    "Business ethics"
+   ],
+   "a": 2,
+   "s": "Corporate social responsibility: a business's duty to act in the interest of society and the environment.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as dividing a market into groups of customers with similar needs.",
+   "o": [
+    "Word-of-mouth marketing",
+    "Market segmentation",
+    "Branding",
+    "Target market"
+   ],
+   "a": 1,
+   "s": "Market segmentation: dividing a market into groups of customers with similar needs.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “identifying, assessing and reducing the threats to a business” describes which of the following?",
+   "o": [
+    "Integrity",
+    "Insurance",
+    "Corporate social responsibility",
+    "Risk management"
+   ],
+   "a": 3,
+   "s": "Risk management: identifying, assessing and reducing the threats to a business.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the study of a venture's strengths, weaknesses, opportunities and threats” is the definition of",
+   "o": [
+    "Market gap",
+    "Brainstorming",
+    "SWOT analysis",
+    "Feasibility study"
+   ],
+   "a": 2,
+   "s": "SWOT analysis: the study of a venture's strengths, weaknesses, opportunities and threats.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of a customer's difficulty as the starting point for a business idea” is the definition of",
+   "o": [
+    "SWOT analysis",
+    "Problem solving",
+    "Brainstorming",
+    "Idea screening"
+   ],
+   "a": 1,
+   "s": "Problem solving: the use of a customer's difficulty as the starting point for a business idea.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“entrepreneurial behaviour carried out by an employee inside an existing organisation” is the definition of",
+   "o": [
+    "Necessity entrepreneurship",
+    "Intrapreneurship",
+    "Opportunity entrepreneurship",
+    "Entrepreneurship"
+   ],
+   "a": 1,
+   "s": "Intrapreneurship: entrepreneurial behaviour carried out by an employee inside an existing organisation.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the money a business uses for its day-to-day operations?",
+   "o": [
+    "Working capital",
+    "Microfinance bank",
+    "Debt financing",
+    "Start-up capital"
+   ],
+   "a": 0,
+   "s": "Working capital: the money a business uses for its day-to-day operations.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the short opening section that sums up the whole business plan?",
+   "o": [
+    "Executive summary",
+    "Marketing plan",
+    "Business plan",
+    "Entrepreneurship"
+   ],
+   "a": 0,
+   "s": "Executive summary: the short opening section that sums up the whole business plan.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the amount left after all costs are deducted from revenue” describes which of the following?",
+   "o": [
+    "Cash flow statement",
+    "Working capital",
+    "Profit",
+    "Equity financing"
+   ],
+   "a": 2,
+   "s": "Profit: the amount left after all costs are deducted from revenue.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a financial institution that gives small loans to small businesses and low-income people.",
+   "o": [
+    "Cash flow statement",
+    "Working capital",
+    "Break-even point",
+    "Microfinance bank"
+   ],
+   "a": 3,
+   "s": "Microfinance bank: a financial institution that gives small loans to small businesses and low-income people.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the part of a business plan that explains how customers will be reached” describes which of the following?",
+   "o": [
+    "Marketing plan",
+    "Mission statement",
+    "Executive summary",
+    "Financial projection"
+   ],
+   "a": 0,
+   "s": "Marketing plan: the part of a business plan that explains how customers will be reached.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a record of the money that comes into and goes out of a business”",
+   "o": [
+    "Equity financing",
+    "Break-even point",
+    "Cash flow statement",
+    "Start-up capital"
+   ],
+   "a": 2,
+   "s": "Cash flow statement: a record of the money that comes into and goes out of a business.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the quality of being honest and consistent in business dealings?",
+   "o": [
+    "Integrity",
+    "Risk management",
+    "Insurance",
+    "Corporate social responsibility"
+   ],
+   "a": 0,
+   "s": "Integrity: the quality of being honest and consistent in business dealings.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a business owned and run by its members for their common benefit?",
+   "o": [
+    "Cooperative society",
+    "Limited liability company",
+    "Partnership",
+    "Business name registration"
+   ],
+   "a": 0,
+   "s": "Cooperative society: a business owned and run by its members for their common benefit.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the money a business uses for its day-to-day operations” describes which of the following?",
+   "o": [
+    "Equity financing",
+    "Cash flow statement",
+    "Working capital",
+    "Start-up capital"
+   ],
+   "a": 2,
+   "s": "Working capital: the money a business uses for its day-to-day operations.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an assessment of whether a business idea is practical and likely to succeed” describes which of the following?",
+   "o": [
+    "Brainstorming",
+    "Feasibility study",
+    "Business opportunity",
+    "Problem solving"
+   ],
+   "a": 1,
+   "s": "Feasibility study: an assessment of whether a business idea is practical and likely to succeed.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an unmet need or gap in the market that can be turned into profit”",
+   "o": [
+    "Market gap",
+    "Idea screening",
+    "Brainstorming",
+    "Business opportunity"
+   ],
+   "a": 3,
+   "s": "Business opportunity: an unmet need or gap in the market that can be turned into profit.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “starting a business to take advantage of a gap or need seen in the market” describes which of the following?",
+   "o": [
+    "Necessity entrepreneurship",
+    "Entrepreneur",
+    "Opportunity entrepreneurship",
+    "Corporate entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Opportunity entrepreneurship: starting a business to take advantage of a gap or need seen in the market.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an assessment of whether a business idea is practical and likely to succeed”",
+   "o": [
+    "Problem solving",
+    "Business opportunity",
+    "Market gap",
+    "Feasibility study"
+   ],
+   "a": 3,
+   "s": "Feasibility study: an assessment of whether a business idea is practical and likely to succeed.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as creations of the mind that the law protects, such as patents and trademarks.",
+   "o": [
+    "Intellectual property",
+    "Disruptive innovation",
+    "Product innovation",
+    "Innovation"
+   ],
+   "a": 0,
+   "s": "Intellectual property: creations of the mind that the law protects, such as patents and trademarks.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a record of the money that comes into and goes out of a business?",
+   "o": [
+    "Cash flow statement",
+    "Start-up capital",
+    "Debt financing",
+    "Break-even point"
+   ],
+   "a": 0,
+   "s": "Cash flow statement: a record of the money that comes into and goes out of a business.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the level of sales at which total revenue equals total cost” is the definition of",
+   "o": [
+    "Microfinance bank",
+    "Break-even point",
+    "Cash flow statement",
+    "Debt financing"
+   ],
+   "a": 1,
+   "s": "Break-even point: the level of sales at which total revenue equals total cost.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the buying and selling of goods and services over the internet”",
+   "o": [
+    "Target market",
+    "Market segmentation",
+    "Entrepreneurship",
+    "E-commerce"
+   ],
+   "a": 3,
+   "s": "E-commerce: the buying and selling of goods and services over the internet.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "very difficult"
+  },
+  {
+   "q": "“creating a name, symbol and image that identifies a product” is the definition of",
+   "o": [
+    "Marketing mix",
+    "Market segmentation",
+    "Branding",
+    "Entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Branding: creating a name, symbol and image that identifies a product.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a new product that displaces established products by serving a market differently?",
+   "o": [
+    "Creativity",
+    "Process innovation",
+    "Innovation",
+    "Disruptive innovation"
+   ],
+   "a": 3,
+   "s": "Disruptive innovation: a new product that displaces established products by serving a market differently.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability to produce new and useful ideas?",
+   "o": [
+    "Process innovation",
+    "Intellectual property",
+    "Product innovation",
+    "Creativity"
+   ],
+   "a": 3,
+   "s": "Creativity: the ability to produce new and useful ideas. It falls under the topic Innovation, creativity and technology in business.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “dividing a market into groups of customers with similar needs” describes which of the following?",
+   "o": [
+    "Target market",
+    "Market segmentation",
+    "Marketing mix",
+    "Branding"
+   ],
+   "a": 1,
+   "s": "Market segmentation: dividing a market into groups of customers with similar needs.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a business owned by two or more people who share profit and liability?",
+   "o": [
+    "Sole proprietorship",
+    "Partnership",
+    "Limited liability company",
+    "Business name registration"
+   ],
+   "a": 1,
+   "s": "Partnership: a business owned by two or more people who share profit and liability.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the moral principles that guide how a business behaves towards people?",
+   "o": [
+    "Business ethics",
+    "Corporate social responsibility",
+    "Entrepreneurship",
+    "Insurance"
+   ],
+   "a": 0,
+   "s": "Business ethics: the moral principles that guide how a business behaves towards people.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the short opening section that sums up the whole business plan”",
+   "o": [
+    "Mission statement",
+    "Operations plan",
+    "Financial projection",
+    "Executive summary"
+   ],
+   "a": 3,
+   "s": "Executive summary: the short opening section that sums up the whole business plan.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a short statement of why a business exists and what it does.",
+   "o": [
+    "Mission statement",
+    "Financial projection",
+    "Executive summary",
+    "Entrepreneurship"
+   ],
+   "a": 0,
+   "s": "Mission statement: a short statement of why a business exists and what it does.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a new product that displaces established products by serving a market differently” is the definition of",
+   "o": [
+    "Disruptive innovation",
+    "Process innovation",
+    "Creativity",
+    "Intellectual property"
+   ],
+   "a": 0,
+   "s": "Disruptive innovation: a new product that displaces established products by serving a market differently.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of registering a trading name for a sole trader or partnership?",
+   "o": [
+    "Business name registration",
+    "Partnership",
+    "Limited liability company",
+    "Sole proprietorship"
+   ],
+   "a": 0,
+   "s": "Business name registration: the process of registering a trading name for a sole trader or partnership.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the level of sales at which total revenue equals total cost”",
+   "o": [
+    "Microfinance bank",
+    "Break-even point",
+    "Equity financing",
+    "Cash flow statement"
+   ],
+   "a": 1,
+   "s": "Break-even point: the level of sales at which total revenue equals total cost.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an assessment of whether a business idea is practical and likely to succeed” is the definition of",
+   "o": [
+    "Feasibility study",
+    "Idea screening",
+    "Business opportunity",
+    "Brainstorming"
+   ],
+   "a": 0,
+   "s": "Feasibility study: an assessment of whether a business idea is practical and likely to succeed.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “entrepreneurial behaviour carried out by an employee inside an existing organisation”",
+   "o": [
+    "Necessity entrepreneurship",
+    "Intrapreneurship",
+    "Creative destruction",
+    "Entrepreneur"
+   ],
+   "a": 1,
+   "s": "Intrapreneurship: entrepreneurial behaviour carried out by an employee inside an existing organisation.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a written document that describes a business, its market, its operations and its finances”",
+   "o": [
+    "Mission statement",
+    "Business plan",
+    "Marketing plan",
+    "Operations plan"
+   ],
+   "a": 1,
+   "s": "Business plan: a written document that describes a business, its market, its operations and its finances.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a financial institution that gives small loans to small businesses and low-income people?",
+   "o": [
+    "Microfinance bank",
+    "Cash flow statement",
+    "Break-even point",
+    "Debt financing"
+   ],
+   "a": 0,
+   "s": "Microfinance bank: a financial institution that gives small loans to small businesses and low-income people.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ability to produce new and useful ideas” describes which of the following?",
+   "o": [
+    "Product innovation",
+    "Intellectual property",
+    "Process innovation",
+    "Creativity"
+   ],
+   "a": 3,
+   "s": "Creativity: the ability to produce new and useful ideas. It falls under the topic Innovation, creativity and technology in business.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the combination of product, price, place and promotion used to reach customers” is the definition of",
+   "o": [
+    "Market segmentation",
+    "Target market",
+    "Marketing mix",
+    "Word-of-mouth marketing"
+   ],
+   "a": 2,
+   "s": "Marketing mix: the combination of product, price, place and promotion used to reach customers.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the introduction of a better way of producing or delivering a product”",
+   "o": [
+    "Intellectual property",
+    "Incubator",
+    "Product innovation",
+    "Process innovation"
+   ],
+   "a": 3,
+   "s": "Process innovation: the introduction of a better way of producing or delivering a product.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of a customer's difficulty as the starting point for a business idea”",
+   "o": [
+    "Problem solving",
+    "Brainstorming",
+    "Idea screening",
+    "Business opportunity"
+   ],
+   "a": 0,
+   "s": "Problem solving: the use of a customer's difficulty as the starting point for a business idea.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the introduction of a new or improved good or service” describes which of the following?",
+   "o": [
+    "Intellectual property",
+    "Process innovation",
+    "Product innovation",
+    "Incubator"
+   ],
+   "a": 2,
+   "s": "Product innovation: the introduction of a new or improved good or service.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the group of customers a business aims to serve” is the definition of",
+   "o": [
+    "E-commerce",
+    "Target market",
+    "Branding",
+    "Marketing mix"
+   ],
+   "a": 1,
+   "s": "Target market: the group of customers a business aims to serve.",
+   "t": "Marketing and customer acquisition for small ventures",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the amount left after all costs are deducted from revenue” is the definition of",
+   "o": [
+    "Profit",
+    "Start-up capital",
+    "Cash flow statement",
+    "Microfinance bank"
+   ],
+   "a": 0,
+   "s": "Profit: the amount left after all costs are deducted from revenue.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “running a business in a way that meets present needs without harming the future”",
+   "o": [
+    "Corporate social responsibility",
+    "Integrity",
+    "Sustainability",
+    "Entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Sustainability: running a business in a way that meets present needs without harming the future.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "very difficult"
+  },
+  {
+   "q": "“creations of the mind that the law protects, such as patents and trademarks” is the definition of",
+   "o": [
+    "Product innovation",
+    "Innovation",
+    "Creativity",
+    "Intellectual property"
+   ],
+   "a": 3,
+   "s": "Intellectual property: creations of the mind that the law protects, such as patents and trademarks.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means starting a business to take advantage of a gap or need seen in the market?",
+   "o": [
+    "Necessity entrepreneurship",
+    "Opportunity entrepreneurship",
+    "Creative destruction",
+    "Intrapreneurship"
+   ],
+   "a": 1,
+   "s": "Opportunity entrepreneurship: starting a business to take advantage of a gap or need seen in the market.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the Nigerian body that registers companies and business names” describes which of the following?",
+   "o": [
+    "Corporate Affairs Commission",
+    "Cooperative society",
+    "Sole proprietorship",
+    "Partnership"
+   ],
+   "a": 0,
+   "s": "Corporate Affairs Commission: the Nigerian body that registers companies and business names.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a business owned and run by one person who is personally liable for its debts”",
+   "o": [
+    "Business name registration",
+    "Sole proprietorship",
+    "Cooperative society",
+    "Joint venture"
+   ],
+   "a": 1,
+   "s": "Sole proprietorship: a business owned and run by one person who is personally liable for its debts.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an unmet need or gap in the market that can be turned into profit” is the definition of",
+   "o": [
+    "Feasibility study",
+    "Brainstorming",
+    "Business opportunity",
+    "SWOT analysis"
+   ],
+   "a": 2,
+   "s": "Business opportunity: an unmet need or gap in the market that can be turned into profit.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a business owned by two or more people who share profit and liability”",
+   "o": [
+    "Partnership",
+    "Limited liability company",
+    "Joint venture",
+    "Business name registration"
+   ],
+   "a": 0,
+   "s": "Partnership: a business owned by two or more people who share profit and liability.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the introduction of a new or improved product, process or method” describes which of the following?",
+   "o": [
+    "Innovation",
+    "Incubator",
+    "Intellectual property",
+    "Process innovation"
+   ],
+   "a": 0,
+   "s": "Innovation: the introduction of a new or improved product, process or method.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a company whose owners are not personally liable for its debts beyond their shares” describes which of the following?",
+   "o": [
+    "Joint venture",
+    "Corporate Affairs Commission",
+    "Cooperative society",
+    "Limited liability company"
+   ],
+   "a": 3,
+   "s": "Limited liability company: a company whose owners are not personally liable for its debts beyond their shares.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the creation of new ventures or renewal inside an established company” describes which of the following?",
+   "o": [
+    "Entrepreneur",
+    "Intrapreneurship",
+    "Necessity entrepreneurship",
+    "Corporate entrepreneurship"
+   ],
+   "a": 3,
+   "s": "Corporate entrepreneurship: the creation of new ventures or renewal inside an established company.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “identifying, assessing and reducing the threats to a business”",
+   "o": [
+    "Integrity",
+    "Business ethics",
+    "Risk management",
+    "Entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Risk management: identifying, assessing and reducing the threats to a business.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a business owned by two or more people who share profit and liability” is the definition of",
+   "o": [
+    "Partnership",
+    "Corporate Affairs Commission",
+    "Business name registration",
+    "Sole proprietorship"
+   ],
+   "a": 0,
+   "s": "Partnership: a business owned by two or more people who share profit and liability.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an arrangement in which two or more parties pool resources for one project” is the definition of",
+   "o": [
+    "Partnership",
+    "Limited liability company",
+    "Joint venture",
+    "Sole proprietorship"
+   ],
+   "a": 2,
+   "s": "Joint venture: an arrangement in which two or more parties pool resources for one project.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the characteristic of accepting uncertainty in the hope of a return.",
+   "o": [
+    "Risk-taker",
+    "Corporate entrepreneurship",
+    "Creative destruction",
+    "Entrepreneurship"
+   ],
+   "a": 0,
+   "s": "Risk-taker: the characteristic of accepting uncertainty in the hope of a return.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a need that existing products or services do not satisfy” describes which of the following?",
+   "o": [
+    "Market gap",
+    "SWOT analysis",
+    "Business opportunity",
+    "Problem solving"
+   ],
+   "a": 0,
+   "s": "Market gap: a need that existing products or services do not satisfy.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as Schumpeter's idea that new innovations replace old industries and methods.",
+   "o": [
+    "Necessity entrepreneurship",
+    "Creative destruction",
+    "Entrepreneurship",
+    "Corporate entrepreneurship"
+   ],
+   "a": 1,
+   "s": "Creative destruction: Schumpeter's idea that new innovations replace old industries and methods.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a person who starts a business and takes on its risk in the hope of profit”",
+   "o": [
+    "Intrapreneurship",
+    "Entrepreneur",
+    "Necessity entrepreneurship",
+    "Opportunity entrepreneurship"
+   ],
+   "a": 1,
+   "s": "Entrepreneur: a person who starts a business and takes on its risk in the hope of profit.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the part of a business plan that explains how customers will be reached”",
+   "o": [
+    "Executive summary",
+    "Marketing plan",
+    "Entrepreneurship",
+    "Operations plan"
+   ],
+   "a": 1,
+   "s": "Marketing plan: the part of a business plan that explains how customers will be reached.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the amount left after all costs are deducted from revenue”",
+   "o": [
+    "Profit",
+    "Start-up capital",
+    "Debt financing",
+    "Microfinance bank"
+   ],
+   "a": 0,
+   "s": "Profit: the amount left after all costs are deducted from revenue.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a business's duty to act in the interest of society and the environment?",
+   "o": [
+    "Integrity",
+    "Corporate social responsibility",
+    "Risk management",
+    "Business ethics"
+   ],
+   "a": 1,
+   "s": "Corporate social responsibility: a business's duty to act in the interest of society and the environment.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the creation of new ventures or renewal inside an established company?",
+   "o": [
+    "Entrepreneurship",
+    "Corporate entrepreneurship",
+    "Entrepreneur",
+    "Opportunity entrepreneurship"
+   ],
+   "a": 1,
+   "s": "Corporate entrepreneurship: the creation of new ventures or renewal inside an established company.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the process of registering a trading name for a sole trader or partnership” is the definition of",
+   "o": [
+    "Limited liability company",
+    "Cooperative society",
+    "Business name registration",
+    "Partnership"
+   ],
+   "a": 2,
+   "s": "Business name registration: the process of registering a trading name for a sole trader or partnership.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “Schumpeter's idea that new innovations replace old industries and methods” describes which of the following?",
+   "o": [
+    "Corporate entrepreneurship",
+    "Opportunity entrepreneurship",
+    "Creative destruction",
+    "Entrepreneurship"
+   ],
+   "a": 2,
+   "s": "Creative destruction: Schumpeter's idea that new innovations replace old industries and methods.",
+   "t": "Concepts of entrepreneurship and the entrepreneur",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the part of a business plan that explains how customers will be reached” is the definition of",
+   "o": [
+    "Mission statement",
+    "Marketing plan",
+    "Financial projection",
+    "Business plan"
+   ],
+   "a": 1,
+   "s": "Marketing plan: the part of a business plan that explains how customers will be reached.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an estimate of future income, costs and profit contained in a business plan.",
+   "o": [
+    "Financial projection",
+    "Executive summary",
+    "Business plan",
+    "Entrepreneurship"
+   ],
+   "a": 0,
+   "s": "Financial projection: an estimate of future income, costs and profit contained in a business plan.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a group method of producing many ideas without judging them at first.",
+   "o": [
+    "Feasibility study",
+    "Problem solving",
+    "Brainstorming",
+    "Market gap"
+   ],
+   "a": 2,
+   "s": "Brainstorming: a group method of producing many ideas without judging them at first.",
+   "t": "Opportunity identification and idea generation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“raising money by selling a share of ownership in the business” is the definition of",
+   "o": [
+    "Microfinance bank",
+    "Start-up capital",
+    "Break-even point",
+    "Equity financing"
+   ],
+   "a": 3,
+   "s": "Equity financing: raising money by selling a share of ownership in the business.",
+   "t": "Small business finance and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of registering a trading name for a sole trader or partnership”",
+   "o": [
+    "Business name registration",
+    "Limited liability company",
+    "Sole proprietorship",
+    "Joint venture"
+   ],
+   "a": 0,
+   "s": "Business name registration: the process of registering a trading name for a sole trader or partnership.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an organisation that supports start-ups with space, advice and contacts.",
+   "o": [
+    "Creativity",
+    "Incubator",
+    "Disruptive innovation",
+    "Innovation"
+   ],
+   "a": 1,
+   "s": "Incubator: an organisation that supports start-ups with space, advice and contacts.",
+   "t": "Innovation, creativity and technology in business",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as identifying, assessing and reducing the threats to a business.",
+   "o": [
+    "Entrepreneurship",
+    "Risk management",
+    "Sustainability",
+    "Business ethics"
+   ],
+   "a": 1,
+   "s": "Risk management: identifying, assessing and reducing the threats to a business.",
+   "t": "Business ethics, risk and sustainability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a company whose owners are not personally liable for its debts beyond their shares.",
+   "o": [
+    "Sole proprietorship",
+    "Partnership",
+    "Limited liability company",
+    "Business name registration"
+   ],
+   "a": 2,
+   "s": "Limited liability company: a company whose owners are not personally liable for its debts beyond their shares.",
+   "t": "Forms of business ownership and registration in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a short statement of why a business exists and what it does?",
+   "o": [
+    "Business plan",
+    "Marketing plan",
+    "Operations plan",
+    "Mission statement"
+   ],
+   "a": 3,
+   "s": "Mission statement: a short statement of why a business exists and what it does.",
+   "t": "Business planning and the business plan",
+   "d": "very difficult"
+  }
+ ]
+}
