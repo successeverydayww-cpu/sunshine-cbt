@@ -1,0 +1,4183 @@
+{
+ "code": "ECO 104",
+ "title": "Introductory Mathematics II",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "Functions and Their Graphs",
+  "Limits and Continuity",
+  "Differentiation and Its Economic Applications",
+  "Partial Derivatives and Optimisation",
+  "Integration and Area Under Curves",
+  "Matrices and Systems of Linear Equations",
+  "Sequences and Series in Economic Models",
+  "Mathematics of Finance and Interest"
+ ],
+ "items": [
+  {
+   "q": "In the study of Differentiation and Its Economic Applications, Sequence refers to",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum",
+    "an ordered list of numbers generated according to a stated rule",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 2,
+   "s": "Sequence: an ordered list of numbers generated according to a stated rule. The other options describe Lagrange multiplier, Domain, Function. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Limits and Continuity, Domain refers to",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the property of a function whose graph can be drawn without a break at a point",
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 3,
+   "s": "Domain: the complete set of input values for which a function is defined. The other options describe Minimum point, Continuity, Function. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "Capital budgeting is best described as",
+   "o": [
+    "the complete set of output values that a function actually produces",
+    "the instantaneous rate of change of a function with respect to its variable",
+    "the process of evaluating long term investment projects using discounted cash flow methods",
+    "an ordered list of numbers generated according to a stated rule"
+   ],
+   "a": 2,
+   "s": "Capital budgeting: the process of evaluating long term investment projects using discounted cash flow methods. The other options describe Sequence, Range, Derivative. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Annuity.",
+   "o": [
+    "the responsiveness of quantity demanded to a proportionate change in price",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a series of equal payments made at regular intervals over a stated period",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 2,
+   "s": "Annuity: a series of equal payments made at regular intervals over a stated period. The other options describe Function, Sum of a geometric series, Elasticity of demand. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Inverse of a matrix is best described as",
+   "o": [
+    "the value today of a sum of money to be received in the future, after discounting",
+    "the value a function approaches as its input approaches a specified point",
+    "the matrix which when multiplied by the original gives the identity matrix",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 2,
+   "s": "Inverse of a matrix: the matrix which when multiplied by the original gives the identity matrix. The other options describe Present value, Limit, Domain. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Identity matrix.",
+   "o": [
+    "the complete set of output values that a function actually produces",
+    "the property of a function whose graph can be drawn without a break at a point",
+    "a square matrix with ones on the main diagonal and zeros elsewhere",
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value"
+   ],
+   "a": 2,
+   "s": "Identity matrix: a square matrix with ones on the main diagonal and zeros elsewhere. The other options describe Minimum point, Continuity, Range. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mathematics of Finance and Interest, Second derivative means",
+   "o": [
+    "the derivative of the derivative, showing the rate at which the slope itself is changing",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the change in the vertical value divided by the corresponding change in the horizontal value",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 0,
+   "s": "Second derivative: the derivative of the derivative, showing the rate at which the slope itself is changing. The other options describe Function, Slope of a line, Domain. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Marginal cost.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the process of finding the best value of a function subject to a stated restriction",
+    "the complete set of output values that a function actually produces",
+    "the additional cost incurred by producing one more unit of output"
+   ],
+   "a": 3,
+   "s": "Marginal cost: the additional cost incurred by producing one more unit of output. The other options describe Constrained optimisation, Range, Function. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Exponential function.",
+   "o": [
+    "the value obtained by integrating a function between two limits, equal to the area under its curve",
+    "a function in which the variable appears as an exponent, giving a constant proportional growth rate",
+    "the complete set of input values for which a function is defined",
+    "the additional revenue gained from selling one more unit of output"
+   ],
+   "a": 1,
+   "s": "Exponential function: a function in which the variable appears as an exponent, giving a constant proportional growth rate. The other options describe Definite integral, Marginal revenue, Domain. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Range?",
+   "o": [
+    "an ordered list of numbers generated according to a stated rule",
+    "the complete set of output values that a function actually produces",
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 1,
+   "s": "Range: the complete set of output values that a function actually produces. The other options describe Domain, Lagrange multiplier, Sequence. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sequences and Series in Economic Models, Sum of a geometric series means",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a series of equal payments made at regular intervals over a stated period",
+    "the responsiveness of quantity demanded to a proportionate change in price",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one"
+   ],
+   "a": 3,
+   "s": "Sum of a geometric series: the total of the terms of a geometric progression, which converges when the ratio is below one. The other options describe Function, Elasticity of demand, Annuity. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Function is best described as",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the value today of a sum of money to be received in the future, after discounting",
+    "the rate used to reduce future cash flows to their present value"
+   ],
+   "a": 1,
+   "s": "Function: a rule that assigns to each value of the independent variable exactly one value of the dependent variable. The other options describe Discount rate, Present value, Domain. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Minimum point is best described as",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "the sum of discounted future cash flows minus the initial investment",
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value",
+    "the property of a function whose graph can be drawn without a break at a point"
+   ],
+   "a": 2,
+   "s": "Minimum point: a point where a function changes from decreasing to increasing and reaches its lowest local value. The other options describe Continuity, Domain, Net present value. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Partial Derivatives and Optimisation, Marginal cost means",
+   "o": [
+    "the complete set of output values that a function actually produces",
+    "the rate of change of a function of several variables with respect to one variable, holding others constant",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the additional cost incurred by producing one more unit of output"
+   ],
+   "a": 3,
+   "s": "Marginal cost: the additional cost incurred by producing one more unit of output. The other options describe Function, Partial derivative, Range. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Simultaneous equations is best described as",
+   "o": [
+    "a function whose graph is a straight line and whose rate of change is constant",
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "the complete set of input values for which a function is defined",
+    "a set of equations whose values must satisfy every equation at the same time"
+   ],
+   "a": 3,
+   "s": "Simultaneous equations: a set of equations whose values must satisfy every equation at the same time. The other options describe Domain, Linear function, Cramer's rule. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Arithmetic progression.",
+   "o": [
+    "a sequence in which each term differs from the previous one by a constant amount",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a series of equal payments made at regular intervals over a stated period",
+    "the responsiveness of quantity demanded to a proportionate change in price"
+   ],
+   "a": 0,
+   "s": "Arithmetic progression: a sequence in which each term differs from the previous one by a constant amount. The other options describe Elasticity of demand, Annuity, Sum of a geometric series. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Constrained optimisation.",
+   "o": [
+    "the process of finding the best value of a function subject to a stated restriction",
+    "the rate of change of a function of several variables with respect to one variable, holding others constant",
+    "the additional cost incurred by producing one more unit of output",
+    "a function of the second degree whose graph is a parabola opening upwards or downwards"
+   ],
+   "a": 0,
+   "s": "Constrained optimisation: the process of finding the best value of a function subject to a stated restriction. The other options describe Partial derivative, Quadratic function, Marginal cost. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Sum of a geometric series.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a rectangular array of numbers arranged in rows and columns",
+    "a sequence in which each term differs from the previous one by a constant amount"
+   ],
+   "a": 1,
+   "s": "Sum of a geometric series: the total of the terms of a geometric progression, which converges when the ratio is below one. The other options describe Matrix, Arithmetic progression, Function. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Partial derivative.",
+   "o": [
+    "the complete set of output values that a function actually produces",
+    "the process of finding the best value of a function subject to a stated restriction",
+    "the rate of change of a function of several variables with respect to one variable, holding others constant",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 2,
+   "s": "Partial derivative: the rate of change of a function of several variables with respect to one variable, holding others constant. The other options describe Range, Constrained optimisation, Function. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Differentiation and Its Economic Applications, Lagrange multiplier means",
+   "o": [
+    "the instantaneous rate of change of a function with respect to its variable",
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum",
+    "the complete set of input values for which a function is defined",
+    "an ordered list of numbers generated according to a stated rule"
+   ],
+   "a": 1,
+   "s": "Lagrange multiplier: a technique that combines an objective function and a constraint into one equation to locate the optimum. The other options describe Derivative, Domain, Sequence. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Functions and Their Graphs, Present value means",
+   "o": [
+    "the value a function approaches as its input approaches a specified point",
+    "a point where a function changes from increasing to decreasing and reaches its highest local value",
+    "the complete set of input values for which a function is defined",
+    "the value today of a sum of money to be received in the future, after discounting"
+   ],
+   "a": 3,
+   "s": "Present value: the value today of a sum of money to be received in the future, after discounting. The other options describe Maximum point, Limit, Domain. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Lagrange multiplier.",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "the instantaneous rate of change of a function with respect to its variable",
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum",
+    "the complete set of output values that a function actually produces"
+   ],
+   "a": 2,
+   "s": "Lagrange multiplier: a technique that combines an objective function and a constraint into one equation to locate the optimum. The other options describe Derivative, Domain, Range. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Sequence.",
+   "o": [
+    "the process of evaluating long term investment projects using discounted cash flow methods",
+    "the complete set of output values that a function actually produces",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "an ordered list of numbers generated according to a stated rule"
+   ],
+   "a": 3,
+   "s": "Sequence: an ordered list of numbers generated according to a stated rule. The other options describe Range, Capital budgeting, Function. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "Cramer's rule is best described as",
+   "o": [
+    "a set of equations whose values must satisfy every equation at the same time",
+    "the complete set of input values for which a function is defined",
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "the additional satisfaction obtained from consuming one more unit of a good"
+   ],
+   "a": 2,
+   "s": "Cramer's rule: a method of solving simultaneous equations using determinants of the coefficient matrix. The other options describe Simultaneous equations, Marginal utility, Domain. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Marginal revenue?",
+   "o": [
+    "the reverse of differentiation, used to recover a total from a given rate of change",
+    "the value obtained by integrating a function between two limits, equal to the area under its curve",
+    "a function in which the variable appears as an exponent, giving a constant proportional growth rate",
+    "the additional revenue gained from selling one more unit of output"
+   ],
+   "a": 3,
+   "s": "Marginal revenue: the additional revenue gained from selling one more unit of output. The other options describe Exponential function, Definite integral, Integration. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Discount rate.",
+   "o": [
+    "the rate used to reduce future cash flows to their present value",
+    "a point where a function changes from increasing to decreasing and reaches its highest local value",
+    "the complete set of input values for which a function is defined",
+    "the matrix which when multiplied by the original gives the identity matrix"
+   ],
+   "a": 0,
+   "s": "Discount rate: the rate used to reduce future cash flows to their present value. The other options describe Maximum point, Inverse of a matrix, Domain. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Differentiation and Its Economic Applications, Capital budgeting means",
+   "o": [
+    "the instantaneous rate of change of a function with respect to its variable",
+    "the process of evaluating long term investment projects using discounted cash flow methods",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 1,
+   "s": "Capital budgeting: the process of evaluating long term investment projects using discounted cash flow methods. The other options describe Derivative, Function, Domain. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "Linear function is best described as",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "the difference between what consumers are willing to pay and what they actually pay",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a function whose graph is a straight line and whose rate of change is constant"
+   ],
+   "a": 3,
+   "s": "Linear function: a function whose graph is a straight line and whose rate of change is constant. The other options describe Function, Domain, Consumer surplus. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Functions and Their Graphs, Discount rate means",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "the value today of a sum of money to be received in the future, after discounting",
+    "a point where a function changes from increasing to decreasing and reaches its highest local value",
+    "the rate used to reduce future cash flows to their present value"
+   ],
+   "a": 3,
+   "s": "Discount rate: the rate used to reduce future cash flows to their present value. The other options describe Domain, Maximum point, Present value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Quadratic function.",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "a function of the second degree whose graph is a parabola opening upwards or downwards",
+    "the additional cost incurred by producing one more unit of output",
+    "the complete set of output values that a function actually produces"
+   ],
+   "a": 1,
+   "s": "Quadratic function: a function of the second degree whose graph is a parabola opening upwards or downwards. The other options describe Domain, Range, Marginal cost. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Compound interest.",
+   "o": [
+    "the derivative of the derivative, showing the rate at which the slope itself is changing",
+    "a single number computed from a square matrix that indicates whether the matrix can be inverted",
+    "the change in the vertical value divided by the corresponding change in the horizontal value",
+    "interest calculated on both the original principal and on interest already accumulated"
+   ],
+   "a": 3,
+   "s": "Compound interest: interest calculated on both the original principal and on interest already accumulated. The other options describe Determinant, Slope of a line, Second derivative. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Arithmetic progression.",
+   "o": [
+    "a series of equal payments made at regular intervals over a stated period",
+    "a sequence in which each term differs from the previous one by a constant amount",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "the power to which a fixed base must be raised to produce a given number"
+   ],
+   "a": 1,
+   "s": "Arithmetic progression: a sequence in which each term differs from the previous one by a constant amount. The other options describe Logarithm, Annuity, Sum of a geometric series. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Compound interest.",
+   "o": [
+    "a sequence in which each term is obtained by multiplying the previous term by a constant ratio",
+    "interest calculated on both the original principal and on interest already accumulated",
+    "the complete set of input values for which a function is defined",
+    "the derivative of the derivative, showing the rate at which the slope itself is changing"
+   ],
+   "a": 1,
+   "s": "Compound interest: interest calculated on both the original principal and on interest already accumulated. The other options describe Geometric progression, Second derivative, Domain. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Maximum point?",
+   "o": [
+    "the matrix which when multiplied by the original gives the identity matrix",
+    "a point where a function changes from increasing to decreasing and reaches its highest local value",
+    "the rate used to reduce future cash flows to their present value",
+    "the value today of a sum of money to be received in the future, after discounting"
+   ],
+   "a": 1,
+   "s": "Maximum point: a point where a function changes from increasing to decreasing and reaches its highest local value. The other options describe Inverse of a matrix, Present value, Discount rate. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Constrained optimisation?",
+   "o": [
+    "the process of finding the best value of a function subject to a stated restriction",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of input values for which a function is defined",
+    "a function of the second degree whose graph is a parabola opening upwards or downwards"
+   ],
+   "a": 0,
+   "s": "Constrained optimisation: the process of finding the best value of a function subject to a stated restriction. The other options describe Quadratic function, Domain, Function. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Capital budgeting.",
+   "o": [
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum",
+    "the instantaneous rate of change of a function with respect to its variable",
+    "the process of evaluating long term investment projects using discounted cash flow methods",
+    "the complete set of output values that a function actually produces"
+   ],
+   "a": 2,
+   "s": "Capital budgeting: the process of evaluating long term investment projects using discounted cash flow methods. The other options describe Derivative, Lagrange multiplier, Range. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Functions and Their Graphs, Maximum point means",
+   "o": [
+    "a point where a function changes from increasing to decreasing and reaches its highest local value",
+    "the matrix which when multiplied by the original gives the identity matrix",
+    "the value a function approaches as its input approaches a specified point",
+    "the value today of a sum of money to be received in the future, after discounting"
+   ],
+   "a": 0,
+   "s": "Maximum point: a point where a function changes from increasing to decreasing and reaches its highest local value. The other options describe Inverse of a matrix, Present value, Limit. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Definite integral is best described as",
+   "o": [
+    "the additional revenue gained from selling one more unit of output",
+    "the reverse of differentiation, used to recover a total from a given rate of change",
+    "the value obtained by integrating a function between two limits, equal to the area under its curve",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 2,
+   "s": "Definite integral: the value obtained by integrating a function between two limits, equal to the area under its curve. The other options describe Marginal revenue, Integration, Domain. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Arithmetic progression?",
+   "o": [
+    "a sequence in which each term differs from the previous one by a constant amount",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a rectangular array of numbers arranged in rows and columns"
+   ],
+   "a": 0,
+   "s": "Arithmetic progression: a sequence in which each term differs from the previous one by a constant amount. The other options describe Matrix, Sum of a geometric series, Function. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Logarithm is best described as",
+   "o": [
+    "a series of equal payments made at regular intervals over a stated period",
+    "the power to which a fixed base must be raised to produce a given number",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a sequence in which each term differs from the previous one by a constant amount"
+   ],
+   "a": 1,
+   "s": "Logarithm: the power to which a fixed base must be raised to produce a given number. The other options describe Sum of a geometric series, Annuity, Arithmetic progression. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sequences and Series in Economic Models, Logarithm means",
+   "o": [
+    "a series of equal payments made at regular intervals over a stated period",
+    "the power to which a fixed base must be raised to produce a given number",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a rectangular array of numbers arranged in rows and columns"
+   ],
+   "a": 1,
+   "s": "Logarithm: the power to which a fixed base must be raised to produce a given number. The other options describe Matrix, Sum of a geometric series, Annuity. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Definite integral.",
+   "o": [
+    "the value obtained by integrating a function between two limits, equal to the area under its curve",
+    "the reverse of differentiation, used to recover a total from a given rate of change",
+    "a function in which the variable appears as an exponent, giving a constant proportional growth rate",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 0,
+   "s": "Definite integral: the value obtained by integrating a function between two limits, equal to the area under its curve. The other options describe Exponential function, Function, Integration. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Partial Derivatives and Optimisation, Constrained optimisation means",
+   "o": [
+    "the process of finding the best value of a function subject to a stated restriction",
+    "the additional cost incurred by producing one more unit of output",
+    "the rate of change of a function of several variables with respect to one variable, holding others constant",
+    "the complete set of output values that a function actually produces"
+   ],
+   "a": 0,
+   "s": "Constrained optimisation: the process of finding the best value of a function subject to a stated restriction. The other options describe Partial derivative, Range, Marginal cost. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Function?",
+   "o": [
+    "the rate used to reduce future cash flows to their present value",
+    "the value a function approaches as its input approaches a specified point",
+    "the complete set of input values for which a function is defined",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 3,
+   "s": "Function: a rule that assigns to each value of the independent variable exactly one value of the dependent variable. The other options describe Discount rate, Limit, Domain. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Marginal cost?",
+   "o": [
+    "a function of the second degree whose graph is a parabola opening upwards or downwards",
+    "the complete set of output values that a function actually produces",
+    "the additional cost incurred by producing one more unit of output",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 2,
+   "s": "Marginal cost: the additional cost incurred by producing one more unit of output. The other options describe Range, Quadratic function, Domain. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Function.",
+   "o": [
+    "the matrix which when multiplied by the original gives the identity matrix",
+    "the value today of a sum of money to be received in the future, after discounting",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the value a function approaches as its input approaches a specified point"
+   ],
+   "a": 2,
+   "s": "Function: a rule that assigns to each value of the independent variable exactly one value of the dependent variable. The other options describe Limit, Present value, Inverse of a matrix. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Determinant.",
+   "o": [
+    "a single number computed from a square matrix that indicates whether the matrix can be inverted",
+    "the complete set of input values for which a function is defined",
+    "the change in the vertical value divided by the corresponding change in the horizontal value",
+    "a sequence in which each term is obtained by multiplying the previous term by a constant ratio"
+   ],
+   "a": 0,
+   "s": "Determinant: a single number computed from a square matrix that indicates whether the matrix can be inverted. The other options describe Geometric progression, Domain, Slope of a line. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Partial Derivatives and Optimisation, Partial derivative refers to",
+   "o": [
+    "the rate of change of a function of several variables with respect to one variable, holding others constant",
+    "the process of finding the best value of a function subject to a stated restriction",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a function of the second degree whose graph is a parabola opening upwards or downwards"
+   ],
+   "a": 0,
+   "s": "Partial derivative: the rate of change of a function of several variables with respect to one variable, holding others constant. The other options describe Function, Quadratic function, Constrained optimisation. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Cramer's rule.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of input values for which a function is defined",
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "the difference between what consumers are willing to pay and what they actually pay"
+   ],
+   "a": 2,
+   "s": "Cramer's rule: a method of solving simultaneous equations using determinants of the coefficient matrix. The other options describe Consumer surplus, Domain, Function. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "simple"
+  },
+  {
+   "q": "Annuity is best described as",
+   "o": [
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "the responsiveness of quantity demanded to a proportionate change in price",
+    "a sequence in which each term differs from the previous one by a constant amount",
+    "a series of equal payments made at regular intervals over a stated period"
+   ],
+   "a": 3,
+   "s": "Annuity: a series of equal payments made at regular intervals over a stated period. The other options describe Elasticity of demand, Sum of a geometric series, Arithmetic progression. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Range.",
+   "o": [
+    "the complete set of output values that a function actually produces",
+    "the instantaneous rate of change of a function with respect to its variable",
+    "an ordered list of numbers generated according to a stated rule",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 0,
+   "s": "Range: the complete set of output values that a function actually produces. The other options describe Derivative, Function, Sequence. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Minimum point.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of input values for which a function is defined",
+    "a square matrix with ones on the main diagonal and zeros elsewhere",
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value"
+   ],
+   "a": 3,
+   "s": "Minimum point: a point where a function changes from decreasing to increasing and reaches its lowest local value. The other options describe Domain, Function, Identity matrix. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Consumer surplus?",
+   "o": [
+    "the additional satisfaction obtained from consuming one more unit of a good",
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "the difference between what consumers are willing to pay and what they actually pay",
+    "a function whose graph is a straight line and whose rate of change is constant"
+   ],
+   "a": 2,
+   "s": "Consumer surplus: the difference between what consumers are willing to pay and what they actually pay. The other options describe Cramer's rule, Marginal utility, Linear function. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mathematics of Finance and Interest, Compound interest means",
+   "o": [
+    "a single number computed from a square matrix that indicates whether the matrix can be inverted",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "interest calculated on both the original principal and on interest already accumulated",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 2,
+   "s": "Compound interest: interest calculated on both the original principal and on interest already accumulated. The other options describe Determinant, Function, Domain. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mathematics of Finance and Interest, Second derivative refers to",
+   "o": [
+    "the derivative of the derivative, showing the rate at which the slope itself is changing",
+    "the complete set of input values for which a function is defined",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a sequence in which each term is obtained by multiplying the previous term by a constant ratio"
+   ],
+   "a": 0,
+   "s": "Second derivative: the derivative of the derivative, showing the rate at which the slope itself is changing. The other options describe Geometric progression, Domain, Function. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Integration and Area Under Curves, Exponential function refers to",
+   "o": [
+    "the complete set of output values that a function actually produces",
+    "a function in which the variable appears as an exponent, giving a constant proportional growth rate",
+    "the complete set of input values for which a function is defined",
+    "the value obtained by integrating a function between two limits, equal to the area under its curve"
+   ],
+   "a": 1,
+   "s": "Exponential function: a function in which the variable appears as an exponent, giving a constant proportional growth rate. The other options describe Range, Definite integral, Domain. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Matrices and Systems of Linear Equations, Simultaneous equations refers to",
+   "o": [
+    "a set of equations whose values must satisfy every equation at the same time",
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "the complete set of input values for which a function is defined",
+    "the additional satisfaction obtained from consuming one more unit of a good"
+   ],
+   "a": 0,
+   "s": "Simultaneous equations: a set of equations whose values must satisfy every equation at the same time. The other options describe Cramer's rule, Marginal utility, Domain. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Limits and Continuity, Continuity refers to",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "the complete set of output values that a function actually produces",
+    "the property of a function whose graph can be drawn without a break at a point",
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value"
+   ],
+   "a": 2,
+   "s": "Continuity: the property of a function whose graph can be drawn without a break at a point. The other options describe Minimum point, Domain, Range. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "Discount rate is best described as",
+   "o": [
+    "the rate used to reduce future cash flows to their present value",
+    "a point where a function changes from increasing to decreasing and reaches its highest local value",
+    "the matrix which when multiplied by the original gives the identity matrix",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 0,
+   "s": "Discount rate: the rate used to reduce future cash flows to their present value. The other options describe Function, Inverse of a matrix, Maximum point. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sequences and Series in Economic Models, Elasticity of demand means",
+   "o": [
+    "a sequence in which each term differs from the previous one by a constant amount",
+    "the power to which a fixed base must be raised to produce a given number",
+    "the responsiveness of quantity demanded to a proportionate change in price",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one"
+   ],
+   "a": 2,
+   "s": "Elasticity of demand: the responsiveness of quantity demanded to a proportionate change in price. The other options describe Logarithm, Arithmetic progression, Sum of a geometric series. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Determinant is best described as",
+   "o": [
+    "the derivative of the derivative, showing the rate at which the slope itself is changing",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "interest calculated on both the original principal and on interest already accumulated",
+    "a single number computed from a square matrix that indicates whether the matrix can be inverted"
+   ],
+   "a": 3,
+   "s": "Determinant: a single number computed from a square matrix that indicates whether the matrix can be inverted. The other options describe Compound interest, Function, Second derivative. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Second derivative.",
+   "o": [
+    "the change in the vertical value divided by the corresponding change in the horizontal value",
+    "the derivative of the derivative, showing the rate at which the slope itself is changing",
+    "interest calculated on both the original principal and on interest already accumulated",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 1,
+   "s": "Second derivative: the derivative of the derivative, showing the rate at which the slope itself is changing. The other options describe Slope of a line, Compound interest, Domain. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Minimum point.",
+   "o": [
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value",
+    "a square matrix with ones on the main diagonal and zeros elsewhere",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 0,
+   "s": "Minimum point: a point where a function changes from decreasing to increasing and reaches its lowest local value. The other options describe Identity matrix, Function, Domain. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Consumer surplus.",
+   "o": [
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a set of equations whose values must satisfy every equation at the same time",
+    "the difference between what consumers are willing to pay and what they actually pay"
+   ],
+   "a": 3,
+   "s": "Consumer surplus: the difference between what consumers are willing to pay and what they actually pay. The other options describe Function, Cramer's rule, Simultaneous equations. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Matrices and Systems of Linear Equations, Marginal utility refers to",
+   "o": [
+    "the additional satisfaction obtained from consuming one more unit of a good",
+    "the complete set of input values for which a function is defined",
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "a set of equations whose values must satisfy every equation at the same time"
+   ],
+   "a": 0,
+   "s": "Marginal utility: the additional satisfaction obtained from consuming one more unit of a good. The other options describe Simultaneous equations, Domain, Cramer's rule. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Inverse of a matrix.",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "the matrix which when multiplied by the original gives the identity matrix",
+    "the rate used to reduce future cash flows to their present value",
+    "a point where a function changes from increasing to decreasing and reaches its highest local value"
+   ],
+   "a": 1,
+   "s": "Inverse of a matrix: the matrix which when multiplied by the original gives the identity matrix. The other options describe Domain, Maximum point, Discount rate. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Definite integral?",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the value obtained by integrating a function between two limits, equal to the area under its curve",
+    "the complete set of output values that a function actually produces",
+    "the additional revenue gained from selling one more unit of output"
+   ],
+   "a": 1,
+   "s": "Definite integral: the value obtained by integrating a function between two limits, equal to the area under its curve. The other options describe Marginal revenue, Function, Range. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Exponential function?",
+   "o": [
+    "a function in which the variable appears as an exponent, giving a constant proportional growth rate",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of input values for which a function is defined",
+    "the complete set of output values that a function actually produces"
+   ],
+   "a": 0,
+   "s": "Exponential function: a function in which the variable appears as an exponent, giving a constant proportional growth rate. The other options describe Function, Range, Domain. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Limits and Continuity, Net present value means",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of output values that a function actually produces",
+    "the sum of discounted future cash flows minus the initial investment",
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value"
+   ],
+   "a": 2,
+   "s": "Net present value: the sum of discounted future cash flows minus the initial investment. The other options describe Range, Function, Minimum point. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Net present value.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a square matrix with ones on the main diagonal and zeros elsewhere",
+    "the complete set of input values for which a function is defined",
+    "the sum of discounted future cash flows minus the initial investment"
+   ],
+   "a": 3,
+   "s": "Net present value: the sum of discounted future cash flows minus the initial investment. The other options describe Function, Identity matrix, Domain. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Functions and Their Graphs, Inverse of a matrix means",
+   "o": [
+    "the rate used to reduce future cash flows to their present value",
+    "the matrix which when multiplied by the original gives the identity matrix",
+    "the value a function approaches as its input approaches a specified point",
+    "a point where a function changes from increasing to decreasing and reaches its highest local value"
+   ],
+   "a": 1,
+   "s": "Inverse of a matrix: the matrix which when multiplied by the original gives the identity matrix. The other options describe Discount rate, Limit, Maximum point. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sequences and Series in Economic Models, Matrix means",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the responsiveness of quantity demanded to a proportionate change in price",
+    "a sequence in which each term differs from the previous one by a constant amount",
+    "a rectangular array of numbers arranged in rows and columns"
+   ],
+   "a": 3,
+   "s": "Matrix: a rectangular array of numbers arranged in rows and columns. The other options describe Elasticity of demand, Arithmetic progression, Function. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Quadratic function.",
+   "o": [
+    "the rate of change of a function of several variables with respect to one variable, holding others constant",
+    "the additional cost incurred by producing one more unit of output",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a function of the second degree whose graph is a parabola opening upwards or downwards"
+   ],
+   "a": 3,
+   "s": "Quadratic function: a function of the second degree whose graph is a parabola opening upwards or downwards. The other options describe Function, Marginal cost, Partial derivative. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "simple"
+  },
+  {
+   "q": "Range is best described as",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of output values that a function actually produces",
+    "the process of evaluating long term investment projects using discounted cash flow methods",
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum"
+   ],
+   "a": 1,
+   "s": "Range: the complete set of output values that a function actually produces. The other options describe Lagrange multiplier, Function, Capital budgeting. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Limits and Continuity, Net present value refers to",
+   "o": [
+    "the complete set of output values that a function actually produces",
+    "the sum of discounted future cash flows minus the initial investment",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the property of a function whose graph can be drawn without a break at a point"
+   ],
+   "a": 1,
+   "s": "Net present value: the sum of discounted future cash flows minus the initial investment. The other options describe Function, Range, Continuity. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "simple"
+  },
+  {
+   "q": "Present value is best described as",
+   "o": [
+    "the value today of a sum of money to be received in the future, after discounting",
+    "the value a function approaches as its input approaches a specified point",
+    "the complete set of input values for which a function is defined",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 0,
+   "s": "Present value: the value today of a sum of money to be received in the future, after discounting. The other options describe Domain, Function, Limit. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Integration and Area Under Curves, Integration means",
+   "o": [
+    "the complete set of output values that a function actually produces",
+    "the reverse of differentiation, used to recover a total from a given rate of change",
+    "the value obtained by integrating a function between two limits, equal to the area under its curve",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 1,
+   "s": "Integration: the reverse of differentiation, used to recover a total from a given rate of change. The other options describe Range, Function, Definite integral. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Geometric progression?",
+   "o": [
+    "a sequence in which each term is obtained by multiplying the previous term by a constant ratio",
+    "the complete set of input values for which a function is defined",
+    "interest calculated on both the original principal and on interest already accumulated",
+    "the change in the vertical value divided by the corresponding change in the horizontal value"
+   ],
+   "a": 0,
+   "s": "Geometric progression: a sequence in which each term is obtained by multiplying the previous term by a constant ratio. The other options describe Compound interest, Domain, Slope of a line. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Slope of a line?",
+   "o": [
+    "the change in the vertical value divided by the corresponding change in the horizontal value",
+    "a sequence in which each term is obtained by multiplying the previous term by a constant ratio",
+    "a single number computed from a square matrix that indicates whether the matrix can be inverted",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 0,
+   "s": "Slope of a line: the change in the vertical value divided by the corresponding change in the horizontal value. The other options describe Function, Determinant, Geometric progression. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Limit?",
+   "o": [
+    "the rate used to reduce future cash flows to their present value",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the value a function approaches as its input approaches a specified point",
+    "the matrix which when multiplied by the original gives the identity matrix"
+   ],
+   "a": 2,
+   "s": "Limit: the value a function approaches as its input approaches a specified point. The other options describe Function, Inverse of a matrix, Discount rate. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Matrix.",
+   "o": [
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a rectangular array of numbers arranged in rows and columns",
+    "a series of equal payments made at regular intervals over a stated period"
+   ],
+   "a": 2,
+   "s": "Matrix: a rectangular array of numbers arranged in rows and columns. The other options describe Sum of a geometric series, Annuity, Function. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Domain.",
+   "o": [
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value",
+    "the complete set of input values for which a function is defined",
+    "the sum of discounted future cash flows minus the initial investment",
+    "the property of a function whose graph can be drawn without a break at a point"
+   ],
+   "a": 1,
+   "s": "Domain: the complete set of input values for which a function is defined. The other options describe Net present value, Continuity, Minimum point. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Limits and Continuity, Continuity means",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a square matrix with ones on the main diagonal and zeros elsewhere",
+    "the property of a function whose graph can be drawn without a break at a point",
+    "the complete set of output values that a function actually produces"
+   ],
+   "a": 2,
+   "s": "Continuity: the property of a function whose graph can be drawn without a break at a point. The other options describe Range, Function, Identity matrix. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Identity matrix?",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "a square matrix with ones on the main diagonal and zeros elsewhere",
+    "the sum of discounted future cash flows minus the initial investment",
+    "a point where a function changes from decreasing to increasing and reaches its lowest local value"
+   ],
+   "a": 1,
+   "s": "Identity matrix: a square matrix with ones on the main diagonal and zeros elsewhere. The other options describe Minimum point, Net present value, Domain. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Mathematics of Finance and Interest, Slope of a line means",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the change in the vertical value divided by the corresponding change in the horizontal value",
+    "interest calculated on both the original principal and on interest already accumulated",
+    "a single number computed from a square matrix that indicates whether the matrix can be inverted"
+   ],
+   "a": 1,
+   "s": "Slope of a line: the change in the vertical value divided by the corresponding change in the horizontal value. The other options describe Function, Compound interest, Determinant. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "medium"
+  },
+  {
+   "q": "Elasticity of demand is best described as",
+   "o": [
+    "a rectangular array of numbers arranged in rows and columns",
+    "a series of equal payments made at regular intervals over a stated period",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "the responsiveness of quantity demanded to a proportionate change in price"
+   ],
+   "a": 3,
+   "s": "Elasticity of demand: the responsiveness of quantity demanded to a proportionate change in price. The other options describe Sum of a geometric series, Annuity, Matrix. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Determinant.",
+   "o": [
+    "interest calculated on both the original principal and on interest already accumulated",
+    "the change in the vertical value divided by the corresponding change in the horizontal value",
+    "the complete set of input values for which a function is defined",
+    "a single number computed from a square matrix that indicates whether the matrix can be inverted"
+   ],
+   "a": 3,
+   "s": "Determinant: a single number computed from a square matrix that indicates whether the matrix can be inverted. The other options describe Compound interest, Domain, Slope of a line. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "medium"
+  },
+  {
+   "q": "Sequence is best described as",
+   "o": [
+    "an ordered list of numbers generated according to a stated rule",
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum",
+    "the process of evaluating long term investment projects using discounted cash flow methods",
+    "the complete set of output values that a function actually produces"
+   ],
+   "a": 0,
+   "s": "Sequence: an ordered list of numbers generated according to a stated rule. The other options describe Capital budgeting, Range, Lagrange multiplier. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "Identity matrix is best described as",
+   "o": [
+    "a square matrix with ones on the main diagonal and zeros elsewhere",
+    "the complete set of input values for which a function is defined",
+    "the sum of discounted future cash flows minus the initial investment",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 0,
+   "s": "Identity matrix: a square matrix with ones on the main diagonal and zeros elsewhere. The other options describe Function, Net present value, Domain. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "Matrix is best described as",
+   "o": [
+    "the responsiveness of quantity demanded to a proportionate change in price",
+    "a sequence in which each term differs from the previous one by a constant amount",
+    "the power to which a fixed base must be raised to produce a given number",
+    "a rectangular array of numbers arranged in rows and columns"
+   ],
+   "a": 3,
+   "s": "Matrix: a rectangular array of numbers arranged in rows and columns. The other options describe Arithmetic progression, Logarithm, Elasticity of demand. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Marginal revenue.",
+   "o": [
+    "the additional revenue gained from selling one more unit of output",
+    "the reverse of differentiation, used to recover a total from a given rate of change",
+    "the complete set of input values for which a function is defined",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 0,
+   "s": "Marginal revenue: the additional revenue gained from selling one more unit of output. The other options describe Integration, Function, Domain. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Derivative?",
+   "o": [
+    "the instantaneous rate of change of a function with respect to its variable",
+    "the complete set of output values that a function actually produces",
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 0,
+   "s": "Derivative: the instantaneous rate of change of a function with respect to its variable. The other options describe Lagrange multiplier, Domain, Range. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Derivative.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "an ordered list of numbers generated according to a stated rule",
+    "the instantaneous rate of change of a function with respect to its variable",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 2,
+   "s": "Derivative: the instantaneous rate of change of a function with respect to its variable. The other options describe Sequence, Function, Domain. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Domain.",
+   "o": [
+    "a square matrix with ones on the main diagonal and zeros elsewhere",
+    "the complete set of output values that a function actually produces",
+    "the complete set of input values for which a function is defined",
+    "the property of a function whose graph can be drawn without a break at a point"
+   ],
+   "a": 2,
+   "s": "Domain: the complete set of input values for which a function is defined. The other options describe Identity matrix, Range, Continuity. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Slope of a line.",
+   "o": [
+    "the change in the vertical value divided by the corresponding change in the horizontal value",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a sequence in which each term is obtained by multiplying the previous term by a constant ratio",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 0,
+   "s": "Slope of a line: the change in the vertical value divided by the corresponding change in the horizontal value. The other options describe Function, Domain, Geometric progression. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Sequences and Series in Economic Models, Annuity refers to",
+   "o": [
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a series of equal payments made at regular intervals over a stated period",
+    "the power to which a fixed base must be raised to produce a given number",
+    "a rectangular array of numbers arranged in rows and columns"
+   ],
+   "a": 1,
+   "s": "Annuity: a series of equal payments made at regular intervals over a stated period. The other options describe Logarithm, Matrix, Sum of a geometric series. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Matrices and Systems of Linear Equations, Linear function means",
+   "o": [
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "a set of equations whose values must satisfy every equation at the same time",
+    "the difference between what consumers are willing to pay and what they actually pay",
+    "a function whose graph is a straight line and whose rate of change is constant"
+   ],
+   "a": 3,
+   "s": "Linear function: a function whose graph is a straight line and whose rate of change is constant. The other options describe Simultaneous equations, Cramer's rule, Consumer surplus. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Matrices and Systems of Linear Equations, Marginal utility means",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "a set of equations whose values must satisfy every equation at the same time",
+    "the additional satisfaction obtained from consuming one more unit of a good",
+    "a method of solving simultaneous equations using determinants of the coefficient matrix"
+   ],
+   "a": 2,
+   "s": "Marginal utility: the additional satisfaction obtained from consuming one more unit of a good. The other options describe Simultaneous equations, Domain, Cramer's rule. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Mathematics of Finance and Interest, Geometric progression refers to",
+   "o": [
+    "the derivative of the derivative, showing the rate at which the slope itself is changing",
+    "a sequence in which each term is obtained by multiplying the previous term by a constant ratio",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the change in the vertical value divided by the corresponding change in the horizontal value"
+   ],
+   "a": 1,
+   "s": "Geometric progression: a sequence in which each term is obtained by multiplying the previous term by a constant ratio. The other options describe Function, Slope of a line, Second derivative. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Continuity.",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "the complete set of output values that a function actually produces",
+    "the property of a function whose graph can be drawn without a break at a point",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 2,
+   "s": "Continuity: the property of a function whose graph can be drawn without a break at a point. The other options describe Domain, Range, Function. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Maximum point.",
+   "o": [
+    "the value a function approaches as its input approaches a specified point",
+    "a point where a function changes from increasing to decreasing and reaches its highest local value",
+    "the value today of a sum of money to be received in the future, after discounting",
+    "the rate used to reduce future cash flows to their present value"
+   ],
+   "a": 1,
+   "s": "Maximum point: a point where a function changes from increasing to decreasing and reaches its highest local value. The other options describe Discount rate, Limit, Present value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Elasticity of demand.",
+   "o": [
+    "a series of equal payments made at regular intervals over a stated period",
+    "the responsiveness of quantity demanded to a proportionate change in price",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a sequence in which each term differs from the previous one by a constant amount"
+   ],
+   "a": 1,
+   "s": "Elasticity of demand: the responsiveness of quantity demanded to a proportionate change in price. The other options describe Sum of a geometric series, Annuity, Arithmetic progression. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Functions and Their Graphs, Limit means",
+   "o": [
+    "the value today of a sum of money to be received in the future, after discounting",
+    "the rate used to reduce future cash flows to their present value",
+    "the complete set of input values for which a function is defined",
+    "the value a function approaches as its input approaches a specified point"
+   ],
+   "a": 3,
+   "s": "Limit: the value a function approaches as its input approaches a specified point. The other options describe Domain, Discount rate, Present value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Consumer surplus.",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a function whose graph is a straight line and whose rate of change is constant",
+    "the difference between what consumers are willing to pay and what they actually pay"
+   ],
+   "a": 3,
+   "s": "Consumer surplus: the difference between what consumers are willing to pay and what they actually pay. The other options describe Function, Linear function, Domain. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Integration is best described as",
+   "o": [
+    "the reverse of differentiation, used to recover a total from a given rate of change",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a function in which the variable appears as an exponent, giving a constant proportional growth rate",
+    "the additional revenue gained from selling one more unit of output"
+   ],
+   "a": 0,
+   "s": "Integration: the reverse of differentiation, used to recover a total from a given rate of change. The other options describe Marginal revenue, Exponential function, Function. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Derivative.",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "the instantaneous rate of change of a function with respect to its variable",
+    "the complete set of output values that a function actually produces",
+    "an ordered list of numbers generated according to a stated rule"
+   ],
+   "a": 1,
+   "s": "Derivative: the instantaneous rate of change of a function with respect to its variable. The other options describe Sequence, Domain, Range. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Linear function.",
+   "o": [
+    "a function whose graph is a straight line and whose rate of change is constant",
+    "the additional satisfaction obtained from consuming one more unit of a good",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the difference between what consumers are willing to pay and what they actually pay"
+   ],
+   "a": 0,
+   "s": "Linear function: a function whose graph is a straight line and whose rate of change is constant. The other options describe Consumer surplus, Marginal utility, Function. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Present value.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the rate used to reduce future cash flows to their present value",
+    "the complete set of input values for which a function is defined",
+    "the value today of a sum of money to be received in the future, after discounting"
+   ],
+   "a": 3,
+   "s": "Present value: the value today of a sum of money to be received in the future, after discounting. The other options describe Discount rate, Domain, Function. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Marginal utility.",
+   "o": [
+    "the difference between what consumers are willing to pay and what they actually pay",
+    "a function whose graph is a straight line and whose rate of change is constant",
+    "a set of equations whose values must satisfy every equation at the same time",
+    "the additional satisfaction obtained from consuming one more unit of a good"
+   ],
+   "a": 3,
+   "s": "Marginal utility: the additional satisfaction obtained from consuming one more unit of a good. The other options describe Simultaneous equations, Consumer surplus, Linear function. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Quadratic function?",
+   "o": [
+    "the complete set of input values for which a function is defined",
+    "a function of the second degree whose graph is a parabola opening upwards or downwards",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the complete set of output values that a function actually produces"
+   ],
+   "a": 1,
+   "s": "Quadratic function: a function of the second degree whose graph is a parabola opening upwards or downwards. The other options describe Function, Domain, Range. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Matrices and Systems of Linear Equations, Simultaneous equations means",
+   "o": [
+    "a set of equations whose values must satisfy every equation at the same time",
+    "the difference between what consumers are willing to pay and what they actually pay",
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "a function whose graph is a straight line and whose rate of change is constant"
+   ],
+   "a": 0,
+   "s": "Simultaneous equations: a set of equations whose values must satisfy every equation at the same time. The other options describe Cramer's rule, Consumer surplus, Linear function. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Sum of a geometric series.",
+   "o": [
+    "the power to which a fixed base must be raised to produce a given number",
+    "the total of the terms of a geometric progression, which converges when the ratio is below one",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a rectangular array of numbers arranged in rows and columns"
+   ],
+   "a": 1,
+   "s": "Sum of a geometric series: the total of the terms of a geometric progression, which converges when the ratio is below one. The other options describe Function, Matrix, Logarithm. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Limit.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the value a function approaches as its input approaches a specified point",
+    "the complete set of input values for which a function is defined",
+    "the value today of a sum of money to be received in the future, after discounting"
+   ],
+   "a": 1,
+   "s": "Limit: the value a function approaches as its input approaches a specified point. The other options describe Function, Present value, Domain. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Marginal revenue.",
+   "o": [
+    "a function in which the variable appears as an exponent, giving a constant proportional growth rate",
+    "the complete set of input values for which a function is defined",
+    "the additional revenue gained from selling one more unit of output",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 2,
+   "s": "Marginal revenue: the additional revenue gained from selling one more unit of output. The other options describe Exponential function, Domain, Function. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Cramer's rule?",
+   "o": [
+    "a method of solving simultaneous equations using determinants of the coefficient matrix",
+    "a set of equations whose values must satisfy every equation at the same time",
+    "the additional satisfaction obtained from consuming one more unit of a good",
+    "the complete set of input values for which a function is defined"
+   ],
+   "a": 0,
+   "s": "Cramer's rule: a method of solving simultaneous equations using determinants of the coefficient matrix. The other options describe Domain, Simultaneous equations, Marginal utility. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Integration?",
+   "o": [
+    "the reverse of differentiation, used to recover a total from a given rate of change",
+    "the complete set of output values that a function actually produces",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "a function in which the variable appears as an exponent, giving a constant proportional growth rate"
+   ],
+   "a": 0,
+   "s": "Integration: the reverse of differentiation, used to recover a total from a given rate of change. The other options describe Exponential function, Function, Range. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Partial Derivatives and Optimisation, Partial derivative means",
+   "o": [
+    "the process of finding the best value of a function subject to a stated restriction",
+    "a function of the second degree whose graph is a parabola opening upwards or downwards",
+    "the rate of change of a function of several variables with respect to one variable, holding others constant",
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable"
+   ],
+   "a": 2,
+   "s": "Partial derivative: the rate of change of a function of several variables with respect to one variable, holding others constant. The other options describe Constrained optimisation, Function, Quadratic function. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Lagrange multiplier.",
+   "o": [
+    "the instantaneous rate of change of a function with respect to its variable",
+    "the complete set of input values for which a function is defined",
+    "a technique that combines an objective function and a constraint into one equation to locate the optimum",
+    "the process of evaluating long term investment projects using discounted cash flow methods"
+   ],
+   "a": 2,
+   "s": "Lagrange multiplier: a technique that combines an objective function and a constraint into one equation to locate the optimum. The other options describe Derivative, Domain, Capital budgeting. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Geometric progression.",
+   "o": [
+    "a single number computed from a square matrix that indicates whether the matrix can be inverted",
+    "the derivative of the derivative, showing the rate at which the slope itself is changing",
+    "interest calculated on both the original principal and on interest already accumulated",
+    "a sequence in which each term is obtained by multiplying the previous term by a constant ratio"
+   ],
+   "a": 3,
+   "s": "Geometric progression: a sequence in which each term is obtained by multiplying the previous term by a constant ratio. The other options describe Determinant, Second derivative, Compound interest. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Logarithm.",
+   "o": [
+    "a rule that assigns to each value of the independent variable exactly one value of the dependent variable",
+    "the power to which a fixed base must be raised to produce a given number",
+    "a rectangular array of numbers arranged in rows and columns",
+    "the responsiveness of quantity demanded to a proportionate change in price"
+   ],
+   "a": 1,
+   "s": "Logarithm: the power to which a fixed base must be raised to produce a given number. The other options describe Elasticity of demand, Function, Matrix. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the matrix which when multiplied by the original gives the identity matrix.",
+   "o": [
+    "Maximum point",
+    "Present value",
+    "Inverse of a matrix",
+    "Limit"
+   ],
+   "a": 2,
+   "s": "Inverse of a matrix: the matrix which when multiplied by the original gives the identity matrix. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the additional satisfaction obtained from consuming one more unit of a good?",
+   "o": [
+    "Cramer's rule",
+    "Marginal utility",
+    "Simultaneous equations",
+    "Linear function"
+   ],
+   "a": 1,
+   "s": "Marginal utility: the additional satisfaction obtained from consuming one more unit of a good. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the sum of discounted future cash flows minus the initial investment”",
+   "o": [
+    "Domain",
+    "Net present value",
+    "Identity matrix",
+    "Continuity"
+   ],
+   "a": 1,
+   "s": "Net present value: the sum of discounted future cash flows minus the initial investment. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the value obtained by integrating a function between two limits, equal to the area under its curve?",
+   "o": [
+    "Definite integral",
+    "Integration",
+    "Range",
+    "Exponential function"
+   ],
+   "a": 0,
+   "s": "Definite integral: the value obtained by integrating a function between two limits, equal to the area under its curve. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a function in which the variable appears as an exponent, giving a constant proportional growth rate”",
+   "o": [
+    "Function",
+    "Definite integral",
+    "Marginal revenue",
+    "Exponential function"
+   ],
+   "a": 3,
+   "s": "Exponential function: a function in which the variable appears as an exponent, giving a constant proportional growth rate. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the process of evaluating long term investment projects using discounted cash flow methods?",
+   "o": [
+    "Capital budgeting",
+    "Sequence",
+    "Range",
+    "Function"
+   ],
+   "a": 0,
+   "s": "Capital budgeting: the process of evaluating long term investment projects using discounted cash flow methods. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "“the derivative of the derivative, showing the rate at which the slope itself is changing” is the definition of",
+   "o": [
+    "Geometric progression",
+    "Second derivative",
+    "Compound interest",
+    "Slope of a line"
+   ],
+   "a": 1,
+   "s": "Second derivative: the derivative of the derivative, showing the rate at which the slope itself is changing. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a function whose graph is a straight line and whose rate of change is constant.",
+   "o": [
+    "Cramer's rule",
+    "Marginal utility",
+    "Domain",
+    "Linear function"
+   ],
+   "a": 3,
+   "s": "Linear function: a function whose graph is a straight line and whose rate of change is constant. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a point where a function changes from increasing to decreasing and reaches its highest local value?",
+   "o": [
+    "Present value",
+    "Function",
+    "Maximum point",
+    "Inverse of a matrix"
+   ],
+   "a": 2,
+   "s": "Maximum point: a point where a function changes from increasing to decreasing and reaches its highest local value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "“the sum of discounted future cash flows minus the initial investment” is the definition of",
+   "o": [
+    "Function",
+    "Domain",
+    "Range",
+    "Net present value"
+   ],
+   "a": 3,
+   "s": "Net present value: the sum of discounted future cash flows minus the initial investment. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "“the value obtained by integrating a function between two limits, equal to the area under its curve” is the definition of",
+   "o": [
+    "Marginal revenue",
+    "Domain",
+    "Definite integral",
+    "Range"
+   ],
+   "a": 2,
+   "s": "Definite integral: the value obtained by integrating a function between two limits, equal to the area under its curve. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the value today of a sum of money to be received in the future, after discounting.",
+   "o": [
+    "Maximum point",
+    "Function",
+    "Inverse of a matrix",
+    "Present value"
+   ],
+   "a": 3,
+   "s": "Present value: the value today of a sum of money to be received in the future, after discounting. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "“the value a function approaches as its input approaches a specified point” is the definition of",
+   "o": [
+    "Limit",
+    "Domain",
+    "Maximum point",
+    "Discount rate"
+   ],
+   "a": 0,
+   "s": "Limit: the value a function approaches as its input approaches a specified point. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "“the power to which a fixed base must be raised to produce a given number” is the definition of",
+   "o": [
+    "Annuity",
+    "Sum of a geometric series",
+    "Logarithm",
+    "Arithmetic progression"
+   ],
+   "a": 2,
+   "s": "Logarithm: the power to which a fixed base must be raised to produce a given number. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an ordered list of numbers generated according to a stated rule?",
+   "o": [
+    "Lagrange multiplier",
+    "Derivative",
+    "Sequence",
+    "Function"
+   ],
+   "a": 2,
+   "s": "Sequence: an ordered list of numbers generated according to a stated rule. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the difference between what consumers are willing to pay and what they actually pay” describes which of the following?",
+   "o": [
+    "Consumer surplus",
+    "Marginal utility",
+    "Domain",
+    "Linear function"
+   ],
+   "a": 0,
+   "s": "Consumer surplus: the difference between what consumers are willing to pay and what they actually pay. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "“a function of the second degree whose graph is a parabola opening upwards or downwards” is the definition of",
+   "o": [
+    "Range",
+    "Quadratic function",
+    "Partial derivative",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Quadratic function: a function of the second degree whose graph is a parabola opening upwards or downwards. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the process of evaluating long term investment projects using discounted cash flow methods.",
+   "o": [
+    "Capital budgeting",
+    "Function",
+    "Lagrange multiplier",
+    "Range"
+   ],
+   "a": 0,
+   "s": "Capital budgeting: the process of evaluating long term investment projects using discounted cash flow methods. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "“a square matrix with ones on the main diagonal and zeros elsewhere” is the definition of",
+   "o": [
+    "Identity matrix",
+    "Minimum point",
+    "Function",
+    "Net present value"
+   ],
+   "a": 0,
+   "s": "Identity matrix: a square matrix with ones on the main diagonal and zeros elsewhere. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a technique that combines an objective function and a constraint into one equation to locate the optimum.",
+   "o": [
+    "Domain",
+    "Lagrange multiplier",
+    "Range",
+    "Derivative"
+   ],
+   "a": 1,
+   "s": "Lagrange multiplier: a technique that combines an objective function and a constraint into one equation to locate the optimum. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the reverse of differentiation, used to recover a total from a given rate of change?",
+   "o": [
+    "Marginal revenue",
+    "Range",
+    "Function",
+    "Integration"
+   ],
+   "a": 3,
+   "s": "Integration: the reverse of differentiation, used to recover a total from a given rate of change. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the instantaneous rate of change of a function with respect to its variable”",
+   "o": [
+    "Domain",
+    "Derivative",
+    "Lagrange multiplier",
+    "Range"
+   ],
+   "a": 1,
+   "s": "Derivative: the instantaneous rate of change of a function with respect to its variable. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a function whose graph is a straight line and whose rate of change is constant”",
+   "o": [
+    "Marginal utility",
+    "Cramer's rule",
+    "Simultaneous equations",
+    "Linear function"
+   ],
+   "a": 3,
+   "s": "Linear function: a function whose graph is a straight line and whose rate of change is constant. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the difference between what consumers are willing to pay and what they actually pay?",
+   "o": [
+    "Marginal utility",
+    "Consumer surplus",
+    "Function",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Consumer surplus: the difference between what consumers are willing to pay and what they actually pay. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the power to which a fixed base must be raised to produce a given number?",
+   "o": [
+    "Logarithm",
+    "Function",
+    "Sum of a geometric series",
+    "Elasticity of demand"
+   ],
+   "a": 0,
+   "s": "Logarithm: the power to which a fixed base must be raised to produce a given number. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a square matrix with ones on the main diagonal and zeros elsewhere.",
+   "o": [
+    "Net present value",
+    "Identity matrix",
+    "Function",
+    "Minimum point"
+   ],
+   "a": 1,
+   "s": "Identity matrix: a square matrix with ones on the main diagonal and zeros elsewhere. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the value a function approaches as its input approaches a specified point”",
+   "o": [
+    "Discount rate",
+    "Limit",
+    "Maximum point",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Limit: the value a function approaches as its input approaches a specified point. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a method of solving simultaneous equations using determinants of the coefficient matrix.",
+   "o": [
+    "Consumer surplus",
+    "Cramer's rule",
+    "Marginal utility",
+    "Simultaneous equations"
+   ],
+   "a": 1,
+   "s": "Cramer's rule: a method of solving simultaneous equations using determinants of the coefficient matrix. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a method of solving simultaneous equations using determinants of the coefficient matrix?",
+   "o": [
+    "Function",
+    "Consumer surplus",
+    "Marginal utility",
+    "Cramer's rule"
+   ],
+   "a": 3,
+   "s": "Cramer's rule: a method of solving simultaneous equations using determinants of the coefficient matrix. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the responsiveness of quantity demanded to a proportionate change in price?",
+   "o": [
+    "Annuity",
+    "Arithmetic progression",
+    "Logarithm",
+    "Elasticity of demand"
+   ],
+   "a": 3,
+   "s": "Elasticity of demand: the responsiveness of quantity demanded to a proportionate change in price. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the total of the terms of a geometric progression, which converges when the ratio is below one?",
+   "o": [
+    "Sum of a geometric series",
+    "Function",
+    "Logarithm",
+    "Annuity"
+   ],
+   "a": 0,
+   "s": "Sum of a geometric series: the total of the terms of a geometric progression, which converges when the ratio is below one. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a function in which the variable appears as an exponent, giving a constant proportional growth rate.",
+   "o": [
+    "Definite integral",
+    "Exponential function",
+    "Function",
+    "Integration"
+   ],
+   "a": 1,
+   "s": "Exponential function: a function in which the variable appears as an exponent, giving a constant proportional growth rate. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a point where a function changes from decreasing to increasing and reaches its lowest local value”",
+   "o": [
+    "Range",
+    "Minimum point",
+    "Continuity",
+    "Net present value"
+   ],
+   "a": 1,
+   "s": "Minimum point: a point where a function changes from decreasing to increasing and reaches its lowest local value. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the value obtained by integrating a function between two limits, equal to the area under its curve.",
+   "o": [
+    "Definite integral",
+    "Domain",
+    "Integration",
+    "Marginal revenue"
+   ],
+   "a": 0,
+   "s": "Definite integral: the value obtained by integrating a function between two limits, equal to the area under its curve. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sequence in which each term differs from the previous one by a constant amount”",
+   "o": [
+    "Arithmetic progression",
+    "Matrix",
+    "Elasticity of demand",
+    "Annuity"
+   ],
+   "a": 0,
+   "s": "Arithmetic progression: a sequence in which each term differs from the previous one by a constant amount. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "medium"
+  },
+  {
+   "q": "“the additional cost incurred by producing one more unit of output” is the definition of",
+   "o": [
+    "Function",
+    "Domain",
+    "Marginal cost",
+    "Constrained optimisation"
+   ],
+   "a": 2,
+   "s": "Marginal cost: the additional cost incurred by producing one more unit of output. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a function in which the variable appears as an exponent, giving a constant proportional growth rate?",
+   "o": [
+    "Domain",
+    "Marginal revenue",
+    "Exponential function",
+    "Function"
+   ],
+   "a": 2,
+   "s": "Exponential function: a function in which the variable appears as an exponent, giving a constant proportional growth rate. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the difference between what consumers are willing to pay and what they actually pay”",
+   "o": [
+    "Cramer's rule",
+    "Consumer surplus",
+    "Linear function",
+    "Simultaneous equations"
+   ],
+   "a": 1,
+   "s": "Consumer surplus: the difference between what consumers are willing to pay and what they actually pay. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the process of finding the best value of a function subject to a stated restriction.",
+   "o": [
+    "Quadratic function",
+    "Marginal cost",
+    "Constrained optimisation",
+    "Domain"
+   ],
+   "a": 2,
+   "s": "Constrained optimisation: the process of finding the best value of a function subject to a stated restriction. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a rule that assigns to each value of the independent variable exactly one value of the dependent variable” describes which of the following?",
+   "o": [
+    "Discount rate",
+    "Maximum point",
+    "Function",
+    "Inverse of a matrix"
+   ],
+   "a": 2,
+   "s": "Function: a rule that assigns to each value of the independent variable exactly one value of the dependent variable. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a sequence in which each term is obtained by multiplying the previous term by a constant ratio?",
+   "o": [
+    "Second derivative",
+    "Geometric progression",
+    "Function",
+    "Compound interest"
+   ],
+   "a": 1,
+   "s": "Geometric progression: a sequence in which each term is obtained by multiplying the previous term by a constant ratio. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the value a function approaches as its input approaches a specified point?",
+   "o": [
+    "Maximum point",
+    "Limit",
+    "Domain",
+    "Discount rate"
+   ],
+   "a": 1,
+   "s": "Limit: the value a function approaches as its input approaches a specified point. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reverse of differentiation, used to recover a total from a given rate of change”",
+   "o": [
+    "Domain",
+    "Range",
+    "Exponential function",
+    "Integration"
+   ],
+   "a": 3,
+   "s": "Integration: the reverse of differentiation, used to recover a total from a given rate of change. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a point where a function changes from increasing to decreasing and reaches its highest local value.",
+   "o": [
+    "Limit",
+    "Maximum point",
+    "Present value",
+    "Discount rate"
+   ],
+   "a": 1,
+   "s": "Maximum point: a point where a function changes from increasing to decreasing and reaches its highest local value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a function whose graph is a straight line and whose rate of change is constant?",
+   "o": [
+    "Simultaneous equations",
+    "Cramer's rule",
+    "Linear function",
+    "Marginal utility"
+   ],
+   "a": 2,
+   "s": "Linear function: a function whose graph is a straight line and whose rate of change is constant. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the rate used to reduce future cash flows to their present value?",
+   "o": [
+    "Function",
+    "Domain",
+    "Discount rate",
+    "Maximum point"
+   ],
+   "a": 2,
+   "s": "Discount rate: the rate used to reduce future cash flows to their present value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "“a point where a function changes from decreasing to increasing and reaches its lowest local value” is the definition of",
+   "o": [
+    "Minimum point",
+    "Continuity",
+    "Function",
+    "Net present value"
+   ],
+   "a": 0,
+   "s": "Minimum point: a point where a function changes from decreasing to increasing and reaches its lowest local value. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the change in the vertical value divided by the corresponding change in the horizontal value”",
+   "o": [
+    "Function",
+    "Compound interest",
+    "Second derivative",
+    "Slope of a line"
+   ],
+   "a": 3,
+   "s": "Slope of a line: the change in the vertical value divided by the corresponding change in the horizontal value. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "“a point where a function changes from increasing to decreasing and reaches its highest local value” is the definition of",
+   "o": [
+    "Present value",
+    "Limit",
+    "Domain",
+    "Maximum point"
+   ],
+   "a": 3,
+   "s": "Maximum point: a point where a function changes from increasing to decreasing and reaches its highest local value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a single number computed from a square matrix that indicates whether the matrix can be inverted”",
+   "o": [
+    "Geometric progression",
+    "Determinant",
+    "Slope of a line",
+    "Second derivative"
+   ],
+   "a": 1,
+   "s": "Determinant: a single number computed from a square matrix that indicates whether the matrix can be inverted. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “interest calculated on both the original principal and on interest already accumulated”",
+   "o": [
+    "Slope of a line",
+    "Compound interest",
+    "Function",
+    "Geometric progression"
+   ],
+   "a": 1,
+   "s": "Compound interest: interest calculated on both the original principal and on interest already accumulated. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "“the rate used to reduce future cash flows to their present value” is the definition of",
+   "o": [
+    "Inverse of a matrix",
+    "Maximum point",
+    "Discount rate",
+    "Domain"
+   ],
+   "a": 2,
+   "s": "Discount rate: the rate used to reduce future cash flows to their present value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "“a function in which the variable appears as an exponent, giving a constant proportional growth rate” is the definition of",
+   "o": [
+    "Range",
+    "Integration",
+    "Exponential function",
+    "Function"
+   ],
+   "a": 2,
+   "s": "Exponential function: a function in which the variable appears as an exponent, giving a constant proportional growth rate. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “interest calculated on both the original principal and on interest already accumulated” describes which of the following?",
+   "o": [
+    "Compound interest",
+    "Function",
+    "Slope of a line",
+    "Geometric progression"
+   ],
+   "a": 0,
+   "s": "Compound interest: interest calculated on both the original principal and on interest already accumulated. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the complete set of output values that a function actually produces?",
+   "o": [
+    "Range",
+    "Sequence",
+    "Domain",
+    "Derivative"
+   ],
+   "a": 0,
+   "s": "Range: the complete set of output values that a function actually produces. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a function in which the variable appears as an exponent, giving a constant proportional growth rate” describes which of the following?",
+   "o": [
+    "Definite integral",
+    "Domain",
+    "Integration",
+    "Exponential function"
+   ],
+   "a": 3,
+   "s": "Exponential function: a function in which the variable appears as an exponent, giving a constant proportional growth rate. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an ordered list of numbers generated according to a stated rule” describes which of the following?",
+   "o": [
+    "Function",
+    "Capital budgeting",
+    "Sequence",
+    "Domain"
+   ],
+   "a": 2,
+   "s": "Sequence: an ordered list of numbers generated according to a stated rule. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a single number computed from a square matrix that indicates whether the matrix can be inverted?",
+   "o": [
+    "Domain",
+    "Determinant",
+    "Function",
+    "Second derivative"
+   ],
+   "a": 1,
+   "s": "Determinant: a single number computed from a square matrix that indicates whether the matrix can be inverted. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the additional cost incurred by producing one more unit of output”",
+   "o": [
+    "Marginal cost",
+    "Domain",
+    "Quadratic function",
+    "Partial derivative"
+   ],
+   "a": 0,
+   "s": "Marginal cost: the additional cost incurred by producing one more unit of output. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the total of the terms of a geometric progression, which converges when the ratio is below one” describes which of the following?",
+   "o": [
+    "Matrix",
+    "Sum of a geometric series",
+    "Elasticity of demand",
+    "Annuity"
+   ],
+   "a": 1,
+   "s": "Sum of a geometric series: the total of the terms of a geometric progression, which converges when the ratio is below one. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the total of the terms of a geometric progression, which converges when the ratio is below one”",
+   "o": [
+    "Matrix",
+    "Elasticity of demand",
+    "Sum of a geometric series",
+    "Function"
+   ],
+   "a": 2,
+   "s": "Sum of a geometric series: the total of the terms of a geometric progression, which converges when the ratio is below one. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "“the matrix which when multiplied by the original gives the identity matrix” is the definition of",
+   "o": [
+    "Domain",
+    "Inverse of a matrix",
+    "Present value",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Inverse of a matrix: the matrix which when multiplied by the original gives the identity matrix. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a rectangular array of numbers arranged in rows and columns” describes which of the following?",
+   "o": [
+    "Elasticity of demand",
+    "Annuity",
+    "Matrix",
+    "Logarithm"
+   ],
+   "a": 2,
+   "s": "Matrix: a rectangular array of numbers arranged in rows and columns. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the sum of discounted future cash flows minus the initial investment” describes which of the following?",
+   "o": [
+    "Minimum point",
+    "Domain",
+    "Identity matrix",
+    "Net present value"
+   ],
+   "a": 3,
+   "s": "Net present value: the sum of discounted future cash flows minus the initial investment. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a sequence in which each term is obtained by multiplying the previous term by a constant ratio” describes which of the following?",
+   "o": [
+    "Domain",
+    "Slope of a line",
+    "Geometric progression",
+    "Second derivative"
+   ],
+   "a": 2,
+   "s": "Geometric progression: a sequence in which each term is obtained by multiplying the previous term by a constant ratio. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a rule that assigns to each value of the independent variable exactly one value of the dependent variable?",
+   "o": [
+    "Inverse of a matrix",
+    "Maximum point",
+    "Domain",
+    "Function"
+   ],
+   "a": 3,
+   "s": "Function: a rule that assigns to each value of the independent variable exactly one value of the dependent variable. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the additional satisfaction obtained from consuming one more unit of a good” describes which of the following?",
+   "o": [
+    "Consumer surplus",
+    "Marginal utility",
+    "Cramer's rule",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Marginal utility: the additional satisfaction obtained from consuming one more unit of a good. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a technique that combines an objective function and a constraint into one equation to locate the optimum?",
+   "o": [
+    "Lagrange multiplier",
+    "Sequence",
+    "Derivative",
+    "Function"
+   ],
+   "a": 0,
+   "s": "Lagrange multiplier: a technique that combines an objective function and a constraint into one equation to locate the optimum. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the change in the vertical value divided by the corresponding change in the horizontal value.",
+   "o": [
+    "Function",
+    "Compound interest",
+    "Geometric progression",
+    "Slope of a line"
+   ],
+   "a": 3,
+   "s": "Slope of a line: the change in the vertical value divided by the corresponding change in the horizontal value. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the power to which a fixed base must be raised to produce a given number” describes which of the following?",
+   "o": [
+    "Logarithm",
+    "Sum of a geometric series",
+    "Matrix",
+    "Function"
+   ],
+   "a": 0,
+   "s": "Logarithm: the power to which a fixed base must be raised to produce a given number. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process of finding the best value of a function subject to a stated restriction” is the definition of",
+   "o": [
+    "Range",
+    "Function",
+    "Partial derivative",
+    "Constrained optimisation"
+   ],
+   "a": 3,
+   "s": "Constrained optimisation: the process of finding the best value of a function subject to a stated restriction. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a function whose graph is a straight line and whose rate of change is constant” describes which of the following?",
+   "o": [
+    "Simultaneous equations",
+    "Linear function",
+    "Marginal utility",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Linear function: a function whose graph is a straight line and whose rate of change is constant. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means interest calculated on both the original principal and on interest already accumulated?",
+   "o": [
+    "Slope of a line",
+    "Domain",
+    "Compound interest",
+    "Geometric progression"
+   ],
+   "a": 2,
+   "s": "Compound interest: interest calculated on both the original principal and on interest already accumulated. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the derivative of the derivative, showing the rate at which the slope itself is changing.",
+   "o": [
+    "Determinant",
+    "Second derivative",
+    "Domain",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Second derivative: the derivative of the derivative, showing the rate at which the slope itself is changing. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a series of equal payments made at regular intervals over a stated period”",
+   "o": [
+    "Annuity",
+    "Logarithm",
+    "Elasticity of demand",
+    "Function"
+   ],
+   "a": 0,
+   "s": "Annuity: a series of equal payments made at regular intervals over a stated period. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a method of solving simultaneous equations using determinants of the coefficient matrix” describes which of the following?",
+   "o": [
+    "Linear function",
+    "Cramer's rule",
+    "Domain",
+    "Simultaneous equations"
+   ],
+   "a": 1,
+   "s": "Cramer's rule: a method of solving simultaneous equations using determinants of the coefficient matrix. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the property of a function whose graph can be drawn without a break at a point.",
+   "o": [
+    "Net present value",
+    "Continuity",
+    "Range",
+    "Identity matrix"
+   ],
+   "a": 1,
+   "s": "Continuity: the property of a function whose graph can be drawn without a break at a point. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "difficult"
+  },
+  {
+   "q": "“the rate of change of a function of several variables with respect to one variable, holding others constant” is the definition of",
+   "o": [
+    "Partial derivative",
+    "Marginal cost",
+    "Range",
+    "Domain"
+   ],
+   "a": 0,
+   "s": "Partial derivative: the rate of change of a function of several variables with respect to one variable, holding others constant. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the complete set of output values that a function actually produces” is the definition of",
+   "o": [
+    "Capital budgeting",
+    "Function",
+    "Range",
+    "Derivative"
+   ],
+   "a": 2,
+   "s": "Range: the complete set of output values that a function actually produces. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the reverse of differentiation, used to recover a total from a given rate of change.",
+   "o": [
+    "Integration",
+    "Marginal revenue",
+    "Function",
+    "Domain"
+   ],
+   "a": 0,
+   "s": "Integration: the reverse of differentiation, used to recover a total from a given rate of change. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the complete set of input values for which a function is defined” describes which of the following?",
+   "o": [
+    "Minimum point",
+    "Domain",
+    "Function",
+    "Range"
+   ],
+   "a": 1,
+   "s": "Domain: the complete set of input values for which a function is defined. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a technique that combines an objective function and a constraint into one equation to locate the optimum” describes which of the following?",
+   "o": [
+    "Capital budgeting",
+    "Function",
+    "Lagrange multiplier",
+    "Range"
+   ],
+   "a": 2,
+   "s": "Lagrange multiplier: a technique that combines an objective function and a constraint into one equation to locate the optimum. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the value today of a sum of money to be received in the future, after discounting” describes which of the following?",
+   "o": [
+    "Present value",
+    "Discount rate",
+    "Maximum point",
+    "Inverse of a matrix"
+   ],
+   "a": 0,
+   "s": "Present value: the value today of a sum of money to be received in the future, after discounting. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a function of the second degree whose graph is a parabola opening upwards or downwards?",
+   "o": [
+    "Quadratic function",
+    "Function",
+    "Range",
+    "Partial derivative"
+   ],
+   "a": 0,
+   "s": "Quadratic function: a function of the second degree whose graph is a parabola opening upwards or downwards. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the additional satisfaction obtained from consuming one more unit of a good”",
+   "o": [
+    "Simultaneous equations",
+    "Marginal utility",
+    "Domain",
+    "Cramer's rule"
+   ],
+   "a": 1,
+   "s": "Marginal utility: the additional satisfaction obtained from consuming one more unit of a good. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "difficult"
+  },
+  {
+   "q": "“a rule that assigns to each value of the independent variable exactly one value of the dependent variable” is the definition of",
+   "o": [
+    "Domain",
+    "Present value",
+    "Inverse of a matrix",
+    "Function"
+   ],
+   "a": 3,
+   "s": "Function: a rule that assigns to each value of the independent variable exactly one value of the dependent variable. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "“interest calculated on both the original principal and on interest already accumulated” is the definition of",
+   "o": [
+    "Domain",
+    "Slope of a line",
+    "Compound interest",
+    "Determinant"
+   ],
+   "a": 2,
+   "s": "Compound interest: interest calculated on both the original principal and on interest already accumulated. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the power to which a fixed base must be raised to produce a given number”",
+   "o": [
+    "Elasticity of demand",
+    "Annuity",
+    "Arithmetic progression",
+    "Logarithm"
+   ],
+   "a": 3,
+   "s": "Logarithm: the power to which a fixed base must be raised to produce a given number. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the instantaneous rate of change of a function with respect to its variable” describes which of the following?",
+   "o": [
+    "Domain",
+    "Range",
+    "Sequence",
+    "Derivative"
+   ],
+   "a": 3,
+   "s": "Derivative: the instantaneous rate of change of a function with respect to its variable. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the additional cost incurred by producing one more unit of output.",
+   "o": [
+    "Function",
+    "Quadratic function",
+    "Constrained optimisation",
+    "Marginal cost"
+   ],
+   "a": 3,
+   "s": "Marginal cost: the additional cost incurred by producing one more unit of output. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the derivative of the derivative, showing the rate at which the slope itself is changing”",
+   "o": [
+    "Second derivative",
+    "Geometric progression",
+    "Determinant",
+    "Compound interest"
+   ],
+   "a": 0,
+   "s": "Second derivative: the derivative of the derivative, showing the rate at which the slope itself is changing. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a point where a function changes from increasing to decreasing and reaches its highest local value”",
+   "o": [
+    "Inverse of a matrix",
+    "Maximum point",
+    "Limit",
+    "Discount rate"
+   ],
+   "a": 1,
+   "s": "Maximum point: a point where a function changes from increasing to decreasing and reaches its highest local value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "“a series of equal payments made at regular intervals over a stated period” is the definition of",
+   "o": [
+    "Function",
+    "Matrix",
+    "Logarithm",
+    "Annuity"
+   ],
+   "a": 3,
+   "s": "Annuity: a series of equal payments made at regular intervals over a stated period. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "“the total of the terms of a geometric progression, which converges when the ratio is below one” is the definition of",
+   "o": [
+    "Annuity",
+    "Matrix",
+    "Elasticity of demand",
+    "Sum of a geometric series"
+   ],
+   "a": 3,
+   "s": "Sum of a geometric series: the total of the terms of a geometric progression, which converges when the ratio is below one. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a rectangular array of numbers arranged in rows and columns?",
+   "o": [
+    "Matrix",
+    "Sum of a geometric series",
+    "Arithmetic progression",
+    "Logarithm"
+   ],
+   "a": 0,
+   "s": "Matrix: a rectangular array of numbers arranged in rows and columns. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a sequence in which each term differs from the previous one by a constant amount” describes which of the following?",
+   "o": [
+    "Function",
+    "Elasticity of demand",
+    "Matrix",
+    "Arithmetic progression"
+   ],
+   "a": 3,
+   "s": "Arithmetic progression: a sequence in which each term differs from the previous one by a constant amount. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the additional revenue gained from selling one more unit of output” describes which of the following?",
+   "o": [
+    "Marginal revenue",
+    "Integration",
+    "Exponential function",
+    "Function"
+   ],
+   "a": 0,
+   "s": "Marginal revenue: the additional revenue gained from selling one more unit of output. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a set of equations whose values must satisfy every equation at the same time.",
+   "o": [
+    "Linear function",
+    "Function",
+    "Simultaneous equations",
+    "Cramer's rule"
+   ],
+   "a": 2,
+   "s": "Simultaneous equations: a set of equations whose values must satisfy every equation at the same time. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of evaluating long term investment projects using discounted cash flow methods”",
+   "o": [
+    "Function",
+    "Sequence",
+    "Capital budgeting",
+    "Lagrange multiplier"
+   ],
+   "a": 2,
+   "s": "Capital budgeting: the process of evaluating long term investment projects using discounted cash flow methods. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the rate of change of a function of several variables with respect to one variable, holding others constant.",
+   "o": [
+    "Marginal cost",
+    "Range",
+    "Partial derivative",
+    "Quadratic function"
+   ],
+   "a": 2,
+   "s": "Partial derivative: the rate of change of a function of several variables with respect to one variable, holding others constant. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the responsiveness of quantity demanded to a proportionate change in price”",
+   "o": [
+    "Logarithm",
+    "Elasticity of demand",
+    "Arithmetic progression",
+    "Sum of a geometric series"
+   ],
+   "a": 1,
+   "s": "Elasticity of demand: the responsiveness of quantity demanded to a proportionate change in price. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "“the change in the vertical value divided by the corresponding change in the horizontal value” is the definition of",
+   "o": [
+    "Slope of a line",
+    "Compound interest",
+    "Function",
+    "Determinant"
+   ],
+   "a": 0,
+   "s": "Slope of a line: the change in the vertical value divided by the corresponding change in the horizontal value. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the additional revenue gained from selling one more unit of output”",
+   "o": [
+    "Exponential function",
+    "Definite integral",
+    "Marginal revenue",
+    "Domain"
+   ],
+   "a": 2,
+   "s": "Marginal revenue: the additional revenue gained from selling one more unit of output. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rate of change of a function of several variables with respect to one variable, holding others constant”",
+   "o": [
+    "Range",
+    "Function",
+    "Marginal cost",
+    "Partial derivative"
+   ],
+   "a": 3,
+   "s": "Partial derivative: the rate of change of a function of several variables with respect to one variable, holding others constant. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the rate of change of a function of several variables with respect to one variable, holding others constant” describes which of the following?",
+   "o": [
+    "Quadratic function",
+    "Partial derivative",
+    "Domain",
+    "Marginal cost"
+   ],
+   "a": 1,
+   "s": "Partial derivative: the rate of change of a function of several variables with respect to one variable, holding others constant. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the power to which a fixed base must be raised to produce a given number.",
+   "o": [
+    "Arithmetic progression",
+    "Logarithm",
+    "Function",
+    "Annuity"
+   ],
+   "a": 1,
+   "s": "Logarithm: the power to which a fixed base must be raised to produce a given number. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the additional revenue gained from selling one more unit of output?",
+   "o": [
+    "Definite integral",
+    "Marginal revenue",
+    "Integration",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Marginal revenue: the additional revenue gained from selling one more unit of output. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a point where a function changes from decreasing to increasing and reaches its lowest local value.",
+   "o": [
+    "Net present value",
+    "Range",
+    "Minimum point",
+    "Domain"
+   ],
+   "a": 2,
+   "s": "Minimum point: a point where a function changes from decreasing to increasing and reaches its lowest local value. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of evaluating long term investment projects using discounted cash flow methods” describes which of the following?",
+   "o": [
+    "Derivative",
+    "Capital budgeting",
+    "Sequence",
+    "Lagrange multiplier"
+   ],
+   "a": 1,
+   "s": "Capital budgeting: the process of evaluating long term investment projects using discounted cash flow methods. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the sum of discounted future cash flows minus the initial investment.",
+   "o": [
+    "Minimum point",
+    "Net present value",
+    "Continuity",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Net present value: the sum of discounted future cash flows minus the initial investment. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the additional revenue gained from selling one more unit of output.",
+   "o": [
+    "Integration",
+    "Range",
+    "Domain",
+    "Marginal revenue"
+   ],
+   "a": 3,
+   "s": "Marginal revenue: the additional revenue gained from selling one more unit of output. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "difficult"
+  },
+  {
+   "q": "“the complete set of input values for which a function is defined” is the definition of",
+   "o": [
+    "Domain",
+    "Net present value",
+    "Continuity",
+    "Minimum point"
+   ],
+   "a": 0,
+   "s": "Domain: the complete set of input values for which a function is defined. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a series of equal payments made at regular intervals over a stated period” describes which of the following?",
+   "o": [
+    "Annuity",
+    "Elasticity of demand",
+    "Logarithm",
+    "Function"
+   ],
+   "a": 0,
+   "s": "Annuity: a series of equal payments made at regular intervals over a stated period. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the complete set of input values for which a function is defined.",
+   "o": [
+    "Continuity",
+    "Domain",
+    "Minimum point",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Domain: the complete set of input values for which a function is defined. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a rule that assigns to each value of the independent variable exactly one value of the dependent variable.",
+   "o": [
+    "Present value",
+    "Function",
+    "Discount rate",
+    "Limit"
+   ],
+   "a": 1,
+   "s": "Function: a rule that assigns to each value of the independent variable exactly one value of the dependent variable. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a sequence in which each term differs from the previous one by a constant amount?",
+   "o": [
+    "Function",
+    "Elasticity of demand",
+    "Sum of a geometric series",
+    "Arithmetic progression"
+   ],
+   "a": 3,
+   "s": "Arithmetic progression: a sequence in which each term differs from the previous one by a constant amount. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a set of equations whose values must satisfy every equation at the same time” describes which of the following?",
+   "o": [
+    "Linear function",
+    "Function",
+    "Marginal utility",
+    "Simultaneous equations"
+   ],
+   "a": 3,
+   "s": "Simultaneous equations: a set of equations whose values must satisfy every equation at the same time. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a rectangular array of numbers arranged in rows and columns.",
+   "o": [
+    "Arithmetic progression",
+    "Sum of a geometric series",
+    "Elasticity of demand",
+    "Matrix"
+   ],
+   "a": 3,
+   "s": "Matrix: a rectangular array of numbers arranged in rows and columns. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the change in the vertical value divided by the corresponding change in the horizontal value” describes which of the following?",
+   "o": [
+    "Function",
+    "Compound interest",
+    "Slope of a line",
+    "Second derivative"
+   ],
+   "a": 2,
+   "s": "Slope of a line: the change in the vertical value divided by the corresponding change in the horizontal value. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sequence in which each term is obtained by multiplying the previous term by a constant ratio”",
+   "o": [
+    "Slope of a line",
+    "Function",
+    "Second derivative",
+    "Geometric progression"
+   ],
+   "a": 3,
+   "s": "Geometric progression: a sequence in which each term is obtained by multiplying the previous term by a constant ratio. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the responsiveness of quantity demanded to a proportionate change in price” describes which of the following?",
+   "o": [
+    "Matrix",
+    "Annuity",
+    "Elasticity of demand",
+    "Sum of a geometric series"
+   ],
+   "a": 2,
+   "s": "Elasticity of demand: the responsiveness of quantity demanded to a proportionate change in price. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the rate used to reduce future cash flows to their present value.",
+   "o": [
+    "Present value",
+    "Function",
+    "Discount rate",
+    "Inverse of a matrix"
+   ],
+   "a": 2,
+   "s": "Discount rate: the rate used to reduce future cash flows to their present value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a square matrix with ones on the main diagonal and zeros elsewhere” describes which of the following?",
+   "o": [
+    "Identity matrix",
+    "Domain",
+    "Range",
+    "Function"
+   ],
+   "a": 0,
+   "s": "Identity matrix: a square matrix with ones on the main diagonal and zeros elsewhere. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a point where a function changes from decreasing to increasing and reaches its lowest local value?",
+   "o": [
+    "Net present value",
+    "Minimum point",
+    "Domain",
+    "Identity matrix"
+   ],
+   "a": 1,
+   "s": "Minimum point: a point where a function changes from decreasing to increasing and reaches its lowest local value. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the derivative of the derivative, showing the rate at which the slope itself is changing” describes which of the following?",
+   "o": [
+    "Slope of a line",
+    "Geometric progression",
+    "Function",
+    "Second derivative"
+   ],
+   "a": 3,
+   "s": "Second derivative: the derivative of the derivative, showing the rate at which the slope itself is changing. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a single number computed from a square matrix that indicates whether the matrix can be inverted” is the definition of",
+   "o": [
+    "Compound interest",
+    "Slope of a line",
+    "Second derivative",
+    "Determinant"
+   ],
+   "a": 3,
+   "s": "Determinant: a single number computed from a square matrix that indicates whether the matrix can be inverted. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a function of the second degree whose graph is a parabola opening upwards or downwards.",
+   "o": [
+    "Quadratic function",
+    "Range",
+    "Function",
+    "Constrained optimisation"
+   ],
+   "a": 0,
+   "s": "Quadratic function: a function of the second degree whose graph is a parabola opening upwards or downwards. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the additional satisfaction obtained from consuming one more unit of a good.",
+   "o": [
+    "Cramer's rule",
+    "Function",
+    "Marginal utility",
+    "Linear function"
+   ],
+   "a": 2,
+   "s": "Marginal utility: the additional satisfaction obtained from consuming one more unit of a good. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a series of equal payments made at regular intervals over a stated period?",
+   "o": [
+    "Sum of a geometric series",
+    "Arithmetic progression",
+    "Annuity",
+    "Matrix"
+   ],
+   "a": 2,
+   "s": "Annuity: a series of equal payments made at regular intervals over a stated period. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a rectangular array of numbers arranged in rows and columns”",
+   "o": [
+    "Annuity",
+    "Sum of a geometric series",
+    "Elasticity of demand",
+    "Matrix"
+   ],
+   "a": 3,
+   "s": "Matrix: a rectangular array of numbers arranged in rows and columns. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the instantaneous rate of change of a function with respect to its variable” is the definition of",
+   "o": [
+    "Derivative",
+    "Function",
+    "Lagrange multiplier",
+    "Range"
+   ],
+   "a": 0,
+   "s": "Derivative: the instantaneous rate of change of a function with respect to its variable. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a method of solving simultaneous equations using determinants of the coefficient matrix” is the definition of",
+   "o": [
+    "Cramer's rule",
+    "Linear function",
+    "Simultaneous equations",
+    "Domain"
+   ],
+   "a": 0,
+   "s": "Cramer's rule: a method of solving simultaneous equations using determinants of the coefficient matrix. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the reverse of differentiation, used to recover a total from a given rate of change” is the definition of",
+   "o": [
+    "Range",
+    "Exponential function",
+    "Integration",
+    "Definite integral"
+   ],
+   "a": 2,
+   "s": "Integration: the reverse of differentiation, used to recover a total from a given rate of change. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the value today of a sum of money to be received in the future, after discounting”",
+   "o": [
+    "Function",
+    "Inverse of a matrix",
+    "Discount rate",
+    "Present value"
+   ],
+   "a": 3,
+   "s": "Present value: the value today of a sum of money to be received in the future, after discounting. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rate used to reduce future cash flows to their present value”",
+   "o": [
+    "Discount rate",
+    "Function",
+    "Maximum point",
+    "Inverse of a matrix"
+   ],
+   "a": 0,
+   "s": "Discount rate: the rate used to reduce future cash flows to their present value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a point where a function changes from decreasing to increasing and reaches its lowest local value” describes which of the following?",
+   "o": [
+    "Continuity",
+    "Identity matrix",
+    "Domain",
+    "Minimum point"
+   ],
+   "a": 3,
+   "s": "Minimum point: a point where a function changes from decreasing to increasing and reaches its lowest local value. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the process of evaluating long term investment projects using discounted cash flow methods” is the definition of",
+   "o": [
+    "Lagrange multiplier",
+    "Range",
+    "Derivative",
+    "Capital budgeting"
+   ],
+   "a": 3,
+   "s": "Capital budgeting: the process of evaluating long term investment projects using discounted cash flow methods. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the value a function approaches as its input approaches a specified point.",
+   "o": [
+    "Discount rate",
+    "Inverse of a matrix",
+    "Limit",
+    "Maximum point"
+   ],
+   "a": 2,
+   "s": "Limit: the value a function approaches as its input approaches a specified point. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the complete set of output values that a function actually produces”",
+   "o": [
+    "Range",
+    "Function",
+    "Lagrange multiplier",
+    "Domain"
+   ],
+   "a": 0,
+   "s": "Range: the complete set of output values that a function actually produces. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the instantaneous rate of change of a function with respect to its variable.",
+   "o": [
+    "Derivative",
+    "Function",
+    "Sequence",
+    "Domain"
+   ],
+   "a": 0,
+   "s": "Derivative: the instantaneous rate of change of a function with respect to its variable. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the complete set of output values that a function actually produces” describes which of the following?",
+   "o": [
+    "Derivative",
+    "Range",
+    "Lagrange multiplier",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Range: the complete set of output values that a function actually produces. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the responsiveness of quantity demanded to a proportionate change in price” is the definition of",
+   "o": [
+    "Arithmetic progression",
+    "Logarithm",
+    "Function",
+    "Elasticity of demand"
+   ],
+   "a": 3,
+   "s": "Elasticity of demand: the responsiveness of quantity demanded to a proportionate change in price. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a single number computed from a square matrix that indicates whether the matrix can be inverted” describes which of the following?",
+   "o": [
+    "Determinant",
+    "Domain",
+    "Slope of a line",
+    "Compound interest"
+   ],
+   "a": 0,
+   "s": "Determinant: a single number computed from a square matrix that indicates whether the matrix can be inverted. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the property of a function whose graph can be drawn without a break at a point” describes which of the following?",
+   "o": [
+    "Continuity",
+    "Range",
+    "Domain",
+    "Identity matrix"
+   ],
+   "a": 0,
+   "s": "Continuity: the property of a function whose graph can be drawn without a break at a point. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the complete set of input values for which a function is defined?",
+   "o": [
+    "Minimum point",
+    "Domain",
+    "Continuity",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Domain: the complete set of input values for which a function is defined. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the process of finding the best value of a function subject to a stated restriction” describes which of the following?",
+   "o": [
+    "Domain",
+    "Constrained optimisation",
+    "Marginal cost",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Constrained optimisation: the process of finding the best value of a function subject to a stated restriction. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the sum of discounted future cash flows minus the initial investment?",
+   "o": [
+    "Continuity",
+    "Function",
+    "Net present value",
+    "Identity matrix"
+   ],
+   "a": 2,
+   "s": "Net present value: the sum of discounted future cash flows minus the initial investment. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the matrix which when multiplied by the original gives the identity matrix” describes which of the following?",
+   "o": [
+    "Function",
+    "Domain",
+    "Limit",
+    "Inverse of a matrix"
+   ],
+   "a": 3,
+   "s": "Inverse of a matrix: the matrix which when multiplied by the original gives the identity matrix. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the difference between what consumers are willing to pay and what they actually pay” is the definition of",
+   "o": [
+    "Marginal utility",
+    "Function",
+    "Consumer surplus",
+    "Linear function"
+   ],
+   "a": 2,
+   "s": "Consumer surplus: the difference between what consumers are willing to pay and what they actually pay. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the value a function approaches as its input approaches a specified point” describes which of the following?",
+   "o": [
+    "Present value",
+    "Limit",
+    "Inverse of a matrix",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Limit: the value a function approaches as its input approaches a specified point. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a function whose graph is a straight line and whose rate of change is constant” is the definition of",
+   "o": [
+    "Domain",
+    "Cramer's rule",
+    "Linear function",
+    "Marginal utility"
+   ],
+   "a": 2,
+   "s": "Linear function: a function whose graph is a straight line and whose rate of change is constant. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the value today of a sum of money to be received in the future, after discounting?",
+   "o": [
+    "Inverse of a matrix",
+    "Present value",
+    "Domain",
+    "Discount rate"
+   ],
+   "a": 1,
+   "s": "Present value: the value today of a sum of money to be received in the future, after discounting. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a sequence in which each term is obtained by multiplying the previous term by a constant ratio” is the definition of",
+   "o": [
+    "Compound interest",
+    "Geometric progression",
+    "Function",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Geometric progression: a sequence in which each term is obtained by multiplying the previous term by a constant ratio. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the responsiveness of quantity demanded to a proportionate change in price.",
+   "o": [
+    "Arithmetic progression",
+    "Annuity",
+    "Matrix",
+    "Elasticity of demand"
+   ],
+   "a": 3,
+   "s": "Elasticity of demand: the responsiveness of quantity demanded to a proportionate change in price. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a rectangular array of numbers arranged in rows and columns” is the definition of",
+   "o": [
+    "Annuity",
+    "Matrix",
+    "Logarithm",
+    "Elasticity of demand"
+   ],
+   "a": 1,
+   "s": "Matrix: a rectangular array of numbers arranged in rows and columns. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a technique that combines an objective function and a constraint into one equation to locate the optimum”",
+   "o": [
+    "Lagrange multiplier",
+    "Sequence",
+    "Capital budgeting",
+    "Domain"
+   ],
+   "a": 0,
+   "s": "Lagrange multiplier: a technique that combines an objective function and a constraint into one equation to locate the optimum. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the value obtained by integrating a function between two limits, equal to the area under its curve” describes which of the following?",
+   "o": [
+    "Marginal revenue",
+    "Definite integral",
+    "Range",
+    "Integration"
+   ],
+   "a": 1,
+   "s": "Definite integral: the value obtained by integrating a function between two limits, equal to the area under its curve. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a sequence in which each term differs from the previous one by a constant amount” is the definition of",
+   "o": [
+    "Matrix",
+    "Annuity",
+    "Function",
+    "Arithmetic progression"
+   ],
+   "a": 3,
+   "s": "Arithmetic progression: a sequence in which each term differs from the previous one by a constant amount. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the additional revenue gained from selling one more unit of output” is the definition of",
+   "o": [
+    "Definite integral",
+    "Integration",
+    "Marginal revenue",
+    "Range"
+   ],
+   "a": 2,
+   "s": "Marginal revenue: the additional revenue gained from selling one more unit of output. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the difference between what consumers are willing to pay and what they actually pay.",
+   "o": [
+    "Simultaneous equations",
+    "Domain",
+    "Consumer surplus",
+    "Linear function"
+   ],
+   "a": 2,
+   "s": "Consumer surplus: the difference between what consumers are willing to pay and what they actually pay. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a technique that combines an objective function and a constraint into one equation to locate the optimum” is the definition of",
+   "o": [
+    "Capital budgeting",
+    "Function",
+    "Domain",
+    "Lagrange multiplier"
+   ],
+   "a": 3,
+   "s": "Lagrange multiplier: a technique that combines an objective function and a constraint into one equation to locate the optimum. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a function of the second degree whose graph is a parabola opening upwards or downwards” describes which of the following?",
+   "o": [
+    "Constrained optimisation",
+    "Range",
+    "Quadratic function",
+    "Marginal cost"
+   ],
+   "a": 2,
+   "s": "Quadratic function: a function of the second degree whose graph is a parabola opening upwards or downwards. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a rule that assigns to each value of the independent variable exactly one value of the dependent variable”",
+   "o": [
+    "Present value",
+    "Limit",
+    "Function",
+    "Inverse of a matrix"
+   ],
+   "a": 2,
+   "s": "Function: a rule that assigns to each value of the independent variable exactly one value of the dependent variable. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the additional satisfaction obtained from consuming one more unit of a good” is the definition of",
+   "o": [
+    "Marginal utility",
+    "Function",
+    "Linear function",
+    "Simultaneous equations"
+   ],
+   "a": 0,
+   "s": "Marginal utility: the additional satisfaction obtained from consuming one more unit of a good. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the change in the vertical value divided by the corresponding change in the horizontal value?",
+   "o": [
+    "Slope of a line",
+    "Function",
+    "Second derivative",
+    "Compound interest"
+   ],
+   "a": 0,
+   "s": "Slope of a line: the change in the vertical value divided by the corresponding change in the horizontal value. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the property of a function whose graph can be drawn without a break at a point”",
+   "o": [
+    "Continuity",
+    "Net present value",
+    "Identity matrix",
+    "Function"
+   ],
+   "a": 0,
+   "s": "Continuity: the property of a function whose graph can be drawn without a break at a point. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of finding the best value of a function subject to a stated restriction?",
+   "o": [
+    "Quadratic function",
+    "Marginal cost",
+    "Constrained optimisation",
+    "Domain"
+   ],
+   "a": 2,
+   "s": "Constrained optimisation: the process of finding the best value of a function subject to a stated restriction. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the instantaneous rate of change of a function with respect to its variable?",
+   "o": [
+    "Derivative",
+    "Function",
+    "Domain",
+    "Range"
+   ],
+   "a": 0,
+   "s": "Derivative: the instantaneous rate of change of a function with respect to its variable. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a sequence in which each term differs from the previous one by a constant amount.",
+   "o": [
+    "Function",
+    "Arithmetic progression",
+    "Logarithm",
+    "Sum of a geometric series"
+   ],
+   "a": 1,
+   "s": "Arithmetic progression: a sequence in which each term differs from the previous one by a constant amount. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a square matrix with ones on the main diagonal and zeros elsewhere”",
+   "o": [
+    "Continuity",
+    "Function",
+    "Identity matrix",
+    "Range"
+   ],
+   "a": 2,
+   "s": "Identity matrix: a square matrix with ones on the main diagonal and zeros elsewhere. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a single number computed from a square matrix that indicates whether the matrix can be inverted.",
+   "o": [
+    "Domain",
+    "Second derivative",
+    "Determinant",
+    "Function"
+   ],
+   "a": 2,
+   "s": "Determinant: a single number computed from a square matrix that indicates whether the matrix can be inverted. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the reverse of differentiation, used to recover a total from a given rate of change” describes which of the following?",
+   "o": [
+    "Domain",
+    "Function",
+    "Exponential function",
+    "Integration"
+   ],
+   "a": 3,
+   "s": "Integration: the reverse of differentiation, used to recover a total from a given rate of change. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the additional cost incurred by producing one more unit of output” describes which of the following?",
+   "o": [
+    "Partial derivative",
+    "Marginal cost",
+    "Quadratic function",
+    "Function"
+   ],
+   "a": 1,
+   "s": "Marginal cost: the additional cost incurred by producing one more unit of output. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the property of a function whose graph can be drawn without a break at a point?",
+   "o": [
+    "Continuity",
+    "Function",
+    "Domain",
+    "Range"
+   ],
+   "a": 0,
+   "s": "Continuity: the property of a function whose graph can be drawn without a break at a point. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a sequence in which each term is obtained by multiplying the previous term by a constant ratio.",
+   "o": [
+    "Determinant",
+    "Slope of a line",
+    "Function",
+    "Geometric progression"
+   ],
+   "a": 3,
+   "s": "Geometric progression: a sequence in which each term is obtained by multiplying the previous term by a constant ratio. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as interest calculated on both the original principal and on interest already accumulated.",
+   "o": [
+    "Geometric progression",
+    "Slope of a line",
+    "Compound interest",
+    "Second derivative"
+   ],
+   "a": 2,
+   "s": "Compound interest: interest calculated on both the original principal and on interest already accumulated. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an ordered list of numbers generated according to a stated rule”",
+   "o": [
+    "Lagrange multiplier",
+    "Derivative",
+    "Sequence",
+    "Function"
+   ],
+   "a": 2,
+   "s": "Sequence: an ordered list of numbers generated according to a stated rule. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an ordered list of numbers generated according to a stated rule.",
+   "o": [
+    "Sequence",
+    "Lagrange multiplier",
+    "Function",
+    "Derivative"
+   ],
+   "a": 0,
+   "s": "Sequence: an ordered list of numbers generated according to a stated rule. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a point where a function changes from increasing to decreasing and reaches its highest local value” describes which of the following?",
+   "o": [
+    "Present value",
+    "Inverse of a matrix",
+    "Discount rate",
+    "Maximum point"
+   ],
+   "a": 3,
+   "s": "Maximum point: a point where a function changes from increasing to decreasing and reaches its highest local value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the rate used to reduce future cash flows to their present value” describes which of the following?",
+   "o": [
+    "Function",
+    "Inverse of a matrix",
+    "Discount rate",
+    "Present value"
+   ],
+   "a": 2,
+   "s": "Discount rate: the rate used to reduce future cash flows to their present value. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a set of equations whose values must satisfy every equation at the same time” is the definition of",
+   "o": [
+    "Function",
+    "Simultaneous equations",
+    "Domain",
+    "Cramer's rule"
+   ],
+   "a": 1,
+   "s": "Simultaneous equations: a set of equations whose values must satisfy every equation at the same time. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the derivative of the derivative, showing the rate at which the slope itself is changing?",
+   "o": [
+    "Determinant",
+    "Function",
+    "Geometric progression",
+    "Second derivative"
+   ],
+   "a": 3,
+   "s": "Second derivative: the derivative of the derivative, showing the rate at which the slope itself is changing. Topic: Mathematics of Finance and Interest.",
+   "t": "Mathematics of Finance and Interest",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a square matrix with ones on the main diagonal and zeros elsewhere?",
+   "o": [
+    "Identity matrix",
+    "Minimum point",
+    "Range",
+    "Domain"
+   ],
+   "a": 0,
+   "s": "Identity matrix: a square matrix with ones on the main diagonal and zeros elsewhere. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the matrix which when multiplied by the original gives the identity matrix”",
+   "o": [
+    "Function",
+    "Maximum point",
+    "Domain",
+    "Inverse of a matrix"
+   ],
+   "a": 3,
+   "s": "Inverse of a matrix: the matrix which when multiplied by the original gives the identity matrix. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a series of equal payments made at regular intervals over a stated period.",
+   "o": [
+    "Matrix",
+    "Annuity",
+    "Arithmetic progression",
+    "Logarithm"
+   ],
+   "a": 1,
+   "s": "Annuity: a series of equal payments made at regular intervals over a stated period. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the matrix which when multiplied by the original gives the identity matrix?",
+   "o": [
+    "Discount rate",
+    "Limit",
+    "Domain",
+    "Inverse of a matrix"
+   ],
+   "a": 3,
+   "s": "Inverse of a matrix: the matrix which when multiplied by the original gives the identity matrix. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an ordered list of numbers generated according to a stated rule” is the definition of",
+   "o": [
+    "Derivative",
+    "Sequence",
+    "Function",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Sequence: an ordered list of numbers generated according to a stated rule. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the value obtained by integrating a function between two limits, equal to the area under its curve”",
+   "o": [
+    "Marginal revenue",
+    "Integration",
+    "Range",
+    "Definite integral"
+   ],
+   "a": 3,
+   "s": "Definite integral: the value obtained by integrating a function between two limits, equal to the area under its curve. Topic: Integration and Area Under Curves.",
+   "t": "Integration and Area Under Curves",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a function of the second degree whose graph is a parabola opening upwards or downwards”",
+   "o": [
+    "Partial derivative",
+    "Quadratic function",
+    "Domain",
+    "Constrained optimisation"
+   ],
+   "a": 1,
+   "s": "Quadratic function: a function of the second degree whose graph is a parabola opening upwards or downwards. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the additional cost incurred by producing one more unit of output?",
+   "o": [
+    "Marginal cost",
+    "Range",
+    "Function",
+    "Constrained optimisation"
+   ],
+   "a": 0,
+   "s": "Marginal cost: the additional cost incurred by producing one more unit of output. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a method of solving simultaneous equations using determinants of the coefficient matrix”",
+   "o": [
+    "Consumer surplus",
+    "Domain",
+    "Cramer's rule",
+    "Linear function"
+   ],
+   "a": 2,
+   "s": "Cramer's rule: a method of solving simultaneous equations using determinants of the coefficient matrix. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the complete set of input values for which a function is defined”",
+   "o": [
+    "Minimum point",
+    "Range",
+    "Domain",
+    "Net present value"
+   ],
+   "a": 2,
+   "s": "Domain: the complete set of input values for which a function is defined. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the property of a function whose graph can be drawn without a break at a point” is the definition of",
+   "o": [
+    "Continuity",
+    "Range",
+    "Minimum point",
+    "Domain"
+   ],
+   "a": 0,
+   "s": "Continuity: the property of a function whose graph can be drawn without a break at a point. Topic: Limits and Continuity.",
+   "t": "Limits and Continuity",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the value today of a sum of money to be received in the future, after discounting” is the definition of",
+   "o": [
+    "Inverse of a matrix",
+    "Limit",
+    "Discount rate",
+    "Present value"
+   ],
+   "a": 3,
+   "s": "Present value: the value today of a sum of money to be received in the future, after discounting. Topic: Functions and Their Graphs.",
+   "t": "Functions and Their Graphs",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the complete set of output values that a function actually produces.",
+   "o": [
+    "Sequence",
+    "Range",
+    "Function",
+    "Capital budgeting"
+   ],
+   "a": 1,
+   "s": "Range: the complete set of output values that a function actually produces. Topic: Differentiation and Its Economic Applications.",
+   "t": "Differentiation and Its Economic Applications",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the rate of change of a function of several variables with respect to one variable, holding others constant?",
+   "o": [
+    "Function",
+    "Partial derivative",
+    "Quadratic function",
+    "Constrained optimisation"
+   ],
+   "a": 1,
+   "s": "Partial derivative: the rate of change of a function of several variables with respect to one variable, holding others constant. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a set of equations whose values must satisfy every equation at the same time?",
+   "o": [
+    "Cramer's rule",
+    "Consumer surplus",
+    "Function",
+    "Simultaneous equations"
+   ],
+   "a": 3,
+   "s": "Simultaneous equations: a set of equations whose values must satisfy every equation at the same time. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a set of equations whose values must satisfy every equation at the same time”",
+   "o": [
+    "Function",
+    "Simultaneous equations",
+    "Consumer surplus",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Simultaneous equations: a set of equations whose values must satisfy every equation at the same time. Topic: Matrices and Systems of Linear Equations.",
+   "t": "Matrices and Systems of Linear Equations",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of finding the best value of a function subject to a stated restriction”",
+   "o": [
+    "Partial derivative",
+    "Constrained optimisation",
+    "Marginal cost",
+    "Domain"
+   ],
+   "a": 1,
+   "s": "Constrained optimisation: the process of finding the best value of a function subject to a stated restriction. Topic: Partial Derivatives and Optimisation.",
+   "t": "Partial Derivatives and Optimisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the total of the terms of a geometric progression, which converges when the ratio is below one.",
+   "o": [
+    "Function",
+    "Arithmetic progression",
+    "Logarithm",
+    "Sum of a geometric series"
+   ],
+   "a": 3,
+   "s": "Sum of a geometric series: the total of the terms of a geometric progression, which converges when the ratio is below one. Topic: Sequences and Series in Economic Models.",
+   "t": "Sequences and Series in Economic Models",
+   "d": "very difficult"
+  }
+ ]
+}
