@@ -1,0 +1,4183 @@
+{
+ "code": "GEY 102",
+ "title": "Introduction to Geology II",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "Minerals and Their Physical Properties",
+  "Igneous Rocks and Processes",
+  "Sedimentary Rocks and Depositional Environments",
+  "Metamorphic Rocks and Metamorphism",
+  "Geological Structures: Folds and Faults",
+  "Stratigraphy and Geological Time",
+  "Geological Maps, Cross-Sections and Field Methods",
+  "Economic Minerals and Their Occurrence"
+ ],
+ "items": [
+  {
+   "q": "In the study of Geological Structures: Folds and Faults, Unconformity refers to",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a fracture in rock along which movement of the two sides has taken place",
+    "a surface separating rock layers that represents a gap in the geological record",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 2,
+   "s": "Unconformity: a surface separating rock layers that represents a gap in the geological record. The other options describe Fault, Cleavage, Crystal habit. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Igneous Rocks and Processes, Crystal habit refers to",
+   "o": [
+    "the size and arrangement of crystals in a rock, which records its cooling history",
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "molten rock material generated within the earth that cools to form igneous rock",
+    "the characteristic external shape in which a mineral grows under free conditions"
+   ],
+   "a": 3,
+   "s": "Crystal habit: the characteristic external shape in which a mineral grows under free conditions. The other options describe Magma, Igneous rock, Texture of igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "simple"
+  },
+  {
+   "q": "Placer deposit is best described as",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust",
+    "a concentration of heavy minerals formed by the sorting action of flowing water",
+    "a rock body containing enough of a valuable mineral to be worked commercially"
+   ],
+   "a": 2,
+   "s": "Placer deposit: a concentration of heavy minerals formed by the sorting action of flowing water. The other options describe Ore, Mineral, Silicate mineral. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Outcrop.",
+   "o": [
+    "the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the part of a rock formation that is exposed at the surface of the ground",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 2,
+   "s": "Outcrop: the part of a rock formation that is exposed at the surface of the ground. The other options describe Cleavage, Crystal habit, Foliation. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "simple"
+  },
+  {
+   "q": "Syncline is best described as",
+   "o": [
+    "an upward arching fold in which the oldest rocks lie in the core",
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation",
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "the characteristic external shape in which a mineral grows under free conditions"
+   ],
+   "a": 2,
+   "s": "Syncline: a downward trough shaped fold in which the youngest rocks lie in the core. The other options describe Anticline, Sedimentary rock, Crystal habit. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Strike and dip.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the degree to which grains in a sediment are of similar size",
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "a map showing the distribution, attitude and boundaries of rock units at the surface"
+   ],
+   "a": 2,
+   "s": "Strike and dip: the two measurements that record the attitude of a tilted rock layer in space. The other options describe Geological map, Sorting, Crystal habit. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Minerals and Their Physical Properties, Weathering means",
+   "o": [
+    "the breakdown of rock in place by physical, chemical or biological processes",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 0,
+   "s": "Weathering: the breakdown of rock in place by physical, chemical or biological processes. The other options describe Crystal habit, Mineral, Cleavage. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Intrusive rock.",
+   "o": [
+    "igneous rock that solidified at the surface and cooled quickly with fine crystals",
+    "molten rock material generated within the earth that cools to form igneous rock",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals"
+   ],
+   "a": 3,
+   "s": "Intrusive rock: igneous rock that solidified below the surface and therefore cooled slowly with large crystals. The other options describe Magma, Mineral, Extrusive rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Lustre.",
+   "o": [
+    "the study of the order, age and correlation of layered rock sequences",
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic",
+    "the standard division of earth history into eons, eras, periods and epochs",
+    "the process by which loose sediment is compacted and cemented into solid rock"
+   ],
+   "a": 1,
+   "s": "Lustre: the appearance of a mineral surface in reflected light, described as metallic or non-metallic. The other options describe Stratigraphy, Lithification, Geological time scale. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Cleavage?",
+   "o": [
+    "an upward arching fold in which the oldest rocks lie in the core",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a bend in layered rock produced by compressional forces",
+    "the characteristic external shape in which a mineral grows under free conditions"
+   ],
+   "a": 1,
+   "s": "Cleavage: the tendency of a mineral to break along flat planes of weak atomic bonding. The other options describe Crystal habit, Fold, Anticline. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Stratigraphy and Geological Time, Geological time scale means",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "the process by which loose sediment is compacted and cemented into solid rock",
+    "the standard division of earth history into eons, eras, periods and epochs"
+   ],
+   "a": 3,
+   "s": "Geological time scale: the standard division of earth history into eons, eras, periods and epochs. The other options describe Mineral, Lithification, Index fossil. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Mineral is best described as",
+   "o": [
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a concentration of heavy minerals formed by the sorting action of flowing water",
+    "the characteristic external shape in which a mineral grows under free conditions"
+   ],
+   "a": 1,
+   "s": "Mineral: a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure. The other options describe Crystal habit, Placer deposit, Cleavage. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Deposition is best described as",
+   "o": [
+    "the resistance of a mineral to being scratched, measured on the Mohs scale",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the laying down of transported sediment when the transporting agent loses energy",
+    "a fracture in rock along which movement of the two sides has taken place"
+   ],
+   "a": 2,
+   "s": "Deposition: the laying down of transported sediment when the transporting agent loses energy. The other options describe Fault, Hardness, Mineral. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Igneous Rocks and Processes, Intrusive rock means",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "igneous rock that solidified at the surface and cooled quickly with fine crystals",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals"
+   ],
+   "a": 3,
+   "s": "Intrusive rock: igneous rock that solidified below the surface and therefore cooled slowly with large crystals. The other options describe Extrusive rock, Igneous rock, Mineral. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "simple"
+  },
+  {
+   "q": "Normal fault is best described as",
+   "o": [
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a fault caused by tension in which the hanging wall moves down relative to the footwall"
+   ],
+   "a": 3,
+   "s": "Normal fault: a fault caused by tension in which the hanging wall moves down relative to the footwall. The other options describe Mineral, Lustre, Index fossil. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Stratigraphy.",
+   "o": [
+    "the study of the order, age and correlation of layered rock sequences",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "the standard division of earth history into eons, eras, periods and epochs",
+    "the process by which loose sediment is compacted and cemented into solid rock"
+   ],
+   "a": 0,
+   "s": "Stratigraphy: the study of the order, age and correlation of layered rock sequences. The other options describe Lithification, Geological time scale, Index fossil. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Sorting.",
+   "o": [
+    "the degree to which grains in a sediment are of similar size",
+    "a map showing the distribution, attitude and boundaries of rock units at the surface",
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate"
+   ],
+   "a": 0,
+   "s": "Sorting: the degree to which grains in a sediment are of similar size. The other options describe Geological map, Streak, Strike and dip. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Geological time scale.",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the standard division of earth history into eons, eras, periods and epochs",
+    "a fault caused by tension in which the hanging wall moves down relative to the footwall",
+    "the study of the order, age and correlation of layered rock sequences"
+   ],
+   "a": 1,
+   "s": "Geological time scale: the standard division of earth history into eons, eras, periods and epochs. The other options describe Normal fault, Stratigraphy, Mineral. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Lithification.",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the study of the order, age and correlation of layered rock sequences",
+    "the process by which loose sediment is compacted and cemented into solid rock",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers"
+   ],
+   "a": 2,
+   "s": "Lithification: the process by which loose sediment is compacted and cemented into solid rock. The other options describe Mineral, Stratigraphy, Index fossil. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Metamorphic Rocks and Metamorphism, Metamorphic rock means",
+   "o": [
+    "the removal and transport of weathered material by water, wind or ice",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the growth of new mineral grains in the solid state during metamorphism without melting"
+   ],
+   "a": 1,
+   "s": "Metamorphic rock: rock that has been changed in the solid state by heat, pressure or chemically active fluids. The other options describe Erosion, Crystal habit, Recrystallisation. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Geological Maps, Cross-Sections and Field Methods, Geological map means",
+   "o": [
+    "the degree to which grains in a sediment are of similar size",
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a map showing the distribution, attitude and boundaries of rock units at the surface"
+   ],
+   "a": 3,
+   "s": "Geological map: a map showing the distribution, attitude and boundaries of rock units at the surface. The other options describe Strike and dip, Sorting, Crystal habit. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Metamorphic rock.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the removal and transport of weathered material by water, wind or ice",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the way a mineral breaks when it does not part along cleavage planes"
+   ],
+   "a": 2,
+   "s": "Metamorphic rock: rock that has been changed in the solid state by heat, pressure or chemically active fluids. The other options describe Erosion, Crystal habit, Fracture. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Unconformity.",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the resistance of a mineral to being scratched, measured on the Mohs scale",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a surface separating rock layers that represents a gap in the geological record"
+   ],
+   "a": 3,
+   "s": "Unconformity: a surface separating rock layers that represents a gap in the geological record. The other options describe Hardness, Mineral, Crystal habit. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "Fault is best described as",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a fracture in rock along which movement of the two sides has taken place",
+    "the laying down of transported sediment when the transporting agent loses energy"
+   ],
+   "a": 2,
+   "s": "Fault: a fracture in rock along which movement of the two sides has taken place. The other options describe Mineral, Deposition, Cleavage. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Extrusive rock?",
+   "o": [
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "molten rock material generated within the earth that cools to form igneous rock",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "igneous rock that solidified at the surface and cooled quickly with fine crystals"
+   ],
+   "a": 3,
+   "s": "Extrusive rock: igneous rock that solidified at the surface and cooled quickly with fine crystals. The other options describe Crystal habit, Magma, Igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Economic mineral.",
+   "o": [
+    "a mineral that can be mined and sold at a profit",
+    "the part of a rock formation that is exposed at the surface of the ground",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 0,
+   "s": "Economic mineral: a mineral that can be mined and sold at a profit. The other options describe Outcrop, Mineral, Cleavage. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Minerals and Their Physical Properties, Placer deposit means",
+   "o": [
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust",
+    "a concentration of heavy minerals formed by the sorting action of flowing water",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 1,
+   "s": "Placer deposit: a concentration of heavy minerals formed by the sorting action of flowing water. The other options describe Silicate mineral, Crystal habit, Cleavage. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Fracture is best described as",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the way a mineral breaks when it does not part along cleavage planes"
+   ],
+   "a": 3,
+   "s": "Fracture: the way a mineral breaks when it does not part along cleavage planes. The other options describe Mineral, Crystal habit, Metamorphic rock. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Economic Minerals and Their Occurrence, Economic mineral means",
+   "o": [
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the part of a rock formation that is exposed at the surface of the ground",
+    "a mineral that can be mined and sold at a profit"
+   ],
+   "a": 3,
+   "s": "Economic mineral: a mineral that can be mined and sold at a profit. The other options describe Cleavage, Outcrop, Crystal habit. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Hardness.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the resistance of a mineral to being scratched, measured on the Mohs scale",
+    "the laying down of transported sediment when the transporting agent loses energy",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 1,
+   "s": "Hardness: the resistance of a mineral to being scratched, measured on the Mohs scale. The other options describe Crystal habit, Cleavage, Deposition. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Cross-section.",
+   "o": [
+    "the degree to which grains in a sediment are of similar size",
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate",
+    "a vertical profile drawn across a map to show the arrangement of rocks below the surface"
+   ],
+   "a": 3,
+   "s": "Cross-section: a vertical profile drawn across a map to show the arrangement of rocks below the surface. The other options describe Strike and dip, Streak, Sorting. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Stratigraphy.",
+   "o": [
+    "the standard division of earth history into eons, eras, periods and epochs",
+    "the study of the order, age and correlation of layered rock sequences",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic"
+   ],
+   "a": 1,
+   "s": "Stratigraphy: the study of the order, age and correlation of layered rock sequences. The other options describe Lustre, Geological time scale, Index fossil. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Cross-section.",
+   "o": [
+    "a map showing the distribution, attitude and boundaries of rock units at the surface",
+    "a vertical profile drawn across a map to show the arrangement of rocks below the surface",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the degree to which grains in a sediment are of similar size"
+   ],
+   "a": 1,
+   "s": "Cross-section: a vertical profile drawn across a map to show the arrangement of rocks below the surface. The other options describe Geological map, Sorting, Crystal habit. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Erosion?",
+   "o": [
+    "the growth of new mineral grains in the solid state during metamorphism without melting",
+    "the removal and transport of weathered material by water, wind or ice",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the original rock from which a metamorphic rock developed"
+   ],
+   "a": 1,
+   "s": "Erosion: the removal and transport of weathered material by water, wind or ice. The other options describe Recrystallisation, Protolith, Mineral. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Sorting?",
+   "o": [
+    "the degree to which grains in a sediment are of similar size",
+    "a vertical profile drawn across a map to show the arrangement of rocks below the surface",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate"
+   ],
+   "a": 0,
+   "s": "Sorting: the degree to which grains in a sediment are of similar size. The other options describe Streak, Mineral, Cross-section. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Placer deposit.",
+   "o": [
+    "the breakdown of rock in place by physical, chemical or biological processes",
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust",
+    "a concentration of heavy minerals formed by the sorting action of flowing water",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 2,
+   "s": "Placer deposit: a concentration of heavy minerals formed by the sorting action of flowing water. The other options describe Silicate mineral, Weathering, Mineral. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Metamorphic Rocks and Metamorphism, Erosion means",
+   "o": [
+    "the removal and transport of weathered material by water, wind or ice",
+    "the growth of new mineral grains in the solid state during metamorphism without melting",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the original rock from which a metamorphic rock developed"
+   ],
+   "a": 0,
+   "s": "Erosion: the removal and transport of weathered material by water, wind or ice. The other options describe Recrystallisation, Protolith, Metamorphic rock. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "Recrystallisation is best described as",
+   "o": [
+    "the removal and transport of weathered material by water, wind or ice",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the growth of new mineral grains in the solid state during metamorphism without melting",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 2,
+   "s": "Recrystallisation: the growth of new mineral grains in the solid state during metamorphism without melting. The other options describe Erosion, Metamorphic rock, Mineral. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Stratigraphy?",
+   "o": [
+    "the study of the order, age and correlation of layered rock sequences",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a fault caused by tension in which the hanging wall moves down relative to the footwall"
+   ],
+   "a": 0,
+   "s": "Stratigraphy: the study of the order, age and correlation of layered rock sequences. The other options describe Normal fault, Index fossil, Mineral. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Streak is best described as",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate",
+    "a vertical profile drawn across a map to show the arrangement of rocks below the surface",
+    "a map showing the distribution, attitude and boundaries of rock units at the surface"
+   ],
+   "a": 1,
+   "s": "Streak: the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate. The other options describe Cross-section, Mineral, Geological map. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Geological Maps, Cross-Sections and Field Methods, Streak means",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate",
+    "a vertical profile drawn across a map to show the arrangement of rocks below the surface",
+    "the two measurements that record the attitude of a tilted rock layer in space"
+   ],
+   "a": 1,
+   "s": "Streak: the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate. The other options describe Strike and dip, Cross-section, Mineral. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Recrystallisation.",
+   "o": [
+    "the growth of new mineral grains in the solid state during metamorphism without melting",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the way a mineral breaks when it does not part along cleavage planes",
+    "the original rock from which a metamorphic rock developed"
+   ],
+   "a": 0,
+   "s": "Recrystallisation: the growth of new mineral grains in the solid state during metamorphism without melting. The other options describe Fracture, Protolith, Metamorphic rock. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Geological Maps, Cross-Sections and Field Methods, Sorting means",
+   "o": [
+    "the degree to which grains in a sediment are of similar size",
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "a map showing the distribution, attitude and boundaries of rock units at the surface",
+    "the characteristic external shape in which a mineral grows under free conditions"
+   ],
+   "a": 0,
+   "s": "Sorting: the degree to which grains in a sediment are of similar size. The other options describe Geological map, Crystal habit, Strike and dip. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Mineral?",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 3,
+   "s": "Mineral: a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure. The other options describe Crystal habit, Silicate mineral, Cleavage. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Intrusive rock?",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals",
+    "the size and arrangement of crystals in a rock, which records its cooling history"
+   ],
+   "a": 2,
+   "s": "Intrusive rock: igneous rock that solidified below the surface and therefore cooled slowly with large crystals. The other options describe Mineral, Crystal habit, Texture of igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Mineral.",
+   "o": [
+    "a rock body containing enough of a valuable mineral to be worked commercially",
+    "a concentration of heavy minerals formed by the sorting action of flowing water",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust"
+   ],
+   "a": 2,
+   "s": "Mineral: a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure. The other options describe Silicate mineral, Placer deposit, Ore. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Anticline.",
+   "o": [
+    "an upward arching fold in which the oldest rocks lie in the core",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a bend in layered rock produced by compressional forces"
+   ],
+   "a": 0,
+   "s": "Anticline: an upward arching fold in which the oldest rocks lie in the core. The other options describe Fold, Crystal habit, Cleavage. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Stratigraphy and Geological Time, Lithification refers to",
+   "o": [
+    "the process by which loose sediment is compacted and cemented into solid rock",
+    "the study of the order, age and correlation of layered rock sequences",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic"
+   ],
+   "a": 0,
+   "s": "Lithification: the process by which loose sediment is compacted and cemented into solid rock. The other options describe Index fossil, Lustre, Stratigraphy. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Fault.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a fracture in rock along which movement of the two sides has taken place",
+    "a surface separating rock layers that represents a gap in the geological record"
+   ],
+   "a": 2,
+   "s": "Fault: a fracture in rock along which movement of the two sides has taken place. The other options describe Unconformity, Cleavage, Crystal habit. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "Outcrop is best described as",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the part of a rock formation that is exposed at the surface of the ground"
+   ],
+   "a": 3,
+   "s": "Outcrop: the part of a rock formation that is exposed at the surface of the ground. The other options describe Foliation, Crystal habit, Mineral. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Cleavage.",
+   "o": [
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation",
+    "an upward arching fold in which the oldest rocks lie in the core",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 0,
+   "s": "Cleavage: the tendency of a mineral to break along flat planes of weak atomic bonding. The other options describe Sedimentary rock, Mineral, Anticline. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Deposition.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the resistance of a mineral to being scratched, measured on the Mohs scale",
+    "a surface separating rock layers that represents a gap in the geological record",
+    "the laying down of transported sediment when the transporting agent loses energy"
+   ],
+   "a": 3,
+   "s": "Deposition: the laying down of transported sediment when the transporting agent loses energy. The other options describe Hardness, Crystal habit, Unconformity. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Protolith?",
+   "o": [
+    "the removal and transport of weathered material by water, wind or ice",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the original rock from which a metamorphic rock developed",
+    "the way a mineral breaks when it does not part along cleavage planes"
+   ],
+   "a": 2,
+   "s": "Protolith: the original rock from which a metamorphic rock developed. The other options describe Metamorphic rock, Erosion, Fracture. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Geological Maps, Cross-Sections and Field Methods, Cross-section means",
+   "o": [
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a vertical profile drawn across a map to show the arrangement of rocks below the surface",
+    "the characteristic external shape in which a mineral grows under free conditions"
+   ],
+   "a": 2,
+   "s": "Cross-section: a vertical profile drawn across a map to show the arrangement of rocks below the surface. The other options describe Strike and dip, Mineral, Crystal habit. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Minerals and Their Physical Properties, Weathering refers to",
+   "o": [
+    "the breakdown of rock in place by physical, chemical or biological processes",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a rock body containing enough of a valuable mineral to be worked commercially"
+   ],
+   "a": 0,
+   "s": "Weathering: the breakdown of rock in place by physical, chemical or biological processes. The other options describe Ore, Cleavage, Crystal habit. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Stratigraphy and Geological Time, Lustre refers to",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic",
+    "the standard division of earth history into eons, eras, periods and epochs",
+    "the study of the order, age and correlation of layered rock sequences"
+   ],
+   "a": 1,
+   "s": "Lustre: the appearance of a mineral surface in reflected light, described as metallic or non-metallic. The other options describe Mineral, Stratigraphy, Geological time scale. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Stratigraphy and Geological Time, Normal fault refers to",
+   "o": [
+    "a fault caused by tension in which the hanging wall moves down relative to the footwall",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the process by which loose sediment is compacted and cemented into solid rock"
+   ],
+   "a": 0,
+   "s": "Normal fault: a fault caused by tension in which the hanging wall moves down relative to the footwall. The other options describe Index fossil, Lithification, Mineral. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Igneous Rocks and Processes, Igneous rock refers to",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "molten rock material generated within the earth that cools to form igneous rock"
+   ],
+   "a": 2,
+   "s": "Igneous rock: rock formed by the cooling and solidification of molten magma or lava. The other options describe Magma, Crystal habit, Mineral. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "simple"
+  },
+  {
+   "q": "Economic mineral is best described as",
+   "o": [
+    "a mineral that can be mined and sold at a profit",
+    "the part of a rock formation that is exposed at the surface of the ground",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the ratio of the mass of a mineral to the mass of an equal volume of water"
+   ],
+   "a": 0,
+   "s": "Economic mineral: a mineral that can be mined and sold at a profit. The other options describe Specific gravity, Mineral, Outcrop. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sedimentary Rocks and Depositional Environments, Sedimentary rock means",
+   "o": [
+    "an upward arching fold in which the oldest rocks lie in the core",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation",
+    "a downward trough shaped fold in which the youngest rocks lie in the core"
+   ],
+   "a": 2,
+   "s": "Sedimentary rock: rock formed from the accumulation and hardening of sediments or from chemical precipitation. The other options describe Cleavage, Anticline, Syncline. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "Anticline is best described as",
+   "o": [
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "an upward arching fold in which the oldest rocks lie in the core"
+   ],
+   "a": 3,
+   "s": "Anticline: an upward arching fold in which the oldest rocks lie in the core. The other options describe Syncline, Mineral, Sedimentary rock. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Weathering.",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the breakdown of rock in place by physical, chemical or biological processes",
+    "a concentration of heavy minerals formed by the sorting action of flowing water",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 1,
+   "s": "Weathering: the breakdown of rock in place by physical, chemical or biological processes. The other options describe Mineral, Placer deposit, Cleavage. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Deposition.",
+   "o": [
+    "the laying down of transported sediment when the transporting agent loses energy",
+    "a surface separating rock layers that represents a gap in the geological record",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the resistance of a mineral to being scratched, measured on the Mohs scale"
+   ],
+   "a": 0,
+   "s": "Deposition: the laying down of transported sediment when the transporting agent loses energy. The other options describe Unconformity, Crystal habit, Hardness. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Protolith.",
+   "o": [
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the growth of new mineral grains in the solid state during metamorphism without melting",
+    "the original rock from which a metamorphic rock developed"
+   ],
+   "a": 3,
+   "s": "Protolith: the original rock from which a metamorphic rock developed. The other options describe Mineral, Metamorphic rock, Recrystallisation. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Igneous Rocks and Processes, Texture of igneous rock refers to",
+   "o": [
+    "the size and arrangement of crystals in a rock, which records its cooling history",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "molten rock material generated within the earth that cools to form igneous rock",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals"
+   ],
+   "a": 0,
+   "s": "Texture of igneous rock: the size and arrangement of crystals in a rock, which records its cooling history. The other options describe Intrusive rock, Mineral, Magma. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Syncline.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a bend in layered rock produced by compressional forces"
+   ],
+   "a": 1,
+   "s": "Syncline: a downward trough shaped fold in which the youngest rocks lie in the core. The other options describe Crystal habit, Fold, Mineral. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Recrystallisation?",
+   "o": [
+    "the original rock from which a metamorphic rock developed",
+    "the growth of new mineral grains in the solid state during metamorphism without melting",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the removal and transport of weathered material by water, wind or ice"
+   ],
+   "a": 1,
+   "s": "Recrystallisation: the growth of new mineral grains in the solid state during metamorphism without melting. The other options describe Erosion, Protolith, Crystal habit. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Lustre?",
+   "o": [
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "the standard division of earth history into eons, eras, periods and epochs",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 0,
+   "s": "Lustre: the appearance of a mineral surface in reflected light, described as metallic or non-metallic. The other options describe Index fossil, Mineral, Geological time scale. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Minerals and Their Physical Properties, Ore means",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a rock body containing enough of a valuable mineral to be worked commercially",
+    "the breakdown of rock in place by physical, chemical or biological processes"
+   ],
+   "a": 2,
+   "s": "Ore: a rock body containing enough of a valuable mineral to be worked commercially. The other options describe Cleavage, Crystal habit, Weathering. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Ore.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a concentration of heavy minerals formed by the sorting action of flowing water",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a rock body containing enough of a valuable mineral to be worked commercially"
+   ],
+   "a": 3,
+   "s": "Ore: a rock body containing enough of a valuable mineral to be worked commercially. The other options describe Crystal habit, Placer deposit, Mineral. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sedimentary Rocks and Depositional Environments, Syncline means",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation",
+    "a bend in layered rock produced by compressional forces"
+   ],
+   "a": 1,
+   "s": "Syncline: a downward trough shaped fold in which the youngest rocks lie in the core. The other options describe Mineral, Sedimentary rock, Fold. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sedimentary Rocks and Depositional Environments, Fold means",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation",
+    "an upward arching fold in which the oldest rocks lie in the core",
+    "a bend in layered rock produced by compressional forces"
+   ],
+   "a": 3,
+   "s": "Fold: a bend in layered rock produced by compressional forces. The other options describe Sedimentary rock, Anticline, Crystal habit. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Hardness.",
+   "o": [
+    "a fracture in rock along which movement of the two sides has taken place",
+    "the laying down of transported sediment when the transporting agent loses energy",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the resistance of a mineral to being scratched, measured on the Mohs scale"
+   ],
+   "a": 3,
+   "s": "Hardness: the resistance of a mineral to being scratched, measured on the Mohs scale. The other options describe Mineral, Deposition, Fault. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "simple"
+  },
+  {
+   "q": "Cleavage is best described as",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "a bend in layered rock produced by compressional forces"
+   ],
+   "a": 1,
+   "s": "Cleavage: the tendency of a mineral to break along flat planes of weak atomic bonding. The other options describe Fold, Mineral, Syncline. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Minerals and Their Physical Properties, Ore refers to",
+   "o": [
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a rock body containing enough of a valuable mineral to be worked commercially",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust"
+   ],
+   "a": 1,
+   "s": "Ore: a rock body containing enough of a valuable mineral to be worked commercially. The other options describe Crystal habit, Cleavage, Silicate mineral. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Geological map is best described as",
+   "o": [
+    "a map showing the distribution, attitude and boundaries of rock units at the surface",
+    "the degree to which grains in a sediment are of similar size",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate"
+   ],
+   "a": 0,
+   "s": "Geological map: a map showing the distribution, attitude and boundaries of rock units at the surface. The other options describe Crystal habit, Streak, Sorting. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Economic Minerals and Their Occurrence, Foliation means",
+   "o": [
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure",
+    "a mineral that can be mined and sold at a profit",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 1,
+   "s": "Foliation: the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure. The other options describe Cleavage, Mineral, Economic mineral. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Index fossil?",
+   "o": [
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the study of the order, age and correlation of layered rock sequences",
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic"
+   ],
+   "a": 0,
+   "s": "Index fossil: a fossil of a species with a short time range and wide distribution used to date rock layers. The other options describe Stratigraphy, Mineral, Lustre. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Specific gravity?",
+   "o": [
+    "the ratio of the mass of a mineral to the mass of an equal volume of water",
+    "a mineral that can be mined and sold at a profit",
+    "the part of a rock formation that is exposed at the surface of the ground",
+    "the characteristic external shape in which a mineral grows under free conditions"
+   ],
+   "a": 0,
+   "s": "Specific gravity: the ratio of the mass of a mineral to the mass of an equal volume of water. The other options describe Crystal habit, Outcrop, Economic mineral. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Silicate mineral?",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust",
+    "a rock body containing enough of a valuable mineral to be worked commercially"
+   ],
+   "a": 2,
+   "s": "Silicate mineral: a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust. The other options describe Mineral, Ore, Crystal habit. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Fold.",
+   "o": [
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a bend in layered rock produced by compressional forces",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 2,
+   "s": "Fold: a bend in layered rock produced by compressional forces. The other options describe Syncline, Mineral, Crystal habit. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Crystal habit.",
+   "o": [
+    "molten rock material generated within the earth that cools to form igneous rock",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "igneous rock that solidified at the surface and cooled quickly with fine crystals",
+    "rock formed by the cooling and solidification of molten magma or lava"
+   ],
+   "a": 1,
+   "s": "Crystal habit: the characteristic external shape in which a mineral grows under free conditions. The other options describe Extrusive rock, Igneous rock, Magma. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Igneous Rocks and Processes, Igneous rock means",
+   "o": [
+    "the size and arrangement of crystals in a rock, which records its cooling history",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals",
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 2,
+   "s": "Igneous rock: rock formed by the cooling and solidification of molten magma or lava. The other options describe Mineral, Texture of igneous rock, Intrusive rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Strike and dip?",
+   "o": [
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate",
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "a vertical profile drawn across a map to show the arrangement of rocks below the surface",
+    "a map showing the distribution, attitude and boundaries of rock units at the surface"
+   ],
+   "a": 1,
+   "s": "Strike and dip: the two measurements that record the attitude of a tilted rock layer in space. The other options describe Geological map, Cross-section, Streak. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Economic Minerals and Their Occurrence, Specific gravity means",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the ratio of the mass of a mineral to the mass of an equal volume of water",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the part of a rock formation that is exposed at the surface of the ground"
+   ],
+   "a": 1,
+   "s": "Specific gravity: the ratio of the mass of a mineral to the mass of an equal volume of water. The other options describe Crystal habit, Mineral, Outcrop. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "medium"
+  },
+  {
+   "q": "Sedimentary rock is best described as",
+   "o": [
+    "a bend in layered rock produced by compressional forces",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation"
+   ],
+   "a": 3,
+   "s": "Sedimentary rock: rock formed from the accumulation and hardening of sediments or from chemical precipitation. The other options describe Syncline, Mineral, Fold. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Anticline.",
+   "o": [
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "an upward arching fold in which the oldest rocks lie in the core"
+   ],
+   "a": 3,
+   "s": "Anticline: an upward arching fold in which the oldest rocks lie in the core. The other options describe Syncline, Crystal habit, Cleavage. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "medium"
+  },
+  {
+   "q": "Unconformity is best described as",
+   "o": [
+    "a surface separating rock layers that represents a gap in the geological record",
+    "a fracture in rock along which movement of the two sides has taken place",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the resistance of a mineral to being scratched, measured on the Mohs scale"
+   ],
+   "a": 0,
+   "s": "Unconformity: a surface separating rock layers that represents a gap in the geological record. The other options describe Mineral, Hardness, Fault. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "medium"
+  },
+  {
+   "q": "Strike and dip is best described as",
+   "o": [
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate",
+    "a vertical profile drawn across a map to show the arrangement of rocks below the surface",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 0,
+   "s": "Strike and dip: the two measurements that record the attitude of a tilted rock layer in space. The other options describe Mineral, Cross-section, Streak. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "Fold is best described as",
+   "o": [
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation",
+    "an upward arching fold in which the oldest rocks lie in the core",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a bend in layered rock produced by compressional forces"
+   ],
+   "a": 3,
+   "s": "Fold: a bend in layered rock produced by compressional forces. The other options describe Anticline, Cleavage, Sedimentary rock. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Extrusive rock.",
+   "o": [
+    "igneous rock that solidified at the surface and cooled quickly with fine crystals",
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "the size and arrangement of crystals in a rock, which records its cooling history",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals"
+   ],
+   "a": 0,
+   "s": "Extrusive rock: igneous rock that solidified at the surface and cooled quickly with fine crystals. The other options describe Igneous rock, Intrusive rock, Texture of igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Magma?",
+   "o": [
+    "molten rock material generated within the earth that cools to form igneous rock",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 0,
+   "s": "Magma: molten rock material generated within the earth that cools to form igneous rock. The other options describe Igneous rock, Mineral, Crystal habit. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Magma.",
+   "o": [
+    "the size and arrangement of crystals in a rock, which records its cooling history",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals",
+    "molten rock material generated within the earth that cools to form igneous rock",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 2,
+   "s": "Magma: molten rock material generated within the earth that cools to form igneous rock. The other options describe Intrusive rock, Texture of igneous rock, Mineral. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Crystal habit.",
+   "o": [
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "rock formed by the cooling and solidification of molten magma or lava"
+   ],
+   "a": 2,
+   "s": "Crystal habit: the characteristic external shape in which a mineral grows under free conditions. The other options describe Intrusive rock, Mineral, Igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Specific gravity.",
+   "o": [
+    "the ratio of the mass of a mineral to the mass of an equal volume of water",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a mineral that can be mined and sold at a profit",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 0,
+   "s": "Specific gravity: the ratio of the mass of a mineral to the mass of an equal volume of water. The other options describe Crystal habit, Cleavage, Economic mineral. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Economic Minerals and Their Occurrence, Outcrop refers to",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the part of a rock formation that is exposed at the surface of the ground",
+    "the ratio of the mass of a mineral to the mass of an equal volume of water",
+    "a mineral that can be mined and sold at a profit"
+   ],
+   "a": 1,
+   "s": "Outcrop: the part of a rock formation that is exposed at the surface of the ground. The other options describe Specific gravity, Economic mineral, Crystal habit. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Metamorphic Rocks and Metamorphism, Fracture means",
+   "o": [
+    "the growth of new mineral grains in the solid state during metamorphism without melting",
+    "the original rock from which a metamorphic rock developed",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the way a mineral breaks when it does not part along cleavage planes"
+   ],
+   "a": 3,
+   "s": "Fracture: the way a mineral breaks when it does not part along cleavage planes. The other options describe Protolith, Recrystallisation, Metamorphic rock. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Igneous Rocks and Processes, Texture of igneous rock means",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals",
+    "the size and arrangement of crystals in a rock, which records its cooling history",
+    "molten rock material generated within the earth that cools to form igneous rock"
+   ],
+   "a": 2,
+   "s": "Texture of igneous rock: the size and arrangement of crystals in a rock, which records its cooling history. The other options describe Intrusive rock, Mineral, Magma. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Stratigraphy and Geological Time, Index fossil refers to",
+   "o": [
+    "the process by which loose sediment is compacted and cemented into solid rock",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "the standard division of earth history into eons, eras, periods and epochs",
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic"
+   ],
+   "a": 1,
+   "s": "Index fossil: a fossil of a species with a short time range and wide distribution used to date rock layers. The other options describe Geological time scale, Lustre, Lithification. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Igneous rock.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "the size and arrangement of crystals in a rock, which records its cooling history"
+   ],
+   "a": 2,
+   "s": "Igneous rock: rock formed by the cooling and solidification of molten magma or lava. The other options describe Crystal habit, Mineral, Texture of igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Erosion.",
+   "o": [
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the removal and transport of weathered material by water, wind or ice",
+    "the original rock from which a metamorphic rock developed",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure"
+   ],
+   "a": 1,
+   "s": "Erosion: the removal and transport of weathered material by water, wind or ice. The other options describe Mineral, Metamorphic rock, Protolith. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Sedimentary rock.",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "rock formed from the accumulation and hardening of sediments or from chemical precipitation",
+    "a downward trough shaped fold in which the youngest rocks lie in the core",
+    "an upward arching fold in which the oldest rocks lie in the core"
+   ],
+   "a": 1,
+   "s": "Sedimentary rock: rock formed from the accumulation and hardening of sediments or from chemical precipitation. The other options describe Syncline, Mineral, Anticline. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Minerals and Their Physical Properties, Silicate mineral means",
+   "o": [
+    "a concentration of heavy minerals formed by the sorting action of flowing water",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust"
+   ],
+   "a": 3,
+   "s": "Silicate mineral: a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust. The other options describe Cleavage, Crystal habit, Placer deposit. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Protolith.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the way a mineral breaks when it does not part along cleavage planes",
+    "the original rock from which a metamorphic rock developed"
+   ],
+   "a": 3,
+   "s": "Protolith: the original rock from which a metamorphic rock developed. The other options describe Mineral, Fracture, Crystal habit. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Foliation is best described as",
+   "o": [
+    "the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the ratio of the mass of a mineral to the mass of an equal volume of water",
+    "the part of a rock formation that is exposed at the surface of the ground"
+   ],
+   "a": 0,
+   "s": "Foliation: the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure. The other options describe Outcrop, Specific gravity, Mineral. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Magma.",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "molten rock material generated within the earth that cools to form igneous rock",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals"
+   ],
+   "a": 1,
+   "s": "Magma: molten rock material generated within the earth that cools to form igneous rock. The other options describe Intrusive rock, Mineral, Crystal habit. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Fracture.",
+   "o": [
+    "the way a mineral breaks when it does not part along cleavage planes",
+    "the removal and transport of weathered material by water, wind or ice",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids"
+   ],
+   "a": 0,
+   "s": "Fracture: the way a mineral breaks when it does not part along cleavage planes. The other options describe Metamorphic rock, Erosion, Mineral. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Geological map.",
+   "o": [
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "a map showing the distribution, attitude and boundaries of rock units at the surface"
+   ],
+   "a": 3,
+   "s": "Geological map: a map showing the distribution, attitude and boundaries of rock units at the surface. The other options describe Mineral, Crystal habit, Streak. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Texture of igneous rock.",
+   "o": [
+    "rock formed by the cooling and solidification of molten magma or lava",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals",
+    "the size and arrangement of crystals in a rock, which records its cooling history"
+   ],
+   "a": 3,
+   "s": "Texture of igneous rock: the size and arrangement of crystals in a rock, which records its cooling history. The other options describe Intrusive rock, Igneous rock, Crystal habit. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Hardness?",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the resistance of a mineral to being scratched, measured on the Mohs scale",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 1,
+   "s": "Hardness: the resistance of a mineral to being scratched, measured on the Mohs scale. The other options describe Mineral, Crystal habit, Cleavage. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Stratigraphy and Geological Time, Normal fault means",
+   "o": [
+    "a fault caused by tension in which the hanging wall moves down relative to the footwall",
+    "the study of the order, age and correlation of layered rock sequences",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers",
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic"
+   ],
+   "a": 0,
+   "s": "Normal fault: a fault caused by tension in which the hanging wall moves down relative to the footwall. The other options describe Index fossil, Stratigraphy, Lustre. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Geological time scale.",
+   "o": [
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic",
+    "the standard division of earth history into eons, eras, periods and epochs",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a fault caused by tension in which the hanging wall moves down relative to the footwall"
+   ],
+   "a": 1,
+   "s": "Geological time scale: the standard division of earth history into eons, eras, periods and epochs. The other options describe Mineral, Normal fault, Lustre. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Silicate mineral.",
+   "o": [
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a concentration of heavy minerals formed by the sorting action of flowing water"
+   ],
+   "a": 1,
+   "s": "Silicate mineral: a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust. The other options describe Mineral, Placer deposit, Cleavage. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Extrusive rock.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the size and arrangement of crystals in a rock, which records its cooling history",
+    "igneous rock that solidified at the surface and cooled quickly with fine crystals",
+    "igneous rock that solidified below the surface and therefore cooled slowly with large crystals"
+   ],
+   "a": 2,
+   "s": "Extrusive rock: igneous rock that solidified at the surface and cooled quickly with fine crystals. The other options describe Crystal habit, Texture of igneous rock, Intrusive rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Fault?",
+   "o": [
+    "a fracture in rock along which movement of the two sides has taken place",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the laying down of transported sediment when the transporting agent loses energy",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding"
+   ],
+   "a": 0,
+   "s": "Fault: a fracture in rock along which movement of the two sides has taken place. The other options describe Cleavage, Mineral, Deposition. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Foliation?",
+   "o": [
+    "the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure",
+    "the tendency of a mineral to break along flat planes of weak atomic bonding",
+    "a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure",
+    "the ratio of the mass of a mineral to the mass of an equal volume of water"
+   ],
+   "a": 0,
+   "s": "Foliation: the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure. The other options describe Specific gravity, Mineral, Cleavage. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Stratigraphy and Geological Time, Lithification means",
+   "o": [
+    "the study of the order, age and correlation of layered rock sequences",
+    "the appearance of a mineral surface in reflected light, described as metallic or non-metallic",
+    "the process by which loose sediment is compacted and cemented into solid rock",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers"
+   ],
+   "a": 2,
+   "s": "Lithification: the process by which loose sediment is compacted and cemented into solid rock. The other options describe Stratigraphy, Index fossil, Lustre. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Metamorphic rock.",
+   "o": [
+    "the removal and transport of weathered material by water, wind or ice",
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "rock that has been changed in the solid state by heat, pressure or chemically active fluids",
+    "the original rock from which a metamorphic rock developed"
+   ],
+   "a": 2,
+   "s": "Metamorphic rock: rock that has been changed in the solid state by heat, pressure or chemically active fluids. The other options describe Erosion, Crystal habit, Protolith. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Index fossil.",
+   "o": [
+    "a fault caused by tension in which the hanging wall moves down relative to the footwall",
+    "the process by which loose sediment is compacted and cemented into solid rock",
+    "the study of the order, age and correlation of layered rock sequences",
+    "a fossil of a species with a short time range and wide distribution used to date rock layers"
+   ],
+   "a": 3,
+   "s": "Index fossil: a fossil of a species with a short time range and wide distribution used to date rock layers. The other options describe Normal fault, Lithification, Stratigraphy. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Streak.",
+   "o": [
+    "the characteristic external shape in which a mineral grows under free conditions",
+    "the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate",
+    "the two measurements that record the attitude of a tilted rock layer in space",
+    "the degree to which grains in a sediment are of similar size"
+   ],
+   "a": 1,
+   "s": "Streak: the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate. The other options describe Sorting, Crystal habit, Strike and dip. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a downward trough shaped fold in which the youngest rocks lie in the core.",
+   "o": [
+    "Fold",
+    "Anticline",
+    "Syncline",
+    "Sedimentary rock"
+   ],
+   "a": 2,
+   "s": "Syncline: a downward trough shaped fold in which the youngest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the size and arrangement of crystals in a rock, which records its cooling history?",
+   "o": [
+    "Magma",
+    "Texture of igneous rock",
+    "Intrusive rock",
+    "Crystal habit"
+   ],
+   "a": 1,
+   "s": "Texture of igneous rock: the size and arrangement of crystals in a rock, which records its cooling history. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a rock body containing enough of a valuable mineral to be worked commercially”",
+   "o": [
+    "Mineral",
+    "Ore",
+    "Placer deposit",
+    "Silicate mineral"
+   ],
+   "a": 1,
+   "s": "Ore: a rock body containing enough of a valuable mineral to be worked commercially. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the growth of new mineral grains in the solid state during metamorphism without melting?",
+   "o": [
+    "Recrystallisation",
+    "Metamorphic rock",
+    "Crystal habit",
+    "Fracture"
+   ],
+   "a": 0,
+   "s": "Recrystallisation: the growth of new mineral grains in the solid state during metamorphism without melting. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the appearance of a mineral surface in reflected light, described as metallic or non-metallic”",
+   "o": [
+    "Index fossil",
+    "Stratigraphy",
+    "Lithification",
+    "Lustre"
+   ],
+   "a": 3,
+   "s": "Lustre: the appearance of a mineral surface in reflected light, described as metallic or non-metallic. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a concentration of heavy minerals formed by the sorting action of flowing water?",
+   "o": [
+    "Placer deposit",
+    "Ore",
+    "Mineral",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Placer deposit: a concentration of heavy minerals formed by the sorting action of flowing water. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "“the breakdown of rock in place by physical, chemical or biological processes” is the definition of",
+   "o": [
+    "Ore",
+    "Weathering",
+    "Placer deposit",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Weathering: the breakdown of rock in place by physical, chemical or biological processes. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the way a mineral breaks when it does not part along cleavage planes.",
+   "o": [
+    "Recrystallisation",
+    "Erosion",
+    "Crystal habit",
+    "Fracture"
+   ],
+   "a": 3,
+   "s": "Fracture: the way a mineral breaks when it does not part along cleavage planes. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the removal and transport of weathered material by water, wind or ice?",
+   "o": [
+    "Protolith",
+    "Fracture",
+    "Erosion",
+    "Recrystallisation"
+   ],
+   "a": 2,
+   "s": "Erosion: the removal and transport of weathered material by water, wind or ice. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "“a rock body containing enough of a valuable mineral to be worked commercially” is the definition of",
+   "o": [
+    "Crystal habit",
+    "Mineral",
+    "Cleavage",
+    "Ore"
+   ],
+   "a": 3,
+   "s": "Ore: a rock body containing enough of a valuable mineral to be worked commercially. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "“the growth of new mineral grains in the solid state during metamorphism without melting” is the definition of",
+   "o": [
+    "Erosion",
+    "Mineral",
+    "Recrystallisation",
+    "Crystal habit"
+   ],
+   "a": 2,
+   "s": "Recrystallisation: the growth of new mineral grains in the solid state during metamorphism without melting. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a map showing the distribution, attitude and boundaries of rock units at the surface.",
+   "o": [
+    "Strike and dip",
+    "Streak",
+    "Cross-section",
+    "Geological map"
+   ],
+   "a": 3,
+   "s": "Geological map: a map showing the distribution, attitude and boundaries of rock units at the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "“a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust” is the definition of",
+   "o": [
+    "Silicate mineral",
+    "Cleavage",
+    "Weathering",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Silicate mineral: a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "“the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate” is the definition of",
+   "o": [
+    "Mineral",
+    "Cross-section",
+    "Streak",
+    "Geological map"
+   ],
+   "a": 2,
+   "s": "Streak: the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a surface separating rock layers that represents a gap in the geological record?",
+   "o": [
+    "Fault",
+    "Deposition",
+    "Unconformity",
+    "Crystal habit"
+   ],
+   "a": 2,
+   "s": "Unconformity: a surface separating rock layers that represents a gap in the geological record. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the original rock from which a metamorphic rock developed” describes which of the following?",
+   "o": [
+    "Protolith",
+    "Erosion",
+    "Crystal habit",
+    "Fracture"
+   ],
+   "a": 0,
+   "s": "Protolith: the original rock from which a metamorphic rock developed. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "“the resistance of a mineral to being scratched, measured on the Mohs scale” is the definition of",
+   "o": [
+    "Cleavage",
+    "Hardness",
+    "Fault",
+    "Crystal habit"
+   ],
+   "a": 1,
+   "s": "Hardness: the resistance of a mineral to being scratched, measured on the Mohs scale. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a concentration of heavy minerals formed by the sorting action of flowing water.",
+   "o": [
+    "Placer deposit",
+    "Crystal habit",
+    "Weathering",
+    "Mineral"
+   ],
+   "a": 0,
+   "s": "Placer deposit: a concentration of heavy minerals formed by the sorting action of flowing water. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "“the two measurements that record the attitude of a tilted rock layer in space” is the definition of",
+   "o": [
+    "Strike and dip",
+    "Geological map",
+    "Mineral",
+    "Cross-section"
+   ],
+   "a": 0,
+   "s": "Strike and dip: the two measurements that record the attitude of a tilted rock layer in space. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as rock that has been changed in the solid state by heat, pressure or chemically active fluids.",
+   "o": [
+    "Crystal habit",
+    "Metamorphic rock",
+    "Fracture",
+    "Erosion"
+   ],
+   "a": 1,
+   "s": "Metamorphic rock: rock that has been changed in the solid state by heat, pressure or chemically active fluids. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure?",
+   "o": [
+    "Outcrop",
+    "Cleavage",
+    "Mineral",
+    "Foliation"
+   ],
+   "a": 3,
+   "s": "Foliation: the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “molten rock material generated within the earth that cools to form igneous rock”",
+   "o": [
+    "Mineral",
+    "Magma",
+    "Igneous rock",
+    "Crystal habit"
+   ],
+   "a": 1,
+   "s": "Magma: molten rock material generated within the earth that cools to form igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the way a mineral breaks when it does not part along cleavage planes”",
+   "o": [
+    "Erosion",
+    "Recrystallisation",
+    "Protolith",
+    "Fracture"
+   ],
+   "a": 3,
+   "s": "Fracture: the way a mineral breaks when it does not part along cleavage planes. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the original rock from which a metamorphic rock developed?",
+   "o": [
+    "Erosion",
+    "Protolith",
+    "Mineral",
+    "Crystal habit"
+   ],
+   "a": 1,
+   "s": "Protolith: the original rock from which a metamorphic rock developed. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate?",
+   "o": [
+    "Streak",
+    "Crystal habit",
+    "Cross-section",
+    "Sorting"
+   ],
+   "a": 0,
+   "s": "Streak: the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the two measurements that record the attitude of a tilted rock layer in space.",
+   "o": [
+    "Cross-section",
+    "Strike and dip",
+    "Mineral",
+    "Geological map"
+   ],
+   "a": 1,
+   "s": "Strike and dip: the two measurements that record the attitude of a tilted rock layer in space. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust”",
+   "o": [
+    "Crystal habit",
+    "Silicate mineral",
+    "Weathering",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Silicate mineral: a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a fracture in rock along which movement of the two sides has taken place.",
+   "o": [
+    "Unconformity",
+    "Fault",
+    "Deposition",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Fault: a fracture in rock along which movement of the two sides has taken place. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a fracture in rock along which movement of the two sides has taken place?",
+   "o": [
+    "Crystal habit",
+    "Unconformity",
+    "Deposition",
+    "Fault"
+   ],
+   "a": 3,
+   "s": "Fault: a fracture in rock along which movement of the two sides has taken place. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means rock formed from the accumulation and hardening of sediments or from chemical precipitation?",
+   "o": [
+    "Mineral",
+    "Anticline",
+    "Cleavage",
+    "Sedimentary rock"
+   ],
+   "a": 3,
+   "s": "Sedimentary rock: rock formed from the accumulation and hardening of sediments or from chemical precipitation. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the standard division of earth history into eons, eras, periods and epochs?",
+   "o": [
+    "Geological time scale",
+    "Mineral",
+    "Lustre",
+    "Index fossil"
+   ],
+   "a": 0,
+   "s": "Geological time scale: the standard division of earth history into eons, eras, periods and epochs. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the appearance of a mineral surface in reflected light, described as metallic or non-metallic.",
+   "o": [
+    "Stratigraphy",
+    "Lustre",
+    "Index fossil",
+    "Normal fault"
+   ],
+   "a": 1,
+   "s": "Lustre: the appearance of a mineral surface in reflected light, described as metallic or non-metallic. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the laying down of transported sediment when the transporting agent loses energy”",
+   "o": [
+    "Cleavage",
+    "Deposition",
+    "Fault",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Deposition: the laying down of transported sediment when the transporting agent loses energy. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the growth of new mineral grains in the solid state during metamorphism without melting.",
+   "o": [
+    "Recrystallisation",
+    "Mineral",
+    "Metamorphic rock",
+    "Erosion"
+   ],
+   "a": 0,
+   "s": "Recrystallisation: the growth of new mineral grains in the solid state during metamorphism without melting. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of the order, age and correlation of layered rock sequences”",
+   "o": [
+    "Stratigraphy",
+    "Normal fault",
+    "Lithification",
+    "Geological time scale"
+   ],
+   "a": 0,
+   "s": "Stratigraphy: the study of the order, age and correlation of layered rock sequences. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "“igneous rock that solidified below the surface and therefore cooled slowly with large crystals” is the definition of",
+   "o": [
+    "Extrusive rock",
+    "Texture of igneous rock",
+    "Intrusive rock",
+    "Magma"
+   ],
+   "a": 2,
+   "s": "Intrusive rock: igneous rock that solidified below the surface and therefore cooled slowly with large crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the appearance of a mineral surface in reflected light, described as metallic or non-metallic?",
+   "o": [
+    "Geological time scale",
+    "Lithification",
+    "Lustre",
+    "Index fossil"
+   ],
+   "a": 2,
+   "s": "Lustre: the appearance of a mineral surface in reflected light, described as metallic or non-metallic. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the original rock from which a metamorphic rock developed”",
+   "o": [
+    "Metamorphic rock",
+    "Protolith",
+    "Fracture",
+    "Recrystallisation"
+   ],
+   "a": 1,
+   "s": "Protolith: the original rock from which a metamorphic rock developed. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the degree to which grains in a sediment are of similar size.",
+   "o": [
+    "Streak",
+    "Strike and dip",
+    "Sorting",
+    "Mineral"
+   ],
+   "a": 2,
+   "s": "Sorting: the degree to which grains in a sediment are of similar size. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure” describes which of the following?",
+   "o": [
+    "Crystal habit",
+    "Weathering",
+    "Mineral",
+    "Ore"
+   ],
+   "a": 2,
+   "s": "Mineral: a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a fossil of a species with a short time range and wide distribution used to date rock layers?",
+   "o": [
+    "Lithification",
+    "Index fossil",
+    "Geological time scale",
+    "Stratigraphy"
+   ],
+   "a": 1,
+   "s": "Index fossil: a fossil of a species with a short time range and wide distribution used to date rock layers. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust?",
+   "o": [
+    "Weathering",
+    "Silicate mineral",
+    "Cleavage",
+    "Crystal habit"
+   ],
+   "a": 1,
+   "s": "Silicate mineral: a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure”",
+   "o": [
+    "Crystal habit",
+    "Cleavage",
+    "Specific gravity",
+    "Foliation"
+   ],
+   "a": 3,
+   "s": "Foliation: the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the removal and transport of weathered material by water, wind or ice.",
+   "o": [
+    "Metamorphic rock",
+    "Erosion",
+    "Protolith",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Erosion: the removal and transport of weathered material by water, wind or ice. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the way a mineral breaks when it does not part along cleavage planes?",
+   "o": [
+    "Protolith",
+    "Recrystallisation",
+    "Fracture",
+    "Erosion"
+   ],
+   "a": 2,
+   "s": "Fracture: the way a mineral breaks when it does not part along cleavage planes. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a mineral that can be mined and sold at a profit?",
+   "o": [
+    "Specific gravity",
+    "Cleavage",
+    "Economic mineral",
+    "Outcrop"
+   ],
+   "a": 2,
+   "s": "Economic mineral: a mineral that can be mined and sold at a profit. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "“the laying down of transported sediment when the transporting agent loses energy” is the definition of",
+   "o": [
+    "Deposition",
+    "Fault",
+    "Crystal habit",
+    "Mineral"
+   ],
+   "a": 0,
+   "s": "Deposition: the laying down of transported sediment when the transporting agent loses energy. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ratio of the mass of a mineral to the mass of an equal volume of water”",
+   "o": [
+    "Crystal habit",
+    "Mineral",
+    "Foliation",
+    "Specific gravity"
+   ],
+   "a": 3,
+   "s": "Specific gravity: the ratio of the mass of a mineral to the mass of an equal volume of water. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "“the removal and transport of weathered material by water, wind or ice” is the definition of",
+   "o": [
+    "Protolith",
+    "Metamorphic rock",
+    "Crystal habit",
+    "Erosion"
+   ],
+   "a": 3,
+   "s": "Erosion: the removal and transport of weathered material by water, wind or ice. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an upward arching fold in which the oldest rocks lie in the core”",
+   "o": [
+    "Fold",
+    "Anticline",
+    "Cleavage",
+    "Sedimentary rock"
+   ],
+   "a": 1,
+   "s": "Anticline: an upward arching fold in which the oldest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a vertical profile drawn across a map to show the arrangement of rocks below the surface”",
+   "o": [
+    "Streak",
+    "Cross-section",
+    "Mineral",
+    "Geological map"
+   ],
+   "a": 1,
+   "s": "Cross-section: a vertical profile drawn across a map to show the arrangement of rocks below the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "“a mineral that can be mined and sold at a profit” is the definition of",
+   "o": [
+    "Mineral",
+    "Outcrop",
+    "Economic mineral",
+    "Cleavage"
+   ],
+   "a": 2,
+   "s": "Economic mineral: a mineral that can be mined and sold at a profit. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "“the appearance of a mineral surface in reflected light, described as metallic or non-metallic” is the definition of",
+   "o": [
+    "Mineral",
+    "Normal fault",
+    "Lustre",
+    "Index fossil"
+   ],
+   "a": 2,
+   "s": "Lustre: the appearance of a mineral surface in reflected light, described as metallic or non-metallic. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a vertical profile drawn across a map to show the arrangement of rocks below the surface” describes which of the following?",
+   "o": [
+    "Cross-section",
+    "Mineral",
+    "Streak",
+    "Geological map"
+   ],
+   "a": 0,
+   "s": "Cross-section: a vertical profile drawn across a map to show the arrangement of rocks below the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the tendency of a mineral to break along flat planes of weak atomic bonding?",
+   "o": [
+    "Cleavage",
+    "Anticline",
+    "Crystal habit",
+    "Sedimentary rock"
+   ],
+   "a": 0,
+   "s": "Cleavage: the tendency of a mineral to break along flat planes of weak atomic bonding. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the appearance of a mineral surface in reflected light, described as metallic or non-metallic” describes which of the following?",
+   "o": [
+    "Stratigraphy",
+    "Geological time scale",
+    "Normal fault",
+    "Lustre"
+   ],
+   "a": 3,
+   "s": "Lustre: the appearance of a mineral surface in reflected light, described as metallic or non-metallic. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a surface separating rock layers that represents a gap in the geological record” describes which of the following?",
+   "o": [
+    "Crystal habit",
+    "Mineral",
+    "Unconformity",
+    "Cleavage"
+   ],
+   "a": 2,
+   "s": "Unconformity: a surface separating rock layers that represents a gap in the geological record. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an upward arching fold in which the oldest rocks lie in the core?",
+   "o": [
+    "Crystal habit",
+    "Anticline",
+    "Mineral",
+    "Sedimentary rock"
+   ],
+   "a": 1,
+   "s": "Anticline: an upward arching fold in which the oldest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “igneous rock that solidified below the surface and therefore cooled slowly with large crystals”",
+   "o": [
+    "Intrusive rock",
+    "Texture of igneous rock",
+    "Crystal habit",
+    "Igneous rock"
+   ],
+   "a": 0,
+   "s": "Intrusive rock: igneous rock that solidified below the surface and therefore cooled slowly with large crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the standard division of earth history into eons, eras, periods and epochs” describes which of the following?",
+   "o": [
+    "Normal fault",
+    "Geological time scale",
+    "Lithification",
+    "Index fossil"
+   ],
+   "a": 1,
+   "s": "Geological time scale: the standard division of earth history into eons, eras, periods and epochs. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the standard division of earth history into eons, eras, periods and epochs”",
+   "o": [
+    "Normal fault",
+    "Lithification",
+    "Geological time scale",
+    "Mineral"
+   ],
+   "a": 2,
+   "s": "Geological time scale: the standard division of earth history into eons, eras, periods and epochs. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "“a downward trough shaped fold in which the youngest rocks lie in the core” is the definition of",
+   "o": [
+    "Crystal habit",
+    "Syncline",
+    "Anticline",
+    "Cleavage"
+   ],
+   "a": 1,
+   "s": "Syncline: a downward trough shaped fold in which the youngest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a bend in layered rock produced by compressional forces” describes which of the following?",
+   "o": [
+    "Sedimentary rock",
+    "Mineral",
+    "Fold",
+    "Cleavage"
+   ],
+   "a": 2,
+   "s": "Fold: a bend in layered rock produced by compressional forces. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a rock body containing enough of a valuable mineral to be worked commercially” describes which of the following?",
+   "o": [
+    "Weathering",
+    "Mineral",
+    "Placer deposit",
+    "Ore"
+   ],
+   "a": 3,
+   "s": "Ore: a rock body containing enough of a valuable mineral to be worked commercially. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a fossil of a species with a short time range and wide distribution used to date rock layers” describes which of the following?",
+   "o": [
+    "Mineral",
+    "Lustre",
+    "Index fossil",
+    "Lithification"
+   ],
+   "a": 2,
+   "s": "Index fossil: a fossil of a species with a short time range and wide distribution used to date rock layers. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure?",
+   "o": [
+    "Ore",
+    "Weathering",
+    "Cleavage",
+    "Mineral"
+   ],
+   "a": 3,
+   "s": "Mineral: a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the size and arrangement of crystals in a rock, which records its cooling history” describes which of the following?",
+   "o": [
+    "Igneous rock",
+    "Texture of igneous rock",
+    "Magma",
+    "Extrusive rock"
+   ],
+   "a": 1,
+   "s": "Texture of igneous rock: the size and arrangement of crystals in a rock, which records its cooling history. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means rock that has been changed in the solid state by heat, pressure or chemically active fluids?",
+   "o": [
+    "Metamorphic rock",
+    "Recrystallisation",
+    "Erosion",
+    "Mineral"
+   ],
+   "a": 0,
+   "s": "Metamorphic rock: rock that has been changed in the solid state by heat, pressure or chemically active fluids. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ratio of the mass of a mineral to the mass of an equal volume of water.",
+   "o": [
+    "Crystal habit",
+    "Mineral",
+    "Economic mineral",
+    "Specific gravity"
+   ],
+   "a": 3,
+   "s": "Specific gravity: the ratio of the mass of a mineral to the mass of an equal volume of water. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate” describes which of the following?",
+   "o": [
+    "Streak",
+    "Cross-section",
+    "Strike and dip",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Streak: the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "“the degree to which grains in a sediment are of similar size” is the definition of",
+   "o": [
+    "Crystal habit",
+    "Cross-section",
+    "Geological map",
+    "Sorting"
+   ],
+   "a": 3,
+   "s": "Sorting: the degree to which grains in a sediment are of similar size. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the way a mineral breaks when it does not part along cleavage planes” describes which of the following?",
+   "o": [
+    "Protolith",
+    "Fracture",
+    "Erosion",
+    "Crystal habit"
+   ],
+   "a": 1,
+   "s": "Fracture: the way a mineral breaks when it does not part along cleavage planes. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a vertical profile drawn across a map to show the arrangement of rocks below the surface?",
+   "o": [
+    "Streak",
+    "Crystal habit",
+    "Cross-section",
+    "Geological map"
+   ],
+   "a": 2,
+   "s": "Cross-section: a vertical profile drawn across a map to show the arrangement of rocks below the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the breakdown of rock in place by physical, chemical or biological processes.",
+   "o": [
+    "Silicate mineral",
+    "Weathering",
+    "Cleavage",
+    "Crystal habit"
+   ],
+   "a": 1,
+   "s": "Weathering: the breakdown of rock in place by physical, chemical or biological processes. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the part of a rock formation that is exposed at the surface of the ground”",
+   "o": [
+    "Outcrop",
+    "Specific gravity",
+    "Foliation",
+    "Cleavage"
+   ],
+   "a": 0,
+   "s": "Outcrop: the part of a rock formation that is exposed at the surface of the ground. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a fracture in rock along which movement of the two sides has taken place” describes which of the following?",
+   "o": [
+    "Hardness",
+    "Fault",
+    "Cleavage",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Fault: a fracture in rock along which movement of the two sides has taken place. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as rock formed by the cooling and solidification of molten magma or lava.",
+   "o": [
+    "Extrusive rock",
+    "Igneous rock",
+    "Mineral",
+    "Intrusive rock"
+   ],
+   "a": 1,
+   "s": "Igneous rock: rock formed by the cooling and solidification of molten magma or lava. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process by which loose sediment is compacted and cemented into solid rock” is the definition of",
+   "o": [
+    "Lithification",
+    "Normal fault",
+    "Mineral",
+    "Geological time scale"
+   ],
+   "a": 0,
+   "s": "Lithification: the process by which loose sediment is compacted and cemented into solid rock. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "“the tendency of a mineral to break along flat planes of weak atomic bonding” is the definition of",
+   "o": [
+    "Syncline",
+    "Mineral",
+    "Cleavage",
+    "Sedimentary rock"
+   ],
+   "a": 2,
+   "s": "Cleavage: the tendency of a mineral to break along flat planes of weak atomic bonding. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure.",
+   "o": [
+    "Foliation",
+    "Outcrop",
+    "Mineral",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Foliation: the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the characteristic external shape in which a mineral grows under free conditions” describes which of the following?",
+   "o": [
+    "Magma",
+    "Crystal habit",
+    "Texture of igneous rock",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Crystal habit: the characteristic external shape in which a mineral grows under free conditions. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “rock that has been changed in the solid state by heat, pressure or chemically active fluids” describes which of the following?",
+   "o": [
+    "Protolith",
+    "Mineral",
+    "Metamorphic rock",
+    "Fracture"
+   ],
+   "a": 2,
+   "s": "Metamorphic rock: rock that has been changed in the solid state by heat, pressure or chemically active fluids. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a map showing the distribution, attitude and boundaries of rock units at the surface” describes which of the following?",
+   "o": [
+    "Geological map",
+    "Mineral",
+    "Strike and dip",
+    "Cross-section"
+   ],
+   "a": 0,
+   "s": "Geological map: a map showing the distribution, attitude and boundaries of rock units at the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the resistance of a mineral to being scratched, measured on the Mohs scale?",
+   "o": [
+    "Hardness",
+    "Mineral",
+    "Cleavage",
+    "Fault"
+   ],
+   "a": 0,
+   "s": "Hardness: the resistance of a mineral to being scratched, measured on the Mohs scale. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the size and arrangement of crystals in a rock, which records its cooling history”",
+   "o": [
+    "Intrusive rock",
+    "Texture of igneous rock",
+    "Mineral",
+    "Magma"
+   ],
+   "a": 1,
+   "s": "Texture of igneous rock: the size and arrangement of crystals in a rock, which records its cooling history. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "“a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure” is the definition of",
+   "o": [
+    "Cleavage",
+    "Placer deposit",
+    "Ore",
+    "Mineral"
+   ],
+   "a": 3,
+   "s": "Mineral: a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "“a vertical profile drawn across a map to show the arrangement of rocks below the surface” is the definition of",
+   "o": [
+    "Crystal habit",
+    "Streak",
+    "Cross-section",
+    "Strike and dip"
+   ],
+   "a": 2,
+   "s": "Cross-section: a vertical profile drawn across a map to show the arrangement of rocks below the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate”",
+   "o": [
+    "Sorting",
+    "Mineral",
+    "Geological map",
+    "Streak"
+   ],
+   "a": 3,
+   "s": "Streak: the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “molten rock material generated within the earth that cools to form igneous rock” describes which of the following?",
+   "o": [
+    "Mineral",
+    "Crystal habit",
+    "Intrusive rock",
+    "Magma"
+   ],
+   "a": 3,
+   "s": "Magma: molten rock material generated within the earth that cools to form igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as igneous rock that solidified below the surface and therefore cooled slowly with large crystals.",
+   "o": [
+    "Extrusive rock",
+    "Crystal habit",
+    "Magma",
+    "Intrusive rock"
+   ],
+   "a": 3,
+   "s": "Intrusive rock: igneous rock that solidified below the surface and therefore cooled slowly with large crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the breakdown of rock in place by physical, chemical or biological processes”",
+   "o": [
+    "Weathering",
+    "Ore",
+    "Silicate mineral",
+    "Placer deposit"
+   ],
+   "a": 0,
+   "s": "Weathering: the breakdown of rock in place by physical, chemical or biological processes. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the removal and transport of weathered material by water, wind or ice”",
+   "o": [
+    "Recrystallisation",
+    "Erosion",
+    "Metamorphic rock",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Erosion: the removal and transport of weathered material by water, wind or ice. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "difficult"
+  },
+  {
+   "q": "“the part of a rock formation that is exposed at the surface of the ground” is the definition of",
+   "o": [
+    "Cleavage",
+    "Economic mineral",
+    "Specific gravity",
+    "Outcrop"
+   ],
+   "a": 3,
+   "s": "Outcrop: the part of a rock formation that is exposed at the surface of the ground. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "“the standard division of earth history into eons, eras, periods and epochs” is the definition of",
+   "o": [
+    "Index fossil",
+    "Normal fault",
+    "Lithification",
+    "Geological time scale"
+   ],
+   "a": 3,
+   "s": "Geological time scale: the standard division of earth history into eons, eras, periods and epochs. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a bend in layered rock produced by compressional forces?",
+   "o": [
+    "Fold",
+    "Syncline",
+    "Anticline",
+    "Cleavage"
+   ],
+   "a": 0,
+   "s": "Fold: a bend in layered rock produced by compressional forces. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the study of the order, age and correlation of layered rock sequences” describes which of the following?",
+   "o": [
+    "Mineral",
+    "Lithification",
+    "Normal fault",
+    "Stratigraphy"
+   ],
+   "a": 3,
+   "s": "Stratigraphy: the study of the order, age and correlation of layered rock sequences. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “igneous rock that solidified at the surface and cooled quickly with fine crystals” describes which of the following?",
+   "o": [
+    "Extrusive rock",
+    "Igneous rock",
+    "Crystal habit",
+    "Intrusive rock"
+   ],
+   "a": 0,
+   "s": "Extrusive rock: igneous rock that solidified at the surface and cooled quickly with fine crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a fault caused by tension in which the hanging wall moves down relative to the footwall.",
+   "o": [
+    "Lustre",
+    "Geological time scale",
+    "Normal fault",
+    "Index fossil"
+   ],
+   "a": 2,
+   "s": "Normal fault: a fault caused by tension in which the hanging wall moves down relative to the footwall. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a concentration of heavy minerals formed by the sorting action of flowing water”",
+   "o": [
+    "Crystal habit",
+    "Ore",
+    "Placer deposit",
+    "Weathering"
+   ],
+   "a": 2,
+   "s": "Placer deposit: a concentration of heavy minerals formed by the sorting action of flowing water. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process by which loose sediment is compacted and cemented into solid rock.",
+   "o": [
+    "Normal fault",
+    "Mineral",
+    "Lithification",
+    "Lustre"
+   ],
+   "a": 2,
+   "s": "Lithification: the process by which loose sediment is compacted and cemented into solid rock. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “rock formed from the accumulation and hardening of sediments or from chemical precipitation”",
+   "o": [
+    "Cleavage",
+    "Sedimentary rock",
+    "Anticline",
+    "Syncline"
+   ],
+   "a": 1,
+   "s": "Sedimentary rock: rock formed from the accumulation and hardening of sediments or from chemical precipitation. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ratio of the mass of a mineral to the mass of an equal volume of water” is the definition of",
+   "o": [
+    "Specific gravity",
+    "Mineral",
+    "Crystal habit",
+    "Outcrop"
+   ],
+   "a": 0,
+   "s": "Specific gravity: the ratio of the mass of a mineral to the mass of an equal volume of water. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “igneous rock that solidified at the surface and cooled quickly with fine crystals”",
+   "o": [
+    "Crystal habit",
+    "Magma",
+    "Extrusive rock",
+    "Texture of igneous rock"
+   ],
+   "a": 2,
+   "s": "Extrusive rock: igneous rock that solidified at the surface and cooled quickly with fine crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process by which loose sediment is compacted and cemented into solid rock”",
+   "o": [
+    "Mineral",
+    "Index fossil",
+    "Normal fault",
+    "Lithification"
+   ],
+   "a": 3,
+   "s": "Lithification: the process by which loose sediment is compacted and cemented into solid rock. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process by which loose sediment is compacted and cemented into solid rock” describes which of the following?",
+   "o": [
+    "Lustre",
+    "Lithification",
+    "Geological time scale",
+    "Normal fault"
+   ],
+   "a": 1,
+   "s": "Lithification: the process by which loose sediment is compacted and cemented into solid rock. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate.",
+   "o": [
+    "Geological map",
+    "Streak",
+    "Crystal habit",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Streak: the colour of the powder left when a mineral is rubbed on an unglazed porcelain plate. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means igneous rock that solidified at the surface and cooled quickly with fine crystals?",
+   "o": [
+    "Magma",
+    "Extrusive rock",
+    "Igneous rock",
+    "Texture of igneous rock"
+   ],
+   "a": 1,
+   "s": "Extrusive rock: igneous rock that solidified at the surface and cooled quickly with fine crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the laying down of transported sediment when the transporting agent loses energy.",
+   "o": [
+    "Mineral",
+    "Cleavage",
+    "Deposition",
+    "Hardness"
+   ],
+   "a": 2,
+   "s": "Deposition: the laying down of transported sediment when the transporting agent loses energy. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a concentration of heavy minerals formed by the sorting action of flowing water” describes which of the following?",
+   "o": [
+    "Silicate mineral",
+    "Placer deposit",
+    "Ore",
+    "Weathering"
+   ],
+   "a": 1,
+   "s": "Placer deposit: a concentration of heavy minerals formed by the sorting action of flowing water. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a rock body containing enough of a valuable mineral to be worked commercially.",
+   "o": [
+    "Weathering",
+    "Ore",
+    "Silicate mineral",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Ore: a rock body containing enough of a valuable mineral to be worked commercially. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as igneous rock that solidified at the surface and cooled quickly with fine crystals.",
+   "o": [
+    "Igneous rock",
+    "Mineral",
+    "Texture of igneous rock",
+    "Extrusive rock"
+   ],
+   "a": 3,
+   "s": "Extrusive rock: igneous rock that solidified at the surface and cooled quickly with fine crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the characteristic external shape in which a mineral grows under free conditions” is the definition of",
+   "o": [
+    "Crystal habit",
+    "Extrusive rock",
+    "Igneous rock",
+    "Magma"
+   ],
+   "a": 0,
+   "s": "Crystal habit: the characteristic external shape in which a mineral grows under free conditions. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the part of a rock formation that is exposed at the surface of the ground” describes which of the following?",
+   "o": [
+    "Outcrop",
+    "Foliation",
+    "Specific gravity",
+    "Cleavage"
+   ],
+   "a": 0,
+   "s": "Outcrop: the part of a rock formation that is exposed at the surface of the ground. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the characteristic external shape in which a mineral grows under free conditions.",
+   "o": [
+    "Igneous rock",
+    "Crystal habit",
+    "Magma",
+    "Texture of igneous rock"
+   ],
+   "a": 1,
+   "s": "Crystal habit: the characteristic external shape in which a mineral grows under free conditions. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure.",
+   "o": [
+    "Placer deposit",
+    "Mineral",
+    "Crystal habit",
+    "Silicate mineral"
+   ],
+   "a": 1,
+   "s": "Mineral: a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of the order, age and correlation of layered rock sequences?",
+   "o": [
+    "Mineral",
+    "Lithification",
+    "Index fossil",
+    "Stratigraphy"
+   ],
+   "a": 3,
+   "s": "Stratigraphy: the study of the order, age and correlation of layered rock sequences. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a fault caused by tension in which the hanging wall moves down relative to the footwall” describes which of the following?",
+   "o": [
+    "Lustre",
+    "Geological time scale",
+    "Lithification",
+    "Normal fault"
+   ],
+   "a": 3,
+   "s": "Normal fault: a fault caused by tension in which the hanging wall moves down relative to the footwall. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a bend in layered rock produced by compressional forces.",
+   "o": [
+    "Anticline",
+    "Syncline",
+    "Sedimentary rock",
+    "Fold"
+   ],
+   "a": 3,
+   "s": "Fold: a bend in layered rock produced by compressional forces. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ratio of the mass of a mineral to the mass of an equal volume of water” describes which of the following?",
+   "o": [
+    "Crystal habit",
+    "Mineral",
+    "Specific gravity",
+    "Foliation"
+   ],
+   "a": 2,
+   "s": "Specific gravity: the ratio of the mass of a mineral to the mass of an equal volume of water. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fossil of a species with a short time range and wide distribution used to date rock layers”",
+   "o": [
+    "Lustre",
+    "Geological time scale",
+    "Lithification",
+    "Index fossil"
+   ],
+   "a": 3,
+   "s": "Index fossil: a fossil of a species with a short time range and wide distribution used to date rock layers. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “rock formed from the accumulation and hardening of sediments or from chemical precipitation” describes which of the following?",
+   "o": [
+    "Fold",
+    "Mineral",
+    "Sedimentary rock",
+    "Syncline"
+   ],
+   "a": 2,
+   "s": "Sedimentary rock: rock formed from the accumulation and hardening of sediments or from chemical precipitation. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a mineral that can be mined and sold at a profit.",
+   "o": [
+    "Crystal habit",
+    "Specific gravity",
+    "Economic mineral",
+    "Mineral"
+   ],
+   "a": 2,
+   "s": "Economic mineral: a mineral that can be mined and sold at a profit. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the two measurements that record the attitude of a tilted rock layer in space” describes which of the following?",
+   "o": [
+    "Strike and dip",
+    "Streak",
+    "Crystal habit",
+    "Mineral"
+   ],
+   "a": 0,
+   "s": "Strike and dip: the two measurements that record the attitude of a tilted rock layer in space. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the laying down of transported sediment when the transporting agent loses energy?",
+   "o": [
+    "Mineral",
+    "Deposition",
+    "Hardness",
+    "Unconformity"
+   ],
+   "a": 1,
+   "s": "Deposition: the laying down of transported sediment when the transporting agent loses energy. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the breakdown of rock in place by physical, chemical or biological processes” describes which of the following?",
+   "o": [
+    "Mineral",
+    "Ore",
+    "Crystal habit",
+    "Weathering"
+   ],
+   "a": 3,
+   "s": "Weathering: the breakdown of rock in place by physical, chemical or biological processes. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an upward arching fold in which the oldest rocks lie in the core” is the definition of",
+   "o": [
+    "Syncline",
+    "Cleavage",
+    "Sedimentary rock",
+    "Anticline"
+   ],
+   "a": 3,
+   "s": "Anticline: an upward arching fold in which the oldest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the resistance of a mineral to being scratched, measured on the Mohs scale.",
+   "o": [
+    "Hardness",
+    "Cleavage",
+    "Mineral",
+    "Unconformity"
+   ],
+   "a": 0,
+   "s": "Hardness: the resistance of a mineral to being scratched, measured on the Mohs scale. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the size and arrangement of crystals in a rock, which records its cooling history.",
+   "o": [
+    "Magma",
+    "Extrusive rock",
+    "Texture of igneous rock",
+    "Crystal habit"
+   ],
+   "a": 2,
+   "s": "Texture of igneous rock: the size and arrangement of crystals in a rock, which records its cooling history. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the part of a rock formation that is exposed at the surface of the ground?",
+   "o": [
+    "Crystal habit",
+    "Mineral",
+    "Outcrop",
+    "Economic mineral"
+   ],
+   "a": 2,
+   "s": "Outcrop: the part of a rock formation that is exposed at the surface of the ground. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a bend in layered rock produced by compressional forces”",
+   "o": [
+    "Mineral",
+    "Syncline",
+    "Sedimentary rock",
+    "Fold"
+   ],
+   "a": 3,
+   "s": "Fold: a bend in layered rock produced by compressional forces. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“molten rock material generated within the earth that cools to form igneous rock” is the definition of",
+   "o": [
+    "Magma",
+    "Texture of igneous rock",
+    "Igneous rock",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Magma: molten rock material generated within the earth that cools to form igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a fracture in rock along which movement of the two sides has taken place” is the definition of",
+   "o": [
+    "Fault",
+    "Hardness",
+    "Mineral",
+    "Cleavage"
+   ],
+   "a": 0,
+   "s": "Fault: a fracture in rock along which movement of the two sides has taken place. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure” is the definition of",
+   "o": [
+    "Cleavage",
+    "Specific gravity",
+    "Foliation",
+    "Economic mineral"
+   ],
+   "a": 2,
+   "s": "Foliation: the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a map showing the distribution, attitude and boundaries of rock units at the surface”",
+   "o": [
+    "Streak",
+    "Cross-section",
+    "Mineral",
+    "Geological map"
+   ],
+   "a": 3,
+   "s": "Geological map: a map showing the distribution, attitude and boundaries of rock units at the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a mineral that can be mined and sold at a profit”",
+   "o": [
+    "Economic mineral",
+    "Specific gravity",
+    "Outcrop",
+    "Mineral"
+   ],
+   "a": 0,
+   "s": "Economic mineral: a mineral that can be mined and sold at a profit. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the laying down of transported sediment when the transporting agent loses energy” describes which of the following?",
+   "o": [
+    "Fault",
+    "Unconformity",
+    "Hardness",
+    "Deposition"
+   ],
+   "a": 3,
+   "s": "Deposition: the laying down of transported sediment when the transporting agent loses energy. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a concentration of heavy minerals formed by the sorting action of flowing water” is the definition of",
+   "o": [
+    "Weathering",
+    "Mineral",
+    "Silicate mineral",
+    "Placer deposit"
+   ],
+   "a": 3,
+   "s": "Placer deposit: a concentration of heavy minerals formed by the sorting action of flowing water. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust.",
+   "o": [
+    "Crystal habit",
+    "Ore",
+    "Silicate mineral",
+    "Weathering"
+   ],
+   "a": 2,
+   "s": "Silicate mineral: a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the tendency of a mineral to break along flat planes of weak atomic bonding”",
+   "o": [
+    "Cleavage",
+    "Mineral",
+    "Fold",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Cleavage: the tendency of a mineral to break along flat planes of weak atomic bonding. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as molten rock material generated within the earth that cools to form igneous rock.",
+   "o": [
+    "Magma",
+    "Texture of igneous rock",
+    "Intrusive rock",
+    "Mineral"
+   ],
+   "a": 0,
+   "s": "Magma: molten rock material generated within the earth that cools to form igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the tendency of a mineral to break along flat planes of weak atomic bonding” describes which of the following?",
+   "o": [
+    "Sedimentary rock",
+    "Cleavage",
+    "Fold",
+    "Crystal habit"
+   ],
+   "a": 1,
+   "s": "Cleavage: the tendency of a mineral to break along flat planes of weak atomic bonding. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“rock formed from the accumulation and hardening of sediments or from chemical precipitation” is the definition of",
+   "o": [
+    "Anticline",
+    "Cleavage",
+    "Crystal habit",
+    "Sedimentary rock"
+   ],
+   "a": 3,
+   "s": "Sedimentary rock: rock formed from the accumulation and hardening of sediments or from chemical precipitation. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an upward arching fold in which the oldest rocks lie in the core” describes which of the following?",
+   "o": [
+    "Anticline",
+    "Crystal habit",
+    "Cleavage",
+    "Syncline"
+   ],
+   "a": 0,
+   "s": "Anticline: an upward arching fold in which the oldest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “rock formed by the cooling and solidification of molten magma or lava” describes which of the following?",
+   "o": [
+    "Igneous rock",
+    "Mineral",
+    "Crystal habit",
+    "Intrusive rock"
+   ],
+   "a": 0,
+   "s": "Igneous rock: rock formed by the cooling and solidification of molten magma or lava. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the characteristic external shape in which a mineral grows under free conditions?",
+   "o": [
+    "Magma",
+    "Crystal habit",
+    "Igneous rock",
+    "Texture of igneous rock"
+   ],
+   "a": 1,
+   "s": "Crystal habit: the characteristic external shape in which a mineral grows under free conditions. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the degree to which grains in a sediment are of similar size” describes which of the following?",
+   "o": [
+    "Mineral",
+    "Sorting",
+    "Strike and dip",
+    "Cross-section"
+   ],
+   "a": 1,
+   "s": "Sorting: the degree to which grains in a sediment are of similar size. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a rock body containing enough of a valuable mineral to be worked commercially?",
+   "o": [
+    "Silicate mineral",
+    "Crystal habit",
+    "Ore",
+    "Placer deposit"
+   ],
+   "a": 2,
+   "s": "Ore: a rock body containing enough of a valuable mineral to be worked commercially. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a downward trough shaped fold in which the youngest rocks lie in the core” describes which of the following?",
+   "o": [
+    "Cleavage",
+    "Crystal habit",
+    "Sedimentary rock",
+    "Syncline"
+   ],
+   "a": 3,
+   "s": "Syncline: a downward trough shaped fold in which the youngest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the original rock from which a metamorphic rock developed” is the definition of",
+   "o": [
+    "Erosion",
+    "Mineral",
+    "Protolith",
+    "Fracture"
+   ],
+   "a": 2,
+   "s": "Protolith: the original rock from which a metamorphic rock developed. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust” describes which of the following?",
+   "o": [
+    "Placer deposit",
+    "Silicate mineral",
+    "Ore",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Silicate mineral: a mineral built around the silicon oxygen tetrahedron, the most abundant mineral group in the crust. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the way a mineral breaks when it does not part along cleavage planes” is the definition of",
+   "o": [
+    "Crystal habit",
+    "Recrystallisation",
+    "Fracture",
+    "Erosion"
+   ],
+   "a": 2,
+   "s": "Fracture: the way a mineral breaks when it does not part along cleavage planes. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a map showing the distribution, attitude and boundaries of rock units at the surface?",
+   "o": [
+    "Cross-section",
+    "Geological map",
+    "Crystal habit",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Geological map: a map showing the distribution, attitude and boundaries of rock units at the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a fossil of a species with a short time range and wide distribution used to date rock layers” is the definition of",
+   "o": [
+    "Stratigraphy",
+    "Index fossil",
+    "Geological time scale",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Index fossil: a fossil of a species with a short time range and wide distribution used to date rock layers. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as rock formed from the accumulation and hardening of sediments or from chemical precipitation.",
+   "o": [
+    "Anticline",
+    "Mineral",
+    "Fold",
+    "Sedimentary rock"
+   ],
+   "a": 3,
+   "s": "Sedimentary rock: rock formed from the accumulation and hardening of sediments or from chemical precipitation. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a bend in layered rock produced by compressional forces” is the definition of",
+   "o": [
+    "Mineral",
+    "Fold",
+    "Cleavage",
+    "Sedimentary rock"
+   ],
+   "a": 1,
+   "s": "Fold: a bend in layered rock produced by compressional forces. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “rock that has been changed in the solid state by heat, pressure or chemically active fluids”",
+   "o": [
+    "Metamorphic rock",
+    "Recrystallisation",
+    "Protolith",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Metamorphic rock: rock that has been changed in the solid state by heat, pressure or chemically active fluids. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the growth of new mineral grains in the solid state during metamorphism without melting” describes which of the following?",
+   "o": [
+    "Erosion",
+    "Recrystallisation",
+    "Crystal habit",
+    "Metamorphic rock"
+   ],
+   "a": 1,
+   "s": "Recrystallisation: the growth of new mineral grains in the solid state during metamorphism without melting. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the study of the order, age and correlation of layered rock sequences” is the definition of",
+   "o": [
+    "Normal fault",
+    "Geological time scale",
+    "Mineral",
+    "Stratigraphy"
+   ],
+   "a": 3,
+   "s": "Stratigraphy: the study of the order, age and correlation of layered rock sequences. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  },
+  {
+   "q": "“igneous rock that solidified at the surface and cooled quickly with fine crystals” is the definition of",
+   "o": [
+    "Magma",
+    "Igneous rock",
+    "Extrusive rock",
+    "Mineral"
+   ],
+   "a": 2,
+   "s": "Extrusive rock: igneous rock that solidified at the surface and cooled quickly with fine crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the original rock from which a metamorphic rock developed.",
+   "o": [
+    "Recrystallisation",
+    "Crystal habit",
+    "Protolith",
+    "Fracture"
+   ],
+   "a": 2,
+   "s": "Protolith: the original rock from which a metamorphic rock developed. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "very difficult"
+  },
+  {
+   "q": "“rock that has been changed in the solid state by heat, pressure or chemically active fluids” is the definition of",
+   "o": [
+    "Protolith",
+    "Mineral",
+    "Crystal habit",
+    "Metamorphic rock"
+   ],
+   "a": 3,
+   "s": "Metamorphic rock: rock that has been changed in the solid state by heat, pressure or chemically active fluids. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the resistance of a mineral to being scratched, measured on the Mohs scale” describes which of the following?",
+   "o": [
+    "Unconformity",
+    "Cleavage",
+    "Hardness",
+    "Deposition"
+   ],
+   "a": 2,
+   "s": "Hardness: the resistance of a mineral to being scratched, measured on the Mohs scale. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure”",
+   "o": [
+    "Placer deposit",
+    "Silicate mineral",
+    "Mineral",
+    "Ore"
+   ],
+   "a": 2,
+   "s": "Mineral: a naturally occurring inorganic solid with a definite chemical composition and an ordered atomic structure. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the size and arrangement of crystals in a rock, which records its cooling history” is the definition of",
+   "o": [
+    "Texture of igneous rock",
+    "Extrusive rock",
+    "Crystal habit",
+    "Intrusive rock"
+   ],
+   "a": 0,
+   "s": "Texture of igneous rock: the size and arrangement of crystals in a rock, which records its cooling history. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ratio of the mass of a mineral to the mass of an equal volume of water?",
+   "o": [
+    "Specific gravity",
+    "Crystal habit",
+    "Foliation",
+    "Mineral"
+   ],
+   "a": 0,
+   "s": "Specific gravity: the ratio of the mass of a mineral to the mass of an equal volume of water. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “rock formed by the cooling and solidification of molten magma or lava”",
+   "o": [
+    "Igneous rock",
+    "Extrusive rock",
+    "Intrusive rock",
+    "Texture of igneous rock"
+   ],
+   "a": 0,
+   "s": "Igneous rock: rock formed by the cooling and solidification of molten magma or lava. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the degree to which grains in a sediment are of similar size?",
+   "o": [
+    "Streak",
+    "Strike and dip",
+    "Sorting",
+    "Mineral"
+   ],
+   "a": 2,
+   "s": "Sorting: the degree to which grains in a sediment are of similar size. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means molten rock material generated within the earth that cools to form igneous rock?",
+   "o": [
+    "Magma",
+    "Texture of igneous rock",
+    "Mineral",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Magma: molten rock material generated within the earth that cools to form igneous rock. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the study of the order, age and correlation of layered rock sequences.",
+   "o": [
+    "Mineral",
+    "Stratigraphy",
+    "Lustre",
+    "Index fossil"
+   ],
+   "a": 1,
+   "s": "Stratigraphy: the study of the order, age and correlation of layered rock sequences. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the two measurements that record the attitude of a tilted rock layer in space”",
+   "o": [
+    "Sorting",
+    "Mineral",
+    "Strike and dip",
+    "Crystal habit"
+   ],
+   "a": 2,
+   "s": "Strike and dip: the two measurements that record the attitude of a tilted rock layer in space. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an upward arching fold in which the oldest rocks lie in the core.",
+   "o": [
+    "Crystal habit",
+    "Sedimentary rock",
+    "Anticline",
+    "Mineral"
+   ],
+   "a": 2,
+   "s": "Anticline: an upward arching fold in which the oldest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure” describes which of the following?",
+   "o": [
+    "Crystal habit",
+    "Mineral",
+    "Specific gravity",
+    "Foliation"
+   ],
+   "a": 3,
+   "s": "Foliation: the parallel alignment of platy minerals in a metamorphic rock caused by directed pressure. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “igneous rock that solidified below the surface and therefore cooled slowly with large crystals” describes which of the following?",
+   "o": [
+    "Igneous rock",
+    "Intrusive rock",
+    "Crystal habit",
+    "Extrusive rock"
+   ],
+   "a": 1,
+   "s": "Intrusive rock: igneous rock that solidified below the surface and therefore cooled slowly with large crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means rock formed by the cooling and solidification of molten magma or lava?",
+   "o": [
+    "Igneous rock",
+    "Texture of igneous rock",
+    "Crystal habit",
+    "Mineral"
+   ],
+   "a": 0,
+   "s": "Igneous rock: rock formed by the cooling and solidification of molten magma or lava. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a fossil of a species with a short time range and wide distribution used to date rock layers.",
+   "o": [
+    "Normal fault",
+    "Lustre",
+    "Geological time scale",
+    "Index fossil"
+   ],
+   "a": 3,
+   "s": "Index fossil: a fossil of a species with a short time range and wide distribution used to date rock layers. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a vertical profile drawn across a map to show the arrangement of rocks below the surface.",
+   "o": [
+    "Geological map",
+    "Streak",
+    "Cross-section",
+    "Sorting"
+   ],
+   "a": 2,
+   "s": "Cross-section: a vertical profile drawn across a map to show the arrangement of rocks below the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a surface separating rock layers that represents a gap in the geological record”",
+   "o": [
+    "Fault",
+    "Deposition",
+    "Unconformity",
+    "Crystal habit"
+   ],
+   "a": 2,
+   "s": "Unconformity: a surface separating rock layers that represents a gap in the geological record. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a surface separating rock layers that represents a gap in the geological record.",
+   "o": [
+    "Unconformity",
+    "Fault",
+    "Crystal habit",
+    "Deposition"
+   ],
+   "a": 0,
+   "s": "Unconformity: a surface separating rock layers that represents a gap in the geological record. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the removal and transport of weathered material by water, wind or ice” describes which of the following?",
+   "o": [
+    "Protolith",
+    "Recrystallisation",
+    "Mineral",
+    "Erosion"
+   ],
+   "a": 3,
+   "s": "Erosion: the removal and transport of weathered material by water, wind or ice. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a mineral that can be mined and sold at a profit” describes which of the following?",
+   "o": [
+    "Specific gravity",
+    "Mineral",
+    "Economic mineral",
+    "Crystal habit"
+   ],
+   "a": 2,
+   "s": "Economic mineral: a mineral that can be mined and sold at a profit. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a fault caused by tension in which the hanging wall moves down relative to the footwall” is the definition of",
+   "o": [
+    "Geological time scale",
+    "Normal fault",
+    "Mineral",
+    "Index fossil"
+   ],
+   "a": 1,
+   "s": "Normal fault: a fault caused by tension in which the hanging wall moves down relative to the footwall. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the breakdown of rock in place by physical, chemical or biological processes?",
+   "o": [
+    "Silicate mineral",
+    "Crystal habit",
+    "Ore",
+    "Weathering"
+   ],
+   "a": 3,
+   "s": "Weathering: the breakdown of rock in place by physical, chemical or biological processes. Topic: Minerals and Their Physical Properties.",
+   "t": "Minerals and Their Physical Properties",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the two measurements that record the attitude of a tilted rock layer in space?",
+   "o": [
+    "Strike and dip",
+    "Geological map",
+    "Crystal habit",
+    "Streak"
+   ],
+   "a": 0,
+   "s": "Strike and dip: the two measurements that record the attitude of a tilted rock layer in space. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a downward trough shaped fold in which the youngest rocks lie in the core”",
+   "o": [
+    "Cleavage",
+    "Fold",
+    "Crystal habit",
+    "Syncline"
+   ],
+   "a": 3,
+   "s": "Syncline: a downward trough shaped fold in which the youngest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the part of a rock formation that is exposed at the surface of the ground.",
+   "o": [
+    "Economic mineral",
+    "Outcrop",
+    "Mineral",
+    "Specific gravity"
+   ],
+   "a": 1,
+   "s": "Outcrop: the part of a rock formation that is exposed at the surface of the ground. Topic: Economic Minerals and Their Occurrence.",
+   "t": "Economic Minerals and Their Occurrence",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a downward trough shaped fold in which the youngest rocks lie in the core?",
+   "o": [
+    "Mineral",
+    "Sedimentary rock",
+    "Crystal habit",
+    "Syncline"
+   ],
+   "a": 3,
+   "s": "Syncline: a downward trough shaped fold in which the youngest rocks lie in the core. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a surface separating rock layers that represents a gap in the geological record” is the definition of",
+   "o": [
+    "Deposition",
+    "Unconformity",
+    "Crystal habit",
+    "Cleavage"
+   ],
+   "a": 1,
+   "s": "Unconformity: a surface separating rock layers that represents a gap in the geological record. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the growth of new mineral grains in the solid state during metamorphism without melting”",
+   "o": [
+    "Erosion",
+    "Metamorphic rock",
+    "Crystal habit",
+    "Recrystallisation"
+   ],
+   "a": 3,
+   "s": "Recrystallisation: the growth of new mineral grains in the solid state during metamorphism without melting. Topic: Metamorphic Rocks and Metamorphism.",
+   "t": "Metamorphic Rocks and Metamorphism",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the resistance of a mineral to being scratched, measured on the Mohs scale”",
+   "o": [
+    "Fault",
+    "Hardness",
+    "Crystal habit",
+    "Unconformity"
+   ],
+   "a": 1,
+   "s": "Hardness: the resistance of a mineral to being scratched, measured on the Mohs scale. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means igneous rock that solidified below the surface and therefore cooled slowly with large crystals?",
+   "o": [
+    "Intrusive rock",
+    "Mineral",
+    "Extrusive rock",
+    "Magma"
+   ],
+   "a": 0,
+   "s": "Intrusive rock: igneous rock that solidified below the surface and therefore cooled slowly with large crystals. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fracture in rock along which movement of the two sides has taken place”",
+   "o": [
+    "Unconformity",
+    "Cleavage",
+    "Fault",
+    "Hardness"
+   ],
+   "a": 2,
+   "s": "Fault: a fracture in rock along which movement of the two sides has taken place. Topic: Geological Structures: Folds and Faults.",
+   "t": "Geological Structures: Folds and Faults",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the characteristic external shape in which a mineral grows under free conditions”",
+   "o": [
+    "Magma",
+    "Mineral",
+    "Crystal habit",
+    "Extrusive rock"
+   ],
+   "a": 2,
+   "s": "Crystal habit: the characteristic external shape in which a mineral grows under free conditions. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“rock formed by the cooling and solidification of molten magma or lava” is the definition of",
+   "o": [
+    "Igneous rock",
+    "Mineral",
+    "Magma",
+    "Crystal habit"
+   ],
+   "a": 0,
+   "s": "Igneous rock: rock formed by the cooling and solidification of molten magma or lava. Topic: Igneous Rocks and Processes.",
+   "t": "Igneous Rocks and Processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a map showing the distribution, attitude and boundaries of rock units at the surface” is the definition of",
+   "o": [
+    "Cross-section",
+    "Sorting",
+    "Mineral",
+    "Geological map"
+   ],
+   "a": 3,
+   "s": "Geological map: a map showing the distribution, attitude and boundaries of rock units at the surface. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the tendency of a mineral to break along flat planes of weak atomic bonding.",
+   "o": [
+    "Anticline",
+    "Cleavage",
+    "Mineral",
+    "Syncline"
+   ],
+   "a": 1,
+   "s": "Cleavage: the tendency of a mineral to break along flat planes of weak atomic bonding. Topic: Sedimentary Rocks and Depositional Environments.",
+   "t": "Sedimentary Rocks and Depositional Environments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the process by which loose sediment is compacted and cemented into solid rock?",
+   "o": [
+    "Index fossil",
+    "Lithification",
+    "Lustre",
+    "Stratigraphy"
+   ],
+   "a": 1,
+   "s": "Lithification: the process by which loose sediment is compacted and cemented into solid rock. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a fault caused by tension in which the hanging wall moves down relative to the footwall?",
+   "o": [
+    "Index fossil",
+    "Stratigraphy",
+    "Geological time scale",
+    "Normal fault"
+   ],
+   "a": 3,
+   "s": "Normal fault: a fault caused by tension in which the hanging wall moves down relative to the footwall. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fault caused by tension in which the hanging wall moves down relative to the footwall”",
+   "o": [
+    "Geological time scale",
+    "Normal fault",
+    "Stratigraphy",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Normal fault: a fault caused by tension in which the hanging wall moves down relative to the footwall. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the degree to which grains in a sediment are of similar size”",
+   "o": [
+    "Geological map",
+    "Sorting",
+    "Strike and dip",
+    "Mineral"
+   ],
+   "a": 1,
+   "s": "Sorting: the degree to which grains in a sediment are of similar size. Topic: Geological Maps, Cross-Sections and Field Methods.",
+   "t": "Geological Maps, Cross-Sections and Field Methods",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the standard division of earth history into eons, eras, periods and epochs.",
+   "o": [
+    "Mineral",
+    "Stratigraphy",
+    "Lustre",
+    "Geological time scale"
+   ],
+   "a": 3,
+   "s": "Geological time scale: the standard division of earth history into eons, eras, periods and epochs. Topic: Stratigraphy and Geological Time.",
+   "t": "Stratigraphy and Geological Time",
+   "d": "very difficult"
+  }
+ ]
+}
