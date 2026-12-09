@@ -1,0 +1,4285 @@
+{
+ "code": "FLS 101",
+ "title": "Introduction to Folklore: Origins and Development",
+ "count": 328,
+ "tiers": {
+  "simple": 82,
+  "medium": 82,
+  "difficult": 82,
+  "very difficult": 82
+ },
+ "topics": [
+  "Meaning and scope of folklore",
+  "Folklore as oral literature",
+  "Fields of folklore study",
+  "Folklore and culture",
+  "Collecting folklore in the field",
+  "Folklore in modern society"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines ritual.",
+   "o": [
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "the picture of reality a people's stories and sayings carry",
+    "the sense of belonging a people derive from their shared traditions",
+    "the process by which a person learns the traditions of his or her society"
+   ],
+   "a": 0,
+   "s": "ritual: a set of prescribed actions performed on a solemn or ceremonial occasion. The other options describe cultural identity, enculturation, worldview in folklore.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an epic.",
+   "o": [
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a traditional story told for instruction and entertainment",
+    "a long narrative poem about heroic deeds",
+    "a short fixed saying that carries the wisdom of a people"
+   ],
+   "a": 2,
+   "s": "an epic: a long narrative poem about heroic deeds. The other options describe a proverb, a myth, a folktale.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a folktale.",
+   "o": [
+    "the body of spoken compositions such as tales, poems and drama preserved by memory",
+    "a short fixed saying that carries the wisdom of a people",
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a traditional story told for instruction and entertainment"
+   ],
+   "a": 3,
+   "s": "a folktale: a traditional story told for instruction and entertainment. The other options describe a proverb, a myth, oral literature.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a folk group.",
+   "o": [
+    "knowledge and culture transmitted by speech rather than by writing",
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition"
+   ],
+   "a": 2,
+   "s": "a folk group: any group of people who share a common tradition and pass it on among themselves. The other options describe oral tradition, the function of folklore, material culture in folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "an informant is best described as",
+   "o": [
+    "the use of audio, video and notes to preserve performances as they happen",
+    "the writing down of spoken or sung material exactly as performed",
+    "the store where collected materials are kept for study",
+    "a person in the community who supplies knowledge to the collector"
+   ],
+   "a": 3,
+   "s": "an informant: a person in the community who supplies knowledge to the collector. The other options describe recording folklore, a folklore archive, transcription.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a legend?",
+   "o": [
+    "the body of spoken compositions such as tales, poems and drama preserved by memory",
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a short fixed saying that carries the wisdom of a people",
+    "a story told as true about a person or place in the past"
+   ],
+   "a": 3,
+   "s": "a legend: a story told as true about a person or place in the past. The other options describe oral literature, a proverb, a myth.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Folklore and culture, tradition bearers refers to",
+   "o": [
+    "the picture of reality a people's stories and sayings carry",
+    "the individuals who keep and perform a community's folklore",
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the sense of belonging a people derive from their shared traditions"
+   ],
+   "a": 1,
+   "s": "tradition bearers: the individuals who keep and perform a community's folklore. The other options describe taboo in folklore, worldview in folklore, cultural identity.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of folklore, the function of folklore refers to",
+   "o": [
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the everyday traditional practices and crafts of a people",
+    "any group of people who share a common tradition and pass it on among themselves"
+   ],
+   "a": 0,
+   "s": "the function of folklore: the role folklore plays in teaching, entertaining, warning and holding a community together. The other options describe a folk group, folklife, folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Folklore in modern society, folklore and the mass media refers to",
+   "o": [
+    "the reshaping of a traditional story or song for a new medium or audience",
+    "the use of radio, film and social media to carry traditional material to wide audiences",
+    "the weakening of oral transmission as schooling and urban life spread",
+    "any group of people who share a common tradition and pass it on among themselves"
+   ],
+   "a": 1,
+   "s": "folklore and the mass media: the use of radio, film and social media to carry traditional material to wide audiences. The other options describe adaptation of folklore, a folk group, the decline of oral tradition.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains folk art.",
+   "o": [
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the traditional knowledge and practice of healing with plants and other local means",
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the traditional decorative and craft work of ordinary people"
+   ],
+   "a": 3,
+   "s": "folk art: the traditional decorative and craft work of ordinary people. The other options describe folk dance, folktale classification, folk medicine.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Collecting folklore in the field, fieldwork refers to",
+   "o": [
+    "the use of audio, video and notes to preserve performances as they happen",
+    "the work of going to a community to record its traditions at first hand",
+    "a person in the community who supplies knowledge to the collector",
+    "the duty to seek consent, give credit and share benefits with the community"
+   ],
+   "a": 1,
+   "s": "fieldwork: the work of going to a community to record its traditions at first hand. The other options describe recording folklore, an informant, research ethics in folklore.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "a folklore archive is best described as",
+   "o": [
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the rendering of a collected performance into another language without losing its sense",
+    "the store where collected materials are kept for study",
+    "the use of audio, video and notes to preserve performances as they happen"
+   ],
+   "a": 2,
+   "s": "a folklore archive: the store where collected materials are kept for study. The other options describe translation of oral texts, recording folklore, research ethics in folklore.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "material culture in folklore, as used in engineering drawing, means",
+   "o": [
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad"
+   ],
+   "a": 1,
+   "s": "material culture in folklore: the made objects such as tools, cloth and pottery that carry a people's tradition. The other options describe the function of folklore, folklore, a folklore genre.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "taboo in folklore is best described as",
+   "o": [
+    "the picture of reality a people's stories and sayings carry",
+    "the use of objects and actions to stand for deeper meanings",
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the process by which a person learns the traditions of his or her society"
+   ],
+   "a": 2,
+   "s": "taboo in folklore: a traditional prohibition whose breach is believed to bring danger. The other options describe enculturation, worldview in folklore, symbolism in folklore.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a folklore genre.",
+   "o": [
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition"
+   ],
+   "a": 2,
+   "s": "a folklore genre: a recognised type of folklore such as the folktale, proverb, riddle or ballad. The other options describe material culture in folklore, folklore, a folk group.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "folktale classification is best described as",
+   "o": [
+    "the written description of a people's way of life based on close observation",
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the traditional decorative and craft work of ordinary people",
+    "the traditional dance forms performed at ceremonies and festivals"
+   ],
+   "a": 1,
+   "s": "folktale classification: the arrangement of tales into types and motifs so they can be compared across cultures. The other options describe folk art, folk dance, ethnography.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "a folklore genre, as used in engineering drawing, means",
+   "o": [
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition",
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad"
+   ],
+   "a": 3,
+   "s": "a folklore genre: a recognised type of folklore such as the folktale, proverb, riddle or ballad. The other options describe material culture in folklore, a folk group, the function of folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a proverb.",
+   "o": [
+    "a traditional story told for instruction and entertainment",
+    "a story told as true about a person or place in the past",
+    "a short fixed saying that carries the wisdom of a people",
+    "a puzzle in traditional form that tests knowledge and wit"
+   ],
+   "a": 2,
+   "s": "a proverb: a short fixed saying that carries the wisdom of a people. The other options describe a folktale, a legend, a riddle.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines folklore and the mass media.",
+   "o": [
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the reshaping of a traditional story or song for a new medium or audience",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the use of radio, film and social media to carry traditional material to wide audiences"
+   ],
+   "a": 3,
+   "s": "folklore and the mass media: the use of radio, film and social media to carry traditional material to wide audiences. The other options describe adaptation of folklore, a folk group, folklore.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "enculturation is best described as",
+   "o": [
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the picture of reality a people's stories and sayings carry",
+    "the process by which a person learns the traditions of his or her society",
+    "the use of objects and actions to stand for deeper meanings"
+   ],
+   "a": 2,
+   "s": "enculturation: the process by which a person learns the traditions of his or her society. The other options describe symbolism in folklore, worldview in folklore, taboo in folklore.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines taboo in folklore.",
+   "o": [
+    "the sense of belonging a people derive from their shared traditions",
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the picture of reality a people's stories and sayings carry",
+    "the process by which a person learns the traditions of his or her society"
+   ],
+   "a": 1,
+   "s": "taboo in folklore: a traditional prohibition whose breach is believed to bring danger. The other options describe enculturation, worldview in folklore, cultural identity.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes adaptation of folklore?",
+   "o": [
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the use of radio, film and social media to carry traditional material to wide audiences",
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the reshaping of a traditional story or song for a new medium or audience"
+   ],
+   "a": 3,
+   "s": "adaptation of folklore: the reshaping of a traditional story or song for a new medium or audience. The other options describe folklore and the mass media, folklore and tourism, folklore.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes fieldwork?",
+   "o": [
+    "the work of going to a community to record its traditions at first hand",
+    "the writing down of spoken or sung material exactly as performed",
+    "a person in the community who supplies knowledge to the collector",
+    "the store where collected materials are kept for study"
+   ],
+   "a": 0,
+   "s": "fieldwork: the work of going to a community to record its traditions at first hand. The other options describe a folklore archive, transcription, an informant.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fields of folklore study, folktale classification refers to",
+   "o": [
+    "the traditional knowledge and practice of healing with plants and other local means",
+    "the songs and instrumental music of a community passed on by tradition",
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the analysis of sacred narratives and their meaning in a culture"
+   ],
+   "a": 2,
+   "s": "folktale classification: the arrangement of tales into types and motifs so they can be compared across cultures. The other options describe folk music, folk medicine, the study of myth.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "research ethics in folklore, as used in engineering drawing, means",
+   "o": [
+    "the store where collected materials are kept for study",
+    "a person in the community who supplies knowledge to the collector",
+    "the rendering of a collected performance into another language without losing its sense",
+    "the duty to seek consent, give credit and share benefits with the community"
+   ],
+   "a": 3,
+   "s": "research ethics in folklore: the duty to seek consent, give credit and share benefits with the community. The other options describe an informant, a folklore archive, translation of oral texts.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "folklore and tourism, as used in engineering drawing, means",
+   "o": [
+    "the reshaping of a traditional story or song for a new medium or audience",
+    "the deliberate effort to restore and celebrate a people's traditional heritage",
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the weakening of oral transmission as schooling and urban life spread"
+   ],
+   "a": 2,
+   "s": "folklore and tourism: the presentation of traditional performance and craft to visitors as attraction. The other options describe adaptation of folklore, the decline of oral tradition, cultural revival.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "transcription, as used in engineering drawing, means",
+   "o": [
+    "the rendering of a collected performance into another language without losing its sense",
+    "the writing down of spoken or sung material exactly as performed",
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the store where collected materials are kept for study"
+   ],
+   "a": 1,
+   "s": "transcription: the writing down of spoken or sung material exactly as performed. The other options describe a folklore archive, research ethics in folklore, translation of oral texts.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines translation of oral texts.",
+   "o": [
+    "a person in the community who supplies knowledge to the collector",
+    "the rendering of a collected performance into another language without losing its sense",
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the work of going to a community to record its traditions at first hand"
+   ],
+   "a": 1,
+   "s": "translation of oral texts: the rendering of a collected performance into another language without losing its sense. The other options describe fieldwork, an informant, research ethics in folklore.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes research ethics in folklore?",
+   "o": [
+    "the use of audio, video and notes to preserve performances as they happen",
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the writing down of spoken or sung material exactly as performed",
+    "the rendering of a collected performance into another language without losing its sense"
+   ],
+   "a": 1,
+   "s": "research ethics in folklore: the duty to seek consent, give credit and share benefits with the community. The other options describe transcription, translation of oral texts, recording folklore.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "the decline of oral tradition, as used in engineering drawing, means",
+   "o": [
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the deliberate effort to restore and celebrate a people's traditional heritage",
+    "the weakening of oral transmission as schooling and urban life spread"
+   ],
+   "a": 3,
+   "s": "the decline of oral tradition: the weakening of oral transmission as schooling and urban life spread. The other options describe folklore and tourism, a folk group, cultural revival.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "folklore, as used in engineering drawing, means",
+   "o": [
+    "the everyday traditional practices and crafts of a people",
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "any group of people who share a common tradition and pass it on among themselves"
+   ],
+   "a": 2,
+   "s": "folklore: the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example. The other options describe folklife, a folklore genre, a folk group.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "symbolism in folklore, as used in engineering drawing, means",
+   "o": [
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the picture of reality a people's stories and sayings carry",
+    "the individuals who keep and perform a community's folklore",
+    "the use of objects and actions to stand for deeper meanings"
+   ],
+   "a": 3,
+   "s": "symbolism in folklore: the use of objects and actions to stand for deeper meanings. The other options describe tradition bearers, worldview in folklore, taboo in folklore.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines fieldwork.",
+   "o": [
+    "the store where collected materials are kept for study",
+    "the use of audio, video and notes to preserve performances as they happen",
+    "the work of going to a community to record its traditions at first hand",
+    "the rendering of a collected performance into another language without losing its sense"
+   ],
+   "a": 2,
+   "s": "fieldwork: the work of going to a community to record its traditions at first hand. The other options describe a folklore archive, recording folklore, translation of oral texts.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes cultural revival?",
+   "o": [
+    "the reshaping of a traditional story or song for a new medium or audience",
+    "the weakening of oral transmission as schooling and urban life spread",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the deliberate effort to restore and celebrate a people's traditional heritage"
+   ],
+   "a": 3,
+   "s": "cultural revival: the deliberate effort to restore and celebrate a people's traditional heritage. The other options describe folklore, adaptation of folklore, the decline of oral tradition.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Folklore as oral literature, a myth refers to",
+   "o": [
+    "a story told as true about a person or place in the past",
+    "a traditional story told for instruction and entertainment",
+    "a long narrative poem about heroic deeds",
+    "a sacred story explaining the origin of the world, gods or a people"
+   ],
+   "a": 3,
+   "s": "a myth: a sacred story explaining the origin of the world, gods or a people. The other options describe a legend, an epic, a folktale.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a myth.",
+   "o": [
+    "a long narrative poem about heroic deeds",
+    "a traditional story told for instruction and entertainment",
+    "a story told as true about a person or place in the past",
+    "a sacred story explaining the origin of the world, gods or a people"
+   ],
+   "a": 3,
+   "s": "a myth: a sacred story explaining the origin of the world, gods or a people. The other options describe a folktale, a legend, an epic.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "folktale classification, as used in engineering drawing, means",
+   "o": [
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the written description of a people's way of life based on close observation",
+    "the analysis of sacred narratives and their meaning in a culture"
+   ],
+   "a": 1,
+   "s": "folktale classification: the arrangement of tales into types and motifs so they can be compared across cultures. The other options describe the study of myth, ethnography, folk dance.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "material culture in folklore is best described as",
+   "o": [
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition",
+    "knowledge and culture transmitted by speech rather than by writing"
+   ],
+   "a": 2,
+   "s": "material culture in folklore: the made objects such as tools, cloth and pottery that carry a people's tradition. The other options describe a folk group, oral tradition, the function of folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains ritual.",
+   "o": [
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the process by which a person learns the traditions of his or her society",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "the sense of belonging a people derive from their shared traditions"
+   ],
+   "a": 2,
+   "s": "ritual: a set of prescribed actions performed on a solemn or ceremonial occasion. The other options describe cultural identity, enculturation, taboo in folklore.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines recording folklore.",
+   "o": [
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the work of going to a community to record its traditions at first hand",
+    "the use of audio, video and notes to preserve performances as they happen",
+    "the store where collected materials are kept for study"
+   ],
+   "a": 2,
+   "s": "recording folklore: the use of audio, video and notes to preserve performances as they happen. The other options describe fieldwork, a folklore archive, research ethics in folklore.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "a proverb is best described as",
+   "o": [
+    "a story told as true about a person or place in the past",
+    "a short fixed saying that carries the wisdom of a people",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory",
+    "a puzzle in traditional form that tests knowledge and wit"
+   ],
+   "a": 1,
+   "s": "a proverb: a short fixed saying that carries the wisdom of a people. The other options describe oral literature, a legend, a riddle.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains research ethics in folklore.",
+   "o": [
+    "the writing down of spoken or sung material exactly as performed",
+    "the work of going to a community to record its traditions at first hand",
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the store where collected materials are kept for study"
+   ],
+   "a": 2,
+   "s": "research ethics in folklore: the duty to seek consent, give credit and share benefits with the community. The other options describe transcription, a folklore archive, fieldwork.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "a proverb, as used in engineering drawing, means",
+   "o": [
+    "a long narrative poem about heroic deeds",
+    "a story told as true about a person or place in the past",
+    "a short fixed saying that carries the wisdom of a people",
+    "a sacred story explaining the origin of the world, gods or a people"
+   ],
+   "a": 2,
+   "s": "a proverb: a short fixed saying that carries the wisdom of a people. The other options describe a legend, a myth, an epic.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "adaptation of folklore is best described as",
+   "o": [
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the deliberate effort to restore and celebrate a people's traditional heritage",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the reshaping of a traditional story or song for a new medium or audience"
+   ],
+   "a": 3,
+   "s": "adaptation of folklore: the reshaping of a traditional story or song for a new medium or audience. The other options describe a folk group, folklore and tourism, cultural revival.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains worldview in folklore.",
+   "o": [
+    "the picture of reality a people's stories and sayings carry",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the process by which a person learns the traditions of his or her society"
+   ],
+   "a": 0,
+   "s": "worldview in folklore: the picture of reality a people's stories and sayings carry. The other options describe ritual, taboo in folklore, enculturation.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes folk medicine?",
+   "o": [
+    "the traditional knowledge and practice of healing with plants and other local means",
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the traditional decorative and craft work of ordinary people"
+   ],
+   "a": 0,
+   "s": "folk medicine: the traditional knowledge and practice of healing with plants and other local means. The other options describe folk dance, the study of myth, folk art.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the decline of oral tradition.",
+   "o": [
+    "the deliberate effort to restore and celebrate a people's traditional heritage",
+    "the use of radio, film and social media to carry traditional material to wide audiences",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the weakening of oral transmission as schooling and urban life spread"
+   ],
+   "a": 3,
+   "s": "the decline of oral tradition: the weakening of oral transmission as schooling and urban life spread. The other options describe folklore and the mass media, folklore, cultural revival.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "folk art, as used in engineering drawing, means",
+   "o": [
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the songs and instrumental music of a community passed on by tradition",
+    "the traditional decorative and craft work of ordinary people",
+    "the traditional dance forms performed at ceremonies and festivals"
+   ],
+   "a": 2,
+   "s": "folk art: the traditional decorative and craft work of ordinary people. The other options describe folk dance, folk music, the study of myth.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "a folktale, as used in engineering drawing, means",
+   "o": [
+    "a traditional story told for instruction and entertainment",
+    "a story told as true about a person or place in the past",
+    "a long narrative poem about heroic deeds",
+    "a sacred story explaining the origin of the world, gods or a people"
+   ],
+   "a": 0,
+   "s": "a folktale: a traditional story told for instruction and entertainment. The other options describe a myth, a legend, an epic.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fields of folklore study, the study of myth refers to",
+   "o": [
+    "the songs and instrumental music of a community passed on by tradition",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the traditional decorative and craft work of ordinary people",
+    "the traditional knowledge and practice of healing with plants and other local means"
+   ],
+   "a": 1,
+   "s": "the study of myth: the analysis of sacred narratives and their meaning in a culture. The other options describe folk music, folk medicine, folk art.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains cultural revival.",
+   "o": [
+    "the weakening of oral transmission as schooling and urban life spread",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the deliberate effort to restore and celebrate a people's traditional heritage"
+   ],
+   "a": 3,
+   "s": "cultural revival: the deliberate effort to restore and celebrate a people's traditional heritage. The other options describe the decline of oral tradition, folklore, folklore and tourism.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a legend.",
+   "o": [
+    "a story told as true about a person or place in the past",
+    "a traditional story told for instruction and entertainment",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory",
+    "a puzzle in traditional form that tests knowledge and wit"
+   ],
+   "a": 0,
+   "s": "a legend: a story told as true about a person or place in the past. The other options describe oral literature, a riddle, a folktale.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fields of folklore study, folk medicine refers to",
+   "o": [
+    "the written description of a people's way of life based on close observation",
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the traditional knowledge and practice of healing with plants and other local means"
+   ],
+   "a": 3,
+   "s": "folk medicine: the traditional knowledge and practice of healing with plants and other local means. The other options describe folk dance, ethnography, folktale classification.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the study of myth.",
+   "o": [
+    "the traditional knowledge and practice of healing with plants and other local means",
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the songs and instrumental music of a community passed on by tradition"
+   ],
+   "a": 2,
+   "s": "the study of myth: the analysis of sacred narratives and their meaning in a culture. The other options describe folk medicine, folktale classification, folk music.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines folk art.",
+   "o": [
+    "the written description of a people's way of life based on close observation",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the traditional decorative and craft work of ordinary people",
+    "the traditional knowledge and practice of healing with plants and other local means"
+   ],
+   "a": 2,
+   "s": "folk art: the traditional decorative and craft work of ordinary people. The other options describe the study of myth, folk medicine, ethnography.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines enculturation.",
+   "o": [
+    "the picture of reality a people's stories and sayings carry",
+    "the individuals who keep and perform a community's folklore",
+    "the sense of belonging a people derive from their shared traditions",
+    "the process by which a person learns the traditions of his or her society"
+   ],
+   "a": 3,
+   "s": "enculturation: the process by which a person learns the traditions of his or her society. The other options describe worldview in folklore, tradition bearers, cultural identity.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "a folk group, as used in engineering drawing, means",
+   "o": [
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example"
+   ],
+   "a": 1,
+   "s": "a folk group: any group of people who share a common tradition and pass it on among themselves. The other options describe folklore, a folklore genre, material culture in folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Folklore as oral literature, a legend refers to",
+   "o": [
+    "a long narrative poem about heroic deeds",
+    "a traditional story told for instruction and entertainment",
+    "a puzzle in traditional form that tests knowledge and wit",
+    "a story told as true about a person or place in the past"
+   ],
+   "a": 3,
+   "s": "a legend: a story told as true about a person or place in the past. The other options describe a riddle, an epic, a folktale.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes ethnography?",
+   "o": [
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the traditional knowledge and practice of healing with plants and other local means",
+    "the written description of a people's way of life based on close observation",
+    "the analysis of sacred narratives and their meaning in a culture"
+   ],
+   "a": 2,
+   "s": "ethnography: the written description of a people's way of life based on close observation. The other options describe the study of myth, folk medicine, folk dance.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes folklore and tourism?",
+   "o": [
+    "the use of radio, film and social media to carry traditional material to wide audiences",
+    "the deliberate effort to restore and celebrate a people's traditional heritage",
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the weakening of oral transmission as schooling and urban life spread"
+   ],
+   "a": 2,
+   "s": "folklore and tourism: the presentation of traditional performance and craft to visitors as attraction. The other options describe folklore and the mass media, cultural revival, the decline of oral tradition.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Folklore as oral literature, oral literature refers to",
+   "o": [
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a short fixed saying that carries the wisdom of a people",
+    "a long narrative poem about heroic deeds",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory"
+   ],
+   "a": 3,
+   "s": "oral literature: the body of spoken compositions such as tales, poems and drama preserved by memory. The other options describe an epic, a myth, a proverb.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "translation of oral texts, as used in engineering drawing, means",
+   "o": [
+    "the store where collected materials are kept for study",
+    "the work of going to a community to record its traditions at first hand",
+    "the rendering of a collected performance into another language without losing its sense",
+    "the duty to seek consent, give credit and share benefits with the community"
+   ],
+   "a": 2,
+   "s": "translation of oral texts: the rendering of a collected performance into another language without losing its sense. The other options describe a folklore archive, fieldwork, research ethics in folklore.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines transcription.",
+   "o": [
+    "the store where collected materials are kept for study",
+    "the rendering of a collected performance into another language without losing its sense",
+    "the work of going to a community to record its traditions at first hand",
+    "the writing down of spoken or sung material exactly as performed"
+   ],
+   "a": 3,
+   "s": "transcription: the writing down of spoken or sung material exactly as performed. The other options describe fieldwork, translation of oral texts, a folklore archive.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains folk dance.",
+   "o": [
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the songs and instrumental music of a community passed on by tradition",
+    "the arrangement of tales into types and motifs so they can be compared across cultures"
+   ],
+   "a": 0,
+   "s": "folk dance: the traditional dance forms performed at ceremonies and festivals. The other options describe the study of myth, folk music, folktale classification.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Folklore and culture, symbolism in folklore refers to",
+   "o": [
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the process by which a person learns the traditions of his or her society",
+    "the use of objects and actions to stand for deeper meanings",
+    "the picture of reality a people's stories and sayings carry"
+   ],
+   "a": 2,
+   "s": "symbolism in folklore: the use of objects and actions to stand for deeper meanings. The other options describe taboo in folklore, worldview in folklore, enculturation.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a folk group?",
+   "o": [
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition",
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "any group of people who share a common tradition and pass it on among themselves"
+   ],
+   "a": 3,
+   "s": "a folk group: any group of people who share a common tradition and pass it on among themselves. The other options describe material culture in folklore, the function of folklore, folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Folklore in modern society, folklore and tourism refers to",
+   "o": [
+    "the deliberate effort to restore and celebrate a people's traditional heritage",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the reshaping of a traditional story or song for a new medium or audience"
+   ],
+   "a": 2,
+   "s": "folklore and tourism: the presentation of traditional performance and craft to visitors as attraction. The other options describe a folk group, adaptation of folklore, cultural revival.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "cultural identity, as used in engineering drawing, means",
+   "o": [
+    "the process by which a person learns the traditions of his or her society",
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the sense of belonging a people derive from their shared traditions",
+    "the individuals who keep and perform a community's folklore"
+   ],
+   "a": 2,
+   "s": "cultural identity: the sense of belonging a people derive from their shared traditions. The other options describe tradition bearers, enculturation, taboo in folklore.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a folklore archive?",
+   "o": [
+    "the store where collected materials are kept for study",
+    "the rendering of a collected performance into another language without losing its sense",
+    "a person in the community who supplies knowledge to the collector",
+    "the work of going to a community to record its traditions at first hand"
+   ],
+   "a": 0,
+   "s": "a folklore archive: the store where collected materials are kept for study. The other options describe translation of oral texts, fieldwork, an informant.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of folklore, a folklore genre refers to",
+   "o": [
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the everyday traditional practices and crafts of a people"
+   ],
+   "a": 0,
+   "s": "a folklore genre: a recognised type of folklore such as the folktale, proverb, riddle or ballad. The other options describe a folk group, folklore, folklife.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines oral tradition.",
+   "o": [
+    "knowledge and culture transmitted by speech rather than by writing",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad"
+   ],
+   "a": 0,
+   "s": "oral tradition: knowledge and culture transmitted by speech rather than by writing. The other options describe folklore, material culture in folklore, a folklore genre.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the function of folklore.",
+   "o": [
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the everyday traditional practices and crafts of a people",
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad"
+   ],
+   "a": 2,
+   "s": "the function of folklore: the role folklore plays in teaching, entertaining, warning and holding a community together. The other options describe a folk group, folklife, a folklore genre.",
+   "t": "Meaning and scope of folklore",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes oral literature?",
+   "o": [
+    "a long narrative poem about heroic deeds",
+    "a story told as true about a person or place in the past",
+    "a traditional story told for instruction and entertainment",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory"
+   ],
+   "a": 3,
+   "s": "oral literature: the body of spoken compositions such as tales, poems and drama preserved by memory. The other options describe an epic, a folktale, a legend.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes symbolism in folklore?",
+   "o": [
+    "the process by which a person learns the traditions of his or her society",
+    "the sense of belonging a people derive from their shared traditions",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "the use of objects and actions to stand for deeper meanings"
+   ],
+   "a": 3,
+   "s": "symbolism in folklore: the use of objects and actions to stand for deeper meanings. The other options describe ritual, enculturation, cultural identity.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the study of myth?",
+   "o": [
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the traditional decorative and craft work of ordinary people",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the songs and instrumental music of a community passed on by tradition"
+   ],
+   "a": 2,
+   "s": "the study of myth: the analysis of sacred narratives and their meaning in a culture. The other options describe folktale classification, folk art, folk music.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Collecting folklore in the field, a folklore archive refers to",
+   "o": [
+    "the store where collected materials are kept for study",
+    "the writing down of spoken or sung material exactly as performed",
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the rendering of a collected performance into another language without losing its sense"
+   ],
+   "a": 0,
+   "s": "a folklore archive: the store where collected materials are kept for study. The other options describe research ethics in folklore, transcription, translation of oral texts.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines folk dance.",
+   "o": [
+    "the traditional decorative and craft work of ordinary people",
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the arrangement of tales into types and motifs so they can be compared across cultures"
+   ],
+   "a": 1,
+   "s": "folk dance: the traditional dance forms performed at ceremonies and festivals. The other options describe folktale classification, the study of myth, folk art.",
+   "t": "Fields of folklore study",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an informant.",
+   "o": [
+    "a person in the community who supplies knowledge to the collector",
+    "the use of audio, video and notes to preserve performances as they happen",
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the store where collected materials are kept for study"
+   ],
+   "a": 0,
+   "s": "an informant: a person in the community who supplies knowledge to the collector. The other options describe a folklore archive, recording folklore, research ethics in folklore.",
+   "t": "Collecting folklore in the field",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a folktale?",
+   "o": [
+    "a long narrative poem about heroic deeds",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory",
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a traditional story told for instruction and entertainment"
+   ],
+   "a": 3,
+   "s": "a folktale: a traditional story told for instruction and entertainment. The other options describe oral literature, a myth, an epic.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "worldview in folklore, as used in engineering drawing, means",
+   "o": [
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the process by which a person learns the traditions of his or her society",
+    "the picture of reality a people's stories and sayings carry",
+    "the individuals who keep and perform a community's folklore"
+   ],
+   "a": 2,
+   "s": "worldview in folklore: the picture of reality a people's stories and sayings carry. The other options describe enculturation, tradition bearers, taboo in folklore.",
+   "t": "Folklore and culture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Folklore as oral literature, praise poetry refers to",
+   "o": [
+    "the traditional verse that recites and honours the qualities of a person or people",
+    "a short fixed saying that carries the wisdom of a people",
+    "a traditional story told for instruction and entertainment",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory"
+   ],
+   "a": 0,
+   "s": "praise poetry: the traditional verse that recites and honours the qualities of a person or people. The other options describe a proverb, a folktale, oral literature.",
+   "t": "Folklore as oral literature",
+   "d": "simple"
+  },
+  {
+   "q": "the decline of oral tradition is best described as",
+   "o": [
+    "the reshaping of a traditional story or song for a new medium or audience",
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the weakening of oral transmission as schooling and urban life spread",
+    "the deliberate effort to restore and celebrate a people's traditional heritage"
+   ],
+   "a": 2,
+   "s": "the decline of oral tradition: the weakening of oral transmission as schooling and urban life spread. The other options describe cultural revival, adaptation of folklore, folklore and tourism.",
+   "t": "Folklore in modern society",
+   "d": "simple"
+  },
+  {
+   "q": "oral literature is best described as",
+   "o": [
+    "a story told as true about a person or place in the past",
+    "a traditional story told for instruction and entertainment",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory",
+    "a long narrative poem about heroic deeds"
+   ],
+   "a": 2,
+   "s": "oral literature: the body of spoken compositions such as tales, poems and drama preserved by memory. The other options describe a folktale, a legend, an epic.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains tradition bearers.",
+   "o": [
+    "the individuals who keep and perform a community's folklore",
+    "the process by which a person learns the traditions of his or her society",
+    "a traditional prohibition whose breach is believed to bring danger",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion"
+   ],
+   "a": 0,
+   "s": "tradition bearers: the individuals who keep and perform a community's folklore. The other options describe ritual, enculturation, taboo in folklore.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "oral tradition, as used in engineering drawing, means",
+   "o": [
+    "knowledge and culture transmitted by speech rather than by writing",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition"
+   ],
+   "a": 0,
+   "s": "oral tradition: knowledge and culture transmitted by speech rather than by writing. The other options describe material culture in folklore, a folk group, folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines ethnography.",
+   "o": [
+    "the written description of a people's way of life based on close observation",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the traditional knowledge and practice of healing with plants and other local means"
+   ],
+   "a": 0,
+   "s": "ethnography: the written description of a people's way of life based on close observation. The other options describe folk medicine, the study of myth, folktale classification.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes worldview in folklore?",
+   "o": [
+    "the process by which a person learns the traditions of his or her society",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "the sense of belonging a people derive from their shared traditions",
+    "the picture of reality a people's stories and sayings carry"
+   ],
+   "a": 3,
+   "s": "worldview in folklore: the picture of reality a people's stories and sayings carry. The other options describe ritual, enculturation, cultural identity.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains material culture in folklore.",
+   "o": [
+    "the made objects such as tools, cloth and pottery that carry a people's tradition",
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad",
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example"
+   ],
+   "a": 0,
+   "s": "material culture in folklore: the made objects such as tools, cloth and pottery that carry a people's tradition. The other options describe a folklore genre, the function of folklore, folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "folk medicine is best described as",
+   "o": [
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the traditional knowledge and practice of healing with plants and other local means",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the written description of a people's way of life based on close observation"
+   ],
+   "a": 1,
+   "s": "folk medicine: the traditional knowledge and practice of healing with plants and other local means. The other options describe folk dance, ethnography, the study of myth.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes ritual?",
+   "o": [
+    "the sense of belonging a people derive from their shared traditions",
+    "the individuals who keep and perform a community's folklore",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "the picture of reality a people's stories and sayings carry"
+   ],
+   "a": 2,
+   "s": "ritual: a set of prescribed actions performed on a solemn or ceremonial occasion. The other options describe cultural identity, tradition bearers, worldview in folklore.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "folklore and the mass media, as used in engineering drawing, means",
+   "o": [
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the deliberate effort to restore and celebrate a people's traditional heritage",
+    "the use of radio, film and social media to carry traditional material to wide audiences"
+   ],
+   "a": 3,
+   "s": "folklore and the mass media: the use of radio, film and social media to carry traditional material to wide audiences. The other options describe a folk group, cultural revival, folklore.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Folklore as oral literature, a riddle refers to",
+   "o": [
+    "a puzzle in traditional form that tests knowledge and wit",
+    "a short fixed saying that carries the wisdom of a people",
+    "a story told as true about a person or place in the past",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory"
+   ],
+   "a": 0,
+   "s": "a riddle: a puzzle in traditional form that tests knowledge and wit. The other options describe oral literature, a legend, a proverb.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "a riddle, as used in engineering drawing, means",
+   "o": [
+    "a puzzle in traditional form that tests knowledge and wit",
+    "the body of spoken compositions such as tales, poems and drama preserved by memory",
+    "a traditional story told for instruction and entertainment",
+    "a story told as true about a person or place in the past"
+   ],
+   "a": 0,
+   "s": "a riddle: a puzzle in traditional form that tests knowledge and wit. The other options describe a legend, oral literature, a folktale.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains taboo in folklore.",
+   "o": [
+    "a traditional prohibition whose breach is believed to bring danger",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "the individuals who keep and perform a community's folklore",
+    "the process by which a person learns the traditions of his or her society"
+   ],
+   "a": 0,
+   "s": "taboo in folklore: a traditional prohibition whose breach is believed to bring danger. The other options describe enculturation, ritual, tradition bearers.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "a riddle is best described as",
+   "o": [
+    "a puzzle in traditional form that tests knowledge and wit",
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a short fixed saying that carries the wisdom of a people",
+    "a long narrative poem about heroic deeds"
+   ],
+   "a": 0,
+   "s": "a riddle: a puzzle in traditional form that tests knowledge and wit. The other options describe a myth, an epic, a proverb.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "an epic is best described as",
+   "o": [
+    "a long narrative poem about heroic deeds",
+    "a story told as true about a person or place in the past",
+    "a traditional story told for instruction and entertainment",
+    "a short fixed saying that carries the wisdom of a people"
+   ],
+   "a": 0,
+   "s": "an epic: a long narrative poem about heroic deeds. The other options describe a folktale, a legend, a proverb.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "cultural revival, as used in engineering drawing, means",
+   "o": [
+    "the use of radio, film and social media to carry traditional material to wide audiences",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the deliberate effort to restore and celebrate a people's traditional heritage",
+    "the reshaping of a traditional story or song for a new medium or audience"
+   ],
+   "a": 2,
+   "s": "cultural revival: the deliberate effort to restore and celebrate a people's traditional heritage. The other options describe a folk group, adaptation of folklore, folklore and the mass media.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "praise poetry, as used in engineering drawing, means",
+   "o": [
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a story told as true about a person or place in the past",
+    "a traditional story told for instruction and entertainment",
+    "the traditional verse that recites and honours the qualities of a person or people"
+   ],
+   "a": 3,
+   "s": "praise poetry: the traditional verse that recites and honours the qualities of a person or people. The other options describe a legend, a myth, a folktale.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes translation of oral texts?",
+   "o": [
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the work of going to a community to record its traditions at first hand",
+    "the writing down of spoken or sung material exactly as performed",
+    "the rendering of a collected performance into another language without losing its sense"
+   ],
+   "a": 3,
+   "s": "translation of oral texts: the rendering of a collected performance into another language without losing its sense. The other options describe research ethics in folklore, fieldwork, transcription.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Folklore in modern society, adaptation of folklore refers to",
+   "o": [
+    "the presentation of traditional performance and craft to visitors as attraction",
+    "the reshaping of a traditional story or song for a new medium or audience",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the use of radio, film and social media to carry traditional material to wide audiences"
+   ],
+   "a": 1,
+   "s": "adaptation of folklore: the reshaping of a traditional story or song for a new medium or audience. The other options describe folklore and tourism, a folk group, folklore and the mass media.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines tradition bearers.",
+   "o": [
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "the individuals who keep and perform a community's folklore",
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the sense of belonging a people derive from their shared traditions"
+   ],
+   "a": 1,
+   "s": "tradition bearers: the individuals who keep and perform a community's folklore. The other options describe ritual, taboo in folklore, cultural identity.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "folklife is best described as",
+   "o": [
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition",
+    "the everyday traditional practices and crafts of a people",
+    "knowledge and culture transmitted by speech rather than by writing"
+   ],
+   "a": 2,
+   "s": "folklife: the everyday traditional practices and crafts of a people. The other options describe the function of folklore, material culture in folklore, oral tradition.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes cultural identity?",
+   "o": [
+    "the sense of belonging a people derive from their shared traditions",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "a traditional prohibition whose breach is believed to bring danger",
+    "the process by which a person learns the traditions of his or her society"
+   ],
+   "a": 0,
+   "s": "cultural identity: the sense of belonging a people derive from their shared traditions. The other options describe taboo in folklore, enculturation, ritual.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines folk music.",
+   "o": [
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the written description of a people's way of life based on close observation",
+    "the songs and instrumental music of a community passed on by tradition",
+    "the analysis of sacred narratives and their meaning in a culture"
+   ],
+   "a": 2,
+   "s": "folk music: the songs and instrumental music of a community passed on by tradition. The other options describe the study of myth, folk dance, ethnography.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the function of folklore?",
+   "o": [
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "knowledge and culture transmitted by speech rather than by writing"
+   ],
+   "a": 2,
+   "s": "the function of folklore: the role folklore plays in teaching, entertaining, warning and holding a community together. The other options describe oral tradition, a folklore genre, a folk group.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "folk music, as used in engineering drawing, means",
+   "o": [
+    "the traditional decorative and craft work of ordinary people",
+    "the songs and instrumental music of a community passed on by tradition",
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the traditional knowledge and practice of healing with plants and other local means"
+   ],
+   "a": 1,
+   "s": "folk music: the songs and instrumental music of a community passed on by tradition. The other options describe folk medicine, folk art, folk dance.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "recording folklore is best described as",
+   "o": [
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the use of audio, video and notes to preserve performances as they happen",
+    "a person in the community who supplies knowledge to the collector",
+    "the work of going to a community to record its traditions at first hand"
+   ],
+   "a": 1,
+   "s": "recording folklore: the use of audio, video and notes to preserve performances as they happen. The other options describe research ethics in folklore, fieldwork, an informant.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "an epic, as used in engineering drawing, means",
+   "o": [
+    "a short fixed saying that carries the wisdom of a people",
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a story told as true about a person or place in the past",
+    "a long narrative poem about heroic deeds"
+   ],
+   "a": 3,
+   "s": "an epic: a long narrative poem about heroic deeds. The other options describe a legend, a myth, a proverb.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "praise poetry is best described as",
+   "o": [
+    "a sacred story explaining the origin of the world, gods or a people",
+    "the traditional verse that recites and honours the qualities of a person or people",
+    "a short fixed saying that carries the wisdom of a people",
+    "a story told as true about a person or place in the past"
+   ],
+   "a": 1,
+   "s": "praise poetry: the traditional verse that recites and honours the qualities of a person or people. The other options describe a legend, a myth, a proverb.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "folklife, as used in engineering drawing, means",
+   "o": [
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad",
+    "the everyday traditional practices and crafts of a people",
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example"
+   ],
+   "a": 1,
+   "s": "folklife: the everyday traditional practices and crafts of a people. The other options describe folklore, a folk group, a folklore genre.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines folklife.",
+   "o": [
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the everyday traditional practices and crafts of a people",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the made objects such as tools, cloth and pottery that carry a people's tradition"
+   ],
+   "a": 1,
+   "s": "folklife: the everyday traditional practices and crafts of a people. The other options describe folklore, material culture in folklore, a folk group.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Folklore and culture, enculturation refers to",
+   "o": [
+    "the process by which a person learns the traditions of his or her society",
+    "the sense of belonging a people derive from their shared traditions",
+    "the individuals who keep and perform a community's folklore",
+    "a set of prescribed actions performed on a solemn or ceremonial occasion"
+   ],
+   "a": 0,
+   "s": "enculturation: the process by which a person learns the traditions of his or her society. The other options describe cultural identity, tradition bearers, ritual.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Collecting folklore in the field, an informant refers to",
+   "o": [
+    "the use of audio, video and notes to preserve performances as they happen",
+    "a person in the community who supplies knowledge to the collector",
+    "the writing down of spoken or sung material exactly as performed",
+    "the work of going to a community to record its traditions at first hand"
+   ],
+   "a": 1,
+   "s": "an informant: a person in the community who supplies knowledge to the collector. The other options describe recording folklore, fieldwork, transcription.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes folk dance?",
+   "o": [
+    "the written description of a people's way of life based on close observation",
+    "the traditional decorative and craft work of ordinary people",
+    "the traditional dance forms performed at ceremonies and festivals",
+    "the analysis of sacred narratives and their meaning in a culture"
+   ],
+   "a": 2,
+   "s": "folk dance: the traditional dance forms performed at ceremonies and festivals. The other options describe ethnography, the study of myth, folk art.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of folklore, oral tradition refers to",
+   "o": [
+    "knowledge and culture transmitted by speech rather than by writing",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the role folklore plays in teaching, entertaining, warning and holding a community together",
+    "any group of people who share a common tradition and pass it on among themselves"
+   ],
+   "a": 0,
+   "s": "oral tradition: knowledge and culture transmitted by speech rather than by writing. The other options describe folklore, a folk group, the function of folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Collecting folklore in the field, recording folklore refers to",
+   "o": [
+    "the use of audio, video and notes to preserve performances as they happen",
+    "the rendering of a collected performance into another language without losing its sense",
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the writing down of spoken or sung material exactly as performed"
+   ],
+   "a": 0,
+   "s": "recording folklore: the use of audio, video and notes to preserve performances as they happen. The other options describe research ethics in folklore, transcription, translation of oral texts.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "folklore is best described as",
+   "o": [
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the everyday traditional practices and crafts of a people",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example",
+    "the role folklore plays in teaching, entertaining, warning and holding a community together"
+   ],
+   "a": 2,
+   "s": "folklore: the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example. The other options describe a folk group, folklife, the function of folklore.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Collecting folklore in the field, transcription refers to",
+   "o": [
+    "the duty to seek consent, give credit and share benefits with the community",
+    "the writing down of spoken or sung material exactly as performed",
+    "the store where collected materials are kept for study",
+    "the work of going to a community to record its traditions at first hand"
+   ],
+   "a": 1,
+   "s": "transcription: the writing down of spoken or sung material exactly as performed. The other options describe fieldwork, research ethics in folklore, a folklore archive.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of folklore, folklore refers to",
+   "o": [
+    "any group of people who share a common tradition and pass it on among themselves",
+    "the everyday traditional practices and crafts of a people",
+    "a recognised type of folklore such as the folktale, proverb, riddle or ballad",
+    "the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example"
+   ],
+   "a": 3,
+   "s": "folklore: the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example. The other options describe a folklore genre, folklife, a folk group.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "folk music is best described as",
+   "o": [
+    "the written description of a people's way of life based on close observation",
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the songs and instrumental music of a community passed on by tradition",
+    "the traditional knowledge and practice of healing with plants and other local means"
+   ],
+   "a": 2,
+   "s": "folk music: the songs and instrumental music of a community passed on by tradition. The other options describe folk medicine, ethnography, folktale classification.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "cultural identity is best described as",
+   "o": [
+    "a set of prescribed actions performed on a solemn or ceremonial occasion",
+    "the individuals who keep and perform a community's folklore",
+    "the sense of belonging a people derive from their shared traditions",
+    "the process by which a person learns the traditions of his or her society"
+   ],
+   "a": 2,
+   "s": "cultural identity: the sense of belonging a people derive from their shared traditions. The other options describe ritual, tradition bearers, enculturation.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a myth?",
+   "o": [
+    "a sacred story explaining the origin of the world, gods or a people",
+    "a long narrative poem about heroic deeds",
+    "a short fixed saying that carries the wisdom of a people",
+    "a puzzle in traditional form that tests knowledge and wit"
+   ],
+   "a": 0,
+   "s": "a myth: a sacred story explaining the origin of the world, gods or a people. The other options describe an epic, a riddle, a proverb.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fields of folklore study, ethnography refers to",
+   "o": [
+    "the written description of a people's way of life based on close observation",
+    "the arrangement of tales into types and motifs so they can be compared across cultures",
+    "the analysis of sacred narratives and their meaning in a culture",
+    "the traditional decorative and craft work of ordinary people"
+   ],
+   "a": 0,
+   "s": "ethnography: the written description of a people's way of life based on close observation. The other options describe folktale classification, folk art, the study of myth.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the songs and instrumental music of a community passed on by tradition” describes which of the following?",
+   "o": [
+    "ethnography",
+    "folktale classification",
+    "folk music",
+    "folk dance"
+   ],
+   "a": 2,
+   "s": "folk music: the songs and instrumental music of a community passed on by tradition.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the individuals who keep and perform a community's folklore”",
+   "o": [
+    "enculturation",
+    "tradition bearers",
+    "worldview in folklore",
+    "cultural identity"
+   ],
+   "a": 1,
+   "s": "tradition bearers: the individuals who keep and perform a community's folklore.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the everyday traditional practices and crafts of a people” describes which of the following?",
+   "o": [
+    "a folk group",
+    "oral tradition",
+    "folklife",
+    "material culture in folklore"
+   ],
+   "a": 2,
+   "s": "folklife: the everyday traditional practices and crafts of a people.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the duty to seek consent, give credit and share benefits with the community.",
+   "o": [
+    "transcription",
+    "research ethics in folklore",
+    "fieldwork",
+    "a folklore archive"
+   ],
+   "a": 1,
+   "s": "research ethics in folklore: the duty to seek consent, give credit and share benefits with the community.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the picture of reality a people's stories and sayings carry.",
+   "o": [
+    "taboo in folklore",
+    "enculturation",
+    "tradition bearers",
+    "worldview in folklore"
+   ],
+   "a": 3,
+   "s": "worldview in folklore: the picture of reality a people's stories and sayings carry.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a person in the community who supplies knowledge to the collector” describes which of the following?",
+   "o": [
+    "fieldwork",
+    "a folklore archive",
+    "an informant",
+    "translation of oral texts"
+   ],
+   "a": 2,
+   "s": "an informant: a person in the community who supplies knowledge to the collector.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the songs and instrumental music of a community passed on by tradition?",
+   "o": [
+    "folk art",
+    "folk dance",
+    "folktale classification",
+    "folk music"
+   ],
+   "a": 3,
+   "s": "folk music: the songs and instrumental music of a community passed on by tradition.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the store where collected materials are kept for study.",
+   "o": [
+    "transcription",
+    "fieldwork",
+    "a folklore archive",
+    "an informant"
+   ],
+   "a": 2,
+   "s": "a folklore archive: the store where collected materials are kept for study.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sacred story explaining the origin of the world, gods or a people”",
+   "o": [
+    "oral literature",
+    "a riddle",
+    "a proverb",
+    "a myth"
+   ],
+   "a": 3,
+   "s": "a myth: a sacred story explaining the origin of the world, gods or a people.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example” describes which of the following?",
+   "o": [
+    "folklife",
+    "folklore",
+    "the function of folklore",
+    "oral tradition"
+   ],
+   "a": 1,
+   "s": "folklore: the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the deliberate effort to restore and celebrate a people's traditional heritage”",
+   "o": [
+    "folklore and tourism",
+    "the decline of oral tradition",
+    "folklore",
+    "cultural revival"
+   ],
+   "a": 3,
+   "s": "cultural revival: the deliberate effort to restore and celebrate a people's traditional heritage.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the arrangement of tales into types and motifs so they can be compared across cultures” describes which of the following?",
+   "o": [
+    "folk dance",
+    "folk medicine",
+    "folktale classification",
+    "ethnography"
+   ],
+   "a": 2,
+   "s": "folktale classification: the arrangement of tales into types and motifs so they can be compared across cultures.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a traditional prohibition whose breach is believed to bring danger” describes which of the following?",
+   "o": [
+    "worldview in folklore",
+    "enculturation",
+    "taboo in folklore",
+    "ritual"
+   ],
+   "a": 2,
+   "s": "taboo in folklore: a traditional prohibition whose breach is believed to bring danger.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a traditional prohibition whose breach is believed to bring danger?",
+   "o": [
+    "ritual",
+    "enculturation",
+    "worldview in folklore",
+    "taboo in folklore"
+   ],
+   "a": 3,
+   "s": "taboo in folklore: a traditional prohibition whose breach is believed to bring danger.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "“a story told as true about a person or place in the past” is the definition of",
+   "o": [
+    "a legend",
+    "a riddle",
+    "a myth",
+    "an epic"
+   ],
+   "a": 0,
+   "s": "a legend: a story told as true about a person or place in the past.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the sense of belonging a people derive from their shared traditions.",
+   "o": [
+    "taboo in folklore",
+    "tradition bearers",
+    "cultural identity",
+    "symbolism in folklore"
+   ],
+   "a": 2,
+   "s": "cultural identity: the sense of belonging a people derive from their shared traditions.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the weakening of oral transmission as schooling and urban life spread” describes which of the following?",
+   "o": [
+    "folklore and the mass media",
+    "folklore and tourism",
+    "the decline of oral tradition",
+    "cultural revival"
+   ],
+   "a": 2,
+   "s": "the decline of oral tradition: the weakening of oral transmission as schooling and urban life spread.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the store where collected materials are kept for study” describes which of the following?",
+   "o": [
+    "recording folklore",
+    "a folklore archive",
+    "transcription",
+    "translation of oral texts"
+   ],
+   "a": 1,
+   "s": "a folklore archive: the store where collected materials are kept for study.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a puzzle in traditional form that tests knowledge and wit.",
+   "o": [
+    "oral literature",
+    "a myth",
+    "a riddle",
+    "a proverb"
+   ],
+   "a": 2,
+   "s": "a riddle: a puzzle in traditional form that tests knowledge and wit.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the use of radio, film and social media to carry traditional material to wide audiences” describes which of the following?",
+   "o": [
+    "folklore",
+    "adaptation of folklore",
+    "the decline of oral tradition",
+    "folklore and the mass media"
+   ],
+   "a": 3,
+   "s": "folklore and the mass media: the use of radio, film and social media to carry traditional material to wide audiences.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the presentation of traditional performance and craft to visitors as attraction”",
+   "o": [
+    "adaptation of folklore",
+    "the decline of oral tradition",
+    "a folk group",
+    "folklore and tourism"
+   ],
+   "a": 3,
+   "s": "folklore and tourism: the presentation of traditional performance and craft to visitors as attraction.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a recognised type of folklore such as the folktale, proverb, riddle or ballad” describes which of the following?",
+   "o": [
+    "a folklore genre",
+    "material culture in folklore",
+    "the function of folklore",
+    "folklore"
+   ],
+   "a": 0,
+   "s": "a folklore genre: a recognised type of folklore such as the folktale, proverb, riddle or ballad.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as any group of people who share a common tradition and pass it on among themselves.",
+   "o": [
+    "folklore",
+    "oral tradition",
+    "material culture in folklore",
+    "a folk group"
+   ],
+   "a": 3,
+   "s": "a folk group: any group of people who share a common tradition and pass it on among themselves.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a sacred story explaining the origin of the world, gods or a people?",
+   "o": [
+    "a myth",
+    "a riddle",
+    "an epic",
+    "oral literature"
+   ],
+   "a": 0,
+   "s": "a myth: a sacred story explaining the origin of the world, gods or a people.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "“a traditional prohibition whose breach is believed to bring danger” is the definition of",
+   "o": [
+    "enculturation",
+    "taboo in folklore",
+    "ritual",
+    "tradition bearers"
+   ],
+   "a": 1,
+   "s": "taboo in folklore: a traditional prohibition whose breach is believed to bring danger.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "“the written description of a people's way of life based on close observation” is the definition of",
+   "o": [
+    "folk music",
+    "folktale classification",
+    "ethnography",
+    "folk medicine"
+   ],
+   "a": 2,
+   "s": "ethnography: the written description of a people's way of life based on close observation.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the rendering of a collected performance into another language without losing its sense” describes which of the following?",
+   "o": [
+    "recording folklore",
+    "translation of oral texts",
+    "a folklore archive",
+    "an informant"
+   ],
+   "a": 1,
+   "s": "translation of oral texts: the rendering of a collected performance into another language without losing its sense.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process by which a person learns the traditions of his or her society”",
+   "o": [
+    "worldview in folklore",
+    "cultural identity",
+    "enculturation",
+    "tradition bearers"
+   ],
+   "a": 2,
+   "s": "enculturation: the process by which a person learns the traditions of his or her society.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the rendering of a collected performance into another language without losing its sense?",
+   "o": [
+    "transcription",
+    "recording folklore",
+    "fieldwork",
+    "translation of oral texts"
+   ],
+   "a": 3,
+   "s": "translation of oral texts: the rendering of a collected performance into another language without losing its sense.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "“the process by which a person learns the traditions of his or her society” is the definition of",
+   "o": [
+    "taboo in folklore",
+    "symbolism in folklore",
+    "tradition bearers",
+    "enculturation"
+   ],
+   "a": 3,
+   "s": "enculturation: the process by which a person learns the traditions of his or her society.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a set of prescribed actions performed on a solemn or ceremonial occasion”",
+   "o": [
+    "symbolism in folklore",
+    "ritual",
+    "cultural identity",
+    "enculturation"
+   ],
+   "a": 1,
+   "s": "ritual: a set of prescribed actions performed on a solemn or ceremonial occasion.",
+   "t": "Folklore and culture",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the role folklore plays in teaching, entertaining, warning and holding a community together”",
+   "o": [
+    "a folklore genre",
+    "folklore",
+    "the function of folklore",
+    "material culture in folklore"
+   ],
+   "a": 2,
+   "s": "the function of folklore: the role folklore plays in teaching, entertaining, warning and holding a community together.",
+   "t": "Meaning and scope of folklore",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the songs and instrumental music of a community passed on by tradition”",
+   "o": [
+    "folktale classification",
+    "folk art",
+    "folk medicine",
+    "folk music"
+   ],
+   "a": 3,
+   "s": "folk music: the songs and instrumental music of a community passed on by tradition.",
+   "t": "Fields of folklore study",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the reshaping of a traditional story or song for a new medium or audience.",
+   "o": [
+    "folklore and tourism",
+    "adaptation of folklore",
+    "cultural revival",
+    "the decline of oral tradition"
+   ],
+   "a": 1,
+   "s": "adaptation of folklore: the reshaping of a traditional story or song for a new medium or audience.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the weakening of oral transmission as schooling and urban life spread”",
+   "o": [
+    "folklore and tourism",
+    "adaptation of folklore",
+    "folklore and the mass media",
+    "the decline of oral tradition"
+   ],
+   "a": 3,
+   "s": "the decline of oral tradition: the weakening of oral transmission as schooling and urban life spread.",
+   "t": "Folklore in modern society",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the writing down of spoken or sung material exactly as performed” describes which of the following?",
+   "o": [
+    "research ethics in folklore",
+    "recording folklore",
+    "transcription",
+    "a folklore archive"
+   ],
+   "a": 2,
+   "s": "transcription: the writing down of spoken or sung material exactly as performed.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the body of spoken compositions such as tales, poems and drama preserved by memory” describes which of the following?",
+   "o": [
+    "a legend",
+    "a folktale",
+    "oral literature",
+    "an epic"
+   ],
+   "a": 2,
+   "s": "oral literature: the body of spoken compositions such as tales, poems and drama preserved by memory.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a story told as true about a person or place in the past.",
+   "o": [
+    "a folktale",
+    "oral literature",
+    "a legend",
+    "a riddle"
+   ],
+   "a": 2,
+   "s": "a legend: a story told as true about a person or place in the past.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the duty to seek consent, give credit and share benefits with the community” describes which of the following?",
+   "o": [
+    "transcription",
+    "an informant",
+    "research ethics in folklore",
+    "fieldwork"
+   ],
+   "a": 2,
+   "s": "research ethics in folklore: the duty to seek consent, give credit and share benefits with the community.",
+   "t": "Collecting folklore in the field",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a traditional story told for instruction and entertainment?",
+   "o": [
+    "an epic",
+    "a riddle",
+    "a folktale",
+    "a legend"
+   ],
+   "a": 2,
+   "s": "a folktale: a traditional story told for instruction and entertainment.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the body of spoken compositions such as tales, poems and drama preserved by memory”",
+   "o": [
+    "a myth",
+    "oral literature",
+    "a legend",
+    "an epic"
+   ],
+   "a": 1,
+   "s": "oral literature: the body of spoken compositions such as tales, poems and drama preserved by memory.",
+   "t": "Folklore as oral literature",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a recognised type of folklore such as the folktale, proverb, riddle or ballad.",
+   "o": [
+    "a folk group",
+    "a folklore genre",
+    "folklife",
+    "material culture in folklore"
+   ],
+   "a": 1,
+   "s": "a folklore genre: a recognised type of folklore such as the folktale, proverb, riddle or ballad.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a person in the community who supplies knowledge to the collector.",
+   "o": [
+    "an informant",
+    "translation of oral texts",
+    "recording folklore",
+    "transcription"
+   ],
+   "a": 0,
+   "s": "an informant: a person in the community who supplies knowledge to the collector.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means knowledge and culture transmitted by speech rather than by writing?",
+   "o": [
+    "a folk group",
+    "oral tradition",
+    "folklore",
+    "a folklore genre"
+   ],
+   "a": 1,
+   "s": "oral tradition: knowledge and culture transmitted by speech rather than by writing.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the presentation of traditional performance and craft to visitors as attraction.",
+   "o": [
+    "the decline of oral tradition",
+    "cultural revival",
+    "adaptation of folklore",
+    "folklore and tourism"
+   ],
+   "a": 3,
+   "s": "folklore and tourism: the presentation of traditional performance and craft to visitors as attraction.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "“the everyday traditional practices and crafts of a people” is the definition of",
+   "o": [
+    "folklore",
+    "material culture in folklore",
+    "a folklore genre",
+    "folklife"
+   ],
+   "a": 3,
+   "s": "folklife: the everyday traditional practices and crafts of a people.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the made objects such as tools, cloth and pottery that carry a people's tradition” describes which of the following?",
+   "o": [
+    "a folk group",
+    "folklife",
+    "material culture in folklore",
+    "the function of folklore"
+   ],
+   "a": 2,
+   "s": "material culture in folklore: the made objects such as tools, cloth and pottery that carry a people's tradition.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the use of radio, film and social media to carry traditional material to wide audiences.",
+   "o": [
+    "adaptation of folklore",
+    "folklore and the mass media",
+    "cultural revival",
+    "a folk group"
+   ],
+   "a": 1,
+   "s": "folklore and the mass media: the use of radio, film and social media to carry traditional material to wide audiences.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the everyday traditional practices and crafts of a people”",
+   "o": [
+    "the function of folklore",
+    "a folk group",
+    "folklore",
+    "folklife"
+   ],
+   "a": 3,
+   "s": "folklife: the everyday traditional practices and crafts of a people.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "“the duty to seek consent, give credit and share benefits with the community” is the definition of",
+   "o": [
+    "recording folklore",
+    "research ethics in folklore",
+    "translation of oral texts",
+    "a folklore archive"
+   ],
+   "a": 1,
+   "s": "research ethics in folklore: the duty to seek consent, give credit and share benefits with the community.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "“knowledge and culture transmitted by speech rather than by writing” is the definition of",
+   "o": [
+    "oral tradition",
+    "a folklore genre",
+    "folklife",
+    "folklore"
+   ],
+   "a": 0,
+   "s": "oral tradition: knowledge and culture transmitted by speech rather than by writing.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "“a recognised type of folklore such as the folktale, proverb, riddle or ballad” is the definition of",
+   "o": [
+    "a folklore genre",
+    "a folk group",
+    "folklife",
+    "material culture in folklore"
+   ],
+   "a": 0,
+   "s": "a folklore genre: a recognised type of folklore such as the folktale, proverb, riddle or ballad.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process by which a person learns the traditions of his or her society” describes which of the following?",
+   "o": [
+    "taboo in folklore",
+    "enculturation",
+    "worldview in folklore",
+    "cultural identity"
+   ],
+   "a": 1,
+   "s": "enculturation: the process by which a person learns the traditions of his or her society.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the rendering of a collected performance into another language without losing its sense.",
+   "o": [
+    "research ethics in folklore",
+    "translation of oral texts",
+    "a folklore archive",
+    "an informant"
+   ],
+   "a": 1,
+   "s": "translation of oral texts: the rendering of a collected performance into another language without losing its sense.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the traditional verse that recites and honours the qualities of a person or people” describes which of the following?",
+   "o": [
+    "a myth",
+    "praise poetry",
+    "a riddle",
+    "a folktale"
+   ],
+   "a": 1,
+   "s": "praise poetry: the traditional verse that recites and honours the qualities of a person or people.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a recognised type of folklore such as the folktale, proverb, riddle or ballad?",
+   "o": [
+    "material culture in folklore",
+    "the function of folklore",
+    "a folklore genre",
+    "folklore"
+   ],
+   "a": 2,
+   "s": "a folklore genre: a recognised type of folklore such as the folktale, proverb, riddle or ballad.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the use of audio, video and notes to preserve performances as they happen.",
+   "o": [
+    "recording folklore",
+    "an informant",
+    "transcription",
+    "translation of oral texts"
+   ],
+   "a": 0,
+   "s": "recording folklore: the use of audio, video and notes to preserve performances as they happen.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a set of prescribed actions performed on a solemn or ceremonial occasion?",
+   "o": [
+    "tradition bearers",
+    "ritual",
+    "worldview in folklore",
+    "cultural identity"
+   ],
+   "a": 1,
+   "s": "ritual: a set of prescribed actions performed on a solemn or ceremonial occasion.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the writing down of spoken or sung material exactly as performed.",
+   "o": [
+    "fieldwork",
+    "transcription",
+    "recording folklore",
+    "research ethics in folklore"
+   ],
+   "a": 1,
+   "s": "transcription: the writing down of spoken or sung material exactly as performed.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the body of spoken compositions such as tales, poems and drama preserved by memory?",
+   "o": [
+    "a folktale",
+    "a myth",
+    "a legend",
+    "oral literature"
+   ],
+   "a": 3,
+   "s": "oral literature: the body of spoken compositions such as tales, poems and drama preserved by memory.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the deliberate effort to restore and celebrate a people's traditional heritage” describes which of the following?",
+   "o": [
+    "the decline of oral tradition",
+    "a folk group",
+    "cultural revival",
+    "folklore and the mass media"
+   ],
+   "a": 2,
+   "s": "cultural revival: the deliberate effort to restore and celebrate a people's traditional heritage.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the written description of a people's way of life based on close observation” describes which of the following?",
+   "o": [
+    "folk art",
+    "ethnography",
+    "the study of myth",
+    "folk medicine"
+   ],
+   "a": 1,
+   "s": "ethnography: the written description of a people's way of life based on close observation.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "“the analysis of sacred narratives and their meaning in a culture” is the definition of",
+   "o": [
+    "folk music",
+    "folk dance",
+    "the study of myth",
+    "folktale classification"
+   ],
+   "a": 2,
+   "s": "the study of myth: the analysis of sacred narratives and their meaning in a culture.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the individuals who keep and perform a community's folklore?",
+   "o": [
+    "tradition bearers",
+    "taboo in folklore",
+    "cultural identity",
+    "ritual"
+   ],
+   "a": 0,
+   "s": "tradition bearers: the individuals who keep and perform a community's folklore.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the arrangement of tales into types and motifs so they can be compared across cultures” is the definition of",
+   "o": [
+    "folk dance",
+    "folktale classification",
+    "folk medicine",
+    "ethnography"
+   ],
+   "a": 1,
+   "s": "folktale classification: the arrangement of tales into types and motifs so they can be compared across cultures.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the duty to seek consent, give credit and share benefits with the community?",
+   "o": [
+    "research ethics in folklore",
+    "an informant",
+    "translation of oral texts",
+    "transcription"
+   ],
+   "a": 0,
+   "s": "research ethics in folklore: the duty to seek consent, give credit and share benefits with the community.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the written description of a people's way of life based on close observation”",
+   "o": [
+    "folk music",
+    "folktale classification",
+    "ethnography",
+    "folk medicine"
+   ],
+   "a": 2,
+   "s": "ethnography: the written description of a people's way of life based on close observation.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "“the work of going to a community to record its traditions at first hand” is the definition of",
+   "o": [
+    "transcription",
+    "fieldwork",
+    "translation of oral texts",
+    "research ethics in folklore"
+   ],
+   "a": 1,
+   "s": "fieldwork: the work of going to a community to record its traditions at first hand.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "“the traditional knowledge and practice of healing with plants and other local means” is the definition of",
+   "o": [
+    "ethnography",
+    "folk medicine",
+    "the study of myth",
+    "folk dance"
+   ],
+   "a": 1,
+   "s": "folk medicine: the traditional knowledge and practice of healing with plants and other local means.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a traditional story told for instruction and entertainment”",
+   "o": [
+    "a myth",
+    "a riddle",
+    "a folktale",
+    "a legend"
+   ],
+   "a": 2,
+   "s": "a folktale: a traditional story told for instruction and entertainment.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "“the individuals who keep and perform a community's folklore” is the definition of",
+   "o": [
+    "worldview in folklore",
+    "symbolism in folklore",
+    "taboo in folklore",
+    "tradition bearers"
+   ],
+   "a": 3,
+   "s": "tradition bearers: the individuals who keep and perform a community's folklore.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the rendering of a collected performance into another language without losing its sense” is the definition of",
+   "o": [
+    "an informant",
+    "recording folklore",
+    "fieldwork",
+    "translation of oral texts"
+   ],
+   "a": 3,
+   "s": "translation of oral texts: the rendering of a collected performance into another language without losing its sense.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example”",
+   "o": [
+    "oral tradition",
+    "a folklore genre",
+    "a folk group",
+    "folklore"
+   ],
+   "a": 3,
+   "s": "folklore: the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reshaping of a traditional story or song for a new medium or audience”",
+   "o": [
+    "folklore and the mass media",
+    "adaptation of folklore",
+    "the decline of oral tradition",
+    "cultural revival"
+   ],
+   "a": 1,
+   "s": "adaptation of folklore: the reshaping of a traditional story or song for a new medium or audience.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "“the traditional verse that recites and honours the qualities of a person or people” is the definition of",
+   "o": [
+    "praise poetry",
+    "oral literature",
+    "a riddle",
+    "a folktale"
+   ],
+   "a": 0,
+   "s": "praise poetry: the traditional verse that recites and honours the qualities of a person or people.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "“the store where collected materials are kept for study” is the definition of",
+   "o": [
+    "an informant",
+    "a folklore archive",
+    "transcription",
+    "translation of oral texts"
+   ],
+   "a": 1,
+   "s": "a folklore archive: the store where collected materials are kept for study.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the work of going to a community to record its traditions at first hand?",
+   "o": [
+    "transcription",
+    "fieldwork",
+    "translation of oral texts",
+    "a folklore archive"
+   ],
+   "a": 1,
+   "s": "fieldwork: the work of going to a community to record its traditions at first hand.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the writing down of spoken or sung material exactly as performed”",
+   "o": [
+    "translation of oral texts",
+    "fieldwork",
+    "transcription",
+    "an informant"
+   ],
+   "a": 2,
+   "s": "transcription: the writing down of spoken or sung material exactly as performed.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "“the deliberate effort to restore and celebrate a people's traditional heritage” is the definition of",
+   "o": [
+    "cultural revival",
+    "folklore and tourism",
+    "adaptation of folklore",
+    "the decline of oral tradition"
+   ],
+   "a": 0,
+   "s": "cultural revival: the deliberate effort to restore and celebrate a people's traditional heritage.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the store where collected materials are kept for study?",
+   "o": [
+    "a folklore archive",
+    "fieldwork",
+    "transcription",
+    "recording folklore"
+   ],
+   "a": 0,
+   "s": "a folklore archive: the store where collected materials are kept for study.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a recognised type of folklore such as the folktale, proverb, riddle or ballad”",
+   "o": [
+    "the function of folklore",
+    "folklore",
+    "oral tradition",
+    "a folklore genre"
+   ],
+   "a": 3,
+   "s": "a folklore genre: a recognised type of folklore such as the folktale, proverb, riddle or ballad.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of objects and actions to stand for deeper meanings”",
+   "o": [
+    "symbolism in folklore",
+    "worldview in folklore",
+    "enculturation",
+    "ritual"
+   ],
+   "a": 0,
+   "s": "symbolism in folklore: the use of objects and actions to stand for deeper meanings.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the picture of reality a people's stories and sayings carry?",
+   "o": [
+    "cultural identity",
+    "enculturation",
+    "worldview in folklore",
+    "taboo in folklore"
+   ],
+   "a": 2,
+   "s": "worldview in folklore: the picture of reality a people's stories and sayings carry.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a long narrative poem about heroic deeds?",
+   "o": [
+    "a proverb",
+    "oral literature",
+    "a folktale",
+    "an epic"
+   ],
+   "a": 3,
+   "s": "an epic: a long narrative poem about heroic deeds.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "“the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example” is the definition of",
+   "o": [
+    "folklife",
+    "folklore",
+    "a folk group",
+    "a folklore genre"
+   ],
+   "a": 1,
+   "s": "folklore: the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the songs and instrumental music of a community passed on by tradition.",
+   "o": [
+    "folk music",
+    "ethnography",
+    "folk dance",
+    "folk art"
+   ],
+   "a": 0,
+   "s": "folk music: the songs and instrumental music of a community passed on by tradition.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “knowledge and culture transmitted by speech rather than by writing”",
+   "o": [
+    "folklife",
+    "oral tradition",
+    "the function of folklore",
+    "a folklore genre"
+   ],
+   "a": 1,
+   "s": "oral tradition: knowledge and culture transmitted by speech rather than by writing.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a person in the community who supplies knowledge to the collector”",
+   "o": [
+    "a folklore archive",
+    "an informant",
+    "transcription",
+    "research ethics in folklore"
+   ],
+   "a": 1,
+   "s": "an informant: a person in the community who supplies knowledge to the collector.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a sacred story explaining the origin of the world, gods or a people.",
+   "o": [
+    "a riddle",
+    "a proverb",
+    "oral literature",
+    "a myth"
+   ],
+   "a": 3,
+   "s": "a myth: a sacred story explaining the origin of the world, gods or a people.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of radio, film and social media to carry traditional material to wide audiences”",
+   "o": [
+    "adaptation of folklore",
+    "folklore and tourism",
+    "folklore and the mass media",
+    "a folk group"
+   ],
+   "a": 2,
+   "s": "folklore and the mass media: the use of radio, film and social media to carry traditional material to wide audiences.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the analysis of sacred narratives and their meaning in a culture.",
+   "o": [
+    "folktale classification",
+    "folk dance",
+    "folk medicine",
+    "the study of myth"
+   ],
+   "a": 3,
+   "s": "the study of myth: the analysis of sacred narratives and their meaning in a culture.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the work of going to a community to record its traditions at first hand.",
+   "o": [
+    "fieldwork",
+    "a folklore archive",
+    "transcription",
+    "research ethics in folklore"
+   ],
+   "a": 0,
+   "s": "fieldwork: the work of going to a community to record its traditions at first hand.",
+   "t": "Collecting folklore in the field",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the traditional verse that recites and honours the qualities of a person or people?",
+   "o": [
+    "a myth",
+    "praise poetry",
+    "oral literature",
+    "a folktale"
+   ],
+   "a": 1,
+   "s": "praise poetry: the traditional verse that recites and honours the qualities of a person or people.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the traditional verse that recites and honours the qualities of a person or people”",
+   "o": [
+    "praise poetry",
+    "oral literature",
+    "a legend",
+    "a myth"
+   ],
+   "a": 0,
+   "s": "praise poetry: the traditional verse that recites and honours the qualities of a person or people.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "“the made objects such as tools, cloth and pottery that carry a people's tradition” is the definition of",
+   "o": [
+    "the function of folklore",
+    "folklore",
+    "material culture in folklore",
+    "a folk group"
+   ],
+   "a": 2,
+   "s": "material culture in folklore: the made objects such as tools, cloth and pottery that carry a people's tradition.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the body of spoken compositions such as tales, poems and drama preserved by memory.",
+   "o": [
+    "a legend",
+    "a proverb",
+    "oral literature",
+    "a riddle"
+   ],
+   "a": 2,
+   "s": "oral literature: the body of spoken compositions such as tales, poems and drama preserved by memory.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a puzzle in traditional form that tests knowledge and wit?",
+   "o": [
+    "a riddle",
+    "a legend",
+    "a folktale",
+    "a myth"
+   ],
+   "a": 0,
+   "s": "a riddle: a puzzle in traditional form that tests knowledge and wit.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the traditional decorative and craft work of ordinary people.",
+   "o": [
+    "folk art",
+    "folktale classification",
+    "the study of myth",
+    "ethnography"
+   ],
+   "a": 0,
+   "s": "folk art: the traditional decorative and craft work of ordinary people.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a traditional story told for instruction and entertainment.",
+   "o": [
+    "a legend",
+    "a proverb",
+    "a folktale",
+    "oral literature"
+   ],
+   "a": 2,
+   "s": "a folktale: a traditional story told for instruction and entertainment.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a long narrative poem about heroic deeds” describes which of the following?",
+   "o": [
+    "oral literature",
+    "a legend",
+    "a proverb",
+    "an epic"
+   ],
+   "a": 3,
+   "s": "an epic: a long narrative poem about heroic deeds.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the analysis of sacred narratives and their meaning in a culture”",
+   "o": [
+    "the study of myth",
+    "folk medicine",
+    "folktale classification",
+    "folk dance"
+   ],
+   "a": 0,
+   "s": "the study of myth: the analysis of sacred narratives and their meaning in a culture.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process by which a person learns the traditions of his or her society.",
+   "o": [
+    "cultural identity",
+    "enculturation",
+    "ritual",
+    "tradition bearers"
+   ],
+   "a": 1,
+   "s": "enculturation: the process by which a person learns the traditions of his or her society.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process by which a person learns the traditions of his or her society?",
+   "o": [
+    "enculturation",
+    "symbolism in folklore",
+    "tradition bearers",
+    "taboo in folklore"
+   ],
+   "a": 0,
+   "s": "enculturation: the process by which a person learns the traditions of his or her society.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the body of spoken compositions such as tales, poems and drama preserved by memory” is the definition of",
+   "o": [
+    "a riddle",
+    "a folktale",
+    "oral literature",
+    "a myth"
+   ],
+   "a": 2,
+   "s": "oral literature: the body of spoken compositions such as tales, poems and drama preserved by memory.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "“the weakening of oral transmission as schooling and urban life spread” is the definition of",
+   "o": [
+    "folklore and the mass media",
+    "folklore",
+    "the decline of oral tradition",
+    "cultural revival"
+   ],
+   "a": 2,
+   "s": "the decline of oral tradition: the weakening of oral transmission as schooling and urban life spread.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the made objects such as tools, cloth and pottery that carry a people's tradition?",
+   "o": [
+    "material culture in folklore",
+    "oral tradition",
+    "a folk group",
+    "folklore"
+   ],
+   "a": 0,
+   "s": "material culture in folklore: the made objects such as tools, cloth and pottery that carry a people's tradition.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the traditional dance forms performed at ceremonies and festivals?",
+   "o": [
+    "folk medicine",
+    "folktale classification",
+    "folk art",
+    "folk dance"
+   ],
+   "a": 3,
+   "s": "folk dance: the traditional dance forms performed at ceremonies and festivals.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "“the traditional dance forms performed at ceremonies and festivals” is the definition of",
+   "o": [
+    "folk medicine",
+    "folk art",
+    "the study of myth",
+    "folk dance"
+   ],
+   "a": 3,
+   "s": "folk dance: the traditional dance forms performed at ceremonies and festivals.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a short fixed saying that carries the wisdom of a people.",
+   "o": [
+    "a proverb",
+    "a riddle",
+    "an epic",
+    "a folktale"
+   ],
+   "a": 0,
+   "s": "a proverb: a short fixed saying that carries the wisdom of a people.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “knowledge and culture transmitted by speech rather than by writing” describes which of the following?",
+   "o": [
+    "folklife",
+    "oral tradition",
+    "a folklore genre",
+    "the function of folklore"
+   ],
+   "a": 1,
+   "s": "oral tradition: knowledge and culture transmitted by speech rather than by writing.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a traditional prohibition whose breach is believed to bring danger”",
+   "o": [
+    "enculturation",
+    "ritual",
+    "worldview in folklore",
+    "taboo in folklore"
+   ],
+   "a": 3,
+   "s": "taboo in folklore: a traditional prohibition whose breach is believed to bring danger.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the traditional knowledge and practice of healing with plants and other local means?",
+   "o": [
+    "folk dance",
+    "folktale classification",
+    "folk medicine",
+    "the study of myth"
+   ],
+   "a": 2,
+   "s": "folk medicine: the traditional knowledge and practice of healing with plants and other local means.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the written description of a people's way of life based on close observation.",
+   "o": [
+    "folk medicine",
+    "ethnography",
+    "folktale classification",
+    "folk dance"
+   ],
+   "a": 1,
+   "s": "ethnography: the written description of a people's way of life based on close observation.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example.",
+   "o": [
+    "folklore",
+    "the function of folklore",
+    "material culture in folklore",
+    "a folklore genre"
+   ],
+   "a": 0,
+   "s": "folklore: the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the use of objects and actions to stand for deeper meanings.",
+   "o": [
+    "tradition bearers",
+    "symbolism in folklore",
+    "ritual",
+    "worldview in folklore"
+   ],
+   "a": 1,
+   "s": "symbolism in folklore: the use of objects and actions to stand for deeper meanings.",
+   "t": "Folklore and culture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the traditional dance forms performed at ceremonies and festivals”",
+   "o": [
+    "folktale classification",
+    "folk art",
+    "the study of myth",
+    "folk dance"
+   ],
+   "a": 3,
+   "s": "folk dance: the traditional dance forms performed at ceremonies and festivals.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the weakening of oral transmission as schooling and urban life spread.",
+   "o": [
+    "adaptation of folklore",
+    "folklore",
+    "the decline of oral tradition",
+    "folklore and the mass media"
+   ],
+   "a": 2,
+   "s": "the decline of oral tradition: the weakening of oral transmission as schooling and urban life spread.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "“a traditional story told for instruction and entertainment” is the definition of",
+   "o": [
+    "an epic",
+    "a legend",
+    "a myth",
+    "a folktale"
+   ],
+   "a": 3,
+   "s": "a folktale: a traditional story told for instruction and entertainment.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the traditional decorative and craft work of ordinary people”",
+   "o": [
+    "folk dance",
+    "folk art",
+    "folk medicine",
+    "folk music"
+   ],
+   "a": 1,
+   "s": "folk art: the traditional decorative and craft work of ordinary people.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the deliberate effort to restore and celebrate a people's traditional heritage.",
+   "o": [
+    "adaptation of folklore",
+    "a folk group",
+    "the decline of oral tradition",
+    "cultural revival"
+   ],
+   "a": 3,
+   "s": "cultural revival: the deliberate effort to restore and celebrate a people's traditional heritage.",
+   "t": "Folklore in modern society",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the role folklore plays in teaching, entertaining, warning and holding a community together.",
+   "o": [
+    "a folklore genre",
+    "folklore",
+    "folklife",
+    "the function of folklore"
+   ],
+   "a": 3,
+   "s": "the function of folklore: the role folklore plays in teaching, entertaining, warning and holding a community together.",
+   "t": "Meaning and scope of folklore",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a long narrative poem about heroic deeds.",
+   "o": [
+    "a proverb",
+    "a legend",
+    "oral literature",
+    "an epic"
+   ],
+   "a": 3,
+   "s": "an epic: a long narrative poem about heroic deeds.",
+   "t": "Folklore as oral literature",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the traditional decorative and craft work of ordinary people” describes which of the following?",
+   "o": [
+    "folk art",
+    "folk dance",
+    "ethnography",
+    "folk music"
+   ],
+   "a": 0,
+   "s": "folk art: the traditional decorative and craft work of ordinary people.",
+   "t": "Fields of folklore study",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of objects and actions to stand for deeper meanings?",
+   "o": [
+    "ritual",
+    "taboo in folklore",
+    "symbolism in folklore",
+    "enculturation"
+   ],
+   "a": 2,
+   "s": "symbolism in folklore: the use of objects and actions to stand for deeper meanings.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement of tales into types and motifs so they can be compared across cultures.",
+   "o": [
+    "folk dance",
+    "folk art",
+    "folktale classification",
+    "ethnography"
+   ],
+   "a": 2,
+   "s": "folktale classification: the arrangement of tales into types and motifs so they can be compared across cultures.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of tales into types and motifs so they can be compared across cultures”",
+   "o": [
+    "folktale classification",
+    "the study of myth",
+    "folk music",
+    "ethnography"
+   ],
+   "a": 0,
+   "s": "folktale classification: the arrangement of tales into types and motifs so they can be compared across cultures.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the work of going to a community to record its traditions at first hand”",
+   "o": [
+    "fieldwork",
+    "translation of oral texts",
+    "recording folklore",
+    "transcription"
+   ],
+   "a": 0,
+   "s": "fieldwork: the work of going to a community to record its traditions at first hand.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a long narrative poem about heroic deeds”",
+   "o": [
+    "an epic",
+    "oral literature",
+    "a folktale",
+    "a riddle"
+   ],
+   "a": 0,
+   "s": "an epic: a long narrative poem about heroic deeds.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a set of prescribed actions performed on a solemn or ceremonial occasion” is the definition of",
+   "o": [
+    "tradition bearers",
+    "cultural identity",
+    "symbolism in folklore",
+    "ritual"
+   ],
+   "a": 3,
+   "s": "ritual: a set of prescribed actions performed on a solemn or ceremonial occasion.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the presentation of traditional performance and craft to visitors as attraction?",
+   "o": [
+    "adaptation of folklore",
+    "a folk group",
+    "folklore",
+    "folklore and tourism"
+   ],
+   "a": 3,
+   "s": "folklore and tourism: the presentation of traditional performance and craft to visitors as attraction.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the made objects such as tools, cloth and pottery that carry a people's tradition”",
+   "o": [
+    "the function of folklore",
+    "oral tradition",
+    "material culture in folklore",
+    "a folk group"
+   ],
+   "a": 2,
+   "s": "material culture in folklore: the made objects such as tools, cloth and pottery that carry a people's tradition.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the traditional knowledge and practice of healing with plants and other local means.",
+   "o": [
+    "folk dance",
+    "folktale classification",
+    "folk art",
+    "folk medicine"
+   ],
+   "a": 3,
+   "s": "folk medicine: the traditional knowledge and practice of healing with plants and other local means.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of audio, video and notes to preserve performances as they happen” is the definition of",
+   "o": [
+    "recording folklore",
+    "fieldwork",
+    "translation of oral texts",
+    "transcription"
+   ],
+   "a": 0,
+   "s": "recording folklore: the use of audio, video and notes to preserve performances as they happen.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the role folklore plays in teaching, entertaining, warning and holding a community together” is the definition of",
+   "o": [
+    "oral tradition",
+    "material culture in folklore",
+    "the function of folklore",
+    "folklife"
+   ],
+   "a": 2,
+   "s": "the function of folklore: the role folklore plays in teaching, entertaining, warning and holding a community together.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a short fixed saying that carries the wisdom of a people”",
+   "o": [
+    "a myth",
+    "a proverb",
+    "an epic",
+    "oral literature"
+   ],
+   "a": 1,
+   "s": "a proverb: a short fixed saying that carries the wisdom of a people.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a person in the community who supplies knowledge to the collector” is the definition of",
+   "o": [
+    "a folklore archive",
+    "translation of oral texts",
+    "fieldwork",
+    "an informant"
+   ],
+   "a": 3,
+   "s": "an informant: a person in the community who supplies knowledge to the collector.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example?",
+   "o": [
+    "oral tradition",
+    "a folk group",
+    "folklore",
+    "a folklore genre"
+   ],
+   "a": 2,
+   "s": "folklore: the traditional beliefs, stories, songs and customs passed on among a people by word of mouth and example.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "“any group of people who share a common tradition and pass it on among themselves” is the definition of",
+   "o": [
+    "the function of folklore",
+    "a folk group",
+    "folklife",
+    "material culture in folklore"
+   ],
+   "a": 1,
+   "s": "a folk group: any group of people who share a common tradition and pass it on among themselves.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the picture of reality a people's stories and sayings carry”",
+   "o": [
+    "taboo in folklore",
+    "worldview in folklore",
+    "ritual",
+    "enculturation"
+   ],
+   "a": 1,
+   "s": "worldview in folklore: the picture of reality a people's stories and sayings carry.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the everyday traditional practices and crafts of a people.",
+   "o": [
+    "folklife",
+    "a folklore genre",
+    "material culture in folklore",
+    "the function of folklore"
+   ],
+   "a": 0,
+   "s": "folklife: the everyday traditional practices and crafts of a people.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of objects and actions to stand for deeper meanings” describes which of the following?",
+   "o": [
+    "cultural identity",
+    "ritual",
+    "tradition bearers",
+    "symbolism in folklore"
+   ],
+   "a": 3,
+   "s": "symbolism in folklore: the use of objects and actions to stand for deeper meanings.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the role folklore plays in teaching, entertaining, warning and holding a community together?",
+   "o": [
+    "the function of folklore",
+    "oral tradition",
+    "a folklore genre",
+    "folklore"
+   ],
+   "a": 0,
+   "s": "the function of folklore: the role folklore plays in teaching, entertaining, warning and holding a community together.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the deliberate effort to restore and celebrate a people's traditional heritage?",
+   "o": [
+    "adaptation of folklore",
+    "folklore",
+    "cultural revival",
+    "the decline of oral tradition"
+   ],
+   "a": 2,
+   "s": "cultural revival: the deliberate effort to restore and celebrate a people's traditional heritage.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the duty to seek consent, give credit and share benefits with the community”",
+   "o": [
+    "recording folklore",
+    "a folklore archive",
+    "fieldwork",
+    "research ethics in folklore"
+   ],
+   "a": 3,
+   "s": "research ethics in folklore: the duty to seek consent, give credit and share benefits with the community.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a set of prescribed actions performed on a solemn or ceremonial occasion” describes which of the following?",
+   "o": [
+    "enculturation",
+    "tradition bearers",
+    "cultural identity",
+    "ritual"
+   ],
+   "a": 3,
+   "s": "ritual: a set of prescribed actions performed on a solemn or ceremonial occasion.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a short fixed saying that carries the wisdom of a people?",
+   "o": [
+    "oral literature",
+    "a myth",
+    "a proverb",
+    "a riddle"
+   ],
+   "a": 2,
+   "s": "a proverb: a short fixed saying that carries the wisdom of a people.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the traditional knowledge and practice of healing with plants and other local means” describes which of the following?",
+   "o": [
+    "ethnography",
+    "the study of myth",
+    "folk medicine",
+    "folk dance"
+   ],
+   "a": 2,
+   "s": "folk medicine: the traditional knowledge and practice of healing with plants and other local means.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the everyday traditional practices and crafts of a people?",
+   "o": [
+    "material culture in folklore",
+    "the function of folklore",
+    "a folk group",
+    "folklife"
+   ],
+   "a": 3,
+   "s": "folklife: the everyday traditional practices and crafts of a people.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the sense of belonging a people derive from their shared traditions”",
+   "o": [
+    "tradition bearers",
+    "taboo in folklore",
+    "ritual",
+    "cultural identity"
+   ],
+   "a": 3,
+   "s": "cultural identity: the sense of belonging a people derive from their shared traditions.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the presentation of traditional performance and craft to visitors as attraction” is the definition of",
+   "o": [
+    "cultural revival",
+    "folklore",
+    "adaptation of folklore",
+    "folklore and tourism"
+   ],
+   "a": 3,
+   "s": "folklore and tourism: the presentation of traditional performance and craft to visitors as attraction.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a puzzle in traditional form that tests knowledge and wit” is the definition of",
+   "o": [
+    "a riddle",
+    "a legend",
+    "a proverb",
+    "a folktale"
+   ],
+   "a": 0,
+   "s": "a riddle: a puzzle in traditional form that tests knowledge and wit.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the role folklore plays in teaching, entertaining, warning and holding a community together” describes which of the following?",
+   "o": [
+    "a folklore genre",
+    "the function of folklore",
+    "folklore",
+    "folklife"
+   ],
+   "a": 1,
+   "s": "the function of folklore: the role folklore plays in teaching, entertaining, warning and holding a community together.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the individuals who keep and perform a community's folklore.",
+   "o": [
+    "taboo in folklore",
+    "tradition bearers",
+    "enculturation",
+    "ritual"
+   ],
+   "a": 1,
+   "s": "tradition bearers: the individuals who keep and perform a community's folklore.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the writing down of spoken or sung material exactly as performed?",
+   "o": [
+    "translation of oral texts",
+    "research ethics in folklore",
+    "fieldwork",
+    "transcription"
+   ],
+   "a": 3,
+   "s": "transcription: the writing down of spoken or sung material exactly as performed.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the reshaping of a traditional story or song for a new medium or audience” is the definition of",
+   "o": [
+    "cultural revival",
+    "adaptation of folklore",
+    "a folk group",
+    "folklore and the mass media"
+   ],
+   "a": 1,
+   "s": "adaptation of folklore: the reshaping of a traditional story or song for a new medium or audience.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the traditional verse that recites and honours the qualities of a person or people.",
+   "o": [
+    "oral literature",
+    "a folktale",
+    "a myth",
+    "praise poetry"
+   ],
+   "a": 3,
+   "s": "praise poetry: the traditional verse that recites and honours the qualities of a person or people.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a story told as true about a person or place in the past” describes which of the following?",
+   "o": [
+    "a legend",
+    "oral literature",
+    "a myth",
+    "a proverb"
+   ],
+   "a": 0,
+   "s": "a legend: a story told as true about a person or place in the past.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a story told as true about a person or place in the past”",
+   "o": [
+    "a folktale",
+    "a proverb",
+    "a legend",
+    "a myth"
+   ],
+   "a": 2,
+   "s": "a legend: a story told as true about a person or place in the past.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the individuals who keep and perform a community's folklore” describes which of the following?",
+   "o": [
+    "symbolism in folklore",
+    "tradition bearers",
+    "worldview in folklore",
+    "cultural identity"
+   ],
+   "a": 1,
+   "s": "tradition bearers: the individuals who keep and perform a community's folklore.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a sacred story explaining the origin of the world, gods or a people” is the definition of",
+   "o": [
+    "an epic",
+    "a folktale",
+    "a riddle",
+    "a myth"
+   ],
+   "a": 3,
+   "s": "a myth: a sacred story explaining the origin of the world, gods or a people.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the traditional dance forms performed at ceremonies and festivals.",
+   "o": [
+    "ethnography",
+    "folk music",
+    "folktale classification",
+    "folk dance"
+   ],
+   "a": 3,
+   "s": "folk dance: the traditional dance forms performed at ceremonies and festivals.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “any group of people who share a common tradition and pass it on among themselves”",
+   "o": [
+    "oral tradition",
+    "a folk group",
+    "the function of folklore",
+    "folklore"
+   ],
+   "a": 1,
+   "s": "a folk group: any group of people who share a common tradition and pass it on among themselves.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a puzzle in traditional form that tests knowledge and wit” describes which of the following?",
+   "o": [
+    "a folktale",
+    "oral literature",
+    "a proverb",
+    "a riddle"
+   ],
+   "a": 3,
+   "s": "a riddle: a puzzle in traditional form that tests knowledge and wit.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the analysis of sacred narratives and their meaning in a culture?",
+   "o": [
+    "the study of myth",
+    "folk medicine",
+    "folktale classification",
+    "folk dance"
+   ],
+   "a": 0,
+   "s": "the study of myth: the analysis of sacred narratives and their meaning in a culture.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the picture of reality a people's stories and sayings carry” is the definition of",
+   "o": [
+    "cultural identity",
+    "enculturation",
+    "tradition bearers",
+    "worldview in folklore"
+   ],
+   "a": 3,
+   "s": "worldview in folklore: the picture of reality a people's stories and sayings carry.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the written description of a people's way of life based on close observation?",
+   "o": [
+    "folk art",
+    "the study of myth",
+    "ethnography",
+    "folk music"
+   ],
+   "a": 2,
+   "s": "ethnography: the written description of a people's way of life based on close observation.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of audio, video and notes to preserve performances as they happen?",
+   "o": [
+    "transcription",
+    "research ethics in folklore",
+    "an informant",
+    "recording folklore"
+   ],
+   "a": 3,
+   "s": "recording folklore: the use of audio, video and notes to preserve performances as they happen.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the sense of belonging a people derive from their shared traditions?",
+   "o": [
+    "taboo in folklore",
+    "cultural identity",
+    "symbolism in folklore",
+    "worldview in folklore"
+   ],
+   "a": 1,
+   "s": "cultural identity: the sense of belonging a people derive from their shared traditions.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a short fixed saying that carries the wisdom of a people” is the definition of",
+   "o": [
+    "an epic",
+    "oral literature",
+    "a myth",
+    "a proverb"
+   ],
+   "a": 3,
+   "s": "a proverb: a short fixed saying that carries the wisdom of a people.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a traditional prohibition whose breach is believed to bring danger.",
+   "o": [
+    "tradition bearers",
+    "taboo in folklore",
+    "symbolism in folklore",
+    "ritual"
+   ],
+   "a": 1,
+   "s": "taboo in folklore: a traditional prohibition whose breach is believed to bring danger.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the store where collected materials are kept for study”",
+   "o": [
+    "translation of oral texts",
+    "research ethics in folklore",
+    "a folklore archive",
+    "transcription"
+   ],
+   "a": 2,
+   "s": "a folklore archive: the store where collected materials are kept for study.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of radio, film and social media to carry traditional material to wide audiences?",
+   "o": [
+    "folklore and tourism",
+    "folklore",
+    "folklore and the mass media",
+    "the decline of oral tradition"
+   ],
+   "a": 2,
+   "s": "folklore and the mass media: the use of radio, film and social media to carry traditional material to wide audiences.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of radio, film and social media to carry traditional material to wide audiences” is the definition of",
+   "o": [
+    "cultural revival",
+    "the decline of oral tradition",
+    "a folk group",
+    "folklore and the mass media"
+   ],
+   "a": 3,
+   "s": "folklore and the mass media: the use of radio, film and social media to carry traditional material to wide audiences.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a set of prescribed actions performed on a solemn or ceremonial occasion.",
+   "o": [
+    "worldview in folklore",
+    "ritual",
+    "tradition bearers",
+    "taboo in folklore"
+   ],
+   "a": 1,
+   "s": "ritual: a set of prescribed actions performed on a solemn or ceremonial occasion.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the analysis of sacred narratives and their meaning in a culture” describes which of the following?",
+   "o": [
+    "folktale classification",
+    "folk art",
+    "folk music",
+    "the study of myth"
+   ],
+   "a": 3,
+   "s": "the study of myth: the analysis of sacred narratives and their meaning in a culture.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a short fixed saying that carries the wisdom of a people” describes which of the following?",
+   "o": [
+    "a proverb",
+    "oral literature",
+    "a legend",
+    "an epic"
+   ],
+   "a": 0,
+   "s": "a proverb: a short fixed saying that carries the wisdom of a people.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a traditional story told for instruction and entertainment” describes which of the following?",
+   "o": [
+    "an epic",
+    "a myth",
+    "a folktale",
+    "a legend"
+   ],
+   "a": 2,
+   "s": "a folktale: a traditional story told for instruction and entertainment.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a sacred story explaining the origin of the world, gods or a people” describes which of the following?",
+   "o": [
+    "a riddle",
+    "a myth",
+    "an epic",
+    "a folktale"
+   ],
+   "a": 1,
+   "s": "a myth: a sacred story explaining the origin of the world, gods or a people.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the weakening of oral transmission as schooling and urban life spread?",
+   "o": [
+    "folklore",
+    "the decline of oral tradition",
+    "a folk group",
+    "folklore and the mass media"
+   ],
+   "a": 1,
+   "s": "the decline of oral tradition: the weakening of oral transmission as schooling and urban life spread.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the writing down of spoken or sung material exactly as performed” is the definition of",
+   "o": [
+    "fieldwork",
+    "a folklore archive",
+    "translation of oral texts",
+    "transcription"
+   ],
+   "a": 3,
+   "s": "transcription: the writing down of spoken or sung material exactly as performed.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the traditional decorative and craft work of ordinary people” is the definition of",
+   "o": [
+    "the study of myth",
+    "folk art",
+    "folktale classification",
+    "folk medicine"
+   ],
+   "a": 1,
+   "s": "folk art: the traditional decorative and craft work of ordinary people.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the sense of belonging a people derive from their shared traditions” describes which of the following?",
+   "o": [
+    "symbolism in folklore",
+    "worldview in folklore",
+    "enculturation",
+    "cultural identity"
+   ],
+   "a": 3,
+   "s": "cultural identity: the sense of belonging a people derive from their shared traditions.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of audio, video and notes to preserve performances as they happen” describes which of the following?",
+   "o": [
+    "recording folklore",
+    "fieldwork",
+    "an informant",
+    "translation of oral texts"
+   ],
+   "a": 0,
+   "s": "recording folklore: the use of audio, video and notes to preserve performances as they happen.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the presentation of traditional performance and craft to visitors as attraction” describes which of the following?",
+   "o": [
+    "adaptation of folklore",
+    "folklore",
+    "folklore and tourism",
+    "the decline of oral tradition"
+   ],
+   "a": 2,
+   "s": "folklore and tourism: the presentation of traditional performance and craft to visitors as attraction.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the work of going to a community to record its traditions at first hand” describes which of the following?",
+   "o": [
+    "transcription",
+    "fieldwork",
+    "recording folklore",
+    "translation of oral texts"
+   ],
+   "a": 1,
+   "s": "fieldwork: the work of going to a community to record its traditions at first hand.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the songs and instrumental music of a community passed on by tradition” is the definition of",
+   "o": [
+    "ethnography",
+    "folk medicine",
+    "folk music",
+    "folktale classification"
+   ],
+   "a": 2,
+   "s": "folk music: the songs and instrumental music of a community passed on by tradition.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a puzzle in traditional form that tests knowledge and wit”",
+   "o": [
+    "an epic",
+    "a proverb",
+    "a riddle",
+    "a folktale"
+   ],
+   "a": 2,
+   "s": "a riddle: a puzzle in traditional form that tests knowledge and wit.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of tales into types and motifs so they can be compared across cultures?",
+   "o": [
+    "folk dance",
+    "folktale classification",
+    "the study of myth",
+    "folk music"
+   ],
+   "a": 1,
+   "s": "folktale classification: the arrangement of tales into types and motifs so they can be compared across cultures.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means any group of people who share a common tradition and pass it on among themselves?",
+   "o": [
+    "folklore",
+    "a folklore genre",
+    "material culture in folklore",
+    "a folk group"
+   ],
+   "a": 3,
+   "s": "a folk group: any group of people who share a common tradition and pass it on among themselves.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the traditional knowledge and practice of healing with plants and other local means”",
+   "o": [
+    "folk art",
+    "folk medicine",
+    "folk music",
+    "folktale classification"
+   ],
+   "a": 1,
+   "s": "folk medicine: the traditional knowledge and practice of healing with plants and other local means.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as knowledge and culture transmitted by speech rather than by writing.",
+   "o": [
+    "oral tradition",
+    "the function of folklore",
+    "material culture in folklore",
+    "a folk group"
+   ],
+   "a": 0,
+   "s": "oral tradition: knowledge and culture transmitted by speech rather than by writing.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the reshaping of a traditional story or song for a new medium or audience?",
+   "o": [
+    "the decline of oral tradition",
+    "adaptation of folklore",
+    "folklore and tourism",
+    "folklore and the mass media"
+   ],
+   "a": 1,
+   "s": "adaptation of folklore: the reshaping of a traditional story or song for a new medium or audience.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the made objects such as tools, cloth and pottery that carry a people's tradition.",
+   "o": [
+    "folklore",
+    "the function of folklore",
+    "material culture in folklore",
+    "oral tradition"
+   ],
+   "a": 2,
+   "s": "material culture in folklore: the made objects such as tools, cloth and pottery that carry a people's tradition.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the reshaping of a traditional story or song for a new medium or audience” describes which of the following?",
+   "o": [
+    "a folk group",
+    "adaptation of folklore",
+    "folklore and the mass media",
+    "folklore and tourism"
+   ],
+   "a": 1,
+   "s": "adaptation of folklore: the reshaping of a traditional story or song for a new medium or audience.",
+   "t": "Folklore in modern society",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a story told as true about a person or place in the past?",
+   "o": [
+    "a proverb",
+    "oral literature",
+    "a myth",
+    "a legend"
+   ],
+   "a": 3,
+   "s": "a legend: a story told as true about a person or place in the past.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a person in the community who supplies knowledge to the collector?",
+   "o": [
+    "translation of oral texts",
+    "an informant",
+    "research ethics in folklore",
+    "recording folklore"
+   ],
+   "a": 1,
+   "s": "an informant: a person in the community who supplies knowledge to the collector.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of audio, video and notes to preserve performances as they happen”",
+   "o": [
+    "recording folklore",
+    "translation of oral texts",
+    "transcription",
+    "research ethics in folklore"
+   ],
+   "a": 0,
+   "s": "recording folklore: the use of audio, video and notes to preserve performances as they happen.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a long narrative poem about heroic deeds” is the definition of",
+   "o": [
+    "oral literature",
+    "a folktale",
+    "an epic",
+    "a legend"
+   ],
+   "a": 2,
+   "s": "an epic: a long narrative poem about heroic deeds.",
+   "t": "Folklore as oral literature",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the traditional decorative and craft work of ordinary people?",
+   "o": [
+    "folk art",
+    "folk medicine",
+    "ethnography",
+    "folk dance"
+   ],
+   "a": 0,
+   "s": "folk art: the traditional decorative and craft work of ordinary people.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “any group of people who share a common tradition and pass it on among themselves” describes which of the following?",
+   "o": [
+    "a folk group",
+    "the function of folklore",
+    "material culture in folklore",
+    "a folklore genre"
+   ],
+   "a": 0,
+   "s": "a folk group: any group of people who share a common tradition and pass it on among themselves.",
+   "t": "Meaning and scope of folklore",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rendering of a collected performance into another language without losing its sense”",
+   "o": [
+    "translation of oral texts",
+    "a folklore archive",
+    "fieldwork",
+    "research ethics in folklore"
+   ],
+   "a": 0,
+   "s": "translation of oral texts: the rendering of a collected performance into another language without losing its sense.",
+   "t": "Collecting folklore in the field",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the sense of belonging a people derive from their shared traditions” is the definition of",
+   "o": [
+    "symbolism in folklore",
+    "ritual",
+    "cultural identity",
+    "worldview in folklore"
+   ],
+   "a": 2,
+   "s": "cultural identity: the sense of belonging a people derive from their shared traditions.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the picture of reality a people's stories and sayings carry” describes which of the following?",
+   "o": [
+    "taboo in folklore",
+    "cultural identity",
+    "symbolism in folklore",
+    "worldview in folklore"
+   ],
+   "a": 3,
+   "s": "worldview in folklore: the picture of reality a people's stories and sayings carry.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of objects and actions to stand for deeper meanings” is the definition of",
+   "o": [
+    "symbolism in folklore",
+    "ritual",
+    "cultural identity",
+    "enculturation"
+   ],
+   "a": 0,
+   "s": "symbolism in folklore: the use of objects and actions to stand for deeper meanings.",
+   "t": "Folklore and culture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the traditional dance forms performed at ceremonies and festivals” describes which of the following?",
+   "o": [
+    "ethnography",
+    "folktale classification",
+    "folk dance",
+    "folk music"
+   ],
+   "a": 2,
+   "s": "folk dance: the traditional dance forms performed at ceremonies and festivals.",
+   "t": "Fields of folklore study",
+   "d": "very difficult"
+  }
+ ]
+}
