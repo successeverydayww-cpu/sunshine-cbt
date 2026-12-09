@@ -1,0 +1,4493 @@
+{
+ "code": "MAR 124",
+ "title": "Introduction to Marine Engineering",
+ "count": 344,
+ "tiers": {
+  "simple": 86,
+  "medium": 86,
+  "difficult": 86,
+  "very difficult": 86
+ },
+ "topics": [
+  "Meaning and scope of marine engineering",
+  "Ship types and their functions",
+  "Ship geometry and principal dimensions",
+  "Marine propulsion systems",
+  "Shipboard machinery and systems",
+  "Marine safety and the maritime environment"
+ ],
+ "items": [
+  {
+   "q": "Which of the following best describes a classification society?",
+   "o": [
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the branch of engineering concerned with the form, stability and structure of ships"
+   ],
+   "a": 2,
+   "s": "a classification society: an independent body that sets and checks standards for the design and construction of ships. The other options describe naval architecture, the scope of marine engineering, a marine engineer.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "a boiler on board, as used in engineering drawing, means",
+   "o": [
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the unit that raises steam for heating, fuel treatment and other services",
+    "the arrangement that carries heat away from engines and other machinery",
+    "the machine that removes water and solids from fuel before it reaches the engine"
+   ],
+   "a": 1,
+   "s": "a boiler on board: the unit that raises steam for heating, fuel treatment and other services. The other options describe a fuel oil purifier, the cooling water system, the ballast system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "a four stroke engine, as used in engineering drawing, means",
+   "o": [
+    "the unit that changes engine speed to the speed required by the propeller",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller"
+   ],
+   "a": 2,
+   "s": "a four stroke engine: an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators. The other options describe a two stroke engine, a shafting system, a gearbox in marine drive.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a fuel oil purifier.",
+   "o": [
+    "the pumps and pipes that collect and remove water from the bottom of the hull",
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the arrangement that carries heat away from engines and other machinery"
+   ],
+   "a": 2,
+   "s": "a fuel oil purifier: the machine that removes water and solids from fuel before it reaches the engine. The other options describe the bilge system, the cooling water system, auxiliary machinery.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the ballast system?",
+   "o": [
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the engine driven machine that supplies electrical power on board",
+    "the equipment other than the main engine that supports the operation of the ship"
+   ],
+   "a": 0,
+   "s": "the ballast system: the tanks and pumps used to take on or discharge water for stability and trim. The other options describe a fuel oil purifier, auxiliary machinery, a marine generator.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a tug boat.",
+   "o": [
+    "a vessel designed to carry goods packed in standard steel containers",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a ship built primarily to carry people, including ferries and cruise ships"
+   ],
+   "a": 2,
+   "s": "a tug boat: a small powerful vessel used to tow or push larger ships in port. The other options describe a passenger vessel, a container ship, an oil tanker.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "the International Convention for the Safety of Life at Sea is best described as",
+   "o": [
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the treaty that sets minimum safety standards for the construction and operation of ships"
+   ],
+   "a": 3,
+   "s": "the International Convention for the Safety of Life at Sea: the treaty that sets minimum safety standards for the construction and operation of ships. The other options describe marine engineering, a lifeboat drill, the ballast water convention.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a fire detection system on board?",
+   "o": [
+    "the treaty that regulates discharges from ships to protect the sea",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the equipment that removes oil from bilge water before it is discharged overboard",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces"
+   ],
+   "a": 3,
+   "s": "a fire detection system on board: the sensors and alarms that warn of fire in machinery and cargo spaces. The other options describe oil water separator, the International Convention for the Prevention of Pollution from Ships, the ballast water convention.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains oil water separator.",
+   "o": [
+    "the equipment that removes oil from bilge water before it is discharged overboard",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed"
+   ],
+   "a": 0,
+   "s": "oil water separator: the equipment that removes oil from bilge water before it is discharged overboard. The other options describe a fire detection system on board, the ballast water convention, a lifeboat drill.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a two stroke engine.",
+   "o": [
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "the compression ignition engine most widely used for ship propulsion",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships"
+   ],
+   "a": 3,
+   "s": "a two stroke engine: a large slow speed engine in which each cylinder fires once per revolution, common in big ships. The other options describe a four stroke engine, a shafting system, a marine diesel engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "the International Convention for the Prevention of Pollution from Ships, as used in engineering drawing, means",
+   "o": [
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the treaty that regulates discharges from ships to protect the sea",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces"
+   ],
+   "a": 2,
+   "s": "the International Convention for the Prevention of Pollution from Ships: the treaty that regulates discharges from ships to protect the sea. The other options describe a lifeboat drill, a fire detection system on board, the ballast water convention.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "the scope of marine engineering, as used in engineering drawing, means",
+   "o": [
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the design and operation of structures such as platforms and rigs at sea",
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea"
+   ],
+   "a": 3,
+   "s": "the scope of marine engineering: the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea. The other options describe offshore engineering, a marine engineer, a classification society.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship geometry and principal dimensions, the draught refers to",
+   "o": [
+    "the vertical distance from the keel to the uppermost continuous deck",
+    "the greatest width of the hull",
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the distance measured between the forward and aft perpendiculars of a ship"
+   ],
+   "a": 2,
+   "s": "the draught: the vertical distance from the waterline to the lowest point of the keel. The other options describe the beam of a ship, the depth of a ship, length between perpendiculars.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "auxiliary machinery is best described as",
+   "o": [
+    "the unit that raises steam for heating, fuel treatment and other services",
+    "the pumps and pipes that collect and remove water from the bottom of the hull",
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the equipment other than the main engine that supports the operation of the ship"
+   ],
+   "a": 3,
+   "s": "auxiliary machinery: the equipment other than the main engine that supports the operation of the ship. The other options describe a boiler on board, a fuel oil purifier, the bilge system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a shafting system.",
+   "o": [
+    "the rotating bladed device that converts engine power into thrust",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "the unit that changes engine speed to the speed required by the propeller",
+    "the compression ignition engine most widely used for ship propulsion"
+   ],
+   "a": 1,
+   "s": "a shafting system: the line of shafts, bearings and couplings that transmits power from engine to propeller. The other options describe a propeller, a gearbox in marine drive, a marine diesel engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "a two stroke engine is best described as",
+   "o": [
+    "the unit that changes engine speed to the speed required by the propeller",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the distance a propeller would advance in one revolution if it turned in a solid medium"
+   ],
+   "a": 2,
+   "s": "a two stroke engine: a large slow speed engine in which each cylinder fires once per revolution, common in big ships. The other options describe pitch of a propeller, a four stroke engine, a gearbox in marine drive.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Shipboard machinery and systems, a marine generator refers to",
+   "o": [
+    "the engine driven machine that supplies electrical power on board",
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the arrangement that carries heat away from engines and other machinery",
+    "the pumps and pipes that collect and remove water from the bottom of the hull"
+   ],
+   "a": 0,
+   "s": "a marine generator: the engine driven machine that supplies electrical power on board. The other options describe the cooling water system, the bilge system, the ballast system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a propeller?",
+   "o": [
+    "the compression ignition engine most widely used for ship propulsion",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "the rotating bladed device that converts engine power into thrust",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators"
+   ],
+   "a": 2,
+   "s": "a propeller: the rotating bladed device that converts engine power into thrust. The other options describe a marine diesel engine, a shafting system, a four stroke engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a boiler on board.",
+   "o": [
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the unit that raises steam for heating, fuel treatment and other services"
+   ],
+   "a": 3,
+   "s": "a boiler on board: the unit that raises steam for heating, fuel treatment and other services. The other options describe auxiliary machinery, the ballast system, a fuel oil purifier.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "the draught, as used in engineering drawing, means",
+   "o": [
+    "the vertical distance from the waterline to the deck edge",
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions",
+    "the distance measured between the forward and aft perpendiculars of a ship"
+   ],
+   "a": 1,
+   "s": "the draught: the vertical distance from the waterline to the lowest point of the keel. The other options describe length between perpendiculars, the block coefficient, freeboard.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship types and their functions, a general cargo ship refers to",
+   "o": [
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a ship that carries supplies, fuel and equipment to offshore installations",
+    "a vessel that carries assorted packaged goods in holds and on deck"
+   ],
+   "a": 3,
+   "s": "a general cargo ship: a vessel that carries assorted packaged goods in holds and on deck. The other options describe an offshore supply vessel, a tug boat, an oil tanker.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a marine diesel engine?",
+   "o": [
+    "the compression ignition engine most widely used for ship propulsion",
+    "the rotating bladed device that converts engine power into thrust",
+    "the unit that changes engine speed to the speed required by the propeller",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships"
+   ],
+   "a": 0,
+   "s": "a marine diesel engine: the compression ignition engine most widely used for ship propulsion. The other options describe a gearbox in marine drive, a two stroke engine, a propeller.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "an offshore supply vessel is best described as",
+   "o": [
+    "a ship that carries supplies, fuel and equipment to offshore installations",
+    "a vessel designed to carry goods packed in standard steel containers",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a small powerful vessel used to tow or push larger ships in port"
+   ],
+   "a": 0,
+   "s": "an offshore supply vessel: a ship that carries supplies, fuel and equipment to offshore installations. The other options describe a container ship, a tug boat, a passenger vessel.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "pitch of a propeller, as used in engineering drawing, means",
+   "o": [
+    "the unit that changes engine speed to the speed required by the propeller",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "the distance a propeller would advance in one revolution if it turned in a solid medium"
+   ],
+   "a": 3,
+   "s": "pitch of a propeller: the distance a propeller would advance in one revolution if it turned in a solid medium. The other options describe a shafting system, a four stroke engine, a gearbox in marine drive.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines metacentric height.",
+   "o": [
+    "the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the greatest width of the hull",
+    "the vertical distance from the keel to the uppermost continuous deck"
+   ],
+   "a": 0,
+   "s": "metacentric height: the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability. The other options describe the depth of a ship, length between perpendiculars, the beam of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a four stroke engine?",
+   "o": [
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the rotating bladed device that converts engine power into thrust",
+    "the compression ignition engine most widely used for ship propulsion",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators"
+   ],
+   "a": 3,
+   "s": "a four stroke engine: an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators. The other options describe a propeller, a two stroke engine, a marine diesel engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the bilge system?",
+   "o": [
+    "the arrangement that carries heat away from engines and other machinery",
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the pumps and pipes that collect and remove water from the bottom of the hull"
+   ],
+   "a": 3,
+   "s": "the bilge system: the pumps and pipes that collect and remove water from the bottom of the hull. The other options describe the cooling water system, auxiliary machinery, the ballast system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes displacement?",
+   "o": [
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the vertical distance from the waterline to the deck edge",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the vertical distance from the keel to the uppermost continuous deck"
+   ],
+   "a": 0,
+   "s": "displacement: the weight of water displaced by a floating ship, equal to the ship's weight. The other options describe freeboard, length between perpendiculars, the depth of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a gearbox in marine drive.",
+   "o": [
+    "the compression ignition engine most widely used for ship propulsion",
+    "the unit that changes engine speed to the speed required by the propeller",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships"
+   ],
+   "a": 1,
+   "s": "a gearbox in marine drive: the unit that changes engine speed to the speed required by the propeller. The other options describe a two stroke engine, a four stroke engine, a marine diesel engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the ballast water convention.",
+   "o": [
+    "the treaty that sets minimum safety standards for the construction and operation of ships",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures"
+   ],
+   "a": 1,
+   "s": "the ballast water convention: the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms. The other options describe the International Convention for the Safety of Life at Sea, marine engineering, a lifeboat drill.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Shipboard machinery and systems, a boiler on board refers to",
+   "o": [
+    "the arrangement that carries heat away from engines and other machinery",
+    "the unit that raises steam for heating, fuel treatment and other services",
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the equipment other than the main engine that supports the operation of the ship"
+   ],
+   "a": 1,
+   "s": "a boiler on board: the unit that raises steam for heating, fuel treatment and other services. The other options describe auxiliary machinery, the cooling water system, a fuel oil purifier.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a marine generator.",
+   "o": [
+    "the arrangement that carries heat away from engines and other machinery",
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the engine driven machine that supplies electrical power on board",
+    "the machine that removes water and solids from fuel before it reaches the engine"
+   ],
+   "a": 2,
+   "s": "a marine generator: the engine driven machine that supplies electrical power on board. The other options describe auxiliary machinery, a fuel oil purifier, the cooling water system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "the block coefficient, as used in engineering drawing, means",
+   "o": [
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions",
+    "the vertical distance from the waterline to the deck edge"
+   ],
+   "a": 2,
+   "s": "the block coefficient: the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions. The other options describe freeboard, the draught, length between perpendiculars.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship geometry and principal dimensions, metacentric height refers to",
+   "o": [
+    "the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability",
+    "the greatest width of the hull",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the weight of water displaced by a floating ship, equal to the ship's weight"
+   ],
+   "a": 0,
+   "s": "metacentric height: the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability. The other options describe the beam of a ship, displacement, length between perpendiculars.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a stern tube.",
+   "o": [
+    "the distance a propeller would advance in one revolution if it turned in a solid medium",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the housing through which the propeller shaft passes out of the hull",
+    "the rotating bladed device that converts engine power into thrust"
+   ],
+   "a": 2,
+   "s": "a stern tube: the housing through which the propeller shaft passes out of the hull. The other options describe pitch of a propeller, a two stroke engine, a propeller.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a fuel oil purifier?",
+   "o": [
+    "the unit that raises steam for heating, fuel treatment and other services",
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the pumps and pipes that collect and remove water from the bottom of the hull",
+    "the tanks and pumps used to take on or discharge water for stability and trim"
+   ],
+   "a": 1,
+   "s": "a fuel oil purifier: the machine that removes water and solids from fuel before it reaches the engine. The other options describe the bilge system, the ballast system, a boiler on board.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines freeboard.",
+   "o": [
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions",
+    "the vertical distance from the waterline to the deck edge",
+    "the distance measured between the forward and aft perpendiculars of a ship"
+   ],
+   "a": 2,
+   "s": "freeboard: the vertical distance from the waterline to the deck edge. The other options describe length between perpendiculars, the draught, the block coefficient.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the depth of a ship.",
+   "o": [
+    "the vertical distance from the keel to the uppermost continuous deck",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the greatest width of the hull"
+   ],
+   "a": 0,
+   "s": "the depth of a ship: the vertical distance from the keel to the uppermost continuous deck. The other options describe length between perpendiculars, the draught, the beam of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Shipboard machinery and systems, the cooling water system refers to",
+   "o": [
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the arrangement that carries heat away from engines and other machinery",
+    "the unit that raises steam for heating, fuel treatment and other services",
+    "the machine that removes water and solids from fuel before it reaches the engine"
+   ],
+   "a": 1,
+   "s": "the cooling water system: the arrangement that carries heat away from engines and other machinery. The other options describe auxiliary machinery, a fuel oil purifier, a boiler on board.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "an oil tanker, as used in engineering drawing, means",
+   "o": [
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a vessel designed to carry goods packed in standard steel containers"
+   ],
+   "a": 0,
+   "s": "an oil tanker: a ship built with tanks for carrying liquid cargo in bulk. The other options describe a container ship, a general cargo ship, a tug boat.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "oil water separator is best described as",
+   "o": [
+    "the treaty that regulates discharges from ships to protect the sea",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the equipment that removes oil from bilge water before it is discharged overboard",
+    "the treaty that sets minimum safety standards for the construction and operation of ships"
+   ],
+   "a": 2,
+   "s": "oil water separator: the equipment that removes oil from bilge water before it is discharged overboard. The other options describe the International Convention for the Safety of Life at Sea, the International Convention for the Prevention of Pollution from Ships, a lifeboat drill.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "a marine diesel engine is best described as",
+   "o": [
+    "the rotating bladed device that converts engine power into thrust",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "the compression ignition engine most widely used for ship propulsion",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships"
+   ],
+   "a": 2,
+   "s": "a marine diesel engine: the compression ignition engine most widely used for ship propulsion. The other options describe a propeller, a shafting system, a two stroke engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains auxiliary machinery.",
+   "o": [
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the unit that raises steam for heating, fuel treatment and other services",
+    "the arrangement that carries heat away from engines and other machinery",
+    "the machine that removes water and solids from fuel before it reaches the engine"
+   ],
+   "a": 0,
+   "s": "auxiliary machinery: the equipment other than the main engine that supports the operation of the ship. The other options describe a fuel oil purifier, a boiler on board, the cooling water system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Marine propulsion systems, pitch of a propeller refers to",
+   "o": [
+    "the unit that changes engine speed to the speed required by the propeller",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the distance a propeller would advance in one revolution if it turned in a solid medium",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators"
+   ],
+   "a": 2,
+   "s": "pitch of a propeller: the distance a propeller would advance in one revolution if it turned in a solid medium. The other options describe a gearbox in marine drive, a four stroke engine, a two stroke engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Marine propulsion systems, a stern tube refers to",
+   "o": [
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the housing through which the propeller shaft passes out of the hull",
+    "the compression ignition engine most widely used for ship propulsion",
+    "the unit that changes engine speed to the speed required by the propeller"
+   ],
+   "a": 1,
+   "s": "a stern tube: the housing through which the propeller shaft passes out of the hull. The other options describe a two stroke engine, a marine diesel engine, a gearbox in marine drive.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Marine propulsion systems, a two stroke engine refers to",
+   "o": [
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the compression ignition engine most widely used for ship propulsion",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "the rotating bladed device that converts engine power into thrust"
+   ],
+   "a": 0,
+   "s": "a two stroke engine: a large slow speed engine in which each cylinder fires once per revolution, common in big ships. The other options describe a marine diesel engine, a shafting system, a propeller.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "a tug boat is best described as",
+   "o": [
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a ship built primarily to carry people, including ferries and cruise ships"
+   ],
+   "a": 0,
+   "s": "a tug boat: a small powerful vessel used to tow or push larger ships in port. The other options describe an oil tanker, a general cargo ship, a passenger vessel.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes oil water separator?",
+   "o": [
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the treaty that sets minimum safety standards for the construction and operation of ships",
+    "the equipment that removes oil from bilge water before it is discharged overboard",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces"
+   ],
+   "a": 2,
+   "s": "oil water separator: the equipment that removes oil from bilge water before it is discharged overboard. The other options describe the ballast water convention, a fire detection system on board, the International Convention for the Safety of Life at Sea.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "a lifeboat drill, as used in engineering drawing, means",
+   "o": [
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed"
+   ],
+   "a": 3,
+   "s": "a lifeboat drill: the practice exercise in which crew take their stations and launch procedures are rehearsed. The other options describe a fire detection system on board, marine engineering, the ballast water convention.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of marine engineering, a classification society refers to",
+   "o": [
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the compartment of a ship that houses the main engine and supporting machinery",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel"
+   ],
+   "a": 0,
+   "s": "a classification society: an independent body that sets and checks standards for the design and construction of ships. The other options describe a marine engineer, the engine room, marine engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a fire detection system on board.",
+   "o": [
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the equipment that removes oil from bilge water before it is discharged overboard",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces"
+   ],
+   "a": 3,
+   "s": "a fire detection system on board: the sensors and alarms that warn of fire in machinery and cargo spaces. The other options describe the ballast water convention, oil water separator, a lifeboat drill.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the cooling water system.",
+   "o": [
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the arrangement that carries heat away from engines and other machinery"
+   ],
+   "a": 3,
+   "s": "the cooling water system: the arrangement that carries heat away from engines and other machinery. The other options describe auxiliary machinery, a fuel oil purifier, the ballast system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "displacement is best described as",
+   "o": [
+    "the vertical distance from the waterline to the deck edge",
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions"
+   ],
+   "a": 1,
+   "s": "displacement: the weight of water displaced by a floating ship, equal to the ship's weight. The other options describe freeboard, the block coefficient, length between perpendiculars.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a propeller.",
+   "o": [
+    "the rotating bladed device that converts engine power into thrust",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "the compression ignition engine most widely used for ship propulsion",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships"
+   ],
+   "a": 0,
+   "s": "a propeller: the rotating bladed device that converts engine power into thrust. The other options describe a marine diesel engine, a two stroke engine, a four stroke engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the depth of a ship?",
+   "o": [
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions",
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the vertical distance from the keel to the uppermost continuous deck",
+    "the distance measured between the forward and aft perpendiculars of a ship"
+   ],
+   "a": 2,
+   "s": "the depth of a ship: the vertical distance from the keel to the uppermost continuous deck. The other options describe the block coefficient, length between perpendiculars, displacement.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines naval architecture.",
+   "o": [
+    "the branch of engineering concerned with the form, stability and structure of ships",
+    "the design and operation of structures such as platforms and rigs at sea",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea"
+   ],
+   "a": 0,
+   "s": "naval architecture: the branch of engineering concerned with the form, stability and structure of ships. The other options describe marine engineering, offshore engineering, the scope of marine engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of marine engineering, naval architecture refers to",
+   "o": [
+    "the branch of engineering concerned with the form, stability and structure of ships",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel"
+   ],
+   "a": 0,
+   "s": "naval architecture: the branch of engineering concerned with the form, stability and structure of ships. The other options describe marine engineering, a marine engineer, a classification society.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "the engine room is best described as",
+   "o": [
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the design and operation of structures such as platforms and rigs at sea",
+    "the compartment of a ship that houses the main engine and supporting machinery",
+    "the branch of engineering concerned with the form, stability and structure of ships"
+   ],
+   "a": 2,
+   "s": "the engine room: the compartment of a ship that houses the main engine and supporting machinery. The other options describe a classification society, offshore engineering, naval architecture.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "offshore engineering, as used in engineering drawing, means",
+   "o": [
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the design and operation of structures such as platforms and rigs at sea",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea"
+   ],
+   "a": 1,
+   "s": "offshore engineering: the design and operation of structures such as platforms and rigs at sea. The other options describe a classification society, marine engineering, the scope of marine engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "an offshore supply vessel, as used in engineering drawing, means",
+   "o": [
+    "a ship that carries supplies, fuel and equipment to offshore installations",
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a vessel that carries assorted packaged goods in holds and on deck"
+   ],
+   "a": 0,
+   "s": "an offshore supply vessel: a ship that carries supplies, fuel and equipment to offshore installations. The other options describe a general cargo ship, a bulk carrier, an oil tanker.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship types and their functions, an offshore supply vessel refers to",
+   "o": [
+    "a ship that carries supplies, fuel and equipment to offshore installations",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal"
+   ],
+   "a": 0,
+   "s": "an offshore supply vessel: a ship that carries supplies, fuel and equipment to offshore installations. The other options describe a bulk carrier, a general cargo ship, a passenger vessel.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Marine propulsion systems, a shafting system refers to",
+   "o": [
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "the unit that changes engine speed to the speed required by the propeller",
+    "the compression ignition engine most widely used for ship propulsion"
+   ],
+   "a": 1,
+   "s": "a shafting system: the line of shafts, bearings and couplings that transmits power from engine to propeller. The other options describe a gearbox in marine drive, a four stroke engine, a marine diesel engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "a bulk carrier is best described as",
+   "o": [
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal",
+    "a small powerful vessel used to tow or push larger ships in port"
+   ],
+   "a": 2,
+   "s": "a bulk carrier: a ship designed to carry unpackaged dry cargo such as grain, ore or coal. The other options describe an oil tanker, a general cargo ship, a tug boat.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "the draught is best described as",
+   "o": [
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions",
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the vertical distance from the waterline to the deck edge"
+   ],
+   "a": 1,
+   "s": "the draught: the vertical distance from the waterline to the lowest point of the keel. The other options describe displacement, freeboard, the block coefficient.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a general cargo ship?",
+   "o": [
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal",
+    "a vessel designed to carry goods packed in standard steel containers",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a vessel that carries assorted packaged goods in holds and on deck"
+   ],
+   "a": 3,
+   "s": "a general cargo ship: a vessel that carries assorted packaged goods in holds and on deck. The other options describe a bulk carrier, a passenger vessel, a container ship.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the beam of a ship.",
+   "o": [
+    "the vertical distance from the keel to the uppermost continuous deck",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the greatest width of the hull",
+    "the vertical distance from the waterline to the lowest point of the keel"
+   ],
+   "a": 2,
+   "s": "the beam of a ship: the greatest width of the hull. The other options describe the depth of a ship, length between perpendiculars, the draught.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship types and their functions, a bulk carrier refers to",
+   "o": [
+    "a vessel designed to carry goods packed in standard steel containers",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal"
+   ],
+   "a": 3,
+   "s": "a bulk carrier: a ship designed to carry unpackaged dry cargo such as grain, ore or coal. The other options describe a tug boat, a container ship, a passenger vessel.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Shipboard machinery and systems, auxiliary machinery refers to",
+   "o": [
+    "the unit that raises steam for heating, fuel treatment and other services",
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the pumps and pipes that collect and remove water from the bottom of the hull",
+    "the engine driven machine that supplies electrical power on board"
+   ],
+   "a": 1,
+   "s": "auxiliary machinery: the equipment other than the main engine that supports the operation of the ship. The other options describe a boiler on board, a marine generator, the bilge system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a stern tube?",
+   "o": [
+    "the housing through which the propeller shaft passes out of the hull",
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "the compression ignition engine most widely used for ship propulsion",
+    "the distance a propeller would advance in one revolution if it turned in a solid medium"
+   ],
+   "a": 0,
+   "s": "a stern tube: the housing through which the propeller shaft passes out of the hull. The other options describe pitch of a propeller, a four stroke engine, a marine diesel engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the engine room.",
+   "o": [
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the compartment of a ship that houses the main engine and supporting machinery",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the design and operation of structures such as platforms and rigs at sea"
+   ],
+   "a": 1,
+   "s": "the engine room: the compartment of a ship that houses the main engine and supporting machinery. The other options describe marine engineering, offshore engineering, a marine engineer.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship types and their functions, a container ship refers to",
+   "o": [
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a vessel designed to carry goods packed in standard steel containers"
+   ],
+   "a": 3,
+   "s": "a container ship: a vessel designed to carry goods packed in standard steel containers. The other options describe a general cargo ship, a tug boat, an oil tanker.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship geometry and principal dimensions, the beam of a ship refers to",
+   "o": [
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the greatest width of the hull",
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the vertical distance from the keel to the uppermost continuous deck"
+   ],
+   "a": 1,
+   "s": "the beam of a ship: the greatest width of the hull. The other options describe the draught, the depth of a ship, displacement.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of marine engineering, the scope of marine engineering refers to",
+   "o": [
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the compartment of a ship that houses the main engine and supporting machinery"
+   ],
+   "a": 0,
+   "s": "the scope of marine engineering: the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea. The other options describe a marine engineer, marine engineering, the engine room.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the depth of a ship.",
+   "o": [
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the vertical distance from the keel to the uppermost continuous deck",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the greatest width of the hull"
+   ],
+   "a": 1,
+   "s": "the depth of a ship: the vertical distance from the keel to the uppermost continuous deck. The other options describe the beam of a ship, length between perpendiculars, displacement.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "length between perpendiculars is best described as",
+   "o": [
+    "the vertical distance from the waterline to the deck edge",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the vertical distance from the keel to the uppermost continuous deck"
+   ],
+   "a": 1,
+   "s": "length between perpendiculars: the distance measured between the forward and aft perpendiculars of a ship. The other options describe the depth of a ship, freeboard, displacement.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the block coefficient.",
+   "o": [
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions",
+    "the vertical distance from the keel to the uppermost continuous deck"
+   ],
+   "a": 2,
+   "s": "the block coefficient: the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions. The other options describe length between perpendiculars, the depth of a ship, displacement.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the International Convention for the Safety of Life at Sea?",
+   "o": [
+    "the equipment that removes oil from bilge water before it is discharged overboard",
+    "the treaty that regulates discharges from ships to protect the sea",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the treaty that sets minimum safety standards for the construction and operation of ships"
+   ],
+   "a": 3,
+   "s": "the International Convention for the Safety of Life at Sea: the treaty that sets minimum safety standards for the construction and operation of ships. The other options describe the International Convention for the Prevention of Pollution from Ships, a lifeboat drill, oil water separator.",
+   "t": "Marine safety and the maritime environment",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of marine engineering, marine engineering refers to",
+   "o": [
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the compartment of a ship that houses the main engine and supporting machinery",
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures"
+   ],
+   "a": 3,
+   "s": "marine engineering: the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures. The other options describe the scope of marine engineering, the engine room, a marine engineer.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship geometry and principal dimensions, displacement refers to",
+   "o": [
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions",
+    "the greatest width of the hull",
+    "the vertical distance from the waterline to the deck edge",
+    "the weight of water displaced by a floating ship, equal to the ship's weight"
+   ],
+   "a": 3,
+   "s": "displacement: the weight of water displaced by a floating ship, equal to the ship's weight. The other options describe freeboard, the block coefficient, the beam of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "a tug boat, as used in engineering drawing, means",
+   "o": [
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a vessel designed to carry goods packed in standard steel containers",
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a small powerful vessel used to tow or push larger ships in port"
+   ],
+   "a": 3,
+   "s": "a tug boat: a small powerful vessel used to tow or push larger ships in port. The other options describe a general cargo ship, a container ship, a passenger vessel.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "a fuel oil purifier, as used in engineering drawing, means",
+   "o": [
+    "the arrangement that carries heat away from engines and other machinery",
+    "the engine driven machine that supplies electrical power on board",
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the machine that removes water and solids from fuel before it reaches the engine"
+   ],
+   "a": 3,
+   "s": "a fuel oil purifier: the machine that removes water and solids from fuel before it reaches the engine. The other options describe a marine generator, the cooling water system, the ballast system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a four stroke engine.",
+   "o": [
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "the rotating bladed device that converts engine power into thrust",
+    "the unit that changes engine speed to the speed required by the propeller",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships"
+   ],
+   "a": 0,
+   "s": "a four stroke engine: an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators. The other options describe a propeller, a gearbox in marine drive, a two stroke engine.",
+   "t": "Marine propulsion systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ship geometry and principal dimensions, length between perpendiculars refers to",
+   "o": [
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the greatest width of the hull"
+   ],
+   "a": 0,
+   "s": "length between perpendiculars: the distance measured between the forward and aft perpendiculars of a ship. The other options describe displacement, the draught, the beam of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an oil tanker.",
+   "o": [
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a vessel designed to carry goods packed in standard steel containers",
+    "a ship built with tanks for carrying liquid cargo in bulk"
+   ],
+   "a": 3,
+   "s": "an oil tanker: a ship built with tanks for carrying liquid cargo in bulk. The other options describe a passenger vessel, a container ship, a bulk carrier.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "the cooling water system, as used in engineering drawing, means",
+   "o": [
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the pumps and pipes that collect and remove water from the bottom of the hull",
+    "the arrangement that carries heat away from engines and other machinery"
+   ],
+   "a": 3,
+   "s": "the cooling water system: the arrangement that carries heat away from engines and other machinery. The other options describe a fuel oil purifier, the bilge system, the ballast system.",
+   "t": "Shipboard machinery and systems",
+   "d": "simple"
+  },
+  {
+   "q": "a passenger vessel is best described as",
+   "o": [
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal",
+    "a ship that carries supplies, fuel and equipment to offshore installations"
+   ],
+   "a": 1,
+   "s": "a passenger vessel: a ship built primarily to carry people, including ferries and cruise ships. The other options describe a bulk carrier, a general cargo ship, an offshore supply vessel.",
+   "t": "Ship types and their functions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the International Convention for the Prevention of Pollution from Ships?",
+   "o": [
+    "the treaty that sets minimum safety standards for the construction and operation of ships",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the treaty that regulates discharges from ships to protect the sea",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces"
+   ],
+   "a": 2,
+   "s": "the International Convention for the Prevention of Pollution from Ships: the treaty that regulates discharges from ships to protect the sea. The other options describe the International Convention for the Safety of Life at Sea, the ballast water convention, a fire detection system on board.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "a fire detection system on board, as used in engineering drawing, means",
+   "o": [
+    "the treaty that sets minimum safety standards for the construction and operation of ships",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces",
+    "the treaty that regulates discharges from ships to protect the sea"
+   ],
+   "a": 2,
+   "s": "a fire detection system on board: the sensors and alarms that warn of fire in machinery and cargo spaces. The other options describe marine engineering, the International Convention for the Prevention of Pollution from Ships, the International Convention for the Safety of Life at Sea.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "the bilge system, as used in engineering drawing, means",
+   "o": [
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the equipment other than the main engine that supports the operation of the ship",
+    "the pumps and pipes that collect and remove water from the bottom of the hull",
+    "the arrangement that carries heat away from engines and other machinery"
+   ],
+   "a": 2,
+   "s": "the bilge system: the pumps and pipes that collect and remove water from the bottom of the hull. The other options describe a fuel oil purifier, auxiliary machinery, the cooling water system.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Marine safety and the maritime environment, the ballast water convention refers to",
+   "o": [
+    "the sensors and alarms that warn of fire in machinery and cargo spaces",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the treaty that sets minimum safety standards for the construction and operation of ships"
+   ],
+   "a": 1,
+   "s": "the ballast water convention: the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms. The other options describe the International Convention for the Safety of Life at Sea, a lifeboat drill, a fire detection system on board.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "a gearbox in marine drive is best described as",
+   "o": [
+    "an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators",
+    "the distance a propeller would advance in one revolution if it turned in a solid medium",
+    "the unit that changes engine speed to the speed required by the propeller",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships"
+   ],
+   "a": 2,
+   "s": "a gearbox in marine drive: the unit that changes engine speed to the speed required by the propeller. The other options describe a two stroke engine, a four stroke engine, pitch of a propeller.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a marine engineer?",
+   "o": [
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the design and operation of structures such as platforms and rigs at sea",
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel"
+   ],
+   "a": 3,
+   "s": "a marine engineer: the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel. The other options describe offshore engineering, a classification society, marine engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "the ballast system is best described as",
+   "o": [
+    "the arrangement that carries heat away from engines and other machinery",
+    "the machine that removes water and solids from fuel before it reaches the engine",
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the unit that raises steam for heating, fuel treatment and other services"
+   ],
+   "a": 2,
+   "s": "the ballast system: the tanks and pumps used to take on or discharge water for stability and trim. The other options describe a fuel oil purifier, a boiler on board, the cooling water system.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "freeboard is best described as",
+   "o": [
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions",
+    "the greatest width of the hull",
+    "the vertical distance from the waterline to the deck edge",
+    "the vertical distance from the keel to the uppermost continuous deck"
+   ],
+   "a": 2,
+   "s": "freeboard: the vertical distance from the waterline to the deck edge. The other options describe the depth of a ship, the block coefficient, the beam of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "a marine generator is best described as",
+   "o": [
+    "the arrangement that carries heat away from engines and other machinery",
+    "the engine driven machine that supplies electrical power on board",
+    "the unit that raises steam for heating, fuel treatment and other services",
+    "the equipment other than the main engine that supports the operation of the ship"
+   ],
+   "a": 1,
+   "s": "a marine generator: the engine driven machine that supplies electrical power on board. The other options describe the cooling water system, auxiliary machinery, a boiler on board.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes metacentric height?",
+   "o": [
+    "the vertical distance from the waterline to the deck edge",
+    "the vertical distance from the keel to the uppermost continuous deck",
+    "the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability",
+    "the distance measured between the forward and aft perpendiculars of a ship"
+   ],
+   "a": 2,
+   "s": "metacentric height: the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability. The other options describe length between perpendiculars, the depth of a ship, freeboard.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "naval architecture, as used in engineering drawing, means",
+   "o": [
+    "the branch of engineering concerned with the form, stability and structure of ships",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the design and operation of structures such as platforms and rigs at sea"
+   ],
+   "a": 0,
+   "s": "naval architecture: the branch of engineering concerned with the form, stability and structure of ships. The other options describe offshore engineering, a marine engineer, marine engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Shipboard machinery and systems, the ballast system refers to",
+   "o": [
+    "the tanks and pumps used to take on or discharge water for stability and trim",
+    "the pumps and pipes that collect and remove water from the bottom of the hull",
+    "the arrangement that carries heat away from engines and other machinery",
+    "the machine that removes water and solids from fuel before it reaches the engine"
+   ],
+   "a": 0,
+   "s": "the ballast system: the tanks and pumps used to take on or discharge water for stability and trim. The other options describe the cooling water system, the bilge system, a fuel oil purifier.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Marine safety and the maritime environment, the International Convention for the Prevention of Pollution from Ships refers to",
+   "o": [
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the treaty that regulates discharges from ships to protect the sea",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed"
+   ],
+   "a": 2,
+   "s": "the International Convention for the Prevention of Pollution from Ships: the treaty that regulates discharges from ships to protect the sea. The other options describe marine engineering, a lifeboat drill, the ballast water convention.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "freeboard, as used in engineering drawing, means",
+   "o": [
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the vertical distance from the waterline to the deck edge",
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the vertical distance from the keel to the uppermost continuous deck"
+   ],
+   "a": 1,
+   "s": "freeboard: the vertical distance from the waterline to the deck edge. The other options describe the depth of a ship, displacement, the draught.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "a marine engineer, as used in engineering drawing, means",
+   "o": [
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the design and operation of structures such as platforms and rigs at sea",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures"
+   ],
+   "a": 1,
+   "s": "a marine engineer: the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel. The other options describe marine engineering, the scope of marine engineering, offshore engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "offshore engineering is best described as",
+   "o": [
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the design and operation of structures such as platforms and rigs at sea",
+    "the branch of engineering concerned with the form, stability and structure of ships"
+   ],
+   "a": 2,
+   "s": "offshore engineering: the design and operation of structures such as platforms and rigs at sea. The other options describe a marine engineer, naval architecture, a classification society.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "the ballast water convention is best described as",
+   "o": [
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the treaty that regulates discharges from ships to protect the sea",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces"
+   ],
+   "a": 1,
+   "s": "the ballast water convention: the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms. The other options describe the International Convention for the Prevention of Pollution from Ships, marine engineering, a fire detection system on board.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a general cargo ship.",
+   "o": [
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal",
+    "a ship that carries supplies, fuel and equipment to offshore installations"
+   ],
+   "a": 0,
+   "s": "a general cargo ship: a vessel that carries assorted packaged goods in holds and on deck. The other options describe a bulk carrier, an offshore supply vessel, an oil tanker.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the block coefficient.",
+   "o": [
+    "the greatest width of the hull",
+    "the vertical distance from the keel to the uppermost continuous deck",
+    "the vertical distance from the waterline to the deck edge",
+    "the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions"
+   ],
+   "a": 3,
+   "s": "the block coefficient: the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions. The other options describe freeboard, the beam of a ship, the depth of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "a passenger vessel, as used in engineering drawing, means",
+   "o": [
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a vessel designed to carry goods packed in standard steel containers"
+   ],
+   "a": 2,
+   "s": "a passenger vessel: a ship built primarily to carry people, including ferries and cruise ships. The other options describe a general cargo ship, a container ship, a tug boat.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "marine engineering, as used in engineering drawing, means",
+   "o": [
+    "the compartment of a ship that houses the main engine and supporting machinery",
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel"
+   ],
+   "a": 2,
+   "s": "marine engineering: the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures. The other options describe the engine room, the scope of marine engineering, a marine engineer.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a propeller.",
+   "o": [
+    "the unit that changes engine speed to the speed required by the propeller",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the rotating bladed device that converts engine power into thrust",
+    "the compression ignition engine most widely used for ship propulsion"
+   ],
+   "a": 2,
+   "s": "a propeller: the rotating bladed device that converts engine power into thrust. The other options describe a marine diesel engine, a two stroke engine, a gearbox in marine drive.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "length between perpendiculars, as used in engineering drawing, means",
+   "o": [
+    "the vertical distance from the waterline to the deck edge",
+    "the vertical distance from the keel to the uppermost continuous deck",
+    "the vertical distance from the waterline to the lowest point of the keel",
+    "the distance measured between the forward and aft perpendiculars of a ship"
+   ],
+   "a": 3,
+   "s": "length between perpendiculars: the distance measured between the forward and aft perpendiculars of a ship. The other options describe the depth of a ship, freeboard, the draught.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the bilge system.",
+   "o": [
+    "the engine driven machine that supplies electrical power on board",
+    "the pumps and pipes that collect and remove water from the bottom of the hull",
+    "the arrangement that carries heat away from engines and other machinery",
+    "the equipment other than the main engine that supports the operation of the ship"
+   ],
+   "a": 1,
+   "s": "the bilge system: the pumps and pipes that collect and remove water from the bottom of the hull. The other options describe auxiliary machinery, a marine generator, the cooling water system.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains offshore engineering.",
+   "o": [
+    "the design and operation of structures such as platforms and rigs at sea",
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea",
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures"
+   ],
+   "a": 0,
+   "s": "offshore engineering: the design and operation of structures such as platforms and rigs at sea. The other options describe the scope of marine engineering, a classification society, marine engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "marine engineering is best described as",
+   "o": [
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the compartment of a ship that houses the main engine and supporting machinery",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "an independent body that sets and checks standards for the design and construction of ships"
+   ],
+   "a": 2,
+   "s": "marine engineering: the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures. The other options describe a marine engineer, the engine room, a classification society.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Marine safety and the maritime environment, the International Convention for the Safety of Life at Sea refers to",
+   "o": [
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the treaty that sets minimum safety standards for the construction and operation of ships",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the treaty that regulates discharges from ships to protect the sea"
+   ],
+   "a": 1,
+   "s": "the International Convention for the Safety of Life at Sea: the treaty that sets minimum safety standards for the construction and operation of ships. The other options describe a lifeboat drill, marine engineering, the International Convention for the Prevention of Pollution from Ships.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a shafting system.",
+   "o": [
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the unit that changes engine speed to the speed required by the propeller",
+    "the rotating bladed device that converts engine power into thrust"
+   ],
+   "a": 0,
+   "s": "a shafting system: the line of shafts, bearings and couplings that transmits power from engine to propeller. The other options describe a propeller, a two stroke engine, a gearbox in marine drive.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a container ship?",
+   "o": [
+    "a vessel designed to carry goods packed in standard steel containers",
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a ship that carries supplies, fuel and equipment to offshore installations"
+   ],
+   "a": 0,
+   "s": "a container ship: a vessel designed to carry goods packed in standard steel containers. The other options describe a tug boat, an offshore supply vessel, a passenger vessel.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a passenger vessel.",
+   "o": [
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship built primarily to carry people, including ferries and cruise ships",
+    "a ship that carries supplies, fuel and equipment to offshore installations"
+   ],
+   "a": 2,
+   "s": "a passenger vessel: a ship built primarily to carry people, including ferries and cruise ships. The other options describe an oil tanker, a general cargo ship, an offshore supply vessel.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a gearbox in marine drive.",
+   "o": [
+    "the unit that changes engine speed to the speed required by the propeller",
+    "the rotating bladed device that converts engine power into thrust",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller",
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships"
+   ],
+   "a": 0,
+   "s": "a gearbox in marine drive: the unit that changes engine speed to the speed required by the propeller. The other options describe a two stroke engine, a propeller, a shafting system.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a classification society.",
+   "o": [
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the compartment of a ship that houses the main engine and supporting machinery",
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea"
+   ],
+   "a": 2,
+   "s": "a classification society: an independent body that sets and checks standards for the design and construction of ships. The other options describe a marine engineer, the engine room, the scope of marine engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a marine engineer.",
+   "o": [
+    "the branch of engineering concerned with the form, stability and structure of ships",
+    "an independent body that sets and checks standards for the design and construction of ships",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the design and operation of structures such as platforms and rigs at sea"
+   ],
+   "a": 2,
+   "s": "a marine engineer: the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel. The other options describe naval architecture, a classification society, offshore engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the scope of marine engineering.",
+   "o": [
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea",
+    "the design and operation of structures such as platforms and rigs at sea"
+   ],
+   "a": 2,
+   "s": "the scope of marine engineering: the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea. The other options describe offshore engineering, marine engineering, a marine engineer.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "a lifeboat drill is best described as",
+   "o": [
+    "the treaty that regulates discharges from ships to protect the sea",
+    "the sensors and alarms that warn of fire in machinery and cargo spaces",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed",
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms"
+   ],
+   "a": 2,
+   "s": "a lifeboat drill: the practice exercise in which crew take their stations and launch procedures are rehearsed. The other options describe the ballast water convention, the International Convention for the Prevention of Pollution from Ships, a fire detection system on board.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a lifeboat drill.",
+   "o": [
+    "the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms",
+    "the treaty that sets minimum safety standards for the construction and operation of ships",
+    "the equipment that removes oil from bilge water before it is discharged overboard",
+    "the practice exercise in which crew take their stations and launch procedures are rehearsed"
+   ],
+   "a": 3,
+   "s": "a lifeboat drill: the practice exercise in which crew take their stations and launch procedures are rehearsed. The other options describe the International Convention for the Safety of Life at Sea, oil water separator, the ballast water convention.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an oil tanker?",
+   "o": [
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal",
+    "a vessel designed to carry goods packed in standard steel containers",
+    "a ship built with tanks for carrying liquid cargo in bulk"
+   ],
+   "a": 3,
+   "s": "an oil tanker: a ship built with tanks for carrying liquid cargo in bulk. The other options describe a bulk carrier, a container ship, a tug boat.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes pitch of a propeller?",
+   "o": [
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the compression ignition engine most widely used for ship propulsion",
+    "the rotating bladed device that converts engine power into thrust",
+    "the distance a propeller would advance in one revolution if it turned in a solid medium"
+   ],
+   "a": 3,
+   "s": "pitch of a propeller: the distance a propeller would advance in one revolution if it turned in a solid medium. The other options describe a propeller, a two stroke engine, a marine diesel engine.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "the engine room, as used in engineering drawing, means",
+   "o": [
+    "the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea",
+    "the compartment of a ship that houses the main engine and supporting machinery",
+    "the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel",
+    "the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures"
+   ],
+   "a": 1,
+   "s": "the engine room: the compartment of a ship that houses the main engine and supporting machinery. The other options describe marine engineering, a marine engineer, the scope of marine engineering.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a container ship.",
+   "o": [
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a vessel designed to carry goods packed in standard steel containers"
+   ],
+   "a": 3,
+   "s": "a container ship: a vessel designed to carry goods packed in standard steel containers. The other options describe an oil tanker, a general cargo ship, a tug boat.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "a marine diesel engine, as used in engineering drawing, means",
+   "o": [
+    "a large slow speed engine in which each cylinder fires once per revolution, common in big ships",
+    "the unit that changes engine speed to the speed required by the propeller",
+    "the compression ignition engine most widely used for ship propulsion",
+    "the line of shafts, bearings and couplings that transmits power from engine to propeller"
+   ],
+   "a": 2,
+   "s": "a marine diesel engine: the compression ignition engine most widely used for ship propulsion. The other options describe a shafting system, a two stroke engine, a gearbox in marine drive.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the beam of a ship?",
+   "o": [
+    "the distance measured between the forward and aft perpendiculars of a ship",
+    "the weight of water displaced by a floating ship, equal to the ship's weight",
+    "the greatest width of the hull",
+    "the vertical distance from the waterline to the lowest point of the keel"
+   ],
+   "a": 2,
+   "s": "the beam of a ship: the greatest width of the hull. The other options describe length between perpendiculars, displacement, the draught.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a bulk carrier?",
+   "o": [
+    "a small powerful vessel used to tow or push larger ships in port",
+    "a vessel that carries assorted packaged goods in holds and on deck",
+    "a ship built with tanks for carrying liquid cargo in bulk",
+    "a ship designed to carry unpackaged dry cargo such as grain, ore or coal"
+   ],
+   "a": 3,
+   "s": "a bulk carrier: a ship designed to carry unpackaged dry cargo such as grain, ore or coal. The other options describe a tug boat, an oil tanker, a general cargo ship.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the arrangement that carries heat away from engines and other machinery.",
+   "o": [
+    "auxiliary machinery",
+    "the cooling water system",
+    "the bilge system",
+    "a fuel oil purifier"
+   ],
+   "a": 1,
+   "s": "the cooling water system: the arrangement that carries heat away from engines and other machinery.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a small powerful vessel used to tow or push larger ships in port.",
+   "o": [
+    "a passenger vessel",
+    "a general cargo ship",
+    "a bulk carrier",
+    "a tug boat"
+   ],
+   "a": 3,
+   "s": "a tug boat: a small powerful vessel used to tow or push larger ships in port.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel”",
+   "o": [
+    "naval architecture",
+    "a marine engineer",
+    "a classification society",
+    "marine engineering"
+   ],
+   "a": 1,
+   "s": "a marine engineer: the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "“the vertical distance from the waterline to the lowest point of the keel” is the definition of",
+   "o": [
+    "freeboard",
+    "the draught",
+    "the depth of a ship",
+    "the block coefficient"
+   ],
+   "a": 1,
+   "s": "the draught: the vertical distance from the waterline to the lowest point of the keel.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "“the tanks and pumps used to take on or discharge water for stability and trim” is the definition of",
+   "o": [
+    "a marine generator",
+    "the ballast system",
+    "the bilge system",
+    "a fuel oil purifier"
+   ],
+   "a": 1,
+   "s": "the ballast system: the tanks and pumps used to take on or discharge water for stability and trim.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "“the arrangement that carries heat away from engines and other machinery” is the definition of",
+   "o": [
+    "the bilge system",
+    "a boiler on board",
+    "a fuel oil purifier",
+    "the cooling water system"
+   ],
+   "a": 3,
+   "s": "the cooling water system: the arrangement that carries heat away from engines and other machinery.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the sensors and alarms that warn of fire in machinery and cargo spaces”",
+   "o": [
+    "a lifeboat drill",
+    "the ballast water convention",
+    "oil water separator",
+    "a fire detection system on board"
+   ],
+   "a": 3,
+   "s": "a fire detection system on board: the sensors and alarms that warn of fire in machinery and cargo spaces.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the weight of water displaced by a floating ship, equal to the ship's weight.",
+   "o": [
+    "freeboard",
+    "the beam of a ship",
+    "the depth of a ship",
+    "displacement"
+   ],
+   "a": 3,
+   "s": "displacement: the weight of water displaced by a floating ship, equal to the ship's weight.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "“an independent body that sets and checks standards for the design and construction of ships” is the definition of",
+   "o": [
+    "naval architecture",
+    "offshore engineering",
+    "a classification society",
+    "the engine room"
+   ],
+   "a": 2,
+   "s": "a classification society: an independent body that sets and checks standards for the design and construction of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the vertical distance from the keel to the uppermost continuous deck”",
+   "o": [
+    "the beam of a ship",
+    "displacement",
+    "length between perpendiculars",
+    "the depth of a ship"
+   ],
+   "a": 3,
+   "s": "the depth of a ship: the vertical distance from the keel to the uppermost continuous deck.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the vertical distance from the waterline to the lowest point of the keel?",
+   "o": [
+    "freeboard",
+    "the draught",
+    "length between perpendiculars",
+    "the beam of a ship"
+   ],
+   "a": 1,
+   "s": "the draught: the vertical distance from the waterline to the lowest point of the keel.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "“the equipment other than the main engine that supports the operation of the ship” is the definition of",
+   "o": [
+    "a fuel oil purifier",
+    "the ballast system",
+    "a marine generator",
+    "auxiliary machinery"
+   ],
+   "a": 3,
+   "s": "auxiliary machinery: the equipment other than the main engine that supports the operation of the ship.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the housing through which the propeller shaft passes out of the hull” describes which of the following?",
+   "o": [
+    "a four stroke engine",
+    "a stern tube",
+    "a two stroke engine",
+    "a propeller"
+   ],
+   "a": 1,
+   "s": "a stern tube: the housing through which the propeller shaft passes out of the hull.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the treaty that regulates discharges from ships to protect the sea?",
+   "o": [
+    "a lifeboat drill",
+    "marine engineering",
+    "oil water separator",
+    "the International Convention for the Prevention of Pollution from Ships"
+   ],
+   "a": 3,
+   "s": "the International Convention for the Prevention of Pollution from Ships: the treaty that regulates discharges from ships to protect the sea.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators?",
+   "o": [
+    "a marine diesel engine",
+    "a two stroke engine",
+    "a four stroke engine",
+    "a gearbox in marine drive"
+   ],
+   "a": 2,
+   "s": "a four stroke engine: an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a ship built with tanks for carrying liquid cargo in bulk” describes which of the following?",
+   "o": [
+    "a tug boat",
+    "a container ship",
+    "an oil tanker",
+    "a general cargo ship"
+   ],
+   "a": 2,
+   "s": "an oil tanker: a ship built with tanks for carrying liquid cargo in bulk.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the vertical distance from the waterline to the deck edge” describes which of the following?",
+   "o": [
+    "the block coefficient",
+    "the beam of a ship",
+    "freeboard",
+    "the draught"
+   ],
+   "a": 2,
+   "s": "freeboard: the vertical distance from the waterline to the deck edge.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the greatest width of the hull.",
+   "o": [
+    "length between perpendiculars",
+    "freeboard",
+    "the depth of a ship",
+    "the beam of a ship"
+   ],
+   "a": 3,
+   "s": "the beam of a ship: the greatest width of the hull.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a vessel that carries assorted packaged goods in holds and on deck”",
+   "o": [
+    "an oil tanker",
+    "a passenger vessel",
+    "a general cargo ship",
+    "a container ship"
+   ],
+   "a": 2,
+   "s": "a general cargo ship: a vessel that carries assorted packaged goods in holds and on deck.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treaty that sets minimum safety standards for the construction and operation of ships”",
+   "o": [
+    "the International Convention for the Prevention of Pollution from Ships",
+    "the International Convention for the Safety of Life at Sea",
+    "a fire detection system on board",
+    "the ballast water convention"
+   ],
+   "a": 1,
+   "s": "the International Convention for the Safety of Life at Sea: the treaty that sets minimum safety standards for the construction and operation of ships.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the compression ignition engine most widely used for ship propulsion”",
+   "o": [
+    "a shafting system",
+    "a gearbox in marine drive",
+    "a propeller",
+    "a marine diesel engine"
+   ],
+   "a": 3,
+   "s": "a marine diesel engine: the compression ignition engine most widely used for ship propulsion.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pumps and pipes that collect and remove water from the bottom of the hull”",
+   "o": [
+    "the bilge system",
+    "a fuel oil purifier",
+    "auxiliary machinery",
+    "the cooling water system"
+   ],
+   "a": 0,
+   "s": "the bilge system: the pumps and pipes that collect and remove water from the bottom of the hull.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the greatest width of the hull?",
+   "o": [
+    "the beam of a ship",
+    "the depth of a ship",
+    "length between perpendiculars",
+    "freeboard"
+   ],
+   "a": 0,
+   "s": "the beam of a ship: the greatest width of the hull.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel.",
+   "o": [
+    "marine engineering",
+    "naval architecture",
+    "offshore engineering",
+    "a marine engineer"
+   ],
+   "a": 3,
+   "s": "a marine engineer: the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the sensors and alarms that warn of fire in machinery and cargo spaces” describes which of the following?",
+   "o": [
+    "the ballast water convention",
+    "marine engineering",
+    "a fire detection system on board",
+    "the International Convention for the Safety of Life at Sea"
+   ],
+   "a": 2,
+   "s": "a fire detection system on board: the sensors and alarms that warn of fire in machinery and cargo spaces.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the distance a propeller would advance in one revolution if it turned in a solid medium”",
+   "o": [
+    "pitch of a propeller",
+    "a four stroke engine",
+    "a two stroke engine",
+    "a propeller"
+   ],
+   "a": 0,
+   "s": "pitch of a propeller: the distance a propeller would advance in one revolution if it turned in a solid medium.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "“the equipment that removes oil from bilge water before it is discharged overboard” is the definition of",
+   "o": [
+    "a fire detection system on board",
+    "the ballast water convention",
+    "a lifeboat drill",
+    "oil water separator"
+   ],
+   "a": 3,
+   "s": "oil water separator: the equipment that removes oil from bilge water before it is discharged overboard.",
+   "t": "Marine safety and the maritime environment",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the design and operation of structures such as platforms and rigs at sea” describes which of the following?",
+   "o": [
+    "a marine engineer",
+    "the engine room",
+    "offshore engineering",
+    "a classification society"
+   ],
+   "a": 2,
+   "s": "offshore engineering: the design and operation of structures such as platforms and rigs at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators”",
+   "o": [
+    "a gearbox in marine drive",
+    "a four stroke engine",
+    "a propeller",
+    "a two stroke engine"
+   ],
+   "a": 1,
+   "s": "a four stroke engine: an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "“a ship built primarily to carry people, including ferries and cruise ships” is the definition of",
+   "o": [
+    "a tug boat",
+    "a bulk carrier",
+    "a container ship",
+    "a passenger vessel"
+   ],
+   "a": 3,
+   "s": "a passenger vessel: a ship built primarily to carry people, including ferries and cruise ships.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the greatest width of the hull” describes which of the following?",
+   "o": [
+    "length between perpendiculars",
+    "displacement",
+    "the draught",
+    "the beam of a ship"
+   ],
+   "a": 3,
+   "s": "the beam of a ship: the greatest width of the hull.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "“the rotating bladed device that converts engine power into thrust” is the definition of",
+   "o": [
+    "a shafting system",
+    "a marine diesel engine",
+    "pitch of a propeller",
+    "a propeller"
+   ],
+   "a": 3,
+   "s": "a propeller: the rotating bladed device that converts engine power into thrust.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the tanks and pumps used to take on or discharge water for stability and trim?",
+   "o": [
+    "the ballast system",
+    "auxiliary machinery",
+    "the bilge system",
+    "a boiler on board"
+   ],
+   "a": 0,
+   "s": "the ballast system: the tanks and pumps used to take on or discharge water for stability and trim.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the vertical distance from the waterline to the deck edge.",
+   "o": [
+    "freeboard",
+    "the block coefficient",
+    "the draught",
+    "displacement"
+   ],
+   "a": 0,
+   "s": "freeboard: the vertical distance from the waterline to the deck edge.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability” describes which of the following?",
+   "o": [
+    "displacement",
+    "metacentric height",
+    "length between perpendiculars",
+    "the depth of a ship"
+   ],
+   "a": 1,
+   "s": "metacentric height: the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the housing through which the propeller shaft passes out of the hull”",
+   "o": [
+    "a stern tube",
+    "a propeller",
+    "a two stroke engine",
+    "a four stroke engine"
+   ],
+   "a": 0,
+   "s": "a stern tube: the housing through which the propeller shaft passes out of the hull.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "“the machine that removes water and solids from fuel before it reaches the engine” is the definition of",
+   "o": [
+    "a boiler on board",
+    "a fuel oil purifier",
+    "the ballast system",
+    "the cooling water system"
+   ],
+   "a": 1,
+   "s": "a fuel oil purifier: the machine that removes water and solids from fuel before it reaches the engine.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the pumps and pipes that collect and remove water from the bottom of the hull?",
+   "o": [
+    "the ballast system",
+    "a boiler on board",
+    "auxiliary machinery",
+    "the bilge system"
+   ],
+   "a": 3,
+   "s": "the bilge system: the pumps and pipes that collect and remove water from the bottom of the hull.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a ship that carries supplies, fuel and equipment to offshore installations?",
+   "o": [
+    "an offshore supply vessel",
+    "a general cargo ship",
+    "an oil tanker",
+    "a container ship"
+   ],
+   "a": 0,
+   "s": "an offshore supply vessel: a ship that carries supplies, fuel and equipment to offshore installations.",
+   "t": "Ship types and their functions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the design and operation of structures such as platforms and rigs at sea.",
+   "o": [
+    "marine engineering",
+    "a classification society",
+    "offshore engineering",
+    "naval architecture"
+   ],
+   "a": 2,
+   "s": "offshore engineering: the design and operation of structures such as platforms and rigs at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "medium"
+  },
+  {
+   "q": "“a large slow speed engine in which each cylinder fires once per revolution, common in big ships” is the definition of",
+   "o": [
+    "a gearbox in marine drive",
+    "pitch of a propeller",
+    "a shafting system",
+    "a two stroke engine"
+   ],
+   "a": 3,
+   "s": "a two stroke engine: a large slow speed engine in which each cylinder fires once per revolution, common in big ships.",
+   "t": "Marine propulsion systems",
+   "d": "medium"
+  },
+  {
+   "q": "“the distance measured between the forward and aft perpendiculars of a ship” is the definition of",
+   "o": [
+    "length between perpendiculars",
+    "the beam of a ship",
+    "the block coefficient",
+    "the draught"
+   ],
+   "a": 0,
+   "s": "length between perpendiculars: the distance measured between the forward and aft perpendiculars of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the tanks and pumps used to take on or discharge water for stability and trim.",
+   "o": [
+    "the bilge system",
+    "auxiliary machinery",
+    "the ballast system",
+    "a marine generator"
+   ],
+   "a": 2,
+   "s": "the ballast system: the tanks and pumps used to take on or discharge water for stability and trim.",
+   "t": "Shipboard machinery and systems",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the equipment that removes oil from bilge water before it is discharged overboard” describes which of the following?",
+   "o": [
+    "oil water separator",
+    "the ballast water convention",
+    "a lifeboat drill",
+    "marine engineering"
+   ],
+   "a": 0,
+   "s": "oil water separator: the equipment that removes oil from bilge water before it is discharged overboard.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea.",
+   "o": [
+    "a marine engineer",
+    "the scope of marine engineering",
+    "the engine room",
+    "offshore engineering"
+   ],
+   "a": 1,
+   "s": "the scope of marine engineering: the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the treaty that sets minimum safety standards for the construction and operation of ships.",
+   "o": [
+    "a lifeboat drill",
+    "the International Convention for the Safety of Life at Sea",
+    "the ballast water convention",
+    "a fire detection system on board"
+   ],
+   "a": 1,
+   "s": "the International Convention for the Safety of Life at Sea: the treaty that sets minimum safety standards for the construction and operation of ships.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the unit that changes engine speed to the speed required by the propeller.",
+   "o": [
+    "a shafting system",
+    "a gearbox in marine drive",
+    "pitch of a propeller",
+    "a propeller"
+   ],
+   "a": 1,
+   "s": "a gearbox in marine drive: the unit that changes engine speed to the speed required by the propeller.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the equipment other than the main engine that supports the operation of the ship” describes which of the following?",
+   "o": [
+    "a marine generator",
+    "a fuel oil purifier",
+    "auxiliary machinery",
+    "the ballast system"
+   ],
+   "a": 2,
+   "s": "auxiliary machinery: the equipment other than the main engine that supports the operation of the ship.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the distance a propeller would advance in one revolution if it turned in a solid medium” is the definition of",
+   "o": [
+    "pitch of a propeller",
+    "a propeller",
+    "a marine diesel engine",
+    "a two stroke engine"
+   ],
+   "a": 0,
+   "s": "pitch of a propeller: the distance a propeller would advance in one revolution if it turned in a solid medium.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions?",
+   "o": [
+    "the block coefficient",
+    "the depth of a ship",
+    "displacement",
+    "freeboard"
+   ],
+   "a": 0,
+   "s": "the block coefficient: the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability” is the definition of",
+   "o": [
+    "the draught",
+    "the beam of a ship",
+    "metacentric height",
+    "the depth of a ship"
+   ],
+   "a": 2,
+   "s": "metacentric height: the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the treaty that sets minimum safety standards for the construction and operation of ships” is the definition of",
+   "o": [
+    "the ballast water convention",
+    "the International Convention for the Safety of Life at Sea",
+    "marine engineering",
+    "the International Convention for the Prevention of Pollution from Ships"
+   ],
+   "a": 1,
+   "s": "the International Convention for the Safety of Life at Sea: the treaty that sets minimum safety standards for the construction and operation of ships.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a large slow speed engine in which each cylinder fires once per revolution, common in big ships.",
+   "o": [
+    "a marine diesel engine",
+    "a two stroke engine",
+    "a propeller",
+    "a shafting system"
+   ],
+   "a": 1,
+   "s": "a two stroke engine: a large slow speed engine in which each cylinder fires once per revolution, common in big ships.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the unit that changes engine speed to the speed required by the propeller” is the definition of",
+   "o": [
+    "a two stroke engine",
+    "a gearbox in marine drive",
+    "a propeller",
+    "a shafting system"
+   ],
+   "a": 1,
+   "s": "a gearbox in marine drive: the unit that changes engine speed to the speed required by the propeller.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms” is the definition of",
+   "o": [
+    "a lifeboat drill",
+    "marine engineering",
+    "the ballast water convention",
+    "a fire detection system on board"
+   ],
+   "a": 2,
+   "s": "the ballast water convention: the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the machine that removes water and solids from fuel before it reaches the engine?",
+   "o": [
+    "a fuel oil purifier",
+    "a marine generator",
+    "the ballast system",
+    "the bilge system"
+   ],
+   "a": 0,
+   "s": "a fuel oil purifier: the machine that removes water and solids from fuel before it reaches the engine.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the distance measured between the forward and aft perpendiculars of a ship.",
+   "o": [
+    "the beam of a ship",
+    "the draught",
+    "freeboard",
+    "length between perpendiculars"
+   ],
+   "a": 3,
+   "s": "length between perpendiculars: the distance measured between the forward and aft perpendiculars of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the vertical distance from the waterline to the deck edge” is the definition of",
+   "o": [
+    "the block coefficient",
+    "the depth of a ship",
+    "freeboard",
+    "the beam of a ship"
+   ],
+   "a": 2,
+   "s": "freeboard: the vertical distance from the waterline to the deck edge.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "“an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators” is the definition of",
+   "o": [
+    "a marine diesel engine",
+    "a two stroke engine",
+    "a shafting system",
+    "a four stroke engine"
+   ],
+   "a": 3,
+   "s": "a four stroke engine: an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the line of shafts, bearings and couplings that transmits power from engine to propeller” describes which of the following?",
+   "o": [
+    "pitch of a propeller",
+    "a shafting system",
+    "a four stroke engine",
+    "a marine diesel engine"
+   ],
+   "a": 1,
+   "s": "a shafting system: the line of shafts, bearings and couplings that transmits power from engine to propeller.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the treaty that regulates discharges from ships to protect the sea” describes which of the following?",
+   "o": [
+    "a lifeboat drill",
+    "oil water separator",
+    "the International Convention for the Prevention of Pollution from Ships",
+    "a fire detection system on board"
+   ],
+   "a": 2,
+   "s": "the International Convention for the Prevention of Pollution from Ships: the treaty that regulates discharges from ships to protect the sea.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a large slow speed engine in which each cylinder fires once per revolution, common in big ships”",
+   "o": [
+    "a four stroke engine",
+    "a marine diesel engine",
+    "a two stroke engine",
+    "a shafting system"
+   ],
+   "a": 2,
+   "s": "a two stroke engine: a large slow speed engine in which each cylinder fires once per revolution, common in big ships.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement that carries heat away from engines and other machinery”",
+   "o": [
+    "auxiliary machinery",
+    "a marine generator",
+    "the cooling water system",
+    "a fuel oil purifier"
+   ],
+   "a": 2,
+   "s": "the cooling water system: the arrangement that carries heat away from engines and other machinery.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a ship built primarily to carry people, including ferries and cruise ships.",
+   "o": [
+    "a passenger vessel",
+    "an offshore supply vessel",
+    "a tug boat",
+    "an oil tanker"
+   ],
+   "a": 0,
+   "s": "a passenger vessel: a ship built primarily to carry people, including ferries and cruise ships.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the compression ignition engine most widely used for ship propulsion.",
+   "o": [
+    "a gearbox in marine drive",
+    "a shafting system",
+    "a marine diesel engine",
+    "pitch of a propeller"
+   ],
+   "a": 2,
+   "s": "a marine diesel engine: the compression ignition engine most widely used for ship propulsion.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of engineering concerned with the form, stability and structure of ships?",
+   "o": [
+    "a marine engineer",
+    "naval architecture",
+    "marine engineering",
+    "the scope of marine engineering"
+   ],
+   "a": 1,
+   "s": "naval architecture: the branch of engineering concerned with the form, stability and structure of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the equipment other than the main engine that supports the operation of the ship”",
+   "o": [
+    "a fuel oil purifier",
+    "auxiliary machinery",
+    "the bilge system",
+    "the cooling water system"
+   ],
+   "a": 1,
+   "s": "auxiliary machinery: the equipment other than the main engine that supports the operation of the ship.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the tanks and pumps used to take on or discharge water for stability and trim” describes which of the following?",
+   "o": [
+    "a boiler on board",
+    "the ballast system",
+    "the bilge system",
+    "a fuel oil purifier"
+   ],
+   "a": 1,
+   "s": "the ballast system: the tanks and pumps used to take on or discharge water for stability and trim.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the design and operation of structures such as platforms and rigs at sea?",
+   "o": [
+    "offshore engineering",
+    "naval architecture",
+    "a marine engineer",
+    "marine engineering"
+   ],
+   "a": 0,
+   "s": "offshore engineering: the design and operation of structures such as platforms and rigs at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a small powerful vessel used to tow or push larger ships in port?",
+   "o": [
+    "a passenger vessel",
+    "a bulk carrier",
+    "an oil tanker",
+    "a tug boat"
+   ],
+   "a": 3,
+   "s": "a tug boat: a small powerful vessel used to tow or push larger ships in port.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a small powerful vessel used to tow or push larger ships in port” describes which of the following?",
+   "o": [
+    "a bulk carrier",
+    "a general cargo ship",
+    "a passenger vessel",
+    "a tug boat"
+   ],
+   "a": 3,
+   "s": "a tug boat: a small powerful vessel used to tow or push larger ships in port.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the equipment that removes oil from bilge water before it is discharged overboard.",
+   "o": [
+    "the International Convention for the Prevention of Pollution from Ships",
+    "a lifeboat drill",
+    "the International Convention for the Safety of Life at Sea",
+    "oil water separator"
+   ],
+   "a": 3,
+   "s": "oil water separator: the equipment that removes oil from bilge water before it is discharged overboard.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the equipment other than the main engine that supports the operation of the ship.",
+   "o": [
+    "auxiliary machinery",
+    "the ballast system",
+    "a boiler on board",
+    "the bilge system"
+   ],
+   "a": 0,
+   "s": "auxiliary machinery: the equipment other than the main engine that supports the operation of the ship.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the weight of water displaced by a floating ship, equal to the ship's weight” describes which of the following?",
+   "o": [
+    "the block coefficient",
+    "length between perpendiculars",
+    "displacement",
+    "freeboard"
+   ],
+   "a": 2,
+   "s": "displacement: the weight of water displaced by a floating ship, equal to the ship's weight.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a vessel that carries assorted packaged goods in holds and on deck” describes which of the following?",
+   "o": [
+    "a general cargo ship",
+    "a bulk carrier",
+    "a container ship",
+    "a passenger vessel"
+   ],
+   "a": 0,
+   "s": "a general cargo ship: a vessel that carries assorted packaged goods in holds and on deck.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the housing through which the propeller shaft passes out of the hull.",
+   "o": [
+    "a stern tube",
+    "pitch of a propeller",
+    "a four stroke engine",
+    "a gearbox in marine drive"
+   ],
+   "a": 0,
+   "s": "a stern tube: the housing through which the propeller shaft passes out of the hull.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the branch of engineering concerned with the form, stability and structure of ships” is the definition of",
+   "o": [
+    "naval architecture",
+    "the scope of marine engineering",
+    "the engine room",
+    "marine engineering"
+   ],
+   "a": 0,
+   "s": "naval architecture: the branch of engineering concerned with the form, stability and structure of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea” describes which of the following?",
+   "o": [
+    "the scope of marine engineering",
+    "offshore engineering",
+    "a classification society",
+    "marine engineering"
+   ],
+   "a": 0,
+   "s": "the scope of marine engineering: the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators” describes which of the following?",
+   "o": [
+    "a gearbox in marine drive",
+    "a marine diesel engine",
+    "pitch of a propeller",
+    "a four stroke engine"
+   ],
+   "a": 3,
+   "s": "a four stroke engine: an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a vessel designed to carry goods packed in standard steel containers.",
+   "o": [
+    "an offshore supply vessel",
+    "a passenger vessel",
+    "a bulk carrier",
+    "a container ship"
+   ],
+   "a": 3,
+   "s": "a container ship: a vessel designed to carry goods packed in standard steel containers.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a large slow speed engine in which each cylinder fires once per revolution, common in big ships?",
+   "o": [
+    "a two stroke engine",
+    "pitch of a propeller",
+    "a shafting system",
+    "a gearbox in marine drive"
+   ],
+   "a": 0,
+   "s": "a two stroke engine: a large slow speed engine in which each cylinder fires once per revolution, common in big ships.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the unit that raises steam for heating, fuel treatment and other services” describes which of the following?",
+   "o": [
+    "the cooling water system",
+    "the bilge system",
+    "a boiler on board",
+    "a fuel oil purifier"
+   ],
+   "a": 2,
+   "s": "a boiler on board: the unit that raises steam for heating, fuel treatment and other services.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the pumps and pipes that collect and remove water from the bottom of the hull” describes which of the following?",
+   "o": [
+    "a boiler on board",
+    "the bilge system",
+    "a fuel oil purifier",
+    "a marine generator"
+   ],
+   "a": 1,
+   "s": "the bilge system: the pumps and pipes that collect and remove water from the bottom of the hull.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the rotating bladed device that converts engine power into thrust” describes which of the following?",
+   "o": [
+    "a two stroke engine",
+    "a shafting system",
+    "a marine diesel engine",
+    "a propeller"
+   ],
+   "a": 3,
+   "s": "a propeller: the rotating bladed device that converts engine power into thrust.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a ship that carries supplies, fuel and equipment to offshore installations”",
+   "o": [
+    "a tug boat",
+    "a passenger vessel",
+    "an offshore supply vessel",
+    "an oil tanker"
+   ],
+   "a": 2,
+   "s": "an offshore supply vessel: a ship that carries supplies, fuel and equipment to offshore installations.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the vertical distance from the waterline to the deck edge”",
+   "o": [
+    "the beam of a ship",
+    "displacement",
+    "the depth of a ship",
+    "freeboard"
+   ],
+   "a": 3,
+   "s": "freeboard: the vertical distance from the waterline to the deck edge.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a ship designed to carry unpackaged dry cargo such as grain, ore or coal” describes which of the following?",
+   "o": [
+    "a general cargo ship",
+    "an oil tanker",
+    "a bulk carrier",
+    "a tug boat"
+   ],
+   "a": 2,
+   "s": "a bulk carrier: a ship designed to carry unpackaged dry cargo such as grain, ore or coal.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the unit that changes engine speed to the speed required by the propeller” describes which of the following?",
+   "o": [
+    "a four stroke engine",
+    "a two stroke engine",
+    "a gearbox in marine drive",
+    "a propeller"
+   ],
+   "a": 2,
+   "s": "a gearbox in marine drive: the unit that changes engine speed to the speed required by the propeller.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a ship built with tanks for carrying liquid cargo in bulk?",
+   "o": [
+    "a tug boat",
+    "an offshore supply vessel",
+    "an oil tanker",
+    "a general cargo ship"
+   ],
+   "a": 2,
+   "s": "an oil tanker: a ship built with tanks for carrying liquid cargo in bulk.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the compartment of a ship that houses the main engine and supporting machinery”",
+   "o": [
+    "a classification society",
+    "a marine engineer",
+    "marine engineering",
+    "the engine room"
+   ],
+   "a": 3,
+   "s": "the engine room: the compartment of a ship that houses the main engine and supporting machinery.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the tanks and pumps used to take on or discharge water for stability and trim”",
+   "o": [
+    "a fuel oil purifier",
+    "the cooling water system",
+    "the ballast system",
+    "the bilge system"
+   ],
+   "a": 2,
+   "s": "the ballast system: the tanks and pumps used to take on or discharge water for stability and trim.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of engineering concerned with the form, stability and structure of ships.",
+   "o": [
+    "naval architecture",
+    "a classification society",
+    "offshore engineering",
+    "a marine engineer"
+   ],
+   "a": 0,
+   "s": "naval architecture: the branch of engineering concerned with the form, stability and structure of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the line of shafts, bearings and couplings that transmits power from engine to propeller.",
+   "o": [
+    "a gearbox in marine drive",
+    "a shafting system",
+    "a two stroke engine",
+    "a propeller"
+   ],
+   "a": 1,
+   "s": "a shafting system: the line of shafts, bearings and couplings that transmits power from engine to propeller.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the compression ignition engine most widely used for ship propulsion” is the definition of",
+   "o": [
+    "pitch of a propeller",
+    "a propeller",
+    "a marine diesel engine",
+    "a four stroke engine"
+   ],
+   "a": 2,
+   "s": "a marine diesel engine: the compression ignition engine most widely used for ship propulsion.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the vertical distance from the keel to the uppermost continuous deck.",
+   "o": [
+    "the block coefficient",
+    "the draught",
+    "the beam of a ship",
+    "the depth of a ship"
+   ],
+   "a": 3,
+   "s": "the depth of a ship: the vertical distance from the keel to the uppermost continuous deck.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a ship designed to carry unpackaged dry cargo such as grain, ore or coal”",
+   "o": [
+    "a container ship",
+    "a bulk carrier",
+    "a general cargo ship",
+    "a tug boat"
+   ],
+   "a": 1,
+   "s": "a bulk carrier: a ship designed to carry unpackaged dry cargo such as grain, ore or coal.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions.",
+   "o": [
+    "the block coefficient",
+    "the beam of a ship",
+    "length between perpendiculars",
+    "displacement"
+   ],
+   "a": 0,
+   "s": "the block coefficient: the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the branch of engineering concerned with the form, stability and structure of ships” describes which of the following?",
+   "o": [
+    "the engine room",
+    "naval architecture",
+    "the scope of marine engineering",
+    "a classification society"
+   ],
+   "a": 1,
+   "s": "naval architecture: the branch of engineering concerned with the form, stability and structure of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treaty that regulates discharges from ships to protect the sea”",
+   "o": [
+    "a lifeboat drill",
+    "a fire detection system on board",
+    "marine engineering",
+    "the International Convention for the Prevention of Pollution from Ships"
+   ],
+   "a": 3,
+   "s": "the International Convention for the Prevention of Pollution from Ships: the treaty that regulates discharges from ships to protect the sea.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "“a ship built with tanks for carrying liquid cargo in bulk” is the definition of",
+   "o": [
+    "a tug boat",
+    "a general cargo ship",
+    "a container ship",
+    "an oil tanker"
+   ],
+   "a": 3,
+   "s": "an oil tanker: a ship built with tanks for carrying liquid cargo in bulk.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the engine driven machine that supplies electrical power on board” describes which of the following?",
+   "o": [
+    "a marine generator",
+    "auxiliary machinery",
+    "a boiler on board",
+    "the ballast system"
+   ],
+   "a": 0,
+   "s": "a marine generator: the engine driven machine that supplies electrical power on board.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the greatest width of the hull” is the definition of",
+   "o": [
+    "the draught",
+    "freeboard",
+    "the beam of a ship",
+    "length between perpendiculars"
+   ],
+   "a": 2,
+   "s": "the beam of a ship: the greatest width of the hull.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the unit that raises steam for heating, fuel treatment and other services.",
+   "o": [
+    "auxiliary machinery",
+    "a boiler on board",
+    "the bilge system",
+    "the cooling water system"
+   ],
+   "a": 1,
+   "s": "a boiler on board: the unit that raises steam for heating, fuel treatment and other services.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the compartment of a ship that houses the main engine and supporting machinery” describes which of the following?",
+   "o": [
+    "a marine engineer",
+    "naval architecture",
+    "the engine room",
+    "offshore engineering"
+   ],
+   "a": 2,
+   "s": "the engine room: the compartment of a ship that houses the main engine and supporting machinery.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a ship built primarily to carry people, including ferries and cruise ships” describes which of the following?",
+   "o": [
+    "a passenger vessel",
+    "a bulk carrier",
+    "a general cargo ship",
+    "a tug boat"
+   ],
+   "a": 0,
+   "s": "a passenger vessel: a ship built primarily to carry people, including ferries and cruise ships.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a vessel designed to carry goods packed in standard steel containers?",
+   "o": [
+    "a container ship",
+    "an offshore supply vessel",
+    "a tug boat",
+    "a bulk carrier"
+   ],
+   "a": 0,
+   "s": "a container ship: a vessel designed to carry goods packed in standard steel containers.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the design and operation of structures such as platforms and rigs at sea”",
+   "o": [
+    "a classification society",
+    "naval architecture",
+    "offshore engineering",
+    "a marine engineer"
+   ],
+   "a": 2,
+   "s": "offshore engineering: the design and operation of structures such as platforms and rigs at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the distance a propeller would advance in one revolution if it turned in a solid medium?",
+   "o": [
+    "a propeller",
+    "a gearbox in marine drive",
+    "pitch of a propeller",
+    "a two stroke engine"
+   ],
+   "a": 2,
+   "s": "pitch of a propeller: the distance a propeller would advance in one revolution if it turned in a solid medium.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the practice exercise in which crew take their stations and launch procedures are rehearsed.",
+   "o": [
+    "the International Convention for the Prevention of Pollution from Ships",
+    "oil water separator",
+    "a lifeboat drill",
+    "the International Convention for the Safety of Life at Sea"
+   ],
+   "a": 2,
+   "s": "a lifeboat drill: the practice exercise in which crew take their stations and launch procedures are rehearsed.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures” describes which of the following?",
+   "o": [
+    "the engine room",
+    "marine engineering",
+    "a classification society",
+    "naval architecture"
+   ],
+   "a": 1,
+   "s": "marine engineering: the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability.",
+   "o": [
+    "the depth of a ship",
+    "metacentric height",
+    "the beam of a ship",
+    "freeboard"
+   ],
+   "a": 1,
+   "s": "metacentric height: the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "“a vessel designed to carry goods packed in standard steel containers” is the definition of",
+   "o": [
+    "a tug boat",
+    "an oil tanker",
+    "an offshore supply vessel",
+    "a container ship"
+   ],
+   "a": 3,
+   "s": "a container ship: a vessel designed to carry goods packed in standard steel containers.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions” describes which of the following?",
+   "o": [
+    "the block coefficient",
+    "freeboard",
+    "displacement",
+    "the draught"
+   ],
+   "a": 0,
+   "s": "the block coefficient: the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an independent body that sets and checks standards for the design and construction of ships?",
+   "o": [
+    "a classification society",
+    "naval architecture",
+    "the scope of marine engineering",
+    "marine engineering"
+   ],
+   "a": 0,
+   "s": "a classification society: an independent body that sets and checks standards for the design and construction of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the distance measured between the forward and aft perpendiculars of a ship?",
+   "o": [
+    "freeboard",
+    "length between perpendiculars",
+    "the beam of a ship",
+    "the draught"
+   ],
+   "a": 1,
+   "s": "length between perpendiculars: the distance measured between the forward and aft perpendiculars of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the equipment other than the main engine that supports the operation of the ship?",
+   "o": [
+    "the ballast system",
+    "auxiliary machinery",
+    "the cooling water system",
+    "a boiler on board"
+   ],
+   "a": 1,
+   "s": "auxiliary machinery: the equipment other than the main engine that supports the operation of the ship.",
+   "t": "Shipboard machinery and systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the distance a propeller would advance in one revolution if it turned in a solid medium.",
+   "o": [
+    "a shafting system",
+    "pitch of a propeller",
+    "a propeller",
+    "a four stroke engine"
+   ],
+   "a": 1,
+   "s": "pitch of a propeller: the distance a propeller would advance in one revolution if it turned in a solid medium.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the sensors and alarms that warn of fire in machinery and cargo spaces?",
+   "o": [
+    "the International Convention for the Prevention of Pollution from Ships",
+    "oil water separator",
+    "a fire detection system on board",
+    "the ballast water convention"
+   ],
+   "a": 2,
+   "s": "a fire detection system on board: the sensors and alarms that warn of fire in machinery and cargo spaces.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a vessel that carries assorted packaged goods in holds and on deck?",
+   "o": [
+    "a passenger vessel",
+    "a bulk carrier",
+    "a container ship",
+    "a general cargo ship"
+   ],
+   "a": 3,
+   "s": "a general cargo ship: a vessel that carries assorted packaged goods in holds and on deck.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a ship designed to carry unpackaged dry cargo such as grain, ore or coal.",
+   "o": [
+    "a general cargo ship",
+    "a passenger vessel",
+    "a bulk carrier",
+    "an offshore supply vessel"
+   ],
+   "a": 2,
+   "s": "a bulk carrier: a ship designed to carry unpackaged dry cargo such as grain, ore or coal.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures” is the definition of",
+   "o": [
+    "the engine room",
+    "marine engineering",
+    "a marine engineer",
+    "the scope of marine engineering"
+   ],
+   "a": 1,
+   "s": "marine engineering: the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a ship built with tanks for carrying liquid cargo in bulk”",
+   "o": [
+    "a container ship",
+    "an offshore supply vessel",
+    "an oil tanker",
+    "a general cargo ship"
+   ],
+   "a": 2,
+   "s": "an oil tanker: a ship built with tanks for carrying liquid cargo in bulk.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the compression ignition engine most widely used for ship propulsion?",
+   "o": [
+    "a gearbox in marine drive",
+    "a marine diesel engine",
+    "pitch of a propeller",
+    "a four stroke engine"
+   ],
+   "a": 1,
+   "s": "a marine diesel engine: the compression ignition engine most widely used for ship propulsion.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the line of shafts, bearings and couplings that transmits power from engine to propeller”",
+   "o": [
+    "a two stroke engine",
+    "a shafting system",
+    "a four stroke engine",
+    "a marine diesel engine"
+   ],
+   "a": 1,
+   "s": "a shafting system: the line of shafts, bearings and couplings that transmits power from engine to propeller.",
+   "t": "Marine propulsion systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms” describes which of the following?",
+   "o": [
+    "the International Convention for the Safety of Life at Sea",
+    "a fire detection system on board",
+    "the ballast water convention",
+    "the International Convention for the Prevention of Pollution from Ships"
+   ],
+   "a": 2,
+   "s": "the ballast water convention: the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms”",
+   "o": [
+    "oil water separator",
+    "a lifeboat drill",
+    "the International Convention for the Safety of Life at Sea",
+    "the ballast water convention"
+   ],
+   "a": 3,
+   "s": "the ballast water convention: the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms.",
+   "t": "Marine safety and the maritime environment",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the distance measured between the forward and aft perpendiculars of a ship”",
+   "o": [
+    "length between perpendiculars",
+    "the beam of a ship",
+    "the depth of a ship",
+    "freeboard"
+   ],
+   "a": 0,
+   "s": "length between perpendiculars: the distance measured between the forward and aft perpendiculars of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of engineering concerned with the form, stability and structure of ships”",
+   "o": [
+    "the engine room",
+    "naval architecture",
+    "a classification society",
+    "the scope of marine engineering"
+   ],
+   "a": 1,
+   "s": "naval architecture: the branch of engineering concerned with the form, stability and structure of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a ship built with tanks for carrying liquid cargo in bulk.",
+   "o": [
+    "a general cargo ship",
+    "a passenger vessel",
+    "an oil tanker",
+    "a bulk carrier"
+   ],
+   "a": 2,
+   "s": "an oil tanker: a ship built with tanks for carrying liquid cargo in bulk.",
+   "t": "Ship types and their functions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the compression ignition engine most widely used for ship propulsion” describes which of the following?",
+   "o": [
+    "pitch of a propeller",
+    "a four stroke engine",
+    "a two stroke engine",
+    "a marine diesel engine"
+   ],
+   "a": 3,
+   "s": "a marine diesel engine: the compression ignition engine most widely used for ship propulsion.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an independent body that sets and checks standards for the design and construction of ships.",
+   "o": [
+    "the scope of marine engineering",
+    "marine engineering",
+    "the engine room",
+    "a classification society"
+   ],
+   "a": 3,
+   "s": "a classification society: an independent body that sets and checks standards for the design and construction of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the machine that removes water and solids from fuel before it reaches the engine.",
+   "o": [
+    "the bilge system",
+    "a fuel oil purifier",
+    "auxiliary machinery",
+    "the cooling water system"
+   ],
+   "a": 1,
+   "s": "a fuel oil purifier: the machine that removes water and solids from fuel before it reaches the engine.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the design and operation of structures such as platforms and rigs at sea” is the definition of",
+   "o": [
+    "a classification society",
+    "marine engineering",
+    "offshore engineering",
+    "a marine engineer"
+   ],
+   "a": 2,
+   "s": "offshore engineering: the design and operation of structures such as platforms and rigs at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the vertical distance from the keel to the uppermost continuous deck” is the definition of",
+   "o": [
+    "freeboard",
+    "displacement",
+    "length between perpendiculars",
+    "the depth of a ship"
+   ],
+   "a": 3,
+   "s": "the depth of a ship: the vertical distance from the keel to the uppermost continuous deck.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel” is the definition of",
+   "o": [
+    "a classification society",
+    "a marine engineer",
+    "the engine room",
+    "offshore engineering"
+   ],
+   "a": 1,
+   "s": "a marine engineer: the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the unit that changes engine speed to the speed required by the propeller?",
+   "o": [
+    "a propeller",
+    "a two stroke engine",
+    "a four stroke engine",
+    "a gearbox in marine drive"
+   ],
+   "a": 3,
+   "s": "a gearbox in marine drive: the unit that changes engine speed to the speed required by the propeller.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a ship designed to carry unpackaged dry cargo such as grain, ore or coal” is the definition of",
+   "o": [
+    "an offshore supply vessel",
+    "an oil tanker",
+    "a bulk carrier",
+    "a container ship"
+   ],
+   "a": 2,
+   "s": "a bulk carrier: a ship designed to carry unpackaged dry cargo such as grain, ore or coal.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a ship that carries supplies, fuel and equipment to offshore installations” is the definition of",
+   "o": [
+    "an offshore supply vessel",
+    "a general cargo ship",
+    "a passenger vessel",
+    "an oil tanker"
+   ],
+   "a": 0,
+   "s": "an offshore supply vessel: a ship that carries supplies, fuel and equipment to offshore installations.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the compartment of a ship that houses the main engine and supporting machinery?",
+   "o": [
+    "offshore engineering",
+    "a classification society",
+    "a marine engineer",
+    "the engine room"
+   ],
+   "a": 3,
+   "s": "the engine room: the compartment of a ship that houses the main engine and supporting machinery.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unit that changes engine speed to the speed required by the propeller”",
+   "o": [
+    "a two stroke engine",
+    "a propeller",
+    "a four stroke engine",
+    "a gearbox in marine drive"
+   ],
+   "a": 3,
+   "s": "a gearbox in marine drive: the unit that changes engine speed to the speed required by the propeller.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the vertical distance from the waterline to the lowest point of the keel”",
+   "o": [
+    "the draught",
+    "length between perpendiculars",
+    "the beam of a ship",
+    "the block coefficient"
+   ],
+   "a": 0,
+   "s": "the draught: the vertical distance from the waterline to the lowest point of the keel.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a vessel designed to carry goods packed in standard steel containers”",
+   "o": [
+    "a bulk carrier",
+    "an offshore supply vessel",
+    "a passenger vessel",
+    "a container ship"
+   ],
+   "a": 3,
+   "s": "a container ship: a vessel designed to carry goods packed in standard steel containers.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the practice exercise in which crew take their stations and launch procedures are rehearsed” is the definition of",
+   "o": [
+    "the International Convention for the Safety of Life at Sea",
+    "oil water separator",
+    "a lifeboat drill",
+    "the ballast water convention"
+   ],
+   "a": 2,
+   "s": "a lifeboat drill: the practice exercise in which crew take their stations and launch procedures are rehearsed.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the pumps and pipes that collect and remove water from the bottom of the hull” is the definition of",
+   "o": [
+    "a marine generator",
+    "a boiler on board",
+    "auxiliary machinery",
+    "the bilge system"
+   ],
+   "a": 3,
+   "s": "the bilge system: the pumps and pipes that collect and remove water from the bottom of the hull.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a ship that carries supplies, fuel and equipment to offshore installations” describes which of the following?",
+   "o": [
+    "an oil tanker",
+    "a bulk carrier",
+    "a passenger vessel",
+    "an offshore supply vessel"
+   ],
+   "a": 3,
+   "s": "an offshore supply vessel: a ship that carries supplies, fuel and equipment to offshore installations.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms.",
+   "o": [
+    "the International Convention for the Safety of Life at Sea",
+    "a lifeboat drill",
+    "the International Convention for the Prevention of Pollution from Ships",
+    "the ballast water convention"
+   ],
+   "a": 3,
+   "s": "the ballast water convention: the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the distance measured between the forward and aft perpendiculars of a ship” describes which of the following?",
+   "o": [
+    "freeboard",
+    "length between perpendiculars",
+    "the block coefficient",
+    "the draught"
+   ],
+   "a": 1,
+   "s": "length between perpendiculars: the distance measured between the forward and aft perpendiculars of a ship.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the line of shafts, bearings and couplings that transmits power from engine to propeller” is the definition of",
+   "o": [
+    "a four stroke engine",
+    "pitch of a propeller",
+    "a gearbox in marine drive",
+    "a shafting system"
+   ],
+   "a": 3,
+   "s": "a shafting system: the line of shafts, bearings and couplings that transmits power from engine to propeller.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the unit that raises steam for heating, fuel treatment and other services” is the definition of",
+   "o": [
+    "auxiliary machinery",
+    "a fuel oil purifier",
+    "the ballast system",
+    "a boiler on board"
+   ],
+   "a": 3,
+   "s": "a boiler on board: the unit that raises steam for heating, fuel treatment and other services.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the housing through which the propeller shaft passes out of the hull?",
+   "o": [
+    "a four stroke engine",
+    "a stern tube",
+    "a propeller",
+    "pitch of a propeller"
+   ],
+   "a": 1,
+   "s": "a stern tube: the housing through which the propeller shaft passes out of the hull.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the unit that raises steam for heating, fuel treatment and other services?",
+   "o": [
+    "the ballast system",
+    "the cooling water system",
+    "auxiliary machinery",
+    "a boiler on board"
+   ],
+   "a": 3,
+   "s": "a boiler on board: the unit that raises steam for heating, fuel treatment and other services.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the equipment that removes oil from bilge water before it is discharged overboard?",
+   "o": [
+    "the ballast water convention",
+    "oil water separator",
+    "a lifeboat drill",
+    "a fire detection system on board"
+   ],
+   "a": 1,
+   "s": "oil water separator: the equipment that removes oil from bilge water before it is discharged overboard.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unit that raises steam for heating, fuel treatment and other services”",
+   "o": [
+    "the ballast system",
+    "auxiliary machinery",
+    "a boiler on board",
+    "a marine generator"
+   ],
+   "a": 2,
+   "s": "a boiler on board: the unit that raises steam for heating, fuel treatment and other services.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a ship designed to carry unpackaged dry cargo such as grain, ore or coal?",
+   "o": [
+    "an oil tanker",
+    "a container ship",
+    "a general cargo ship",
+    "a bulk carrier"
+   ],
+   "a": 3,
+   "s": "a bulk carrier: a ship designed to carry unpackaged dry cargo such as grain, ore or coal.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a small powerful vessel used to tow or push larger ships in port” is the definition of",
+   "o": [
+    "a bulk carrier",
+    "an oil tanker",
+    "a tug boat",
+    "a general cargo ship"
+   ],
+   "a": 2,
+   "s": "a tug boat: a small powerful vessel used to tow or push larger ships in port.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the practice exercise in which crew take their stations and launch procedures are rehearsed”",
+   "o": [
+    "a fire detection system on board",
+    "the International Convention for the Prevention of Pollution from Ships",
+    "the International Convention for the Safety of Life at Sea",
+    "a lifeboat drill"
+   ],
+   "a": 3,
+   "s": "a lifeboat drill: the practice exercise in which crew take their stations and launch procedures are rehearsed.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators.",
+   "o": [
+    "a gearbox in marine drive",
+    "a two stroke engine",
+    "a shafting system",
+    "a four stroke engine"
+   ],
+   "a": 3,
+   "s": "a four stroke engine: an engine in which each cylinder fires once every two revolutions, used for smaller vessels and generators.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the equipment that removes oil from bilge water before it is discharged overboard”",
+   "o": [
+    "the International Convention for the Safety of Life at Sea",
+    "oil water separator",
+    "a lifeboat drill",
+    "a fire detection system on board"
+   ],
+   "a": 1,
+   "s": "oil water separator: the equipment that removes oil from bilge water before it is discharged overboard.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the machine that removes water and solids from fuel before it reaches the engine”",
+   "o": [
+    "a boiler on board",
+    "the cooling water system",
+    "auxiliary machinery",
+    "a fuel oil purifier"
+   ],
+   "a": 3,
+   "s": "a fuel oil purifier: the machine that removes water and solids from fuel before it reaches the engine.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rotating bladed device that converts engine power into thrust”",
+   "o": [
+    "pitch of a propeller",
+    "a propeller",
+    "a marine diesel engine",
+    "a two stroke engine"
+   ],
+   "a": 1,
+   "s": "a propeller: the rotating bladed device that converts engine power into thrust.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the practice exercise in which crew take their stations and launch procedures are rehearsed?",
+   "o": [
+    "oil water separator",
+    "a lifeboat drill",
+    "marine engineering",
+    "the International Convention for the Safety of Life at Sea"
+   ],
+   "a": 1,
+   "s": "a lifeboat drill: the practice exercise in which crew take their stations and launch procedures are rehearsed.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures?",
+   "o": [
+    "naval architecture",
+    "a marine engineer",
+    "marine engineering",
+    "the scope of marine engineering"
+   ],
+   "a": 2,
+   "s": "marine engineering: the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures”",
+   "o": [
+    "naval architecture",
+    "the scope of marine engineering",
+    "a marine engineer",
+    "marine engineering"
+   ],
+   "a": 3,
+   "s": "marine engineering: the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the treaty that regulates discharges from ships to protect the sea” is the definition of",
+   "o": [
+    "the ballast water convention",
+    "oil water separator",
+    "a lifeboat drill",
+    "the International Convention for the Prevention of Pollution from Ships"
+   ],
+   "a": 3,
+   "s": "the International Convention for the Prevention of Pollution from Ships: the treaty that regulates discharges from ships to protect the sea.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the greatest width of the hull”",
+   "o": [
+    "the beam of a ship",
+    "the depth of a ship",
+    "length between perpendiculars",
+    "freeboard"
+   ],
+   "a": 0,
+   "s": "the beam of a ship: the greatest width of the hull.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures.",
+   "o": [
+    "marine engineering",
+    "a classification society",
+    "offshore engineering",
+    "the scope of marine engineering"
+   ],
+   "a": 0,
+   "s": "marine engineering: the branch of engineering concerned with the design, operation and maintenance of machinery on ships and offshore structures.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the sensors and alarms that warn of fire in machinery and cargo spaces” is the definition of",
+   "o": [
+    "a fire detection system on board",
+    "a lifeboat drill",
+    "the International Convention for the Prevention of Pollution from Ships",
+    "the ballast water convention"
+   ],
+   "a": 0,
+   "s": "a fire detection system on board: the sensors and alarms that warn of fire in machinery and cargo spaces.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel?",
+   "o": [
+    "marine engineering",
+    "the scope of marine engineering",
+    "offshore engineering",
+    "a marine engineer"
+   ],
+   "a": 3,
+   "s": "a marine engineer: the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the line of shafts, bearings and couplings that transmits power from engine to propeller?",
+   "o": [
+    "a shafting system",
+    "a gearbox in marine drive",
+    "a marine diesel engine",
+    "a propeller"
+   ],
+   "a": 0,
+   "s": "a shafting system: the line of shafts, bearings and couplings that transmits power from engine to propeller.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an independent body that sets and checks standards for the design and construction of ships” describes which of the following?",
+   "o": [
+    "the scope of marine engineering",
+    "a classification society",
+    "marine engineering",
+    "the engine room"
+   ],
+   "a": 1,
+   "s": "a classification society: an independent body that sets and checks standards for the design and construction of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the engine driven machine that supplies electrical power on board.",
+   "o": [
+    "a marine generator",
+    "a boiler on board",
+    "the bilge system",
+    "the ballast system"
+   ],
+   "a": 0,
+   "s": "a marine generator: the engine driven machine that supplies electrical power on board.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the arrangement that carries heat away from engines and other machinery” describes which of the following?",
+   "o": [
+    "the ballast system",
+    "auxiliary machinery",
+    "a boiler on board",
+    "the cooling water system"
+   ],
+   "a": 3,
+   "s": "the cooling water system: the arrangement that carries heat away from engines and other machinery.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the compartment of a ship that houses the main engine and supporting machinery.",
+   "o": [
+    "the engine room",
+    "the scope of marine engineering",
+    "offshore engineering",
+    "a classification society"
+   ],
+   "a": 0,
+   "s": "the engine room: the compartment of a ship that houses the main engine and supporting machinery.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a small powerful vessel used to tow or push larger ships in port”",
+   "o": [
+    "a tug boat",
+    "a bulk carrier",
+    "an oil tanker",
+    "an offshore supply vessel"
+   ],
+   "a": 0,
+   "s": "a tug boat: a small powerful vessel used to tow or push larger ships in port.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the treaty that sets minimum safety standards for the construction and operation of ships” describes which of the following?",
+   "o": [
+    "marine engineering",
+    "the International Convention for the Safety of Life at Sea",
+    "the International Convention for the Prevention of Pollution from Ships",
+    "a lifeboat drill"
+   ],
+   "a": 1,
+   "s": "the International Convention for the Safety of Life at Sea: the treaty that sets minimum safety standards for the construction and operation of ships.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability?",
+   "o": [
+    "displacement",
+    "length between perpendiculars",
+    "metacentric height",
+    "the draught"
+   ],
+   "a": 2,
+   "s": "metacentric height: the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the rotating bladed device that converts engine power into thrust.",
+   "o": [
+    "a four stroke engine",
+    "a propeller",
+    "a shafting system",
+    "a gearbox in marine drive"
+   ],
+   "a": 1,
+   "s": "a propeller: the rotating bladed device that converts engine power into thrust.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the vertical distance from the waterline to the lowest point of the keel” describes which of the following?",
+   "o": [
+    "freeboard",
+    "the depth of a ship",
+    "the draught",
+    "the block coefficient"
+   ],
+   "a": 2,
+   "s": "the draught: the vertical distance from the waterline to the lowest point of the keel.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the vertical distance from the waterline to the lowest point of the keel.",
+   "o": [
+    "freeboard",
+    "displacement",
+    "the draught",
+    "the block coefficient"
+   ],
+   "a": 2,
+   "s": "the draught: the vertical distance from the waterline to the lowest point of the keel.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a large slow speed engine in which each cylinder fires once per revolution, common in big ships” describes which of the following?",
+   "o": [
+    "a gearbox in marine drive",
+    "a two stroke engine",
+    "a four stroke engine",
+    "a marine diesel engine"
+   ],
+   "a": 1,
+   "s": "a two stroke engine: a large slow speed engine in which each cylinder fires once per revolution, common in big ships.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a vessel that carries assorted packaged goods in holds and on deck.",
+   "o": [
+    "an oil tanker",
+    "a bulk carrier",
+    "a general cargo ship",
+    "an offshore supply vessel"
+   ],
+   "a": 2,
+   "s": "a general cargo ship: a vessel that carries assorted packaged goods in holds and on deck.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the treaty that regulates discharges from ships to protect the sea.",
+   "o": [
+    "a fire detection system on board",
+    "the ballast water convention",
+    "a lifeboat drill",
+    "the International Convention for the Prevention of Pollution from Ships"
+   ],
+   "a": 3,
+   "s": "the International Convention for the Prevention of Pollution from Ships: the treaty that regulates discharges from ships to protect the sea.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the practice exercise in which crew take their stations and launch procedures are rehearsed” describes which of the following?",
+   "o": [
+    "the International Convention for the Safety of Life at Sea",
+    "a fire detection system on board",
+    "a lifeboat drill",
+    "the ballast water convention"
+   ],
+   "a": 2,
+   "s": "a lifeboat drill: the practice exercise in which crew take their stations and launch procedures are rehearsed.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement that carries heat away from engines and other machinery?",
+   "o": [
+    "a marine generator",
+    "the ballast system",
+    "the cooling water system",
+    "a boiler on board"
+   ],
+   "a": 2,
+   "s": "the cooling water system: the arrangement that carries heat away from engines and other machinery.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the rotating bladed device that converts engine power into thrust?",
+   "o": [
+    "a shafting system",
+    "a propeller",
+    "a four stroke engine",
+    "a marine diesel engine"
+   ],
+   "a": 1,
+   "s": "a propeller: the rotating bladed device that converts engine power into thrust.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea”",
+   "o": [
+    "a classification society",
+    "marine engineering",
+    "naval architecture",
+    "the scope of marine engineering"
+   ],
+   "a": 3,
+   "s": "the scope of marine engineering: the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the machine that removes water and solids from fuel before it reaches the engine” describes which of the following?",
+   "o": [
+    "the bilge system",
+    "a marine generator",
+    "a fuel oil purifier",
+    "auxiliary machinery"
+   ],
+   "a": 2,
+   "s": "a fuel oil purifier: the machine that removes water and solids from fuel before it reaches the engine.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea?",
+   "o": [
+    "offshore engineering",
+    "a classification society",
+    "the scope of marine engineering",
+    "marine engineering"
+   ],
+   "a": 2,
+   "s": "the scope of marine engineering: the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the housing through which the propeller shaft passes out of the hull” is the definition of",
+   "o": [
+    "a four stroke engine",
+    "a stern tube",
+    "a propeller",
+    "a gearbox in marine drive"
+   ],
+   "a": 1,
+   "s": "a stern tube: the housing through which the propeller shaft passes out of the hull.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the weight of water displaced by a floating ship, equal to the ship's weight”",
+   "o": [
+    "the depth of a ship",
+    "displacement",
+    "the draught",
+    "the beam of a ship"
+   ],
+   "a": 1,
+   "s": "displacement: the weight of water displaced by a floating ship, equal to the ship's weight.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the engine driven machine that supplies electrical power on board”",
+   "o": [
+    "a marine generator",
+    "the ballast system",
+    "the bilge system",
+    "the cooling water system"
+   ],
+   "a": 0,
+   "s": "a marine generator: the engine driven machine that supplies electrical power on board.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel” describes which of the following?",
+   "o": [
+    "a marine engineer",
+    "a classification society",
+    "offshore engineering",
+    "the scope of marine engineering"
+   ],
+   "a": 0,
+   "s": "a marine engineer: the engineer responsible for the propulsion, auxiliary machinery and systems of a vessel.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the compartment of a ship that houses the main engine and supporting machinery” is the definition of",
+   "o": [
+    "marine engineering",
+    "offshore engineering",
+    "the scope of marine engineering",
+    "the engine room"
+   ],
+   "a": 3,
+   "s": "the engine room: the compartment of a ship that houses the main engine and supporting machinery.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability”",
+   "o": [
+    "the draught",
+    "the beam of a ship",
+    "metacentric height",
+    "the depth of a ship"
+   ],
+   "a": 2,
+   "s": "metacentric height: the distance between the centre of gravity and the metacentre, used to judge a ship's initial stability.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the engine driven machine that supplies electrical power on board” is the definition of",
+   "o": [
+    "a marine generator",
+    "auxiliary machinery",
+    "the ballast system",
+    "the bilge system"
+   ],
+   "a": 0,
+   "s": "a marine generator: the engine driven machine that supplies electrical power on board.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a ship built primarily to carry people, including ferries and cruise ships”",
+   "o": [
+    "a container ship",
+    "a passenger vessel",
+    "a tug boat",
+    "a bulk carrier"
+   ],
+   "a": 1,
+   "s": "a passenger vessel: a ship built primarily to carry people, including ferries and cruise ships.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the vertical distance from the keel to the uppermost continuous deck” describes which of the following?",
+   "o": [
+    "the block coefficient",
+    "the beam of a ship",
+    "the depth of a ship",
+    "the draught"
+   ],
+   "a": 2,
+   "s": "the depth of a ship: the vertical distance from the keel to the uppermost continuous deck.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the weight of water displaced by a floating ship, equal to the ship's weight?",
+   "o": [
+    "freeboard",
+    "the beam of a ship",
+    "displacement",
+    "length between perpendiculars"
+   ],
+   "a": 2,
+   "s": "displacement: the weight of water displaced by a floating ship, equal to the ship's weight.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the vertical distance from the waterline to the deck edge?",
+   "o": [
+    "displacement",
+    "the draught",
+    "the beam of a ship",
+    "freeboard"
+   ],
+   "a": 3,
+   "s": "freeboard: the vertical distance from the waterline to the deck edge.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the engine driven machine that supplies electrical power on board?",
+   "o": [
+    "the bilge system",
+    "the cooling water system",
+    "a boiler on board",
+    "a marine generator"
+   ],
+   "a": 3,
+   "s": "a marine generator: the engine driven machine that supplies electrical power on board.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the pumps and pipes that collect and remove water from the bottom of the hull.",
+   "o": [
+    "the cooling water system",
+    "the bilge system",
+    "a fuel oil purifier",
+    "a marine generator"
+   ],
+   "a": 1,
+   "s": "the bilge system: the pumps and pipes that collect and remove water from the bottom of the hull.",
+   "t": "Shipboard machinery and systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the treaty that sets minimum safety standards for the construction and operation of ships?",
+   "o": [
+    "a fire detection system on board",
+    "the International Convention for the Safety of Life at Sea",
+    "a lifeboat drill",
+    "the International Convention for the Prevention of Pollution from Ships"
+   ],
+   "a": 1,
+   "s": "the International Convention for the Safety of Life at Sea: the treaty that sets minimum safety standards for the construction and operation of ships.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an independent body that sets and checks standards for the design and construction of ships”",
+   "o": [
+    "the scope of marine engineering",
+    "marine engineering",
+    "a classification society",
+    "offshore engineering"
+   ],
+   "a": 2,
+   "s": "a classification society: an independent body that sets and checks standards for the design and construction of ships.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the sensors and alarms that warn of fire in machinery and cargo spaces.",
+   "o": [
+    "the International Convention for the Prevention of Pollution from Ships",
+    "marine engineering",
+    "the ballast water convention",
+    "a fire detection system on board"
+   ],
+   "a": 3,
+   "s": "a fire detection system on board: the sensors and alarms that warn of fire in machinery and cargo spaces.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the weight of water displaced by a floating ship, equal to the ship's weight” is the definition of",
+   "o": [
+    "the block coefficient",
+    "displacement",
+    "length between perpendiculars",
+    "freeboard"
+   ],
+   "a": 1,
+   "s": "displacement: the weight of water displaced by a floating ship, equal to the ship's weight.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions” is the definition of",
+   "o": [
+    "length between perpendiculars",
+    "the block coefficient",
+    "the beam of a ship",
+    "the depth of a ship"
+   ],
+   "a": 1,
+   "s": "the block coefficient: the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the distance a propeller would advance in one revolution if it turned in a solid medium” describes which of the following?",
+   "o": [
+    "a marine diesel engine",
+    "a propeller",
+    "a shafting system",
+    "pitch of a propeller"
+   ],
+   "a": 3,
+   "s": "pitch of a propeller: the distance a propeller would advance in one revolution if it turned in a solid medium.",
+   "t": "Marine propulsion systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea” is the definition of",
+   "o": [
+    "the scope of marine engineering",
+    "a marine engineer",
+    "the engine room",
+    "offshore engineering"
+   ],
+   "a": 0,
+   "s": "the scope of marine engineering: the range of work covering propulsion, auxiliaries, control, safety and environmental protection at sea.",
+   "t": "Meaning and scope of marine engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the vertical distance from the keel to the uppermost continuous deck?",
+   "o": [
+    "freeboard",
+    "the beam of a ship",
+    "displacement",
+    "the depth of a ship"
+   ],
+   "a": 3,
+   "s": "the depth of a ship: the vertical distance from the keel to the uppermost continuous deck.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions”",
+   "o": [
+    "freeboard",
+    "the block coefficient",
+    "the depth of a ship",
+    "the draught"
+   ],
+   "a": 1,
+   "s": "the block coefficient: the ratio of the underwater volume of a hull to the volume of a rectangular block of the same dimensions.",
+   "t": "Ship geometry and principal dimensions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms?",
+   "o": [
+    "the International Convention for the Safety of Life at Sea",
+    "a fire detection system on board",
+    "the ballast water convention",
+    "the International Convention for the Prevention of Pollution from Ships"
+   ],
+   "a": 2,
+   "s": "the ballast water convention: the treaty that controls the transfer of ballast water to prevent the spread of harmful organisms.",
+   "t": "Marine safety and the maritime environment",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a vessel that carries assorted packaged goods in holds and on deck” is the definition of",
+   "o": [
+    "a general cargo ship",
+    "an offshore supply vessel",
+    "a container ship",
+    "a tug boat"
+   ],
+   "a": 0,
+   "s": "a general cargo ship: a vessel that carries assorted packaged goods in holds and on deck.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a ship built primarily to carry people, including ferries and cruise ships?",
+   "o": [
+    "a bulk carrier",
+    "a container ship",
+    "a passenger vessel",
+    "an offshore supply vessel"
+   ],
+   "a": 2,
+   "s": "a passenger vessel: a ship built primarily to carry people, including ferries and cruise ships.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a ship that carries supplies, fuel and equipment to offshore installations.",
+   "o": [
+    "a bulk carrier",
+    "a container ship",
+    "an offshore supply vessel",
+    "a passenger vessel"
+   ],
+   "a": 2,
+   "s": "an offshore supply vessel: a ship that carries supplies, fuel and equipment to offshore installations.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a vessel designed to carry goods packed in standard steel containers” describes which of the following?",
+   "o": [
+    "an offshore supply vessel",
+    "a container ship",
+    "a tug boat",
+    "an oil tanker"
+   ],
+   "a": 1,
+   "s": "a container ship: a vessel designed to carry goods packed in standard steel containers.",
+   "t": "Ship types and their functions",
+   "d": "very difficult"
+  }
+ ]
+}
