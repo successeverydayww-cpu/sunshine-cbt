@@ -1,0 +1,3973 @@
+{
+ "code": "IAD 101",
+ "title": "Freehand Drawing, Visualisation and Representation in Anthropometrics and Ergonomics",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Drawing tools, materials and conventions",
+  "Freehand sketching and line quality",
+  "Orthographic projection for interiors",
+  "Axonometric and isometric drawing",
+  "Human anthropometrics and ergonomics",
+  "Presentation drawings and rendering"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines shadow in rendering.",
+   "o": [
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "the shading and colouring of a drawing to show materials, light and depth",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the darkened area drawn to show where light does not fall"
+   ],
+   "a": 3,
+   "s": "shadow in rendering: the darkened area drawn to show where light does not fall. The other options describe rendering, a drawing board, a presentation board.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "proportion in sketching, as used in engineering drawing, means",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "a line that follows the edge or surface change of a form"
+   ],
+   "a": 2,
+   "s": "proportion in sketching: the correct relation of one part of a drawn object to another and to the whole. The other options describe hatching, a contour line, a drawing board.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "dimetric projection is best described as",
+   "o": [
+    "a projection in which one face is drawn true to shape and depth is drawn at an angle",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "a parallel projection that shows a three dimensional object without vanishing points"
+   ],
+   "a": 2,
+   "s": "dimetric projection: an axonometric projection in which only two of the three axes are equally foreshortened. The other options describe oblique projection, a drawing board, axonometric projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains drafting film.",
+   "o": [
+    "a transparent polyester sheet used for accurate ink drawings",
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing",
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 0,
+   "s": "drafting film: a transparent polyester sheet used for accurate ink drawings. The other options describe a line convention, a title block, a drawing board.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "axonometric projection, as used in engineering drawing, means",
+   "o": [
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "a projection in which one face is drawn true to shape and depth is drawn at an angle",
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "the three lines at thirty degrees and vertical along which isometric measurements are set out"
+   ],
+   "a": 2,
+   "s": "axonometric projection: a parallel projection that shows a three dimensional object without vanishing points. The other options describe the isometric axes, oblique projection, an isometric drawing.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Axonometric and isometric drawing, oblique projection refers to",
+   "o": [
+    "a projection in which one face is drawn true to shape and depth is drawn at an angle",
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "an axonometric projection in which only two of the three axes are equally foreshortened"
+   ],
+   "a": 0,
+   "s": "oblique projection: a projection in which one face is drawn true to shape and depth is drawn at an angle. The other options describe axonometric projection, a drawing board, dimetric projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Human anthropometrics and ergonomics, circulation space refers to",
+   "o": [
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the clear floor area needed for people to move, open doors and pass one another",
+    "the value below which a stated percentage of a measured population falls",
+    "the measurement of the dimensions and ranges of the human body"
+   ],
+   "a": 1,
+   "s": "circulation space: the clear floor area needed for people to move, open doors and pass one another. The other options describe ergonomics, anthropometrics, a percentile.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an ergonomic dimension.",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the measurement of the dimensions and ranges of the human body",
+    "a body or space measurement chosen to suit the users of a design",
+    "the clear floor area needed for people to move, open doors and pass one another"
+   ],
+   "a": 2,
+   "s": "an ergonomic dimension: a body or space measurement chosen to suit the users of a design. The other options describe anthropometrics, circulation space, a drawing board.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "a drawing board is best described as",
+   "o": [
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "a triangular instrument used with the T-square to draw lines at fixed angles",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the panel on a drawing sheet that records the project, scale, date and author"
+   ],
+   "a": 2,
+   "s": "a drawing board: the flat rigid surface on which drawing paper is fixed for drafting. The other options describe a T-square, a set square, a title block.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes dimetric projection?",
+   "o": [
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "a projection in which one face is drawn true to shape and depth is drawn at an angle",
+    "the apparent shortening of lines that recede from the viewer",
+    "a parallel projection that shows a three dimensional object without vanishing points"
+   ],
+   "a": 0,
+   "s": "dimetric projection: an axonometric projection in which only two of the three axes are equally foreshortened. The other options describe foreshortening, axonometric projection, oblique projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes line weight?",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a drawing made by hand without instruments to record and communicate an idea quickly",
+    "a line that follows the edge or surface change of a form",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance"
+   ],
+   "a": 3,
+   "s": "line weight: the thickness of a drawn line, varied to show depth, emphasis and distance. The other options describe a freehand sketch, a contour line, a drawing board.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains third angle projection.",
+   "o": [
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the method of representing a three dimensional object by separate flat views taken at right angles",
+    "the view of a wall or face of an object seen straight on from one side",
+    "the view of a space seen from above, cut horizontally at a stated height"
+   ],
+   "a": 0,
+   "s": "third angle projection: the projection system in which the plane of projection lies between the observer and the object. The other options describe orthographic projection, an elevation, a plan view.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines rendering.",
+   "o": [
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "the darkened area drawn to show where light does not fall",
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points",
+    "the shading and colouring of a drawing to show materials, light and depth"
+   ],
+   "a": 3,
+   "s": "rendering: the shading and colouring of a drawing to show materials, light and depth. The other options describe a perspective drawing, shadow in rendering, a presentation board.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Freehand sketching and line quality, a visual note refers to",
+   "o": [
+    "a quick sketch made on site to record observations for later design work",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "a drawing made by hand without instruments to record and communicate an idea quickly"
+   ],
+   "a": 0,
+   "s": "a visual note: a quick sketch made on site to record observations for later design work. The other options describe a freehand sketch, hatching, proportion in sketching.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drawing tools, materials and conventions, a line convention refers to",
+   "o": [
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a triangular instrument used with the T-square to draw lines at fixed angles"
+   ],
+   "a": 0,
+   "s": "a line convention: an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing. The other options describe a T-square, a drawing board, a set square.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "a hidden line is best described as",
+   "o": [
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "a dashed line showing an edge that cannot be seen in the view being drawn",
+    "the method of representing a three dimensional object by separate flat views taken at right angles",
+    "the projection system in which the plane of projection lies between the observer and the object"
+   ],
+   "a": 1,
+   "s": "a hidden line: a dashed line showing an edge that cannot be seen in the view being drawn. The other options describe a section, third angle projection, orthographic projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Human anthropometrics and ergonomics, anthropometrics refers to",
+   "o": [
+    "a body or space measurement chosen to suit the users of a design",
+    "the value below which a stated percentage of a measured population falls",
+    "the measurement of the dimensions and ranges of the human body",
+    "the space within which a seated or standing person can comfortably reach and work"
+   ],
+   "a": 2,
+   "s": "anthropometrics: the measurement of the dimensions and ranges of the human body. The other options describe an ergonomic dimension, the reach envelope, a percentile.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a title block?",
+   "o": [
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "an instrument marked in standard ratios for measuring and setting out drawings"
+   ],
+   "a": 2,
+   "s": "a title block: the panel on a drawing sheet that records the project, scale, date and author. The other options describe a scale rule, a line convention, a T-square.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a hidden line?",
+   "o": [
+    "a dashed line showing an edge that cannot be seen in the view being drawn",
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "the method of representing a three dimensional object by separate flat views taken at right angles",
+    "the projection system in which the object is placed between the observer and the plane of projection"
+   ],
+   "a": 0,
+   "s": "a hidden line: a dashed line showing an edge that cannot be seen in the view being drawn. The other options describe a section, orthographic projection, first angle projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an elevation?",
+   "o": [
+    "the method of representing a three dimensional object by separate flat views taken at right angles",
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the view of a wall or face of an object seen straight on from one side",
+    "the view of a space seen from above, cut horizontally at a stated height"
+   ],
+   "a": 2,
+   "s": "an elevation: the view of a wall or face of an object seen straight on from one side. The other options describe orthographic projection, third angle projection, a plan view.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an elevation.",
+   "o": [
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the method of representing a three dimensional object by separate flat views taken at right angles",
+    "the view of a wall or face of an object seen straight on from one side",
+    "the view of a space seen from above, cut horizontally at a stated height"
+   ],
+   "a": 2,
+   "s": "an elevation: the view of a wall or face of an object seen straight on from one side. The other options describe first angle projection, orthographic projection, a plan view.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "a set square, as used in engineering drawing, means",
+   "o": [
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing",
+    "a triangular instrument used with the T-square to draw lines at fixed angles",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 1,
+   "s": "a set square: a triangular instrument used with the T-square to draw lines at fixed angles. The other options describe a drawing board, a T-square, a line convention.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "a set square is best described as",
+   "o": [
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "a transparent polyester sheet used for accurate ink drawings",
+    "a triangular instrument used with the T-square to draw lines at fixed angles",
+    "an instrument marked in standard ratios for measuring and setting out drawings"
+   ],
+   "a": 2,
+   "s": "a set square: a triangular instrument used with the T-square to draw lines at fixed angles. The other options describe a title block, drafting film, a scale rule.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "shadow in rendering, as used in engineering drawing, means",
+   "o": [
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the graphic marks that tell the viewer what a surface is made of",
+    "the darkened area drawn to show where light does not fall"
+   ],
+   "a": 3,
+   "s": "shadow in rendering: the darkened area drawn to show where light does not fall. The other options describe a drawing board, material indication, a presentation board.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drawing tools, materials and conventions, a drawing board refers to",
+   "o": [
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "a triangular instrument used with the T-square to draw lines at fixed angles",
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 3,
+   "s": "a drawing board: the flat rigid surface on which drawing paper is fixed for drafting. The other options describe a line convention, a set square, a T-square.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines ergonomics.",
+   "o": [
+    "the measurement of the dimensions and ranges of the human body",
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the space within which a seated or standing person can comfortably reach and work",
+    "the value below which a stated percentage of a measured population falls"
+   ],
+   "a": 1,
+   "s": "ergonomics: the study of fitting tasks, furniture and spaces to the abilities of the human body. The other options describe a percentile, the reach envelope, anthropometrics.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "a plan view, as used in engineering drawing, means",
+   "o": [
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the view of a wall or face of an object seen straight on from one side",
+    "the view of a space seen from above, cut horizontally at a stated height"
+   ],
+   "a": 3,
+   "s": "a plan view: the view of a space seen from above, cut horizontally at a stated height. The other options describe first angle projection, a section, an elevation.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the isometric axes?",
+   "o": [
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "the three lines at thirty degrees and vertical along which isometric measurements are set out"
+   ],
+   "a": 3,
+   "s": "the isometric axes: the three lines at thirty degrees and vertical along which isometric measurements are set out. The other options describe dimetric projection, an isometric drawing, axonometric projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "rendering, as used in engineering drawing, means",
+   "o": [
+    "the darkened area drawn to show where light does not fall",
+    "the shading and colouring of a drawing to show materials, light and depth",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design"
+   ],
+   "a": 1,
+   "s": "rendering: the shading and colouring of a drawing to show materials, light and depth. The other options describe a presentation board, a drawing board, shadow in rendering.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "colour rendering is best described as",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "the use of colour media to show the finished appearance of a space or object",
+    "the graphic marks that tell the viewer what a surface is made of"
+   ],
+   "a": 2,
+   "s": "colour rendering: the use of colour media to show the finished appearance of a space or object. The other options describe a presentation board, material indication, a drawing board.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "a visual note, as used in engineering drawing, means",
+   "o": [
+    "a quick sketch made on site to record observations for later design work",
+    "a drawing made by hand without instruments to record and communicate an idea quickly",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "the drawing of parallel lines close together to suggest shade, texture or material"
+   ],
+   "a": 0,
+   "s": "a visual note: a quick sketch made on site to record observations for later design work. The other options describe hatching, a freehand sketch, line weight.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Orthographic projection for interiors, a hidden line refers to",
+   "o": [
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the view of a space seen from above, cut horizontally at a stated height",
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "a dashed line showing an edge that cannot be seen in the view being drawn"
+   ],
+   "a": 3,
+   "s": "a hidden line: a dashed line showing an edge that cannot be seen in the view being drawn. The other options describe a section, third angle projection, a plan view.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines third angle projection.",
+   "o": [
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the method of representing a three dimensional object by separate flat views taken at right angles",
+    "the view of a space seen from above, cut horizontally at a stated height"
+   ],
+   "a": 1,
+   "s": "third angle projection: the projection system in which the plane of projection lies between the observer and the object. The other options describe a plan view, orthographic projection, first angle projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "ergonomics is best described as",
+   "o": [
+    "the space within which a seated or standing person can comfortably reach and work",
+    "a body or space measurement chosen to suit the users of a design",
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the value below which a stated percentage of a measured population falls"
+   ],
+   "a": 2,
+   "s": "ergonomics: the study of fitting tasks, furniture and spaces to the abilities of the human body. The other options describe a percentile, the reach envelope, an ergonomic dimension.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains material indication.",
+   "o": [
+    "the darkened area drawn to show where light does not fall",
+    "the shading and colouring of a drawing to show materials, light and depth",
+    "the graphic marks that tell the viewer what a surface is made of",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 2,
+   "s": "material indication: the graphic marks that tell the viewer what a surface is made of. The other options describe shadow in rendering, a drawing board, rendering.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "dimetric projection, as used in engineering drawing, means",
+   "o": [
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "the apparent shortening of lines that recede from the viewer",
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 2,
+   "s": "dimetric projection: an axonometric projection in which only two of the three axes are equally foreshortened. The other options describe a drawing board, axonometric projection, foreshortening.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "a freehand sketch is best described as",
+   "o": [
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "a drawing made by hand without instruments to record and communicate an idea quickly",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 2,
+   "s": "a freehand sketch: a drawing made by hand without instruments to record and communicate an idea quickly. The other options describe line weight, hatching, a drawing board.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a percentile.",
+   "o": [
+    "the value below which a stated percentage of a measured population falls",
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the clear floor area needed for people to move, open doors and pass one another"
+   ],
+   "a": 0,
+   "s": "a percentile: the value below which a stated percentage of a measured population falls. The other options describe circulation space, ergonomics, a drawing board.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "a perspective drawing, as used in engineering drawing, means",
+   "o": [
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "the shading and colouring of a drawing to show materials, light and depth",
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 2,
+   "s": "a perspective drawing: a drawing that shows objects as the eye sees them, with lines converging to vanishing points. The other options describe a presentation board, rendering, a drawing board.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a perspective drawing?",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the shading and colouring of a drawing to show materials, light and depth",
+    "the darkened area drawn to show where light does not fall",
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points"
+   ],
+   "a": 3,
+   "s": "a perspective drawing: a drawing that shows objects as the eye sees them, with lines converging to vanishing points. The other options describe a drawing board, rendering, shadow in rendering.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a contour line.",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "a line that follows the edge or surface change of a form"
+   ],
+   "a": 3,
+   "s": "a contour line: a line that follows the edge or surface change of a form. The other options describe line weight, hatching, a drawing board.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "drafting film is best described as",
+   "o": [
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "a transparent polyester sheet used for accurate ink drawings",
+    "an instrument marked in standard ratios for measuring and setting out drawings"
+   ],
+   "a": 2,
+   "s": "drafting film: a transparent polyester sheet used for accurate ink drawings. The other options describe a T-square, a scale rule, a title block.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes foreshortening?",
+   "o": [
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the apparent shortening of lines that recede from the viewer",
+    "an axonometric projection in which only two of the three axes are equally foreshortened"
+   ],
+   "a": 2,
+   "s": "foreshortening: the apparent shortening of lines that recede from the viewer. The other options describe axonometric projection, a drawing board, dimetric projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Presentation drawings and rendering, colour rendering refers to",
+   "o": [
+    "the use of colour media to show the finished appearance of a space or object",
+    "the darkened area drawn to show where light does not fall",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design"
+   ],
+   "a": 0,
+   "s": "colour rendering: the use of colour media to show the finished appearance of a space or object. The other options describe a drawing board, shadow in rendering, a presentation board.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a set square.",
+   "o": [
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "a triangular instrument used with the T-square to draw lines at fixed angles",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a transparent polyester sheet used for accurate ink drawings"
+   ],
+   "a": 1,
+   "s": "a set square: a triangular instrument used with the T-square to draw lines at fixed angles. The other options describe a drawing board, drafting film, a T-square.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "drafting film, as used in engineering drawing, means",
+   "o": [
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "a transparent polyester sheet used for accurate ink drawings",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing"
+   ],
+   "a": 1,
+   "s": "drafting film: a transparent polyester sheet used for accurate ink drawings. The other options describe a title block, a drawing board, a line convention.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "an ergonomic dimension is best described as",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a body or space measurement chosen to suit the users of a design",
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the measurement of the dimensions and ranges of the human body"
+   ],
+   "a": 1,
+   "s": "an ergonomic dimension: a body or space measurement chosen to suit the users of a design. The other options describe a drawing board, anthropometrics, ergonomics.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Human anthropometrics and ergonomics, the reach envelope refers to",
+   "o": [
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the space within which a seated or standing person can comfortably reach and work",
+    "the measurement of the dimensions and ranges of the human body",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 1,
+   "s": "the reach envelope: the space within which a seated or standing person can comfortably reach and work. The other options describe ergonomics, anthropometrics, a drawing board.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "a presentation board is best described as",
+   "o": [
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points",
+    "the graphic marks that tell the viewer what a surface is made of",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design"
+   ],
+   "a": 3,
+   "s": "a presentation board: the arranged sheet on which drawings, samples and notes are displayed to explain a design. The other options describe a drawing board, a perspective drawing, material indication.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drawing tools, materials and conventions, a scale rule refers to",
+   "o": [
+    "an instrument marked in standard ratios for measuring and setting out drawings",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares"
+   ],
+   "a": 0,
+   "s": "a scale rule: an instrument marked in standard ratios for measuring and setting out drawings. The other options describe a drawing board, a T-square, a title block.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "proportion in sketching is best described as",
+   "o": [
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "a drawing made by hand without instruments to record and communicate an idea quickly",
+    "a quick sketch made on site to record observations for later design work"
+   ],
+   "a": 1,
+   "s": "proportion in sketching: the correct relation of one part of a drawn object to another and to the whole. The other options describe a freehand sketch, hatching, a visual note.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains axonometric projection.",
+   "o": [
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "the apparent shortening of lines that recede from the viewer",
+    "the three lines at thirty degrees and vertical along which isometric measurements are set out",
+    "a parallel projection that shows a three dimensional object without vanishing points"
+   ],
+   "a": 3,
+   "s": "axonometric projection: a parallel projection that shows a three dimensional object without vanishing points. The other options describe the isometric axes, dimetric projection, foreshortening.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "a drawing board, as used in engineering drawing, means",
+   "o": [
+    "a triangular instrument used with the T-square to draw lines at fixed angles",
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares"
+   ],
+   "a": 2,
+   "s": "a drawing board: the flat rigid surface on which drawing paper is fixed for drafting. The other options describe a set square, a line convention, a T-square.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "orthographic projection is best described as",
+   "o": [
+    "the method of representing a three dimensional object by separate flat views taken at right angles",
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the view of a wall or face of an object seen straight on from one side",
+    "the projection system in which the plane of projection lies between the observer and the object"
+   ],
+   "a": 0,
+   "s": "orthographic projection: the method of representing a three dimensional object by separate flat views taken at right angles. The other options describe an elevation, first angle projection, third angle projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "a plan view is best described as",
+   "o": [
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "the view of a space seen from above, cut horizontally at a stated height",
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the projection system in which the object is placed between the observer and the plane of projection"
+   ],
+   "a": 1,
+   "s": "a plan view: the view of a space seen from above, cut horizontally at a stated height. The other options describe first angle projection, a section, third angle projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "a scale rule, as used in engineering drawing, means",
+   "o": [
+    "an instrument marked in standard ratios for measuring and setting out drawings",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "a transparent polyester sheet used for accurate ink drawings"
+   ],
+   "a": 0,
+   "s": "a scale rule: an instrument marked in standard ratios for measuring and setting out drawings. The other options describe drafting film, a T-square, a drawing board.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Human anthropometrics and ergonomics, a percentile refers to",
+   "o": [
+    "the space within which a seated or standing person can comfortably reach and work",
+    "the value below which a stated percentage of a measured population falls",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the measurement of the dimensions and ranges of the human body"
+   ],
+   "a": 1,
+   "s": "a percentile: the value below which a stated percentage of a measured population falls. The other options describe a drawing board, the reach envelope, anthropometrics.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a freehand sketch?",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "a drawing made by hand without instruments to record and communicate an idea quickly"
+   ],
+   "a": 3,
+   "s": "a freehand sketch: a drawing made by hand without instruments to record and communicate an idea quickly. The other options describe a drawing board, line weight, hatching.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a perspective drawing.",
+   "o": [
+    "the use of colour media to show the finished appearance of a space or object",
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the shading and colouring of a drawing to show materials, light and depth"
+   ],
+   "a": 1,
+   "s": "a perspective drawing: a drawing that shows objects as the eye sees them, with lines converging to vanishing points. The other options describe rendering, colour rendering, a drawing board.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes colour rendering?",
+   "o": [
+    "the use of colour media to show the finished appearance of a space or object",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points",
+    "the shading and colouring of a drawing to show materials, light and depth"
+   ],
+   "a": 0,
+   "s": "colour rendering: the use of colour media to show the finished appearance of a space or object. The other options describe a presentation board, rendering, a perspective drawing.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes anthropometrics?",
+   "o": [
+    "the value below which a stated percentage of a measured population falls",
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the clear floor area needed for people to move, open doors and pass one another",
+    "the measurement of the dimensions and ranges of the human body"
+   ],
+   "a": 3,
+   "s": "anthropometrics: the measurement of the dimensions and ranges of the human body. The other options describe circulation space, a percentile, ergonomics.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains foreshortening.",
+   "o": [
+    "the three lines at thirty degrees and vertical along which isometric measurements are set out",
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "the apparent shortening of lines that recede from the viewer",
+    "a parallel projection that shows a three dimensional object without vanishing points"
+   ],
+   "a": 2,
+   "s": "foreshortening: the apparent shortening of lines that recede from the viewer. The other options describe axonometric projection, an isometric drawing, the isometric axes.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "a visual note is best described as",
+   "o": [
+    "a quick sketch made on site to record observations for later design work",
+    "a line that follows the edge or surface change of a form",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 0,
+   "s": "a visual note: a quick sketch made on site to record observations for later design work. The other options describe a contour line, a drawing board, proportion in sketching.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a T-square?",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a transparent polyester sheet used for accurate ink drawings",
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares"
+   ],
+   "a": 3,
+   "s": "a T-square: a drawing instrument with a fixed head used to draw horizontal lines and guide set squares. The other options describe drafting film, a title block, a drawing board.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Freehand sketching and line quality, a contour line refers to",
+   "o": [
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a line that follows the edge or surface change of a form"
+   ],
+   "a": 3,
+   "s": "a contour line: a line that follows the edge or surface change of a form. The other options describe hatching, a drawing board, line weight.",
+   "t": "Freehand sketching and line quality",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Orthographic projection for interiors, a plan view refers to",
+   "o": [
+    "the view of a space seen from above, cut horizontally at a stated height",
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the view of a wall or face of an object seen straight on from one side",
+    "the method of representing a three dimensional object by separate flat views taken at right angles"
+   ],
+   "a": 0,
+   "s": "a plan view: the view of a space seen from above, cut horizontally at a stated height. The other options describe third angle projection, an elevation, orthographic projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines oblique projection.",
+   "o": [
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "a projection in which one face is drawn true to shape and depth is drawn at an angle"
+   ],
+   "a": 3,
+   "s": "oblique projection: a projection in which one face is drawn true to shape and depth is drawn at an angle. The other options describe an isometric drawing, a drawing board, axonometric projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "a section, as used in engineering drawing, means",
+   "o": [
+    "the view of a wall or face of an object seen straight on from one side",
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "a dashed line showing an edge that cannot be seen in the view being drawn",
+    "the method of representing a three dimensional object by separate flat views taken at right angles"
+   ],
+   "a": 1,
+   "s": "a section: a view showing the inside of a space as if it were cut through by a plane. The other options describe orthographic projection, a hidden line, an elevation.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "a line convention, as used in engineering drawing, means",
+   "o": [
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "a transparent polyester sheet used for accurate ink drawings",
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing"
+   ],
+   "a": 3,
+   "s": "a line convention: an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing. The other options describe drafting film, a T-square, a title block.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "a section is best described as",
+   "o": [
+    "a dashed line showing an edge that cannot be seen in the view being drawn",
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the view of a wall or face of an object seen straight on from one side"
+   ],
+   "a": 1,
+   "s": "a section: a view showing the inside of a space as if it were cut through by a plane. The other options describe third angle projection, an elevation, a hidden line.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "material indication, as used in engineering drawing, means",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "the graphic marks that tell the viewer what a surface is made of"
+   ],
+   "a": 3,
+   "s": "material indication: the graphic marks that tell the viewer what a surface is made of. The other options describe a perspective drawing, a drawing board, a presentation board.",
+   "t": "Presentation drawings and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an isometric drawing?",
+   "o": [
+    "the three lines at thirty degrees and vertical along which isometric measurements are set out",
+    "the apparent shortening of lines that recede from the viewer",
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "a parallel projection that shows a three dimensional object without vanishing points"
+   ],
+   "a": 2,
+   "s": "an isometric drawing: an axonometric drawing in which the three axes are equally inclined at thirty degrees. The other options describe axonometric projection, foreshortening, the isometric axes.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an isometric drawing.",
+   "o": [
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "the apparent shortening of lines that recede from the viewer"
+   ],
+   "a": 0,
+   "s": "an isometric drawing: an axonometric drawing in which the three axes are equally inclined at thirty degrees. The other options describe foreshortening, axonometric projection, dimetric projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a title block.",
+   "o": [
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "a triangular instrument used with the T-square to draw lines at fixed angles",
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing"
+   ],
+   "a": 2,
+   "s": "a title block: the panel on a drawing sheet that records the project, scale, date and author. The other options describe a T-square, a set square, a line convention.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains orthographic projection.",
+   "o": [
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "the view of a wall or face of an object seen straight on from one side",
+    "the method of representing a three dimensional object by separate flat views taken at right angles",
+    "the projection system in which the plane of projection lies between the observer and the object"
+   ],
+   "a": 2,
+   "s": "orthographic projection: the method of representing a three dimensional object by separate flat views taken at right angles. The other options describe third angle projection, a section, an elevation.",
+   "t": "Orthographic projection for interiors",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a scale rule.",
+   "o": [
+    "an instrument marked in standard ratios for measuring and setting out drawings",
+    "a transparent polyester sheet used for accurate ink drawings",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing"
+   ],
+   "a": 0,
+   "s": "a scale rule: an instrument marked in standard ratios for measuring and setting out drawings. The other options describe a drawing board, drafting film, a line convention.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a percentile.",
+   "o": [
+    "the clear floor area needed for people to move, open doors and pass one another",
+    "the value below which a stated percentage of a measured population falls",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the measurement of the dimensions and ranges of the human body"
+   ],
+   "a": 1,
+   "s": "a percentile: the value below which a stated percentage of a measured population falls. The other options describe circulation space, a drawing board, anthropometrics.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines line weight.",
+   "o": [
+    "a drawing made by hand without instruments to record and communicate an idea quickly",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "a line that follows the edge or surface change of a form",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance"
+   ],
+   "a": 3,
+   "s": "line weight: the thickness of a drawn line, varied to show depth, emphasis and distance. The other options describe proportion in sketching, a contour line, a freehand sketch.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Orthographic projection for interiors, an elevation refers to",
+   "o": [
+    "the view of a space seen from above, cut horizontally at a stated height",
+    "the view of a wall or face of an object seen straight on from one side",
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the projection system in which the object is placed between the observer and the plane of projection"
+   ],
+   "a": 1,
+   "s": "an elevation: the view of a wall or face of an object seen straight on from one side. The other options describe a plan view, first angle projection, third angle projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drawing tools, materials and conventions, a title block refers to",
+   "o": [
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a triangular instrument used with the T-square to draw lines at fixed angles",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares"
+   ],
+   "a": 0,
+   "s": "a title block: the panel on a drawing sheet that records the project, scale, date and author. The other options describe a T-square, a set square, a drawing board.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the reach envelope?",
+   "o": [
+    "the space within which a seated or standing person can comfortably reach and work",
+    "the value below which a stated percentage of a measured population falls",
+    "the measurement of the dimensions and ranges of the human body",
+    "a body or space measurement chosen to suit the users of a design"
+   ],
+   "a": 0,
+   "s": "the reach envelope: the space within which a seated or standing person can comfortably reach and work. The other options describe an ergonomic dimension, a percentile, anthropometrics.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes third angle projection?",
+   "o": [
+    "a dashed line showing an edge that cannot be seen in the view being drawn",
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the method of representing a three dimensional object by separate flat views taken at right angles"
+   ],
+   "a": 2,
+   "s": "third angle projection: the projection system in which the plane of projection lies between the observer and the object. The other options describe a hidden line, orthographic projection, first angle projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Orthographic projection for interiors, a section refers to",
+   "o": [
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the view of a space seen from above, cut horizontally at a stated height",
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "the method of representing a three dimensional object by separate flat views taken at right angles"
+   ],
+   "a": 2,
+   "s": "a section: a view showing the inside of a space as if it were cut through by a plane. The other options describe a plan view, first angle projection, orthographic projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Human anthropometrics and ergonomics, an ergonomic dimension refers to",
+   "o": [
+    "a body or space measurement chosen to suit the users of a design",
+    "the space within which a seated or standing person can comfortably reach and work",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the value below which a stated percentage of a measured population falls"
+   ],
+   "a": 0,
+   "s": "an ergonomic dimension: a body or space measurement chosen to suit the users of a design. The other options describe a drawing board, a percentile, the reach envelope.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines first angle projection.",
+   "o": [
+    "the view of a wall or face of an object seen straight on from one side",
+    "a dashed line showing an edge that cannot be seen in the view being drawn",
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the method of representing a three dimensional object by separate flat views taken at right angles"
+   ],
+   "a": 2,
+   "s": "first angle projection: the projection system in which the object is placed between the observer and the plane of projection. The other options describe orthographic projection, an elevation, a hidden line.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a presentation board?",
+   "o": [
+    "the darkened area drawn to show where light does not fall",
+    "the shading and colouring of a drawing to show materials, light and depth",
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design"
+   ],
+   "a": 3,
+   "s": "a presentation board: the arranged sheet on which drawings, samples and notes are displayed to explain a design. The other options describe rendering, a perspective drawing, shadow in rendering.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains proportion in sketching.",
+   "o": [
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "a quick sketch made on site to record observations for later design work"
+   ],
+   "a": 2,
+   "s": "proportion in sketching: the correct relation of one part of a drawn object to another and to the whole. The other options describe line weight, hatching, a visual note.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "the isometric axes, as used in engineering drawing, means",
+   "o": [
+    "the apparent shortening of lines that recede from the viewer",
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "the three lines at thirty degrees and vertical along which isometric measurements are set out",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 2,
+   "s": "the isometric axes: the three lines at thirty degrees and vertical along which isometric measurements are set out. The other options describe an isometric drawing, a drawing board, foreshortening.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the isometric axes.",
+   "o": [
+    "the three lines at thirty degrees and vertical along which isometric measurements are set out",
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "the apparent shortening of lines that recede from the viewer",
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees"
+   ],
+   "a": 0,
+   "s": "the isometric axes: the three lines at thirty degrees and vertical along which isometric measurements are set out. The other options describe dimetric projection, foreshortening, an isometric drawing.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "line weight, as used in engineering drawing, means",
+   "o": [
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a line that follows the edge or surface change of a form"
+   ],
+   "a": 0,
+   "s": "line weight: the thickness of a drawn line, varied to show depth, emphasis and distance. The other options describe a contour line, hatching, a drawing board.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Freehand sketching and line quality, hatching refers to",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "a quick sketch made on site to record observations for later design work",
+    "the drawing of parallel lines close together to suggest shade, texture or material"
+   ],
+   "a": 3,
+   "s": "hatching: the drawing of parallel lines close together to suggest shade, texture or material. The other options describe a visual note, a drawing board, line weight.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Axonometric and isometric drawing, an isometric drawing refers to",
+   "o": [
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 0,
+   "s": "an isometric drawing: an axonometric drawing in which the three axes are equally inclined at thirty degrees. The other options describe dimetric projection, a drawing board, axonometric projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Presentation drawings and rendering, a presentation board refers to",
+   "o": [
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the shading and colouring of a drawing to show materials, light and depth"
+   ],
+   "a": 1,
+   "s": "a presentation board: the arranged sheet on which drawings, samples and notes are displayed to explain a design. The other options describe a perspective drawing, a drawing board, rendering.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a line convention.",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing",
+    "a transparent polyester sheet used for accurate ink drawings"
+   ],
+   "a": 2,
+   "s": "a line convention: an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing. The other options describe drafting film, a drawing board, a T-square.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes hatching?",
+   "o": [
+    "a drawing made by hand without instruments to record and communicate an idea quickly",
+    "a line that follows the edge or surface change of a form",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "the drawing of parallel lines close together to suggest shade, texture or material"
+   ],
+   "a": 3,
+   "s": "hatching: the drawing of parallel lines close together to suggest shade, texture or material. The other options describe a freehand sketch, proportion in sketching, a contour line.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a T-square.",
+   "o": [
+    "an instrument marked in standard ratios for measuring and setting out drawings",
+    "the panel on a drawing sheet that records the project, scale, date and author",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "a transparent polyester sheet used for accurate ink drawings"
+   ],
+   "a": 2,
+   "s": "a T-square: a drawing instrument with a fixed head used to draw horizontal lines and guide set squares. The other options describe a scale rule, a title block, drafting film.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "orthographic projection, as used in engineering drawing, means",
+   "o": [
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "a view showing the inside of a space as if it were cut through by a plane",
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the method of representing a three dimensional object by separate flat views taken at right angles"
+   ],
+   "a": 3,
+   "s": "orthographic projection: the method of representing a three dimensional object by separate flat views taken at right angles. The other options describe first angle projection, a section, third angle projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "first angle projection, as used in engineering drawing, means",
+   "o": [
+    "the projection system in which the plane of projection lies between the observer and the object",
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "the view of a wall or face of an object seen straight on from one side",
+    "a view showing the inside of a space as if it were cut through by a plane"
+   ],
+   "a": 1,
+   "s": "first angle projection: the projection system in which the object is placed between the observer and the plane of projection. The other options describe a section, third angle projection, an elevation.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "circulation space is best described as",
+   "o": [
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the value below which a stated percentage of a measured population falls",
+    "a body or space measurement chosen to suit the users of a design",
+    "the clear floor area needed for people to move, open doors and pass one another"
+   ],
+   "a": 3,
+   "s": "circulation space: the clear floor area needed for people to move, open doors and pass one another. The other options describe ergonomics, an ergonomic dimension, a percentile.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "first angle projection is best described as",
+   "o": [
+    "a dashed line showing an edge that cannot be seen in the view being drawn",
+    "the view of a space seen from above, cut horizontally at a stated height",
+    "the projection system in which the object is placed between the observer and the plane of projection",
+    "a view showing the inside of a space as if it were cut through by a plane"
+   ],
+   "a": 2,
+   "s": "first angle projection: the projection system in which the object is placed between the observer and the plane of projection. The other options describe a section, a hidden line, a plan view.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Presentation drawings and rendering, rendering refers to",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the shading and colouring of a drawing to show materials, light and depth",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design",
+    "a drawing that shows objects as the eye sees them, with lines converging to vanishing points"
+   ],
+   "a": 1,
+   "s": "rendering: the shading and colouring of a drawing to show materials, light and depth. The other options describe a perspective drawing, a drawing board, a presentation board.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains circulation space.",
+   "o": [
+    "the clear floor area needed for people to move, open doors and pass one another",
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a body or space measurement chosen to suit the users of a design"
+   ],
+   "a": 0,
+   "s": "circulation space: the clear floor area needed for people to move, open doors and pass one another. The other options describe an ergonomic dimension, ergonomics, a drawing board.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a contour line?",
+   "o": [
+    "a line that follows the edge or surface change of a form",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "a quick sketch made on site to record observations for later design work"
+   ],
+   "a": 0,
+   "s": "a contour line: a line that follows the edge or surface change of a form. The other options describe a drawing board, a visual note, proportion in sketching.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains ergonomics.",
+   "o": [
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the clear floor area needed for people to move, open doors and pass one another",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the value below which a stated percentage of a measured population falls"
+   ],
+   "a": 0,
+   "s": "ergonomics: the study of fitting tasks, furniture and spaces to the abilities of the human body. The other options describe a percentile, circulation space, a drawing board.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines foreshortening.",
+   "o": [
+    "the apparent shortening of lines that recede from the viewer",
+    "an axonometric projection in which only two of the three axes are equally foreshortened",
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees"
+   ],
+   "a": 0,
+   "s": "foreshortening: the apparent shortening of lines that recede from the viewer. The other options describe axonometric projection, an isometric drawing, dimetric projection.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Presentation drawings and rendering, shadow in rendering refers to",
+   "o": [
+    "the shading and colouring of a drawing to show materials, light and depth",
+    "the darkened area drawn to show where light does not fall",
+    "the use of colour media to show the finished appearance of a space or object",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 1,
+   "s": "shadow in rendering: the darkened area drawn to show where light does not fall. The other options describe rendering, a drawing board, colour rendering.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains hatching.",
+   "o": [
+    "the drawing of parallel lines close together to suggest shade, texture or material",
+    "the thickness of a drawn line, varied to show depth, emphasis and distance",
+    "a drawing made by hand without instruments to record and communicate an idea quickly",
+    "a quick sketch made on site to record observations for later design work"
+   ],
+   "a": 0,
+   "s": "hatching: the drawing of parallel lines close together to suggest shade, texture or material. The other options describe a freehand sketch, a visual note, line weight.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Freehand sketching and line quality, a freehand sketch refers to",
+   "o": [
+    "a line that follows the edge or surface change of a form",
+    "the correct relation of one part of a drawn object to another and to the whole",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "a drawing made by hand without instruments to record and communicate an idea quickly"
+   ],
+   "a": 3,
+   "s": "a freehand sketch: a drawing made by hand without instruments to record and communicate an idea quickly. The other options describe a drawing board, a contour line, proportion in sketching.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "a T-square, as used in engineering drawing, means",
+   "o": [
+    "an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing",
+    "a drawing instrument with a fixed head used to draw horizontal lines and guide set squares",
+    "a transparent polyester sheet used for accurate ink drawings",
+    "the flat rigid surface on which drawing paper is fixed for drafting"
+   ],
+   "a": 1,
+   "s": "a T-square: a drawing instrument with a fixed head used to draw horizontal lines and guide set squares. The other options describe a drawing board, a line convention, drafting film.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "oblique projection is best described as",
+   "o": [
+    "the apparent shortening of lines that recede from the viewer",
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "a projection in which one face is drawn true to shape and depth is drawn at an angle",
+    "the three lines at thirty degrees and vertical along which isometric measurements are set out"
+   ],
+   "a": 2,
+   "s": "oblique projection: a projection in which one face is drawn true to shape and depth is drawn at an angle. The other options describe the isometric axes, an isometric drawing, foreshortening.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the reach envelope.",
+   "o": [
+    "a body or space measurement chosen to suit the users of a design",
+    "the study of fitting tasks, furniture and spaces to the abilities of the human body",
+    "the space within which a seated or standing person can comfortably reach and work",
+    "the clear floor area needed for people to move, open doors and pass one another"
+   ],
+   "a": 2,
+   "s": "the reach envelope: the space within which a seated or standing person can comfortably reach and work. The other options describe an ergonomic dimension, ergonomics, circulation space.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes material indication?",
+   "o": [
+    "the use of colour media to show the finished appearance of a space or object",
+    "the graphic marks that tell the viewer what a surface is made of",
+    "the darkened area drawn to show where light does not fall",
+    "the arranged sheet on which drawings, samples and notes are displayed to explain a design"
+   ],
+   "a": 1,
+   "s": "material indication: the graphic marks that tell the viewer what a surface is made of. The other options describe shadow in rendering, a presentation board, colour rendering.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "anthropometrics, as used in engineering drawing, means",
+   "o": [
+    "a body or space measurement chosen to suit the users of a design",
+    "the space within which a seated or standing person can comfortably reach and work",
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "the measurement of the dimensions and ranges of the human body"
+   ],
+   "a": 3,
+   "s": "anthropometrics: the measurement of the dimensions and ranges of the human body. The other options describe a drawing board, the reach envelope, an ergonomic dimension.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines axonometric projection.",
+   "o": [
+    "the flat rigid surface on which drawing paper is fixed for drafting",
+    "an axonometric drawing in which the three axes are equally inclined at thirty degrees",
+    "a parallel projection that shows a three dimensional object without vanishing points",
+    "the apparent shortening of lines that recede from the viewer"
+   ],
+   "a": 2,
+   "s": "axonometric projection: a parallel projection that shows a three dimensional object without vanishing points. The other options describe an isometric drawing, foreshortening, a drawing board.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a drawing that shows objects as the eye sees them, with lines converging to vanishing points?",
+   "o": [
+    "shadow in rendering",
+    "material indication",
+    "rendering",
+    "a perspective drawing"
+   ],
+   "a": 3,
+   "s": "a perspective drawing: a drawing that shows objects as the eye sees them, with lines converging to vanishing points.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the panel on a drawing sheet that records the project, scale, date and author.",
+   "o": [
+    "a line convention",
+    "a drawing board",
+    "a set square",
+    "a title block"
+   ],
+   "a": 3,
+   "s": "a title block: the panel on a drawing sheet that records the project, scale, date and author.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the arranged sheet on which drawings, samples and notes are displayed to explain a design?",
+   "o": [
+    "colour rendering",
+    "a presentation board",
+    "a perspective drawing",
+    "rendering"
+   ],
+   "a": 1,
+   "s": "a presentation board: the arranged sheet on which drawings, samples and notes are displayed to explain a design.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "“the projection system in which the plane of projection lies between the observer and the object” is the definition of",
+   "o": [
+    "a section",
+    "first angle projection",
+    "orthographic projection",
+    "third angle projection"
+   ],
+   "a": 3,
+   "s": "third angle projection: the projection system in which the plane of projection lies between the observer and the object.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "“an axonometric drawing in which the three axes are equally inclined at thirty degrees” is the definition of",
+   "o": [
+    "oblique projection",
+    "dimetric projection",
+    "an isometric drawing",
+    "foreshortening"
+   ],
+   "a": 2,
+   "s": "an isometric drawing: an axonometric drawing in which the three axes are equally inclined at thirty degrees.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the view of a wall or face of an object seen straight on from one side”",
+   "o": [
+    "an elevation",
+    "first angle projection",
+    "orthographic projection",
+    "a section"
+   ],
+   "a": 0,
+   "s": "an elevation: the view of a wall or face of an object seen straight on from one side.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a quick sketch made on site to record observations for later design work” describes which of the following?",
+   "o": [
+    "line weight",
+    "a freehand sketch",
+    "proportion in sketching",
+    "a visual note"
+   ],
+   "a": 3,
+   "s": "a visual note: a quick sketch made on site to record observations for later design work.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "“the study of fitting tasks, furniture and spaces to the abilities of the human body” is the definition of",
+   "o": [
+    "a percentile",
+    "ergonomics",
+    "circulation space",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "ergonomics: the study of fitting tasks, furniture and spaces to the abilities of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the apparent shortening of lines that recede from the viewer” describes which of the following?",
+   "o": [
+    "an isometric drawing",
+    "a drawing board",
+    "axonometric projection",
+    "foreshortening"
+   ],
+   "a": 3,
+   "s": "foreshortening: the apparent shortening of lines that recede from the viewer.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an axonometric drawing in which the three axes are equally inclined at thirty degrees”",
+   "o": [
+    "oblique projection",
+    "dimetric projection",
+    "an isometric drawing",
+    "foreshortening"
+   ],
+   "a": 2,
+   "s": "an isometric drawing: an axonometric drawing in which the three axes are equally inclined at thirty degrees.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a view showing the inside of a space as if it were cut through by a plane.",
+   "o": [
+    "an elevation",
+    "third angle projection",
+    "a section",
+    "a hidden line"
+   ],
+   "a": 2,
+   "s": "a section: a view showing the inside of a space as if it were cut through by a plane.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "“the thickness of a drawn line, varied to show depth, emphasis and distance” is the definition of",
+   "o": [
+    "a drawing board",
+    "hatching",
+    "a contour line",
+    "line weight"
+   ],
+   "a": 3,
+   "s": "line weight: the thickness of a drawn line, varied to show depth, emphasis and distance.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a parallel projection that shows a three dimensional object without vanishing points” describes which of the following?",
+   "o": [
+    "axonometric projection",
+    "the isometric axes",
+    "a drawing board",
+    "oblique projection"
+   ],
+   "a": 0,
+   "s": "axonometric projection: a parallel projection that shows a three dimensional object without vanishing points.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arranged sheet on which drawings, samples and notes are displayed to explain a design”",
+   "o": [
+    "rendering",
+    "a presentation board",
+    "colour rendering",
+    "material indication"
+   ],
+   "a": 1,
+   "s": "a presentation board: the arranged sheet on which drawings, samples and notes are displayed to explain a design.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a view showing the inside of a space as if it were cut through by a plane” describes which of the following?",
+   "o": [
+    "an elevation",
+    "first angle projection",
+    "a section",
+    "a hidden line"
+   ],
+   "a": 2,
+   "s": "a section: a view showing the inside of a space as if it were cut through by a plane.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the study of fitting tasks, furniture and spaces to the abilities of the human body” describes which of the following?",
+   "o": [
+    "the reach envelope",
+    "a percentile",
+    "ergonomics",
+    "circulation space"
+   ],
+   "a": 2,
+   "s": "ergonomics: the study of fitting tasks, furniture and spaces to the abilities of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “an axonometric projection in which only two of the three axes are equally foreshortened” describes which of the following?",
+   "o": [
+    "the isometric axes",
+    "an isometric drawing",
+    "axonometric projection",
+    "dimetric projection"
+   ],
+   "a": 3,
+   "s": "dimetric projection: an axonometric projection in which only two of the three axes are equally foreshortened.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a line that follows the edge or surface change of a form”",
+   "o": [
+    "a freehand sketch",
+    "a visual note",
+    "proportion in sketching",
+    "a contour line"
+   ],
+   "a": 3,
+   "s": "a contour line: a line that follows the edge or surface change of a form.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "“the correct relation of one part of a drawn object to another and to the whole” is the definition of",
+   "o": [
+    "a drawing board",
+    "a freehand sketch",
+    "a contour line",
+    "proportion in sketching"
+   ],
+   "a": 3,
+   "s": "proportion in sketching: the correct relation of one part of a drawn object to another and to the whole.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a drawing made by hand without instruments to record and communicate an idea quickly” describes which of the following?",
+   "o": [
+    "hatching",
+    "line weight",
+    "a freehand sketch",
+    "a drawing board"
+   ],
+   "a": 2,
+   "s": "a freehand sketch: a drawing made by hand without instruments to record and communicate an idea quickly.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the method of representing a three dimensional object by separate flat views taken at right angles.",
+   "o": [
+    "third angle projection",
+    "first angle projection",
+    "a plan view",
+    "orthographic projection"
+   ],
+   "a": 3,
+   "s": "orthographic projection: the method of representing a three dimensional object by separate flat views taken at right angles.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an axonometric drawing in which the three axes are equally inclined at thirty degrees.",
+   "o": [
+    "foreshortening",
+    "an isometric drawing",
+    "dimetric projection",
+    "the isometric axes"
+   ],
+   "a": 1,
+   "s": "an isometric drawing: an axonometric drawing in which the three axes are equally inclined at thirty degrees.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the drawing of parallel lines close together to suggest shade, texture or material”",
+   "o": [
+    "line weight",
+    "proportion in sketching",
+    "hatching",
+    "a contour line"
+   ],
+   "a": 2,
+   "s": "hatching: the drawing of parallel lines close together to suggest shade, texture or material.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the projection system in which the plane of projection lies between the observer and the object?",
+   "o": [
+    "a section",
+    "a plan view",
+    "first angle projection",
+    "third angle projection"
+   ],
+   "a": 3,
+   "s": "third angle projection: the projection system in which the plane of projection lies between the observer and the object.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the view of a space seen from above, cut horizontally at a stated height?",
+   "o": [
+    "a section",
+    "a plan view",
+    "orthographic projection",
+    "an elevation"
+   ],
+   "a": 1,
+   "s": "a plan view: the view of a space seen from above, cut horizontally at a stated height.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the shading and colouring of a drawing to show materials, light and depth?",
+   "o": [
+    "shadow in rendering",
+    "a drawing board",
+    "a perspective drawing",
+    "rendering"
+   ],
+   "a": 3,
+   "s": "rendering: the shading and colouring of a drawing to show materials, light and depth.",
+   "t": "Presentation drawings and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a body or space measurement chosen to suit the users of a design.",
+   "o": [
+    "an ergonomic dimension",
+    "ergonomics",
+    "a percentile",
+    "the reach envelope"
+   ],
+   "a": 0,
+   "s": "an ergonomic dimension: a body or space measurement chosen to suit the users of a design.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a drawing instrument with a fixed head used to draw horizontal lines and guide set squares.",
+   "o": [
+    "a drawing board",
+    "a scale rule",
+    "drafting film",
+    "a T-square"
+   ],
+   "a": 3,
+   "s": "a T-square: a drawing instrument with a fixed head used to draw horizontal lines and guide set squares.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the view of a space seen from above, cut horizontally at a stated height”",
+   "o": [
+    "a plan view",
+    "orthographic projection",
+    "first angle projection",
+    "a section"
+   ],
+   "a": 0,
+   "s": "a plan view: the view of a space seen from above, cut horizontally at a stated height.",
+   "t": "Orthographic projection for interiors",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an axonometric drawing in which the three axes are equally inclined at thirty degrees?",
+   "o": [
+    "a drawing board",
+    "axonometric projection",
+    "an isometric drawing",
+    "oblique projection"
+   ],
+   "a": 2,
+   "s": "an isometric drawing: an axonometric drawing in which the three axes are equally inclined at thirty degrees.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the correct relation of one part of a drawn object to another and to the whole”",
+   "o": [
+    "a contour line",
+    "proportion in sketching",
+    "a drawing board",
+    "a freehand sketch"
+   ],
+   "a": 1,
+   "s": "proportion in sketching: the correct relation of one part of a drawn object to another and to the whole.",
+   "t": "Freehand sketching and line quality",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing.",
+   "o": [
+    "a T-square",
+    "a line convention",
+    "a set square",
+    "drafting film"
+   ],
+   "a": 1,
+   "s": "a line convention: an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the space within which a seated or standing person can comfortably reach and work”",
+   "o": [
+    "the reach envelope",
+    "circulation space",
+    "ergonomics",
+    "a percentile"
+   ],
+   "a": 0,
+   "s": "the reach envelope: the space within which a seated or standing person can comfortably reach and work.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a triangular instrument used with the T-square to draw lines at fixed angles”",
+   "o": [
+    "a title block",
+    "a T-square",
+    "a drawing board",
+    "a set square"
+   ],
+   "a": 3,
+   "s": "a set square: a triangular instrument used with the T-square to draw lines at fixed angles.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the flat rigid surface on which drawing paper is fixed for drafting?",
+   "o": [
+    "a scale rule",
+    "a T-square",
+    "a drawing board",
+    "a line convention"
+   ],
+   "a": 2,
+   "s": "a drawing board: the flat rigid surface on which drawing paper is fixed for drafting.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a triangular instrument used with the T-square to draw lines at fixed angles.",
+   "o": [
+    "a set square",
+    "a line convention",
+    "drafting film",
+    "a title block"
+   ],
+   "a": 0,
+   "s": "a set square: a triangular instrument used with the T-square to draw lines at fixed angles.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "medium"
+  },
+  {
+   "q": "“the measurement of the dimensions and ranges of the human body” is the definition of",
+   "o": [
+    "anthropometrics",
+    "circulation space",
+    "ergonomics",
+    "a percentile"
+   ],
+   "a": 0,
+   "s": "anthropometrics: the measurement of the dimensions and ranges of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an axonometric projection in which only two of the three axes are equally foreshortened.",
+   "o": [
+    "foreshortening",
+    "a drawing board",
+    "dimetric projection",
+    "the isometric axes"
+   ],
+   "a": 2,
+   "s": "dimetric projection: an axonometric projection in which only two of the three axes are equally foreshortened.",
+   "t": "Axonometric and isometric drawing",
+   "d": "medium"
+  },
+  {
+   "q": "“an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing” is the definition of",
+   "o": [
+    "a line convention",
+    "a T-square",
+    "a set square",
+    "drafting film"
+   ],
+   "a": 0,
+   "s": "a line convention: an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the method of representing a three dimensional object by separate flat views taken at right angles?",
+   "o": [
+    "third angle projection",
+    "a plan view",
+    "an elevation",
+    "orthographic projection"
+   ],
+   "a": 3,
+   "s": "orthographic projection: the method of representing a three dimensional object by separate flat views taken at right angles.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a transparent polyester sheet used for accurate ink drawings.",
+   "o": [
+    "a drawing board",
+    "a title block",
+    "drafting film",
+    "a scale rule"
+   ],
+   "a": 2,
+   "s": "drafting film: a transparent polyester sheet used for accurate ink drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the space within which a seated or standing person can comfortably reach and work” is the definition of",
+   "o": [
+    "a percentile",
+    "the reach envelope",
+    "circulation space",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "the reach envelope: the space within which a seated or standing person can comfortably reach and work.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of fitting tasks, furniture and spaces to the abilities of the human body?",
+   "o": [
+    "circulation space",
+    "a percentile",
+    "the reach envelope",
+    "ergonomics"
+   ],
+   "a": 3,
+   "s": "ergonomics: the study of fitting tasks, furniture and spaces to the abilities of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the three lines at thirty degrees and vertical along which isometric measurements are set out?",
+   "o": [
+    "axonometric projection",
+    "an isometric drawing",
+    "the isometric axes",
+    "foreshortening"
+   ],
+   "a": 2,
+   "s": "the isometric axes: the three lines at thirty degrees and vertical along which isometric measurements are set out.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“a dashed line showing an edge that cannot be seen in the view being drawn” is the definition of",
+   "o": [
+    "third angle projection",
+    "a hidden line",
+    "orthographic projection",
+    "a section"
+   ],
+   "a": 1,
+   "s": "a hidden line: a dashed line showing an edge that cannot be seen in the view being drawn.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "“a transparent polyester sheet used for accurate ink drawings” is the definition of",
+   "o": [
+    "a title block",
+    "a drawing board",
+    "drafting film",
+    "a T-square"
+   ],
+   "a": 2,
+   "s": "drafting film: a transparent polyester sheet used for accurate ink drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the use of colour media to show the finished appearance of a space or object” describes which of the following?",
+   "o": [
+    "material indication",
+    "colour rendering",
+    "shadow in rendering",
+    "a presentation board"
+   ],
+   "a": 1,
+   "s": "colour rendering: the use of colour media to show the finished appearance of a space or object.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an axonometric drawing in which the three axes are equally inclined at thirty degrees” describes which of the following?",
+   "o": [
+    "a drawing board",
+    "an isometric drawing",
+    "axonometric projection",
+    "foreshortening"
+   ],
+   "a": 1,
+   "s": "an isometric drawing: an axonometric drawing in which the three axes are equally inclined at thirty degrees.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the method of representing a three dimensional object by separate flat views taken at right angles”",
+   "o": [
+    "orthographic projection",
+    "a plan view",
+    "an elevation",
+    "a hidden line"
+   ],
+   "a": 0,
+   "s": "orthographic projection: the method of representing a three dimensional object by separate flat views taken at right angles.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "“the graphic marks that tell the viewer what a surface is made of” is the definition of",
+   "o": [
+    "colour rendering",
+    "material indication",
+    "a presentation board",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "material indication: the graphic marks that tell the viewer what a surface is made of.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the correct relation of one part of a drawn object to another and to the whole” describes which of the following?",
+   "o": [
+    "proportion in sketching",
+    "a freehand sketch",
+    "hatching",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "proportion in sketching: the correct relation of one part of a drawn object to another and to the whole.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a line that follows the edge or surface change of a form.",
+   "o": [
+    "a visual note",
+    "proportion in sketching",
+    "a freehand sketch",
+    "a contour line"
+   ],
+   "a": 3,
+   "s": "a contour line: a line that follows the edge or surface change of a form.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the thickness of a drawn line, varied to show depth, emphasis and distance”",
+   "o": [
+    "a contour line",
+    "a visual note",
+    "line weight",
+    "hatching"
+   ],
+   "a": 2,
+   "s": "line weight: the thickness of a drawn line, varied to show depth, emphasis and distance.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a quick sketch made on site to record observations for later design work.",
+   "o": [
+    "a freehand sketch",
+    "a contour line",
+    "a visual note",
+    "proportion in sketching"
+   ],
+   "a": 2,
+   "s": "a visual note: a quick sketch made on site to record observations for later design work.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "“a drawing instrument with a fixed head used to draw horizontal lines and guide set squares” is the definition of",
+   "o": [
+    "a title block",
+    "a T-square",
+    "a set square",
+    "drafting film"
+   ],
+   "a": 1,
+   "s": "a T-square: a drawing instrument with a fixed head used to draw horizontal lines and guide set squares.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the clear floor area needed for people to move, open doors and pass one another” is the definition of",
+   "o": [
+    "an ergonomic dimension",
+    "the reach envelope",
+    "anthropometrics",
+    "circulation space"
+   ],
+   "a": 3,
+   "s": "circulation space: the clear floor area needed for people to move, open doors and pass one another.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the space within which a seated or standing person can comfortably reach and work?",
+   "o": [
+    "a percentile",
+    "the reach envelope",
+    "circulation space",
+    "an ergonomic dimension"
+   ],
+   "a": 1,
+   "s": "the reach envelope: the space within which a seated or standing person can comfortably reach and work.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a transparent polyester sheet used for accurate ink drawings”",
+   "o": [
+    "a title block",
+    "a scale rule",
+    "drafting film",
+    "a T-square"
+   ],
+   "a": 2,
+   "s": "drafting film: a transparent polyester sheet used for accurate ink drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a drawing made by hand without instruments to record and communicate an idea quickly.",
+   "o": [
+    "hatching",
+    "proportion in sketching",
+    "a freehand sketch",
+    "a visual note"
+   ],
+   "a": 2,
+   "s": "a freehand sketch: a drawing made by hand without instruments to record and communicate an idea quickly.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "“an instrument marked in standard ratios for measuring and setting out drawings” is the definition of",
+   "o": [
+    "a scale rule",
+    "a line convention",
+    "a set square",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "a scale rule: an instrument marked in standard ratios for measuring and setting out drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the three lines at thirty degrees and vertical along which isometric measurements are set out” describes which of the following?",
+   "o": [
+    "foreshortening",
+    "axonometric projection",
+    "oblique projection",
+    "the isometric axes"
+   ],
+   "a": 3,
+   "s": "the isometric axes: the three lines at thirty degrees and vertical along which isometric measurements are set out.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the shading and colouring of a drawing to show materials, light and depth” is the definition of",
+   "o": [
+    "a perspective drawing",
+    "a presentation board",
+    "shadow in rendering",
+    "rendering"
+   ],
+   "a": 3,
+   "s": "rendering: the shading and colouring of a drawing to show materials, light and depth.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the drawing of parallel lines close together to suggest shade, texture or material?",
+   "o": [
+    "proportion in sketching",
+    "a freehand sketch",
+    "a contour line",
+    "hatching"
+   ],
+   "a": 3,
+   "s": "hatching: the drawing of parallel lines close together to suggest shade, texture or material.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the darkened area drawn to show where light does not fall.",
+   "o": [
+    "rendering",
+    "shadow in rendering",
+    "material indication",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "shadow in rendering: the darkened area drawn to show where light does not fall.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the apparent shortening of lines that recede from the viewer?",
+   "o": [
+    "a drawing board",
+    "foreshortening",
+    "dimetric projection",
+    "axonometric projection"
+   ],
+   "a": 1,
+   "s": "foreshortening: the apparent shortening of lines that recede from the viewer.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the panel on a drawing sheet that records the project, scale, date and author” is the definition of",
+   "o": [
+    "a scale rule",
+    "drafting film",
+    "a title block",
+    "a set square"
+   ],
+   "a": 2,
+   "s": "a title block: the panel on a drawing sheet that records the project, scale, date and author.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the darkened area drawn to show where light does not fall” describes which of the following?",
+   "o": [
+    "a presentation board",
+    "rendering",
+    "colour rendering",
+    "shadow in rendering"
+   ],
+   "a": 3,
+   "s": "shadow in rendering: the darkened area drawn to show where light does not fall.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the projection system in which the object is placed between the observer and the plane of projection” is the definition of",
+   "o": [
+    "a hidden line",
+    "a section",
+    "first angle projection",
+    "a plan view"
+   ],
+   "a": 2,
+   "s": "first angle projection: the projection system in which the object is placed between the observer and the plane of projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the measurement of the dimensions and ranges of the human body”",
+   "o": [
+    "anthropometrics",
+    "the reach envelope",
+    "a percentile",
+    "circulation space"
+   ],
+   "a": 0,
+   "s": "anthropometrics: the measurement of the dimensions and ranges of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the graphic marks that tell the viewer what a surface is made of” describes which of the following?",
+   "o": [
+    "shadow in rendering",
+    "a perspective drawing",
+    "material indication",
+    "rendering"
+   ],
+   "a": 2,
+   "s": "material indication: the graphic marks that tell the viewer what a surface is made of.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the apparent shortening of lines that recede from the viewer”",
+   "o": [
+    "oblique projection",
+    "foreshortening",
+    "axonometric projection",
+    "an isometric drawing"
+   ],
+   "a": 1,
+   "s": "foreshortening: the apparent shortening of lines that recede from the viewer.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the method of representing a three dimensional object by separate flat views taken at right angles” is the definition of",
+   "o": [
+    "a plan view",
+    "an elevation",
+    "orthographic projection",
+    "first angle projection"
+   ],
+   "a": 2,
+   "s": "orthographic projection: the method of representing a three dimensional object by separate flat views taken at right angles.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the projection system in which the plane of projection lies between the observer and the object.",
+   "o": [
+    "a hidden line",
+    "an elevation",
+    "a plan view",
+    "third angle projection"
+   ],
+   "a": 3,
+   "s": "third angle projection: the projection system in which the plane of projection lies between the observer and the object.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the value below which a stated percentage of a measured population falls” describes which of the following?",
+   "o": [
+    "an ergonomic dimension",
+    "a percentile",
+    "the reach envelope",
+    "anthropometrics"
+   ],
+   "a": 1,
+   "s": "a percentile: the value below which a stated percentage of a measured population falls.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a line that follows the edge or surface change of a form” describes which of the following?",
+   "o": [
+    "a visual note",
+    "a contour line",
+    "a drawing board",
+    "line weight"
+   ],
+   "a": 1,
+   "s": "a contour line: a line that follows the edge or surface change of a form.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a view showing the inside of a space as if it were cut through by a plane?",
+   "o": [
+    "an elevation",
+    "a section",
+    "orthographic projection",
+    "a plan view"
+   ],
+   "a": 1,
+   "s": "a section: a view showing the inside of a space as if it were cut through by a plane.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the use of colour media to show the finished appearance of a space or object.",
+   "o": [
+    "shadow in rendering",
+    "rendering",
+    "colour rendering",
+    "a perspective drawing"
+   ],
+   "a": 2,
+   "s": "colour rendering: the use of colour media to show the finished appearance of a space or object.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the three lines at thirty degrees and vertical along which isometric measurements are set out” is the definition of",
+   "o": [
+    "axonometric projection",
+    "an isometric drawing",
+    "a drawing board",
+    "the isometric axes"
+   ],
+   "a": 3,
+   "s": "the isometric axes: the three lines at thirty degrees and vertical along which isometric measurements are set out.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the measurement of the dimensions and ranges of the human body” describes which of the following?",
+   "o": [
+    "ergonomics",
+    "circulation space",
+    "a drawing board",
+    "anthropometrics"
+   ],
+   "a": 3,
+   "s": "anthropometrics: the measurement of the dimensions and ranges of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the view of a wall or face of an object seen straight on from one side?",
+   "o": [
+    "an elevation",
+    "first angle projection",
+    "orthographic projection",
+    "a section"
+   ],
+   "a": 0,
+   "s": "an elevation: the view of a wall or face of an object seen straight on from one side.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a dashed line showing an edge that cannot be seen in the view being drawn” describes which of the following?",
+   "o": [
+    "third angle projection",
+    "orthographic projection",
+    "a hidden line",
+    "a section"
+   ],
+   "a": 2,
+   "s": "a hidden line: a dashed line showing an edge that cannot be seen in the view being drawn.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "“a body or space measurement chosen to suit the users of a design” is the definition of",
+   "o": [
+    "an ergonomic dimension",
+    "anthropometrics",
+    "the reach envelope",
+    "a percentile"
+   ],
+   "a": 0,
+   "s": "an ergonomic dimension: a body or space measurement chosen to suit the users of a design.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the projection system in which the object is placed between the observer and the plane of projection” describes which of the following?",
+   "o": [
+    "a hidden line",
+    "a plan view",
+    "first angle projection",
+    "an elevation"
+   ],
+   "a": 2,
+   "s": "first angle projection: the projection system in which the object is placed between the observer and the plane of projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "“a view showing the inside of a space as if it were cut through by a plane” is the definition of",
+   "o": [
+    "an elevation",
+    "a section",
+    "first angle projection",
+    "a hidden line"
+   ],
+   "a": 1,
+   "s": "a section: a view showing the inside of a space as if it were cut through by a plane.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "“a drawing made by hand without instruments to record and communicate an idea quickly” is the definition of",
+   "o": [
+    "a visual note",
+    "line weight",
+    "a freehand sketch",
+    "a contour line"
+   ],
+   "a": 2,
+   "s": "a freehand sketch: a drawing made by hand without instruments to record and communicate an idea quickly.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a body or space measurement chosen to suit the users of a design” describes which of the following?",
+   "o": [
+    "an ergonomic dimension",
+    "anthropometrics",
+    "ergonomics",
+    "the reach envelope"
+   ],
+   "a": 0,
+   "s": "an ergonomic dimension: a body or space measurement chosen to suit the users of a design.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a triangular instrument used with the T-square to draw lines at fixed angles” describes which of the following?",
+   "o": [
+    "a T-square",
+    "a scale rule",
+    "a set square",
+    "drafting film"
+   ],
+   "a": 2,
+   "s": "a set square: a triangular instrument used with the T-square to draw lines at fixed angles.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a dashed line showing an edge that cannot be seen in the view being drawn”",
+   "o": [
+    "first angle projection",
+    "a hidden line",
+    "an elevation",
+    "a plan view"
+   ],
+   "a": 1,
+   "s": "a hidden line: a dashed line showing an edge that cannot be seen in the view being drawn.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a drawing instrument with a fixed head used to draw horizontal lines and guide set squares?",
+   "o": [
+    "a drawing board",
+    "a line convention",
+    "drafting film",
+    "a T-square"
+   ],
+   "a": 3,
+   "s": "a T-square: a drawing instrument with a fixed head used to draw horizontal lines and guide set squares.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of colour media to show the finished appearance of a space or object?",
+   "o": [
+    "colour rendering",
+    "rendering",
+    "shadow in rendering",
+    "material indication"
+   ],
+   "a": 0,
+   "s": "colour rendering: the use of colour media to show the finished appearance of a space or object.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the darkened area drawn to show where light does not fall” is the definition of",
+   "o": [
+    "material indication",
+    "colour rendering",
+    "a drawing board",
+    "shadow in rendering"
+   ],
+   "a": 3,
+   "s": "shadow in rendering: the darkened area drawn to show where light does not fall.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a projection in which one face is drawn true to shape and depth is drawn at an angle” describes which of the following?",
+   "o": [
+    "foreshortening",
+    "oblique projection",
+    "an isometric drawing",
+    "axonometric projection"
+   ],
+   "a": 1,
+   "s": "oblique projection: a projection in which one face is drawn true to shape and depth is drawn at an angle.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an instrument marked in standard ratios for measuring and setting out drawings” describes which of the following?",
+   "o": [
+    "a set square",
+    "a scale rule",
+    "a line convention",
+    "a title block"
+   ],
+   "a": 1,
+   "s": "a scale rule: an instrument marked in standard ratios for measuring and setting out drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the method of representing a three dimensional object by separate flat views taken at right angles” describes which of the following?",
+   "o": [
+    "a plan view",
+    "first angle projection",
+    "third angle projection",
+    "orthographic projection"
+   ],
+   "a": 3,
+   "s": "orthographic projection: the method of representing a three dimensional object by separate flat views taken at right angles.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the arranged sheet on which drawings, samples and notes are displayed to explain a design.",
+   "o": [
+    "a perspective drawing",
+    "a presentation board",
+    "material indication",
+    "colour rendering"
+   ],
+   "a": 1,
+   "s": "a presentation board: the arranged sheet on which drawings, samples and notes are displayed to explain a design.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the three lines at thirty degrees and vertical along which isometric measurements are set out”",
+   "o": [
+    "foreshortening",
+    "the isometric axes",
+    "dimetric projection",
+    "an isometric drawing"
+   ],
+   "a": 1,
+   "s": "the isometric axes: the three lines at thirty degrees and vertical along which isometric measurements are set out.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the view of a wall or face of an object seen straight on from one side” is the definition of",
+   "o": [
+    "a plan view",
+    "a section",
+    "an elevation",
+    "orthographic projection"
+   ],
+   "a": 2,
+   "s": "an elevation: the view of a wall or face of an object seen straight on from one side.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "“the arranged sheet on which drawings, samples and notes are displayed to explain a design” is the definition of",
+   "o": [
+    "material indication",
+    "a presentation board",
+    "a drawing board",
+    "rendering"
+   ],
+   "a": 1,
+   "s": "a presentation board: the arranged sheet on which drawings, samples and notes are displayed to explain a design.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the apparent shortening of lines that recede from the viewer.",
+   "o": [
+    "dimetric projection",
+    "foreshortening",
+    "a drawing board",
+    "the isometric axes"
+   ],
+   "a": 1,
+   "s": "foreshortening: the apparent shortening of lines that recede from the viewer.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the flat rigid surface on which drawing paper is fixed for drafting” is the definition of",
+   "o": [
+    "a set square",
+    "a drawing board",
+    "a T-square",
+    "a line convention"
+   ],
+   "a": 1,
+   "s": "a drawing board: the flat rigid surface on which drawing paper is fixed for drafting.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an instrument marked in standard ratios for measuring and setting out drawings?",
+   "o": [
+    "a T-square",
+    "a scale rule",
+    "a drawing board",
+    "a line convention"
+   ],
+   "a": 1,
+   "s": "a scale rule: an instrument marked in standard ratios for measuring and setting out drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a projection in which one face is drawn true to shape and depth is drawn at an angle?",
+   "o": [
+    "oblique projection",
+    "the isometric axes",
+    "a drawing board",
+    "foreshortening"
+   ],
+   "a": 0,
+   "s": "oblique projection: a projection in which one face is drawn true to shape and depth is drawn at an angle.",
+   "t": "Axonometric and isometric drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the flat rigid surface on which drawing paper is fixed for drafting”",
+   "o": [
+    "a scale rule",
+    "a line convention",
+    "a T-square",
+    "a drawing board"
+   ],
+   "a": 3,
+   "s": "a drawing board: the flat rigid surface on which drawing paper is fixed for drafting.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the panel on a drawing sheet that records the project, scale, date and author”",
+   "o": [
+    "a line convention",
+    "a drawing board",
+    "a title block",
+    "drafting film"
+   ],
+   "a": 2,
+   "s": "a title block: the panel on a drawing sheet that records the project, scale, date and author.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the value below which a stated percentage of a measured population falls.",
+   "o": [
+    "a drawing board",
+    "a percentile",
+    "ergonomics",
+    "circulation space"
+   ],
+   "a": 1,
+   "s": "a percentile: the value below which a stated percentage of a measured population falls.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a transparent polyester sheet used for accurate ink drawings” describes which of the following?",
+   "o": [
+    "a T-square",
+    "a set square",
+    "drafting film",
+    "a title block"
+   ],
+   "a": 2,
+   "s": "drafting film: a transparent polyester sheet used for accurate ink drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the darkened area drawn to show where light does not fall?",
+   "o": [
+    "a perspective drawing",
+    "a presentation board",
+    "shadow in rendering",
+    "colour rendering"
+   ],
+   "a": 2,
+   "s": "shadow in rendering: the darkened area drawn to show where light does not fall.",
+   "t": "Presentation drawings and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the view of a space seen from above, cut horizontally at a stated height” describes which of the following?",
+   "o": [
+    "a section",
+    "a plan view",
+    "a hidden line",
+    "an elevation"
+   ],
+   "a": 1,
+   "s": "a plan view: the view of a space seen from above, cut horizontally at a stated height.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a body or space measurement chosen to suit the users of a design?",
+   "o": [
+    "a percentile",
+    "a drawing board",
+    "ergonomics",
+    "an ergonomic dimension"
+   ],
+   "a": 3,
+   "s": "an ergonomic dimension: a body or space measurement chosen to suit the users of a design.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of fitting tasks, furniture and spaces to the abilities of the human body”",
+   "o": [
+    "a percentile",
+    "circulation space",
+    "the reach envelope",
+    "ergonomics"
+   ],
+   "a": 3,
+   "s": "ergonomics: the study of fitting tasks, furniture and spaces to the abilities of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the projection system in which the object is placed between the observer and the plane of projection?",
+   "o": [
+    "third angle projection",
+    "an elevation",
+    "a plan view",
+    "first angle projection"
+   ],
+   "a": 3,
+   "s": "first angle projection: the projection system in which the object is placed between the observer and the plane of projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the thickness of a drawn line, varied to show depth, emphasis and distance” describes which of the following?",
+   "o": [
+    "a drawing board",
+    "a contour line",
+    "line weight",
+    "hatching"
+   ],
+   "a": 2,
+   "s": "line weight: the thickness of a drawn line, varied to show depth, emphasis and distance.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the projection system in which the object is placed between the observer and the plane of projection”",
+   "o": [
+    "a plan view",
+    "third angle projection",
+    "a section",
+    "first angle projection"
+   ],
+   "a": 3,
+   "s": "first angle projection: the projection system in which the object is placed between the observer and the plane of projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "difficult"
+  },
+  {
+   "q": "“the drawing of parallel lines close together to suggest shade, texture or material” is the definition of",
+   "o": [
+    "hatching",
+    "a visual note",
+    "a contour line",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "hatching: the drawing of parallel lines close together to suggest shade, texture or material.",
+   "t": "Freehand sketching and line quality",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a projection in which one face is drawn true to shape and depth is drawn at an angle”",
+   "o": [
+    "an isometric drawing",
+    "axonometric projection",
+    "oblique projection",
+    "a drawing board"
+   ],
+   "a": 2,
+   "s": "oblique projection: a projection in which one face is drawn true to shape and depth is drawn at an angle.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a drawing that shows objects as the eye sees them, with lines converging to vanishing points” describes which of the following?",
+   "o": [
+    "material indication",
+    "a perspective drawing",
+    "a presentation board",
+    "colour rendering"
+   ],
+   "a": 1,
+   "s": "a perspective drawing: a drawing that shows objects as the eye sees them, with lines converging to vanishing points.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the study of fitting tasks, furniture and spaces to the abilities of the human body.",
+   "o": [
+    "a drawing board",
+    "ergonomics",
+    "an ergonomic dimension",
+    "circulation space"
+   ],
+   "a": 1,
+   "s": "ergonomics: the study of fitting tasks, furniture and spaces to the abilities of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the space within which a seated or standing person can comfortably reach and work.",
+   "o": [
+    "the reach envelope",
+    "an ergonomic dimension",
+    "a percentile",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "the reach envelope: the space within which a seated or standing person can comfortably reach and work.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the correct relation of one part of a drawn object to another and to the whole.",
+   "o": [
+    "proportion in sketching",
+    "a visual note",
+    "a drawing board",
+    "line weight"
+   ],
+   "a": 0,
+   "s": "proportion in sketching: the correct relation of one part of a drawn object to another and to the whole.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the darkened area drawn to show where light does not fall”",
+   "o": [
+    "rendering",
+    "a perspective drawing",
+    "shadow in rendering",
+    "a drawing board"
+   ],
+   "a": 2,
+   "s": "shadow in rendering: the darkened area drawn to show where light does not fall.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a parallel projection that shows a three dimensional object without vanishing points?",
+   "o": [
+    "axonometric projection",
+    "foreshortening",
+    "a drawing board",
+    "the isometric axes"
+   ],
+   "a": 0,
+   "s": "axonometric projection: a parallel projection that shows a three dimensional object without vanishing points.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the shading and colouring of a drawing to show materials, light and depth”",
+   "o": [
+    "shadow in rendering",
+    "a perspective drawing",
+    "rendering",
+    "colour rendering"
+   ],
+   "a": 2,
+   "s": "rendering: the shading and colouring of a drawing to show materials, light and depth.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the clear floor area needed for people to move, open doors and pass one another.",
+   "o": [
+    "circulation space",
+    "the reach envelope",
+    "ergonomics",
+    "a percentile"
+   ],
+   "a": 0,
+   "s": "circulation space: the clear floor area needed for people to move, open doors and pass one another.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the flat rigid surface on which drawing paper is fixed for drafting.",
+   "o": [
+    "a drawing board",
+    "a title block",
+    "drafting film",
+    "a line convention"
+   ],
+   "a": 0,
+   "s": "a drawing board: the flat rigid surface on which drawing paper is fixed for drafting.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the clear floor area needed for people to move, open doors and pass one another” describes which of the following?",
+   "o": [
+    "anthropometrics",
+    "an ergonomic dimension",
+    "circulation space",
+    "the reach envelope"
+   ],
+   "a": 2,
+   "s": "circulation space: the clear floor area needed for people to move, open doors and pass one another.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the view of a wall or face of an object seen straight on from one side.",
+   "o": [
+    "orthographic projection",
+    "a section",
+    "first angle projection",
+    "an elevation"
+   ],
+   "a": 3,
+   "s": "an elevation: the view of a wall or face of an object seen straight on from one side.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a drawing made by hand without instruments to record and communicate an idea quickly?",
+   "o": [
+    "line weight",
+    "a contour line",
+    "hatching",
+    "a freehand sketch"
+   ],
+   "a": 3,
+   "s": "a freehand sketch: a drawing made by hand without instruments to record and communicate an idea quickly.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a drawing that shows objects as the eye sees them, with lines converging to vanishing points” is the definition of",
+   "o": [
+    "colour rendering",
+    "material indication",
+    "rendering",
+    "a perspective drawing"
+   ],
+   "a": 3,
+   "s": "a perspective drawing: a drawing that shows objects as the eye sees them, with lines converging to vanishing points.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the projection system in which the plane of projection lies between the observer and the object” describes which of the following?",
+   "o": [
+    "a hidden line",
+    "a plan view",
+    "third angle projection",
+    "an elevation"
+   ],
+   "a": 2,
+   "s": "third angle projection: the projection system in which the plane of projection lies between the observer and the object.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the space within which a seated or standing person can comfortably reach and work” describes which of the following?",
+   "o": [
+    "a percentile",
+    "the reach envelope",
+    "ergonomics",
+    "circulation space"
+   ],
+   "a": 1,
+   "s": "the reach envelope: the space within which a seated or standing person can comfortably reach and work.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a dashed line showing an edge that cannot be seen in the view being drawn.",
+   "o": [
+    "a section",
+    "a plan view",
+    "first angle projection",
+    "a hidden line"
+   ],
+   "a": 3,
+   "s": "a hidden line: a dashed line showing an edge that cannot be seen in the view being drawn.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the arranged sheet on which drawings, samples and notes are displayed to explain a design” describes which of the following?",
+   "o": [
+    "a drawing board",
+    "a presentation board",
+    "rendering",
+    "a perspective drawing"
+   ],
+   "a": 1,
+   "s": "a presentation board: the arranged sheet on which drawings, samples and notes are displayed to explain a design.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the panel on a drawing sheet that records the project, scale, date and author?",
+   "o": [
+    "a title block",
+    "a scale rule",
+    "a line convention",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "a title block: the panel on a drawing sheet that records the project, scale, date and author.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the shading and colouring of a drawing to show materials, light and depth.",
+   "o": [
+    "a perspective drawing",
+    "rendering",
+    "material indication",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "rendering: the shading and colouring of a drawing to show materials, light and depth.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the three lines at thirty degrees and vertical along which isometric measurements are set out.",
+   "o": [
+    "foreshortening",
+    "an isometric drawing",
+    "a drawing board",
+    "the isometric axes"
+   ],
+   "a": 3,
+   "s": "the isometric axes: the three lines at thirty degrees and vertical along which isometric measurements are set out.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the thickness of a drawn line, varied to show depth, emphasis and distance.",
+   "o": [
+    "hatching",
+    "proportion in sketching",
+    "line weight",
+    "a freehand sketch"
+   ],
+   "a": 2,
+   "s": "line weight: the thickness of a drawn line, varied to show depth, emphasis and distance.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing?",
+   "o": [
+    "drafting film",
+    "a title block",
+    "a line convention",
+    "a drawing board"
+   ],
+   "a": 2,
+   "s": "a line convention: an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a quick sketch made on site to record observations for later design work”",
+   "o": [
+    "a drawing board",
+    "proportion in sketching",
+    "a visual note",
+    "line weight"
+   ],
+   "a": 2,
+   "s": "a visual note: a quick sketch made on site to record observations for later design work.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a drawing that shows objects as the eye sees them, with lines converging to vanishing points”",
+   "o": [
+    "a perspective drawing",
+    "a presentation board",
+    "rendering",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "a perspective drawing: a drawing that shows objects as the eye sees them, with lines converging to vanishing points.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a drawing instrument with a fixed head used to draw horizontal lines and guide set squares” describes which of the following?",
+   "o": [
+    "a T-square",
+    "a title block",
+    "drafting film",
+    "a line convention"
+   ],
+   "a": 0,
+   "s": "a T-square: a drawing instrument with a fixed head used to draw horizontal lines and guide set squares.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing”",
+   "o": [
+    "a title block",
+    "a drawing board",
+    "a scale rule",
+    "a line convention"
+   ],
+   "a": 3,
+   "s": "a line convention: an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the view of a space seen from above, cut horizontally at a stated height” is the definition of",
+   "o": [
+    "a plan view",
+    "orthographic projection",
+    "a hidden line",
+    "an elevation"
+   ],
+   "a": 0,
+   "s": "a plan view: the view of a space seen from above, cut horizontally at a stated height.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the value below which a stated percentage of a measured population falls?",
+   "o": [
+    "a percentile",
+    "a drawing board",
+    "anthropometrics",
+    "circulation space"
+   ],
+   "a": 0,
+   "s": "a percentile: the value below which a stated percentage of a measured population falls.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the flat rigid surface on which drawing paper is fixed for drafting” describes which of the following?",
+   "o": [
+    "a set square",
+    "a drawing board",
+    "a title block",
+    "a scale rule"
+   ],
+   "a": 1,
+   "s": "a drawing board: the flat rigid surface on which drawing paper is fixed for drafting.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an instrument marked in standard ratios for measuring and setting out drawings”",
+   "o": [
+    "a set square",
+    "a scale rule",
+    "a title block",
+    "a line convention"
+   ],
+   "a": 1,
+   "s": "a scale rule: an instrument marked in standard ratios for measuring and setting out drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of colour media to show the finished appearance of a space or object” is the definition of",
+   "o": [
+    "a perspective drawing",
+    "colour rendering",
+    "shadow in rendering",
+    "a presentation board"
+   ],
+   "a": 1,
+   "s": "colour rendering: the use of colour media to show the finished appearance of a space or object.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the correct relation of one part of a drawn object to another and to the whole?",
+   "o": [
+    "a freehand sketch",
+    "a contour line",
+    "proportion in sketching",
+    "a visual note"
+   ],
+   "a": 2,
+   "s": "proportion in sketching: the correct relation of one part of a drawn object to another and to the whole.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the apparent shortening of lines that recede from the viewer” is the definition of",
+   "o": [
+    "a drawing board",
+    "axonometric projection",
+    "oblique projection",
+    "foreshortening"
+   ],
+   "a": 3,
+   "s": "foreshortening: the apparent shortening of lines that recede from the viewer.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of colour media to show the finished appearance of a space or object”",
+   "o": [
+    "a presentation board",
+    "a drawing board",
+    "colour rendering",
+    "shadow in rendering"
+   ],
+   "a": 2,
+   "s": "colour rendering: the use of colour media to show the finished appearance of a space or object.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a triangular instrument used with the T-square to draw lines at fixed angles” is the definition of",
+   "o": [
+    "a drawing board",
+    "drafting film",
+    "a line convention",
+    "a set square"
+   ],
+   "a": 3,
+   "s": "a set square: a triangular instrument used with the T-square to draw lines at fixed angles.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the value below which a stated percentage of a measured population falls”",
+   "o": [
+    "ergonomics",
+    "a percentile",
+    "the reach envelope",
+    "anthropometrics"
+   ],
+   "a": 1,
+   "s": "a percentile: the value below which a stated percentage of a measured population falls.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the panel on a drawing sheet that records the project, scale, date and author” describes which of the following?",
+   "o": [
+    "a line convention",
+    "a title block",
+    "a drawing board",
+    "a set square"
+   ],
+   "a": 1,
+   "s": "a title block: the panel on a drawing sheet that records the project, scale, date and author.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a transparent polyester sheet used for accurate ink drawings?",
+   "o": [
+    "drafting film",
+    "a scale rule",
+    "a T-square",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "drafting film: a transparent polyester sheet used for accurate ink drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the shading and colouring of a drawing to show materials, light and depth” describes which of the following?",
+   "o": [
+    "a drawing board",
+    "material indication",
+    "rendering",
+    "a presentation board"
+   ],
+   "a": 2,
+   "s": "rendering: the shading and colouring of a drawing to show materials, light and depth.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a parallel projection that shows a three dimensional object without vanishing points” is the definition of",
+   "o": [
+    "an isometric drawing",
+    "axonometric projection",
+    "dimetric projection",
+    "foreshortening"
+   ],
+   "a": 1,
+   "s": "axonometric projection: a parallel projection that shows a three dimensional object without vanishing points.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the drawing of parallel lines close together to suggest shade, texture or material” describes which of the following?",
+   "o": [
+    "hatching",
+    "a freehand sketch",
+    "a contour line",
+    "proportion in sketching"
+   ],
+   "a": 0,
+   "s": "hatching: the drawing of parallel lines close together to suggest shade, texture or material.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the projection system in which the plane of projection lies between the observer and the object”",
+   "o": [
+    "a plan view",
+    "first angle projection",
+    "orthographic projection",
+    "third angle projection"
+   ],
+   "a": 3,
+   "s": "third angle projection: the projection system in which the plane of projection lies between the observer and the object.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the view of a space seen from above, cut horizontally at a stated height.",
+   "o": [
+    "orthographic projection",
+    "an elevation",
+    "a section",
+    "a plan view"
+   ],
+   "a": 3,
+   "s": "a plan view: the view of a space seen from above, cut horizontally at a stated height.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a projection in which one face is drawn true to shape and depth is drawn at an angle.",
+   "o": [
+    "axonometric projection",
+    "oblique projection",
+    "dimetric projection",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "oblique projection: a projection in which one face is drawn true to shape and depth is drawn at an angle.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing” describes which of the following?",
+   "o": [
+    "a line convention",
+    "drafting film",
+    "a title block",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "a line convention: an agreed line type such as continuous, dashed or chain used to carry a fixed meaning in a drawing.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the graphic marks that tell the viewer what a surface is made of”",
+   "o": [
+    "colour rendering",
+    "a drawing board",
+    "rendering",
+    "material indication"
+   ],
+   "a": 3,
+   "s": "material indication: the graphic marks that tell the viewer what a surface is made of.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the drawing of parallel lines close together to suggest shade, texture or material.",
+   "o": [
+    "line weight",
+    "a freehand sketch",
+    "hatching",
+    "a visual note"
+   ],
+   "a": 2,
+   "s": "hatching: the drawing of parallel lines close together to suggest shade, texture or material.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an axonometric projection in which only two of the three axes are equally foreshortened” is the definition of",
+   "o": [
+    "the isometric axes",
+    "oblique projection",
+    "dimetric projection",
+    "an isometric drawing"
+   ],
+   "a": 2,
+   "s": "dimetric projection: an axonometric projection in which only two of the three axes are equally foreshortened.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a projection in which one face is drawn true to shape and depth is drawn at an angle” is the definition of",
+   "o": [
+    "foreshortening",
+    "the isometric axes",
+    "a drawing board",
+    "oblique projection"
+   ],
+   "a": 3,
+   "s": "oblique projection: a projection in which one face is drawn true to shape and depth is drawn at an angle.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a parallel projection that shows a three dimensional object without vanishing points.",
+   "o": [
+    "axonometric projection",
+    "dimetric projection",
+    "an isometric drawing",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "axonometric projection: a parallel projection that shows a three dimensional object without vanishing points.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an axonometric projection in which only two of the three axes are equally foreshortened?",
+   "o": [
+    "foreshortening",
+    "dimetric projection",
+    "the isometric axes",
+    "an isometric drawing"
+   ],
+   "a": 1,
+   "s": "dimetric projection: an axonometric projection in which only two of the three axes are equally foreshortened.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the clear floor area needed for people to move, open doors and pass one another?",
+   "o": [
+    "the reach envelope",
+    "circulation space",
+    "a drawing board",
+    "ergonomics"
+   ],
+   "a": 1,
+   "s": "circulation space: the clear floor area needed for people to move, open doors and pass one another.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the measurement of the dimensions and ranges of the human body.",
+   "o": [
+    "a drawing board",
+    "anthropometrics",
+    "circulation space",
+    "the reach envelope"
+   ],
+   "a": 1,
+   "s": "anthropometrics: the measurement of the dimensions and ranges of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a quick sketch made on site to record observations for later design work” is the definition of",
+   "o": [
+    "a visual note",
+    "hatching",
+    "proportion in sketching",
+    "line weight"
+   ],
+   "a": 0,
+   "s": "a visual note: a quick sketch made on site to record observations for later design work.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a line that follows the edge or surface change of a form” is the definition of",
+   "o": [
+    "a drawing board",
+    "line weight",
+    "a visual note",
+    "a contour line"
+   ],
+   "a": 3,
+   "s": "a contour line: a line that follows the edge or surface change of a form.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an instrument marked in standard ratios for measuring and setting out drawings.",
+   "o": [
+    "a scale rule",
+    "a title block",
+    "drafting film",
+    "a T-square"
+   ],
+   "a": 0,
+   "s": "a scale rule: an instrument marked in standard ratios for measuring and setting out drawings.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a drawing made by hand without instruments to record and communicate an idea quickly”",
+   "o": [
+    "a contour line",
+    "a freehand sketch",
+    "hatching",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "a freehand sketch: a drawing made by hand without instruments to record and communicate an idea quickly.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the view of a wall or face of an object seen straight on from one side” describes which of the following?",
+   "o": [
+    "orthographic projection",
+    "third angle projection",
+    "a plan view",
+    "an elevation"
+   ],
+   "a": 3,
+   "s": "an elevation: the view of a wall or face of an object seen straight on from one side.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the measurement of the dimensions and ranges of the human body?",
+   "o": [
+    "circulation space",
+    "an ergonomic dimension",
+    "anthropometrics",
+    "a percentile"
+   ],
+   "a": 2,
+   "s": "anthropometrics: the measurement of the dimensions and ranges of the human body.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a quick sketch made on site to record observations for later design work?",
+   "o": [
+    "a visual note",
+    "hatching",
+    "line weight",
+    "a contour line"
+   ],
+   "a": 0,
+   "s": "a visual note: a quick sketch made on site to record observations for later design work.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the graphic marks that tell the viewer what a surface is made of?",
+   "o": [
+    "material indication",
+    "a perspective drawing",
+    "a presentation board",
+    "shadow in rendering"
+   ],
+   "a": 0,
+   "s": "material indication: the graphic marks that tell the viewer what a surface is made of.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an axonometric projection in which only two of the three axes are equally foreshortened”",
+   "o": [
+    "a drawing board",
+    "foreshortening",
+    "oblique projection",
+    "dimetric projection"
+   ],
+   "a": 3,
+   "s": "dimetric projection: an axonometric projection in which only two of the three axes are equally foreshortened.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a line that follows the edge or surface change of a form?",
+   "o": [
+    "a contour line",
+    "a visual note",
+    "a drawing board",
+    "a freehand sketch"
+   ],
+   "a": 0,
+   "s": "a contour line: a line that follows the edge or surface change of a form.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a view showing the inside of a space as if it were cut through by a plane”",
+   "o": [
+    "a section",
+    "orthographic projection",
+    "a plan view",
+    "a hidden line"
+   ],
+   "a": 0,
+   "s": "a section: a view showing the inside of a space as if it were cut through by a plane.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a drawing instrument with a fixed head used to draw horizontal lines and guide set squares”",
+   "o": [
+    "a scale rule",
+    "a T-square",
+    "a title block",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "a T-square: a drawing instrument with a fixed head used to draw horizontal lines and guide set squares.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the graphic marks that tell the viewer what a surface is made of.",
+   "o": [
+    "shadow in rendering",
+    "material indication",
+    "rendering",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "material indication: the graphic marks that tell the viewer what a surface is made of.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a parallel projection that shows a three dimensional object without vanishing points”",
+   "o": [
+    "the isometric axes",
+    "axonometric projection",
+    "foreshortening",
+    "oblique projection"
+   ],
+   "a": 1,
+   "s": "axonometric projection: a parallel projection that shows a three dimensional object without vanishing points.",
+   "t": "Axonometric and isometric drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a triangular instrument used with the T-square to draw lines at fixed angles?",
+   "o": [
+    "drafting film",
+    "a title block",
+    "a T-square",
+    "a set square"
+   ],
+   "a": 3,
+   "s": "a set square: a triangular instrument used with the T-square to draw lines at fixed angles.",
+   "t": "Drawing tools, materials and conventions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the thickness of a drawn line, varied to show depth, emphasis and distance?",
+   "o": [
+    "a drawing board",
+    "a visual note",
+    "line weight",
+    "hatching"
+   ],
+   "a": 2,
+   "s": "line weight: the thickness of a drawn line, varied to show depth, emphasis and distance.",
+   "t": "Freehand sketching and line quality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the projection system in which the object is placed between the observer and the plane of projection.",
+   "o": [
+    "first angle projection",
+    "a hidden line",
+    "an elevation",
+    "third angle projection"
+   ],
+   "a": 0,
+   "s": "first angle projection: the projection system in which the object is placed between the observer and the plane of projection.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the value below which a stated percentage of a measured population falls” is the definition of",
+   "o": [
+    "the reach envelope",
+    "an ergonomic dimension",
+    "a drawing board",
+    "a percentile"
+   ],
+   "a": 3,
+   "s": "a percentile: the value below which a stated percentage of a measured population falls.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a drawing that shows objects as the eye sees them, with lines converging to vanishing points.",
+   "o": [
+    "a drawing board",
+    "a perspective drawing",
+    "a presentation board",
+    "colour rendering"
+   ],
+   "a": 1,
+   "s": "a perspective drawing: a drawing that shows objects as the eye sees them, with lines converging to vanishing points.",
+   "t": "Presentation drawings and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a body or space measurement chosen to suit the users of a design”",
+   "o": [
+    "an ergonomic dimension",
+    "the reach envelope",
+    "a percentile",
+    "a drawing board"
+   ],
+   "a": 0,
+   "s": "an ergonomic dimension: a body or space measurement chosen to suit the users of a design.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the clear floor area needed for people to move, open doors and pass one another”",
+   "o": [
+    "an ergonomic dimension",
+    "circulation space",
+    "a percentile",
+    "a drawing board"
+   ],
+   "a": 1,
+   "s": "circulation space: the clear floor area needed for people to move, open doors and pass one another.",
+   "t": "Human anthropometrics and ergonomics",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a dashed line showing an edge that cannot be seen in the view being drawn?",
+   "o": [
+    "a section",
+    "a plan view",
+    "a hidden line",
+    "orthographic projection"
+   ],
+   "a": 2,
+   "s": "a hidden line: a dashed line showing an edge that cannot be seen in the view being drawn.",
+   "t": "Orthographic projection for interiors",
+   "d": "very difficult"
+  }
+ ]
+}
