@@ -1,0 +1,4183 @@
+{
+ "code": "PSY 102",
+ "title": "Introduction to Psychology II",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "Learning: classical and operant conditioning",
+  "Memory and forgetting",
+  "Thinking, problem solving and language",
+  "Motivation and emotion",
+  "Intelligence and psychological testing",
+  "Personality",
+  "Stress, health and coping",
+  "Social behaviour and attitudes"
+ ],
+ "items": [
+  {
+   "q": "In the study of Stress, health and coping, Stress refers to",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the three stage bodily response to prolonged stress: alarm, resistance and exhaustion",
+    "the response of the body and mind to demands that exceed what a person feels able to meet",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 2,
+   "s": "Stress: the response of the body and mind to demands that exceed what a person feels able to meet. The other options describe General adaptation syndrome, Classical conditioning, Learning. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Learning: classical and operant conditioning, Classical conditioning refers to",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a stimulus that naturally produces a response without any learning",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 3,
+   "s": "Classical conditioning: learning in which a neutral stimulus comes to produce a response after being paired with one that already does. The other options describe Unconditioned stimulus, Learning, Memory. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "Attribution is best described as",
+   "o": [
+    "an enduring evaluation of a person, object or issue",
+    "changing one's behaviour to match the standards of a group",
+    "the process of explaining the causes of one's own or another person's behaviour",
+    "a negative attitude towards a group and its members formed without adequate evidence"
+   ],
+   "a": 2,
+   "s": "Attribution: the process of explaining the causes of one's own or another person's behaviour. The other options describe Prejudice, Attitude, Conformity. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Conformity.",
+   "o": [
+    "following the instruction of an authority figure",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "changing one's behaviour to match the standards of a group",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 2,
+   "s": "Conformity: changing one's behaviour to match the standards of a group. The other options describe Classical conditioning, Learning, Obedience. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Trait is best described as",
+   "o": [
+    "the tendency to develop one's abilities to the fullest",
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction",
+    "a stable characteristic on which people differ from one another",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 2,
+   "s": "Trait: a stable characteristic on which people differ from one another. The other options describe Self-actualisation, Id, Classical conditioning. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Self-actualisation.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a stable characteristic on which people differ from one another",
+    "the tendency to develop one's abilities to the fullest",
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction"
+   ],
+   "a": 2,
+   "s": "Self-actualisation: the tendency to develop one's abilities to the fullest. The other options describe Id, Trait, Classical conditioning. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Motivation means",
+   "o": [
+    "the force that directs and sustains behaviour towards a goal",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "an internal state of tension that pushes an organism to act",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 0,
+   "s": "Motivation: the force that directs and sustains behaviour towards a goal. The other options describe Learning, Drive, Classical conditioning. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Concept.",
+   "o": [
+    "a system of symbols and rules used to communicate",
+    "a mental shortcut that often helps but does not guarantee a correct answer",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a mental category that groups things sharing common features"
+   ],
+   "a": 3,
+   "s": "Concept: a mental category that groups things sharing common features. The other options describe Heuristic, Classical conditioning, Language. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Memory.",
+   "o": [
+    "the process of transforming information into a form that memory can hold",
+    "the process of encoding, storing and retrieving information",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the limited store that holds a small amount of information for a few seconds"
+   ],
+   "a": 1,
+   "s": "Memory: the process of encoding, storing and retrieving information. The other options describe Encoding, Short-term memory, Learning. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Unconditioned stimulus?",
+   "o": [
+    "a learned response to a stimulus that did not originally produce it",
+    "a stimulus that naturally produces a response without any learning",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the limited store that holds a small amount of information for a few seconds"
+   ],
+   "a": 1,
+   "s": "Unconditioned stimulus: a stimulus that naturally produces a response without any learning. The other options describe Short-term memory, Classical conditioning, Conditioned response. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, General adaptation syndrome means",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "an event or condition that produces stress",
+    "the three stage bodily response to prolonged stress: alarm, resistance and exhaustion"
+   ],
+   "a": 3,
+   "s": "General adaptation syndrome: the three stage bodily response to prolonged stress: alarm, resistance and exhaustion. The other options describe Classical conditioning, Stressor, Learning. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "Learning is best described as",
+   "o": [
+    "the limited store that holds a small amount of information for a few seconds",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "learning in which behaviour is shaped by its consequences",
+    "the process of encoding, storing and retrieving information"
+   ],
+   "a": 1,
+   "s": "Learning: a relatively permanent change in behaviour or knowledge brought about by experience. The other options describe Memory, Operant conditioning, Short-term memory. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "Intrinsic motivation is best described as",
+   "o": [
+    "the force that directs and sustains behaviour towards a goal",
+    "a complex reaction involving feeling, bodily change and expression",
+    "doing something because the activity itself is satisfying",
+    "an internal state of tension that pushes an organism to act"
+   ],
+   "a": 2,
+   "s": "Intrinsic motivation: doing something because the activity itself is satisfying. The other options describe Drive, Motivation, Emotion. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Concept means",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the process of finding a way to reach a goal when the path is not obvious",
+    "a system of symbols and rules used to communicate",
+    "a mental category that groups things sharing common features"
+   ],
+   "a": 3,
+   "s": "Concept: a mental category that groups things sharing common features. The other options describe Language, Problem solving, Classical conditioning. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "simple"
+  },
+  {
+   "q": "Ego is best described as",
+   "o": [
+    "the enduring pattern of thoughts, feelings and behaviour that distinguishes a person",
+    "the tendency to develop one's abilities to the fullest",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality"
+   ],
+   "a": 3,
+   "s": "Ego: in psychoanalytic theory, the part of the mind that mediates between instinct and reality. The other options describe Classical conditioning, Personality, Self-actualisation. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Stressor.",
+   "o": [
+    "an event or condition that produces stress",
+    "the help and comfort a person receives from other people",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the efforts a person makes to manage a stressful situation or its effects"
+   ],
+   "a": 0,
+   "s": "Stressor: an event or condition that produces stress. The other options describe Coping, Learning, Social support. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Emotion.",
+   "o": [
+    "a complex reaction involving feeling, bodily change and expression",
+    "doing something because the activity itself is satisfying",
+    "an internal state of tension that pushes an organism to act",
+    "the force that directs and sustains behaviour towards a goal"
+   ],
+   "a": 0,
+   "s": "Emotion: a complex reaction involving feeling, bodily change and expression. The other options describe Intrinsic motivation, Motivation, Drive. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines General adaptation syndrome.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the three stage bodily response to prolonged stress: alarm, resistance and exhaustion",
+    "the efforts a person makes to manage a stressful situation or its effects",
+    "the help and comfort a person receives from other people"
+   ],
+   "a": 1,
+   "s": "General adaptation syndrome: the three stage bodily response to prolonged stress: alarm, resistance and exhaustion. The other options describe Coping, Social support, Classical conditioning. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Extrinsic motivation.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "doing something because the activity itself is satisfying",
+    "doing something for a reward or to avoid a punishment",
+    "a complex reaction involving feeling, bodily change and expression"
+   ],
+   "a": 2,
+   "s": "Extrinsic motivation: doing something for a reward or to avoid a punishment. The other options describe Classical conditioning, Intrinsic motivation, Emotion. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Intelligence means",
+   "o": [
+    "the consistency of a test in giving the same result on repeated use",
+    "the general capacity to reason, solve problems and learn from experience",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the extent to which a test measures what it claims to measure"
+   ],
+   "a": 1,
+   "s": "Intelligence: the general capacity to reason, solve problems and learn from experience. The other options describe Reliability, Classical conditioning, Validity. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Social support means",
+   "o": [
+    "an event or condition that produces stress",
+    "the efforts a person makes to manage a stressful situation or its effects",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the help and comfort a person receives from other people"
+   ],
+   "a": 3,
+   "s": "Social support: the help and comfort a person receives from other people. The other options describe Coping, Stressor, Classical conditioning. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Intelligence.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the consistency of a test in giving the same result on repeated use",
+    "the general capacity to reason, solve problems and learn from experience",
+    "a score expressing mental performance relative to others of the same age"
+   ],
+   "a": 2,
+   "s": "Intelligence: the general capacity to reason, solve problems and learn from experience. The other options describe Reliability, Classical conditioning, Intelligence quotient. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Stress.",
+   "o": [
+    "the help and comfort a person receives from other people",
+    "an event or condition that produces stress",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the response of the body and mind to demands that exceed what a person feels able to meet"
+   ],
+   "a": 3,
+   "s": "Stress: the response of the body and mind to demands that exceed what a person feels able to meet. The other options describe Stressor, Social support, Learning. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "Id is best described as",
+   "o": [
+    "the tendency to develop one's abilities to the fullest",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction",
+    "a stable characteristic on which people differ from one another"
+   ],
+   "a": 2,
+   "s": "Id: in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction. The other options describe Self-actualisation, Trait, Classical conditioning. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Problem solving?",
+   "o": [
+    "a mental category that groups things sharing common features",
+    "a mental shortcut that often helps but does not guarantee a correct answer",
+    "the mental activities involved in knowing, thinking and remembering",
+    "the process of finding a way to reach a goal when the path is not obvious"
+   ],
+   "a": 3,
+   "s": "Problem solving: the process of finding a way to reach a goal when the path is not obvious. The other options describe Cognition, Heuristic, Concept. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Obedience.",
+   "o": [
+    "following the instruction of an authority figure",
+    "a negative attitude towards a group and its members formed without adequate evidence",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the process of explaining the causes of one's own or another person's behaviour"
+   ],
+   "a": 0,
+   "s": "Obedience: following the instruction of an authority figure. The other options describe Prejudice, Attribution, Classical conditioning. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Attribution means",
+   "o": [
+    "changing one's behaviour to match the standards of a group",
+    "the process of explaining the causes of one's own or another person's behaviour",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 1,
+   "s": "Attribution: the process of explaining the causes of one's own or another person's behaviour. The other options describe Conformity, Learning, Classical conditioning. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Conditioned response is best described as",
+   "o": [
+    "the limited store that holds a small amount of information for a few seconds",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the process of encoding, storing and retrieving information",
+    "a learned response to a stimulus that did not originally produce it"
+   ],
+   "a": 3,
+   "s": "Conditioned response: a learned response to a stimulus that did not originally produce it. The other options describe Memory, Short-term memory, Classical conditioning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Obedience means",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a negative attitude towards a group and its members formed without adequate evidence",
+    "following the instruction of an authority figure"
+   ],
+   "a": 3,
+   "s": "Obedience: following the instruction of an authority figure. The other options describe Classical conditioning, Prejudice, Learning. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Operant conditioning.",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "learning in which behaviour is shaped by its consequences",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the limited store that holds a small amount of information for a few seconds"
+   ],
+   "a": 1,
+   "s": "Operant conditioning: learning in which behaviour is shaped by its consequences. The other options describe Memory, Short-term memory, Learning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Attitude.",
+   "o": [
+    "following the instruction of an authority figure",
+    "a negative attitude towards a group and its members formed without adequate evidence",
+    "changing one's behaviour to match the standards of a group",
+    "an enduring evaluation of a person, object or issue"
+   ],
+   "a": 3,
+   "s": "Attitude: an enduring evaluation of a person, object or issue. The other options describe Prejudice, Conformity, Obedience. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Stressor.",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "an event or condition that produces stress",
+    "the help and comfort a person receives from other people",
+    "the response of the body and mind to demands that exceed what a person feels able to meet"
+   ],
+   "a": 1,
+   "s": "Stressor: an event or condition that produces stress. The other options describe Stress, Learning, Social support. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Attitude.",
+   "o": [
+    "the process of explaining the causes of one's own or another person's behaviour",
+    "an enduring evaluation of a person, object or issue",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "following the instruction of an authority figure"
+   ],
+   "a": 1,
+   "s": "Attitude: an enduring evaluation of a person, object or issue. The other options describe Attribution, Obedience, Classical conditioning. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Drive?",
+   "o": [
+    "doing something for a reward or to avoid a punishment",
+    "an internal state of tension that pushes an organism to act",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a complex reaction involving feeling, bodily change and expression"
+   ],
+   "a": 1,
+   "s": "Drive: an internal state of tension that pushes an organism to act. The other options describe Extrinsic motivation, Emotion, Learning. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Emotion?",
+   "o": [
+    "a complex reaction involving feeling, bodily change and expression",
+    "doing something for a reward or to avoid a punishment",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the force that directs and sustains behaviour towards a goal"
+   ],
+   "a": 0,
+   "s": "Emotion: a complex reaction involving feeling, bodily change and expression. The other options describe Motivation, Learning, Extrinsic motivation. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Attribution.",
+   "o": [
+    "following the instruction of an authority figure",
+    "changing one's behaviour to match the standards of a group",
+    "the process of explaining the causes of one's own or another person's behaviour",
+    "an enduring evaluation of a person, object or issue"
+   ],
+   "a": 2,
+   "s": "Attribution: the process of explaining the causes of one's own or another person's behaviour. The other options describe Conformity, Obedience, Attitude. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Drive means",
+   "o": [
+    "an internal state of tension that pushes an organism to act",
+    "doing something for a reward or to avoid a punishment",
+    "doing something because the activity itself is satisfying",
+    "a complex reaction involving feeling, bodily change and expression"
+   ],
+   "a": 0,
+   "s": "Drive: an internal state of tension that pushes an organism to act. The other options describe Extrinsic motivation, Emotion, Intrinsic motivation. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Reliability is best described as",
+   "o": [
+    "a score expressing mental performance relative to others of the same age",
+    "the extent to which a test measures what it claims to measure",
+    "the consistency of a test in giving the same result on repeated use",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 2,
+   "s": "Reliability: the consistency of a test in giving the same result on repeated use. The other options describe Intelligence quotient, Validity, Learning. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Stressor?",
+   "o": [
+    "an event or condition that produces stress",
+    "the help and comfort a person receives from other people",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the three stage bodily response to prolonged stress: alarm, resistance and exhaustion"
+   ],
+   "a": 0,
+   "s": "Stressor: an event or condition that produces stress. The other options describe General adaptation syndrome, Social support, Classical conditioning. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "Short-term memory is best described as",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the limited store that holds a small amount of information for a few seconds",
+    "the loss of, or failure to retrieve, information that was once stored",
+    "the process of transforming information into a form that memory can hold"
+   ],
+   "a": 1,
+   "s": "Short-term memory: the limited store that holds a small amount of information for a few seconds. The other options describe Forgetting, Learning, Encoding. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Short-term memory means",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the limited store that holds a small amount of information for a few seconds",
+    "the loss of, or failure to retrieve, information that was once stored",
+    "the store that holds information for long periods and in principle permanently"
+   ],
+   "a": 1,
+   "s": "Short-term memory: the limited store that holds a small amount of information for a few seconds. The other options describe Long-term memory, Forgetting, Learning. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Reliability.",
+   "o": [
+    "the consistency of a test in giving the same result on repeated use",
+    "the extent to which a test measures what it claims to measure",
+    "the general capacity to reason, solve problems and learn from experience",
+    "giving a test fixed procedures and norms so that scores can be compared"
+   ],
+   "a": 0,
+   "s": "Reliability: the consistency of a test in giving the same result on repeated use. The other options describe Intelligence, Standardisation, Validity. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Emotion means",
+   "o": [
+    "a complex reaction involving feeling, bodily change and expression",
+    "an internal state of tension that pushes an organism to act",
+    "doing something because the activity itself is satisfying",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 0,
+   "s": "Emotion: a complex reaction involving feeling, bodily change and expression. The other options describe Intrinsic motivation, Classical conditioning, Drive. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Learning?",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the limited store that holds a small amount of information for a few seconds",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 3,
+   "s": "Learning: a relatively permanent change in behaviour or knowledge brought about by experience. The other options describe Memory, Classical conditioning, Short-term memory. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Concept?",
+   "o": [
+    "the mental activities involved in knowing, thinking and remembering",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a mental category that groups things sharing common features",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 2,
+   "s": "Concept: a mental category that groups things sharing common features. The other options describe Classical conditioning, Cognition, Learning. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Learning.",
+   "o": [
+    "a learned response to a stimulus that did not originally produce it",
+    "learning in which behaviour is shaped by its consequences",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 2,
+   "s": "Learning: a relatively permanent change in behaviour or knowledge brought about by experience. The other options describe Classical conditioning, Operant conditioning, Conditioned response. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Personality.",
+   "o": [
+    "the enduring pattern of thoughts, feelings and behaviour that distinguishes a person",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a stable characteristic on which people differ from one another",
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality"
+   ],
+   "a": 0,
+   "s": "Personality: the enduring pattern of thoughts, feelings and behaviour that distinguishes a person. The other options describe Ego, Classical conditioning, Trait. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Motivation and emotion, Extrinsic motivation refers to",
+   "o": [
+    "doing something for a reward or to avoid a punishment",
+    "doing something because the activity itself is satisfying",
+    "a complex reaction involving feeling, bodily change and expression",
+    "the force that directs and sustains behaviour towards a goal"
+   ],
+   "a": 0,
+   "s": "Extrinsic motivation: doing something for a reward or to avoid a punishment. The other options describe Emotion, Motivation, Intrinsic motivation. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Id.",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction",
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality"
+   ],
+   "a": 2,
+   "s": "Id: in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction. The other options describe Ego, Classical conditioning, Learning. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "Conformity is best described as",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "following the instruction of an authority figure",
+    "the process of explaining the causes of one's own or another person's behaviour",
+    "changing one's behaviour to match the standards of a group"
+   ],
+   "a": 3,
+   "s": "Conformity: changing one's behaviour to match the standards of a group. The other options describe Obedience, Learning, Attribution. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Unconditioned stimulus.",
+   "o": [
+    "a stimulus that naturally produces a response without any learning",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a learned response to a stimulus that did not originally produce it",
+    "the process of encoding, storing and retrieving information"
+   ],
+   "a": 0,
+   "s": "Unconditioned stimulus: a stimulus that naturally produces a response without any learning. The other options describe Learning, Memory, Conditioned response. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Intrinsic motivation.",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the force that directs and sustains behaviour towards a goal",
+    "doing something for a reward or to avoid a punishment",
+    "doing something because the activity itself is satisfying"
+   ],
+   "a": 3,
+   "s": "Intrinsic motivation: doing something because the activity itself is satisfying. The other options describe Motivation, Learning, Extrinsic motivation. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Validity?",
+   "o": [
+    "a score expressing mental performance relative to others of the same age",
+    "the consistency of a test in giving the same result on repeated use",
+    "the extent to which a test measures what it claims to measure",
+    "the general capacity to reason, solve problems and learn from experience"
+   ],
+   "a": 2,
+   "s": "Validity: the extent to which a test measures what it claims to measure. The other options describe Reliability, Intelligence quotient, Intelligence. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Attitude means",
+   "o": [
+    "a negative attitude towards a group and its members formed without adequate evidence",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "an enduring evaluation of a person, object or issue",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 2,
+   "s": "Attitude: an enduring evaluation of a person, object or issue. The other options describe Prejudice, Learning, Classical conditioning. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Motivation and emotion, Motivation refers to",
+   "o": [
+    "the force that directs and sustains behaviour towards a goal",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "doing something for a reward or to avoid a punishment"
+   ],
+   "a": 0,
+   "s": "Motivation: the force that directs and sustains behaviour towards a goal. The other options describe Extrinsic motivation, Classical conditioning, Learning. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Memory and forgetting, Memory refers to",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the process of encoding, storing and retrieving information",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the process of transforming information into a form that memory can hold"
+   ],
+   "a": 1,
+   "s": "Memory: the process of encoding, storing and retrieving information. The other options describe Classical conditioning, Encoding, Learning. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Personality, Ego refers to",
+   "o": [
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality",
+    "the tendency to develop one's abilities to the fullest",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a stable characteristic on which people differ from one another"
+   ],
+   "a": 0,
+   "s": "Ego: in psychoanalytic theory, the part of the mind that mediates between instinct and reality. The other options describe Self-actualisation, Trait, Classical conditioning. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Memory and forgetting, Forgetting refers to",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the loss of, or failure to retrieve, information that was once stored",
+    "the limited store that holds a small amount of information for a few seconds"
+   ],
+   "a": 2,
+   "s": "Forgetting: the loss of, or failure to retrieve, information that was once stored. The other options describe Short-term memory, Memory, Classical conditioning. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "simple"
+  },
+  {
+   "q": "Obedience is best described as",
+   "o": [
+    "following the instruction of an authority figure",
+    "a negative attitude towards a group and its members formed without adequate evidence",
+    "the process of explaining the causes of one's own or another person's behaviour",
+    "an enduring evaluation of a person, object or issue"
+   ],
+   "a": 0,
+   "s": "Obedience: following the instruction of an authority figure. The other options describe Attitude, Attribution, Prejudice. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Language means",
+   "o": [
+    "the process of finding a way to reach a goal when the path is not obvious",
+    "the mental activities involved in knowing, thinking and remembering",
+    "a system of symbols and rules used to communicate",
+    "a mental shortcut that often helps but does not guarantee a correct answer"
+   ],
+   "a": 2,
+   "s": "Language: a system of symbols and rules used to communicate. The other options describe Cognition, Problem solving, Heuristic. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "simple"
+  },
+  {
+   "q": "Personality is best described as",
+   "o": [
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the tendency to develop one's abilities to the fullest",
+    "the enduring pattern of thoughts, feelings and behaviour that distinguishes a person"
+   ],
+   "a": 3,
+   "s": "Personality: the enduring pattern of thoughts, feelings and behaviour that distinguishes a person. The other options describe Self-actualisation, Learning, Id. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Motivation.",
+   "o": [
+    "an internal state of tension that pushes an organism to act",
+    "the force that directs and sustains behaviour towards a goal",
+    "a complex reaction involving feeling, bodily change and expression",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 1,
+   "s": "Motivation: the force that directs and sustains behaviour towards a goal. The other options describe Drive, Emotion, Classical conditioning. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Intrinsic motivation.",
+   "o": [
+    "doing something because the activity itself is satisfying",
+    "doing something for a reward or to avoid a punishment",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the force that directs and sustains behaviour towards a goal"
+   ],
+   "a": 0,
+   "s": "Intrinsic motivation: doing something because the activity itself is satisfying. The other options describe Extrinsic motivation, Learning, Motivation. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Validity.",
+   "o": [
+    "the consistency of a test in giving the same result on repeated use",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "giving a test fixed procedures and norms so that scores can be compared",
+    "the extent to which a test measures what it claims to measure"
+   ],
+   "a": 3,
+   "s": "Validity: the extent to which a test measures what it claims to measure. The other options describe Learning, Reliability, Standardisation. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Thinking, problem solving and language, Heuristic refers to",
+   "o": [
+    "a mental shortcut that often helps but does not guarantee a correct answer",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the process of finding a way to reach a goal when the path is not obvious",
+    "a system of symbols and rules used to communicate"
+   ],
+   "a": 0,
+   "s": "Heuristic: a mental shortcut that often helps but does not guarantee a correct answer. The other options describe Language, Classical conditioning, Problem solving. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Trait.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a stable characteristic on which people differ from one another",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality"
+   ],
+   "a": 1,
+   "s": "Trait: a stable characteristic on which people differ from one another. The other options describe Classical conditioning, Ego, Learning. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Reliability?",
+   "o": [
+    "giving a test fixed procedures and norms so that scores can be compared",
+    "the consistency of a test in giving the same result on repeated use",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a score expressing mental performance relative to others of the same age"
+   ],
+   "a": 1,
+   "s": "Reliability: the consistency of a test in giving the same result on repeated use. The other options describe Intelligence quotient, Standardisation, Classical conditioning. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Memory?",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "the loss of, or failure to retrieve, information that was once stored",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 0,
+   "s": "Memory: the process of encoding, storing and retrieving information. The other options describe Forgetting, Classical conditioning, Learning. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Prejudice means",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a negative attitude towards a group and its members formed without adequate evidence",
+    "following the instruction of an authority figure"
+   ],
+   "a": 2,
+   "s": "Prejudice: a negative attitude towards a group and its members formed without adequate evidence. The other options describe Classical conditioning, Learning, Obedience. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Prejudice.",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the process of explaining the causes of one's own or another person's behaviour",
+    "an enduring evaluation of a person, object or issue",
+    "a negative attitude towards a group and its members formed without adequate evidence"
+   ],
+   "a": 3,
+   "s": "Prejudice: a negative attitude towards a group and its members formed without adequate evidence. The other options describe Learning, Attribution, Attitude. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Trait means",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a stable characteristic on which people differ from one another",
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction",
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality"
+   ],
+   "a": 1,
+   "s": "Trait: a stable characteristic on which people differ from one another. The other options describe Learning, Id, Ego. Topic: Personality.",
+   "t": "Personality",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Standardisation means",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a score expressing mental performance relative to others of the same age",
+    "the consistency of a test in giving the same result on repeated use",
+    "giving a test fixed procedures and norms so that scores can be compared"
+   ],
+   "a": 3,
+   "s": "Standardisation: giving a test fixed procedures and norms so that scores can be compared. The other options describe Intelligence quotient, Reliability, Classical conditioning. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Operant conditioning.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a learned response to a stimulus that did not originally produce it",
+    "learning in which behaviour is shaped by its consequences"
+   ],
+   "a": 3,
+   "s": "Operant conditioning: learning in which behaviour is shaped by its consequences. The other options describe Conditioned response, Learning, Classical conditioning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "Unconditioned stimulus is best described as",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "a stimulus that naturally produces a response without any learning",
+    "learning in which behaviour is shaped by its consequences",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 1,
+   "s": "Unconditioned stimulus: a stimulus that naturally produces a response without any learning. The other options describe Classical conditioning, Memory, Operant conditioning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Social behaviour and attitudes, Prejudice refers to",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a negative attitude towards a group and its members formed without adequate evidence",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "changing one's behaviour to match the standards of a group"
+   ],
+   "a": 1,
+   "s": "Prejudice: a negative attitude towards a group and its members formed without adequate evidence. The other options describe Learning, Classical conditioning, Conformity. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "simple"
+  },
+  {
+   "q": "Social support is best described as",
+   "o": [
+    "the help and comfort a person receives from other people",
+    "an event or condition that produces stress",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the response of the body and mind to demands that exceed what a person feels able to meet"
+   ],
+   "a": 0,
+   "s": "Social support: the help and comfort a person receives from other people. The other options describe Classical conditioning, Stress, Stressor. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Intelligence quotient means",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a score expressing mental performance relative to others of the same age",
+    "the extent to which a test measures what it claims to measure",
+    "giving a test fixed procedures and norms so that scores can be compared"
+   ],
+   "a": 1,
+   "s": "Intelligence quotient: a score expressing mental performance relative to others of the same age. The other options describe Classical conditioning, Standardisation, Validity. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Coping?",
+   "o": [
+    "the efforts a person makes to manage a stressful situation or its effects",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the help and comfort a person receives from other people",
+    "the response of the body and mind to demands that exceed what a person feels able to meet"
+   ],
+   "a": 0,
+   "s": "Coping: the efforts a person makes to manage a stressful situation or its effects. The other options describe Social support, Classical conditioning, Stress. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Long-term memory?",
+   "o": [
+    "the store that holds information for long periods and in principle permanently",
+    "the process of transforming information into a form that memory can hold",
+    "the limited store that holds a small amount of information for a few seconds",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 0,
+   "s": "Long-term memory: the store that holds information for long periods and in principle permanently. The other options describe Learning, Short-term memory, Encoding. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Encoding?",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the process of encoding, storing and retrieving information",
+    "the process of transforming information into a form that memory can hold",
+    "the store that holds information for long periods and in principle permanently"
+   ],
+   "a": 2,
+   "s": "Encoding: the process of transforming information into a form that memory can hold. The other options describe Memory, Long-term memory, Learning. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Standardisation.",
+   "o": [
+    "the extent to which a test measures what it claims to measure",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "giving a test fixed procedures and norms so that scores can be compared",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 2,
+   "s": "Standardisation: giving a test fixed procedures and norms so that scores can be compared. The other options describe Validity, Learning, Classical conditioning. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Classical conditioning.",
+   "o": [
+    "a stimulus that naturally produces a response without any learning",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "learning in which behaviour is shaped by its consequences",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 1,
+   "s": "Classical conditioning: learning in which a neutral stimulus comes to produce a response after being paired with one that already does. The other options describe Operant conditioning, Learning, Unconditioned stimulus. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Forgetting means",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the store that holds information for long periods and in principle permanently",
+    "the loss of, or failure to retrieve, information that was once stored",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 2,
+   "s": "Forgetting: the loss of, or failure to retrieve, information that was once stored. The other options describe Classical conditioning, Learning, Long-term memory. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Self-actualisation?",
+   "o": [
+    "the enduring pattern of thoughts, feelings and behaviour that distinguishes a person",
+    "the tendency to develop one's abilities to the fullest",
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality",
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction"
+   ],
+   "a": 1,
+   "s": "Self-actualisation: the tendency to develop one's abilities to the fullest. The other options describe Id, Ego, Personality. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Long-term memory means",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the store that holds information for long periods and in principle permanently",
+    "the loss of, or failure to retrieve, information that was once stored",
+    "the limited store that holds a small amount of information for a few seconds"
+   ],
+   "a": 1,
+   "s": "Long-term memory: the store that holds information for long periods and in principle permanently. The other options describe Learning, Forgetting, Short-term memory. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Language is best described as",
+   "o": [
+    "a mental category that groups things sharing common features",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a mental shortcut that often helps but does not guarantee a correct answer",
+    "a system of symbols and rules used to communicate"
+   ],
+   "a": 3,
+   "s": "Language: a system of symbols and rules used to communicate. The other options describe Heuristic, Learning, Concept. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Personality.",
+   "o": [
+    "the tendency to develop one's abilities to the fullest",
+    "a stable characteristic on which people differ from one another",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the enduring pattern of thoughts, feelings and behaviour that distinguishes a person"
+   ],
+   "a": 3,
+   "s": "Personality: the enduring pattern of thoughts, feelings and behaviour that distinguishes a person. The other options describe Self-actualisation, Classical conditioning, Trait. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Stress is best described as",
+   "o": [
+    "the response of the body and mind to demands that exceed what a person feels able to meet",
+    "the three stage bodily response to prolonged stress: alarm, resistance and exhaustion",
+    "the help and comfort a person receives from other people",
+    "an event or condition that produces stress"
+   ],
+   "a": 0,
+   "s": "Stress: the response of the body and mind to demands that exceed what a person feels able to meet. The other options describe Social support, Stressor, General adaptation syndrome. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "Self-actualisation is best described as",
+   "o": [
+    "the tendency to develop one's abilities to the fullest",
+    "the enduring pattern of thoughts, feelings and behaviour that distinguishes a person",
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 0,
+   "s": "Self-actualisation: the tendency to develop one's abilities to the fullest. The other options describe Learning, Ego, Personality. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Standardisation is best described as",
+   "o": [
+    "a score expressing mental performance relative to others of the same age",
+    "the consistency of a test in giving the same result on repeated use",
+    "the general capacity to reason, solve problems and learn from experience",
+    "giving a test fixed procedures and norms so that scores can be compared"
+   ],
+   "a": 3,
+   "s": "Standardisation: giving a test fixed procedures and norms so that scores can be compared. The other options describe Reliability, Intelligence, Intelligence quotient. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Problem solving.",
+   "o": [
+    "the process of finding a way to reach a goal when the path is not obvious",
+    "a mental category that groups things sharing common features",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a system of symbols and rules used to communicate"
+   ],
+   "a": 0,
+   "s": "Problem solving: the process of finding a way to reach a goal when the path is not obvious. The other options describe Concept, Language, Learning. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Cognition?",
+   "o": [
+    "the mental activities involved in knowing, thinking and remembering",
+    "a mental category that groups things sharing common features",
+    "the process of finding a way to reach a goal when the path is not obvious",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 0,
+   "s": "Cognition: the mental activities involved in knowing, thinking and remembering. The other options describe Problem solving, Classical conditioning, Concept. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Cognition.",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a mental shortcut that often helps but does not guarantee a correct answer",
+    "the mental activities involved in knowing, thinking and remembering",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 2,
+   "s": "Cognition: the mental activities involved in knowing, thinking and remembering. The other options describe Heuristic, Learning, Classical conditioning. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Classical conditioning.",
+   "o": [
+    "a learned response to a stimulus that did not originally produce it",
+    "the limited store that holds a small amount of information for a few seconds",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 2,
+   "s": "Classical conditioning: learning in which a neutral stimulus comes to produce a response after being paired with one that already does. The other options describe Conditioned response, Short-term memory, Learning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Long-term memory.",
+   "o": [
+    "the store that holds information for long periods and in principle permanently",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the process of transforming information into a form that memory can hold",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 0,
+   "s": "Long-term memory: the store that holds information for long periods and in principle permanently. The other options describe Learning, Classical conditioning, Encoding. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Social behaviour and attitudes, Conformity refers to",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "changing one's behaviour to match the standards of a group",
+    "an enduring evaluation of a person, object or issue",
+    "a negative attitude towards a group and its members formed without adequate evidence"
+   ],
+   "a": 1,
+   "s": "Conformity: changing one's behaviour to match the standards of a group. The other options describe Attitude, Prejudice, Learning. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Conditioned response means",
+   "o": [
+    "a stimulus that naturally produces a response without any learning",
+    "learning in which behaviour is shaped by its consequences",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a learned response to a stimulus that did not originally produce it"
+   ],
+   "a": 3,
+   "s": "Conditioned response: a learned response to a stimulus that did not originally produce it. The other options describe Operant conditioning, Unconditioned stimulus, Classical conditioning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Heuristic means",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a system of symbols and rules used to communicate",
+    "a mental shortcut that often helps but does not guarantee a correct answer",
+    "the process of finding a way to reach a goal when the path is not obvious"
+   ],
+   "a": 2,
+   "s": "Heuristic: a mental shortcut that often helps but does not guarantee a correct answer. The other options describe Language, Classical conditioning, Problem solving. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Stress, health and coping, Coping refers to",
+   "o": [
+    "an event or condition that produces stress",
+    "the efforts a person makes to manage a stressful situation or its effects",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the response of the body and mind to demands that exceed what a person feels able to meet"
+   ],
+   "a": 1,
+   "s": "Coping: the efforts a person makes to manage a stressful situation or its effects. The other options describe Learning, Stress, Stressor. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Forgetting.",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the loss of, or failure to retrieve, information that was once stored",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 2,
+   "s": "Forgetting: the loss of, or failure to retrieve, information that was once stored. The other options describe Memory, Classical conditioning, Learning. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Drive.",
+   "o": [
+    "doing something because the activity itself is satisfying",
+    "an internal state of tension that pushes an organism to act",
+    "a complex reaction involving feeling, bodily change and expression",
+    "a relatively permanent change in behaviour or knowledge brought about by experience"
+   ],
+   "a": 1,
+   "s": "Drive: an internal state of tension that pushes an organism to act. The other options describe Learning, Intrinsic motivation, Emotion. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Language.",
+   "o": [
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "a system of symbols and rules used to communicate",
+    "a mental shortcut that often helps but does not guarantee a correct answer",
+    "the process of finding a way to reach a goal when the path is not obvious"
+   ],
+   "a": 1,
+   "s": "Language: a system of symbols and rules used to communicate. The other options describe Heuristic, Learning, Problem solving. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Encoding means",
+   "o": [
+    "the loss of, or failure to retrieve, information that was once stored",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the process of transforming information into a form that memory can hold"
+   ],
+   "a": 3,
+   "s": "Encoding: the process of transforming information into a form that memory can hold. The other options describe Classical conditioning, Learning, Forgetting. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Validity.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the general capacity to reason, solve problems and learn from experience",
+    "the extent to which a test measures what it claims to measure"
+   ],
+   "a": 3,
+   "s": "Validity: the extent to which a test measures what it claims to measure. The other options describe Learning, Intelligence, Classical conditioning. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Intelligence quotient is best described as",
+   "o": [
+    "a score expressing mental performance relative to others of the same age",
+    "giving a test fixed procedures and norms so that scores can be compared",
+    "the general capacity to reason, solve problems and learn from experience",
+    "the consistency of a test in giving the same result on repeated use"
+   ],
+   "a": 0,
+   "s": "Intelligence quotient: a score expressing mental performance relative to others of the same age. The other options describe Reliability, Intelligence, Standardisation. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Cognition.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the mental activities involved in knowing, thinking and remembering",
+    "a mental category that groups things sharing common features",
+    "a mental shortcut that often helps but does not guarantee a correct answer"
+   ],
+   "a": 1,
+   "s": "Cognition: the mental activities involved in knowing, thinking and remembering. The other options describe Heuristic, Classical conditioning, Concept. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Conditioned response.",
+   "o": [
+    "a learned response to a stimulus that did not originally produce it",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the process of encoding, storing and retrieving information",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 0,
+   "s": "Conditioned response: a learned response to a stimulus that did not originally produce it. The other options describe Classical conditioning, Learning, Memory. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Social support.",
+   "o": [
+    "the response of the body and mind to demands that exceed what a person feels able to meet",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the help and comfort a person receives from other people"
+   ],
+   "a": 3,
+   "s": "Social support: the help and comfort a person receives from other people. The other options describe Learning, Classical conditioning, Stress. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Heuristic.",
+   "o": [
+    "a mental category that groups things sharing common features",
+    "the mental activities involved in knowing, thinking and remembering",
+    "a system of symbols and rules used to communicate",
+    "a mental shortcut that often helps but does not guarantee a correct answer"
+   ],
+   "a": 3,
+   "s": "Heuristic: a mental shortcut that often helps but does not guarantee a correct answer. The other options describe Language, Concept, Cognition. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Operant conditioning?",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "learning in which behaviour is shaped by its consequences",
+    "a learned response to a stimulus that did not originally produce it",
+    "the limited store that holds a small amount of information for a few seconds"
+   ],
+   "a": 1,
+   "s": "Operant conditioning: learning in which behaviour is shaped by its consequences. The other options describe Conditioned response, Memory, Short-term memory. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Ego means",
+   "o": [
+    "in psychoanalytic theory, the part of the mind that mediates between instinct and reality",
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction",
+    "the tendency to develop one's abilities to the fullest",
+    "the enduring pattern of thoughts, feelings and behaviour that distinguishes a person"
+   ],
+   "a": 0,
+   "s": "Ego: in psychoanalytic theory, the part of the mind that mediates between instinct and reality. The other options describe Self-actualisation, Id, Personality. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains General adaptation syndrome.",
+   "o": [
+    "the response of the body and mind to demands that exceed what a person feels able to meet",
+    "the three stage bodily response to prolonged stress: alarm, resistance and exhaustion",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the efforts a person makes to manage a stressful situation or its effects"
+   ],
+   "a": 1,
+   "s": "General adaptation syndrome: the three stage bodily response to prolonged stress: alarm, resistance and exhaustion. The other options describe Classical conditioning, Coping, Stress. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Encoding.",
+   "o": [
+    "the process of encoding, storing and retrieving information",
+    "the process of transforming information into a form that memory can hold",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the loss of, or failure to retrieve, information that was once stored"
+   ],
+   "a": 1,
+   "s": "Encoding: the process of transforming information into a form that memory can hold. The other options describe Memory, Forgetting, Classical conditioning. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Problem solving.",
+   "o": [
+    "the mental activities involved in knowing, thinking and remembering",
+    "a relatively permanent change in behaviour or knowledge brought about by experience",
+    "the process of finding a way to reach a goal when the path is not obvious",
+    "a system of symbols and rules used to communicate"
+   ],
+   "a": 2,
+   "s": "Problem solving: the process of finding a way to reach a goal when the path is not obvious. The other options describe Cognition, Learning, Language. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Id?",
+   "o": [
+    "in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction",
+    "the tendency to develop one's abilities to the fullest",
+    "a stable characteristic on which people differ from one another",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does"
+   ],
+   "a": 0,
+   "s": "Id: in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction. The other options describe Classical conditioning, Self-actualisation, Trait. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Intelligence quotient?",
+   "o": [
+    "a score expressing mental performance relative to others of the same age",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "giving a test fixed procedures and norms so that scores can be compared",
+    "the general capacity to reason, solve problems and learn from experience"
+   ],
+   "a": 0,
+   "s": "Intelligence quotient: a score expressing mental performance relative to others of the same age. The other options describe Intelligence, Standardisation, Classical conditioning. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Extrinsic motivation means",
+   "o": [
+    "doing something because the activity itself is satisfying",
+    "the force that directs and sustains behaviour towards a goal",
+    "doing something for a reward or to avoid a punishment",
+    "a complex reaction involving feeling, bodily change and expression"
+   ],
+   "a": 2,
+   "s": "Extrinsic motivation: doing something for a reward or to avoid a punishment. The other options describe Intrinsic motivation, Emotion, Motivation. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Intelligence.",
+   "o": [
+    "the consistency of a test in giving the same result on repeated use",
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the general capacity to reason, solve problems and learn from experience",
+    "giving a test fixed procedures and norms so that scores can be compared"
+   ],
+   "a": 2,
+   "s": "Intelligence: the general capacity to reason, solve problems and learn from experience. The other options describe Reliability, Classical conditioning, Standardisation. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Coping.",
+   "o": [
+    "the three stage bodily response to prolonged stress: alarm, resistance and exhaustion",
+    "an event or condition that produces stress",
+    "the help and comfort a person receives from other people",
+    "the efforts a person makes to manage a stressful situation or its effects"
+   ],
+   "a": 3,
+   "s": "Coping: the efforts a person makes to manage a stressful situation or its effects. The other options describe General adaptation syndrome, Stressor, Social support. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Short-term memory.",
+   "o": [
+    "learning in which a neutral stimulus comes to produce a response after being paired with one that already does",
+    "the limited store that holds a small amount of information for a few seconds",
+    "the store that holds information for long periods and in principle permanently",
+    "the process of encoding, storing and retrieving information"
+   ],
+   "a": 1,
+   "s": "Short-term memory: the limited store that holds a small amount of information for a few seconds. The other options describe Memory, Classical conditioning, Long-term memory. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a stable characteristic on which people differ from one another.",
+   "o": [
+    "Ego",
+    "Self-actualisation",
+    "Trait",
+    "Id"
+   ],
+   "a": 2,
+   "s": "Trait: a stable characteristic on which people differ from one another. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a mental shortcut that often helps but does not guarantee a correct answer?",
+   "o": [
+    "Problem solving",
+    "Heuristic",
+    "Language",
+    "Cognition"
+   ],
+   "a": 1,
+   "s": "Heuristic: a mental shortcut that often helps but does not guarantee a correct answer. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a negative attitude towards a group and its members formed without adequate evidence”",
+   "o": [
+    "Attitude",
+    "Prejudice",
+    "Attribution",
+    "Conformity"
+   ],
+   "a": 1,
+   "s": "Prejudice: a negative attitude towards a group and its members formed without adequate evidence. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the consistency of a test in giving the same result on repeated use?",
+   "o": [
+    "Reliability",
+    "Validity",
+    "Classical conditioning",
+    "Intelligence"
+   ],
+   "a": 0,
+   "s": "Reliability: the consistency of a test in giving the same result on repeated use. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of encoding, storing and retrieving information”",
+   "o": [
+    "Forgetting",
+    "Encoding",
+    "Short-term memory",
+    "Memory"
+   ],
+   "a": 3,
+   "s": "Memory: the process of encoding, storing and retrieving information. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the process of explaining the causes of one's own or another person's behaviour?",
+   "o": [
+    "Attribution",
+    "Prejudice",
+    "Attitude",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Attribution: the process of explaining the causes of one's own or another person's behaviour. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "medium"
+  },
+  {
+   "q": "“the force that directs and sustains behaviour towards a goal” is the definition of",
+   "o": [
+    "Extrinsic motivation",
+    "Motivation",
+    "Emotion",
+    "Drive"
+   ],
+   "a": 1,
+   "s": "Motivation: the force that directs and sustains behaviour towards a goal. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a learned response to a stimulus that did not originally produce it.",
+   "o": [
+    "Unconditioned stimulus",
+    "Learning",
+    "Short-term memory",
+    "Conditioned response"
+   ],
+   "a": 3,
+   "s": "Conditioned response: a learned response to a stimulus that did not originally produce it. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an internal state of tension that pushes an organism to act?",
+   "o": [
+    "Emotion",
+    "Motivation",
+    "Drive",
+    "Extrinsic motivation"
+   ],
+   "a": 2,
+   "s": "Drive: an internal state of tension that pushes an organism to act. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "medium"
+  },
+  {
+   "q": "“a negative attitude towards a group and its members formed without adequate evidence” is the definition of",
+   "o": [
+    "Learning",
+    "Attitude",
+    "Classical conditioning",
+    "Prejudice"
+   ],
+   "a": 3,
+   "s": "Prejudice: a negative attitude towards a group and its members formed without adequate evidence. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "medium"
+  },
+  {
+   "q": "“the consistency of a test in giving the same result on repeated use” is the definition of",
+   "o": [
+    "Intelligence quotient",
+    "Learning",
+    "Reliability",
+    "Classical conditioning"
+   ],
+   "a": 2,
+   "s": "Reliability: the consistency of a test in giving the same result on repeated use. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the help and comfort a person receives from other people.",
+   "o": [
+    "Coping",
+    "Stress",
+    "General adaptation syndrome",
+    "Social support"
+   ],
+   "a": 3,
+   "s": "Social support: the help and comfort a person receives from other people. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "“the process of transforming information into a form that memory can hold” is the definition of",
+   "o": [
+    "Encoding",
+    "Classical conditioning",
+    "Short-term memory",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Encoding: the process of transforming information into a form that memory can hold. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "“the limited store that holds a small amount of information for a few seconds” is the definition of",
+   "o": [
+    "Learning",
+    "Forgetting",
+    "Short-term memory",
+    "Encoding"
+   ],
+   "a": 2,
+   "s": "Short-term memory: the limited store that holds a small amount of information for a few seconds. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the response of the body and mind to demands that exceed what a person feels able to meet?",
+   "o": [
+    "General adaptation syndrome",
+    "Coping",
+    "Stress",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Stress: the response of the body and mind to demands that exceed what a person feels able to meet. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the extent to which a test measures what it claims to measure” describes which of the following?",
+   "o": [
+    "Validity",
+    "Intelligence quotient",
+    "Classical conditioning",
+    "Intelligence"
+   ],
+   "a": 0,
+   "s": "Validity: the extent to which a test measures what it claims to measure. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "“learning in which behaviour is shaped by its consequences” is the definition of",
+   "o": [
+    "Short-term memory",
+    "Operant conditioning",
+    "Classical conditioning",
+    "Memory"
+   ],
+   "a": 1,
+   "s": "Operant conditioning: learning in which behaviour is shaped by its consequences. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the process of explaining the causes of one's own or another person's behaviour.",
+   "o": [
+    "Attribution",
+    "Learning",
+    "Obedience",
+    "Attitude"
+   ],
+   "a": 0,
+   "s": "Attribution: the process of explaining the causes of one's own or another person's behaviour. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "medium"
+  },
+  {
+   "q": "“the tendency to develop one's abilities to the fullest” is the definition of",
+   "o": [
+    "Self-actualisation",
+    "Id",
+    "Learning",
+    "Ego"
+   ],
+   "a": 0,
+   "s": "Self-actualisation: the tendency to develop one's abilities to the fullest. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the general capacity to reason, solve problems and learn from experience.",
+   "o": [
+    "Classical conditioning",
+    "Intelligence",
+    "Intelligence quotient",
+    "Reliability"
+   ],
+   "a": 1,
+   "s": "Intelligence: the general capacity to reason, solve problems and learn from experience. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a score expressing mental performance relative to others of the same age?",
+   "o": [
+    "Reliability",
+    "Classical conditioning",
+    "Standardisation",
+    "Intelligence quotient"
+   ],
+   "a": 3,
+   "s": "Intelligence quotient: a score expressing mental performance relative to others of the same age. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the mental activities involved in knowing, thinking and remembering”",
+   "o": [
+    "Classical conditioning",
+    "Cognition",
+    "Problem solving",
+    "Concept"
+   ],
+   "a": 1,
+   "s": "Cognition: the mental activities involved in knowing, thinking and remembering. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a learned response to a stimulus that did not originally produce it”",
+   "o": [
+    "Learning",
+    "Unconditioned stimulus",
+    "Operant conditioning",
+    "Conditioned response"
+   ],
+   "a": 3,
+   "s": "Conditioned response: a learned response to a stimulus that did not originally produce it. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the extent to which a test measures what it claims to measure?",
+   "o": [
+    "Intelligence quotient",
+    "Validity",
+    "Learning",
+    "Classical conditioning"
+   ],
+   "a": 1,
+   "s": "Validity: the extent to which a test measures what it claims to measure. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the limited store that holds a small amount of information for a few seconds?",
+   "o": [
+    "Short-term memory",
+    "Classical conditioning",
+    "Forgetting",
+    "Memory"
+   ],
+   "a": 0,
+   "s": "Short-term memory: the limited store that holds a small amount of information for a few seconds. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the tendency to develop one's abilities to the fullest.",
+   "o": [
+    "Ego",
+    "Self-actualisation",
+    "Learning",
+    "Id"
+   ],
+   "a": 1,
+   "s": "Self-actualisation: the tendency to develop one's abilities to the fullest. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of transforming information into a form that memory can hold”",
+   "o": [
+    "Learning",
+    "Encoding",
+    "Short-term memory",
+    "Memory"
+   ],
+   "a": 1,
+   "s": "Encoding: the process of transforming information into a form that memory can hold. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction.",
+   "o": [
+    "Ego",
+    "Id",
+    "Trait",
+    "Self-actualisation"
+   ],
+   "a": 1,
+   "s": "Id: in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction?",
+   "o": [
+    "Learning",
+    "Ego",
+    "Trait",
+    "Id"
+   ],
+   "a": 3,
+   "s": "Id: in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction. Topic: Personality.",
+   "t": "Personality",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a system of symbols and rules used to communicate?",
+   "o": [
+    "Learning",
+    "Problem solving",
+    "Cognition",
+    "Language"
+   ],
+   "a": 3,
+   "s": "Language: a system of symbols and rules used to communicate. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the three stage bodily response to prolonged stress: alarm, resistance and exhaustion?",
+   "o": [
+    "General adaptation syndrome",
+    "Classical conditioning",
+    "Stress",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "General adaptation syndrome: the three stage bodily response to prolonged stress: alarm, resistance and exhaustion. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the process of encoding, storing and retrieving information.",
+   "o": [
+    "Encoding",
+    "Memory",
+    "Forgetting",
+    "Long-term memory"
+   ],
+   "a": 1,
+   "s": "Memory: the process of encoding, storing and retrieving information. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “doing something because the activity itself is satisfying”",
+   "o": [
+    "Classical conditioning",
+    "Intrinsic motivation",
+    "Drive",
+    "Emotion"
+   ],
+   "a": 1,
+   "s": "Intrinsic motivation: doing something because the activity itself is satisfying. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the consistency of a test in giving the same result on repeated use.",
+   "o": [
+    "Reliability",
+    "Learning",
+    "Validity",
+    "Intelligence quotient"
+   ],
+   "a": 0,
+   "s": "Reliability: the consistency of a test in giving the same result on repeated use. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an event or condition that produces stress”",
+   "o": [
+    "Stressor",
+    "General adaptation syndrome",
+    "Coping",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Stressor: an event or condition that produces stress. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "medium"
+  },
+  {
+   "q": "“a mental category that groups things sharing common features” is the definition of",
+   "o": [
+    "Language",
+    "Learning",
+    "Concept",
+    "Heuristic"
+   ],
+   "a": 2,
+   "s": "Concept: a mental category that groups things sharing common features. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the process of encoding, storing and retrieving information?",
+   "o": [
+    "Learning",
+    "Short-term memory",
+    "Memory",
+    "Forgetting"
+   ],
+   "a": 2,
+   "s": "Memory: the process of encoding, storing and retrieving information. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the extent to which a test measures what it claims to measure”",
+   "o": [
+    "Reliability",
+    "Validity",
+    "Intelligence",
+    "Standardisation"
+   ],
+   "a": 1,
+   "s": "Validity: the extent to which a test measures what it claims to measure. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a complex reaction involving feeling, bodily change and expression.",
+   "o": [
+    "Motivation",
+    "Drive",
+    "Emotion",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Emotion: a complex reaction involving feeling, bodily change and expression. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a relatively permanent change in behaviour or knowledge brought about by experience” describes which of the following?",
+   "o": [
+    "Memory",
+    "Unconditioned stimulus",
+    "Learning",
+    "Conditioned response"
+   ],
+   "a": 2,
+   "s": "Learning: a relatively permanent change in behaviour or knowledge brought about by experience. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the efforts a person makes to manage a stressful situation or its effects?",
+   "o": [
+    "Stressor",
+    "Coping",
+    "Learning",
+    "Social support"
+   ],
+   "a": 1,
+   "s": "Coping: the efforts a person makes to manage a stressful situation or its effects. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of transforming information into a form that memory can hold?",
+   "o": [
+    "Short-term memory",
+    "Encoding",
+    "Classical conditioning",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Encoding: the process of transforming information into a form that memory can hold. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a score expressing mental performance relative to others of the same age”",
+   "o": [
+    "Learning",
+    "Classical conditioning",
+    "Intelligence",
+    "Intelligence quotient"
+   ],
+   "a": 3,
+   "s": "Intelligence quotient: a score expressing mental performance relative to others of the same age. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an internal state of tension that pushes an organism to act.",
+   "o": [
+    "Intrinsic motivation",
+    "Drive",
+    "Emotion",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Drive: an internal state of tension that pushes an organism to act. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a learned response to a stimulus that did not originally produce it?",
+   "o": [
+    "Operant conditioning",
+    "Unconditioned stimulus",
+    "Conditioned response",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Conditioned response: a learned response to a stimulus that did not originally produce it. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means following the instruction of an authority figure?",
+   "o": [
+    "Attitude",
+    "Classical conditioning",
+    "Obedience",
+    "Prejudice"
+   ],
+   "a": 2,
+   "s": "Obedience: following the instruction of an authority figure. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "“doing something because the activity itself is satisfying” is the definition of",
+   "o": [
+    "Intrinsic motivation",
+    "Drive",
+    "Learning",
+    "Emotion"
+   ],
+   "a": 0,
+   "s": "Intrinsic motivation: doing something because the activity itself is satisfying. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the store that holds information for long periods and in principle permanently”",
+   "o": [
+    "Learning",
+    "Forgetting",
+    "Memory",
+    "Long-term memory"
+   ],
+   "a": 3,
+   "s": "Long-term memory: the store that holds information for long periods and in principle permanently. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "“an internal state of tension that pushes an organism to act” is the definition of",
+   "o": [
+    "Emotion",
+    "Intrinsic motivation",
+    "Classical conditioning",
+    "Drive"
+   ],
+   "a": 3,
+   "s": "Drive: an internal state of tension that pushes an organism to act. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the enduring pattern of thoughts, feelings and behaviour that distinguishes a person”",
+   "o": [
+    "Ego",
+    "Personality",
+    "Trait",
+    "Id"
+   ],
+   "a": 1,
+   "s": "Personality: the enduring pattern of thoughts, feelings and behaviour that distinguishes a person. Topic: Personality.",
+   "t": "Personality",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an enduring evaluation of a person, object or issue”",
+   "o": [
+    "Conformity",
+    "Attitude",
+    "Learning",
+    "Attribution"
+   ],
+   "a": 1,
+   "s": "Attitude: an enduring evaluation of a person, object or issue. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "“following the instruction of an authority figure” is the definition of",
+   "o": [
+    "Attribution",
+    "Prejudice",
+    "Obedience",
+    "Classical conditioning"
+   ],
+   "a": 2,
+   "s": "Obedience: following the instruction of an authority figure. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process of encoding, storing and retrieving information” is the definition of",
+   "o": [
+    "Classical conditioning",
+    "Long-term memory",
+    "Memory",
+    "Forgetting"
+   ],
+   "a": 2,
+   "s": "Memory: the process of encoding, storing and retrieving information. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an enduring evaluation of a person, object or issue” describes which of the following?",
+   "o": [
+    "Attitude",
+    "Learning",
+    "Conformity",
+    "Attribution"
+   ],
+   "a": 0,
+   "s": "Attitude: an enduring evaluation of a person, object or issue. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a stimulus that naturally produces a response without any learning?",
+   "o": [
+    "Unconditioned stimulus",
+    "Conditioned response",
+    "Short-term memory",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Unconditioned stimulus: a stimulus that naturally produces a response without any learning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of encoding, storing and retrieving information” describes which of the following?",
+   "o": [
+    "Encoding",
+    "Learning",
+    "Long-term memory",
+    "Memory"
+   ],
+   "a": 3,
+   "s": "Memory: the process of encoding, storing and retrieving information. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the response of the body and mind to demands that exceed what a person feels able to meet” describes which of the following?",
+   "o": [
+    "Learning",
+    "Social support",
+    "Stress",
+    "Classical conditioning"
+   ],
+   "a": 2,
+   "s": "Stress: the response of the body and mind to demands that exceed what a person feels able to meet. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the enduring pattern of thoughts, feelings and behaviour that distinguishes a person?",
+   "o": [
+    "Classical conditioning",
+    "Personality",
+    "Learning",
+    "Id"
+   ],
+   "a": 1,
+   "s": "Personality: the enduring pattern of thoughts, feelings and behaviour that distinguishes a person. Topic: Personality.",
+   "t": "Personality",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a mental category that groups things sharing common features”",
+   "o": [
+    "Concept",
+    "Learning",
+    "Cognition",
+    "Problem solving"
+   ],
+   "a": 0,
+   "s": "Concept: a mental category that groups things sharing common features. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the three stage bodily response to prolonged stress: alarm, resistance and exhaustion” describes which of the following?",
+   "o": [
+    "Coping",
+    "General adaptation syndrome",
+    "Stressor",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "General adaptation syndrome: the three stage bodily response to prolonged stress: alarm, resistance and exhaustion. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the three stage bodily response to prolonged stress: alarm, resistance and exhaustion”",
+   "o": [
+    "Coping",
+    "Stressor",
+    "General adaptation syndrome",
+    "Classical conditioning"
+   ],
+   "a": 2,
+   "s": "General adaptation syndrome: the three stage bodily response to prolonged stress: alarm, resistance and exhaustion. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "“a stable characteristic on which people differ from one another” is the definition of",
+   "o": [
+    "Classical conditioning",
+    "Trait",
+    "Self-actualisation",
+    "Personality"
+   ],
+   "a": 1,
+   "s": "Trait: a stable characteristic on which people differ from one another. Topic: Personality.",
+   "t": "Personality",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “giving a test fixed procedures and norms so that scores can be compared” describes which of the following?",
+   "o": [
+    "Intelligence quotient",
+    "Learning",
+    "Standardisation",
+    "Intelligence"
+   ],
+   "a": 2,
+   "s": "Standardisation: giving a test fixed procedures and norms so that scores can be compared. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a negative attitude towards a group and its members formed without adequate evidence” describes which of the following?",
+   "o": [
+    "Obedience",
+    "Attitude",
+    "Attribution",
+    "Prejudice"
+   ],
+   "a": 3,
+   "s": "Prejudice: a negative attitude towards a group and its members formed without adequate evidence. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the efforts a person makes to manage a stressful situation or its effects” describes which of the following?",
+   "o": [
+    "Classical conditioning",
+    "Stress",
+    "Coping",
+    "Stressor"
+   ],
+   "a": 2,
+   "s": "Coping: the efforts a person makes to manage a stressful situation or its effects. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a relatively permanent change in behaviour or knowledge brought about by experience?",
+   "o": [
+    "Conditioned response",
+    "Unconditioned stimulus",
+    "Short-term memory",
+    "Learning"
+   ],
+   "a": 3,
+   "s": "Learning: a relatively permanent change in behaviour or knowledge brought about by experience. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a mental shortcut that often helps but does not guarantee a correct answer” describes which of the following?",
+   "o": [
+    "Concept",
+    "Heuristic",
+    "Problem solving",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Heuristic: a mental shortcut that often helps but does not guarantee a correct answer. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the general capacity to reason, solve problems and learn from experience?",
+   "o": [
+    "Intelligence",
+    "Validity",
+    "Reliability",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Intelligence: the general capacity to reason, solve problems and learn from experience. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the store that holds information for long periods and in principle permanently.",
+   "o": [
+    "Learning",
+    "Forgetting",
+    "Encoding",
+    "Long-term memory"
+   ],
+   "a": 3,
+   "s": "Long-term memory: the store that holds information for long periods and in principle permanently. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the limited store that holds a small amount of information for a few seconds” describes which of the following?",
+   "o": [
+    "Short-term memory",
+    "Forgetting",
+    "Long-term memory",
+    "Classical conditioning"
+   ],
+   "a": 0,
+   "s": "Short-term memory: the limited store that holds a small amount of information for a few seconds. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "“a complex reaction involving feeling, bodily change and expression” is the definition of",
+   "o": [
+    "Classical conditioning",
+    "Extrinsic motivation",
+    "Intrinsic motivation",
+    "Emotion"
+   ],
+   "a": 3,
+   "s": "Emotion: a complex reaction involving feeling, bodily change and expression. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a learned response to a stimulus that did not originally produce it” describes which of the following?",
+   "o": [
+    "Operant conditioning",
+    "Conditioned response",
+    "Learning",
+    "Short-term memory"
+   ],
+   "a": 1,
+   "s": "Conditioned response: a learned response to a stimulus that did not originally produce it. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an enduring evaluation of a person, object or issue?",
+   "o": [
+    "Conformity",
+    "Classical conditioning",
+    "Attitude",
+    "Attribution"
+   ],
+   "a": 2,
+   "s": "Attitude: an enduring evaluation of a person, object or issue. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the force that directs and sustains behaviour towards a goal.",
+   "o": [
+    "Intrinsic motivation",
+    "Motivation",
+    "Classical conditioning",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Motivation: the force that directs and sustains behaviour towards a goal. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “changing one's behaviour to match the standards of a group”",
+   "o": [
+    "Conformity",
+    "Attitude",
+    "Obedience",
+    "Classical conditioning"
+   ],
+   "a": 0,
+   "s": "Conformity: changing one's behaviour to match the standards of a group. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction” describes which of the following?",
+   "o": [
+    "Personality",
+    "Id",
+    "Classical conditioning",
+    "Self-actualisation"
+   ],
+   "a": 1,
+   "s": "Id: in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction. Topic: Personality.",
+   "t": "Personality",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the loss of, or failure to retrieve, information that was once stored.",
+   "o": [
+    "Encoding",
+    "Forgetting",
+    "Classical conditioning",
+    "Long-term memory"
+   ],
+   "a": 1,
+   "s": "Forgetting: the loss of, or failure to retrieve, information that was once stored. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "“doing something for a reward or to avoid a punishment” is the definition of",
+   "o": [
+    "Extrinsic motivation",
+    "Drive",
+    "Classical conditioning",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Extrinsic motivation: doing something for a reward or to avoid a punishment. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "“a stimulus that naturally produces a response without any learning” is the definition of",
+   "o": [
+    "Operant conditioning",
+    "Memory",
+    "Unconditioned stimulus",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Unconditioned stimulus: a stimulus that naturally produces a response without any learning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a score expressing mental performance relative to others of the same age.",
+   "o": [
+    "Intelligence quotient",
+    "Reliability",
+    "Standardisation",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Intelligence quotient: a score expressing mental performance relative to others of the same age. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “learning in which a neutral stimulus comes to produce a response after being paired with one that already does” describes which of the following?",
+   "o": [
+    "Unconditioned stimulus",
+    "Classical conditioning",
+    "Memory",
+    "Short-term memory"
+   ],
+   "a": 1,
+   "s": "Classical conditioning: learning in which a neutral stimulus comes to produce a response after being paired with one that already does. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the general capacity to reason, solve problems and learn from experience” describes which of the following?",
+   "o": [
+    "Standardisation",
+    "Learning",
+    "Intelligence",
+    "Intelligence quotient"
+   ],
+   "a": 2,
+   "s": "Intelligence: the general capacity to reason, solve problems and learn from experience. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the help and comfort a person receives from other people” describes which of the following?",
+   "o": [
+    "Social support",
+    "Learning",
+    "Coping",
+    "General adaptation syndrome"
+   ],
+   "a": 0,
+   "s": "Social support: the help and comfort a person receives from other people. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means learning in which behaviour is shaped by its consequences?",
+   "o": [
+    "Operant conditioning",
+    "Conditioned response",
+    "Short-term memory",
+    "Classical conditioning"
+   ],
+   "a": 0,
+   "s": "Operant conditioning: learning in which behaviour is shaped by its consequences. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a mental shortcut that often helps but does not guarantee a correct answer”",
+   "o": [
+    "Language",
+    "Heuristic",
+    "Classical conditioning",
+    "Problem solving"
+   ],
+   "a": 1,
+   "s": "Heuristic: a mental shortcut that often helps but does not guarantee a correct answer. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "“a relatively permanent change in behaviour or knowledge brought about by experience” is the definition of",
+   "o": [
+    "Short-term memory",
+    "Operant conditioning",
+    "Conditioned response",
+    "Learning"
+   ],
+   "a": 3,
+   "s": "Learning: a relatively permanent change in behaviour or knowledge brought about by experience. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "“an enduring evaluation of a person, object or issue” is the definition of",
+   "o": [
+    "Classical conditioning",
+    "Conformity",
+    "Attitude",
+    "Prejudice"
+   ],
+   "a": 2,
+   "s": "Attitude: an enduring evaluation of a person, object or issue. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the limited store that holds a small amount of information for a few seconds”",
+   "o": [
+    "Memory",
+    "Learning",
+    "Encoding",
+    "Short-term memory"
+   ],
+   "a": 3,
+   "s": "Short-term memory: the limited store that holds a small amount of information for a few seconds. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the mental activities involved in knowing, thinking and remembering” describes which of the following?",
+   "o": [
+    "Classical conditioning",
+    "Concept",
+    "Heuristic",
+    "Cognition"
+   ],
+   "a": 3,
+   "s": "Cognition: the mental activities involved in knowing, thinking and remembering. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a mental category that groups things sharing common features.",
+   "o": [
+    "Language",
+    "Cognition",
+    "Heuristic",
+    "Concept"
+   ],
+   "a": 3,
+   "s": "Concept: a mental category that groups things sharing common features. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the force that directs and sustains behaviour towards a goal”",
+   "o": [
+    "Motivation",
+    "Extrinsic motivation",
+    "Intrinsic motivation",
+    "Emotion"
+   ],
+   "a": 0,
+   "s": "Motivation: the force that directs and sustains behaviour towards a goal. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an internal state of tension that pushes an organism to act”",
+   "o": [
+    "Extrinsic motivation",
+    "Drive",
+    "Intrinsic motivation",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Drive: an internal state of tension that pushes an organism to act. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "“changing one's behaviour to match the standards of a group” is the definition of",
+   "o": [
+    "Classical conditioning",
+    "Prejudice",
+    "Attitude",
+    "Conformity"
+   ],
+   "a": 3,
+   "s": "Conformity: changing one's behaviour to match the standards of a group. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the three stage bodily response to prolonged stress: alarm, resistance and exhaustion” is the definition of",
+   "o": [
+    "Learning",
+    "Coping",
+    "Stressor",
+    "General adaptation syndrome"
+   ],
+   "a": 3,
+   "s": "General adaptation syndrome: the three stage bodily response to prolonged stress: alarm, resistance and exhaustion. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means giving a test fixed procedures and norms so that scores can be compared?",
+   "o": [
+    "Standardisation",
+    "Validity",
+    "Reliability",
+    "Intelligence"
+   ],
+   "a": 0,
+   "s": "Standardisation: giving a test fixed procedures and norms so that scores can be compared. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an event or condition that produces stress” describes which of the following?",
+   "o": [
+    "Classical conditioning",
+    "Coping",
+    "General adaptation syndrome",
+    "Stressor"
+   ],
+   "a": 3,
+   "s": "Stressor: an event or condition that produces stress. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of finding a way to reach a goal when the path is not obvious” describes which of the following?",
+   "o": [
+    "Problem solving",
+    "Concept",
+    "Cognition",
+    "Language"
+   ],
+   "a": 0,
+   "s": "Problem solving: the process of finding a way to reach a goal when the path is not obvious. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as in psychoanalytic theory, the part of the mind that mediates between instinct and reality.",
+   "o": [
+    "Personality",
+    "Learning",
+    "Ego",
+    "Self-actualisation"
+   ],
+   "a": 2,
+   "s": "Ego: in psychoanalytic theory, the part of the mind that mediates between instinct and reality. Topic: Personality.",
+   "t": "Personality",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of explaining the causes of one's own or another person's behaviour”",
+   "o": [
+    "Learning",
+    "Prejudice",
+    "Attribution",
+    "Obedience"
+   ],
+   "a": 2,
+   "s": "Attribution: the process of explaining the causes of one's own or another person's behaviour. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as doing something for a reward or to avoid a punishment.",
+   "o": [
+    "Drive",
+    "Classical conditioning",
+    "Extrinsic motivation",
+    "Motivation"
+   ],
+   "a": 2,
+   "s": "Extrinsic motivation: doing something for a reward or to avoid a punishment. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a system of symbols and rules used to communicate”",
+   "o": [
+    "Cognition",
+    "Language",
+    "Problem solving",
+    "Heuristic"
+   ],
+   "a": 1,
+   "s": "Language: a system of symbols and rules used to communicate. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "“the store that holds information for long periods and in principle permanently” is the definition of",
+   "o": [
+    "Long-term memory",
+    "Forgetting",
+    "Learning",
+    "Short-term memory"
+   ],
+   "a": 0,
+   "s": "Long-term memory: the store that holds information for long periods and in principle permanently. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of finding a way to reach a goal when the path is not obvious”",
+   "o": [
+    "Cognition",
+    "Heuristic",
+    "Problem solving",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Problem solving: the process of finding a way to reach a goal when the path is not obvious. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “doing something for a reward or to avoid a punishment”",
+   "o": [
+    "Classical conditioning",
+    "Emotion",
+    "Drive",
+    "Extrinsic motivation"
+   ],
+   "a": 3,
+   "s": "Extrinsic motivation: doing something for a reward or to avoid a punishment. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “doing something for a reward or to avoid a punishment” describes which of the following?",
+   "o": [
+    "Motivation",
+    "Extrinsic motivation",
+    "Learning",
+    "Drive"
+   ],
+   "a": 1,
+   "s": "Extrinsic motivation: doing something for a reward or to avoid a punishment. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the limited store that holds a small amount of information for a few seconds.",
+   "o": [
+    "Encoding",
+    "Short-term memory",
+    "Classical conditioning",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Short-term memory: the limited store that holds a small amount of information for a few seconds. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of finding a way to reach a goal when the path is not obvious?",
+   "o": [
+    "Heuristic",
+    "Problem solving",
+    "Concept",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Problem solving: the process of finding a way to reach a goal when the path is not obvious. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as doing something because the activity itself is satisfying.",
+   "o": [
+    "Emotion",
+    "Classical conditioning",
+    "Intrinsic motivation",
+    "Motivation"
+   ],
+   "a": 2,
+   "s": "Intrinsic motivation: doing something because the activity itself is satisfying. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of explaining the causes of one's own or another person's behaviour” describes which of the following?",
+   "o": [
+    "Conformity",
+    "Attribution",
+    "Prejudice",
+    "Obedience"
+   ],
+   "a": 1,
+   "s": "Attribution: the process of explaining the causes of one's own or another person's behaviour. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a negative attitude towards a group and its members formed without adequate evidence.",
+   "o": [
+    "Obedience",
+    "Prejudice",
+    "Conformity",
+    "Attitude"
+   ],
+   "a": 1,
+   "s": "Prejudice: a negative attitude towards a group and its members formed without adequate evidence. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process of finding a way to reach a goal when the path is not obvious.",
+   "o": [
+    "Concept",
+    "Classical conditioning",
+    "Learning",
+    "Problem solving"
+   ],
+   "a": 3,
+   "s": "Problem solving: the process of finding a way to reach a goal when the path is not obvious. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "difficult"
+  },
+  {
+   "q": "“learning in which a neutral stimulus comes to produce a response after being paired with one that already does” is the definition of",
+   "o": [
+    "Classical conditioning",
+    "Operant conditioning",
+    "Learning",
+    "Unconditioned stimulus"
+   ],
+   "a": 0,
+   "s": "Classical conditioning: learning in which a neutral stimulus comes to produce a response after being paired with one that already does. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “changing one's behaviour to match the standards of a group” describes which of the following?",
+   "o": [
+    "Conformity",
+    "Obedience",
+    "Attitude",
+    "Classical conditioning"
+   ],
+   "a": 0,
+   "s": "Conformity: changing one's behaviour to match the standards of a group. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as learning in which a neutral stimulus comes to produce a response after being paired with one that already does.",
+   "o": [
+    "Learning",
+    "Classical conditioning",
+    "Unconditioned stimulus",
+    "Memory"
+   ],
+   "a": 1,
+   "s": "Classical conditioning: learning in which a neutral stimulus comes to produce a response after being paired with one that already does. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a relatively permanent change in behaviour or knowledge brought about by experience.",
+   "o": [
+    "Operant conditioning",
+    "Learning",
+    "Memory",
+    "Classical conditioning"
+   ],
+   "a": 1,
+   "s": "Learning: a relatively permanent change in behaviour or knowledge brought about by experience. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an event or condition that produces stress?",
+   "o": [
+    "Classical conditioning",
+    "Coping",
+    "Social support",
+    "Stressor"
+   ],
+   "a": 3,
+   "s": "Stressor: an event or condition that produces stress. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “in psychoanalytic theory, the part of the mind that mediates between instinct and reality” describes which of the following?",
+   "o": [
+    "Personality",
+    "Learning",
+    "Trait",
+    "Ego"
+   ],
+   "a": 3,
+   "s": "Ego: in psychoanalytic theory, the part of the mind that mediates between instinct and reality. Topic: Personality.",
+   "t": "Personality",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as giving a test fixed procedures and norms so that scores can be compared.",
+   "o": [
+    "Reliability",
+    "Validity",
+    "Intelligence quotient",
+    "Standardisation"
+   ],
+   "a": 3,
+   "s": "Standardisation: giving a test fixed procedures and norms so that scores can be compared. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the store that holds information for long periods and in principle permanently” describes which of the following?",
+   "o": [
+    "Learning",
+    "Forgetting",
+    "Long-term memory",
+    "Memory"
+   ],
+   "a": 2,
+   "s": "Long-term memory: the store that holds information for long periods and in principle permanently. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the efforts a person makes to manage a stressful situation or its effects”",
+   "o": [
+    "Stress",
+    "Learning",
+    "Stressor",
+    "Coping"
+   ],
+   "a": 3,
+   "s": "Coping: the efforts a person makes to manage a stressful situation or its effects. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a system of symbols and rules used to communicate” describes which of the following?",
+   "o": [
+    "Concept",
+    "Learning",
+    "Language",
+    "Heuristic"
+   ],
+   "a": 2,
+   "s": "Language: a system of symbols and rules used to communicate. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as following the instruction of an authority figure.",
+   "o": [
+    "Learning",
+    "Attitude",
+    "Obedience",
+    "Attribution"
+   ],
+   "a": 2,
+   "s": "Obedience: following the instruction of an authority figure. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the tendency to develop one's abilities to the fullest” describes which of the following?",
+   "o": [
+    "Self-actualisation",
+    "Personality",
+    "Classical conditioning",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Self-actualisation: the tendency to develop one's abilities to the fullest. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means doing something because the activity itself is satisfying?",
+   "o": [
+    "Emotion",
+    "Intrinsic motivation",
+    "Motivation",
+    "Extrinsic motivation"
+   ],
+   "a": 1,
+   "s": "Intrinsic motivation: doing something because the activity itself is satisfying. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the force that directs and sustains behaviour towards a goal” describes which of the following?",
+   "o": [
+    "Drive",
+    "Extrinsic motivation",
+    "Learning",
+    "Motivation"
+   ],
+   "a": 3,
+   "s": "Motivation: the force that directs and sustains behaviour towards a goal. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the enduring pattern of thoughts, feelings and behaviour that distinguishes a person” is the definition of",
+   "o": [
+    "Self-actualisation",
+    "Trait",
+    "Id",
+    "Personality"
+   ],
+   "a": 3,
+   "s": "Personality: the enduring pattern of thoughts, feelings and behaviour that distinguishes a person. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as learning in which behaviour is shaped by its consequences.",
+   "o": [
+    "Operant conditioning",
+    "Short-term memory",
+    "Conditioned response",
+    "Unconditioned stimulus"
+   ],
+   "a": 0,
+   "s": "Operant conditioning: learning in which behaviour is shaped by its consequences. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a mental shortcut that often helps but does not guarantee a correct answer.",
+   "o": [
+    "Problem solving",
+    "Learning",
+    "Heuristic",
+    "Cognition"
+   ],
+   "a": 2,
+   "s": "Heuristic: a mental shortcut that often helps but does not guarantee a correct answer. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means changing one's behaviour to match the standards of a group?",
+   "o": [
+    "Learning",
+    "Attribution",
+    "Conformity",
+    "Prejudice"
+   ],
+   "a": 2,
+   "s": "Conformity: changing one's behaviour to match the standards of a group. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “giving a test fixed procedures and norms so that scores can be compared”",
+   "o": [
+    "Learning",
+    "Validity",
+    "Intelligence quotient",
+    "Standardisation"
+   ],
+   "a": 3,
+   "s": "Standardisation: giving a test fixed procedures and norms so that scores can be compared. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the mental activities involved in knowing, thinking and remembering” is the definition of",
+   "o": [
+    "Cognition",
+    "Learning",
+    "Problem solving",
+    "Concept"
+   ],
+   "a": 0,
+   "s": "Cognition: the mental activities involved in knowing, thinking and remembering. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "“in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction” is the definition of",
+   "o": [
+    "Id",
+    "Personality",
+    "Self-actualisation",
+    "Classical conditioning"
+   ],
+   "a": 0,
+   "s": "Id: in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a score expressing mental performance relative to others of the same age” is the definition of",
+   "o": [
+    "Classical conditioning",
+    "Intelligence",
+    "Intelligence quotient",
+    "Validity"
+   ],
+   "a": 2,
+   "s": "Intelligence quotient: a score expressing mental performance relative to others of the same age. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the help and comfort a person receives from other people”",
+   "o": [
+    "Stress",
+    "General adaptation syndrome",
+    "Learning",
+    "Social support"
+   ],
+   "a": 3,
+   "s": "Social support: the help and comfort a person receives from other people. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “following the instruction of an authority figure”",
+   "o": [
+    "Obedience",
+    "Attitude",
+    "Prejudice",
+    "Attribution"
+   ],
+   "a": 0,
+   "s": "Obedience: following the instruction of an authority figure. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “doing something because the activity itself is satisfying” describes which of the following?",
+   "o": [
+    "Drive",
+    "Extrinsic motivation",
+    "Motivation",
+    "Intrinsic motivation"
+   ],
+   "a": 3,
+   "s": "Intrinsic motivation: doing something because the activity itself is satisfying. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the process of explaining the causes of one's own or another person's behaviour” is the definition of",
+   "o": [
+    "Obedience",
+    "Attitude",
+    "Conformity",
+    "Attribution"
+   ],
+   "a": 3,
+   "s": "Attribution: the process of explaining the causes of one's own or another person's behaviour. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the process of transforming information into a form that memory can hold.",
+   "o": [
+    "Learning",
+    "Long-term memory",
+    "Encoding",
+    "Short-term memory"
+   ],
+   "a": 2,
+   "s": "Encoding: the process of transforming information into a form that memory can hold. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a stimulus that naturally produces a response without any learning”",
+   "o": [
+    "Unconditioned stimulus",
+    "Memory",
+    "Classical conditioning",
+    "Short-term memory"
+   ],
+   "a": 0,
+   "s": "Unconditioned stimulus: a stimulus that naturally produces a response without any learning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the mental activities involved in knowing, thinking and remembering.",
+   "o": [
+    "Cognition",
+    "Learning",
+    "Heuristic",
+    "Classical conditioning"
+   ],
+   "a": 0,
+   "s": "Cognition: the mental activities involved in knowing, thinking and remembering. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a stimulus that naturally produces a response without any learning” describes which of the following?",
+   "o": [
+    "Learning",
+    "Unconditioned stimulus",
+    "Classical conditioning",
+    "Short-term memory"
+   ],
+   "a": 1,
+   "s": "Unconditioned stimulus: a stimulus that naturally produces a response without any learning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a system of symbols and rules used to communicate” is the definition of",
+   "o": [
+    "Problem solving",
+    "Cognition",
+    "Classical conditioning",
+    "Language"
+   ],
+   "a": 3,
+   "s": "Language: a system of symbols and rules used to communicate. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the enduring pattern of thoughts, feelings and behaviour that distinguishes a person” describes which of the following?",
+   "o": [
+    "Personality",
+    "Classical conditioning",
+    "Trait",
+    "Self-actualisation"
+   ],
+   "a": 0,
+   "s": "Personality: the enduring pattern of thoughts, feelings and behaviour that distinguishes a person. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the loss of, or failure to retrieve, information that was once stored” describes which of the following?",
+   "o": [
+    "Forgetting",
+    "Classical conditioning",
+    "Memory",
+    "Long-term memory"
+   ],
+   "a": 0,
+   "s": "Forgetting: the loss of, or failure to retrieve, information that was once stored. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means learning in which a neutral stimulus comes to produce a response after being paired with one that already does?",
+   "o": [
+    "Unconditioned stimulus",
+    "Classical conditioning",
+    "Learning",
+    "Memory"
+   ],
+   "a": 1,
+   "s": "Classical conditioning: learning in which a neutral stimulus comes to produce a response after being paired with one that already does. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a complex reaction involving feeling, bodily change and expression” describes which of the following?",
+   "o": [
+    "Learning",
+    "Emotion",
+    "Drive",
+    "Extrinsic motivation"
+   ],
+   "a": 1,
+   "s": "Emotion: a complex reaction involving feeling, bodily change and expression. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a negative attitude towards a group and its members formed without adequate evidence?",
+   "o": [
+    "Conformity",
+    "Learning",
+    "Prejudice",
+    "Attribution"
+   ],
+   "a": 2,
+   "s": "Prejudice: a negative attitude towards a group and its members formed without adequate evidence. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a stable characteristic on which people differ from one another” describes which of the following?",
+   "o": [
+    "Personality",
+    "Classical conditioning",
+    "Id",
+    "Trait"
+   ],
+   "a": 3,
+   "s": "Trait: a stable characteristic on which people differ from one another. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the extent to which a test measures what it claims to measure” is the definition of",
+   "o": [
+    "Intelligence quotient",
+    "Learning",
+    "Validity",
+    "Intelligence"
+   ],
+   "a": 2,
+   "s": "Validity: the extent to which a test measures what it claims to measure. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the process of transforming information into a form that memory can hold” describes which of the following?",
+   "o": [
+    "Forgetting",
+    "Encoding",
+    "Long-term memory",
+    "Memory"
+   ],
+   "a": 1,
+   "s": "Encoding: the process of transforming information into a form that memory can hold. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a learned response to a stimulus that did not originally produce it” is the definition of",
+   "o": [
+    "Short-term memory",
+    "Unconditioned stimulus",
+    "Conditioned response",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Conditioned response: a learned response to a stimulus that did not originally produce it. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the help and comfort a person receives from other people?",
+   "o": [
+    "General adaptation syndrome",
+    "Social support",
+    "Classical conditioning",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Social support: the help and comfort a person receives from other people. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the efforts a person makes to manage a stressful situation or its effects” is the definition of",
+   "o": [
+    "Social support",
+    "Coping",
+    "Learning",
+    "Classical conditioning"
+   ],
+   "a": 1,
+   "s": "Coping: the efforts a person makes to manage a stressful situation or its effects. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a system of symbols and rules used to communicate.",
+   "o": [
+    "Problem solving",
+    "Learning",
+    "Concept",
+    "Language"
+   ],
+   "a": 3,
+   "s": "Language: a system of symbols and rules used to communicate. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "“giving a test fixed procedures and norms so that scores can be compared” is the definition of",
+   "o": [
+    "Learning",
+    "Standardisation",
+    "Intelligence",
+    "Intelligence quotient"
+   ],
+   "a": 1,
+   "s": "Standardisation: giving a test fixed procedures and norms so that scores can be compared. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the general capacity to reason, solve problems and learn from experience”",
+   "o": [
+    "Intelligence",
+    "Validity",
+    "Standardisation",
+    "Classical conditioning"
+   ],
+   "a": 0,
+   "s": "Intelligence: the general capacity to reason, solve problems and learn from experience. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the consistency of a test in giving the same result on repeated use” describes which of the following?",
+   "o": [
+    "Intelligence quotient",
+    "Reliability",
+    "Classical conditioning",
+    "Validity"
+   ],
+   "a": 1,
+   "s": "Reliability: the consistency of a test in giving the same result on repeated use. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an event or condition that produces stress” is the definition of",
+   "o": [
+    "General adaptation syndrome",
+    "Learning",
+    "Classical conditioning",
+    "Stressor"
+   ],
+   "a": 3,
+   "s": "Stressor: an event or condition that produces stress. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the process of finding a way to reach a goal when the path is not obvious” is the definition of",
+   "o": [
+    "Heuristic",
+    "Concept",
+    "Problem solving",
+    "Classical conditioning"
+   ],
+   "a": 2,
+   "s": "Problem solving: the process of finding a way to reach a goal when the path is not obvious. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the extent to which a test measures what it claims to measure.",
+   "o": [
+    "Standardisation",
+    "Classical conditioning",
+    "Validity",
+    "Intelligence"
+   ],
+   "a": 2,
+   "s": "Validity: the extent to which a test measures what it claims to measure. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the general capacity to reason, solve problems and learn from experience” is the definition of",
+   "o": [
+    "Standardisation",
+    "Learning",
+    "Classical conditioning",
+    "Intelligence"
+   ],
+   "a": 3,
+   "s": "Intelligence: the general capacity to reason, solve problems and learn from experience. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “learning in which behaviour is shaped by its consequences” describes which of the following?",
+   "o": [
+    "Unconditioned stimulus",
+    "Short-term memory",
+    "Operant conditioning",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Operant conditioning: learning in which behaviour is shaped by its consequences. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a relatively permanent change in behaviour or knowledge brought about by experience”",
+   "o": [
+    "Operant conditioning",
+    "Classical conditioning",
+    "Learning",
+    "Conditioned response"
+   ],
+   "a": 2,
+   "s": "Learning: a relatively permanent change in behaviour or knowledge brought about by experience. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a mental shortcut that often helps but does not guarantee a correct answer” is the definition of",
+   "o": [
+    "Heuristic",
+    "Learning",
+    "Cognition",
+    "Language"
+   ],
+   "a": 0,
+   "s": "Heuristic: a mental shortcut that often helps but does not guarantee a correct answer. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the store that holds information for long periods and in principle permanently?",
+   "o": [
+    "Long-term memory",
+    "Learning",
+    "Memory",
+    "Forgetting"
+   ],
+   "a": 0,
+   "s": "Long-term memory: the store that holds information for long periods and in principle permanently. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the loss of, or failure to retrieve, information that was once stored”",
+   "o": [
+    "Forgetting",
+    "Encoding",
+    "Long-term memory",
+    "Learning"
+   ],
+   "a": 0,
+   "s": "Forgetting: the loss of, or failure to retrieve, information that was once stored. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a complex reaction involving feeling, bodily change and expression?",
+   "o": [
+    "Motivation",
+    "Drive",
+    "Emotion",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Emotion: a complex reaction involving feeling, bodily change and expression. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the mental activities involved in knowing, thinking and remembering?",
+   "o": [
+    "Cognition",
+    "Learning",
+    "Classical conditioning",
+    "Concept"
+   ],
+   "a": 0,
+   "s": "Cognition: the mental activities involved in knowing, thinking and remembering. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an event or condition that produces stress.",
+   "o": [
+    "Classical conditioning",
+    "Stressor",
+    "Stress",
+    "Social support"
+   ],
+   "a": 1,
+   "s": "Stressor: an event or condition that produces stress. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the tendency to develop one's abilities to the fullest”",
+   "o": [
+    "Trait",
+    "Learning",
+    "Self-actualisation",
+    "Classical conditioning"
+   ],
+   "a": 2,
+   "s": "Self-actualisation: the tendency to develop one's abilities to the fullest. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the enduring pattern of thoughts, feelings and behaviour that distinguishes a person.",
+   "o": [
+    "Classical conditioning",
+    "Id",
+    "Personality",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Personality: the enduring pattern of thoughts, feelings and behaviour that distinguishes a person. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a score expressing mental performance relative to others of the same age” describes which of the following?",
+   "o": [
+    "Learning",
+    "Standardisation",
+    "Intelligence",
+    "Intelligence quotient"
+   ],
+   "a": 3,
+   "s": "Intelligence quotient: a score expressing mental performance relative to others of the same age. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a mental category that groups things sharing common features” describes which of the following?",
+   "o": [
+    "Problem solving",
+    "Concept",
+    "Cognition",
+    "Language"
+   ],
+   "a": 1,
+   "s": "Concept: a mental category that groups things sharing common features. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the loss of, or failure to retrieve, information that was once stored?",
+   "o": [
+    "Forgetting",
+    "Learning",
+    "Memory",
+    "Classical conditioning"
+   ],
+   "a": 0,
+   "s": "Forgetting: the loss of, or failure to retrieve, information that was once stored. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the efforts a person makes to manage a stressful situation or its effects.",
+   "o": [
+    "General adaptation syndrome",
+    "Stress",
+    "Learning",
+    "Coping"
+   ],
+   "a": 3,
+   "s": "Coping: the efforts a person makes to manage a stressful situation or its effects. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an enduring evaluation of a person, object or issue.",
+   "o": [
+    "Attribution",
+    "Conformity",
+    "Attitude",
+    "Obedience"
+   ],
+   "a": 2,
+   "s": "Attitude: an enduring evaluation of a person, object or issue. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the response of the body and mind to demands that exceed what a person feels able to meet”",
+   "o": [
+    "General adaptation syndrome",
+    "Coping",
+    "Stress",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Stress: the response of the body and mind to demands that exceed what a person feels able to meet. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the response of the body and mind to demands that exceed what a person feels able to meet.",
+   "o": [
+    "Stress",
+    "General adaptation syndrome",
+    "Learning",
+    "Coping"
+   ],
+   "a": 0,
+   "s": "Stress: the response of the body and mind to demands that exceed what a person feels able to meet. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an internal state of tension that pushes an organism to act” describes which of the following?",
+   "o": [
+    "Emotion",
+    "Extrinsic motivation",
+    "Learning",
+    "Drive"
+   ],
+   "a": 3,
+   "s": "Drive: an internal state of tension that pushes an organism to act. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “following the instruction of an authority figure” describes which of the following?",
+   "o": [
+    "Attitude",
+    "Attribution",
+    "Obedience",
+    "Learning"
+   ],
+   "a": 2,
+   "s": "Obedience: following the instruction of an authority figure. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“in psychoanalytic theory, the part of the mind that mediates between instinct and reality” is the definition of",
+   "o": [
+    "Learning",
+    "Ego",
+    "Classical conditioning",
+    "Self-actualisation"
+   ],
+   "a": 1,
+   "s": "Ego: in psychoanalytic theory, the part of the mind that mediates between instinct and reality. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the force that directs and sustains behaviour towards a goal?",
+   "o": [
+    "Intrinsic motivation",
+    "Learning",
+    "Extrinsic motivation",
+    "Motivation"
+   ],
+   "a": 3,
+   "s": "Motivation: the force that directs and sustains behaviour towards a goal. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the tendency to develop one's abilities to the fullest?",
+   "o": [
+    "Self-actualisation",
+    "Id",
+    "Classical conditioning",
+    "Personality"
+   ],
+   "a": 0,
+   "s": "Self-actualisation: the tendency to develop one's abilities to the fullest. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a stable characteristic on which people differ from one another”",
+   "o": [
+    "Personality",
+    "Ego",
+    "Classical conditioning",
+    "Trait"
+   ],
+   "a": 3,
+   "s": "Trait: a stable characteristic on which people differ from one another. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as changing one's behaviour to match the standards of a group.",
+   "o": [
+    "Prejudice",
+    "Conformity",
+    "Attribution",
+    "Attitude"
+   ],
+   "a": 1,
+   "s": "Conformity: changing one's behaviour to match the standards of a group. Topic: Social behaviour and attitudes.",
+   "t": "Social behaviour and attitudes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a stable characteristic on which people differ from one another?",
+   "o": [
+    "Learning",
+    "Id",
+    "Classical conditioning",
+    "Trait"
+   ],
+   "a": 3,
+   "s": "Trait: a stable characteristic on which people differ from one another. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the response of the body and mind to demands that exceed what a person feels able to meet” is the definition of",
+   "o": [
+    "Coping",
+    "Stress",
+    "Learning",
+    "Classical conditioning"
+   ],
+   "a": 1,
+   "s": "Stress: the response of the body and mind to demands that exceed what a person feels able to meet. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the consistency of a test in giving the same result on repeated use”",
+   "o": [
+    "Intelligence quotient",
+    "Validity",
+    "Classical conditioning",
+    "Reliability"
+   ],
+   "a": 3,
+   "s": "Reliability: the consistency of a test in giving the same result on repeated use. Topic: Intelligence and psychological testing.",
+   "t": "Intelligence and psychological testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “learning in which behaviour is shaped by its consequences”",
+   "o": [
+    "Classical conditioning",
+    "Operant conditioning",
+    "Memory",
+    "Unconditioned stimulus"
+   ],
+   "a": 1,
+   "s": "Operant conditioning: learning in which behaviour is shaped by its consequences. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a mental category that groups things sharing common features?",
+   "o": [
+    "Concept",
+    "Classical conditioning",
+    "Language",
+    "Heuristic"
+   ],
+   "a": 0,
+   "s": "Concept: a mental category that groups things sharing common features. Topic: Thinking, problem solving and language.",
+   "t": "Thinking, problem solving and language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction”",
+   "o": [
+    "Ego",
+    "Classical conditioning",
+    "Id",
+    "Personality"
+   ],
+   "a": 2,
+   "s": "Id: in psychoanalytic theory, the part of the mind driven by instinct and demanding immediate satisfaction. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “learning in which a neutral stimulus comes to produce a response after being paired with one that already does”",
+   "o": [
+    "Unconditioned stimulus",
+    "Short-term memory",
+    "Classical conditioning",
+    "Operant conditioning"
+   ],
+   "a": 2,
+   "s": "Classical conditioning: learning in which a neutral stimulus comes to produce a response after being paired with one that already does. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the loss of, or failure to retrieve, information that was once stored” is the definition of",
+   "o": [
+    "Forgetting",
+    "Classical conditioning",
+    "Short-term memory",
+    "Memory"
+   ],
+   "a": 0,
+   "s": "Forgetting: the loss of, or failure to retrieve, information that was once stored. Topic: Memory and forgetting.",
+   "t": "Memory and forgetting",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the help and comfort a person receives from other people” is the definition of",
+   "o": [
+    "General adaptation syndrome",
+    "Stressor",
+    "Learning",
+    "Social support"
+   ],
+   "a": 3,
+   "s": "Social support: the help and comfort a person receives from other people. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a stimulus that naturally produces a response without any learning.",
+   "o": [
+    "Conditioned response",
+    "Unconditioned stimulus",
+    "Memory",
+    "Operant conditioning"
+   ],
+   "a": 1,
+   "s": "Unconditioned stimulus: a stimulus that naturally produces a response without any learning. Topic: Learning: classical and operant conditioning.",
+   "t": "Learning: classical and operant conditioning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means doing something for a reward or to avoid a punishment?",
+   "o": [
+    "Emotion",
+    "Extrinsic motivation",
+    "Motivation",
+    "Intrinsic motivation"
+   ],
+   "a": 1,
+   "s": "Extrinsic motivation: doing something for a reward or to avoid a punishment. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means in psychoanalytic theory, the part of the mind that mediates between instinct and reality?",
+   "o": [
+    "Self-actualisation",
+    "Id",
+    "Learning",
+    "Ego"
+   ],
+   "a": 3,
+   "s": "Ego: in psychoanalytic theory, the part of the mind that mediates between instinct and reality. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “in psychoanalytic theory, the part of the mind that mediates between instinct and reality”",
+   "o": [
+    "Learning",
+    "Ego",
+    "Id",
+    "Classical conditioning"
+   ],
+   "a": 1,
+   "s": "Ego: in psychoanalytic theory, the part of the mind that mediates between instinct and reality. Topic: Personality.",
+   "t": "Personality",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a complex reaction involving feeling, bodily change and expression”",
+   "o": [
+    "Intrinsic motivation",
+    "Emotion",
+    "Drive",
+    "Learning"
+   ],
+   "a": 1,
+   "s": "Emotion: a complex reaction involving feeling, bodily change and expression. Topic: Motivation and emotion.",
+   "t": "Motivation and emotion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the three stage bodily response to prolonged stress: alarm, resistance and exhaustion.",
+   "o": [
+    "Classical conditioning",
+    "Social support",
+    "Stress",
+    "General adaptation syndrome"
+   ],
+   "a": 3,
+   "s": "General adaptation syndrome: the three stage bodily response to prolonged stress: alarm, resistance and exhaustion. Topic: Stress, health and coping.",
+   "t": "Stress, health and coping",
+   "d": "very difficult"
+  }
+ ]
+}
