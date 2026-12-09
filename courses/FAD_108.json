@@ -1,0 +1,3973 @@
+{
+ "code": "FAD 108",
+ "title": "Textile Materials II",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Fabric finishing processes",
+  "Dyeing and printing of textiles",
+  "Fabric performance and care",
+  "Selection of fabrics for garments",
+  "Textile testing standards",
+  "Sustainable and local textile materials"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines natural dye sources.",
+   "o": [
+    "the indigo resist dyed cloth of south western Nigeria",
+    "a textile produced with low harm to people and environment",
+    "a treatment given to cloth to change its handle or performance",
+    "the plants and minerals used to colour cloth locally"
+   ],
+   "a": 3,
+   "s": "natural dye sources: the plants and minerals used to colour cloth locally. The other options describe sustainable textile, a fabric finish, adire.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "screen printing, as used in engineering drawing, means",
+   "o": [
+    "the patterning of cloth by binding before dyeing",
+    "the printing of cloth with carved blocks",
+    "the printing of cloth through a stencilled mesh",
+    "the dyeing method used for indigo and similar colours"
+   ],
+   "a": 2,
+   "s": "screen printing: the printing of cloth through a stencilled mesh. The other options describe block printing, vat dyeing, tie and dye.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "the purpose of a garment is best described as",
+   "o": [
+    "the matching of cloth to the heat and humidity of the place",
+    "a treatment given to cloth to change its handle or performance",
+    "the use it is made for, which decides the fabric chosen",
+    "the way cloth falls and hangs on the body"
+   ],
+   "a": 2,
+   "s": "the purpose of a garment: the use it is made for, which decides the fabric chosen. The other options describe climate and fabric choice, a fabric finish, drape of a fabric.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains water repellent finishing.",
+   "o": [
+    "the treatment that makes cloth resist water",
+    "the treatment that slows the spread of fire in cloth",
+    "a finish produced by physical action such as brushing or raising",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 0,
+   "s": "water repellent finishing: the treatment that makes cloth resist water. The other options describe flame retardant finishing, a mechanical finish, a fabric finish.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "drape of a fabric, as used in engineering drawing, means",
+   "o": [
+    "the heaviness of cloth, which suits it to particular garments",
+    "the matching of cloth to the heat and humidity of the place",
+    "the way cloth falls and hangs on the body",
+    "the price per metre weighed against the quality"
+   ],
+   "a": 2,
+   "s": "drape of a fabric: the way cloth falls and hangs on the body. The other options describe cost of a fabric, climate and fabric choice, fabric weight.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Selection of fabrics for garments, climate and fabric choice refers to",
+   "o": [
+    "the matching of cloth to the heat and humidity of the place",
+    "the way cloth falls and hangs on the body",
+    "a treatment given to cloth to change its handle or performance",
+    "the use it is made for, which decides the fabric chosen"
+   ],
+   "a": 0,
+   "s": "climate and fabric choice: the matching of cloth to the heat and humidity of the place. The other options describe drape of a fabric, a fabric finish, the purpose of a garment.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Textile testing standards, test report refers to",
+   "o": [
+    "the body that sets and enforces product standards in Nigeria",
+    "the written record of a test and its result",
+    "the international specifications for fibre and fabric testing",
+    "the agreed specification a fabric must meet"
+   ],
+   "a": 1,
+   "s": "test report: the written record of a test and its result. The other options describe the Standards Organisation of Nigeria, a textile standard, ISO textile standards.",
+   "t": "Textile testing standards",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines sustainable textile.",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "cotton grown without synthetic pesticides",
+    "a textile produced with low harm to people and environment",
+    "the plants and minerals used to colour cloth locally"
+   ],
+   "a": 2,
+   "s": "sustainable textile: a textile produced with low harm to people and environment. The other options describe organic cotton, natural dye sources, a fabric finish.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "a fabric finish is best described as",
+   "o": [
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the pressing of cloth between rollers for smoothness",
+    "a treatment given to cloth to change its handle or performance",
+    "a finish produced by physical action such as brushing or raising"
+   ],
+   "a": 2,
+   "s": "a fabric finish: a treatment given to cloth to change its handle or performance. The other options describe mercerising, calendering, a mechanical finish.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the purpose of a garment?",
+   "o": [
+    "the use it is made for, which decides the fabric chosen",
+    "the matching of cloth to the heat and humidity of the place",
+    "the size of a print relative to the body and the cut",
+    "the way cloth falls and hangs on the body"
+   ],
+   "a": 0,
+   "s": "the purpose of a garment: the use it is made for, which decides the fabric chosen. The other options describe pattern scale on a garment, drape of a fabric, climate and fabric choice.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a mordant?",
+   "o": [
+    "the patterning of cloth by binding before dyeing",
+    "the colouring of fibre, yarn or cloth throughout",
+    "the dyeing method used for indigo and similar colours",
+    "a substance that fixes dye to the fibre"
+   ],
+   "a": 3,
+   "s": "a mordant: a substance that fixes dye to the fibre. The other options describe dyeing, vat dyeing, tie and dye.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains abrasion resistance.",
+   "o": [
+    "the ability of a fabric to withstand rubbing",
+    "the symbols and words showing how a fabric should be washed and ironed",
+    "the heat a fibre tolerates without damage",
+    "the heat of water a fabric can safely take"
+   ],
+   "a": 0,
+   "s": "abrasion resistance: the ability of a fabric to withstand rubbing. The other options describe care labelling, ironing temperature, wash temperature.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines organic cotton.",
+   "o": [
+    "the plants and minerals used to colour cloth locally",
+    "the indigo resist dyed cloth of south western Nigeria",
+    "a textile produced with low harm to people and environment",
+    "cotton grown without synthetic pesticides"
+   ],
+   "a": 3,
+   "s": "organic cotton: cotton grown without synthetic pesticides. The other options describe sustainable textile, adire, natural dye sources.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Dyeing and printing of textiles, batik refers to",
+   "o": [
+    "the patterning of cloth by wax resist before dyeing",
+    "the printing of cloth through a stencilled mesh",
+    "the printing of cloth with carved blocks",
+    "the colouring of fibre, yarn or cloth throughout"
+   ],
+   "a": 0,
+   "s": "batik: the patterning of cloth by wax resist before dyeing. The other options describe dyeing, block printing, screen printing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric finishing processes, flame retardant finishing refers to",
+   "o": [
+    "the treatment that slows the spread of fire in cloth",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "a treatment given to cloth to change its handle or performance",
+    "the pressing of cloth between rollers for smoothness"
+   ],
+   "a": 0,
+   "s": "flame retardant finishing: the treatment that slows the spread of fire in cloth. The other options describe mercerising, a fabric finish, calendering.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "crease recovery is best described as",
+   "o": [
+    "the cleaning of cloth with solvents rather than water",
+    "the ability of cloth to return to shape after folding",
+    "the symbols and words showing how a fabric should be washed and ironed",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 1,
+   "s": "crease recovery: the ability of cloth to return to shape after folding. The other options describe dry cleaning, a fabric finish, care labelling.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Textile testing standards, a textile standard refers to",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the international specifications for fibre and fabric testing",
+    "the agreed specification a fabric must meet",
+    "the taking of a representative piece from a lot"
+   ],
+   "a": 2,
+   "s": "a textile standard: the agreed specification a fabric must meet. The other options describe a fabric finish, sampling for testing, ISO textile standards.",
+   "t": "Textile testing standards",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a mechanical finish?",
+   "o": [
+    "the treatment that slows the spread of fire in cloth",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment that reduces shrinkage in cotton cloth"
+   ],
+   "a": 2,
+   "s": "a mechanical finish: a finish produced by physical action such as brushing or raising. The other options describe sanforising, flame retardant finishing, mercerising.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes crease recovery?",
+   "o": [
+    "the ability of cloth to return to shape after folding",
+    "the cleaning of cloth with solvents rather than water",
+    "the symbols and words showing how a fabric should be washed and ironed",
+    "the ability of a fabric to withstand rubbing"
+   ],
+   "a": 0,
+   "s": "crease recovery: the ability of cloth to return to shape after folding. The other options describe dry cleaning, care labelling, abrasion resistance.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes wash temperature?",
+   "o": [
+    "the symbols and words showing how a fabric should be washed and ironed",
+    "the ability of cloth to return to shape after folding",
+    "the heat of water a fabric can safely take",
+    "the heat a fibre tolerates without damage"
+   ],
+   "a": 2,
+   "s": "wash temperature: the heat of water a fabric can safely take. The other options describe care labelling, crease recovery, ironing temperature.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains wash temperature.",
+   "o": [
+    "the ability of a fabric to withstand rubbing",
+    "the symbols and words showing how a fabric should be washed and ironed",
+    "the heat of water a fabric can safely take",
+    "the heat a fibre tolerates without damage"
+   ],
+   "a": 2,
+   "s": "wash temperature: the heat of water a fabric can safely take. The other options describe abrasion resistance, care labelling, ironing temperature.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "calendering, as used in engineering drawing, means",
+   "o": [
+    "the treatment that slows the spread of fire in cloth",
+    "the pressing of cloth between rollers for smoothness",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 1,
+   "s": "calendering: the pressing of cloth between rollers for smoothness. The other options describe a fabric finish, mercerising, flame retardant finishing.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "calendering is best described as",
+   "o": [
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment that makes cloth resist water",
+    "the pressing of cloth between rollers for smoothness",
+    "the treatment that reduces shrinkage in cotton cloth"
+   ],
+   "a": 2,
+   "s": "calendering: the pressing of cloth between rollers for smoothness. The other options describe a mechanical finish, water repellent finishing, sanforising.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "natural dye sources, as used in engineering drawing, means",
+   "o": [
+    "the indigo resist dyed cloth of south western Nigeria",
+    "a treatment given to cloth to change its handle or performance",
+    "the handwoven Yoruba cloth, a local textile of high value",
+    "the plants and minerals used to colour cloth locally"
+   ],
+   "a": 3,
+   "s": "natural dye sources: the plants and minerals used to colour cloth locally. The other options describe a fabric finish, aso oke, adire.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric finishing processes, a fabric finish refers to",
+   "o": [
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the pressing of cloth between rollers for smoothness",
+    "the treatment that slows the spread of fire in cloth",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 3,
+   "s": "a fabric finish: a treatment given to cloth to change its handle or performance. The other options describe flame retardant finishing, calendering, mercerising.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the Standards Organisation of Nigeria.",
+   "o": [
+    "the agreed specification a fabric must meet",
+    "the body that sets and enforces product standards in Nigeria",
+    "the taking of a representative piece from a lot",
+    "the international specifications for fibre and fabric testing"
+   ],
+   "a": 1,
+   "s": "the Standards Organisation of Nigeria: the body that sets and enforces product standards in Nigeria. The other options describe ISO textile standards, sampling for testing, a textile standard.",
+   "t": "Textile testing standards",
+   "d": "simple"
+  },
+  {
+   "q": "care labelling, as used in engineering drawing, means",
+   "o": [
+    "the cleaning of cloth with solvents rather than water",
+    "the ability of a fabric to withstand rubbing",
+    "the heat a fibre tolerates without damage",
+    "the symbols and words showing how a fabric should be washed and ironed"
+   ],
+   "a": 3,
+   "s": "care labelling: the symbols and words showing how a fabric should be washed and ironed. The other options describe abrasion resistance, dry cleaning, ironing temperature.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes cost of a fabric?",
+   "o": [
+    "the heaviness of cloth, which suits it to particular garments",
+    "the use it is made for, which decides the fabric chosen",
+    "the way cloth falls and hangs on the body",
+    "the price per metre weighed against the quality"
+   ],
+   "a": 3,
+   "s": "cost of a fabric: the price per metre weighed against the quality. The other options describe the purpose of a garment, fabric weight, drape of a fabric.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "organic cotton, as used in engineering drawing, means",
+   "o": [
+    "the indigo resist dyed cloth of south western Nigeria",
+    "cotton grown without synthetic pesticides",
+    "a treatment given to cloth to change its handle or performance",
+    "the plants and minerals used to colour cloth locally"
+   ],
+   "a": 1,
+   "s": "organic cotton: cotton grown without synthetic pesticides. The other options describe natural dye sources, a fabric finish, adire.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "aso oke is best described as",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the plants and minerals used to colour cloth locally",
+    "the handwoven Yoruba cloth, a local textile of high value",
+    "fibre recovered from waste and spun again"
+   ],
+   "a": 2,
+   "s": "aso oke: the handwoven Yoruba cloth, a local textile of high value. The other options describe natural dye sources, recycled fibre, a fabric finish.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "batik, as used in engineering drawing, means",
+   "o": [
+    "the patterning of cloth by wax resist before dyeing",
+    "the colouring of fibre, yarn or cloth throughout",
+    "a substance that fixes dye to the fibre",
+    "the printing of cloth with carved blocks"
+   ],
+   "a": 0,
+   "s": "batik: the patterning of cloth by wax resist before dyeing. The other options describe block printing, dyeing, a mordant.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric performance and care, crease recovery refers to",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the heat of water a fabric can safely take",
+    "the cleaning of cloth with solvents rather than water",
+    "the ability of cloth to return to shape after folding"
+   ],
+   "a": 3,
+   "s": "crease recovery: the ability of cloth to return to shape after folding. The other options describe dry cleaning, a fabric finish, wash temperature.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines abrasion resistance.",
+   "o": [
+    "the ability of cloth to return to shape after folding",
+    "the ability of a fabric to withstand rubbing",
+    "the symbols and words showing how a fabric should be washed and ironed",
+    "the heat of water a fabric can safely take"
+   ],
+   "a": 1,
+   "s": "abrasion resistance: the ability of a fabric to withstand rubbing. The other options describe wash temperature, care labelling, crease recovery.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "the Standards Organisation of Nigeria is best described as",
+   "o": [
+    "the taking of a representative piece from a lot",
+    "a treatment given to cloth to change its handle or performance",
+    "the body that sets and enforces product standards in Nigeria",
+    "the international specifications for fibre and fabric testing"
+   ],
+   "a": 2,
+   "s": "the Standards Organisation of Nigeria: the body that sets and enforces product standards in Nigeria. The other options describe ISO textile standards, sampling for testing, a fabric finish.",
+   "t": "Textile testing standards",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains adire.",
+   "o": [
+    "the handwoven Yoruba cloth, a local textile of high value",
+    "a textile produced with low harm to people and environment",
+    "the indigo resist dyed cloth of south western Nigeria",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 2,
+   "s": "adire: the indigo resist dyed cloth of south western Nigeria. The other options describe aso oke, a fabric finish, sustainable textile.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "the purpose of a garment, as used in engineering drawing, means",
+   "o": [
+    "the way cloth falls and hangs on the body",
+    "the size of a print relative to the body and the cut",
+    "the use it is made for, which decides the fabric chosen",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 2,
+   "s": "the purpose of a garment: the use it is made for, which decides the fabric chosen. The other options describe a fabric finish, drape of a fabric, pattern scale on a garment.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "dyeing is best described as",
+   "o": [
+    "the printing of cloth with carved blocks",
+    "a substance that fixes dye to the fibre",
+    "the colouring of fibre, yarn or cloth throughout",
+    "the patterning of cloth by binding before dyeing"
+   ],
+   "a": 2,
+   "s": "dyeing: the colouring of fibre, yarn or cloth throughout. The other options describe a mordant, block printing, tie and dye.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains ISO textile standards.",
+   "o": [
+    "the international specifications for fibre and fabric testing",
+    "the body that sets and enforces product standards in Nigeria",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the written record of a test and its result"
+   ],
+   "a": 0,
+   "s": "ISO textile standards: the international specifications for fibre and fabric testing. The other options describe test report, the Standards Organisation of Nigeria, mercerising.",
+   "t": "Textile testing standards",
+   "d": "simple"
+  },
+  {
+   "q": "recycled fibre, as used in engineering drawing, means",
+   "o": [
+    "the plants and minerals used to colour cloth locally",
+    "a textile produced with low harm to people and environment",
+    "fibre recovered from waste and spun again",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 2,
+   "s": "recycled fibre: fibre recovered from waste and spun again. The other options describe natural dye sources, sustainable textile, a fabric finish.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes recycled fibre?",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "a textile produced with low harm to people and environment",
+    "the indigo resist dyed cloth of south western Nigeria",
+    "fibre recovered from waste and spun again"
+   ],
+   "a": 3,
+   "s": "recycled fibre: fibre recovered from waste and spun again. The other options describe a fabric finish, sustainable textile, adire.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains vat dyeing.",
+   "o": [
+    "the patterning of cloth by binding before dyeing",
+    "a substance that fixes dye to the fibre",
+    "the printing of cloth with carved blocks",
+    "the dyeing method used for indigo and similar colours"
+   ],
+   "a": 3,
+   "s": "vat dyeing: the dyeing method used for indigo and similar colours. The other options describe a mordant, block printing, tie and dye.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "water repellent finishing is best described as",
+   "o": [
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the treatment that makes cloth resist water",
+    "the treatment that reduces shrinkage in cotton cloth"
+   ],
+   "a": 2,
+   "s": "water repellent finishing: the treatment that makes cloth resist water. The other options describe mercerising, sanforising, a mechanical finish.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes pattern scale on a garment?",
+   "o": [
+    "the way cloth falls and hangs on the body",
+    "a treatment given to cloth to change its handle or performance",
+    "the size of a print relative to the body and the cut",
+    "the use it is made for, which decides the fabric chosen"
+   ],
+   "a": 2,
+   "s": "pattern scale on a garment: the size of a print relative to the body and the cut. The other options describe drape of a fabric, a fabric finish, the purpose of a garment.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sustainable and local textile materials, aso oke refers to",
+   "o": [
+    "the handwoven Yoruba cloth, a local textile of high value",
+    "the indigo resist dyed cloth of south western Nigeria",
+    "a treatment given to cloth to change its handle or performance",
+    "the plants and minerals used to colour cloth locally"
+   ],
+   "a": 0,
+   "s": "aso oke: the handwoven Yoruba cloth, a local textile of high value. The other options describe a fabric finish, adire, natural dye sources.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines calendering.",
+   "o": [
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the pressing of cloth between rollers for smoothness",
+    "a treatment given to cloth to change its handle or performance",
+    "the treatment that makes cloth resist water"
+   ],
+   "a": 1,
+   "s": "calendering: the pressing of cloth between rollers for smoothness. The other options describe a fabric finish, water repellent finishing, mercerising.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "water repellent finishing, as used in engineering drawing, means",
+   "o": [
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment that makes cloth resist water",
+    "a treatment given to cloth to change its handle or performance",
+    "the treatment that slows the spread of fire in cloth"
+   ],
+   "a": 1,
+   "s": "water repellent finishing: the treatment that makes cloth resist water. The other options describe a mechanical finish, a fabric finish, flame retardant finishing.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "sustainable textile is best described as",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "a textile produced with low harm to people and environment",
+    "fibre recovered from waste and spun again",
+    "cotton grown without synthetic pesticides"
+   ],
+   "a": 1,
+   "s": "sustainable textile: a textile produced with low harm to people and environment. The other options describe a fabric finish, organic cotton, recycled fibre.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Textile testing standards, sampling for testing refers to",
+   "o": [
+    "the body that sets and enforces product standards in Nigeria",
+    "the taking of a representative piece from a lot",
+    "the agreed specification a fabric must meet",
+    "the treatment of cotton with alkali to give lustre and strength"
+   ],
+   "a": 1,
+   "s": "sampling for testing: the taking of a representative piece from a lot. The other options describe the Standards Organisation of Nigeria, a textile standard, mercerising.",
+   "t": "Textile testing standards",
+   "d": "simple"
+  },
+  {
+   "q": "anti static finishing is best described as",
+   "o": [
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the treatment that reduces shrinkage in cotton cloth",
+    "the treatment that slows the spread of fire in cloth",
+    "the treatment that stops cloth clinging with static"
+   ],
+   "a": 3,
+   "s": "anti static finishing: the treatment that stops cloth clinging with static. The other options describe flame retardant finishing, mercerising, sanforising.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric finishing processes, sanforising refers to",
+   "o": [
+    "the treatment that reduces shrinkage in cotton cloth",
+    "a treatment given to cloth to change its handle or performance",
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment of cotton with alkali to give lustre and strength"
+   ],
+   "a": 0,
+   "s": "sanforising: the treatment that reduces shrinkage in cotton cloth. The other options describe a fabric finish, mercerising, a mechanical finish.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "screen printing is best described as",
+   "o": [
+    "the printing of cloth with carved blocks",
+    "the printing of cloth through a stencilled mesh",
+    "the colouring of fibre, yarn or cloth throughout",
+    "the patterning of cloth by wax resist before dyeing"
+   ],
+   "a": 1,
+   "s": "screen printing: the printing of cloth through a stencilled mesh. The other options describe dyeing, block printing, batik.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains drape of a fabric.",
+   "o": [
+    "the use it is made for, which decides the fabric chosen",
+    "the size of a print relative to the body and the cut",
+    "the price per metre weighed against the quality",
+    "the way cloth falls and hangs on the body"
+   ],
+   "a": 3,
+   "s": "drape of a fabric: the way cloth falls and hangs on the body. The other options describe cost of a fabric, the purpose of a garment, pattern scale on a garment.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "a fabric finish, as used in engineering drawing, means",
+   "o": [
+    "the pressing of cloth between rollers for smoothness",
+    "the treatment that slows the spread of fire in cloth",
+    "a treatment given to cloth to change its handle or performance",
+    "the treatment of cotton with alkali to give lustre and strength"
+   ],
+   "a": 2,
+   "s": "a fabric finish: a treatment given to cloth to change its handle or performance. The other options describe calendering, flame retardant finishing, mercerising.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "tie and dye is best described as",
+   "o": [
+    "the patterning of cloth by binding before dyeing",
+    "the printing of cloth with carved blocks",
+    "a substance that fixes dye to the fibre",
+    "the printing of cloth through a stencilled mesh"
+   ],
+   "a": 0,
+   "s": "tie and dye: the patterning of cloth by binding before dyeing. The other options describe a mordant, block printing, screen printing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "care labelling is best described as",
+   "o": [
+    "the cleaning of cloth with solvents rather than water",
+    "the symbols and words showing how a fabric should be washed and ironed",
+    "the ability of cloth to return to shape after folding",
+    "the ability of a fabric to withstand rubbing"
+   ],
+   "a": 1,
+   "s": "care labelling: the symbols and words showing how a fabric should be washed and ironed. The other options describe abrasion resistance, dry cleaning, crease recovery.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "sanforising, as used in engineering drawing, means",
+   "o": [
+    "the treatment that reduces shrinkage in cotton cloth",
+    "a treatment given to cloth to change its handle or performance",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the treatment that makes cloth resist water"
+   ],
+   "a": 0,
+   "s": "sanforising: the treatment that reduces shrinkage in cotton cloth. The other options describe water repellent finishing, mercerising, a fabric finish.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Textile testing standards, ISO textile standards refers to",
+   "o": [
+    "the taking of a representative piece from a lot",
+    "the international specifications for fibre and fabric testing",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the agreed specification a fabric must meet"
+   ],
+   "a": 1,
+   "s": "ISO textile standards: the international specifications for fibre and fabric testing. The other options describe mercerising, sampling for testing, a textile standard.",
+   "t": "Textile testing standards",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes dyeing?",
+   "o": [
+    "the patterning of cloth by binding before dyeing",
+    "the printing of cloth with carved blocks",
+    "a substance that fixes dye to the fibre",
+    "the colouring of fibre, yarn or cloth throughout"
+   ],
+   "a": 3,
+   "s": "dyeing: the colouring of fibre, yarn or cloth throughout. The other options describe tie and dye, a mordant, block printing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines recycled fibre.",
+   "o": [
+    "cotton grown without synthetic pesticides",
+    "fibre recovered from waste and spun again",
+    "a treatment given to cloth to change its handle or performance",
+    "a textile produced with low harm to people and environment"
+   ],
+   "a": 1,
+   "s": "recycled fibre: fibre recovered from waste and spun again. The other options describe sustainable textile, organic cotton, a fabric finish.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes aso oke?",
+   "o": [
+    "the handwoven Yoruba cloth, a local textile of high value",
+    "the plants and minerals used to colour cloth locally",
+    "cotton grown without synthetic pesticides",
+    "a textile produced with low harm to people and environment"
+   ],
+   "a": 0,
+   "s": "aso oke: the handwoven Yoruba cloth, a local textile of high value. The other options describe natural dye sources, sustainable textile, organic cotton.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a textile standard?",
+   "o": [
+    "the international specifications for fibre and fabric testing",
+    "the body that sets and enforces product standards in Nigeria",
+    "the written record of a test and its result",
+    "the agreed specification a fabric must meet"
+   ],
+   "a": 3,
+   "s": "a textile standard: the agreed specification a fabric must meet. The other options describe test report, ISO textile standards, the Standards Organisation of Nigeria.",
+   "t": "Textile testing standards",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains pattern scale on a garment.",
+   "o": [
+    "the price per metre weighed against the quality",
+    "the heaviness of cloth, which suits it to particular garments",
+    "the size of a print relative to the body and the cut",
+    "the way cloth falls and hangs on the body"
+   ],
+   "a": 2,
+   "s": "pattern scale on a garment: the size of a print relative to the body and the cut. The other options describe drape of a fabric, fabric weight, cost of a fabric.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "batik is best described as",
+   "o": [
+    "the patterning of cloth by wax resist before dyeing",
+    "the dyeing method used for indigo and similar colours",
+    "the printing of cloth through a stencilled mesh",
+    "the patterning of cloth by binding before dyeing"
+   ],
+   "a": 0,
+   "s": "batik: the patterning of cloth by wax resist before dyeing. The other options describe vat dyeing, tie and dye, screen printing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes mercerising?",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the treatment that makes cloth resist water",
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment of cotton with alkali to give lustre and strength"
+   ],
+   "a": 3,
+   "s": "mercerising: the treatment of cotton with alkali to give lustre and strength. The other options describe water repellent finishing, a mechanical finish, a fabric finish.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Dyeing and printing of textiles, vat dyeing refers to",
+   "o": [
+    "the printing of cloth with carved blocks",
+    "a substance that fixes dye to the fibre",
+    "the patterning of cloth by binding before dyeing",
+    "the dyeing method used for indigo and similar colours"
+   ],
+   "a": 3,
+   "s": "vat dyeing: the dyeing method used for indigo and similar colours. The other options describe block printing, tie and dye, a mordant.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric performance and care, care labelling refers to",
+   "o": [
+    "the symbols and words showing how a fabric should be washed and ironed",
+    "the ability of cloth to return to shape after folding",
+    "the heat a fibre tolerates without damage",
+    "the heat of water a fabric can safely take"
+   ],
+   "a": 0,
+   "s": "care labelling: the symbols and words showing how a fabric should be washed and ironed. The other options describe crease recovery, ironing temperature, wash temperature.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines climate and fabric choice.",
+   "o": [
+    "the heaviness of cloth, which suits it to particular garments",
+    "a treatment given to cloth to change its handle or performance",
+    "the way cloth falls and hangs on the body",
+    "the matching of cloth to the heat and humidity of the place"
+   ],
+   "a": 3,
+   "s": "climate and fabric choice: the matching of cloth to the heat and humidity of the place. The other options describe fabric weight, a fabric finish, drape of a fabric.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "ironing temperature, as used in engineering drawing, means",
+   "o": [
+    "the cleaning of cloth with solvents rather than water",
+    "the heat a fibre tolerates without damage",
+    "a treatment given to cloth to change its handle or performance",
+    "the symbols and words showing how a fabric should be washed and ironed"
+   ],
+   "a": 1,
+   "s": "ironing temperature: the heat a fibre tolerates without damage. The other options describe care labelling, a fabric finish, dry cleaning.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "flame retardant finishing, as used in engineering drawing, means",
+   "o": [
+    "the treatment of cotton with alkali to give lustre and strength",
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment that makes cloth resist water",
+    "the treatment that slows the spread of fire in cloth"
+   ],
+   "a": 3,
+   "s": "flame retardant finishing: the treatment that slows the spread of fire in cloth. The other options describe water repellent finishing, mercerising, a mechanical finish.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "ironing temperature is best described as",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the heat a fibre tolerates without damage",
+    "the ability of cloth to return to shape after folding",
+    "the cleaning of cloth with solvents rather than water"
+   ],
+   "a": 1,
+   "s": "ironing temperature: the heat a fibre tolerates without damage. The other options describe crease recovery, dry cleaning, a fabric finish.",
+   "t": "Fabric performance and care",
+   "d": "simple"
+  },
+  {
+   "q": "adire, as used in engineering drawing, means",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "cotton grown without synthetic pesticides",
+    "the plants and minerals used to colour cloth locally",
+    "the indigo resist dyed cloth of south western Nigeria"
+   ],
+   "a": 3,
+   "s": "adire: the indigo resist dyed cloth of south western Nigeria. The other options describe organic cotton, a fabric finish, natural dye sources.",
+   "t": "Sustainable and local textile materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes fabric weight?",
+   "o": [
+    "the price per metre weighed against the quality",
+    "the size of a print relative to the body and the cut",
+    "the heaviness of cloth, which suits it to particular garments",
+    "the way cloth falls and hangs on the body"
+   ],
+   "a": 2,
+   "s": "fabric weight: the heaviness of cloth, which suits it to particular garments. The other options describe drape of a fabric, pattern scale on a garment, cost of a fabric.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines fabric weight.",
+   "o": [
+    "the heaviness of cloth, which suits it to particular garments",
+    "the way cloth falls and hangs on the body",
+    "the use it is made for, which decides the fabric chosen",
+    "the size of a print relative to the body and the cut"
+   ],
+   "a": 0,
+   "s": "fabric weight: the heaviness of cloth, which suits it to particular garments. The other options describe pattern scale on a garment, drape of a fabric, the purpose of a garment.",
+   "t": "Selection of fabrics for garments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a mechanical finish.",
+   "o": [
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the pressing of cloth between rollers for smoothness",
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment that slows the spread of fire in cloth"
+   ],
+   "a": 2,
+   "s": "a mechanical finish: a finish produced by physical action such as brushing or raising. The other options describe mercerising, calendering, flame retardant finishing.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains tie and dye.",
+   "o": [
+    "the dyeing method used for indigo and similar colours",
+    "a substance that fixes dye to the fibre",
+    "the patterning of cloth by binding before dyeing",
+    "the printing of cloth through a stencilled mesh"
+   ],
+   "a": 2,
+   "s": "tie and dye: the patterning of cloth by binding before dyeing. The other options describe screen printing, vat dyeing, a mordant.",
+   "t": "Dyeing and printing of textiles",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines sanforising.",
+   "o": [
+    "the treatment that reduces shrinkage in cotton cloth",
+    "the treatment that makes cloth resist water",
+    "a treatment given to cloth to change its handle or performance",
+    "the treatment that slows the spread of fire in cloth"
+   ],
+   "a": 0,
+   "s": "sanforising: the treatment that reduces shrinkage in cotton cloth. The other options describe a fabric finish, water repellent finishing, flame retardant finishing.",
+   "t": "Fabric finishing processes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines ISO textile standards.",
+   "o": [
+    "the written record of a test and its result",
+    "the international specifications for fibre and fabric testing",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the agreed specification a fabric must meet"
+   ],
+   "a": 1,
+   "s": "ISO textile standards: the international specifications for fibre and fabric testing. The other options describe test report, mercerising, a textile standard.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a mordant.",
+   "o": [
+    "the colouring of fibre, yarn or cloth throughout",
+    "the printing of cloth through a stencilled mesh",
+    "the dyeing method used for indigo and similar colours",
+    "a substance that fixes dye to the fibre"
+   ],
+   "a": 3,
+   "s": "a mordant: a substance that fixes dye to the fibre. The other options describe screen printing, vat dyeing, dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fabric performance and care, wash temperature refers to",
+   "o": [
+    "the heat a fibre tolerates without damage",
+    "the heat of water a fabric can safely take",
+    "the ability of cloth to return to shape after folding",
+    "the ability of a fabric to withstand rubbing"
+   ],
+   "a": 1,
+   "s": "wash temperature: the heat of water a fabric can safely take. The other options describe ironing temperature, abrasion resistance, crease recovery.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fabric finishing processes, a mechanical finish refers to",
+   "o": [
+    "a finish produced by physical action such as brushing or raising",
+    "a treatment given to cloth to change its handle or performance",
+    "the pressing of cloth between rollers for smoothness",
+    "the treatment of cotton with alkali to give lustre and strength"
+   ],
+   "a": 0,
+   "s": "a mechanical finish: a finish produced by physical action such as brushing or raising. The other options describe mercerising, calendering, a fabric finish.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes sampling for testing?",
+   "o": [
+    "the taking of a representative piece from a lot",
+    "the international specifications for fibre and fabric testing",
+    "the agreed specification a fabric must meet",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 0,
+   "s": "sampling for testing: the taking of a representative piece from a lot. The other options describe a fabric finish, ISO textile standards, a textile standard.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes abrasion resistance?",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the ability of cloth to return to shape after folding",
+    "the ability of a fabric to withstand rubbing",
+    "the symbols and words showing how a fabric should be washed and ironed"
+   ],
+   "a": 2,
+   "s": "abrasion resistance: the ability of a fabric to withstand rubbing. The other options describe a fabric finish, care labelling, crease recovery.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fabric performance and care, ironing temperature refers to",
+   "o": [
+    "the ability of a fabric to withstand rubbing",
+    "the heat of water a fabric can safely take",
+    "the heat a fibre tolerates without damage",
+    "the symbols and words showing how a fabric should be washed and ironed"
+   ],
+   "a": 2,
+   "s": "ironing temperature: the heat a fibre tolerates without damage. The other options describe wash temperature, abrasion resistance, care labelling.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Sustainable and local textile materials, sustainable textile refers to",
+   "o": [
+    "a textile produced with low harm to people and environment",
+    "the indigo resist dyed cloth of south western Nigeria",
+    "a treatment given to cloth to change its handle or performance",
+    "the handwoven Yoruba cloth, a local textile of high value"
+   ],
+   "a": 0,
+   "s": "sustainable textile: a textile produced with low harm to people and environment. The other options describe a fabric finish, aso oke, adire.",
+   "t": "Sustainable and local textile materials",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines dry cleaning.",
+   "o": [
+    "the heat a fibre tolerates without damage",
+    "a treatment given to cloth to change its handle or performance",
+    "the cleaning of cloth with solvents rather than water",
+    "the symbols and words showing how a fabric should be washed and ironed"
+   ],
+   "a": 2,
+   "s": "dry cleaning: the cleaning of cloth with solvents rather than water. The other options describe care labelling, ironing temperature, a fabric finish.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes anti static finishing?",
+   "o": [
+    "the treatment that makes cloth resist water",
+    "a treatment given to cloth to change its handle or performance",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the treatment that stops cloth clinging with static"
+   ],
+   "a": 3,
+   "s": "anti static finishing: the treatment that stops cloth clinging with static. The other options describe a fabric finish, mercerising, water repellent finishing.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains screen printing.",
+   "o": [
+    "a substance that fixes dye to the fibre",
+    "the printing of cloth with carved blocks",
+    "the printing of cloth through a stencilled mesh",
+    "the patterning of cloth by wax resist before dyeing"
+   ],
+   "a": 2,
+   "s": "screen printing: the printing of cloth through a stencilled mesh. The other options describe a mordant, block printing, batik.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "cost of a fabric, as used in engineering drawing, means",
+   "o": [
+    "the size of a print relative to the body and the cut",
+    "the heaviness of cloth, which suits it to particular garments",
+    "the price per metre weighed against the quality",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 2,
+   "s": "cost of a fabric: the price per metre weighed against the quality. The other options describe fabric weight, a fabric finish, pattern scale on a garment.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains cost of a fabric.",
+   "o": [
+    "the price per metre weighed against the quality",
+    "the use it is made for, which decides the fabric chosen",
+    "the size of a print relative to the body and the cut",
+    "the heaviness of cloth, which suits it to particular garments"
+   ],
+   "a": 0,
+   "s": "cost of a fabric: the price per metre weighed against the quality. The other options describe the purpose of a garment, pattern scale on a garment, fabric weight.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "a mordant, as used in engineering drawing, means",
+   "o": [
+    "a substance that fixes dye to the fibre",
+    "the printing of cloth with carved blocks",
+    "the patterning of cloth by binding before dyeing",
+    "the dyeing method used for indigo and similar colours"
+   ],
+   "a": 0,
+   "s": "a mordant: a substance that fixes dye to the fibre. The other options describe vat dyeing, block printing, tie and dye.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Dyeing and printing of textiles, block printing refers to",
+   "o": [
+    "the patterning of cloth by binding before dyeing",
+    "a substance that fixes dye to the fibre",
+    "the patterning of cloth by wax resist before dyeing",
+    "the printing of cloth with carved blocks"
+   ],
+   "a": 3,
+   "s": "block printing: the printing of cloth with carved blocks. The other options describe batik, tie and dye, a mordant.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Selection of fabrics for garments, fabric weight refers to",
+   "o": [
+    "the heaviness of cloth, which suits it to particular garments",
+    "the use it is made for, which decides the fabric chosen",
+    "the way cloth falls and hangs on the body",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 0,
+   "s": "fabric weight: the heaviness of cloth, which suits it to particular garments. The other options describe the purpose of a garment, a fabric finish, drape of a fabric.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fabric finishing processes, anti static finishing refers to",
+   "o": [
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the treatment that stops cloth clinging with static",
+    "the treatment that slows the spread of fire in cloth",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 1,
+   "s": "anti static finishing: the treatment that stops cloth clinging with static. The other options describe mercerising, flame retardant finishing, a fabric finish.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains flame retardant finishing.",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the treatment that slows the spread of fire in cloth",
+    "the treatment that makes cloth resist water"
+   ],
+   "a": 2,
+   "s": "flame retardant finishing: the treatment that slows the spread of fire in cloth. The other options describe water repellent finishing, a fabric finish, mercerising.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes block printing?",
+   "o": [
+    "the colouring of fibre, yarn or cloth throughout",
+    "the dyeing method used for indigo and similar colours",
+    "the printing of cloth through a stencilled mesh",
+    "the printing of cloth with carved blocks"
+   ],
+   "a": 3,
+   "s": "block printing: the printing of cloth with carved blocks. The other options describe dyeing, screen printing, vat dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains mercerising.",
+   "o": [
+    "the treatment that reduces shrinkage in cotton cloth",
+    "a finish produced by physical action such as brushing or raising",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the treatment that makes cloth resist water"
+   ],
+   "a": 2,
+   "s": "mercerising: the treatment of cotton with alkali to give lustre and strength. The other options describe sanforising, a mechanical finish, water repellent finishing.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "tie and dye, as used in engineering drawing, means",
+   "o": [
+    "the printing of cloth through a stencilled mesh",
+    "the dyeing method used for indigo and similar colours",
+    "the printing of cloth with carved blocks",
+    "the patterning of cloth by binding before dyeing"
+   ],
+   "a": 3,
+   "s": "tie and dye: the patterning of cloth by binding before dyeing. The other options describe block printing, vat dyeing, screen printing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "dry cleaning, as used in engineering drawing, means",
+   "o": [
+    "the ability of cloth to return to shape after folding",
+    "the cleaning of cloth with solvents rather than water",
+    "the heat a fibre tolerates without damage",
+    "the ability of a fabric to withstand rubbing"
+   ],
+   "a": 1,
+   "s": "dry cleaning: the cleaning of cloth with solvents rather than water. The other options describe abrasion resistance, crease recovery, ironing temperature.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "test report is best described as",
+   "o": [
+    "the body that sets and enforces product standards in Nigeria",
+    "the international specifications for fibre and fabric testing",
+    "a treatment given to cloth to change its handle or performance",
+    "the written record of a test and its result"
+   ],
+   "a": 3,
+   "s": "test report: the written record of a test and its result. The other options describe the Standards Organisation of Nigeria, a fabric finish, ISO textile standards.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "dry cleaning is best described as",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the heat of water a fabric can safely take",
+    "the cleaning of cloth with solvents rather than water",
+    "the ability of a fabric to withstand rubbing"
+   ],
+   "a": 2,
+   "s": "dry cleaning: the cleaning of cloth with solvents rather than water. The other options describe abrasion resistance, a fabric finish, wash temperature.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Sustainable and local textile materials, organic cotton refers to",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "cotton grown without synthetic pesticides",
+    "the plants and minerals used to colour cloth locally",
+    "a textile produced with low harm to people and environment"
+   ],
+   "a": 1,
+   "s": "organic cotton: cotton grown without synthetic pesticides. The other options describe sustainable textile, a fabric finish, natural dye sources.",
+   "t": "Sustainable and local textile materials",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains test report.",
+   "o": [
+    "the written record of a test and its result",
+    "the body that sets and enforces product standards in Nigeria",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 0,
+   "s": "test report: the written record of a test and its result. The other options describe a fabric finish, the Standards Organisation of Nigeria, mercerising.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes vat dyeing?",
+   "o": [
+    "the dyeing method used for indigo and similar colours",
+    "the patterning of cloth by binding before dyeing",
+    "the printing of cloth through a stencilled mesh",
+    "the patterning of cloth by wax resist before dyeing"
+   ],
+   "a": 0,
+   "s": "vat dyeing: the dyeing method used for indigo and similar colours. The other options describe tie and dye, batik, screen printing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the Standards Organisation of Nigeria.",
+   "o": [
+    "the body that sets and enforces product standards in Nigeria",
+    "the written record of a test and its result",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the international specifications for fibre and fabric testing"
+   ],
+   "a": 0,
+   "s": "the Standards Organisation of Nigeria: the body that sets and enforces product standards in Nigeria. The other options describe ISO textile standards, test report, mercerising.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines pattern scale on a garment.",
+   "o": [
+    "the size of a print relative to the body and the cut",
+    "the use it is made for, which decides the fabric chosen",
+    "the way cloth falls and hangs on the body",
+    "the heaviness of cloth, which suits it to particular garments"
+   ],
+   "a": 0,
+   "s": "pattern scale on a garment: the size of a print relative to the body and the cut. The other options describe drape of a fabric, fabric weight, the purpose of a garment.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Sustainable and local textile materials, natural dye sources refers to",
+   "o": [
+    "a textile produced with low harm to people and environment",
+    "the plants and minerals used to colour cloth locally",
+    "fibre recovered from waste and spun again",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 1,
+   "s": "natural dye sources: the plants and minerals used to colour cloth locally. The other options describe sustainable textile, a fabric finish, recycled fibre.",
+   "t": "Sustainable and local textile materials",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains block printing.",
+   "o": [
+    "the printing of cloth with carved blocks",
+    "a substance that fixes dye to the fibre",
+    "the colouring of fibre, yarn or cloth throughout",
+    "the patterning of cloth by wax resist before dyeing"
+   ],
+   "a": 0,
+   "s": "block printing: the printing of cloth with carved blocks. The other options describe dyeing, batik, a mordant.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Dyeing and printing of textiles, dyeing refers to",
+   "o": [
+    "the dyeing method used for indigo and similar colours",
+    "the printing of cloth through a stencilled mesh",
+    "the patterning of cloth by binding before dyeing",
+    "the colouring of fibre, yarn or cloth throughout"
+   ],
+   "a": 3,
+   "s": "dyeing: the colouring of fibre, yarn or cloth throughout. The other options describe tie and dye, vat dyeing, screen printing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "mercerising, as used in engineering drawing, means",
+   "o": [
+    "the treatment that slows the spread of fire in cloth",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the treatment that makes cloth resist water",
+    "a treatment given to cloth to change its handle or performance"
+   ],
+   "a": 1,
+   "s": "mercerising: the treatment of cotton with alkali to give lustre and strength. The other options describe a fabric finish, flame retardant finishing, water repellent finishing.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "climate and fabric choice is best described as",
+   "o": [
+    "the size of a print relative to the body and the cut",
+    "the heaviness of cloth, which suits it to particular garments",
+    "the matching of cloth to the heat and humidity of the place",
+    "the price per metre weighed against the quality"
+   ],
+   "a": 2,
+   "s": "climate and fabric choice: the matching of cloth to the heat and humidity of the place. The other options describe cost of a fabric, fabric weight, pattern scale on a garment.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines sampling for testing.",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the body that sets and enforces product standards in Nigeria",
+    "the taking of a representative piece from a lot",
+    "the written record of a test and its result"
+   ],
+   "a": 2,
+   "s": "sampling for testing: the taking of a representative piece from a lot. The other options describe a fabric finish, the Standards Organisation of Nigeria, test report.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes adire?",
+   "o": [
+    "fibre recovered from waste and spun again",
+    "the indigo resist dyed cloth of south western Nigeria",
+    "the handwoven Yoruba cloth, a local textile of high value",
+    "the plants and minerals used to colour cloth locally"
+   ],
+   "a": 1,
+   "s": "adire: the indigo resist dyed cloth of south western Nigeria. The other options describe aso oke, natural dye sources, recycled fibre.",
+   "t": "Sustainable and local textile materials",
+   "d": "medium"
+  },
+  {
+   "q": "a textile standard, as used in engineering drawing, means",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the taking of a representative piece from a lot",
+    "the treatment of cotton with alkali to give lustre and strength",
+    "the agreed specification a fabric must meet"
+   ],
+   "a": 3,
+   "s": "a textile standard: the agreed specification a fabric must meet. The other options describe mercerising, sampling for testing, a fabric finish.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines drape of a fabric.",
+   "o": [
+    "a treatment given to cloth to change its handle or performance",
+    "the heaviness of cloth, which suits it to particular garments",
+    "the way cloth falls and hangs on the body",
+    "the size of a print relative to the body and the cut"
+   ],
+   "a": 2,
+   "s": "drape of a fabric: the way cloth falls and hangs on the body. The other options describe fabric weight, pattern scale on a garment, a fabric finish.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means fibre recovered from waste and spun again?",
+   "o": [
+    "adire",
+    "aso oke",
+    "sustainable textile",
+    "recycled fibre"
+   ],
+   "a": 3,
+   "s": "recycled fibre: fibre recovered from waste and spun again.",
+   "t": "Sustainable and local textile materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a finish produced by physical action such as brushing or raising.",
+   "o": [
+    "flame retardant finishing",
+    "a fabric finish",
+    "calendering",
+    "a mechanical finish"
+   ],
+   "a": 3,
+   "s": "a mechanical finish: a finish produced by physical action such as brushing or raising.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the treatment that stops cloth clinging with static?",
+   "o": [
+    "calendering",
+    "anti static finishing",
+    "mercerising",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "anti static finishing: the treatment that stops cloth clinging with static.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "“the ability of a fabric to withstand rubbing” is the definition of",
+   "o": [
+    "dry cleaning",
+    "crease recovery",
+    "care labelling",
+    "abrasion resistance"
+   ],
+   "a": 3,
+   "s": "abrasion resistance: the ability of a fabric to withstand rubbing.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "“the heaviness of cloth, which suits it to particular garments” is the definition of",
+   "o": [
+    "climate and fabric choice",
+    "the purpose of a garment",
+    "fabric weight",
+    "pattern scale on a garment"
+   ],
+   "a": 2,
+   "s": "fabric weight: the heaviness of cloth, which suits it to particular garments.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the heat of water a fabric can safely take”",
+   "o": [
+    "wash temperature",
+    "abrasion resistance",
+    "care labelling",
+    "dry cleaning"
+   ],
+   "a": 0,
+   "s": "wash temperature: the heat of water a fabric can safely take.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the patterning of cloth by wax resist before dyeing” describes which of the following?",
+   "o": [
+    "a mordant",
+    "dyeing",
+    "screen printing",
+    "batik"
+   ],
+   "a": 3,
+   "s": "batik: the patterning of cloth by wax resist before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "“the body that sets and enforces product standards in Nigeria” is the definition of",
+   "o": [
+    "ISO textile standards",
+    "the Standards Organisation of Nigeria",
+    "test report",
+    "mercerising"
+   ],
+   "a": 1,
+   "s": "the Standards Organisation of Nigeria: the body that sets and enforces product standards in Nigeria.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the size of a print relative to the body and the cut” describes which of the following?",
+   "o": [
+    "fabric weight",
+    "a fabric finish",
+    "drape of a fabric",
+    "pattern scale on a garment"
+   ],
+   "a": 3,
+   "s": "pattern scale on a garment: the size of a print relative to the body and the cut.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the heaviness of cloth, which suits it to particular garments”",
+   "o": [
+    "climate and fabric choice",
+    "the purpose of a garment",
+    "fabric weight",
+    "pattern scale on a garment"
+   ],
+   "a": 2,
+   "s": "fabric weight: the heaviness of cloth, which suits it to particular garments.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the heat a fibre tolerates without damage.",
+   "o": [
+    "dry cleaning",
+    "crease recovery",
+    "ironing temperature",
+    "a fabric finish"
+   ],
+   "a": 2,
+   "s": "ironing temperature: the heat a fibre tolerates without damage.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "“a substance that fixes dye to the fibre” is the definition of",
+   "o": [
+    "tie and dye",
+    "block printing",
+    "vat dyeing",
+    "a mordant"
+   ],
+   "a": 3,
+   "s": "a mordant: a substance that fixes dye to the fibre.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the way cloth falls and hangs on the body” describes which of the following?",
+   "o": [
+    "drape of a fabric",
+    "cost of a fabric",
+    "a fabric finish",
+    "climate and fabric choice"
+   ],
+   "a": 0,
+   "s": "drape of a fabric: the way cloth falls and hangs on the body.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treatment that stops cloth clinging with static”",
+   "o": [
+    "a fabric finish",
+    "anti static finishing",
+    "calendering",
+    "sanforising"
+   ],
+   "a": 1,
+   "s": "anti static finishing: the treatment that stops cloth clinging with static.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the heat a fibre tolerates without damage” describes which of the following?",
+   "o": [
+    "dry cleaning",
+    "abrasion resistance",
+    "ironing temperature",
+    "a fabric finish"
+   ],
+   "a": 2,
+   "s": "ironing temperature: the heat a fibre tolerates without damage.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the body that sets and enforces product standards in Nigeria” describes which of the following?",
+   "o": [
+    "sampling for testing",
+    "ISO textile standards",
+    "the Standards Organisation of Nigeria",
+    "test report"
+   ],
+   "a": 2,
+   "s": "the Standards Organisation of Nigeria: the body that sets and enforces product standards in Nigeria.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the use it is made for, which decides the fabric chosen” describes which of the following?",
+   "o": [
+    "cost of a fabric",
+    "fabric weight",
+    "drape of a fabric",
+    "the purpose of a garment"
+   ],
+   "a": 3,
+   "s": "the purpose of a garment: the use it is made for, which decides the fabric chosen.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the dyeing method used for indigo and similar colours”",
+   "o": [
+    "dyeing",
+    "batik",
+    "screen printing",
+    "vat dyeing"
+   ],
+   "a": 3,
+   "s": "vat dyeing: the dyeing method used for indigo and similar colours.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "“the printing of cloth through a stencilled mesh” is the definition of",
+   "o": [
+    "tie and dye",
+    "dyeing",
+    "vat dyeing",
+    "screen printing"
+   ],
+   "a": 3,
+   "s": "screen printing: the printing of cloth through a stencilled mesh.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the colouring of fibre, yarn or cloth throughout” describes which of the following?",
+   "o": [
+    "block printing",
+    "a mordant",
+    "dyeing",
+    "tie and dye"
+   ],
+   "a": 2,
+   "s": "dyeing: the colouring of fibre, yarn or cloth throughout.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the patterning of cloth by binding before dyeing.",
+   "o": [
+    "screen printing",
+    "block printing",
+    "dyeing",
+    "tie and dye"
+   ],
+   "a": 3,
+   "s": "tie and dye: the patterning of cloth by binding before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the heaviness of cloth, which suits it to particular garments.",
+   "o": [
+    "pattern scale on a garment",
+    "fabric weight",
+    "the purpose of a garment",
+    "cost of a fabric"
+   ],
+   "a": 1,
+   "s": "fabric weight: the heaviness of cloth, which suits it to particular garments.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the printing of cloth with carved blocks”",
+   "o": [
+    "a mordant",
+    "screen printing",
+    "block printing",
+    "vat dyeing"
+   ],
+   "a": 2,
+   "s": "block printing: the printing of cloth with carved blocks.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the ability of a fabric to withstand rubbing?",
+   "o": [
+    "dry cleaning",
+    "wash temperature",
+    "crease recovery",
+    "abrasion resistance"
+   ],
+   "a": 3,
+   "s": "abrasion resistance: the ability of a fabric to withstand rubbing.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the symbols and words showing how a fabric should be washed and ironed?",
+   "o": [
+    "dry cleaning",
+    "care labelling",
+    "wash temperature",
+    "ironing temperature"
+   ],
+   "a": 1,
+   "s": "care labelling: the symbols and words showing how a fabric should be washed and ironed.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means cotton grown without synthetic pesticides?",
+   "o": [
+    "adire",
+    "a fabric finish",
+    "sustainable textile",
+    "organic cotton"
+   ],
+   "a": 3,
+   "s": "organic cotton: cotton grown without synthetic pesticides.",
+   "t": "Sustainable and local textile materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a textile produced with low harm to people and environment.",
+   "o": [
+    "sustainable textile",
+    "recycled fibre",
+    "aso oke",
+    "adire"
+   ],
+   "a": 0,
+   "s": "sustainable textile: a textile produced with low harm to people and environment.",
+   "t": "Sustainable and local textile materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the treatment of cotton with alkali to give lustre and strength.",
+   "o": [
+    "a fabric finish",
+    "sanforising",
+    "water repellent finishing",
+    "mercerising"
+   ],
+   "a": 3,
+   "s": "mercerising: the treatment of cotton with alkali to give lustre and strength.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the symbols and words showing how a fabric should be washed and ironed”",
+   "o": [
+    "care labelling",
+    "wash temperature",
+    "abrasion resistance",
+    "dry cleaning"
+   ],
+   "a": 0,
+   "s": "care labelling: the symbols and words showing how a fabric should be washed and ironed.",
+   "t": "Fabric performance and care",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the heaviness of cloth, which suits it to particular garments?",
+   "o": [
+    "a fabric finish",
+    "drape of a fabric",
+    "fabric weight",
+    "climate and fabric choice"
+   ],
+   "a": 2,
+   "s": "fabric weight: the heaviness of cloth, which suits it to particular garments.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the printing of cloth through a stencilled mesh”",
+   "o": [
+    "vat dyeing",
+    "screen printing",
+    "tie and dye",
+    "dyeing"
+   ],
+   "a": 1,
+   "s": "screen printing: the printing of cloth through a stencilled mesh.",
+   "t": "Dyeing and printing of textiles",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the treatment that slows the spread of fire in cloth.",
+   "o": [
+    "mercerising",
+    "flame retardant finishing",
+    "calendering",
+    "water repellent finishing"
+   ],
+   "a": 1,
+   "s": "flame retardant finishing: the treatment that slows the spread of fire in cloth.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the taking of a representative piece from a lot”",
+   "o": [
+    "sampling for testing",
+    "test report",
+    "the Standards Organisation of Nigeria",
+    "ISO textile standards"
+   ],
+   "a": 0,
+   "s": "sampling for testing: the taking of a representative piece from a lot.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pressing of cloth between rollers for smoothness”",
+   "o": [
+    "a mechanical finish",
+    "mercerising",
+    "a fabric finish",
+    "calendering"
+   ],
+   "a": 3,
+   "s": "calendering: the pressing of cloth between rollers for smoothness.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a treatment given to cloth to change its handle or performance?",
+   "o": [
+    "sanforising",
+    "mercerising",
+    "a fabric finish",
+    "flame retardant finishing"
+   ],
+   "a": 2,
+   "s": "a fabric finish: a treatment given to cloth to change its handle or performance.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the pressing of cloth between rollers for smoothness.",
+   "o": [
+    "calendering",
+    "flame retardant finishing",
+    "water repellent finishing",
+    "a mechanical finish"
+   ],
+   "a": 0,
+   "s": "calendering: the pressing of cloth between rollers for smoothness.",
+   "t": "Fabric finishing processes",
+   "d": "medium"
+  },
+  {
+   "q": "“the agreed specification a fabric must meet” is the definition of",
+   "o": [
+    "a textile standard",
+    "test report",
+    "the Standards Organisation of Nigeria",
+    "ISO textile standards"
+   ],
+   "a": 0,
+   "s": "a textile standard: the agreed specification a fabric must meet.",
+   "t": "Textile testing standards",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the use it is made for, which decides the fabric chosen.",
+   "o": [
+    "pattern scale on a garment",
+    "a fabric finish",
+    "the purpose of a garment",
+    "cost of a fabric"
+   ],
+   "a": 2,
+   "s": "the purpose of a garment: the use it is made for, which decides the fabric chosen.",
+   "t": "Selection of fabrics for garments",
+   "d": "medium"
+  },
+  {
+   "q": "“the treatment that slows the spread of fire in cloth” is the definition of",
+   "o": [
+    "flame retardant finishing",
+    "mercerising",
+    "calendering",
+    "water repellent finishing"
+   ],
+   "a": 0,
+   "s": "flame retardant finishing: the treatment that slows the spread of fire in cloth.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the patterning of cloth by binding before dyeing?",
+   "o": [
+    "screen printing",
+    "dyeing",
+    "a mordant",
+    "tie and dye"
+   ],
+   "a": 3,
+   "s": "tie and dye: the patterning of cloth by binding before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the treatment that makes cloth resist water.",
+   "o": [
+    "a fabric finish",
+    "a mechanical finish",
+    "water repellent finishing",
+    "sanforising"
+   ],
+   "a": 2,
+   "s": "water repellent finishing: the treatment that makes cloth resist water.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the taking of a representative piece from a lot” is the definition of",
+   "o": [
+    "ISO textile standards",
+    "sampling for testing",
+    "test report",
+    "mercerising"
+   ],
+   "a": 1,
+   "s": "sampling for testing: the taking of a representative piece from a lot.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the body that sets and enforces product standards in Nigeria?",
+   "o": [
+    "test report",
+    "ISO textile standards",
+    "sampling for testing",
+    "the Standards Organisation of Nigeria"
+   ],
+   "a": 3,
+   "s": "the Standards Organisation of Nigeria: the body that sets and enforces product standards in Nigeria.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the price per metre weighed against the quality?",
+   "o": [
+    "drape of a fabric",
+    "fabric weight",
+    "cost of a fabric",
+    "pattern scale on a garment"
+   ],
+   "a": 2,
+   "s": "cost of a fabric: the price per metre weighed against the quality.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ability of cloth to return to shape after folding” is the definition of",
+   "o": [
+    "a fabric finish",
+    "crease recovery",
+    "care labelling",
+    "dry cleaning"
+   ],
+   "a": 1,
+   "s": "crease recovery: the ability of cloth to return to shape after folding.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "“the treatment that makes cloth resist water” is the definition of",
+   "o": [
+    "a mechanical finish",
+    "a fabric finish",
+    "water repellent finishing",
+    "mercerising"
+   ],
+   "a": 2,
+   "s": "water repellent finishing: the treatment that makes cloth resist water.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the handwoven Yoruba cloth, a local textile of high value” describes which of the following?",
+   "o": [
+    "recycled fibre",
+    "aso oke",
+    "adire",
+    "natural dye sources"
+   ],
+   "a": 1,
+   "s": "aso oke: the handwoven Yoruba cloth, a local textile of high value.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the heaviness of cloth, which suits it to particular garments” describes which of the following?",
+   "o": [
+    "a fabric finish",
+    "fabric weight",
+    "drape of a fabric",
+    "pattern scale on a garment"
+   ],
+   "a": 1,
+   "s": "fabric weight: the heaviness of cloth, which suits it to particular garments.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the patterning of cloth by binding before dyeing”",
+   "o": [
+    "tie and dye",
+    "dyeing",
+    "a mordant",
+    "batik"
+   ],
+   "a": 0,
+   "s": "tie and dye: the patterning of cloth by binding before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "“the indigo resist dyed cloth of south western Nigeria” is the definition of",
+   "o": [
+    "recycled fibre",
+    "adire",
+    "natural dye sources",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "adire: the indigo resist dyed cloth of south western Nigeria.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the printing of cloth through a stencilled mesh” describes which of the following?",
+   "o": [
+    "screen printing",
+    "dyeing",
+    "block printing",
+    "tie and dye"
+   ],
+   "a": 0,
+   "s": "screen printing: the printing of cloth through a stencilled mesh.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the dyeing method used for indigo and similar colours.",
+   "o": [
+    "batik",
+    "screen printing",
+    "dyeing",
+    "vat dyeing"
+   ],
+   "a": 3,
+   "s": "vat dyeing: the dyeing method used for indigo and similar colours.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a substance that fixes dye to the fibre”",
+   "o": [
+    "vat dyeing",
+    "batik",
+    "a mordant",
+    "block printing"
+   ],
+   "a": 2,
+   "s": "a mordant: a substance that fixes dye to the fibre.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the patterning of cloth by wax resist before dyeing.",
+   "o": [
+    "dyeing",
+    "vat dyeing",
+    "batik",
+    "screen printing"
+   ],
+   "a": 2,
+   "s": "batik: the patterning of cloth by wax resist before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "“the treatment of cotton with alkali to give lustre and strength” is the definition of",
+   "o": [
+    "a mechanical finish",
+    "mercerising",
+    "calendering",
+    "water repellent finishing"
+   ],
+   "a": 1,
+   "s": "mercerising: the treatment of cotton with alkali to give lustre and strength.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the written record of a test and its result” is the definition of",
+   "o": [
+    "a fabric finish",
+    "sampling for testing",
+    "a textile standard",
+    "test report"
+   ],
+   "a": 3,
+   "s": "test report: the written record of a test and its result.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the taking of a representative piece from a lot?",
+   "o": [
+    "ISO textile standards",
+    "sampling for testing",
+    "test report",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "sampling for testing: the taking of a representative piece from a lot.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treatment that makes cloth resist water”",
+   "o": [
+    "a mechanical finish",
+    "sanforising",
+    "water repellent finishing",
+    "mercerising"
+   ],
+   "a": 2,
+   "s": "water repellent finishing: the treatment that makes cloth resist water.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the colouring of fibre, yarn or cloth throughout.",
+   "o": [
+    "block printing",
+    "screen printing",
+    "dyeing",
+    "batik"
+   ],
+   "a": 2,
+   "s": "dyeing: the colouring of fibre, yarn or cloth throughout.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "“the treatment that reduces shrinkage in cotton cloth” is the definition of",
+   "o": [
+    "sanforising",
+    "flame retardant finishing",
+    "calendering",
+    "a fabric finish"
+   ],
+   "a": 0,
+   "s": "sanforising: the treatment that reduces shrinkage in cotton cloth.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the price per metre weighed against the quality” describes which of the following?",
+   "o": [
+    "pattern scale on a garment",
+    "drape of a fabric",
+    "climate and fabric choice",
+    "cost of a fabric"
+   ],
+   "a": 3,
+   "s": "cost of a fabric: the price per metre weighed against the quality.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "“cotton grown without synthetic pesticides” is the definition of",
+   "o": [
+    "sustainable textile",
+    "natural dye sources",
+    "adire",
+    "organic cotton"
+   ],
+   "a": 3,
+   "s": "organic cotton: cotton grown without synthetic pesticides.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the printing of cloth with carved blocks?",
+   "o": [
+    "screen printing",
+    "dyeing",
+    "vat dyeing",
+    "block printing"
+   ],
+   "a": 3,
+   "s": "block printing: the printing of cloth with carved blocks.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the plants and minerals used to colour cloth locally.",
+   "o": [
+    "sustainable textile",
+    "natural dye sources",
+    "aso oke",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "natural dye sources: the plants and minerals used to colour cloth locally.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the size of a print relative to the body and the cut?",
+   "o": [
+    "a fabric finish",
+    "pattern scale on a garment",
+    "the purpose of a garment",
+    "drape of a fabric"
+   ],
+   "a": 1,
+   "s": "pattern scale on a garment: the size of a print relative to the body and the cut.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "“a finish produced by physical action such as brushing or raising” is the definition of",
+   "o": [
+    "sanforising",
+    "water repellent finishing",
+    "a mechanical finish",
+    "calendering"
+   ],
+   "a": 2,
+   "s": "a mechanical finish: a finish produced by physical action such as brushing or raising.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the plants and minerals used to colour cloth locally” describes which of the following?",
+   "o": [
+    "adire",
+    "sustainable textile",
+    "recycled fibre",
+    "natural dye sources"
+   ],
+   "a": 3,
+   "s": "natural dye sources: the plants and minerals used to colour cloth locally.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“the cleaning of cloth with solvents rather than water” is the definition of",
+   "o": [
+    "a fabric finish",
+    "abrasion resistance",
+    "dry cleaning",
+    "wash temperature"
+   ],
+   "a": 2,
+   "s": "dry cleaning: the cleaning of cloth with solvents rather than water.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the agreed specification a fabric must meet”",
+   "o": [
+    "a textile standard",
+    "sampling for testing",
+    "ISO textile standards",
+    "test report"
+   ],
+   "a": 0,
+   "s": "a textile standard: the agreed specification a fabric must meet.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the indigo resist dyed cloth of south western Nigeria” describes which of the following?",
+   "o": [
+    "aso oke",
+    "organic cotton",
+    "adire",
+    "sustainable textile"
+   ],
+   "a": 2,
+   "s": "adire: the indigo resist dyed cloth of south western Nigeria.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the size of a print relative to the body and the cut”",
+   "o": [
+    "climate and fabric choice",
+    "pattern scale on a garment",
+    "drape of a fabric",
+    "fabric weight"
+   ],
+   "a": 1,
+   "s": "pattern scale on a garment: the size of a print relative to the body and the cut.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "“the patterning of cloth by binding before dyeing” is the definition of",
+   "o": [
+    "dyeing",
+    "a mordant",
+    "tie and dye",
+    "block printing"
+   ],
+   "a": 2,
+   "s": "tie and dye: the patterning of cloth by binding before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ability of a fabric to withstand rubbing.",
+   "o": [
+    "a fabric finish",
+    "ironing temperature",
+    "wash temperature",
+    "abrasion resistance"
+   ],
+   "a": 3,
+   "s": "abrasion resistance: the ability of a fabric to withstand rubbing.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the international specifications for fibre and fabric testing” describes which of the following?",
+   "o": [
+    "a fabric finish",
+    "ISO textile standards",
+    "sampling for testing",
+    "a textile standard"
+   ],
+   "a": 1,
+   "s": "ISO textile standards: the international specifications for fibre and fabric testing.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the dyeing method used for indigo and similar colours” describes which of the following?",
+   "o": [
+    "batik",
+    "vat dyeing",
+    "tie and dye",
+    "a mordant"
+   ],
+   "a": 1,
+   "s": "vat dyeing: the dyeing method used for indigo and similar colours.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the heat a fibre tolerates without damage?",
+   "o": [
+    "dry cleaning",
+    "ironing temperature",
+    "care labelling",
+    "wash temperature"
+   ],
+   "a": 1,
+   "s": "ironing temperature: the heat a fibre tolerates without damage.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the handwoven Yoruba cloth, a local textile of high value.",
+   "o": [
+    "adire",
+    "sustainable textile",
+    "aso oke",
+    "organic cotton"
+   ],
+   "a": 2,
+   "s": "aso oke: the handwoven Yoruba cloth, a local textile of high value.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“the price per metre weighed against the quality” is the definition of",
+   "o": [
+    "drape of a fabric",
+    "fabric weight",
+    "a fabric finish",
+    "cost of a fabric"
+   ],
+   "a": 3,
+   "s": "cost of a fabric: the price per metre weighed against the quality.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the agreed specification a fabric must meet” describes which of the following?",
+   "o": [
+    "the Standards Organisation of Nigeria",
+    "test report",
+    "mercerising",
+    "a textile standard"
+   ],
+   "a": 3,
+   "s": "a textile standard: the agreed specification a fabric must meet.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the heat of water a fabric can safely take?",
+   "o": [
+    "wash temperature",
+    "abrasion resistance",
+    "care labelling",
+    "dry cleaning"
+   ],
+   "a": 0,
+   "s": "wash temperature: the heat of water a fabric can safely take.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ability of cloth to return to shape after folding” describes which of the following?",
+   "o": [
+    "a fabric finish",
+    "care labelling",
+    "crease recovery",
+    "dry cleaning"
+   ],
+   "a": 2,
+   "s": "crease recovery: the ability of cloth to return to shape after folding.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "“a textile produced with low harm to people and environment” is the definition of",
+   "o": [
+    "sustainable textile",
+    "organic cotton",
+    "adire",
+    "aso oke"
+   ],
+   "a": 0,
+   "s": "sustainable textile: a textile produced with low harm to people and environment.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the cleaning of cloth with solvents rather than water” describes which of the following?",
+   "o": [
+    "a fabric finish",
+    "wash temperature",
+    "dry cleaning",
+    "ironing temperature"
+   ],
+   "a": 2,
+   "s": "dry cleaning: the cleaning of cloth with solvents rather than water.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "“the heat a fibre tolerates without damage” is the definition of",
+   "o": [
+    "dry cleaning",
+    "ironing temperature",
+    "abrasion resistance",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "ironing temperature: the heat a fibre tolerates without damage.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "“the colouring of fibre, yarn or cloth throughout” is the definition of",
+   "o": [
+    "batik",
+    "a mordant",
+    "dyeing",
+    "vat dyeing"
+   ],
+   "a": 2,
+   "s": "dyeing: the colouring of fibre, yarn or cloth throughout.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a textile produced with low harm to people and environment” describes which of the following?",
+   "o": [
+    "sustainable textile",
+    "organic cotton",
+    "recycled fibre",
+    "adire"
+   ],
+   "a": 0,
+   "s": "sustainable textile: a textile produced with low harm to people and environment.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the pressing of cloth between rollers for smoothness” describes which of the following?",
+   "o": [
+    "mercerising",
+    "sanforising",
+    "calendering",
+    "water repellent finishing"
+   ],
+   "a": 2,
+   "s": "calendering: the pressing of cloth between rollers for smoothness.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability of cloth to return to shape after folding”",
+   "o": [
+    "abrasion resistance",
+    "crease recovery",
+    "ironing temperature",
+    "wash temperature"
+   ],
+   "a": 1,
+   "s": "crease recovery: the ability of cloth to return to shape after folding.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the treatment of cotton with alkali to give lustre and strength?",
+   "o": [
+    "a fabric finish",
+    "flame retardant finishing",
+    "water repellent finishing",
+    "mercerising"
+   ],
+   "a": 3,
+   "s": "mercerising: the treatment of cotton with alkali to give lustre and strength.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the handwoven Yoruba cloth, a local textile of high value?",
+   "o": [
+    "aso oke",
+    "sustainable textile",
+    "adire",
+    "recycled fibre"
+   ],
+   "a": 0,
+   "s": "aso oke: the handwoven Yoruba cloth, a local textile of high value.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“the plants and minerals used to colour cloth locally” is the definition of",
+   "o": [
+    "aso oke",
+    "recycled fibre",
+    "a fabric finish",
+    "natural dye sources"
+   ],
+   "a": 3,
+   "s": "natural dye sources: the plants and minerals used to colour cloth locally.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the matching of cloth to the heat and humidity of the place” describes which of the following?",
+   "o": [
+    "pattern scale on a garment",
+    "climate and fabric choice",
+    "fabric weight",
+    "drape of a fabric"
+   ],
+   "a": 1,
+   "s": "climate and fabric choice: the matching of cloth to the heat and humidity of the place.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the treatment that reduces shrinkage in cotton cloth” describes which of the following?",
+   "o": [
+    "calendering",
+    "sanforising",
+    "flame retardant finishing",
+    "a mechanical finish"
+   ],
+   "a": 1,
+   "s": "sanforising: the treatment that reduces shrinkage in cotton cloth.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the patterning of cloth by binding before dyeing” describes which of the following?",
+   "o": [
+    "dyeing",
+    "block printing",
+    "screen printing",
+    "tie and dye"
+   ],
+   "a": 3,
+   "s": "tie and dye: the patterning of cloth by binding before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the treatment that stops cloth clinging with static.",
+   "o": [
+    "mercerising",
+    "anti static finishing",
+    "sanforising",
+    "calendering"
+   ],
+   "a": 1,
+   "s": "anti static finishing: the treatment that stops cloth clinging with static.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the price per metre weighed against the quality”",
+   "o": [
+    "pattern scale on a garment",
+    "cost of a fabric",
+    "the purpose of a garment",
+    "fabric weight"
+   ],
+   "a": 1,
+   "s": "cost of a fabric: the price per metre weighed against the quality.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "“the heat of water a fabric can safely take” is the definition of",
+   "o": [
+    "ironing temperature",
+    "dry cleaning",
+    "wash temperature",
+    "care labelling"
+   ],
+   "a": 2,
+   "s": "wash temperature: the heat of water a fabric can safely take.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "“the treatment that stops cloth clinging with static” is the definition of",
+   "o": [
+    "sanforising",
+    "anti static finishing",
+    "flame retardant finishing",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "anti static finishing: the treatment that stops cloth clinging with static.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the size of a print relative to the body and the cut.",
+   "o": [
+    "the purpose of a garment",
+    "pattern scale on a garment",
+    "a fabric finish",
+    "cost of a fabric"
+   ],
+   "a": 1,
+   "s": "pattern scale on a garment: the size of a print relative to the body and the cut.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "“a treatment given to cloth to change its handle or performance” is the definition of",
+   "o": [
+    "calendering",
+    "a fabric finish",
+    "mercerising",
+    "flame retardant finishing"
+   ],
+   "a": 1,
+   "s": "a fabric finish: a treatment given to cloth to change its handle or performance.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the treatment that reduces shrinkage in cotton cloth?",
+   "o": [
+    "mercerising",
+    "sanforising",
+    "a fabric finish",
+    "flame retardant finishing"
+   ],
+   "a": 1,
+   "s": "sanforising: the treatment that reduces shrinkage in cotton cloth.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the matching of cloth to the heat and humidity of the place?",
+   "o": [
+    "climate and fabric choice",
+    "cost of a fabric",
+    "a fabric finish",
+    "pattern scale on a garment"
+   ],
+   "a": 0,
+   "s": "climate and fabric choice: the matching of cloth to the heat and humidity of the place.",
+   "t": "Selection of fabrics for garments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a treatment given to cloth to change its handle or performance”",
+   "o": [
+    "sanforising",
+    "flame retardant finishing",
+    "mercerising",
+    "a fabric finish"
+   ],
+   "a": 3,
+   "s": "a fabric finish: a treatment given to cloth to change its handle or performance.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a finish produced by physical action such as brushing or raising”",
+   "o": [
+    "flame retardant finishing",
+    "a fabric finish",
+    "a mechanical finish",
+    "water repellent finishing"
+   ],
+   "a": 2,
+   "s": "a mechanical finish: a finish produced by physical action such as brushing or raising.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the international specifications for fibre and fabric testing.",
+   "o": [
+    "mercerising",
+    "ISO textile standards",
+    "the Standards Organisation of Nigeria",
+    "test report"
+   ],
+   "a": 1,
+   "s": "ISO textile standards: the international specifications for fibre and fabric testing.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the treatment that makes cloth resist water” describes which of the following?",
+   "o": [
+    "mercerising",
+    "calendering",
+    "water repellent finishing",
+    "a mechanical finish"
+   ],
+   "a": 2,
+   "s": "water repellent finishing: the treatment that makes cloth resist water.",
+   "t": "Fabric finishing processes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the plants and minerals used to colour cloth locally?",
+   "o": [
+    "organic cotton",
+    "adire",
+    "natural dye sources",
+    "recycled fibre"
+   ],
+   "a": 2,
+   "s": "natural dye sources: the plants and minerals used to colour cloth locally.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the symbols and words showing how a fabric should be washed and ironed” describes which of the following?",
+   "o": [
+    "dry cleaning",
+    "care labelling",
+    "a fabric finish",
+    "ironing temperature"
+   ],
+   "a": 1,
+   "s": "care labelling: the symbols and words showing how a fabric should be washed and ironed.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a textile produced with low harm to people and environment?",
+   "o": [
+    "aso oke",
+    "a fabric finish",
+    "recycled fibre",
+    "sustainable textile"
+   ],
+   "a": 3,
+   "s": "sustainable textile: a textile produced with low harm to people and environment.",
+   "t": "Sustainable and local textile materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the body that sets and enforces product standards in Nigeria”",
+   "o": [
+    "ISO textile standards",
+    "test report",
+    "sampling for testing",
+    "the Standards Organisation of Nigeria"
+   ],
+   "a": 3,
+   "s": "the Standards Organisation of Nigeria: the body that sets and enforces product standards in Nigeria.",
+   "t": "Textile testing standards",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the cleaning of cloth with solvents rather than water?",
+   "o": [
+    "crease recovery",
+    "ironing temperature",
+    "wash temperature",
+    "dry cleaning"
+   ],
+   "a": 3,
+   "s": "dry cleaning: the cleaning of cloth with solvents rather than water.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a substance that fixes dye to the fibre” describes which of the following?",
+   "o": [
+    "tie and dye",
+    "vat dyeing",
+    "a mordant",
+    "block printing"
+   ],
+   "a": 2,
+   "s": "a mordant: a substance that fixes dye to the fibre.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the cleaning of cloth with solvents rather than water”",
+   "o": [
+    "wash temperature",
+    "crease recovery",
+    "abrasion resistance",
+    "dry cleaning"
+   ],
+   "a": 3,
+   "s": "dry cleaning: the cleaning of cloth with solvents rather than water.",
+   "t": "Fabric performance and care",
+   "d": "difficult"
+  },
+  {
+   "q": "“the printing of cloth with carved blocks” is the definition of",
+   "o": [
+    "block printing",
+    "batik",
+    "vat dyeing",
+    "tie and dye"
+   ],
+   "a": 0,
+   "s": "block printing: the printing of cloth with carved blocks.",
+   "t": "Dyeing and printing of textiles",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the matching of cloth to the heat and humidity of the place”",
+   "o": [
+    "fabric weight",
+    "drape of a fabric",
+    "climate and fabric choice",
+    "a fabric finish"
+   ],
+   "a": 2,
+   "s": "climate and fabric choice: the matching of cloth to the heat and humidity of the place.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “fibre recovered from waste and spun again” describes which of the following?",
+   "o": [
+    "aso oke",
+    "recycled fibre",
+    "natural dye sources",
+    "organic cotton"
+   ],
+   "a": 1,
+   "s": "recycled fibre: fibre recovered from waste and spun again.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the body that sets and enforces product standards in Nigeria.",
+   "o": [
+    "mercerising",
+    "the Standards Organisation of Nigeria",
+    "a fabric finish",
+    "test report"
+   ],
+   "a": 1,
+   "s": "the Standards Organisation of Nigeria: the body that sets and enforces product standards in Nigeria.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the taking of a representative piece from a lot.",
+   "o": [
+    "sampling for testing",
+    "a fabric finish",
+    "ISO textile standards",
+    "mercerising"
+   ],
+   "a": 0,
+   "s": "sampling for testing: the taking of a representative piece from a lot.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the printing of cloth through a stencilled mesh.",
+   "o": [
+    "screen printing",
+    "batik",
+    "tie and dye",
+    "a mordant"
+   ],
+   "a": 0,
+   "s": "screen printing: the printing of cloth through a stencilled mesh.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the plants and minerals used to colour cloth locally”",
+   "o": [
+    "sustainable textile",
+    "organic cotton",
+    "natural dye sources",
+    "a fabric finish"
+   ],
+   "a": 2,
+   "s": "natural dye sources: the plants and minerals used to colour cloth locally.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the way cloth falls and hangs on the body?",
+   "o": [
+    "drape of a fabric",
+    "pattern scale on a garment",
+    "a fabric finish",
+    "cost of a fabric"
+   ],
+   "a": 0,
+   "s": "drape of a fabric: the way cloth falls and hangs on the body.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “cotton grown without synthetic pesticides”",
+   "o": [
+    "adire",
+    "sustainable textile",
+    "organic cotton",
+    "recycled fibre"
+   ],
+   "a": 2,
+   "s": "organic cotton: cotton grown without synthetic pesticides.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the written record of a test and its result.",
+   "o": [
+    "test report",
+    "sampling for testing",
+    "the Standards Organisation of Nigeria",
+    "ISO textile standards"
+   ],
+   "a": 0,
+   "s": "test report: the written record of a test and its result.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a treatment given to cloth to change its handle or performance.",
+   "o": [
+    "a fabric finish",
+    "a mechanical finish",
+    "water repellent finishing",
+    "flame retardant finishing"
+   ],
+   "a": 0,
+   "s": "a fabric finish: a treatment given to cloth to change its handle or performance.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the written record of a test and its result” describes which of the following?",
+   "o": [
+    "a textile standard",
+    "a fabric finish",
+    "test report",
+    "sampling for testing"
+   ],
+   "a": 2,
+   "s": "test report: the written record of a test and its result.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the heat of water a fabric can safely take.",
+   "o": [
+    "care labelling",
+    "dry cleaning",
+    "abrasion resistance",
+    "wash temperature"
+   ],
+   "a": 3,
+   "s": "wash temperature: the heat of water a fabric can safely take.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the colouring of fibre, yarn or cloth throughout?",
+   "o": [
+    "a mordant",
+    "vat dyeing",
+    "block printing",
+    "dyeing"
+   ],
+   "a": 3,
+   "s": "dyeing: the colouring of fibre, yarn or cloth throughout.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "“fibre recovered from waste and spun again” is the definition of",
+   "o": [
+    "organic cotton",
+    "aso oke",
+    "sustainable textile",
+    "recycled fibre"
+   ],
+   "a": 3,
+   "s": "recycled fibre: fibre recovered from waste and spun again.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ability of a fabric to withstand rubbing” describes which of the following?",
+   "o": [
+    "a fabric finish",
+    "wash temperature",
+    "abrasion resistance",
+    "ironing temperature"
+   ],
+   "a": 2,
+   "s": "abrasion resistance: the ability of a fabric to withstand rubbing.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the taking of a representative piece from a lot” describes which of the following?",
+   "o": [
+    "ISO textile standards",
+    "sampling for testing",
+    "the Standards Organisation of Nigeria",
+    "test report"
+   ],
+   "a": 1,
+   "s": "sampling for testing: the taking of a representative piece from a lot.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the ability of cloth to return to shape after folding.",
+   "o": [
+    "dry cleaning",
+    "wash temperature",
+    "abrasion resistance",
+    "crease recovery"
+   ],
+   "a": 3,
+   "s": "crease recovery: the ability of cloth to return to shape after folding.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the treatment that stops cloth clinging with static” describes which of the following?",
+   "o": [
+    "flame retardant finishing",
+    "anti static finishing",
+    "a fabric finish",
+    "mercerising"
+   ],
+   "a": 1,
+   "s": "anti static finishing: the treatment that stops cloth clinging with static.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a finish produced by physical action such as brushing or raising?",
+   "o": [
+    "a mechanical finish",
+    "sanforising",
+    "flame retardant finishing",
+    "a fabric finish"
+   ],
+   "a": 0,
+   "s": "a mechanical finish: a finish produced by physical action such as brushing or raising.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as cotton grown without synthetic pesticides.",
+   "o": [
+    "sustainable textile",
+    "organic cotton",
+    "aso oke",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "organic cotton: cotton grown without synthetic pesticides.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the price per metre weighed against the quality.",
+   "o": [
+    "pattern scale on a garment",
+    "fabric weight",
+    "a fabric finish",
+    "cost of a fabric"
+   ],
+   "a": 3,
+   "s": "cost of a fabric: the price per metre weighed against the quality.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a substance that fixes dye to the fibre.",
+   "o": [
+    "block printing",
+    "screen printing",
+    "a mordant",
+    "dyeing"
+   ],
+   "a": 2,
+   "s": "a mordant: a substance that fixes dye to the fibre.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the treatment that slows the spread of fire in cloth?",
+   "o": [
+    "water repellent finishing",
+    "a mechanical finish",
+    "flame retardant finishing",
+    "a fabric finish"
+   ],
+   "a": 2,
+   "s": "flame retardant finishing: the treatment that slows the spread of fire in cloth.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the patterning of cloth by wax resist before dyeing”",
+   "o": [
+    "tie and dye",
+    "screen printing",
+    "batik",
+    "a mordant"
+   ],
+   "a": 2,
+   "s": "batik: the patterning of cloth by wax resist before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “fibre recovered from waste and spun again”",
+   "o": [
+    "recycled fibre",
+    "natural dye sources",
+    "sustainable textile",
+    "a fabric finish"
+   ],
+   "a": 0,
+   "s": "recycled fibre: fibre recovered from waste and spun again.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the treatment of cotton with alkali to give lustre and strength” describes which of the following?",
+   "o": [
+    "mercerising",
+    "a mechanical finish",
+    "water repellent finishing",
+    "flame retardant finishing"
+   ],
+   "a": 0,
+   "s": "mercerising: the treatment of cotton with alkali to give lustre and strength.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treatment that slows the spread of fire in cloth”",
+   "o": [
+    "a mechanical finish",
+    "a fabric finish",
+    "sanforising",
+    "flame retardant finishing"
+   ],
+   "a": 3,
+   "s": "flame retardant finishing: the treatment that slows the spread of fire in cloth.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the symbols and words showing how a fabric should be washed and ironed” is the definition of",
+   "o": [
+    "care labelling",
+    "wash temperature",
+    "a fabric finish",
+    "ironing temperature"
+   ],
+   "a": 0,
+   "s": "care labelling: the symbols and words showing how a fabric should be washed and ironed.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the international specifications for fibre and fabric testing?",
+   "o": [
+    "ISO textile standards",
+    "mercerising",
+    "a textile standard",
+    "test report"
+   ],
+   "a": 0,
+   "s": "ISO textile standards: the international specifications for fibre and fabric testing.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a treatment given to cloth to change its handle or performance” describes which of the following?",
+   "o": [
+    "calendering",
+    "a fabric finish",
+    "a mechanical finish",
+    "sanforising"
+   ],
+   "a": 1,
+   "s": "a fabric finish: a treatment given to cloth to change its handle or performance.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treatment that reduces shrinkage in cotton cloth”",
+   "o": [
+    "calendering",
+    "sanforising",
+    "a mechanical finish",
+    "flame retardant finishing"
+   ],
+   "a": 1,
+   "s": "sanforising: the treatment that reduces shrinkage in cotton cloth.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the handwoven Yoruba cloth, a local textile of high value” is the definition of",
+   "o": [
+    "organic cotton",
+    "aso oke",
+    "adire",
+    "natural dye sources"
+   ],
+   "a": 1,
+   "s": "aso oke: the handwoven Yoruba cloth, a local textile of high value.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the printing of cloth through a stencilled mesh?",
+   "o": [
+    "dyeing",
+    "vat dyeing",
+    "screen printing",
+    "batik"
+   ],
+   "a": 2,
+   "s": "screen printing: the printing of cloth through a stencilled mesh.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the size of a print relative to the body and the cut” is the definition of",
+   "o": [
+    "a fabric finish",
+    "drape of a fabric",
+    "climate and fabric choice",
+    "pattern scale on a garment"
+   ],
+   "a": 3,
+   "s": "pattern scale on a garment: the size of a print relative to the body and the cut.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the handwoven Yoruba cloth, a local textile of high value”",
+   "o": [
+    "natural dye sources",
+    "a fabric finish",
+    "aso oke",
+    "adire"
+   ],
+   "a": 2,
+   "s": "aso oke: the handwoven Yoruba cloth, a local textile of high value.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the pressing of cloth between rollers for smoothness” is the definition of",
+   "o": [
+    "a fabric finish",
+    "water repellent finishing",
+    "flame retardant finishing",
+    "calendering"
+   ],
+   "a": 3,
+   "s": "calendering: the pressing of cloth between rollers for smoothness.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the international specifications for fibre and fabric testing”",
+   "o": [
+    "the Standards Organisation of Nigeria",
+    "ISO textile standards",
+    "sampling for testing",
+    "a textile standard"
+   ],
+   "a": 1,
+   "s": "ISO textile standards: the international specifications for fibre and fabric testing.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a finish produced by physical action such as brushing or raising” describes which of the following?",
+   "o": [
+    "flame retardant finishing",
+    "a mechanical finish",
+    "a fabric finish",
+    "calendering"
+   ],
+   "a": 1,
+   "s": "a mechanical finish: a finish produced by physical action such as brushing or raising.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the treatment that makes cloth resist water?",
+   "o": [
+    "water repellent finishing",
+    "sanforising",
+    "mercerising",
+    "a fabric finish"
+   ],
+   "a": 0,
+   "s": "water repellent finishing: the treatment that makes cloth resist water.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “cotton grown without synthetic pesticides” describes which of the following?",
+   "o": [
+    "a fabric finish",
+    "aso oke",
+    "organic cotton",
+    "natural dye sources"
+   ],
+   "a": 2,
+   "s": "organic cotton: cotton grown without synthetic pesticides.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the way cloth falls and hangs on the body” is the definition of",
+   "o": [
+    "fabric weight",
+    "drape of a fabric",
+    "the purpose of a garment",
+    "pattern scale on a garment"
+   ],
+   "a": 1,
+   "s": "drape of a fabric: the way cloth falls and hangs on the body.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the printing of cloth with carved blocks” describes which of the following?",
+   "o": [
+    "block printing",
+    "dyeing",
+    "vat dyeing",
+    "screen printing"
+   ],
+   "a": 0,
+   "s": "block printing: the printing of cloth with carved blocks.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability of a fabric to withstand rubbing”",
+   "o": [
+    "wash temperature",
+    "crease recovery",
+    "care labelling",
+    "abrasion resistance"
+   ],
+   "a": 3,
+   "s": "abrasion resistance: the ability of a fabric to withstand rubbing.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the symbols and words showing how a fabric should be washed and ironed.",
+   "o": [
+    "wash temperature",
+    "ironing temperature",
+    "dry cleaning",
+    "care labelling"
+   ],
+   "a": 3,
+   "s": "care labelling: the symbols and words showing how a fabric should be washed and ironed.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the matching of cloth to the heat and humidity of the place.",
+   "o": [
+    "drape of a fabric",
+    "climate and fabric choice",
+    "the purpose of a garment",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "climate and fabric choice: the matching of cloth to the heat and humidity of the place.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the treatment that slows the spread of fire in cloth” describes which of the following?",
+   "o": [
+    "flame retardant finishing",
+    "water repellent finishing",
+    "a mechanical finish",
+    "a fabric finish"
+   ],
+   "a": 0,
+   "s": "flame retardant finishing: the treatment that slows the spread of fire in cloth.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the indigo resist dyed cloth of south western Nigeria”",
+   "o": [
+    "recycled fibre",
+    "a fabric finish",
+    "sustainable textile",
+    "adire"
+   ],
+   "a": 3,
+   "s": "adire: the indigo resist dyed cloth of south western Nigeria.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the printing of cloth with carved blocks.",
+   "o": [
+    "a mordant",
+    "dyeing",
+    "block printing",
+    "batik"
+   ],
+   "a": 2,
+   "s": "block printing: the printing of cloth with carved blocks.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use it is made for, which decides the fabric chosen” is the definition of",
+   "o": [
+    "cost of a fabric",
+    "climate and fabric choice",
+    "the purpose of a garment",
+    "fabric weight"
+   ],
+   "a": 2,
+   "s": "the purpose of a garment: the use it is made for, which decides the fabric chosen.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the matching of cloth to the heat and humidity of the place” is the definition of",
+   "o": [
+    "pattern scale on a garment",
+    "cost of a fabric",
+    "a fabric finish",
+    "climate and fabric choice"
+   ],
+   "a": 3,
+   "s": "climate and fabric choice: the matching of cloth to the heat and humidity of the place.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the way cloth falls and hangs on the body.",
+   "o": [
+    "drape of a fabric",
+    "the purpose of a garment",
+    "fabric weight",
+    "a fabric finish"
+   ],
+   "a": 0,
+   "s": "drape of a fabric: the way cloth falls and hangs on the body.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use it is made for, which decides the fabric chosen?",
+   "o": [
+    "pattern scale on a garment",
+    "the purpose of a garment",
+    "cost of a fabric",
+    "fabric weight"
+   ],
+   "a": 1,
+   "s": "the purpose of a garment: the use it is made for, which decides the fabric chosen.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the written record of a test and its result?",
+   "o": [
+    "sampling for testing",
+    "test report",
+    "mercerising",
+    "the Standards Organisation of Nigeria"
+   ],
+   "a": 1,
+   "s": "test report: the written record of a test and its result.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the agreed specification a fabric must meet.",
+   "o": [
+    "mercerising",
+    "a textile standard",
+    "test report",
+    "sampling for testing"
+   ],
+   "a": 1,
+   "s": "a textile standard: the agreed specification a fabric must meet.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the patterning of cloth by wax resist before dyeing” is the definition of",
+   "o": [
+    "batik",
+    "block printing",
+    "screen printing",
+    "a mordant"
+   ],
+   "a": 0,
+   "s": "batik: the patterning of cloth by wax resist before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the dyeing method used for indigo and similar colours” is the definition of",
+   "o": [
+    "tie and dye",
+    "a mordant",
+    "batik",
+    "vat dyeing"
+   ],
+   "a": 3,
+   "s": "vat dyeing: the dyeing method used for indigo and similar colours.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the treatment that reduces shrinkage in cotton cloth.",
+   "o": [
+    "sanforising",
+    "a mechanical finish",
+    "water repellent finishing",
+    "mercerising"
+   ],
+   "a": 0,
+   "s": "sanforising: the treatment that reduces shrinkage in cotton cloth.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the colouring of fibre, yarn or cloth throughout”",
+   "o": [
+    "vat dyeing",
+    "dyeing",
+    "block printing",
+    "tie and dye"
+   ],
+   "a": 1,
+   "s": "dyeing: the colouring of fibre, yarn or cloth throughout.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the heat of water a fabric can safely take” describes which of the following?",
+   "o": [
+    "care labelling",
+    "crease recovery",
+    "ironing temperature",
+    "wash temperature"
+   ],
+   "a": 3,
+   "s": "wash temperature: the heat of water a fabric can safely take.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the agreed specification a fabric must meet?",
+   "o": [
+    "test report",
+    "a fabric finish",
+    "a textile standard",
+    "ISO textile standards"
+   ],
+   "a": 2,
+   "s": "a textile standard: the agreed specification a fabric must meet.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the patterning of cloth by wax resist before dyeing?",
+   "o": [
+    "batik",
+    "block printing",
+    "a mordant",
+    "vat dyeing"
+   ],
+   "a": 0,
+   "s": "batik: the patterning of cloth by wax resist before dyeing.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the indigo resist dyed cloth of south western Nigeria?",
+   "o": [
+    "adire",
+    "organic cotton",
+    "natural dye sources",
+    "aso oke"
+   ],
+   "a": 0,
+   "s": "adire: the indigo resist dyed cloth of south western Nigeria.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use it is made for, which decides the fabric chosen”",
+   "o": [
+    "a fabric finish",
+    "pattern scale on a garment",
+    "climate and fabric choice",
+    "the purpose of a garment"
+   ],
+   "a": 3,
+   "s": "the purpose of a garment: the use it is made for, which decides the fabric chosen.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the dyeing method used for indigo and similar colours?",
+   "o": [
+    "vat dyeing",
+    "batik",
+    "tie and dye",
+    "dyeing"
+   ],
+   "a": 0,
+   "s": "vat dyeing: the dyeing method used for indigo and similar colours.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the heat a fibre tolerates without damage”",
+   "o": [
+    "ironing temperature",
+    "care labelling",
+    "wash temperature",
+    "a fabric finish"
+   ],
+   "a": 0,
+   "s": "ironing temperature: the heat a fibre tolerates without damage.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treatment of cotton with alkali to give lustre and strength”",
+   "o": [
+    "sanforising",
+    "mercerising",
+    "a mechanical finish",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "mercerising: the treatment of cotton with alkali to give lustre and strength.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the indigo resist dyed cloth of south western Nigeria.",
+   "o": [
+    "aso oke",
+    "adire",
+    "sustainable textile",
+    "a fabric finish"
+   ],
+   "a": 1,
+   "s": "adire: the indigo resist dyed cloth of south western Nigeria.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the way cloth falls and hangs on the body”",
+   "o": [
+    "cost of a fabric",
+    "drape of a fabric",
+    "pattern scale on a garment",
+    "climate and fabric choice"
+   ],
+   "a": 1,
+   "s": "drape of a fabric: the way cloth falls and hangs on the body.",
+   "t": "Selection of fabrics for garments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the pressing of cloth between rollers for smoothness?",
+   "o": [
+    "water repellent finishing",
+    "a mechanical finish",
+    "mercerising",
+    "calendering"
+   ],
+   "a": 3,
+   "s": "calendering: the pressing of cloth between rollers for smoothness.",
+   "t": "Fabric finishing processes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a substance that fixes dye to the fibre?",
+   "o": [
+    "tie and dye",
+    "batik",
+    "a mordant",
+    "block printing"
+   ],
+   "a": 2,
+   "s": "a mordant: a substance that fixes dye to the fibre.",
+   "t": "Dyeing and printing of textiles",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the cleaning of cloth with solvents rather than water.",
+   "o": [
+    "dry cleaning",
+    "a fabric finish",
+    "ironing temperature",
+    "crease recovery"
+   ],
+   "a": 0,
+   "s": "dry cleaning: the cleaning of cloth with solvents rather than water.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the international specifications for fibre and fabric testing” is the definition of",
+   "o": [
+    "sampling for testing",
+    "a fabric finish",
+    "mercerising",
+    "ISO textile standards"
+   ],
+   "a": 3,
+   "s": "ISO textile standards: the international specifications for fibre and fabric testing.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as fibre recovered from waste and spun again.",
+   "o": [
+    "a fabric finish",
+    "recycled fibre",
+    "natural dye sources",
+    "organic cotton"
+   ],
+   "a": 1,
+   "s": "recycled fibre: fibre recovered from waste and spun again.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a textile produced with low harm to people and environment”",
+   "o": [
+    "sustainable textile",
+    "adire",
+    "aso oke",
+    "a fabric finish"
+   ],
+   "a": 0,
+   "s": "sustainable textile: a textile produced with low harm to people and environment.",
+   "t": "Sustainable and local textile materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the written record of a test and its result”",
+   "o": [
+    "a fabric finish",
+    "test report",
+    "ISO textile standards",
+    "mercerising"
+   ],
+   "a": 1,
+   "s": "test report: the written record of a test and its result.",
+   "t": "Textile testing standards",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability of cloth to return to shape after folding?",
+   "o": [
+    "dry cleaning",
+    "wash temperature",
+    "crease recovery",
+    "care labelling"
+   ],
+   "a": 2,
+   "s": "crease recovery: the ability of cloth to return to shape after folding.",
+   "t": "Fabric performance and care",
+   "d": "very difficult"
+  }
+ ]
+}
