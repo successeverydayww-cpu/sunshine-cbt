@@ -1,0 +1,4183 @@
+{
+ "code": "SWE 101",
+ "title": "Introduction to Software Engineering",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "What software engineering is",
+  "The software development life cycle",
+  "Requirements engineering",
+  "Software design fundamentals",
+  "Programming, coding standards and version control",
+  "Software testing and quality assurance",
+  "Software project planning and teamwork",
+  "Ethics, professionalism and careers in software engineering"
+ ],
+ "items": [
+  {
+   "q": "In the study of Software project planning and teamwork, Project plan refers to",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "an event that may happen and would harm the project if it did",
+    "the document that sets out tasks, people, time and resources for a project",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 2,
+   "s": "Project plan: the document that sets out tasks, people, time and resources for a project. The other options describe Risk, Software engineering, Software. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of What software engineering is, Software engineering refers to",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the pattern of projects running late, over budget and unreliable that gave rise to software engineering",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 3,
+   "s": "Software engineering: the disciplined application of engineering principles to the building and maintenance of software. The other options describe Software crisis, Software, Software development life cycle. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "Software engineer is best described as",
+   "o": [
+    "the standards of conduct expected of a member of a profession",
+    "the duty not to disclose information entrusted by a client or employer",
+    "a person who applies engineering principles to building and maintaining software",
+    "the legal terms under which software may be used, copied or changed"
+   ],
+   "a": 2,
+   "s": "Software engineer: a person who applies engineering principles to building and maintaining software. The other options describe Software licence, Professional ethics, Confidentiality. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Confidentiality.",
+   "o": [
+    "the legal rights that protect creations of the mind such as software and designs",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the duty not to disclose information entrusted by a client or employer",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 2,
+   "s": "Confidentiality: the duty not to disclose information entrusted by a client or employer. The other options describe Software engineering, Software, Intellectual property. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Unit test is best described as",
+   "o": [
+    "the planned activities that give confidence that quality standards are being met",
+    "a test that checks whether separate parts of a system work correctly together",
+    "a test that checks one small part of a program on its own",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 2,
+   "s": "Unit test: a test that checks one small part of a program on its own. The other options describe Quality assurance, Integration test, Software engineering. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Quality assurance.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a test that checks one small part of a program on its own",
+    "the planned activities that give confidence that quality standards are being met",
+    "a test that checks whether separate parts of a system work correctly together"
+   ],
+   "a": 2,
+   "s": "Quality assurance: the planned activities that give confidence that quality standards are being met. The other options describe Integration test, Unit test, Software engineering. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Software design means",
+   "o": [
+    "the activity of deciding the parts of a system and how they fit together",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the division of a system into parts that can be built and changed separately",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 0,
+   "s": "Software design: the activity of deciding the parts of a system and how they fit together. The other options describe Software, Modularity, Software engineering. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Functional requirement.",
+   "o": [
+    "the written document that records the agreed requirements",
+    "the activity of drawing requirements out of users and other stakeholders",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a requirement describing a behaviour the system must perform"
+   ],
+   "a": 3,
+   "s": "Functional requirement: a requirement describing a behaviour the system must perform. The other options describe Elicitation, Software engineering, Requirement specification. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Software development life cycle.",
+   "o": [
+    "the stage at which the design is turned into working code",
+    "the stages a software product passes through from idea to retirement",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stage at which what the system must do is gathered and agreed"
+   ],
+   "a": 1,
+   "s": "Software development life cycle: the stages a software product passes through from idea to retirement. The other options describe Implementation phase, Requirements phase, Software. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Software crisis?",
+   "o": [
+    "a software system delivered to a user together with its documentation and support",
+    "the pattern of projects running late, over budget and unreliable that gave rise to software engineering",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stage at which what the system must do is gathered and agreed"
+   ],
+   "a": 1,
+   "s": "Software crisis: the pattern of projects running late, over budget and unreliable that gave rise to software engineering. The other options describe Requirements phase, Software engineering, Software product. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Risk means",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a clearly defined point in a project at which progress can be checked",
+    "an event that may happen and would harm the project if it did"
+   ],
+   "a": 3,
+   "s": "Risk: an event that may happen and would harm the project if it did. The other options describe Software engineering, Milestone, Software. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "Software is best described as",
+   "o": [
+    "the stage at which what the system must do is gathered and agreed",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "any person or group affected by a software system and having an interest in it",
+    "the stages a software product passes through from idea to retirement"
+   ],
+   "a": 1,
+   "s": "Software: the programs, procedures and associated data that tell a computer what to do. The other options describe Software development life cycle, Stakeholder, Requirements phase. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "Cohesion is best described as",
+   "o": [
+    "the activity of deciding the parts of a system and how they fit together",
+    "the hiding of detail so that only what matters at a given level is shown",
+    "the degree to which the parts inside one module belong together",
+    "the division of a system into parts that can be built and changed separately"
+   ],
+   "a": 2,
+   "s": "Cohesion: the degree to which the parts inside one module belong together. The other options describe Modularity, Software design, Abstraction. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Functional requirement means",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a requirement describing a quality such as speed, safety or usability",
+    "the written document that records the agreed requirements",
+    "a requirement describing a behaviour the system must perform"
+   ],
+   "a": 3,
+   "s": "Functional requirement: a requirement describing a behaviour the system must perform. The other options describe Requirement specification, Non-functional requirement, Software engineering. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Regression test is best described as",
+   "o": [
+    "the activity of running software to find out whether it behaves as required",
+    "the planned activities that give confidence that quality standards are being met",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a test repeated after a change to make sure nothing that worked has broken"
+   ],
+   "a": 3,
+   "s": "Regression test: a test repeated after a change to make sure nothing that worked has broken. The other options describe Software engineering, Software testing, Quality assurance. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Milestone.",
+   "o": [
+    "a clearly defined point in a project at which progress can be checked",
+    "the member of a development team responsible for directing the work and reporting progress",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a product or document that a project must hand over"
+   ],
+   "a": 0,
+   "s": "Milestone: a clearly defined point in a project at which progress can be checked. The other options describe Deliverable, Software, Team leader. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Abstraction.",
+   "o": [
+    "the hiding of detail so that only what matters at a given level is shown",
+    "the degree to which the parts inside one module belong together",
+    "the division of a system into parts that can be built and changed separately",
+    "the activity of deciding the parts of a system and how they fit together"
+   ],
+   "a": 0,
+   "s": "Abstraction: the hiding of detail so that only what matters at a given level is shown. The other options describe Cohesion, Software design, Modularity. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Risk.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "an event that may happen and would harm the project if it did",
+    "a product or document that a project must hand over",
+    "the member of a development team responsible for directing the work and reporting progress"
+   ],
+   "a": 1,
+   "s": "Risk: an event that may happen and would harm the project if it did. The other options describe Deliverable, Team leader, Software engineering. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Coupling.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the degree to which the parts inside one module belong together",
+    "the degree to which one module depends on another",
+    "the hiding of detail so that only what matters at a given level is shown"
+   ],
+   "a": 2,
+   "s": "Coupling: the degree to which one module depends on another. The other options describe Software engineering, Cohesion, Abstraction. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Source code means",
+   "o": [
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the human readable instructions written by a programmer",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the store that holds a project's code and the full history of its changes"
+   ],
+   "a": 1,
+   "s": "Source code: the human readable instructions written by a programmer. The other options describe Version control, Software engineering, Repository. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Team leader means",
+   "o": [
+    "a clearly defined point in a project at which progress can be checked",
+    "a product or document that a project must hand over",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the member of a development team responsible for directing the work and reporting progress"
+   ],
+   "a": 3,
+   "s": "Team leader: the member of a development team responsible for directing the work and reporting progress. The other options describe Deliverable, Milestone, Software engineering. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Source code.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the human readable instructions written by a programmer",
+    "an agreed set of rules for how code is written and laid out"
+   ],
+   "a": 2,
+   "s": "Source code: the human readable instructions written by a programmer. The other options describe Version control, Software engineering, Coding standard. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Project plan.",
+   "o": [
+    "the member of a development team responsible for directing the work and reporting progress",
+    "a clearly defined point in a project at which progress can be checked",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the document that sets out tasks, people, time and resources for a project"
+   ],
+   "a": 3,
+   "s": "Project plan: the document that sets out tasks, people, time and resources for a project. The other options describe Milestone, Team leader, Software. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "Integration test is best described as",
+   "o": [
+    "the planned activities that give confidence that quality standards are being met",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a test that checks whether separate parts of a system work correctly together",
+    "a test that checks one small part of a program on its own"
+   ],
+   "a": 2,
+   "s": "Integration test: a test that checks whether separate parts of a system work correctly together. The other options describe Quality assurance, Unit test, Software engineering. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Non-functional requirement?",
+   "o": [
+    "a requirement describing a behaviour the system must perform",
+    "the activity of drawing requirements out of users and other stakeholders",
+    "a statement of what the system must do or of a quality it must have",
+    "a requirement describing a quality such as speed, safety or usability"
+   ],
+   "a": 3,
+   "s": "Non-functional requirement: a requirement describing a quality such as speed, safety or usability. The other options describe Requirement, Elicitation, Functional requirement. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Intellectual property.",
+   "o": [
+    "the legal rights that protect creations of the mind such as software and designs",
+    "the legal terms under which software may be used, copied or changed",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a person who applies engineering principles to building and maintaining software"
+   ],
+   "a": 0,
+   "s": "Intellectual property: the legal rights that protect creations of the mind such as software and designs. The other options describe Software licence, Software engineer, Software engineering. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Software engineer means",
+   "o": [
+    "the duty not to disclose information entrusted by a client or employer",
+    "a person who applies engineering principles to building and maintaining software",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 1,
+   "s": "Software engineer: a person who applies engineering principles to building and maintaining software. The other options describe Confidentiality, Software, Software engineering. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Software product is best described as",
+   "o": [
+    "the stage at which what the system must do is gathered and agreed",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stages a software product passes through from idea to retirement",
+    "a software system delivered to a user together with its documentation and support"
+   ],
+   "a": 3,
+   "s": "Software product: a software system delivered to a user together with its documentation and support. The other options describe Software development life cycle, Requirements phase, Software engineering. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Intellectual property means",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the legal terms under which software may be used, copied or changed",
+    "the legal rights that protect creations of the mind such as software and designs"
+   ],
+   "a": 3,
+   "s": "Intellectual property: the legal rights that protect creations of the mind such as software and designs. The other options describe Software engineering, Software licence, Software. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Stakeholder.",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "any person or group affected by a software system and having an interest in it",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stage at which what the system must do is gathered and agreed"
+   ],
+   "a": 1,
+   "s": "Stakeholder: any person or group affected by a software system and having an interest in it. The other options describe Software development life cycle, Requirements phase, Software. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Professional ethics.",
+   "o": [
+    "the legal rights that protect creations of the mind such as software and designs",
+    "the legal terms under which software may be used, copied or changed",
+    "the duty not to disclose information entrusted by a client or employer",
+    "the standards of conduct expected of a member of a profession"
+   ],
+   "a": 3,
+   "s": "Professional ethics: the standards of conduct expected of a member of a profession. The other options describe Software licence, Confidentiality, Intellectual property. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Milestone.",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a clearly defined point in a project at which progress can be checked",
+    "the member of a development team responsible for directing the work and reporting progress",
+    "the document that sets out tasks, people, time and resources for a project"
+   ],
+   "a": 1,
+   "s": "Milestone: a clearly defined point in a project at which progress can be checked. The other options describe Project plan, Software, Team leader. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Professional ethics.",
+   "o": [
+    "a person who applies engineering principles to building and maintaining software",
+    "the standards of conduct expected of a member of a profession",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the legal rights that protect creations of the mind such as software and designs"
+   ],
+   "a": 1,
+   "s": "Professional ethics: the standards of conduct expected of a member of a profession. The other options describe Software engineer, Intellectual property, Software engineering. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Modularity?",
+   "o": [
+    "the degree to which one module depends on another",
+    "the division of a system into parts that can be built and changed separately",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the hiding of detail so that only what matters at a given level is shown"
+   ],
+   "a": 1,
+   "s": "Modularity: the division of a system into parts that can be built and changed separately. The other options describe Coupling, Abstraction, Software. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Abstraction?",
+   "o": [
+    "the hiding of detail so that only what matters at a given level is shown",
+    "the degree to which one module depends on another",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the activity of deciding the parts of a system and how they fit together"
+   ],
+   "a": 0,
+   "s": "Abstraction: the hiding of detail so that only what matters at a given level is shown. The other options describe Software design, Software, Coupling. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Software engineer.",
+   "o": [
+    "the legal rights that protect creations of the mind such as software and designs",
+    "the duty not to disclose information entrusted by a client or employer",
+    "a person who applies engineering principles to building and maintaining software",
+    "the standards of conduct expected of a member of a profession"
+   ],
+   "a": 2,
+   "s": "Software engineer: a person who applies engineering principles to building and maintaining software. The other options describe Confidentiality, Intellectual property, Professional ethics. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Modularity means",
+   "o": [
+    "the division of a system into parts that can be built and changed separately",
+    "the degree to which one module depends on another",
+    "the degree to which the parts inside one module belong together",
+    "the hiding of detail so that only what matters at a given level is shown"
+   ],
+   "a": 0,
+   "s": "Modularity: the division of a system into parts that can be built and changed separately. The other options describe Coupling, Abstraction, Cohesion. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Version control is best described as",
+   "o": [
+    "an agreed set of rules for how code is written and laid out",
+    "the store that holds a project's code and the full history of its changes",
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 2,
+   "s": "Version control: the practice of recording every change to code so that any earlier version can be recovered. The other options describe Coding standard, Repository, Software. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Milestone?",
+   "o": [
+    "a clearly defined point in a project at which progress can be checked",
+    "the member of a development team responsible for directing the work and reporting progress",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "an event that may happen and would harm the project if it did"
+   ],
+   "a": 0,
+   "s": "Milestone: a clearly defined point in a project at which progress can be checked. The other options describe Risk, Team leader, Software engineering. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "Requirements phase is best described as",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stage at which what the system must do is gathered and agreed",
+    "the stage after delivery at which software is corrected, adapted and improved",
+    "the stage at which the design is turned into working code"
+   ],
+   "a": 1,
+   "s": "Requirements phase: the stage at which what the system must do is gathered and agreed. The other options describe Maintenance, Software, Implementation phase. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Requirements phase means",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stage at which what the system must do is gathered and agreed",
+    "the stage after delivery at which software is corrected, adapted and improved",
+    "the stage at which the structure of the solution is decided before coding begins"
+   ],
+   "a": 1,
+   "s": "Requirements phase: the stage at which what the system must do is gathered and agreed. The other options describe Design phase, Maintenance, Software. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Version control.",
+   "o": [
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the store that holds a project's code and the full history of its changes",
+    "the human readable instructions written by a programmer",
+    "a saved record of one set of changes in a version control system"
+   ],
+   "a": 0,
+   "s": "Version control: the practice of recording every change to code so that any earlier version can be recovered. The other options describe Source code, Commit, Repository. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Abstraction means",
+   "o": [
+    "the hiding of detail so that only what matters at a given level is shown",
+    "the division of a system into parts that can be built and changed separately",
+    "the degree to which the parts inside one module belong together",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 0,
+   "s": "Abstraction: the hiding of detail so that only what matters at a given level is shown. The other options describe Cohesion, Software engineering, Modularity. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Software?",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stage at which what the system must do is gathered and agreed",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 3,
+   "s": "Software: the programs, procedures and associated data that tell a computer what to do. The other options describe Software development life cycle, Software engineering, Requirements phase. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Functional requirement?",
+   "o": [
+    "a statement of what the system must do or of a quality it must have",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a requirement describing a behaviour the system must perform",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 2,
+   "s": "Functional requirement: a requirement describing a behaviour the system must perform. The other options describe Software engineering, Requirement, Software. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Software.",
+   "o": [
+    "a software system delivered to a user together with its documentation and support",
+    "any person or group affected by a software system and having an interest in it",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 2,
+   "s": "Software: the programs, procedures and associated data that tell a computer what to do. The other options describe Software engineering, Stakeholder, Software product. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Software testing.",
+   "o": [
+    "the activity of running software to find out whether it behaves as required",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a test that checks one small part of a program on its own",
+    "a test repeated after a change to make sure nothing that worked has broken"
+   ],
+   "a": 0,
+   "s": "Software testing: the activity of running software to find out whether it behaves as required. The other options describe Regression test, Software engineering, Unit test. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Software design fundamentals, Coupling refers to",
+   "o": [
+    "the degree to which one module depends on another",
+    "the degree to which the parts inside one module belong together",
+    "the hiding of detail so that only what matters at a given level is shown",
+    "the activity of deciding the parts of a system and how they fit together"
+   ],
+   "a": 0,
+   "s": "Coupling: the degree to which one module depends on another. The other options describe Abstraction, Software design, Cohesion. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Integration test.",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a test that checks whether separate parts of a system work correctly together",
+    "a test repeated after a change to make sure nothing that worked has broken"
+   ],
+   "a": 2,
+   "s": "Integration test: a test that checks whether separate parts of a system work correctly together. The other options describe Regression test, Software engineering, Software. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "Confidentiality is best described as",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the legal rights that protect creations of the mind such as software and designs",
+    "a person who applies engineering principles to building and maintaining software",
+    "the duty not to disclose information entrusted by a client or employer"
+   ],
+   "a": 3,
+   "s": "Confidentiality: the duty not to disclose information entrusted by a client or employer. The other options describe Intellectual property, Software, Software engineer. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Software crisis.",
+   "o": [
+    "the pattern of projects running late, over budget and unreliable that gave rise to software engineering",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a software system delivered to a user together with its documentation and support",
+    "the stages a software product passes through from idea to retirement"
+   ],
+   "a": 0,
+   "s": "Software crisis: the pattern of projects running late, over budget and unreliable that gave rise to software engineering. The other options describe Software, Software development life cycle, Software product. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Cohesion.",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the activity of deciding the parts of a system and how they fit together",
+    "the degree to which one module depends on another",
+    "the degree to which the parts inside one module belong together"
+   ],
+   "a": 3,
+   "s": "Cohesion: the degree to which the parts inside one module belong together. The other options describe Software design, Software, Coupling. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Repository?",
+   "o": [
+    "an agreed set of rules for how code is written and laid out",
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the store that holds a project's code and the full history of its changes",
+    "the human readable instructions written by a programmer"
+   ],
+   "a": 2,
+   "s": "Repository: the store that holds a project's code and the full history of its changes. The other options describe Version control, Coding standard, Source code. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Professional ethics means",
+   "o": [
+    "the legal terms under which software may be used, copied or changed",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the standards of conduct expected of a member of a profession",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 2,
+   "s": "Professional ethics: the standards of conduct expected of a member of a profession. The other options describe Software licence, Software, Software engineering. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Software design fundamentals, Software design refers to",
+   "o": [
+    "the activity of deciding the parts of a system and how they fit together",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the degree to which one module depends on another"
+   ],
+   "a": 0,
+   "s": "Software design: the activity of deciding the parts of a system and how they fit together. The other options describe Coupling, Software engineering, Software. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The software development life cycle, Software development life cycle refers to",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stages a software product passes through from idea to retirement",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stage at which the design is turned into working code"
+   ],
+   "a": 1,
+   "s": "Software development life cycle: the stages a software product passes through from idea to retirement. The other options describe Software engineering, Implementation phase, Software. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Software testing and quality assurance, Regression test refers to",
+   "o": [
+    "a test repeated after a change to make sure nothing that worked has broken",
+    "the planned activities that give confidence that quality standards are being met",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a test that checks one small part of a program on its own"
+   ],
+   "a": 0,
+   "s": "Regression test: a test repeated after a change to make sure nothing that worked has broken. The other options describe Quality assurance, Unit test, Software engineering. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The software development life cycle, Maintenance refers to",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stage after delivery at which software is corrected, adapted and improved",
+    "the stage at which what the system must do is gathered and agreed"
+   ],
+   "a": 2,
+   "s": "Maintenance: the stage after delivery at which software is corrected, adapted and improved. The other options describe Requirements phase, Software development life cycle, Software engineering. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Intellectual property is best described as",
+   "o": [
+    "the legal rights that protect creations of the mind such as software and designs",
+    "the legal terms under which software may be used, copied or changed",
+    "a person who applies engineering principles to building and maintaining software",
+    "the standards of conduct expected of a member of a profession"
+   ],
+   "a": 0,
+   "s": "Intellectual property: the legal rights that protect creations of the mind such as software and designs. The other options describe Professional ethics, Software engineer, Software licence. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Requirement specification means",
+   "o": [
+    "a requirement describing a quality such as speed, safety or usability",
+    "a statement of what the system must do or of a quality it must have",
+    "the written document that records the agreed requirements",
+    "the activity of drawing requirements out of users and other stakeholders"
+   ],
+   "a": 2,
+   "s": "Requirement specification: the written document that records the agreed requirements. The other options describe Requirement, Non-functional requirement, Elicitation. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Software testing is best described as",
+   "o": [
+    "a test that checks whether separate parts of a system work correctly together",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the planned activities that give confidence that quality standards are being met",
+    "the activity of running software to find out whether it behaves as required"
+   ],
+   "a": 3,
+   "s": "Software testing: the activity of running software to find out whether it behaves as required. The other options describe Quality assurance, Software, Integration test. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Software design.",
+   "o": [
+    "the division of a system into parts that can be built and changed separately",
+    "the activity of deciding the parts of a system and how they fit together",
+    "the hiding of detail so that only what matters at a given level is shown",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 1,
+   "s": "Software design: the activity of deciding the parts of a system and how they fit together. The other options describe Modularity, Abstraction, Software engineering. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Cohesion.",
+   "o": [
+    "the degree to which the parts inside one module belong together",
+    "the degree to which one module depends on another",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the activity of deciding the parts of a system and how they fit together"
+   ],
+   "a": 0,
+   "s": "Cohesion: the degree to which the parts inside one module belong together. The other options describe Coupling, Software, Software design. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Repository.",
+   "o": [
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a saved record of one set of changes in a version control system",
+    "the store that holds a project's code and the full history of its changes"
+   ],
+   "a": 3,
+   "s": "Repository: the store that holds a project's code and the full history of its changes. The other options describe Software, Version control, Commit. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Requirements engineering, Elicitation refers to",
+   "o": [
+    "the activity of drawing requirements out of users and other stakeholders",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a requirement describing a quality such as speed, safety or usability",
+    "the written document that records the agreed requirements"
+   ],
+   "a": 0,
+   "s": "Elicitation: the activity of drawing requirements out of users and other stakeholders. The other options describe Requirement specification, Software engineering, Non-functional requirement. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Unit test.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a test that checks one small part of a program on its own",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a test repeated after a change to make sure nothing that worked has broken"
+   ],
+   "a": 1,
+   "s": "Unit test: a test that checks one small part of a program on its own. The other options describe Software engineering, Regression test, Software. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Version control?",
+   "o": [
+    "a saved record of one set of changes in a version control system",
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "an agreed set of rules for how code is written and laid out"
+   ],
+   "a": 1,
+   "s": "Version control: the practice of recording every change to code so that any earlier version can be recovered. The other options describe Coding standard, Commit, Software engineering. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Software development life cycle?",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "the stage after delivery at which software is corrected, adapted and improved",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 0,
+   "s": "Software development life cycle: the stages a software product passes through from idea to retirement. The other options describe Maintenance, Software engineering, Software. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Software licence means",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the legal terms under which software may be used, copied or changed",
+    "the legal rights that protect creations of the mind such as software and designs"
+   ],
+   "a": 2,
+   "s": "Software licence: the legal terms under which software may be used, copied or changed. The other options describe Software engineering, Software, Intellectual property. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Software licence.",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a person who applies engineering principles to building and maintaining software",
+    "the standards of conduct expected of a member of a profession",
+    "the legal terms under which software may be used, copied or changed"
+   ],
+   "a": 3,
+   "s": "Software licence: the legal terms under which software may be used, copied or changed. The other options describe Software, Software engineer, Professional ethics. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Unit test means",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a test that checks one small part of a program on its own",
+    "a test that checks whether separate parts of a system work correctly together",
+    "a test repeated after a change to make sure nothing that worked has broken"
+   ],
+   "a": 1,
+   "s": "Unit test: a test that checks one small part of a program on its own. The other options describe Software, Integration test, Regression test. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Commit means",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "an agreed set of rules for how code is written and laid out",
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "a saved record of one set of changes in a version control system"
+   ],
+   "a": 3,
+   "s": "Commit: a saved record of one set of changes in a version control system. The other options describe Coding standard, Version control, Software engineering. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Stakeholder.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a software system delivered to a user together with its documentation and support",
+    "any person or group affected by a software system and having an interest in it"
+   ],
+   "a": 3,
+   "s": "Stakeholder: any person or group affected by a software system and having an interest in it. The other options describe Software product, Software, Software engineering. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "Software crisis is best described as",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "the pattern of projects running late, over budget and unreliable that gave rise to software engineering",
+    "any person or group affected by a software system and having an interest in it",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 1,
+   "s": "Software crisis: the pattern of projects running late, over budget and unreliable that gave rise to software engineering. The other options describe Software engineering, Software development life cycle, Stakeholder. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Ethics, professionalism and careers in software engineering, Software licence refers to",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the legal terms under which software may be used, copied or changed",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the duty not to disclose information entrusted by a client or employer"
+   ],
+   "a": 1,
+   "s": "Software licence: the legal terms under which software may be used, copied or changed. The other options describe Software, Software engineering, Confidentiality. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Team leader is best described as",
+   "o": [
+    "the member of a development team responsible for directing the work and reporting progress",
+    "a clearly defined point in a project at which progress can be checked",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the document that sets out tasks, people, time and resources for a project"
+   ],
+   "a": 0,
+   "s": "Team leader: the member of a development team responsible for directing the work and reporting progress. The other options describe Software engineering, Project plan, Milestone. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Coding standard means",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "an agreed set of rules for how code is written and laid out",
+    "the store that holds a project's code and the full history of its changes",
+    "a saved record of one set of changes in a version control system"
+   ],
+   "a": 1,
+   "s": "Coding standard: an agreed set of rules for how code is written and laid out. The other options describe Software engineering, Commit, Repository. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Deliverable?",
+   "o": [
+    "a product or document that a project must hand over",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the member of a development team responsible for directing the work and reporting progress",
+    "the document that sets out tasks, people, time and resources for a project"
+   ],
+   "a": 0,
+   "s": "Deliverable: a product or document that a project must hand over. The other options describe Team leader, Software engineering, Project plan. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Design phase?",
+   "o": [
+    "the stage at which the structure of the solution is decided before coding begins",
+    "the stage at which the design is turned into working code",
+    "the stage at which what the system must do is gathered and agreed",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 0,
+   "s": "Design phase: the stage at which the structure of the solution is decided before coding begins. The other options describe Software, Requirements phase, Implementation phase. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Implementation phase?",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stages a software product passes through from idea to retirement",
+    "the stage at which the design is turned into working code",
+    "the stage at which the structure of the solution is decided before coding begins"
+   ],
+   "a": 2,
+   "s": "Implementation phase: the stage at which the design is turned into working code. The other options describe Software development life cycle, Design phase, Software. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Commit.",
+   "o": [
+    "the store that holds a project's code and the full history of its changes",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a saved record of one set of changes in a version control system",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 2,
+   "s": "Commit: a saved record of one set of changes in a version control system. The other options describe Repository, Software, Software engineering. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Software engineering.",
+   "o": [
+    "the pattern of projects running late, over budget and unreliable that gave rise to software engineering",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "any person or group affected by a software system and having an interest in it",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 1,
+   "s": "Software engineering: the disciplined application of engineering principles to the building and maintenance of software. The other options describe Stakeholder, Software, Software crisis. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Maintenance means",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stage at which the structure of the solution is decided before coding begins",
+    "the stage after delivery at which software is corrected, adapted and improved",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 2,
+   "s": "Maintenance: the stage after delivery at which software is corrected, adapted and improved. The other options describe Software engineering, Software, Design phase. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Quality assurance?",
+   "o": [
+    "the activity of running software to find out whether it behaves as required",
+    "the planned activities that give confidence that quality standards are being met",
+    "a test repeated after a change to make sure nothing that worked has broken",
+    "a test that checks whether separate parts of a system work correctly together"
+   ],
+   "a": 1,
+   "s": "Quality assurance: the planned activities that give confidence that quality standards are being met. The other options describe Integration test, Regression test, Software testing. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Design phase means",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stage at which the structure of the solution is decided before coding begins",
+    "the stage after delivery at which software is corrected, adapted and improved",
+    "the stage at which what the system must do is gathered and agreed"
+   ],
+   "a": 1,
+   "s": "Design phase: the stage at which the structure of the solution is decided before coding begins. The other options describe Software, Maintenance, Requirements phase. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Requirement specification is best described as",
+   "o": [
+    "a requirement describing a behaviour the system must perform",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the activity of drawing requirements out of users and other stakeholders",
+    "the written document that records the agreed requirements"
+   ],
+   "a": 3,
+   "s": "Requirement specification: the written document that records the agreed requirements. The other options describe Elicitation, Software, Functional requirement. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Software testing.",
+   "o": [
+    "the planned activities that give confidence that quality standards are being met",
+    "a test that checks one small part of a program on its own",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the activity of running software to find out whether it behaves as required"
+   ],
+   "a": 3,
+   "s": "Software testing: the activity of running software to find out whether it behaves as required. The other options describe Quality assurance, Software engineering, Unit test. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Project plan is best described as",
+   "o": [
+    "the document that sets out tasks, people, time and resources for a project",
+    "an event that may happen and would harm the project if it did",
+    "the member of a development team responsible for directing the work and reporting progress",
+    "a clearly defined point in a project at which progress can be checked"
+   ],
+   "a": 0,
+   "s": "Project plan: the document that sets out tasks, people, time and resources for a project. The other options describe Team leader, Milestone, Risk. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "Quality assurance is best described as",
+   "o": [
+    "the planned activities that give confidence that quality standards are being met",
+    "the activity of running software to find out whether it behaves as required",
+    "a test repeated after a change to make sure nothing that worked has broken",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 0,
+   "s": "Quality assurance: the planned activities that give confidence that quality standards are being met. The other options describe Software, Regression test, Software testing. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Commit is best described as",
+   "o": [
+    "an agreed set of rules for how code is written and laid out",
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the human readable instructions written by a programmer",
+    "a saved record of one set of changes in a version control system"
+   ],
+   "a": 3,
+   "s": "Commit: a saved record of one set of changes in a version control system. The other options describe Version control, Source code, Coding standard. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Non-functional requirement.",
+   "o": [
+    "a requirement describing a quality such as speed, safety or usability",
+    "a requirement describing a behaviour the system must perform",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the written document that records the agreed requirements"
+   ],
+   "a": 0,
+   "s": "Non-functional requirement: a requirement describing a quality such as speed, safety or usability. The other options describe Functional requirement, Requirement specification, Software. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Requirement?",
+   "o": [
+    "a statement of what the system must do or of a quality it must have",
+    "a requirement describing a behaviour the system must perform",
+    "a requirement describing a quality such as speed, safety or usability",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 0,
+   "s": "Requirement: a statement of what the system must do or of a quality it must have. The other options describe Non-functional requirement, Software engineering, Functional requirement. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Requirement.",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the activity of drawing requirements out of users and other stakeholders",
+    "a statement of what the system must do or of a quality it must have",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 2,
+   "s": "Requirement: a statement of what the system must do or of a quality it must have. The other options describe Elicitation, Software, Software engineering. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Software engineering.",
+   "o": [
+    "a software system delivered to a user together with its documentation and support",
+    "the stage at which what the system must do is gathered and agreed",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 2,
+   "s": "Software engineering: the disciplined application of engineering principles to the building and maintenance of software. The other options describe Software product, Requirements phase, Software. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Design phase.",
+   "o": [
+    "the stage at which the structure of the solution is decided before coding begins",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stage at which the design is turned into working code",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 0,
+   "s": "Design phase: the stage at which the structure of the solution is decided before coding begins. The other options describe Software, Software engineering, Implementation phase. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Ethics, professionalism and careers in software engineering, Confidentiality refers to",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the duty not to disclose information entrusted by a client or employer",
+    "the standards of conduct expected of a member of a profession",
+    "the legal terms under which software may be used, copied or changed"
+   ],
+   "a": 1,
+   "s": "Confidentiality: the duty not to disclose information entrusted by a client or employer. The other options describe Professional ethics, Software licence, Software. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Software product means",
+   "o": [
+    "the pattern of projects running late, over budget and unreliable that gave rise to software engineering",
+    "any person or group affected by a software system and having an interest in it",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a software system delivered to a user together with its documentation and support"
+   ],
+   "a": 3,
+   "s": "Software product: a software system delivered to a user together with its documentation and support. The other options describe Stakeholder, Software crisis, Software engineering. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Elicitation means",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the written document that records the agreed requirements",
+    "the activity of drawing requirements out of users and other stakeholders",
+    "a requirement describing a quality such as speed, safety or usability"
+   ],
+   "a": 2,
+   "s": "Elicitation: the activity of drawing requirements out of users and other stakeholders. The other options describe Requirement specification, Software engineering, Non-functional requirement. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Software project planning and teamwork, Deliverable refers to",
+   "o": [
+    "a clearly defined point in a project at which progress can be checked",
+    "a product or document that a project must hand over",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the document that sets out tasks, people, time and resources for a project"
+   ],
+   "a": 1,
+   "s": "Deliverable: a product or document that a project must hand over. The other options describe Software, Project plan, Milestone. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Maintenance.",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stage after delivery at which software is corrected, adapted and improved",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 2,
+   "s": "Maintenance: the stage after delivery at which software is corrected, adapted and improved. The other options describe Software development life cycle, Software engineering, Software. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Modularity.",
+   "o": [
+    "the degree to which the parts inside one module belong together",
+    "the division of a system into parts that can be built and changed separately",
+    "the hiding of detail so that only what matters at a given level is shown",
+    "the programs, procedures and associated data that tell a computer what to do"
+   ],
+   "a": 1,
+   "s": "Modularity: the division of a system into parts that can be built and changed separately. The other options describe Software, Cohesion, Abstraction. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Requirement specification.",
+   "o": [
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the written document that records the agreed requirements",
+    "the activity of drawing requirements out of users and other stakeholders",
+    "a requirement describing a quality such as speed, safety or usability"
+   ],
+   "a": 1,
+   "s": "Requirement specification: the written document that records the agreed requirements. The other options describe Elicitation, Software, Non-functional requirement. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Implementation phase means",
+   "o": [
+    "the stage after delivery at which software is corrected, adapted and improved",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stage at which the design is turned into working code"
+   ],
+   "a": 3,
+   "s": "Implementation phase: the stage at which the design is turned into working code. The other options describe Software engineering, Software, Maintenance. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Repository.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the human readable instructions written by a programmer",
+    "the store that holds a project's code and the full history of its changes"
+   ],
+   "a": 3,
+   "s": "Repository: the store that holds a project's code and the full history of its changes. The other options describe Software, Source code, Software engineering. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Coding standard is best described as",
+   "o": [
+    "an agreed set of rules for how code is written and laid out",
+    "a saved record of one set of changes in a version control system",
+    "the human readable instructions written by a programmer",
+    "the practice of recording every change to code so that any earlier version can be recovered"
+   ],
+   "a": 0,
+   "s": "Coding standard: an agreed set of rules for how code is written and laid out. The other options describe Version control, Source code, Commit. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Requirement.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a statement of what the system must do or of a quality it must have",
+    "a requirement describing a behaviour the system must perform",
+    "the activity of drawing requirements out of users and other stakeholders"
+   ],
+   "a": 1,
+   "s": "Requirement: a statement of what the system must do or of a quality it must have. The other options describe Elicitation, Software engineering, Functional requirement. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Software product.",
+   "o": [
+    "a software system delivered to a user together with its documentation and support",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the stages a software product passes through from idea to retirement",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 0,
+   "s": "Software product: a software system delivered to a user together with its documentation and support. The other options describe Software engineering, Software, Software development life cycle. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Team leader.",
+   "o": [
+    "the document that sets out tasks, people, time and resources for a project",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the member of a development team responsible for directing the work and reporting progress"
+   ],
+   "a": 3,
+   "s": "Team leader: the member of a development team responsible for directing the work and reporting progress. The other options describe Software, Software engineering, Project plan. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Elicitation.",
+   "o": [
+    "a requirement describing a behaviour the system must perform",
+    "a statement of what the system must do or of a quality it must have",
+    "the written document that records the agreed requirements",
+    "the activity of drawing requirements out of users and other stakeholders"
+   ],
+   "a": 3,
+   "s": "Elicitation: the activity of drawing requirements out of users and other stakeholders. The other options describe Requirement specification, Functional requirement, Requirement. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Stakeholder?",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "any person or group affected by a software system and having an interest in it",
+    "a software system delivered to a user together with its documentation and support",
+    "the stage at which what the system must do is gathered and agreed"
+   ],
+   "a": 1,
+   "s": "Stakeholder: any person or group affected by a software system and having an interest in it. The other options describe Software product, Software development life cycle, Requirements phase. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Regression test means",
+   "o": [
+    "a test repeated after a change to make sure nothing that worked has broken",
+    "a test that checks whether separate parts of a system work correctly together",
+    "the planned activities that give confidence that quality standards are being met",
+    "the activity of running software to find out whether it behaves as required"
+   ],
+   "a": 0,
+   "s": "Regression test: a test repeated after a change to make sure nothing that worked has broken. The other options describe Quality assurance, Integration test, Software testing. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Risk.",
+   "o": [
+    "the document that sets out tasks, people, time and resources for a project",
+    "an event that may happen and would harm the project if it did",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a product or document that a project must hand over"
+   ],
+   "a": 1,
+   "s": "Risk: an event that may happen and would harm the project if it did. The other options describe Software engineering, Deliverable, Project plan. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Implementation phase.",
+   "o": [
+    "the stages a software product passes through from idea to retirement",
+    "the stage at which the design is turned into working code",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stage after delivery at which software is corrected, adapted and improved"
+   ],
+   "a": 1,
+   "s": "Implementation phase: the stage at which the design is turned into working code. The other options describe Software development life cycle, Maintenance, Software engineering. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Non-functional requirement.",
+   "o": [
+    "a statement of what the system must do or of a quality it must have",
+    "the programs, procedures and associated data that tell a computer what to do",
+    "a requirement describing a quality such as speed, safety or usability",
+    "the written document that records the agreed requirements"
+   ],
+   "a": 2,
+   "s": "Non-functional requirement: a requirement describing a quality such as speed, safety or usability. The other options describe Requirement, Software, Requirement specification. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Integration test?",
+   "o": [
+    "a test that checks whether separate parts of a system work correctly together",
+    "the planned activities that give confidence that quality standards are being met",
+    "a test that checks one small part of a program on its own",
+    "the disciplined application of engineering principles to the building and maintenance of software"
+   ],
+   "a": 0,
+   "s": "Integration test: a test that checks whether separate parts of a system work correctly together. The other options describe Software engineering, Quality assurance, Unit test. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Coding standard?",
+   "o": [
+    "an agreed set of rules for how code is written and laid out",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "a saved record of one set of changes in a version control system",
+    "the human readable instructions written by a programmer"
+   ],
+   "a": 0,
+   "s": "Coding standard: an agreed set of rules for how code is written and laid out. The other options describe Source code, Commit, Software engineering. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Coupling means",
+   "o": [
+    "the degree to which the parts inside one module belong together",
+    "the activity of deciding the parts of a system and how they fit together",
+    "the degree to which one module depends on another",
+    "the hiding of detail so that only what matters at a given level is shown"
+   ],
+   "a": 2,
+   "s": "Coupling: the degree to which one module depends on another. The other options describe Cohesion, Abstraction, Software design. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Source code.",
+   "o": [
+    "the practice of recording every change to code so that any earlier version can be recovered",
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the human readable instructions written by a programmer",
+    "a saved record of one set of changes in a version control system"
+   ],
+   "a": 2,
+   "s": "Source code: the human readable instructions written by a programmer. The other options describe Version control, Software engineering, Commit. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Deliverable.",
+   "o": [
+    "an event that may happen and would harm the project if it did",
+    "a clearly defined point in a project at which progress can be checked",
+    "the member of a development team responsible for directing the work and reporting progress",
+    "a product or document that a project must hand over"
+   ],
+   "a": 3,
+   "s": "Deliverable: a product or document that a project must hand over. The other options describe Risk, Milestone, Team leader. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Requirements phase.",
+   "o": [
+    "the disciplined application of engineering principles to the building and maintenance of software",
+    "the stage at which what the system must do is gathered and agreed",
+    "the stage at which the structure of the solution is decided before coding begins",
+    "the stages a software product passes through from idea to retirement"
+   ],
+   "a": 1,
+   "s": "Requirements phase: the stage at which what the system must do is gathered and agreed. The other options describe Software development life cycle, Software engineering, Design phase. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a test that checks one small part of a program on its own.",
+   "o": [
+    "Regression test",
+    "Quality assurance",
+    "Unit test",
+    "Integration test"
+   ],
+   "a": 2,
+   "s": "Unit test: a test that checks one small part of a program on its own. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the activity of drawing requirements out of users and other stakeholders?",
+   "o": [
+    "Non-functional requirement",
+    "Elicitation",
+    "Requirement specification",
+    "Requirement"
+   ],
+   "a": 1,
+   "s": "Elicitation: the activity of drawing requirements out of users and other stakeholders. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the legal terms under which software may be used, copied or changed”",
+   "o": [
+    "Professional ethics",
+    "Software licence",
+    "Software engineer",
+    "Confidentiality"
+   ],
+   "a": 1,
+   "s": "Software licence: the legal terms under which software may be used, copied or changed. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the practice of recording every change to code so that any earlier version can be recovered?",
+   "o": [
+    "Version control",
+    "Repository",
+    "Software engineering",
+    "Source code"
+   ],
+   "a": 0,
+   "s": "Version control: the practice of recording every change to code so that any earlier version can be recovered. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stages a software product passes through from idea to retirement”",
+   "o": [
+    "Maintenance",
+    "Implementation phase",
+    "Requirements phase",
+    "Software development life cycle"
+   ],
+   "a": 3,
+   "s": "Software development life cycle: the stages a software product passes through from idea to retirement. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a person who applies engineering principles to building and maintaining software?",
+   "o": [
+    "Software engineer",
+    "Software licence",
+    "Professional ethics",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Software engineer: a person who applies engineering principles to building and maintaining software. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "medium"
+  },
+  {
+   "q": "“the activity of deciding the parts of a system and how they fit together” is the definition of",
+   "o": [
+    "Coupling",
+    "Software design",
+    "Abstraction",
+    "Modularity"
+   ],
+   "a": 1,
+   "s": "Software design: the activity of deciding the parts of a system and how they fit together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a software system delivered to a user together with its documentation and support.",
+   "o": [
+    "Software crisis",
+    "Software",
+    "Requirements phase",
+    "Software product"
+   ],
+   "a": 3,
+   "s": "Software product: a software system delivered to a user together with its documentation and support. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the division of a system into parts that can be built and changed separately?",
+   "o": [
+    "Abstraction",
+    "Software design",
+    "Modularity",
+    "Coupling"
+   ],
+   "a": 2,
+   "s": "Modularity: the division of a system into parts that can be built and changed separately. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "medium"
+  },
+  {
+   "q": "“the legal terms under which software may be used, copied or changed” is the definition of",
+   "o": [
+    "Software",
+    "Professional ethics",
+    "Software engineering",
+    "Software licence"
+   ],
+   "a": 3,
+   "s": "Software licence: the legal terms under which software may be used, copied or changed. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "medium"
+  },
+  {
+   "q": "“the practice of recording every change to code so that any earlier version can be recovered” is the definition of",
+   "o": [
+    "Coding standard",
+    "Software",
+    "Version control",
+    "Software engineering"
+   ],
+   "a": 2,
+   "s": "Version control: the practice of recording every change to code so that any earlier version can be recovered. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the member of a development team responsible for directing the work and reporting progress.",
+   "o": [
+    "Deliverable",
+    "Project plan",
+    "Risk",
+    "Team leader"
+   ],
+   "a": 3,
+   "s": "Team leader: the member of a development team responsible for directing the work and reporting progress. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "“the stage at which the design is turned into working code” is the definition of",
+   "o": [
+    "Implementation phase",
+    "Software engineering",
+    "Requirements phase",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Implementation phase: the stage at which the design is turned into working code. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "“the stage at which what the system must do is gathered and agreed” is the definition of",
+   "o": [
+    "Software",
+    "Maintenance",
+    "Requirements phase",
+    "Implementation phase"
+   ],
+   "a": 2,
+   "s": "Requirements phase: the stage at which what the system must do is gathered and agreed. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the document that sets out tasks, people, time and resources for a project?",
+   "o": [
+    "Risk",
+    "Deliverable",
+    "Project plan",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Project plan: the document that sets out tasks, people, time and resources for a project. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the store that holds a project's code and the full history of its changes” describes which of the following?",
+   "o": [
+    "Repository",
+    "Coding standard",
+    "Software engineering",
+    "Source code"
+   ],
+   "a": 0,
+   "s": "Repository: the store that holds a project's code and the full history of its changes. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "“any person or group affected by a software system and having an interest in it” is the definition of",
+   "o": [
+    "Requirements phase",
+    "Stakeholder",
+    "Software engineering",
+    "Software development life cycle"
+   ],
+   "a": 1,
+   "s": "Stakeholder: any person or group affected by a software system and having an interest in it. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a person who applies engineering principles to building and maintaining software.",
+   "o": [
+    "Software engineer",
+    "Software",
+    "Intellectual property",
+    "Professional ethics"
+   ],
+   "a": 0,
+   "s": "Software engineer: a person who applies engineering principles to building and maintaining software. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "medium"
+  },
+  {
+   "q": "“the planned activities that give confidence that quality standards are being met” is the definition of",
+   "o": [
+    "Quality assurance",
+    "Integration test",
+    "Software",
+    "Regression test"
+   ],
+   "a": 0,
+   "s": "Quality assurance: the planned activities that give confidence that quality standards are being met. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the human readable instructions written by a programmer.",
+   "o": [
+    "Software engineering",
+    "Source code",
+    "Coding standard",
+    "Version control"
+   ],
+   "a": 1,
+   "s": "Source code: the human readable instructions written by a programmer. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an agreed set of rules for how code is written and laid out?",
+   "o": [
+    "Version control",
+    "Software engineering",
+    "Commit",
+    "Coding standard"
+   ],
+   "a": 3,
+   "s": "Coding standard: an agreed set of rules for how code is written and laid out. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a statement of what the system must do or of a quality it must have”",
+   "o": [
+    "Software engineering",
+    "Requirement",
+    "Non-functional requirement",
+    "Functional requirement"
+   ],
+   "a": 1,
+   "s": "Requirement: a statement of what the system must do or of a quality it must have. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a software system delivered to a user together with its documentation and support”",
+   "o": [
+    "Software",
+    "Software crisis",
+    "Stakeholder",
+    "Software product"
+   ],
+   "a": 3,
+   "s": "Software product: a software system delivered to a user together with its documentation and support. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the store that holds a project's code and the full history of its changes?",
+   "o": [
+    "Coding standard",
+    "Repository",
+    "Software",
+    "Software engineering"
+   ],
+   "a": 1,
+   "s": "Repository: the store that holds a project's code and the full history of its changes. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the stage at which what the system must do is gathered and agreed?",
+   "o": [
+    "Requirements phase",
+    "Software engineering",
+    "Maintenance",
+    "Software development life cycle"
+   ],
+   "a": 0,
+   "s": "Requirements phase: the stage at which what the system must do is gathered and agreed. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the planned activities that give confidence that quality standards are being met.",
+   "o": [
+    "Regression test",
+    "Quality assurance",
+    "Software",
+    "Integration test"
+   ],
+   "a": 1,
+   "s": "Quality assurance: the planned activities that give confidence that quality standards are being met. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stage at which the design is turned into working code”",
+   "o": [
+    "Software",
+    "Implementation phase",
+    "Requirements phase",
+    "Software development life cycle"
+   ],
+   "a": 1,
+   "s": "Implementation phase: the stage at which the design is turned into working code. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a test that checks whether separate parts of a system work correctly together.",
+   "o": [
+    "Regression test",
+    "Integration test",
+    "Unit test",
+    "Quality assurance"
+   ],
+   "a": 1,
+   "s": "Integration test: a test that checks whether separate parts of a system work correctly together. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a test that checks whether separate parts of a system work correctly together?",
+   "o": [
+    "Software",
+    "Regression test",
+    "Unit test",
+    "Integration test"
+   ],
+   "a": 3,
+   "s": "Integration test: a test that checks whether separate parts of a system work correctly together. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the written document that records the agreed requirements?",
+   "o": [
+    "Software",
+    "Non-functional requirement",
+    "Requirement",
+    "Requirement specification"
+   ],
+   "a": 3,
+   "s": "Requirement specification: the written document that records the agreed requirements. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an event that may happen and would harm the project if it did?",
+   "o": [
+    "Risk",
+    "Software engineering",
+    "Project plan",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Risk: an event that may happen and would harm the project if it did. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the stages a software product passes through from idea to retirement.",
+   "o": [
+    "Implementation phase",
+    "Software development life cycle",
+    "Maintenance",
+    "Design phase"
+   ],
+   "a": 1,
+   "s": "Software development life cycle: the stages a software product passes through from idea to retirement. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the degree to which the parts inside one module belong together”",
+   "o": [
+    "Software engineering",
+    "Cohesion",
+    "Modularity",
+    "Abstraction"
+   ],
+   "a": 1,
+   "s": "Cohesion: the degree to which the parts inside one module belong together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the practice of recording every change to code so that any earlier version can be recovered.",
+   "o": [
+    "Version control",
+    "Software",
+    "Repository",
+    "Coding standard"
+   ],
+   "a": 0,
+   "s": "Version control: the practice of recording every change to code so that any earlier version can be recovered. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a clearly defined point in a project at which progress can be checked”",
+   "o": [
+    "Milestone",
+    "Risk",
+    "Deliverable",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Milestone: a clearly defined point in a project at which progress can be checked. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "medium"
+  },
+  {
+   "q": "“a requirement describing a behaviour the system must perform” is the definition of",
+   "o": [
+    "Requirement specification",
+    "Software",
+    "Functional requirement",
+    "Elicitation"
+   ],
+   "a": 2,
+   "s": "Functional requirement: a requirement describing a behaviour the system must perform. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the stages a software product passes through from idea to retirement?",
+   "o": [
+    "Software",
+    "Requirements phase",
+    "Software development life cycle",
+    "Maintenance"
+   ],
+   "a": 2,
+   "s": "Software development life cycle: the stages a software product passes through from idea to retirement. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the store that holds a project's code and the full history of its changes”",
+   "o": [
+    "Version control",
+    "Repository",
+    "Source code",
+    "Commit"
+   ],
+   "a": 1,
+   "s": "Repository: the store that holds a project's code and the full history of its changes. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the hiding of detail so that only what matters at a given level is shown.",
+   "o": [
+    "Software design",
+    "Modularity",
+    "Abstraction",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Abstraction: the hiding of detail so that only what matters at a given level is shown. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the programs, procedures and associated data that tell a computer what to do” describes which of the following?",
+   "o": [
+    "Software development life cycle",
+    "Software crisis",
+    "Software",
+    "Software product"
+   ],
+   "a": 2,
+   "s": "Software: the programs, procedures and associated data that tell a computer what to do. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a product or document that a project must hand over?",
+   "o": [
+    "Milestone",
+    "Deliverable",
+    "Software",
+    "Team leader"
+   ],
+   "a": 1,
+   "s": "Deliverable: a product or document that a project must hand over. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the stage at which the design is turned into working code?",
+   "o": [
+    "Requirements phase",
+    "Implementation phase",
+    "Software engineering",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Implementation phase: the stage at which the design is turned into working code. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an agreed set of rules for how code is written and laid out”",
+   "o": [
+    "Software",
+    "Software engineering",
+    "Source code",
+    "Coding standard"
+   ],
+   "a": 3,
+   "s": "Coding standard: an agreed set of rules for how code is written and laid out. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the division of a system into parts that can be built and changed separately.",
+   "o": [
+    "Cohesion",
+    "Modularity",
+    "Abstraction",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Modularity: the division of a system into parts that can be built and changed separately. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a software system delivered to a user together with its documentation and support?",
+   "o": [
+    "Stakeholder",
+    "Software crisis",
+    "Software product",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Software product: a software system delivered to a user together with its documentation and support. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the legal rights that protect creations of the mind such as software and designs?",
+   "o": [
+    "Professional ethics",
+    "Software engineering",
+    "Intellectual property",
+    "Software licence"
+   ],
+   "a": 2,
+   "s": "Intellectual property: the legal rights that protect creations of the mind such as software and designs. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the degree to which the parts inside one module belong together” is the definition of",
+   "o": [
+    "Cohesion",
+    "Modularity",
+    "Software",
+    "Abstraction"
+   ],
+   "a": 0,
+   "s": "Cohesion: the degree to which the parts inside one module belong together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stage at which the structure of the solution is decided before coding begins”",
+   "o": [
+    "Software",
+    "Maintenance",
+    "Software development life cycle",
+    "Design phase"
+   ],
+   "a": 3,
+   "s": "Design phase: the stage at which the structure of the solution is decided before coding begins. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "“the division of a system into parts that can be built and changed separately” is the definition of",
+   "o": [
+    "Abstraction",
+    "Cohesion",
+    "Software engineering",
+    "Modularity"
+   ],
+   "a": 3,
+   "s": "Modularity: the division of a system into parts that can be built and changed separately. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the activity of running software to find out whether it behaves as required”",
+   "o": [
+    "Regression test",
+    "Software testing",
+    "Unit test",
+    "Integration test"
+   ],
+   "a": 1,
+   "s": "Software testing: the activity of running software to find out whether it behaves as required. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the standards of conduct expected of a member of a profession”",
+   "o": [
+    "Confidentiality",
+    "Professional ethics",
+    "Software",
+    "Software engineer"
+   ],
+   "a": 1,
+   "s": "Professional ethics: the standards of conduct expected of a member of a profession. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the legal rights that protect creations of the mind such as software and designs” is the definition of",
+   "o": [
+    "Software engineer",
+    "Software licence",
+    "Intellectual property",
+    "Software engineering"
+   ],
+   "a": 2,
+   "s": "Intellectual property: the legal rights that protect creations of the mind such as software and designs. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the stages a software product passes through from idea to retirement” is the definition of",
+   "o": [
+    "Software engineering",
+    "Design phase",
+    "Software development life cycle",
+    "Maintenance"
+   ],
+   "a": 2,
+   "s": "Software development life cycle: the stages a software product passes through from idea to retirement. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the standards of conduct expected of a member of a profession” describes which of the following?",
+   "o": [
+    "Professional ethics",
+    "Software",
+    "Confidentiality",
+    "Software engineer"
+   ],
+   "a": 0,
+   "s": "Professional ethics: the standards of conduct expected of a member of a profession. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the pattern of projects running late, over budget and unreliable that gave rise to software engineering?",
+   "o": [
+    "Software crisis",
+    "Software product",
+    "Requirements phase",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Software crisis: the pattern of projects running late, over budget and unreliable that gave rise to software engineering. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the stages a software product passes through from idea to retirement” describes which of the following?",
+   "o": [
+    "Implementation phase",
+    "Software",
+    "Design phase",
+    "Software development life cycle"
+   ],
+   "a": 3,
+   "s": "Software development life cycle: the stages a software product passes through from idea to retirement. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the document that sets out tasks, people, time and resources for a project” describes which of the following?",
+   "o": [
+    "Software",
+    "Team leader",
+    "Project plan",
+    "Software engineering"
+   ],
+   "a": 2,
+   "s": "Project plan: the document that sets out tasks, people, time and resources for a project. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the activity of running software to find out whether it behaves as required?",
+   "o": [
+    "Software engineering",
+    "Software testing",
+    "Software",
+    "Integration test"
+   ],
+   "a": 1,
+   "s": "Software testing: the activity of running software to find out whether it behaves as required. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a requirement describing a behaviour the system must perform”",
+   "o": [
+    "Functional requirement",
+    "Software",
+    "Requirement",
+    "Non-functional requirement"
+   ],
+   "a": 0,
+   "s": "Functional requirement: a requirement describing a behaviour the system must perform. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an event that may happen and would harm the project if it did” describes which of the following?",
+   "o": [
+    "Deliverable",
+    "Risk",
+    "Milestone",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Risk: an event that may happen and would harm the project if it did. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an event that may happen and would harm the project if it did”",
+   "o": [
+    "Deliverable",
+    "Milestone",
+    "Risk",
+    "Software engineering"
+   ],
+   "a": 2,
+   "s": "Risk: an event that may happen and would harm the project if it did. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "“a test that checks one small part of a program on its own” is the definition of",
+   "o": [
+    "Software engineering",
+    "Unit test",
+    "Quality assurance",
+    "Software testing"
+   ],
+   "a": 1,
+   "s": "Unit test: a test that checks one small part of a program on its own. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a saved record of one set of changes in a version control system” describes which of the following?",
+   "o": [
+    "Coding standard",
+    "Software",
+    "Commit",
+    "Source code"
+   ],
+   "a": 2,
+   "s": "Commit: a saved record of one set of changes in a version control system. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the legal terms under which software may be used, copied or changed” describes which of the following?",
+   "o": [
+    "Intellectual property",
+    "Professional ethics",
+    "Software engineer",
+    "Software licence"
+   ],
+   "a": 3,
+   "s": "Software licence: the legal terms under which software may be used, copied or changed. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a product or document that a project must hand over” describes which of the following?",
+   "o": [
+    "Software engineering",
+    "Project plan",
+    "Deliverable",
+    "Milestone"
+   ],
+   "a": 2,
+   "s": "Deliverable: a product or document that a project must hand over. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the programs, procedures and associated data that tell a computer what to do?",
+   "o": [
+    "Software product",
+    "Software crisis",
+    "Requirements phase",
+    "Software"
+   ],
+   "a": 3,
+   "s": "Software: the programs, procedures and associated data that tell a computer what to do. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the activity of drawing requirements out of users and other stakeholders” describes which of the following?",
+   "o": [
+    "Functional requirement",
+    "Elicitation",
+    "Non-functional requirement",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Elicitation: the activity of drawing requirements out of users and other stakeholders. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the human readable instructions written by a programmer?",
+   "o": [
+    "Source code",
+    "Repository",
+    "Version control",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Source code: the human readable instructions written by a programmer. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the stage at which the structure of the solution is decided before coding begins.",
+   "o": [
+    "Software",
+    "Maintenance",
+    "Implementation phase",
+    "Design phase"
+   ],
+   "a": 3,
+   "s": "Design phase: the stage at which the structure of the solution is decided before coding begins. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the stage at which what the system must do is gathered and agreed” describes which of the following?",
+   "o": [
+    "Requirements phase",
+    "Maintenance",
+    "Design phase",
+    "Software engineering"
+   ],
+   "a": 0,
+   "s": "Requirements phase: the stage at which what the system must do is gathered and agreed. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "“the hiding of detail so that only what matters at a given level is shown” is the definition of",
+   "o": [
+    "Software engineering",
+    "Coupling",
+    "Cohesion",
+    "Abstraction"
+   ],
+   "a": 3,
+   "s": "Abstraction: the hiding of detail so that only what matters at a given level is shown. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a software system delivered to a user together with its documentation and support” describes which of the following?",
+   "o": [
+    "Stakeholder",
+    "Software product",
+    "Software",
+    "Requirements phase"
+   ],
+   "a": 1,
+   "s": "Software product: a software system delivered to a user together with its documentation and support. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the standards of conduct expected of a member of a profession?",
+   "o": [
+    "Confidentiality",
+    "Software engineering",
+    "Professional ethics",
+    "Software engineer"
+   ],
+   "a": 2,
+   "s": "Professional ethics: the standards of conduct expected of a member of a profession. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the activity of deciding the parts of a system and how they fit together.",
+   "o": [
+    "Cohesion",
+    "Software design",
+    "Software engineering",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Software design: the activity of deciding the parts of a system and how they fit together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the duty not to disclose information entrusted by a client or employer”",
+   "o": [
+    "Confidentiality",
+    "Professional ethics",
+    "Intellectual property",
+    "Software engineering"
+   ],
+   "a": 0,
+   "s": "Confidentiality: the duty not to disclose information entrusted by a client or employer. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a test that checks whether separate parts of a system work correctly together” describes which of the following?",
+   "o": [
+    "Software testing",
+    "Integration test",
+    "Software engineering",
+    "Quality assurance"
+   ],
+   "a": 1,
+   "s": "Integration test: a test that checks whether separate parts of a system work correctly together. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the stage after delivery at which software is corrected, adapted and improved.",
+   "o": [
+    "Implementation phase",
+    "Maintenance",
+    "Software engineering",
+    "Design phase"
+   ],
+   "a": 1,
+   "s": "Maintenance: the stage after delivery at which software is corrected, adapted and improved. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "“the degree to which one module depends on another” is the definition of",
+   "o": [
+    "Coupling",
+    "Modularity",
+    "Software engineering",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Coupling: the degree to which one module depends on another. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "“the pattern of projects running late, over budget and unreliable that gave rise to software engineering” is the definition of",
+   "o": [
+    "Stakeholder",
+    "Software development life cycle",
+    "Software crisis",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Software crisis: the pattern of projects running late, over budget and unreliable that gave rise to software engineering. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an agreed set of rules for how code is written and laid out.",
+   "o": [
+    "Coding standard",
+    "Version control",
+    "Commit",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Coding standard: an agreed set of rules for how code is written and laid out. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the disciplined application of engineering principles to the building and maintenance of software” describes which of the following?",
+   "o": [
+    "Software crisis",
+    "Software engineering",
+    "Software development life cycle",
+    "Requirements phase"
+   ],
+   "a": 1,
+   "s": "Software engineering: the disciplined application of engineering principles to the building and maintenance of software. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the human readable instructions written by a programmer” describes which of the following?",
+   "o": [
+    "Commit",
+    "Software",
+    "Source code",
+    "Coding standard"
+   ],
+   "a": 2,
+   "s": "Source code: the human readable instructions written by a programmer. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the member of a development team responsible for directing the work and reporting progress” describes which of the following?",
+   "o": [
+    "Team leader",
+    "Software",
+    "Deliverable",
+    "Risk"
+   ],
+   "a": 0,
+   "s": "Team leader: the member of a development team responsible for directing the work and reporting progress. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means any person or group affected by a software system and having an interest in it?",
+   "o": [
+    "Stakeholder",
+    "Software product",
+    "Requirements phase",
+    "Software engineering"
+   ],
+   "a": 0,
+   "s": "Stakeholder: any person or group affected by a software system and having an interest in it. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the activity of drawing requirements out of users and other stakeholders”",
+   "o": [
+    "Requirement specification",
+    "Elicitation",
+    "Software engineering",
+    "Non-functional requirement"
+   ],
+   "a": 1,
+   "s": "Elicitation: the activity of drawing requirements out of users and other stakeholders. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the programs, procedures and associated data that tell a computer what to do” is the definition of",
+   "o": [
+    "Requirements phase",
+    "Stakeholder",
+    "Software product",
+    "Software"
+   ],
+   "a": 3,
+   "s": "Software: the programs, procedures and associated data that tell a computer what to do. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "“the standards of conduct expected of a member of a profession” is the definition of",
+   "o": [
+    "Software engineering",
+    "Confidentiality",
+    "Professional ethics",
+    "Software licence"
+   ],
+   "a": 2,
+   "s": "Professional ethics: the standards of conduct expected of a member of a profession. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stage at which what the system must do is gathered and agreed”",
+   "o": [
+    "Software development life cycle",
+    "Software",
+    "Implementation phase",
+    "Requirements phase"
+   ],
+   "a": 3,
+   "s": "Requirements phase: the stage at which what the system must do is gathered and agreed. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a statement of what the system must do or of a quality it must have” describes which of the following?",
+   "o": [
+    "Software engineering",
+    "Functional requirement",
+    "Elicitation",
+    "Requirement"
+   ],
+   "a": 3,
+   "s": "Requirement: a statement of what the system must do or of a quality it must have. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a requirement describing a behaviour the system must perform.",
+   "o": [
+    "Requirement specification",
+    "Requirement",
+    "Elicitation",
+    "Functional requirement"
+   ],
+   "a": 3,
+   "s": "Functional requirement: a requirement describing a behaviour the system must perform. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the activity of deciding the parts of a system and how they fit together”",
+   "o": [
+    "Software design",
+    "Coupling",
+    "Cohesion",
+    "Abstraction"
+   ],
+   "a": 0,
+   "s": "Software design: the activity of deciding the parts of a system and how they fit together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the division of a system into parts that can be built and changed separately”",
+   "o": [
+    "Coupling",
+    "Modularity",
+    "Cohesion",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Modularity: the division of a system into parts that can be built and changed separately. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "“the duty not to disclose information entrusted by a client or employer” is the definition of",
+   "o": [
+    "Software engineering",
+    "Software licence",
+    "Professional ethics",
+    "Confidentiality"
+   ],
+   "a": 3,
+   "s": "Confidentiality: the duty not to disclose information entrusted by a client or employer. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“an event that may happen and would harm the project if it did” is the definition of",
+   "o": [
+    "Software",
+    "Deliverable",
+    "Milestone",
+    "Risk"
+   ],
+   "a": 3,
+   "s": "Risk: an event that may happen and would harm the project if it did. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a saved record of one set of changes in a version control system?",
+   "o": [
+    "Commit",
+    "Repository",
+    "Version control",
+    "Source code"
+   ],
+   "a": 0,
+   "s": "Commit: a saved record of one set of changes in a version control system. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a clearly defined point in a project at which progress can be checked” describes which of the following?",
+   "o": [
+    "Software engineering",
+    "Deliverable",
+    "Risk",
+    "Milestone"
+   ],
+   "a": 3,
+   "s": "Milestone: a clearly defined point in a project at which progress can be checked. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a requirement describing a quality such as speed, safety or usability” describes which of the following?",
+   "o": [
+    "Non-functional requirement",
+    "Functional requirement",
+    "Requirement",
+    "Requirement specification"
+   ],
+   "a": 0,
+   "s": "Non-functional requirement: a requirement describing a quality such as speed, safety or usability. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a test repeated after a change to make sure nothing that worked has broken.",
+   "o": [
+    "Software testing",
+    "Software",
+    "Regression test",
+    "Quality assurance"
+   ],
+   "a": 2,
+   "s": "Regression test: a test repeated after a change to make sure nothing that worked has broken. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a person who applies engineering principles to building and maintaining software”",
+   "o": [
+    "Software",
+    "Software licence",
+    "Software engineer",
+    "Intellectual property"
+   ],
+   "a": 2,
+   "s": "Software engineer: a person who applies engineering principles to building and maintaining software. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the degree to which one module depends on another.",
+   "o": [
+    "Modularity",
+    "Software engineering",
+    "Coupling",
+    "Software design"
+   ],
+   "a": 2,
+   "s": "Coupling: the degree to which one module depends on another. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the written document that records the agreed requirements”",
+   "o": [
+    "Requirement",
+    "Requirement specification",
+    "Non-functional requirement",
+    "Elicitation"
+   ],
+   "a": 1,
+   "s": "Requirement specification: the written document that records the agreed requirements. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the stage at which the structure of the solution is decided before coding begins” is the definition of",
+   "o": [
+    "Design phase",
+    "Maintenance",
+    "Software",
+    "Requirements phase"
+   ],
+   "a": 0,
+   "s": "Design phase: the stage at which the structure of the solution is decided before coding begins. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a requirement describing a quality such as speed, safety or usability”",
+   "o": [
+    "Requirement",
+    "Elicitation",
+    "Non-functional requirement",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Non-functional requirement: a requirement describing a quality such as speed, safety or usability. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the degree to which one module depends on another”",
+   "o": [
+    "Software engineering",
+    "Abstraction",
+    "Modularity",
+    "Coupling"
+   ],
+   "a": 3,
+   "s": "Coupling: the degree to which one module depends on another. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the degree to which one module depends on another” describes which of the following?",
+   "o": [
+    "Software design",
+    "Coupling",
+    "Software",
+    "Modularity"
+   ],
+   "a": 1,
+   "s": "Coupling: the degree to which one module depends on another. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the stage at which what the system must do is gathered and agreed.",
+   "o": [
+    "Implementation phase",
+    "Requirements phase",
+    "Software engineering",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Requirements phase: the stage at which what the system must do is gathered and agreed. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a requirement describing a quality such as speed, safety or usability?",
+   "o": [
+    "Elicitation",
+    "Non-functional requirement",
+    "Functional requirement",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Non-functional requirement: a requirement describing a quality such as speed, safety or usability. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the degree to which the parts inside one module belong together.",
+   "o": [
+    "Abstraction",
+    "Software engineering",
+    "Cohesion",
+    "Software design"
+   ],
+   "a": 2,
+   "s": "Cohesion: the degree to which the parts inside one module belong together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a person who applies engineering principles to building and maintaining software” describes which of the following?",
+   "o": [
+    "Confidentiality",
+    "Software engineer",
+    "Software licence",
+    "Intellectual property"
+   ],
+   "a": 1,
+   "s": "Software engineer: a person who applies engineering principles to building and maintaining software. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the legal terms under which software may be used, copied or changed.",
+   "o": [
+    "Intellectual property",
+    "Software licence",
+    "Confidentiality",
+    "Professional ethics"
+   ],
+   "a": 1,
+   "s": "Software licence: the legal terms under which software may be used, copied or changed. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a requirement describing a quality such as speed, safety or usability.",
+   "o": [
+    "Functional requirement",
+    "Software engineering",
+    "Software",
+    "Non-functional requirement"
+   ],
+   "a": 3,
+   "s": "Non-functional requirement: a requirement describing a quality such as speed, safety or usability. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the disciplined application of engineering principles to the building and maintenance of software” is the definition of",
+   "o": [
+    "Software engineering",
+    "Stakeholder",
+    "Software",
+    "Software crisis"
+   ],
+   "a": 0,
+   "s": "Software engineering: the disciplined application of engineering principles to the building and maintenance of software. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the duty not to disclose information entrusted by a client or employer” describes which of the following?",
+   "o": [
+    "Confidentiality",
+    "Intellectual property",
+    "Professional ethics",
+    "Software engineering"
+   ],
+   "a": 0,
+   "s": "Confidentiality: the duty not to disclose information entrusted by a client or employer. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the disciplined application of engineering principles to the building and maintenance of software.",
+   "o": [
+    "Software",
+    "Software engineering",
+    "Software crisis",
+    "Software development life cycle"
+   ],
+   "a": 1,
+   "s": "Software engineering: the disciplined application of engineering principles to the building and maintenance of software. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the programs, procedures and associated data that tell a computer what to do.",
+   "o": [
+    "Stakeholder",
+    "Software",
+    "Software development life cycle",
+    "Software engineering"
+   ],
+   "a": 1,
+   "s": "Software: the programs, procedures and associated data that tell a computer what to do. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a clearly defined point in a project at which progress can be checked?",
+   "o": [
+    "Software engineering",
+    "Deliverable",
+    "Team leader",
+    "Milestone"
+   ],
+   "a": 3,
+   "s": "Milestone: a clearly defined point in a project at which progress can be checked. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a test repeated after a change to make sure nothing that worked has broken” describes which of the following?",
+   "o": [
+    "Software testing",
+    "Software",
+    "Unit test",
+    "Regression test"
+   ],
+   "a": 3,
+   "s": "Regression test: a test repeated after a change to make sure nothing that worked has broken. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a saved record of one set of changes in a version control system.",
+   "o": [
+    "Version control",
+    "Repository",
+    "Coding standard",
+    "Commit"
+   ],
+   "a": 3,
+   "s": "Commit: a saved record of one set of changes in a version control system. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the stage at which the structure of the solution is decided before coding begins” describes which of the following?",
+   "o": [
+    "Software",
+    "Maintenance",
+    "Design phase",
+    "Software development life cycle"
+   ],
+   "a": 2,
+   "s": "Design phase: the stage at which the structure of the solution is decided before coding begins. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a product or document that a project must hand over”",
+   "o": [
+    "Project plan",
+    "Software",
+    "Milestone",
+    "Deliverable"
+   ],
+   "a": 3,
+   "s": "Deliverable: a product or document that a project must hand over. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the written document that records the agreed requirements” describes which of the following?",
+   "o": [
+    "Functional requirement",
+    "Software",
+    "Requirement specification",
+    "Elicitation"
+   ],
+   "a": 2,
+   "s": "Requirement specification: the written document that records the agreed requirements. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the legal rights that protect creations of the mind such as software and designs.",
+   "o": [
+    "Software",
+    "Professional ethics",
+    "Intellectual property",
+    "Software engineer"
+   ],
+   "a": 2,
+   "s": "Intellectual property: the legal rights that protect creations of the mind such as software and designs. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the planned activities that give confidence that quality standards are being met” describes which of the following?",
+   "o": [
+    "Quality assurance",
+    "Software testing",
+    "Software engineering",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Quality assurance: the planned activities that give confidence that quality standards are being met. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the degree to which the parts inside one module belong together?",
+   "o": [
+    "Abstraction",
+    "Cohesion",
+    "Software design",
+    "Coupling"
+   ],
+   "a": 1,
+   "s": "Cohesion: the degree to which the parts inside one module belong together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the activity of deciding the parts of a system and how they fit together” describes which of the following?",
+   "o": [
+    "Modularity",
+    "Coupling",
+    "Software",
+    "Software design"
+   ],
+   "a": 3,
+   "s": "Software design: the activity of deciding the parts of a system and how they fit together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the activity of running software to find out whether it behaves as required” is the definition of",
+   "o": [
+    "Quality assurance",
+    "Unit test",
+    "Integration test",
+    "Software testing"
+   ],
+   "a": 3,
+   "s": "Software testing: the activity of running software to find out whether it behaves as required. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as any person or group affected by a software system and having an interest in it.",
+   "o": [
+    "Stakeholder",
+    "Requirements phase",
+    "Software product",
+    "Software crisis"
+   ],
+   "a": 0,
+   "s": "Stakeholder: any person or group affected by a software system and having an interest in it. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the activity of drawing requirements out of users and other stakeholders.",
+   "o": [
+    "Non-functional requirement",
+    "Software",
+    "Elicitation",
+    "Requirement"
+   ],
+   "a": 2,
+   "s": "Elicitation: the activity of drawing requirements out of users and other stakeholders. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the duty not to disclose information entrusted by a client or employer?",
+   "o": [
+    "Software",
+    "Software engineer",
+    "Confidentiality",
+    "Software licence"
+   ],
+   "a": 2,
+   "s": "Confidentiality: the duty not to disclose information entrusted by a client or employer. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a saved record of one set of changes in a version control system”",
+   "o": [
+    "Software",
+    "Repository",
+    "Coding standard",
+    "Commit"
+   ],
+   "a": 3,
+   "s": "Commit: a saved record of one set of changes in a version control system. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a statement of what the system must do or of a quality it must have” is the definition of",
+   "o": [
+    "Requirement",
+    "Software",
+    "Non-functional requirement",
+    "Functional requirement"
+   ],
+   "a": 0,
+   "s": "Requirement: a statement of what the system must do or of a quality it must have. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a test that checks whether separate parts of a system work correctly together” is the definition of",
+   "o": [
+    "Integration test",
+    "Software testing",
+    "Quality assurance",
+    "Software engineering"
+   ],
+   "a": 0,
+   "s": "Integration test: a test that checks whether separate parts of a system work correctly together. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an agreed set of rules for how code is written and laid out” is the definition of",
+   "o": [
+    "Software engineering",
+    "Source code",
+    "Coding standard",
+    "Repository"
+   ],
+   "a": 2,
+   "s": "Coding standard: an agreed set of rules for how code is written and laid out. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the member of a development team responsible for directing the work and reporting progress”",
+   "o": [
+    "Project plan",
+    "Risk",
+    "Software",
+    "Team leader"
+   ],
+   "a": 3,
+   "s": "Team leader: the member of a development team responsible for directing the work and reporting progress. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the legal rights that protect creations of the mind such as software and designs”",
+   "o": [
+    "Intellectual property",
+    "Professional ethics",
+    "Software licence",
+    "Software engineer"
+   ],
+   "a": 0,
+   "s": "Intellectual property: the legal rights that protect creations of the mind such as software and designs. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the degree to which the parts inside one module belong together” describes which of the following?",
+   "o": [
+    "Modularity",
+    "Coupling",
+    "Software design",
+    "Cohesion"
+   ],
+   "a": 3,
+   "s": "Cohesion: the degree to which the parts inside one module belong together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a person who applies engineering principles to building and maintaining software” is the definition of",
+   "o": [
+    "Intellectual property",
+    "Professional ethics",
+    "Confidentiality",
+    "Software engineer"
+   ],
+   "a": 3,
+   "s": "Software engineer: a person who applies engineering principles to building and maintaining software. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the stage at which the design is turned into working code.",
+   "o": [
+    "Software",
+    "Design phase",
+    "Implementation phase",
+    "Requirements phase"
+   ],
+   "a": 2,
+   "s": "Implementation phase: the stage at which the design is turned into working code. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pattern of projects running late, over budget and unreliable that gave rise to software engineering”",
+   "o": [
+    "Software crisis",
+    "Software development life cycle",
+    "Software engineering",
+    "Requirements phase"
+   ],
+   "a": 0,
+   "s": "Software crisis: the pattern of projects running late, over budget and unreliable that gave rise to software engineering. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a statement of what the system must do or of a quality it must have.",
+   "o": [
+    "Requirement",
+    "Software",
+    "Elicitation",
+    "Software engineering"
+   ],
+   "a": 0,
+   "s": "Requirement: a statement of what the system must do or of a quality it must have. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the pattern of projects running late, over budget and unreliable that gave rise to software engineering” describes which of the following?",
+   "o": [
+    "Software",
+    "Software crisis",
+    "Software engineering",
+    "Requirements phase"
+   ],
+   "a": 1,
+   "s": "Software crisis: the pattern of projects running late, over budget and unreliable that gave rise to software engineering. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the written document that records the agreed requirements” is the definition of",
+   "o": [
+    "Non-functional requirement",
+    "Requirement",
+    "Software engineering",
+    "Requirement specification"
+   ],
+   "a": 3,
+   "s": "Requirement specification: the written document that records the agreed requirements. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the activity of running software to find out whether it behaves as required” describes which of the following?",
+   "o": [
+    "Software testing",
+    "Software engineering",
+    "Unit test",
+    "Quality assurance"
+   ],
+   "a": 0,
+   "s": "Software testing: the activity of running software to find out whether it behaves as required. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the stage after delivery at which software is corrected, adapted and improved” describes which of the following?",
+   "o": [
+    "Maintenance",
+    "Software engineering",
+    "Software development life cycle",
+    "Design phase"
+   ],
+   "a": 0,
+   "s": "Maintenance: the stage after delivery at which software is corrected, adapted and improved. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the disciplined application of engineering principles to the building and maintenance of software?",
+   "o": [
+    "Software crisis",
+    "Software engineering",
+    "Software",
+    "Software development life cycle"
+   ],
+   "a": 1,
+   "s": "Software engineering: the disciplined application of engineering principles to the building and maintenance of software. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the hiding of detail so that only what matters at a given level is shown” describes which of the following?",
+   "o": [
+    "Software",
+    "Abstraction",
+    "Modularity",
+    "Coupling"
+   ],
+   "a": 1,
+   "s": "Abstraction: the hiding of detail so that only what matters at a given level is shown. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the legal terms under which software may be used, copied or changed?",
+   "o": [
+    "Confidentiality",
+    "Software",
+    "Software licence",
+    "Software engineer"
+   ],
+   "a": 2,
+   "s": "Software licence: the legal terms under which software may be used, copied or changed. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a test that checks one small part of a program on its own” describes which of the following?",
+   "o": [
+    "Software testing",
+    "Software engineering",
+    "Integration test",
+    "Unit test"
+   ],
+   "a": 3,
+   "s": "Unit test: a test that checks one small part of a program on its own. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the store that holds a project's code and the full history of its changes” is the definition of",
+   "o": [
+    "Coding standard",
+    "Software",
+    "Repository",
+    "Source code"
+   ],
+   "a": 2,
+   "s": "Repository: the store that holds a project's code and the full history of its changes. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the stage at which the design is turned into working code” describes which of the following?",
+   "o": [
+    "Maintenance",
+    "Implementation phase",
+    "Design phase",
+    "Software development life cycle"
+   ],
+   "a": 1,
+   "s": "Implementation phase: the stage at which the design is turned into working code. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a software system delivered to a user together with its documentation and support” is the definition of",
+   "o": [
+    "Requirements phase",
+    "Software crisis",
+    "Software product",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Software product: a software system delivered to a user together with its documentation and support. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the member of a development team responsible for directing the work and reporting progress?",
+   "o": [
+    "Risk",
+    "Team leader",
+    "Software engineering",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Team leader: the member of a development team responsible for directing the work and reporting progress. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a product or document that a project must hand over” is the definition of",
+   "o": [
+    "Team leader",
+    "Deliverable",
+    "Software",
+    "Software engineering"
+   ],
+   "a": 1,
+   "s": "Deliverable: a product or document that a project must hand over. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the written document that records the agreed requirements.",
+   "o": [
+    "Non-functional requirement",
+    "Software",
+    "Functional requirement",
+    "Requirement specification"
+   ],
+   "a": 3,
+   "s": "Requirement specification: the written document that records the agreed requirements. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a saved record of one set of changes in a version control system” is the definition of",
+   "o": [
+    "Software",
+    "Commit",
+    "Source code",
+    "Coding standard"
+   ],
+   "a": 1,
+   "s": "Commit: a saved record of one set of changes in a version control system. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the human readable instructions written by a programmer”",
+   "o": [
+    "Source code",
+    "Repository",
+    "Commit",
+    "Software engineering"
+   ],
+   "a": 0,
+   "s": "Source code: the human readable instructions written by a programmer. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the practice of recording every change to code so that any earlier version can be recovered” describes which of the following?",
+   "o": [
+    "Coding standard",
+    "Version control",
+    "Software engineering",
+    "Repository"
+   ],
+   "a": 1,
+   "s": "Version control: the practice of recording every change to code so that any earlier version can be recovered. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a clearly defined point in a project at which progress can be checked” is the definition of",
+   "o": [
+    "Risk",
+    "Software",
+    "Software engineering",
+    "Milestone"
+   ],
+   "a": 3,
+   "s": "Milestone: a clearly defined point in a project at which progress can be checked. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a requirement describing a quality such as speed, safety or usability” is the definition of",
+   "o": [
+    "Elicitation",
+    "Functional requirement",
+    "Non-functional requirement",
+    "Software engineering"
+   ],
+   "a": 2,
+   "s": "Non-functional requirement: a requirement describing a quality such as speed, safety or usability. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the store that holds a project's code and the full history of its changes.",
+   "o": [
+    "Commit",
+    "Software engineering",
+    "Repository",
+    "Source code"
+   ],
+   "a": 2,
+   "s": "Repository: the store that holds a project's code and the full history of its changes. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the human readable instructions written by a programmer” is the definition of",
+   "o": [
+    "Commit",
+    "Software",
+    "Software engineering",
+    "Source code"
+   ],
+   "a": 3,
+   "s": "Source code: the human readable instructions written by a programmer. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “any person or group affected by a software system and having an interest in it” describes which of the following?",
+   "o": [
+    "Software crisis",
+    "Requirements phase",
+    "Stakeholder",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Stakeholder: any person or group affected by a software system and having an interest in it. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the programs, procedures and associated data that tell a computer what to do”",
+   "o": [
+    "Stakeholder",
+    "Software engineering",
+    "Software",
+    "Software product"
+   ],
+   "a": 2,
+   "s": "Software: the programs, procedures and associated data that tell a computer what to do. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the activity of drawing requirements out of users and other stakeholders” is the definition of",
+   "o": [
+    "Elicitation",
+    "Software",
+    "Requirement",
+    "Requirement specification"
+   ],
+   "a": 0,
+   "s": "Elicitation: the activity of drawing requirements out of users and other stakeholders. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the stage at which the structure of the solution is decided before coding begins?",
+   "o": [
+    "Design phase",
+    "Software",
+    "Software development life cycle",
+    "Maintenance"
+   ],
+   "a": 0,
+   "s": "Design phase: the stage at which the structure of the solution is decided before coding begins. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stage after delivery at which software is corrected, adapted and improved”",
+   "o": [
+    "Maintenance",
+    "Implementation phase",
+    "Design phase",
+    "Software"
+   ],
+   "a": 0,
+   "s": "Maintenance: the stage after delivery at which software is corrected, adapted and improved. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the hiding of detail so that only what matters at a given level is shown?",
+   "o": [
+    "Software design",
+    "Modularity",
+    "Abstraction",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Abstraction: the hiding of detail so that only what matters at a given level is shown. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a statement of what the system must do or of a quality it must have?",
+   "o": [
+    "Requirement",
+    "Software",
+    "Software engineering",
+    "Functional requirement"
+   ],
+   "a": 0,
+   "s": "Requirement: a statement of what the system must do or of a quality it must have. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a clearly defined point in a project at which progress can be checked.",
+   "o": [
+    "Software engineering",
+    "Milestone",
+    "Project plan",
+    "Team leader"
+   ],
+   "a": 1,
+   "s": "Milestone: a clearly defined point in a project at which progress can be checked. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the planned activities that give confidence that quality standards are being met”",
+   "o": [
+    "Unit test",
+    "Software",
+    "Quality assurance",
+    "Software engineering"
+   ],
+   "a": 2,
+   "s": "Quality assurance: the planned activities that give confidence that quality standards are being met. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the activity of running software to find out whether it behaves as required.",
+   "o": [
+    "Software engineering",
+    "Integration test",
+    "Software testing",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Software testing: the activity of running software to find out whether it behaves as required. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an agreed set of rules for how code is written and laid out” describes which of the following?",
+   "o": [
+    "Software",
+    "Commit",
+    "Source code",
+    "Coding standard"
+   ],
+   "a": 3,
+   "s": "Coding standard: an agreed set of rules for how code is written and laid out. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a requirement describing a behaviour the system must perform” describes which of the following?",
+   "o": [
+    "Non-functional requirement",
+    "Functional requirement",
+    "Requirement",
+    "Requirement specification"
+   ],
+   "a": 1,
+   "s": "Functional requirement: a requirement describing a behaviour the system must perform. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the stage after delivery at which software is corrected, adapted and improved?",
+   "o": [
+    "Maintenance",
+    "Software",
+    "Software development life cycle",
+    "Software engineering"
+   ],
+   "a": 0,
+   "s": "Maintenance: the stage after delivery at which software is corrected, adapted and improved. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a product or document that a project must hand over.",
+   "o": [
+    "Risk",
+    "Project plan",
+    "Software",
+    "Deliverable"
+   ],
+   "a": 3,
+   "s": "Deliverable: a product or document that a project must hand over. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the standards of conduct expected of a member of a profession.",
+   "o": [
+    "Software engineer",
+    "Confidentiality",
+    "Professional ethics",
+    "Intellectual property"
+   ],
+   "a": 2,
+   "s": "Professional ethics: the standards of conduct expected of a member of a profession. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the document that sets out tasks, people, time and resources for a project”",
+   "o": [
+    "Risk",
+    "Deliverable",
+    "Project plan",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Project plan: the document that sets out tasks, people, time and resources for a project. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the document that sets out tasks, people, time and resources for a project.",
+   "o": [
+    "Project plan",
+    "Risk",
+    "Software",
+    "Deliverable"
+   ],
+   "a": 0,
+   "s": "Project plan: the document that sets out tasks, people, time and resources for a project. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the division of a system into parts that can be built and changed separately” describes which of the following?",
+   "o": [
+    "Abstraction",
+    "Coupling",
+    "Software",
+    "Modularity"
+   ],
+   "a": 3,
+   "s": "Modularity: the division of a system into parts that can be built and changed separately. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the legal rights that protect creations of the mind such as software and designs” describes which of the following?",
+   "o": [
+    "Professional ethics",
+    "Software engineer",
+    "Intellectual property",
+    "Software"
+   ],
+   "a": 2,
+   "s": "Intellectual property: the legal rights that protect creations of the mind such as software and designs. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a test repeated after a change to make sure nothing that worked has broken” is the definition of",
+   "o": [
+    "Software",
+    "Regression test",
+    "Software engineering",
+    "Quality assurance"
+   ],
+   "a": 1,
+   "s": "Regression test: a test repeated after a change to make sure nothing that worked has broken. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the activity of deciding the parts of a system and how they fit together?",
+   "o": [
+    "Cohesion",
+    "Software",
+    "Coupling",
+    "Software design"
+   ],
+   "a": 3,
+   "s": "Software design: the activity of deciding the parts of a system and how they fit together. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the planned activities that give confidence that quality standards are being met?",
+   "o": [
+    "Quality assurance",
+    "Integration test",
+    "Software engineering",
+    "Software testing"
+   ],
+   "a": 0,
+   "s": "Quality assurance: the planned activities that give confidence that quality standards are being met. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a test that checks one small part of a program on its own”",
+   "o": [
+    "Software testing",
+    "Regression test",
+    "Software engineering",
+    "Unit test"
+   ],
+   "a": 3,
+   "s": "Unit test: a test that checks one small part of a program on its own. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the duty not to disclose information entrusted by a client or employer.",
+   "o": [
+    "Software licence",
+    "Confidentiality",
+    "Software engineer",
+    "Professional ethics"
+   ],
+   "a": 1,
+   "s": "Confidentiality: the duty not to disclose information entrusted by a client or employer. Topic: Ethics, professionalism and careers in software engineering.",
+   "t": "Ethics, professionalism and careers in software engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a test that checks one small part of a program on its own?",
+   "o": [
+    "Software",
+    "Integration test",
+    "Software engineering",
+    "Unit test"
+   ],
+   "a": 3,
+   "s": "Unit test: a test that checks one small part of a program on its own. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the document that sets out tasks, people, time and resources for a project” is the definition of",
+   "o": [
+    "Deliverable",
+    "Project plan",
+    "Software",
+    "Software engineering"
+   ],
+   "a": 1,
+   "s": "Project plan: the document that sets out tasks, people, time and resources for a project. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the practice of recording every change to code so that any earlier version can be recovered”",
+   "o": [
+    "Coding standard",
+    "Repository",
+    "Software engineering",
+    "Version control"
+   ],
+   "a": 3,
+   "s": "Version control: the practice of recording every change to code so that any earlier version can be recovered. Topic: Programming, coding standards and version control.",
+   "t": "Programming, coding standards and version control",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “any person or group affected by a software system and having an interest in it”",
+   "o": [
+    "Software engineering",
+    "Stakeholder",
+    "Software development life cycle",
+    "Software crisis"
+   ],
+   "a": 1,
+   "s": "Stakeholder: any person or group affected by a software system and having an interest in it. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a requirement describing a behaviour the system must perform?",
+   "o": [
+    "Functional requirement",
+    "Software engineering",
+    "Requirement specification",
+    "Elicitation"
+   ],
+   "a": 0,
+   "s": "Functional requirement: a requirement describing a behaviour the system must perform. Topic: Requirements engineering.",
+   "t": "Requirements engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a test that checks whether separate parts of a system work correctly together”",
+   "o": [
+    "Regression test",
+    "Software engineering",
+    "Integration test",
+    "Software testing"
+   ],
+   "a": 2,
+   "s": "Integration test: a test that checks whether separate parts of a system work correctly together. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the disciplined application of engineering principles to the building and maintenance of software”",
+   "o": [
+    "Software crisis",
+    "Requirements phase",
+    "Software engineering",
+    "Stakeholder"
+   ],
+   "a": 2,
+   "s": "Software engineering: the disciplined application of engineering principles to the building and maintenance of software. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the stage after delivery at which software is corrected, adapted and improved” is the definition of",
+   "o": [
+    "Maintenance",
+    "Software engineering",
+    "Requirements phase",
+    "Software development life cycle"
+   ],
+   "a": 0,
+   "s": "Maintenance: the stage after delivery at which software is corrected, adapted and improved. Topic: The software development life cycle.",
+   "t": "The software development life cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the member of a development team responsible for directing the work and reporting progress” is the definition of",
+   "o": [
+    "Risk",
+    "Milestone",
+    "Software",
+    "Team leader"
+   ],
+   "a": 3,
+   "s": "Team leader: the member of a development team responsible for directing the work and reporting progress. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the pattern of projects running late, over budget and unreliable that gave rise to software engineering.",
+   "o": [
+    "Software product",
+    "Software crisis",
+    "Software development life cycle",
+    "Stakeholder"
+   ],
+   "a": 1,
+   "s": "Software crisis: the pattern of projects running late, over budget and unreliable that gave rise to software engineering. Topic: What software engineering is.",
+   "t": "What software engineering is",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the degree to which one module depends on another?",
+   "o": [
+    "Abstraction",
+    "Coupling",
+    "Software design",
+    "Cohesion"
+   ],
+   "a": 1,
+   "s": "Coupling: the degree to which one module depends on another. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a test repeated after a change to make sure nothing that worked has broken?",
+   "o": [
+    "Quality assurance",
+    "Integration test",
+    "Software",
+    "Regression test"
+   ],
+   "a": 3,
+   "s": "Regression test: a test repeated after a change to make sure nothing that worked has broken. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a test repeated after a change to make sure nothing that worked has broken”",
+   "o": [
+    "Software",
+    "Regression test",
+    "Integration test",
+    "Software engineering"
+   ],
+   "a": 1,
+   "s": "Regression test: a test repeated after a change to make sure nothing that worked has broken. Topic: Software testing and quality assurance.",
+   "t": "Software testing and quality assurance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the hiding of detail so that only what matters at a given level is shown”",
+   "o": [
+    "Cohesion",
+    "Abstraction",
+    "Modularity",
+    "Software"
+   ],
+   "a": 1,
+   "s": "Abstraction: the hiding of detail so that only what matters at a given level is shown. Topic: Software design fundamentals.",
+   "t": "Software design fundamentals",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an event that may happen and would harm the project if it did.",
+   "o": [
+    "Software engineering",
+    "Team leader",
+    "Project plan",
+    "Risk"
+   ],
+   "a": 3,
+   "s": "Risk: an event that may happen and would harm the project if it did. Topic: Software project planning and teamwork.",
+   "t": "Software project planning and teamwork",
+   "d": "very difficult"
+  }
+ ]
+}
