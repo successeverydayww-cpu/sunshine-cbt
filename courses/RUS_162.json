@@ -1,0 +1,3973 @@
+{
+ "code": "RUS 162",
+ "title": "Russian phonetics",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "The Russian sound system",
+  "Russian vowels and reduction",
+  "Russian consonants and palatalisation",
+  "Stress in Russian words",
+  "Intonation patterns in Russian",
+  "Phonetic transcription of Russian"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines a sonorant.",
+   "o": [
+    "a consonant that has both voiced and voiceless forms",
+    "the set of contrastive sounds in the language",
+    "a consonant without a voicing partner",
+    "a consonant such as m or l made with free airflow"
+   ],
+   "a": 3,
+   "s": "a sonorant: a consonant such as m or l made with free airflow. The other options describe the Russian phoneme inventory, an unpaired consonant, a paired consonant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "the soft sign after a consonant, as used in engineering drawing, means",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the reduction of unstressed o to an a-like sound",
+    "the letter that palatalises without adding a vowel",
+    "the unclear vowel heard in unstressed position"
+   ],
+   "a": 2,
+   "s": "the soft sign after a consonant: the letter that palatalises without adding a vowel. The other options describe the letter o pronounced as a, the reduced a sound, the Russian phoneme inventory.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "unstressed position is best described as",
+   "o": [
+    "the shift of stress between forms of one word",
+    "the set of contrastive sounds in the language",
+    "the syllables without the accent, where vowels reduce",
+    "the single accented syllable of a Russian word"
+   ],
+   "a": 2,
+   "s": "unstressed position: the syllables without the accent, where vowels reduce. The other options describe mobile stress, the Russian phoneme inventory, word stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a paired consonant.",
+   "o": [
+    "a consonant that has both voiced and voiceless forms",
+    "a consonant without a voicing partner",
+    "a consonant such as m or l made with free airflow",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 0,
+   "s": "a paired consonant: a consonant that has both voiced and voiceless forms. The other options describe an unpaired consonant, a sonorant, the Russian phoneme inventory.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "mobile stress, as used in engineering drawing, means",
+   "o": [
+    "the single accented syllable of a Russian word",
+    "the distinguishing of words or forms by stress alone",
+    "the shift of stress between forms of one word",
+    "the syllables without the accent, where vowels reduce"
+   ],
+   "a": 2,
+   "s": "mobile stress: the shift of stress between forms of one word. The other options describe unstressed position, stress and meaning, word stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Stress in Russian words, marking stress in a word list refers to",
+   "o": [
+    "the writing of an accent to show where the stress falls",
+    "the single accented syllable of a Russian word",
+    "the set of contrastive sounds in the language",
+    "the shift of stress between forms of one word"
+   ],
+   "a": 0,
+   "s": "marking stress in a word list: the writing of an accent to show where the stress falls. The other options describe word stress, the Russian phoneme inventory, mobile stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonetic transcription of Russian, phonetic transcription refers to",
+   "o": [
+    "the writing of only contrastive sounds",
+    "the writing of speech in symbols",
+    "the writing of fine phonetic detail",
+    "the standard symbol set for speech sounds"
+   ],
+   "a": 1,
+   "s": "phonetic transcription: the writing of speech in symbols. The other options describe broad transcription, the International Phonetic Alphabet, narrow transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the International Phonetic Alphabet.",
+   "o": [
+    "the small mark placed before the stressed syllable",
+    "the writing of speech in symbols",
+    "the standard symbol set for speech sounds",
+    "the writing of the word as actually pronounced"
+   ],
+   "a": 2,
+   "s": "the International Phonetic Alphabet: the standard symbol set for speech sounds. The other options describe phonetic transcription, transcribing a Russian word, the stress mark in transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the Russian phoneme inventory is best described as",
+   "o": [
+    "a contrastive vowel sound",
+    "a contrastive consonant sound",
+    "the set of contrastive sounds in the language",
+    "a consonant such as m or l made with free airflow"
+   ],
+   "a": 2,
+   "s": "the Russian phoneme inventory: the set of contrastive sounds in the language. The other options describe a vowel phoneme, a consonant phoneme, a sonorant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes unstressed position?",
+   "o": [
+    "the syllables without the accent, where vowels reduce",
+    "the shift of stress between forms of one word",
+    "the writing of an accent to show where the stress falls",
+    "the single accented syllable of a Russian word"
+   ],
+   "a": 0,
+   "s": "unstressed position: the syllables without the accent, where vowels reduce. The other options describe marking stress in a word list, word stress, mobile stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the reduced a sound?",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the vowel carrying the word's accent, pronounced fully",
+    "the weakening of unstressed vowels",
+    "the unclear vowel heard in unstressed position"
+   ],
+   "a": 3,
+   "s": "the reduced a sound: the unclear vowel heard in unstressed position. The other options describe a stressed vowel, vowel reduction, the Russian phoneme inventory.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains word stress.",
+   "o": [
+    "the single accented syllable of a Russian word",
+    "the placing of stress on any syllable, not fixed by rule",
+    "the distinguishing of words or forms by stress alone",
+    "the shift of stress between forms of one word"
+   ],
+   "a": 0,
+   "s": "word stress: the single accented syllable of a Russian word. The other options describe free stress, stress and meaning, mobile stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines broad transcription.",
+   "o": [
+    "the writing of the word as actually pronounced",
+    "the small mark showing a soft consonant",
+    "the writing of speech in symbols",
+    "the writing of only contrastive sounds"
+   ],
+   "a": 3,
+   "s": "broad transcription: the writing of only contrastive sounds. The other options describe phonetic transcription, a diacritic for palatalisation, transcribing a Russian word.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Russian consonants and palatalisation, palatalisation refers to",
+   "o": [
+    "the raising of the tongue towards the palate in a consonant",
+    "the matching of a consonant's voice to the next sound",
+    "the loss of voice in a consonant at the end of a word",
+    "a consonant pronounced without palatalisation"
+   ],
+   "a": 0,
+   "s": "palatalisation: the raising of the tongue towards the palate in a consonant. The other options describe a hard consonant, final devoicing, assimilation of voicing.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The Russian sound system, an unpaired consonant refers to",
+   "o": [
+    "a consonant without a voicing partner",
+    "a contrastive vowel sound",
+    "the set of contrastive sounds in the language",
+    "a contrastive consonant sound"
+   ],
+   "a": 0,
+   "s": "an unpaired consonant: a consonant without a voicing partner. The other options describe a vowel phoneme, the Russian phoneme inventory, a consonant phoneme.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "free stress is best described as",
+   "o": [
+    "the syllables without the accent, where vowels reduce",
+    "the placing of stress on any syllable, not fixed by rule",
+    "the single accented syllable of a Russian word",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 1,
+   "s": "free stress: the placing of stress on any syllable, not fixed by rule. The other options describe unstressed position, the Russian phoneme inventory, word stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Intonation patterns in Russian, rising intonation refers to",
+   "o": [
+    "the heightened pitch pattern used to express feeling",
+    "the drop of pitch that marks a statement",
+    "the rise of pitch that marks a question",
+    "the word on which the pitch movement falls"
+   ],
+   "a": 2,
+   "s": "rising intonation: the rise of pitch that marks a question. The other options describe emphatic intonation, the intonation centre, falling intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a stressed vowel?",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the unclear vowel heard in unstressed position",
+    "the vowel carrying the word's accent, pronounced fully",
+    "a vowel letter that carries a y sound before it"
+   ],
+   "a": 2,
+   "s": "a stressed vowel: the vowel carrying the word's accent, pronounced fully. The other options describe a yodised vowel, the Russian phoneme inventory, the reduced a sound.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes free stress?",
+   "o": [
+    "the placing of stress on any syllable, not fixed by rule",
+    "the syllables without the accent, where vowels reduce",
+    "the single accented syllable of a Russian word",
+    "the writing of an accent to show where the stress falls"
+   ],
+   "a": 0,
+   "s": "free stress: the placing of stress on any syllable, not fixed by rule. The other options describe unstressed position, word stress, marking stress in a word list.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a palatalisation pair?",
+   "o": [
+    "the raising of the tongue towards the palate in a consonant",
+    "the matching of a consonant's voice to the next sound",
+    "the hard and soft forms of the same consonant",
+    "a consonant pronounced without palatalisation"
+   ],
+   "a": 2,
+   "s": "a palatalisation pair: the hard and soft forms of the same consonant. The other options describe palatalisation, assimilation of voicing, a hard consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a palatalisation pair.",
+   "o": [
+    "the loss of voice in a consonant at the end of a word",
+    "the raising of the tongue towards the palate in a consonant",
+    "the hard and soft forms of the same consonant",
+    "a consonant pronounced without palatalisation"
+   ],
+   "a": 2,
+   "s": "a palatalisation pair: the hard and soft forms of the same consonant. The other options describe final devoicing, palatalisation, a hard consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "a consonant phoneme, as used in engineering drawing, means",
+   "o": [
+    "a consonant without a voicing partner",
+    "a contrastive consonant sound",
+    "a contrastive vowel sound",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 1,
+   "s": "a consonant phoneme: a contrastive consonant sound. The other options describe the Russian phoneme inventory, a vowel phoneme, an unpaired consonant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "a consonant phoneme is best described as",
+   "o": [
+    "a consonant such as m or l made with free airflow",
+    "a consonant that has both voiced and voiceless forms",
+    "a contrastive consonant sound",
+    "the vibration of the vocal cords in a sound"
+   ],
+   "a": 2,
+   "s": "a consonant phoneme: a contrastive consonant sound. The other options describe a sonorant, a paired consonant, voicing.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "a sonorant, as used in engineering drawing, means",
+   "o": [
+    "a consonant that has both voiced and voiceless forms",
+    "a consonant without a voicing partner",
+    "the vibration of the vocal cords in a sound",
+    "a consonant such as m or l made with free airflow"
+   ],
+   "a": 3,
+   "s": "a sonorant: a consonant such as m or l made with free airflow. The other options describe an unpaired consonant, voicing, a paired consonant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The Russian sound system, the Russian phoneme inventory refers to",
+   "o": [
+    "a contrastive vowel sound",
+    "a contrastive consonant sound",
+    "a consonant without a voicing partner",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 3,
+   "s": "the Russian phoneme inventory: the set of contrastive sounds in the language. The other options describe an unpaired consonant, a consonant phoneme, a vowel phoneme.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the intonation centre.",
+   "o": [
+    "the pitch movement across an utterance",
+    "the word on which the pitch movement falls",
+    "the rise of pitch that marks a question",
+    "the drop of pitch that marks a statement"
+   ],
+   "a": 1,
+   "s": "the intonation centre: the word on which the pitch movement falls. The other options describe falling intonation, rising intonation, intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "a soft consonant, as used in engineering drawing, means",
+   "o": [
+    "the hard and soft forms of the same consonant",
+    "the loss of voice in a consonant at the end of a word",
+    "a consonant pronounced without palatalisation",
+    "a consonant pronounced with palatalisation"
+   ],
+   "a": 3,
+   "s": "a soft consonant: a consonant pronounced with palatalisation. The other options describe final devoicing, a palatalisation pair, a hard consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes intonation?",
+   "o": [
+    "the rise of pitch that marks a question",
+    "the word on which the pitch movement falls",
+    "the drop of pitch that marks a statement",
+    "the pitch movement across an utterance"
+   ],
+   "a": 3,
+   "s": "intonation: the pitch movement across an utterance. The other options describe the intonation centre, rising intonation, falling intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "broad transcription, as used in engineering drawing, means",
+   "o": [
+    "the small mark showing a soft consonant",
+    "the writing of only contrastive sounds",
+    "the small mark placed before the stressed syllable",
+    "the writing of the word as actually pronounced"
+   ],
+   "a": 1,
+   "s": "broad transcription: the writing of only contrastive sounds. The other options describe transcribing a Russian word, the stress mark in transcription, a diacritic for palatalisation.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "a diacritic for palatalisation is best described as",
+   "o": [
+    "the small mark placed before the stressed syllable",
+    "the writing of the word as actually pronounced",
+    "the small mark showing a soft consonant",
+    "the writing of only contrastive sounds"
+   ],
+   "a": 2,
+   "s": "a diacritic for palatalisation: the small mark showing a soft consonant. The other options describe transcribing a Russian word, broad transcription, the stress mark in transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "palatalisation, as used in engineering drawing, means",
+   "o": [
+    "the raising of the tongue towards the palate in a consonant",
+    "a consonant pronounced without palatalisation",
+    "a consonant pronounced with palatalisation",
+    "the loss of voice in a consonant at the end of a word"
+   ],
+   "a": 0,
+   "s": "palatalisation: the raising of the tongue towards the palate in a consonant. The other options describe final devoicing, a hard consonant, a soft consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Stress in Russian words, free stress refers to",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the shift of stress between forms of one word",
+    "the syllables without the accent, where vowels reduce",
+    "the placing of stress on any syllable, not fixed by rule"
+   ],
+   "a": 3,
+   "s": "free stress: the placing of stress on any syllable, not fixed by rule. The other options describe unstressed position, the Russian phoneme inventory, mobile stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines word stress.",
+   "o": [
+    "the writing of an accent to show where the stress falls",
+    "the single accented syllable of a Russian word",
+    "the placing of stress on any syllable, not fixed by rule",
+    "the shift of stress between forms of one word"
+   ],
+   "a": 1,
+   "s": "word stress: the single accented syllable of a Russian word. The other options describe mobile stress, free stress, marking stress in a word list.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "the intonation centre is best described as",
+   "o": [
+    "the rise of pitch that marks a question",
+    "the heightened pitch pattern used to express feeling",
+    "the word on which the pitch movement falls",
+    "the drop of pitch that marks a statement"
+   ],
+   "a": 2,
+   "s": "the intonation centre: the word on which the pitch movement falls. The other options describe falling intonation, rising intonation, emphatic intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains transcribing a Russian word.",
+   "o": [
+    "the writing of fine phonetic detail",
+    "the writing of speech in symbols",
+    "the writing of the word as actually pronounced",
+    "the small mark placed before the stressed syllable"
+   ],
+   "a": 2,
+   "s": "transcribing a Russian word: the writing of the word as actually pronounced. The other options describe narrow transcription, the stress mark in transcription, phonetic transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "unstressed position, as used in engineering drawing, means",
+   "o": [
+    "the single accented syllable of a Russian word",
+    "the writing of an accent to show where the stress falls",
+    "the syllables without the accent, where vowels reduce",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 2,
+   "s": "unstressed position: the syllables without the accent, where vowels reduce. The other options describe the Russian phoneme inventory, word stress, marking stress in a word list.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "vowel reduction is best described as",
+   "o": [
+    "the reduction of unstressed o to an a-like sound",
+    "the vowel carrying the word's accent, pronounced fully",
+    "the weakening of unstressed vowels",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 2,
+   "s": "vowel reduction: the weakening of unstressed vowels. The other options describe a stressed vowel, the letter o pronounced as a, the Russian phoneme inventory.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains logical stress.",
+   "o": [
+    "the emphasis placed on the word that carries the new information",
+    "the drop of pitch that marks a statement",
+    "the set of contrastive sounds in the language",
+    "the word on which the pitch movement falls"
+   ],
+   "a": 0,
+   "s": "logical stress: the emphasis placed on the word that carries the new information. The other options describe the intonation centre, falling intonation, the Russian phoneme inventory.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "narrow transcription, as used in engineering drawing, means",
+   "o": [
+    "the writing of the word as actually pronounced",
+    "the writing of speech in symbols",
+    "the writing of fine phonetic detail",
+    "the small mark placed before the stressed syllable"
+   ],
+   "a": 2,
+   "s": "narrow transcription: the writing of fine phonetic detail. The other options describe transcribing a Russian word, phonetic transcription, the stress mark in transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes narrow transcription?",
+   "o": [
+    "the small mark placed before the stressed syllable",
+    "the writing of speech in symbols",
+    "the small mark showing a soft consonant",
+    "the writing of fine phonetic detail"
+   ],
+   "a": 3,
+   "s": "narrow transcription: the writing of fine phonetic detail. The other options describe the stress mark in transcription, phonetic transcription, a diacritic for palatalisation.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the letter o pronounced as a.",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the weakening of unstressed vowels",
+    "the unclear vowel heard in unstressed position",
+    "the reduction of unstressed o to an a-like sound"
+   ],
+   "a": 3,
+   "s": "the letter o pronounced as a: the reduction of unstressed o to an a-like sound. The other options describe vowel reduction, the reduced a sound, the Russian phoneme inventory.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "a paired consonant is best described as",
+   "o": [
+    "a consonant such as m or l made with free airflow",
+    "a contrastive vowel sound",
+    "a consonant that has both voiced and voiceless forms",
+    "the vibration of the vocal cords in a sound"
+   ],
+   "a": 2,
+   "s": "a paired consonant: a consonant that has both voiced and voiceless forms. The other options describe a vowel phoneme, voicing, a sonorant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes falling intonation?",
+   "o": [
+    "the pitch movement across an utterance",
+    "the set of contrastive sounds in the language",
+    "the drop of pitch that marks a statement",
+    "the word on which the pitch movement falls"
+   ],
+   "a": 2,
+   "s": "falling intonation: the drop of pitch that marks a statement. The other options describe intonation, the Russian phoneme inventory, the intonation centre.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonetic transcription of Russian, a diacritic for palatalisation refers to",
+   "o": [
+    "the small mark showing a soft consonant",
+    "the writing of fine phonetic detail",
+    "the small mark placed before the stressed syllable",
+    "the writing of the word as actually pronounced"
+   ],
+   "a": 0,
+   "s": "a diacritic for palatalisation: the small mark showing a soft consonant. The other options describe the stress mark in transcription, narrow transcription, transcribing a Russian word.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a consonant phoneme.",
+   "o": [
+    "a contrastive vowel sound",
+    "a contrastive consonant sound",
+    "the set of contrastive sounds in the language",
+    "a consonant that has both voiced and voiceless forms"
+   ],
+   "a": 1,
+   "s": "a consonant phoneme: a contrastive consonant sound. The other options describe the Russian phoneme inventory, a paired consonant, a vowel phoneme.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "a paired consonant, as used in engineering drawing, means",
+   "o": [
+    "a consonant such as m or l made with free airflow",
+    "a consonant that has both voiced and voiceless forms",
+    "the set of contrastive sounds in the language",
+    "a consonant without a voicing partner"
+   ],
+   "a": 1,
+   "s": "a paired consonant: a consonant that has both voiced and voiceless forms. The other options describe a sonorant, the Russian phoneme inventory, an unpaired consonant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "the International Phonetic Alphabet is best described as",
+   "o": [
+    "the small mark placed before the stressed syllable",
+    "the standard symbol set for speech sounds",
+    "the writing of only contrastive sounds",
+    "the writing of speech in symbols"
+   ],
+   "a": 1,
+   "s": "the International Phonetic Alphabet: the standard symbol set for speech sounds. The other options describe the stress mark in transcription, phonetic transcription, broad transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Intonation patterns in Russian, emphatic intonation refers to",
+   "o": [
+    "the drop of pitch that marks a statement",
+    "the heightened pitch pattern used to express feeling",
+    "the pitch movement across an utterance",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 1,
+   "s": "emphatic intonation: the heightened pitch pattern used to express feeling. The other options describe falling intonation, intonation, the Russian phoneme inventory.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the stress mark in transcription is best described as",
+   "o": [
+    "the standard symbol set for speech sounds",
+    "the writing of fine phonetic detail",
+    "the writing of the word as actually pronounced",
+    "the small mark placed before the stressed syllable"
+   ],
+   "a": 3,
+   "s": "the stress mark in transcription: the small mark placed before the stressed syllable. The other options describe transcribing a Russian word, the International Phonetic Alphabet, narrow transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The Russian sound system, voicing refers to",
+   "o": [
+    "the vibration of the vocal cords in a sound",
+    "the set of contrastive sounds in the language",
+    "a consonant such as m or l made with free airflow",
+    "a contrastive vowel sound"
+   ],
+   "a": 0,
+   "s": "voicing: the vibration of the vocal cords in a sound. The other options describe the Russian phoneme inventory, a vowel phoneme, a sonorant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "the soft sign after a consonant is best described as",
+   "o": [
+    "the reduction of unstressed o to an a-like sound",
+    "the letter that palatalises without adding a vowel",
+    "the vowel carrying the word's accent, pronounced fully",
+    "a vowel letter that carries a y sound before it"
+   ],
+   "a": 1,
+   "s": "the soft sign after a consonant: the letter that palatalises without adding a vowel. The other options describe a stressed vowel, the letter o pronounced as a, a yodised vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains mobile stress.",
+   "o": [
+    "the placing of stress on any syllable, not fixed by rule",
+    "the writing of an accent to show where the stress falls",
+    "the syllables without the accent, where vowels reduce",
+    "the shift of stress between forms of one word"
+   ],
+   "a": 3,
+   "s": "mobile stress: the shift of stress between forms of one word. The other options describe unstressed position, free stress, marking stress in a word list.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "the Russian phoneme inventory, as used in engineering drawing, means",
+   "o": [
+    "a contrastive consonant sound",
+    "a consonant without a voicing partner",
+    "the set of contrastive sounds in the language",
+    "a contrastive vowel sound"
+   ],
+   "a": 2,
+   "s": "the Russian phoneme inventory: the set of contrastive sounds in the language. The other options describe a consonant phoneme, an unpaired consonant, a vowel phoneme.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "a hard consonant is best described as",
+   "o": [
+    "a consonant pronounced without palatalisation",
+    "the loss of voice in a consonant at the end of a word",
+    "a consonant pronounced with palatalisation",
+    "the matching of a consonant's voice to the next sound"
+   ],
+   "a": 0,
+   "s": "a hard consonant: a consonant pronounced without palatalisation. The other options describe a soft consonant, final devoicing, assimilation of voicing.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "a soft consonant is best described as",
+   "o": [
+    "the hard and soft forms of the same consonant",
+    "a consonant pronounced with palatalisation",
+    "the matching of a consonant's voice to the next sound",
+    "the loss of voice in a consonant at the end of a word"
+   ],
+   "a": 1,
+   "s": "a soft consonant: a consonant pronounced with palatalisation. The other options describe final devoicing, a palatalisation pair, assimilation of voicing.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "voicing, as used in engineering drawing, means",
+   "o": [
+    "the vibration of the vocal cords in a sound",
+    "the set of contrastive sounds in the language",
+    "a contrastive vowel sound",
+    "a consonant that has both voiced and voiceless forms"
+   ],
+   "a": 0,
+   "s": "voicing: the vibration of the vocal cords in a sound. The other options describe a paired consonant, a vowel phoneme, the Russian phoneme inventory.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Intonation patterns in Russian, logical stress refers to",
+   "o": [
+    "the rise of pitch that marks a question",
+    "the emphasis placed on the word that carries the new information",
+    "the set of contrastive sounds in the language",
+    "the pitch movement across an utterance"
+   ],
+   "a": 1,
+   "s": "logical stress: the emphasis placed on the word that carries the new information. The other options describe the Russian phoneme inventory, rising intonation, intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes vowel reduction?",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the reduction of unstressed o to an a-like sound",
+    "the vowel carrying the word's accent, pronounced fully",
+    "the weakening of unstressed vowels"
+   ],
+   "a": 3,
+   "s": "vowel reduction: the weakening of unstressed vowels. The other options describe the Russian phoneme inventory, a stressed vowel, the letter o pronounced as a.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines narrow transcription.",
+   "o": [
+    "the standard symbol set for speech sounds",
+    "the writing of fine phonetic detail",
+    "the small mark placed before the stressed syllable",
+    "the writing of speech in symbols"
+   ],
+   "a": 1,
+   "s": "narrow transcription: the writing of fine phonetic detail. The other options describe phonetic transcription, the International Phonetic Alphabet, the stress mark in transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a diacritic for palatalisation?",
+   "o": [
+    "the small mark showing a soft consonant",
+    "the writing of the word as actually pronounced",
+    "the standard symbol set for speech sounds",
+    "the writing of speech in symbols"
+   ],
+   "a": 0,
+   "s": "a diacritic for palatalisation: the small mark showing a soft consonant. The other options describe transcribing a Russian word, phonetic transcription, the International Phonetic Alphabet.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes rising intonation?",
+   "o": [
+    "the drop of pitch that marks a statement",
+    "the pitch movement across an utterance",
+    "the emphasis placed on the word that carries the new information",
+    "the rise of pitch that marks a question"
+   ],
+   "a": 3,
+   "s": "rising intonation: the rise of pitch that marks a question. The other options describe logical stress, falling intonation, intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains falling intonation.",
+   "o": [
+    "the heightened pitch pattern used to express feeling",
+    "the rise of pitch that marks a question",
+    "the drop of pitch that marks a statement",
+    "the pitch movement across an utterance"
+   ],
+   "a": 2,
+   "s": "falling intonation: the drop of pitch that marks a statement. The other options describe intonation, rising intonation, emphatic intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "palatalisation is best described as",
+   "o": [
+    "the raising of the tongue towards the palate in a consonant",
+    "the hard and soft forms of the same consonant",
+    "the matching of a consonant's voice to the next sound",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 0,
+   "s": "palatalisation: the raising of the tongue towards the palate in a consonant. The other options describe a palatalisation pair, the Russian phoneme inventory, assimilation of voicing.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a vowel phoneme?",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "a consonant that has both voiced and voiceless forms",
+    "a consonant such as m or l made with free airflow",
+    "a contrastive vowel sound"
+   ],
+   "a": 3,
+   "s": "a vowel phoneme: a contrastive vowel sound. The other options describe a paired consonant, a sonorant, the Russian phoneme inventory.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Russian vowels and reduction, the letter o pronounced as a refers to",
+   "o": [
+    "the unclear vowel heard in unstressed position",
+    "the weakening of unstressed vowels",
+    "the set of contrastive sounds in the language",
+    "the reduction of unstressed o to an a-like sound"
+   ],
+   "a": 3,
+   "s": "the letter o pronounced as a: the reduction of unstressed o to an a-like sound. The other options describe the reduced a sound, the Russian phoneme inventory, vowel reduction.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Russian consonants and palatalisation, a soft consonant refers to",
+   "o": [
+    "a consonant pronounced with palatalisation",
+    "the matching of a consonant's voice to the next sound",
+    "a consonant pronounced without palatalisation",
+    "the raising of the tongue towards the palate in a consonant"
+   ],
+   "a": 0,
+   "s": "a soft consonant: a consonant pronounced with palatalisation. The other options describe assimilation of voicing, a hard consonant, palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines marking stress in a word list.",
+   "o": [
+    "the placing of stress on any syllable, not fixed by rule",
+    "the set of contrastive sounds in the language",
+    "the single accented syllable of a Russian word",
+    "the writing of an accent to show where the stress falls"
+   ],
+   "a": 3,
+   "s": "marking stress in a word list: the writing of an accent to show where the stress falls. The other options describe free stress, the Russian phoneme inventory, word stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "final devoicing, as used in engineering drawing, means",
+   "o": [
+    "a consonant pronounced with palatalisation",
+    "the loss of voice in a consonant at the end of a word",
+    "the set of contrastive sounds in the language",
+    "the raising of the tongue towards the palate in a consonant"
+   ],
+   "a": 1,
+   "s": "final devoicing: the loss of voice in a consonant at the end of a word. The other options describe palatalisation, the Russian phoneme inventory, a soft consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "an unpaired consonant, as used in engineering drawing, means",
+   "o": [
+    "a contrastive vowel sound",
+    "a consonant such as m or l made with free airflow",
+    "a consonant that has both voiced and voiceless forms",
+    "a consonant without a voicing partner"
+   ],
+   "a": 3,
+   "s": "an unpaired consonant: a consonant without a voicing partner. The other options describe a paired consonant, a vowel phoneme, a sonorant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "final devoicing is best described as",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the loss of voice in a consonant at the end of a word",
+    "the matching of a consonant's voice to the next sound",
+    "a consonant pronounced with palatalisation"
+   ],
+   "a": 1,
+   "s": "final devoicing: the loss of voice in a consonant at the end of a word. The other options describe assimilation of voicing, a soft consonant, the Russian phoneme inventory.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "transcribing a Russian word, as used in engineering drawing, means",
+   "o": [
+    "the small mark placed before the stressed syllable",
+    "the standard symbol set for speech sounds",
+    "the small mark showing a soft consonant",
+    "the writing of the word as actually pronounced"
+   ],
+   "a": 3,
+   "s": "transcribing a Russian word: the writing of the word as actually pronounced. The other options describe the International Phonetic Alphabet, the stress mark in transcription, a diacritic for palatalisation.",
+   "t": "Phonetic transcription of Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes stress and meaning?",
+   "o": [
+    "the syllables without the accent, where vowels reduce",
+    "the writing of an accent to show where the stress falls",
+    "the distinguishing of words or forms by stress alone",
+    "the single accented syllable of a Russian word"
+   ],
+   "a": 2,
+   "s": "stress and meaning: the distinguishing of words or forms by stress alone. The other options describe word stress, marking stress in a word list, unstressed position.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines stress and meaning.",
+   "o": [
+    "the distinguishing of words or forms by stress alone",
+    "the single accented syllable of a Russian word",
+    "the placing of stress on any syllable, not fixed by rule",
+    "the writing of an accent to show where the stress falls"
+   ],
+   "a": 0,
+   "s": "stress and meaning: the distinguishing of words or forms by stress alone. The other options describe marking stress in a word list, word stress, free stress.",
+   "t": "Stress in Russian words",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a stressed vowel.",
+   "o": [
+    "the unclear vowel heard in unstressed position",
+    "the reduction of unstressed o to an a-like sound",
+    "the vowel carrying the word's accent, pronounced fully",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 2,
+   "s": "a stressed vowel: the vowel carrying the word's accent, pronounced fully. The other options describe the reduced a sound, the letter o pronounced as a, the Russian phoneme inventory.",
+   "t": "Russian vowels and reduction",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a hard consonant.",
+   "o": [
+    "the hard and soft forms of the same consonant",
+    "a consonant pronounced with palatalisation",
+    "a consonant pronounced without palatalisation",
+    "the matching of a consonant's voice to the next sound"
+   ],
+   "a": 2,
+   "s": "a hard consonant: a consonant pronounced without palatalisation. The other options describe assimilation of voicing, a palatalisation pair, a soft consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines voicing.",
+   "o": [
+    "the vibration of the vocal cords in a sound",
+    "a consonant that has both voiced and voiceless forms",
+    "the set of contrastive sounds in the language",
+    "a consonant without a voicing partner"
+   ],
+   "a": 0,
+   "s": "voicing: the vibration of the vocal cords in a sound. The other options describe the Russian phoneme inventory, a paired consonant, an unpaired consonant.",
+   "t": "The Russian sound system",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines logical stress.",
+   "o": [
+    "the word on which the pitch movement falls",
+    "the emphasis placed on the word that carries the new information",
+    "the set of contrastive sounds in the language",
+    "the pitch movement across an utterance"
+   ],
+   "a": 1,
+   "s": "logical stress: the emphasis placed on the word that carries the new information. The other options describe the intonation centre, the Russian phoneme inventory, intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the reduced a sound.",
+   "o": [
+    "the vowel carrying the word's accent, pronounced fully",
+    "a vowel letter that carries a y sound before it",
+    "the weakening of unstressed vowels",
+    "the unclear vowel heard in unstressed position"
+   ],
+   "a": 3,
+   "s": "the reduced a sound: the unclear vowel heard in unstressed position. The other options describe a yodised vowel, vowel reduction, a stressed vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Russian consonants and palatalisation, a palatalisation pair refers to",
+   "o": [
+    "a consonant pronounced without palatalisation",
+    "the hard and soft forms of the same consonant",
+    "the matching of a consonant's voice to the next sound",
+    "the loss of voice in a consonant at the end of a word"
+   ],
+   "a": 1,
+   "s": "a palatalisation pair: the hard and soft forms of the same consonant. The other options describe a hard consonant, final devoicing, assimilation of voicing.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Russian vowels and reduction, a stressed vowel refers to",
+   "o": [
+    "the vowel carrying the word's accent, pronounced fully",
+    "the weakening of unstressed vowels",
+    "the reduction of unstressed o to an a-like sound",
+    "the unclear vowel heard in unstressed position"
+   ],
+   "a": 0,
+   "s": "a stressed vowel: the vowel carrying the word's accent, pronounced fully. The other options describe the reduced a sound, the letter o pronounced as a, vowel reduction.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes emphatic intonation?",
+   "o": [
+    "the heightened pitch pattern used to express feeling",
+    "the rise of pitch that marks a question",
+    "the pitch movement across an utterance",
+    "the emphasis placed on the word that carries the new information"
+   ],
+   "a": 0,
+   "s": "emphatic intonation: the heightened pitch pattern used to express feeling. The other options describe logical stress, rising intonation, intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes word stress?",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the writing of an accent to show where the stress falls",
+    "the single accented syllable of a Russian word",
+    "the placing of stress on any syllable, not fixed by rule"
+   ],
+   "a": 2,
+   "s": "word stress: the single accented syllable of a Russian word. The other options describe the Russian phoneme inventory, free stress, marking stress in a word list.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Russian consonants and palatalisation, final devoicing refers to",
+   "o": [
+    "the hard and soft forms of the same consonant",
+    "a consonant pronounced without palatalisation",
+    "the loss of voice in a consonant at the end of a word",
+    "the raising of the tongue towards the palate in a consonant"
+   ],
+   "a": 2,
+   "s": "final devoicing: the loss of voice in a consonant at the end of a word. The other options describe a hard consonant, a palatalisation pair, palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Phonetic transcription of Russian, the International Phonetic Alphabet refers to",
+   "o": [
+    "the standard symbol set for speech sounds",
+    "the small mark showing a soft consonant",
+    "the small mark placed before the stressed syllable",
+    "the writing of fine phonetic detail"
+   ],
+   "a": 0,
+   "s": "the International Phonetic Alphabet: the standard symbol set for speech sounds. The other options describe the stress mark in transcription, narrow transcription, a diacritic for palatalisation.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines assimilation of voicing.",
+   "o": [
+    "a consonant pronounced with palatalisation",
+    "the set of contrastive sounds in the language",
+    "the matching of a consonant's voice to the next sound",
+    "the raising of the tongue towards the palate in a consonant"
+   ],
+   "a": 2,
+   "s": "assimilation of voicing: the matching of a consonant's voice to the next sound. The other options describe palatalisation, a soft consonant, the Russian phoneme inventory.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the stress mark in transcription?",
+   "o": [
+    "the small mark showing a soft consonant",
+    "the writing of speech in symbols",
+    "the standard symbol set for speech sounds",
+    "the small mark placed before the stressed syllable"
+   ],
+   "a": 3,
+   "s": "the stress mark in transcription: the small mark placed before the stressed syllable. The other options describe phonetic transcription, the International Phonetic Alphabet, a diacritic for palatalisation.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the soft sign after a consonant.",
+   "o": [
+    "the weakening of unstressed vowels",
+    "the reduction of unstressed o to an a-like sound",
+    "the letter that palatalises without adding a vowel",
+    "a vowel letter that carries a y sound before it"
+   ],
+   "a": 2,
+   "s": "the soft sign after a consonant: the letter that palatalises without adding a vowel. The other options describe vowel reduction, the letter o pronounced as a, a yodised vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "intonation, as used in engineering drawing, means",
+   "o": [
+    "the heightened pitch pattern used to express feeling",
+    "the rise of pitch that marks a question",
+    "the pitch movement across an utterance",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 2,
+   "s": "intonation: the pitch movement across an utterance. The other options describe rising intonation, the Russian phoneme inventory, emphatic intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains intonation.",
+   "o": [
+    "the pitch movement across an utterance",
+    "the word on which the pitch movement falls",
+    "the heightened pitch pattern used to express feeling",
+    "the rise of pitch that marks a question"
+   ],
+   "a": 0,
+   "s": "intonation: the pitch movement across an utterance. The other options describe the intonation centre, emphatic intonation, rising intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "the reduced a sound, as used in engineering drawing, means",
+   "o": [
+    "the unclear vowel heard in unstressed position",
+    "the reduction of unstressed o to an a-like sound",
+    "the set of contrastive sounds in the language",
+    "the weakening of unstressed vowels"
+   ],
+   "a": 0,
+   "s": "the reduced a sound: the unclear vowel heard in unstressed position. The other options describe vowel reduction, the letter o pronounced as a, the Russian phoneme inventory.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Russian vowels and reduction, a yodised vowel refers to",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the weakening of unstressed vowels",
+    "the letter that palatalises without adding a vowel",
+    "a vowel letter that carries a y sound before it"
+   ],
+   "a": 3,
+   "s": "a yodised vowel: a vowel letter that carries a y sound before it. The other options describe the soft sign after a consonant, the Russian phoneme inventory, vowel reduction.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Stress in Russian words, stress and meaning refers to",
+   "o": [
+    "the distinguishing of words or forms by stress alone",
+    "the placing of stress on any syllable, not fixed by rule",
+    "the single accented syllable of a Russian word",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 0,
+   "s": "stress and meaning: the distinguishing of words or forms by stress alone. The other options describe free stress, the Russian phoneme inventory, word stress.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Phonetic transcription of Russian, the stress mark in transcription refers to",
+   "o": [
+    "the standard symbol set for speech sounds",
+    "the small mark placed before the stressed syllable",
+    "the writing of the word as actually pronounced",
+    "the writing of speech in symbols"
+   ],
+   "a": 1,
+   "s": "the stress mark in transcription: the small mark placed before the stressed syllable. The other options describe the International Phonetic Alphabet, transcribing a Russian word, phonetic transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains an unpaired consonant.",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "a contrastive vowel sound",
+    "a consonant without a voicing partner",
+    "a consonant that has both voiced and voiceless forms"
+   ],
+   "a": 2,
+   "s": "an unpaired consonant: a consonant without a voicing partner. The other options describe a paired consonant, the Russian phoneme inventory, a vowel phoneme.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a yodised vowel?",
+   "o": [
+    "the vowel carrying the word's accent, pronounced fully",
+    "the unclear vowel heard in unstressed position",
+    "the reduction of unstressed o to an a-like sound",
+    "a vowel letter that carries a y sound before it"
+   ],
+   "a": 3,
+   "s": "a yodised vowel: a vowel letter that carries a y sound before it. The other options describe a stressed vowel, the letter o pronounced as a, the reduced a sound.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a vowel phoneme.",
+   "o": [
+    "the vibration of the vocal cords in a sound",
+    "a consonant such as m or l made with free airflow",
+    "a contrastive vowel sound",
+    "a consonant that has both voiced and voiceless forms"
+   ],
+   "a": 2,
+   "s": "a vowel phoneme: a contrastive vowel sound. The other options describe voicing, a sonorant, a paired consonant.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "a hard consonant, as used in engineering drawing, means",
+   "o": [
+    "the matching of a consonant's voice to the next sound",
+    "the hard and soft forms of the same consonant",
+    "the loss of voice in a consonant at the end of a word",
+    "a consonant pronounced without palatalisation"
+   ],
+   "a": 3,
+   "s": "a hard consonant: a consonant pronounced without palatalisation. The other options describe final devoicing, a palatalisation pair, assimilation of voicing.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "assimilation of voicing, as used in engineering drawing, means",
+   "o": [
+    "the loss of voice in a consonant at the end of a word",
+    "the matching of a consonant's voice to the next sound",
+    "a consonant pronounced with palatalisation",
+    "the hard and soft forms of the same consonant"
+   ],
+   "a": 1,
+   "s": "assimilation of voicing: the matching of a consonant's voice to the next sound. The other options describe a palatalisation pair, final devoicing, a soft consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "phonetic transcription is best described as",
+   "o": [
+    "the writing of only contrastive sounds",
+    "the writing of fine phonetic detail",
+    "the writing of the word as actually pronounced",
+    "the writing of speech in symbols"
+   ],
+   "a": 3,
+   "s": "phonetic transcription: the writing of speech in symbols. The other options describe broad transcription, transcribing a Russian word, narrow transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "assimilation of voicing is best described as",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "a consonant pronounced without palatalisation",
+    "the matching of a consonant's voice to the next sound",
+    "the hard and soft forms of the same consonant"
+   ],
+   "a": 2,
+   "s": "assimilation of voicing: the matching of a consonant's voice to the next sound. The other options describe a palatalisation pair, the Russian phoneme inventory, a hard consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Phonetic transcription of Russian, broad transcription refers to",
+   "o": [
+    "the small mark placed before the stressed syllable",
+    "the writing of only contrastive sounds",
+    "the writing of the word as actually pronounced",
+    "the writing of speech in symbols"
+   ],
+   "a": 1,
+   "s": "broad transcription: the writing of only contrastive sounds. The other options describe phonetic transcription, the stress mark in transcription, transcribing a Russian word.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains phonetic transcription.",
+   "o": [
+    "the writing of speech in symbols",
+    "the writing of only contrastive sounds",
+    "the small mark placed before the stressed syllable",
+    "the writing of the word as actually pronounced"
+   ],
+   "a": 0,
+   "s": "phonetic transcription: the writing of speech in symbols. The other options describe transcribing a Russian word, broad transcription, the stress mark in transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the letter o pronounced as a?",
+   "o": [
+    "the reduction of unstressed o to an a-like sound",
+    "the set of contrastive sounds in the language",
+    "a vowel letter that carries a y sound before it",
+    "the letter that palatalises without adding a vowel"
+   ],
+   "a": 0,
+   "s": "the letter o pronounced as a: the reduction of unstressed o to an a-like sound. The other options describe the Russian phoneme inventory, the soft sign after a consonant, a yodised vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the intonation centre.",
+   "o": [
+    "the word on which the pitch movement falls",
+    "the emphasis placed on the word that carries the new information",
+    "the set of contrastive sounds in the language",
+    "the drop of pitch that marks a statement"
+   ],
+   "a": 0,
+   "s": "the intonation centre: the word on which the pitch movement falls. The other options describe falling intonation, logical stress, the Russian phoneme inventory.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines falling intonation.",
+   "o": [
+    "the drop of pitch that marks a statement",
+    "the word on which the pitch movement falls",
+    "the pitch movement across an utterance",
+    "the rise of pitch that marks a question"
+   ],
+   "a": 0,
+   "s": "falling intonation: the drop of pitch that marks a statement. The other options describe intonation, rising intonation, the intonation centre.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The Russian sound system, a sonorant refers to",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "a consonant such as m or l made with free airflow",
+    "a contrastive consonant sound",
+    "a consonant without a voicing partner"
+   ],
+   "a": 1,
+   "s": "a sonorant: a consonant such as m or l made with free airflow. The other options describe the Russian phoneme inventory, an unpaired consonant, a consonant phoneme.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a yodised vowel.",
+   "o": [
+    "a vowel letter that carries a y sound before it",
+    "the weakening of unstressed vowels",
+    "the vowel carrying the word's accent, pronounced fully",
+    "the letter that palatalises without adding a vowel"
+   ],
+   "a": 0,
+   "s": "a yodised vowel: a vowel letter that carries a y sound before it. The other options describe a stressed vowel, the soft sign after a consonant, vowel reduction.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Russian vowels and reduction, vowel reduction refers to",
+   "o": [
+    "the unclear vowel heard in unstressed position",
+    "a vowel letter that carries a y sound before it",
+    "the set of contrastive sounds in the language",
+    "the weakening of unstressed vowels"
+   ],
+   "a": 3,
+   "s": "vowel reduction: the weakening of unstressed vowels. The other options describe the Russian phoneme inventory, the reduced a sound, a yodised vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "a vowel phoneme, as used in engineering drawing, means",
+   "o": [
+    "a consonant without a voicing partner",
+    "a contrastive vowel sound",
+    "a consonant that has both voiced and voiceless forms",
+    "the set of contrastive sounds in the language"
+   ],
+   "a": 1,
+   "s": "a vowel phoneme: a contrastive vowel sound. The other options describe the Russian phoneme inventory, an unpaired consonant, a paired consonant.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "marking stress in a word list is best described as",
+   "o": [
+    "the syllables without the accent, where vowels reduce",
+    "the placing of stress on any syllable, not fixed by rule",
+    "the writing of an accent to show where the stress falls",
+    "the distinguishing of words or forms by stress alone"
+   ],
+   "a": 2,
+   "s": "marking stress in a word list: the writing of an accent to show where the stress falls. The other options describe stress and meaning, free stress, unstressed position.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines emphatic intonation.",
+   "o": [
+    "the emphasis placed on the word that carries the new information",
+    "the drop of pitch that marks a statement",
+    "the heightened pitch pattern used to express feeling",
+    "the word on which the pitch movement falls"
+   ],
+   "a": 2,
+   "s": "emphatic intonation: the heightened pitch pattern used to express feeling. The other options describe logical stress, falling intonation, the intonation centre.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes transcribing a Russian word?",
+   "o": [
+    "the writing of only contrastive sounds",
+    "the writing of the word as actually pronounced",
+    "the writing of fine phonetic detail",
+    "the small mark showing a soft consonant"
+   ],
+   "a": 1,
+   "s": "transcribing a Russian word: the writing of the word as actually pronounced. The other options describe narrow transcription, a diacritic for palatalisation, broad transcription.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "rising intonation, as used in engineering drawing, means",
+   "o": [
+    "the heightened pitch pattern used to express feeling",
+    "the word on which the pitch movement falls",
+    "the set of contrastive sounds in the language",
+    "the rise of pitch that marks a question"
+   ],
+   "a": 3,
+   "s": "rising intonation: the rise of pitch that marks a question. The other options describe the Russian phoneme inventory, the intonation centre, emphatic intonation.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines mobile stress.",
+   "o": [
+    "the set of contrastive sounds in the language",
+    "the single accented syllable of a Russian word",
+    "the shift of stress between forms of one word",
+    "the writing of an accent to show where the stress falls"
+   ],
+   "a": 2,
+   "s": "mobile stress: the shift of stress between forms of one word. The other options describe word stress, marking stress in a word list, the Russian phoneme inventory.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the writing of fine phonetic detail?",
+   "o": [
+    "a diacritic for palatalisation",
+    "broad transcription",
+    "phonetic transcription",
+    "narrow transcription"
+   ],
+   "a": 3,
+   "s": "narrow transcription: the writing of fine phonetic detail.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the vowel carrying the word's accent, pronounced fully.",
+   "o": [
+    "the Russian phoneme inventory",
+    "vowel reduction",
+    "the letter o pronounced as a",
+    "a stressed vowel"
+   ],
+   "a": 3,
+   "s": "a stressed vowel: the vowel carrying the word's accent, pronounced fully.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the small mark placed before the stressed syllable?",
+   "o": [
+    "broad transcription",
+    "the stress mark in transcription",
+    "the International Phonetic Alphabet",
+    "phonetic transcription"
+   ],
+   "a": 1,
+   "s": "the stress mark in transcription: the small mark placed before the stressed syllable.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "“the single accented syllable of a Russian word” is the definition of",
+   "o": [
+    "unstressed position",
+    "marking stress in a word list",
+    "free stress",
+    "word stress"
+   ],
+   "a": 3,
+   "s": "word stress: the single accented syllable of a Russian word.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "“the distinguishing of words or forms by stress alone” is the definition of",
+   "o": [
+    "mobile stress",
+    "free stress",
+    "stress and meaning",
+    "marking stress in a word list"
+   ],
+   "a": 2,
+   "s": "stress and meaning: the distinguishing of words or forms by stress alone.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the hard and soft forms of the same consonant”",
+   "o": [
+    "a palatalisation pair",
+    "final devoicing",
+    "palatalisation",
+    "a soft consonant"
+   ],
+   "a": 0,
+   "s": "a palatalisation pair: the hard and soft forms of the same consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the raising of the tongue towards the palate in a consonant” describes which of the following?",
+   "o": [
+    "a soft consonant",
+    "a hard consonant",
+    "assimilation of voicing",
+    "palatalisation"
+   ],
+   "a": 3,
+   "s": "palatalisation: the raising of the tongue towards the palate in a consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "“the word on which the pitch movement falls” is the definition of",
+   "o": [
+    "falling intonation",
+    "the intonation centre",
+    "logical stress",
+    "the Russian phoneme inventory"
+   ],
+   "a": 1,
+   "s": "the intonation centre: the word on which the pitch movement falls.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the drop of pitch that marks a statement” describes which of the following?",
+   "o": [
+    "rising intonation",
+    "the Russian phoneme inventory",
+    "intonation",
+    "falling intonation"
+   ],
+   "a": 3,
+   "s": "falling intonation: the drop of pitch that marks a statement.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the distinguishing of words or forms by stress alone”",
+   "o": [
+    "mobile stress",
+    "free stress",
+    "stress and meaning",
+    "marking stress in a word list"
+   ],
+   "a": 2,
+   "s": "stress and meaning: the distinguishing of words or forms by stress alone.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the loss of voice in a consonant at the end of a word.",
+   "o": [
+    "a soft consonant",
+    "assimilation of voicing",
+    "final devoicing",
+    "the Russian phoneme inventory"
+   ],
+   "a": 2,
+   "s": "final devoicing: the loss of voice in a consonant at the end of a word.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "“the unclear vowel heard in unstressed position” is the definition of",
+   "o": [
+    "the Russian phoneme inventory",
+    "the letter o pronounced as a",
+    "vowel reduction",
+    "the reduced a sound"
+   ],
+   "a": 3,
+   "s": "the reduced a sound: the unclear vowel heard in unstressed position.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the shift of stress between forms of one word” describes which of the following?",
+   "o": [
+    "mobile stress",
+    "unstressed position",
+    "the Russian phoneme inventory",
+    "stress and meaning"
+   ],
+   "a": 0,
+   "s": "mobile stress: the shift of stress between forms of one word.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the small mark placed before the stressed syllable”",
+   "o": [
+    "phonetic transcription",
+    "the stress mark in transcription",
+    "broad transcription",
+    "narrow transcription"
+   ],
+   "a": 1,
+   "s": "the stress mark in transcription: the small mark placed before the stressed syllable.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the loss of voice in a consonant at the end of a word” describes which of the following?",
+   "o": [
+    "a soft consonant",
+    "a palatalisation pair",
+    "final devoicing",
+    "the Russian phoneme inventory"
+   ],
+   "a": 2,
+   "s": "final devoicing: the loss of voice in a consonant at the end of a word.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the word on which the pitch movement falls” describes which of the following?",
+   "o": [
+    "rising intonation",
+    "falling intonation",
+    "the intonation centre",
+    "logical stress"
+   ],
+   "a": 2,
+   "s": "the intonation centre: the word on which the pitch movement falls.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the syllables without the accent, where vowels reduce” describes which of the following?",
+   "o": [
+    "stress and meaning",
+    "free stress",
+    "word stress",
+    "unstressed position"
+   ],
+   "a": 3,
+   "s": "unstressed position: the syllables without the accent, where vowels reduce.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reduction of unstressed o to an a-like sound”",
+   "o": [
+    "a stressed vowel",
+    "the soft sign after a consonant",
+    "a yodised vowel",
+    "the letter o pronounced as a"
+   ],
+   "a": 3,
+   "s": "the letter o pronounced as a: the reduction of unstressed o to an a-like sound.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "“the letter that palatalises without adding a vowel” is the definition of",
+   "o": [
+    "the Russian phoneme inventory",
+    "a stressed vowel",
+    "the reduced a sound",
+    "the soft sign after a consonant"
+   ],
+   "a": 3,
+   "s": "the soft sign after a consonant: the letter that palatalises without adding a vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the weakening of unstressed vowels” describes which of the following?",
+   "o": [
+    "the letter o pronounced as a",
+    "a stressed vowel",
+    "vowel reduction",
+    "the Russian phoneme inventory"
+   ],
+   "a": 2,
+   "s": "vowel reduction: the weakening of unstressed vowels.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a consonant pronounced without palatalisation.",
+   "o": [
+    "assimilation of voicing",
+    "final devoicing",
+    "palatalisation",
+    "a hard consonant"
+   ],
+   "a": 3,
+   "s": "a hard consonant: a consonant pronounced without palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the distinguishing of words or forms by stress alone.",
+   "o": [
+    "marking stress in a word list",
+    "stress and meaning",
+    "free stress",
+    "unstressed position"
+   ],
+   "a": 1,
+   "s": "stress and meaning: the distinguishing of words or forms by stress alone.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a vowel letter that carries a y sound before it”",
+   "o": [
+    "vowel reduction",
+    "the letter o pronounced as a",
+    "a yodised vowel",
+    "the reduced a sound"
+   ],
+   "a": 2,
+   "s": "a yodised vowel: a vowel letter that carries a y sound before it.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the single accented syllable of a Russian word?",
+   "o": [
+    "unstressed position",
+    "mobile stress",
+    "marking stress in a word list",
+    "word stress"
+   ],
+   "a": 3,
+   "s": "word stress: the single accented syllable of a Russian word.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a consonant pronounced with palatalisation?",
+   "o": [
+    "a palatalisation pair",
+    "a soft consonant",
+    "palatalisation",
+    "a hard consonant"
+   ],
+   "a": 1,
+   "s": "a soft consonant: a consonant pronounced with palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the writing of only contrastive sounds?",
+   "o": [
+    "a diacritic for palatalisation",
+    "the stress mark in transcription",
+    "phonetic transcription",
+    "broad transcription"
+   ],
+   "a": 3,
+   "s": "broad transcription: the writing of only contrastive sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the standard symbol set for speech sounds.",
+   "o": [
+    "the International Phonetic Alphabet",
+    "broad transcription",
+    "narrow transcription",
+    "a diacritic for palatalisation"
+   ],
+   "a": 0,
+   "s": "the International Phonetic Alphabet: the standard symbol set for speech sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a contrastive vowel sound.",
+   "o": [
+    "the Russian phoneme inventory",
+    "voicing",
+    "a paired consonant",
+    "a vowel phoneme"
+   ],
+   "a": 3,
+   "s": "a vowel phoneme: a contrastive vowel sound.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a consonant pronounced with palatalisation”",
+   "o": [
+    "a soft consonant",
+    "palatalisation",
+    "final devoicing",
+    "a palatalisation pair"
+   ],
+   "a": 0,
+   "s": "a soft consonant: a consonant pronounced with palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the distinguishing of words or forms by stress alone?",
+   "o": [
+    "the Russian phoneme inventory",
+    "word stress",
+    "stress and meaning",
+    "mobile stress"
+   ],
+   "a": 2,
+   "s": "stress and meaning: the distinguishing of words or forms by stress alone.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the letter that palatalises without adding a vowel”",
+   "o": [
+    "the reduced a sound",
+    "the soft sign after a consonant",
+    "the Russian phoneme inventory",
+    "a stressed vowel"
+   ],
+   "a": 1,
+   "s": "the soft sign after a consonant: the letter that palatalises without adding a vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a consonant without a voicing partner.",
+   "o": [
+    "a vowel phoneme",
+    "an unpaired consonant",
+    "a consonant phoneme",
+    "a paired consonant"
+   ],
+   "a": 1,
+   "s": "an unpaired consonant: a consonant without a voicing partner.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the heightened pitch pattern used to express feeling”",
+   "o": [
+    "emphatic intonation",
+    "the intonation centre",
+    "falling intonation",
+    "rising intonation"
+   ],
+   "a": 0,
+   "s": "emphatic intonation: the heightened pitch pattern used to express feeling.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a contrastive consonant sound”",
+   "o": [
+    "a sonorant",
+    "a vowel phoneme",
+    "the Russian phoneme inventory",
+    "a consonant phoneme"
+   ],
+   "a": 3,
+   "s": "a consonant phoneme: a contrastive consonant sound.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the set of contrastive sounds in the language?",
+   "o": [
+    "voicing",
+    "a vowel phoneme",
+    "the Russian phoneme inventory",
+    "an unpaired consonant"
+   ],
+   "a": 2,
+   "s": "the Russian phoneme inventory: the set of contrastive sounds in the language.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a contrastive consonant sound.",
+   "o": [
+    "a consonant phoneme",
+    "an unpaired consonant",
+    "a paired consonant",
+    "a sonorant"
+   ],
+   "a": 0,
+   "s": "a consonant phoneme: a contrastive consonant sound.",
+   "t": "The Russian sound system",
+   "d": "medium"
+  },
+  {
+   "q": "“the rise of pitch that marks a question” is the definition of",
+   "o": [
+    "rising intonation",
+    "logical stress",
+    "intonation",
+    "falling intonation"
+   ],
+   "a": 0,
+   "s": "rising intonation: the rise of pitch that marks a question.",
+   "t": "Intonation patterns in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the syllables without the accent, where vowels reduce.",
+   "o": [
+    "marking stress in a word list",
+    "the Russian phoneme inventory",
+    "unstressed position",
+    "stress and meaning"
+   ],
+   "a": 2,
+   "s": "unstressed position: the syllables without the accent, where vowels reduce.",
+   "t": "Stress in Russian words",
+   "d": "medium"
+  },
+  {
+   "q": "“a consonant without a voicing partner” is the definition of",
+   "o": [
+    "an unpaired consonant",
+    "a vowel phoneme",
+    "a consonant phoneme",
+    "a paired consonant"
+   ],
+   "a": 0,
+   "s": "an unpaired consonant: a consonant without a voicing partner.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a consonant pronounced without palatalisation?",
+   "o": [
+    "assimilation of voicing",
+    "palatalisation",
+    "a soft consonant",
+    "a hard consonant"
+   ],
+   "a": 3,
+   "s": "a hard consonant: a consonant pronounced without palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a consonant that has both voiced and voiceless forms.",
+   "o": [
+    "the Russian phoneme inventory",
+    "a sonorant",
+    "a paired consonant",
+    "voicing"
+   ],
+   "a": 2,
+   "s": "a paired consonant: a consonant that has both voiced and voiceless forms.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "“the heightened pitch pattern used to express feeling” is the definition of",
+   "o": [
+    "rising intonation",
+    "emphatic intonation",
+    "the intonation centre",
+    "the Russian phoneme inventory"
+   ],
+   "a": 1,
+   "s": "emphatic intonation: the heightened pitch pattern used to express feeling.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the word on which the pitch movement falls?",
+   "o": [
+    "logical stress",
+    "falling intonation",
+    "rising intonation",
+    "the intonation centre"
+   ],
+   "a": 3,
+   "s": "the intonation centre: the word on which the pitch movement falls.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the pitch movement across an utterance?",
+   "o": [
+    "falling intonation",
+    "rising intonation",
+    "intonation",
+    "emphatic intonation"
+   ],
+   "a": 2,
+   "s": "intonation: the pitch movement across an utterance.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the placing of stress on any syllable, not fixed by rule” is the definition of",
+   "o": [
+    "the Russian phoneme inventory",
+    "free stress",
+    "word stress",
+    "unstressed position"
+   ],
+   "a": 1,
+   "s": "free stress: the placing of stress on any syllable, not fixed by rule.",
+   "t": "Stress in Russian words",
+   "d": "difficult"
+  },
+  {
+   "q": "“a consonant that has both voiced and voiceless forms” is the definition of",
+   "o": [
+    "a sonorant",
+    "the Russian phoneme inventory",
+    "a paired consonant",
+    "a vowel phoneme"
+   ],
+   "a": 2,
+   "s": "a paired consonant: a consonant that has both voiced and voiceless forms.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the small mark showing a soft consonant” describes which of the following?",
+   "o": [
+    "broad transcription",
+    "a diacritic for palatalisation",
+    "narrow transcription",
+    "transcribing a Russian word"
+   ],
+   "a": 1,
+   "s": "a diacritic for palatalisation: the small mark showing a soft consonant.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the distinguishing of words or forms by stress alone” describes which of the following?",
+   "o": [
+    "the Russian phoneme inventory",
+    "stress and meaning",
+    "word stress",
+    "marking stress in a word list"
+   ],
+   "a": 1,
+   "s": "stress and meaning: the distinguishing of words or forms by stress alone.",
+   "t": "Stress in Russian words",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a consonant pronounced without palatalisation”",
+   "o": [
+    "a hard consonant",
+    "palatalisation",
+    "a soft consonant",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "a hard consonant: a consonant pronounced without palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the writing of the word as actually pronounced” is the definition of",
+   "o": [
+    "broad transcription",
+    "transcribing a Russian word",
+    "a diacritic for palatalisation",
+    "the stress mark in transcription"
+   ],
+   "a": 1,
+   "s": "transcribing a Russian word: the writing of the word as actually pronounced.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the letter that palatalises without adding a vowel” describes which of the following?",
+   "o": [
+    "the soft sign after a consonant",
+    "a stressed vowel",
+    "the letter o pronounced as a",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "the soft sign after a consonant: the letter that palatalises without adding a vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the reduction of unstressed o to an a-like sound.",
+   "o": [
+    "the soft sign after a consonant",
+    "a yodised vowel",
+    "a stressed vowel",
+    "the letter o pronounced as a"
+   ],
+   "a": 3,
+   "s": "the letter o pronounced as a: the reduction of unstressed o to an a-like sound.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unclear vowel heard in unstressed position”",
+   "o": [
+    "vowel reduction",
+    "the soft sign after a consonant",
+    "the reduced a sound",
+    "the letter o pronounced as a"
+   ],
+   "a": 2,
+   "s": "the reduced a sound: the unclear vowel heard in unstressed position.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the raising of the tongue towards the palate in a consonant.",
+   "o": [
+    "a hard consonant",
+    "a palatalisation pair",
+    "palatalisation",
+    "assimilation of voicing"
+   ],
+   "a": 2,
+   "s": "palatalisation: the raising of the tongue towards the palate in a consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "“a contrastive vowel sound” is the definition of",
+   "o": [
+    "a sonorant",
+    "a vowel phoneme",
+    "a consonant phoneme",
+    "a paired consonant"
+   ],
+   "a": 1,
+   "s": "a vowel phoneme: a contrastive vowel sound.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "“the writing of speech in symbols” is the definition of",
+   "o": [
+    "transcribing a Russian word",
+    "a diacritic for palatalisation",
+    "the International Phonetic Alphabet",
+    "phonetic transcription"
+   ],
+   "a": 3,
+   "s": "phonetic transcription: the writing of speech in symbols.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the heightened pitch pattern used to express feeling?",
+   "o": [
+    "rising intonation",
+    "emphatic intonation",
+    "the intonation centre",
+    "logical stress"
+   ],
+   "a": 1,
+   "s": "emphatic intonation: the heightened pitch pattern used to express feeling.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a consonant that has both voiced and voiceless forms”",
+   "o": [
+    "a sonorant",
+    "voicing",
+    "a paired consonant",
+    "a vowel phoneme"
+   ],
+   "a": 2,
+   "s": "a paired consonant: a consonant that has both voiced and voiceless forms.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the weakening of unstressed vowels.",
+   "o": [
+    "the letter o pronounced as a",
+    "a yodised vowel",
+    "vowel reduction",
+    "the soft sign after a consonant"
+   ],
+   "a": 2,
+   "s": "vowel reduction: the weakening of unstressed vowels.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "“the vibration of the vocal cords in a sound” is the definition of",
+   "o": [
+    "voicing",
+    "an unpaired consonant",
+    "a consonant phoneme",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "voicing: the vibration of the vocal cords in a sound.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the pitch movement across an utterance” describes which of the following?",
+   "o": [
+    "emphatic intonation",
+    "falling intonation",
+    "logical stress",
+    "intonation"
+   ],
+   "a": 3,
+   "s": "intonation: the pitch movement across an utterance.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the writing of only contrastive sounds” is the definition of",
+   "o": [
+    "phonetic transcription",
+    "transcribing a Russian word",
+    "a diacritic for palatalisation",
+    "broad transcription"
+   ],
+   "a": 3,
+   "s": "broad transcription: the writing of only contrastive sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a vowel letter that carries a y sound before it?",
+   "o": [
+    "the letter o pronounced as a",
+    "a stressed vowel",
+    "the reduced a sound",
+    "a yodised vowel"
+   ],
+   "a": 3,
+   "s": "a yodised vowel: a vowel letter that carries a y sound before it.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a consonant such as m or l made with free airflow.",
+   "o": [
+    "the Russian phoneme inventory",
+    "a sonorant",
+    "voicing",
+    "an unpaired consonant"
+   ],
+   "a": 1,
+   "s": "a sonorant: a consonant such as m or l made with free airflow.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the drop of pitch that marks a statement?",
+   "o": [
+    "the Russian phoneme inventory",
+    "falling intonation",
+    "the intonation centre",
+    "intonation"
+   ],
+   "a": 1,
+   "s": "falling intonation: the drop of pitch that marks a statement.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the vowel carrying the word's accent, pronounced fully” is the definition of",
+   "o": [
+    "a yodised vowel",
+    "the soft sign after a consonant",
+    "a stressed vowel",
+    "the letter o pronounced as a"
+   ],
+   "a": 2,
+   "s": "a stressed vowel: the vowel carrying the word's accent, pronounced fully.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a consonant such as m or l made with free airflow” describes which of the following?",
+   "o": [
+    "a paired consonant",
+    "the Russian phoneme inventory",
+    "a consonant phoneme",
+    "a sonorant"
+   ],
+   "a": 3,
+   "s": "a sonorant: a consonant such as m or l made with free airflow.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "“the matching of a consonant's voice to the next sound” is the definition of",
+   "o": [
+    "the Russian phoneme inventory",
+    "a palatalisation pair",
+    "assimilation of voicing",
+    "a hard consonant"
+   ],
+   "a": 2,
+   "s": "assimilation of voicing: the matching of a consonant's voice to the next sound.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rise of pitch that marks a question”",
+   "o": [
+    "rising intonation",
+    "the intonation centre",
+    "falling intonation",
+    "logical stress"
+   ],
+   "a": 0,
+   "s": "rising intonation: the rise of pitch that marks a question.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the writing of the word as actually pronounced” describes which of the following?",
+   "o": [
+    "narrow transcription",
+    "the International Phonetic Alphabet",
+    "transcribing a Russian word",
+    "phonetic transcription"
+   ],
+   "a": 2,
+   "s": "transcribing a Russian word: the writing of the word as actually pronounced.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the drop of pitch that marks a statement”",
+   "o": [
+    "logical stress",
+    "falling intonation",
+    "intonation",
+    "rising intonation"
+   ],
+   "a": 1,
+   "s": "falling intonation: the drop of pitch that marks a statement.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“a consonant pronounced without palatalisation” is the definition of",
+   "o": [
+    "palatalisation",
+    "a soft consonant",
+    "a hard consonant",
+    "final devoicing"
+   ],
+   "a": 2,
+   "s": "a hard consonant: a consonant pronounced without palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the single accented syllable of a Russian word.",
+   "o": [
+    "the Russian phoneme inventory",
+    "stress and meaning",
+    "mobile stress",
+    "word stress"
+   ],
+   "a": 3,
+   "s": "word stress: the single accented syllable of a Russian word.",
+   "t": "Stress in Russian words",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the emphasis placed on the word that carries the new information” describes which of the following?",
+   "o": [
+    "emphatic intonation",
+    "logical stress",
+    "rising intonation",
+    "intonation"
+   ],
+   "a": 1,
+   "s": "logical stress: the emphasis placed on the word that carries the new information.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the reduction of unstressed o to an a-like sound” describes which of the following?",
+   "o": [
+    "the soft sign after a consonant",
+    "the letter o pronounced as a",
+    "the Russian phoneme inventory",
+    "vowel reduction"
+   ],
+   "a": 1,
+   "s": "the letter o pronounced as a: the reduction of unstressed o to an a-like sound.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the loss of voice in a consonant at the end of a word?",
+   "o": [
+    "a soft consonant",
+    "final devoicing",
+    "palatalisation",
+    "a hard consonant"
+   ],
+   "a": 1,
+   "s": "final devoicing: the loss of voice in a consonant at the end of a word.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the small mark showing a soft consonant.",
+   "o": [
+    "narrow transcription",
+    "phonetic transcription",
+    "a diacritic for palatalisation",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 2,
+   "s": "a diacritic for palatalisation: the small mark showing a soft consonant.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the pitch movement across an utterance” is the definition of",
+   "o": [
+    "falling intonation",
+    "rising intonation",
+    "the Russian phoneme inventory",
+    "intonation"
+   ],
+   "a": 3,
+   "s": "intonation: the pitch movement across an utterance.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the rise of pitch that marks a question” describes which of the following?",
+   "o": [
+    "intonation",
+    "logical stress",
+    "the Russian phoneme inventory",
+    "rising intonation"
+   ],
+   "a": 3,
+   "s": "rising intonation: the rise of pitch that marks a question.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the hard and soft forms of the same consonant?",
+   "o": [
+    "a palatalisation pair",
+    "final devoicing",
+    "palatalisation",
+    "a soft consonant"
+   ],
+   "a": 0,
+   "s": "a palatalisation pair: the hard and soft forms of the same consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the placing of stress on any syllable, not fixed by rule” describes which of the following?",
+   "o": [
+    "the Russian phoneme inventory",
+    "word stress",
+    "free stress",
+    "unstressed position"
+   ],
+   "a": 2,
+   "s": "free stress: the placing of stress on any syllable, not fixed by rule.",
+   "t": "Stress in Russian words",
+   "d": "difficult"
+  },
+  {
+   "q": "“the standard symbol set for speech sounds” is the definition of",
+   "o": [
+    "the International Phonetic Alphabet",
+    "phonetic transcription",
+    "a diacritic for palatalisation",
+    "narrow transcription"
+   ],
+   "a": 0,
+   "s": "the International Phonetic Alphabet: the standard symbol set for speech sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the matching of a consonant's voice to the next sound” describes which of the following?",
+   "o": [
+    "the Russian phoneme inventory",
+    "a hard consonant",
+    "assimilation of voicing",
+    "a soft consonant"
+   ],
+   "a": 2,
+   "s": "assimilation of voicing: the matching of a consonant's voice to the next sound.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the loss of voice in a consonant at the end of a word” is the definition of",
+   "o": [
+    "a soft consonant",
+    "final devoicing",
+    "a palatalisation pair",
+    "the Russian phoneme inventory"
+   ],
+   "a": 1,
+   "s": "final devoicing: the loss of voice in a consonant at the end of a word.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the weakening of unstressed vowels” is the definition of",
+   "o": [
+    "the soft sign after a consonant",
+    "a stressed vowel",
+    "vowel reduction",
+    "the reduced a sound"
+   ],
+   "a": 2,
+   "s": "vowel reduction: the weakening of unstressed vowels.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the standard symbol set for speech sounds” describes which of the following?",
+   "o": [
+    "the International Phonetic Alphabet",
+    "phonetic transcription",
+    "broad transcription",
+    "a diacritic for palatalisation"
+   ],
+   "a": 0,
+   "s": "the International Phonetic Alphabet: the standard symbol set for speech sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a contrastive consonant sound” describes which of the following?",
+   "o": [
+    "a vowel phoneme",
+    "voicing",
+    "a consonant phoneme",
+    "a paired consonant"
+   ],
+   "a": 2,
+   "s": "a consonant phoneme: a contrastive consonant sound.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the placing of stress on any syllable, not fixed by rule”",
+   "o": [
+    "marking stress in a word list",
+    "free stress",
+    "stress and meaning",
+    "mobile stress"
+   ],
+   "a": 1,
+   "s": "free stress: the placing of stress on any syllable, not fixed by rule.",
+   "t": "Stress in Russian words",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a contrastive vowel sound?",
+   "o": [
+    "the Russian phoneme inventory",
+    "an unpaired consonant",
+    "a paired consonant",
+    "a vowel phoneme"
+   ],
+   "a": 3,
+   "s": "a vowel phoneme: a contrastive vowel sound.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the small mark showing a soft consonant?",
+   "o": [
+    "a diacritic for palatalisation",
+    "phonetic transcription",
+    "narrow transcription",
+    "broad transcription"
+   ],
+   "a": 0,
+   "s": "a diacritic for palatalisation: the small mark showing a soft consonant.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“a consonant such as m or l made with free airflow” is the definition of",
+   "o": [
+    "voicing",
+    "a consonant phoneme",
+    "an unpaired consonant",
+    "a sonorant"
+   ],
+   "a": 3,
+   "s": "a sonorant: a consonant such as m or l made with free airflow.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the writing of an accent to show where the stress falls” describes which of the following?",
+   "o": [
+    "unstressed position",
+    "marking stress in a word list",
+    "free stress",
+    "word stress"
+   ],
+   "a": 1,
+   "s": "marking stress in a word list: the writing of an accent to show where the stress falls.",
+   "t": "Stress in Russian words",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the vibration of the vocal cords in a sound” describes which of the following?",
+   "o": [
+    "a consonant phoneme",
+    "voicing",
+    "an unpaired consonant",
+    "a sonorant"
+   ],
+   "a": 1,
+   "s": "voicing: the vibration of the vocal cords in a sound.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a consonant pronounced without palatalisation” describes which of the following?",
+   "o": [
+    "palatalisation",
+    "final devoicing",
+    "assimilation of voicing",
+    "a hard consonant"
+   ],
+   "a": 3,
+   "s": "a hard consonant: a consonant pronounced without palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the small mark placed before the stressed syllable.",
+   "o": [
+    "the International Phonetic Alphabet",
+    "the stress mark in transcription",
+    "narrow transcription",
+    "broad transcription"
+   ],
+   "a": 1,
+   "s": "the stress mark in transcription: the small mark placed before the stressed syllable.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pitch movement across an utterance”",
+   "o": [
+    "emphatic intonation",
+    "intonation",
+    "the intonation centre",
+    "rising intonation"
+   ],
+   "a": 1,
+   "s": "intonation: the pitch movement across an utterance.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the hard and soft forms of the same consonant” is the definition of",
+   "o": [
+    "a hard consonant",
+    "a soft consonant",
+    "a palatalisation pair",
+    "palatalisation"
+   ],
+   "a": 2,
+   "s": "a palatalisation pair: the hard and soft forms of the same consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the small mark placed before the stressed syllable” is the definition of",
+   "o": [
+    "narrow transcription",
+    "the stress mark in transcription",
+    "transcribing a Russian word",
+    "phonetic transcription"
+   ],
+   "a": 1,
+   "s": "the stress mark in transcription: the small mark placed before the stressed syllable.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the drop of pitch that marks a statement.",
+   "o": [
+    "the intonation centre",
+    "falling intonation",
+    "the Russian phoneme inventory",
+    "emphatic intonation"
+   ],
+   "a": 1,
+   "s": "falling intonation: the drop of pitch that marks a statement.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the set of contrastive sounds in the language” is the definition of",
+   "o": [
+    "a consonant phoneme",
+    "the Russian phoneme inventory",
+    "a vowel phoneme",
+    "an unpaired consonant"
+   ],
+   "a": 1,
+   "s": "the Russian phoneme inventory: the set of contrastive sounds in the language.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the vibration of the vocal cords in a sound?",
+   "o": [
+    "a vowel phoneme",
+    "voicing",
+    "the Russian phoneme inventory",
+    "an unpaired consonant"
+   ],
+   "a": 1,
+   "s": "voicing: the vibration of the vocal cords in a sound.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the writing of an accent to show where the stress falls?",
+   "o": [
+    "marking stress in a word list",
+    "stress and meaning",
+    "the Russian phoneme inventory",
+    "unstressed position"
+   ],
+   "a": 0,
+   "s": "marking stress in a word list: the writing of an accent to show where the stress falls.",
+   "t": "Stress in Russian words",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the set of contrastive sounds in the language”",
+   "o": [
+    "voicing",
+    "an unpaired consonant",
+    "a vowel phoneme",
+    "the Russian phoneme inventory"
+   ],
+   "a": 3,
+   "s": "the Russian phoneme inventory: the set of contrastive sounds in the language.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the vowel carrying the word's accent, pronounced fully”",
+   "o": [
+    "the Russian phoneme inventory",
+    "vowel reduction",
+    "a stressed vowel",
+    "the soft sign after a consonant"
+   ],
+   "a": 2,
+   "s": "a stressed vowel: the vowel carrying the word's accent, pronounced fully.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the emphasis placed on the word that carries the new information.",
+   "o": [
+    "the Russian phoneme inventory",
+    "logical stress",
+    "falling intonation",
+    "the intonation centre"
+   ],
+   "a": 1,
+   "s": "logical stress: the emphasis placed on the word that carries the new information.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a consonant that has both voiced and voiceless forms” describes which of the following?",
+   "o": [
+    "a vowel phoneme",
+    "a consonant phoneme",
+    "a paired consonant",
+    "a sonorant"
+   ],
+   "a": 2,
+   "s": "a paired consonant: a consonant that has both voiced and voiceless forms.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a consonant such as m or l made with free airflow?",
+   "o": [
+    "a vowel phoneme",
+    "a paired consonant",
+    "a sonorant",
+    "a consonant phoneme"
+   ],
+   "a": 2,
+   "s": "a sonorant: a consonant such as m or l made with free airflow.",
+   "t": "The Russian sound system",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a consonant pronounced with palatalisation” describes which of the following?",
+   "o": [
+    "a palatalisation pair",
+    "a soft consonant",
+    "the Russian phoneme inventory",
+    "a hard consonant"
+   ],
+   "a": 1,
+   "s": "a soft consonant: a consonant pronounced with palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the standard symbol set for speech sounds?",
+   "o": [
+    "narrow transcription",
+    "the stress mark in transcription",
+    "broad transcription",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 3,
+   "s": "the International Phonetic Alphabet: the standard symbol set for speech sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the word on which the pitch movement falls”",
+   "o": [
+    "falling intonation",
+    "logical stress",
+    "rising intonation",
+    "the intonation centre"
+   ],
+   "a": 3,
+   "s": "the intonation centre: the word on which the pitch movement falls.",
+   "t": "Intonation patterns in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the matching of a consonant's voice to the next sound?",
+   "o": [
+    "final devoicing",
+    "a soft consonant",
+    "a hard consonant",
+    "assimilation of voicing"
+   ],
+   "a": 3,
+   "s": "assimilation of voicing: the matching of a consonant's voice to the next sound.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the unclear vowel heard in unstressed position” describes which of the following?",
+   "o": [
+    "the Russian phoneme inventory",
+    "vowel reduction",
+    "the reduced a sound",
+    "the letter o pronounced as a"
+   ],
+   "a": 2,
+   "s": "the reduced a sound: the unclear vowel heard in unstressed position.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the matching of a consonant's voice to the next sound”",
+   "o": [
+    "a hard consonant",
+    "final devoicing",
+    "a palatalisation pair",
+    "assimilation of voicing"
+   ],
+   "a": 3,
+   "s": "assimilation of voicing: the matching of a consonant's voice to the next sound.",
+   "t": "Russian consonants and palatalisation",
+   "d": "difficult"
+  },
+  {
+   "q": "“a vowel letter that carries a y sound before it” is the definition of",
+   "o": [
+    "a yodised vowel",
+    "the soft sign after a consonant",
+    "the reduced a sound",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "a yodised vowel: a vowel letter that carries a y sound before it.",
+   "t": "Russian vowels and reduction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the writing of an accent to show where the stress falls”",
+   "o": [
+    "free stress",
+    "word stress",
+    "marking stress in a word list",
+    "the Russian phoneme inventory"
+   ],
+   "a": 2,
+   "s": "marking stress in a word list: the writing of an accent to show where the stress falls.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the writing of fine phonetic detail” describes which of the following?",
+   "o": [
+    "broad transcription",
+    "narrow transcription",
+    "transcribing a Russian word",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 1,
+   "s": "narrow transcription: the writing of fine phonetic detail.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the word on which the pitch movement falls.",
+   "o": [
+    "the Russian phoneme inventory",
+    "the intonation centre",
+    "emphatic intonation",
+    "logical stress"
+   ],
+   "a": 1,
+   "s": "the intonation centre: the word on which the pitch movement falls.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the heightened pitch pattern used to express feeling.",
+   "o": [
+    "emphatic intonation",
+    "logical stress",
+    "rising intonation",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "emphatic intonation: the heightened pitch pattern used to express feeling.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the letter that palatalises without adding a vowel.",
+   "o": [
+    "the soft sign after a consonant",
+    "a yodised vowel",
+    "the Russian phoneme inventory",
+    "vowel reduction"
+   ],
+   "a": 0,
+   "s": "the soft sign after a consonant: the letter that palatalises without adding a vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a consonant such as m or l made with free airflow”",
+   "o": [
+    "the Russian phoneme inventory",
+    "a vowel phoneme",
+    "a sonorant",
+    "an unpaired consonant"
+   ],
+   "a": 2,
+   "s": "a sonorant: a consonant such as m or l made with free airflow.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the shift of stress between forms of one word?",
+   "o": [
+    "mobile stress",
+    "marking stress in a word list",
+    "the Russian phoneme inventory",
+    "unstressed position"
+   ],
+   "a": 0,
+   "s": "mobile stress: the shift of stress between forms of one word.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the writing of only contrastive sounds”",
+   "o": [
+    "a diacritic for palatalisation",
+    "phonetic transcription",
+    "broad transcription",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 2,
+   "s": "broad transcription: the writing of only contrastive sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the writing of speech in symbols.",
+   "o": [
+    "phonetic transcription",
+    "a diacritic for palatalisation",
+    "broad transcription",
+    "narrow transcription"
+   ],
+   "a": 0,
+   "s": "phonetic transcription: the writing of speech in symbols.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the set of contrastive sounds in the language.",
+   "o": [
+    "the Russian phoneme inventory",
+    "a sonorant",
+    "a paired consonant",
+    "an unpaired consonant"
+   ],
+   "a": 0,
+   "s": "the Russian phoneme inventory: the set of contrastive sounds in the language.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the writing of speech in symbols” describes which of the following?",
+   "o": [
+    "the International Phonetic Alphabet",
+    "transcribing a Russian word",
+    "phonetic transcription",
+    "a diacritic for palatalisation"
+   ],
+   "a": 2,
+   "s": "phonetic transcription: the writing of speech in symbols.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the hard and soft forms of the same consonant.",
+   "o": [
+    "palatalisation",
+    "a soft consonant",
+    "final devoicing",
+    "a palatalisation pair"
+   ],
+   "a": 3,
+   "s": "a palatalisation pair: the hard and soft forms of the same consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the weakening of unstressed vowels?",
+   "o": [
+    "a stressed vowel",
+    "the reduced a sound",
+    "the letter o pronounced as a",
+    "vowel reduction"
+   ],
+   "a": 3,
+   "s": "vowel reduction: the weakening of unstressed vowels.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the writing of fine phonetic detail” is the definition of",
+   "o": [
+    "the International Phonetic Alphabet",
+    "broad transcription",
+    "phonetic transcription",
+    "narrow transcription"
+   ],
+   "a": 3,
+   "s": "narrow transcription: the writing of fine phonetic detail.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the single accented syllable of a Russian word” describes which of the following?",
+   "o": [
+    "the Russian phoneme inventory",
+    "mobile stress",
+    "word stress",
+    "stress and meaning"
+   ],
+   "a": 2,
+   "s": "word stress: the single accented syllable of a Russian word.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the heightened pitch pattern used to express feeling” describes which of the following?",
+   "o": [
+    "rising intonation",
+    "emphatic intonation",
+    "falling intonation",
+    "the intonation centre"
+   ],
+   "a": 1,
+   "s": "emphatic intonation: the heightened pitch pattern used to express feeling.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the placing of stress on any syllable, not fixed by rule.",
+   "o": [
+    "unstressed position",
+    "mobile stress",
+    "marking stress in a word list",
+    "free stress"
+   ],
+   "a": 3,
+   "s": "free stress: the placing of stress on any syllable, not fixed by rule.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the small mark placed before the stressed syllable” describes which of the following?",
+   "o": [
+    "transcribing a Russian word",
+    "the stress mark in transcription",
+    "phonetic transcription",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 1,
+   "s": "the stress mark in transcription: the small mark placed before the stressed syllable.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the vowel carrying the word's accent, pronounced fully?",
+   "o": [
+    "a stressed vowel",
+    "a yodised vowel",
+    "the Russian phoneme inventory",
+    "vowel reduction"
+   ],
+   "a": 0,
+   "s": "a stressed vowel: the vowel carrying the word's accent, pronounced fully.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the writing of only contrastive sounds.",
+   "o": [
+    "phonetic transcription",
+    "broad transcription",
+    "narrow transcription",
+    "the stress mark in transcription"
+   ],
+   "a": 1,
+   "s": "broad transcription: the writing of only contrastive sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the pitch movement across an utterance.",
+   "o": [
+    "emphatic intonation",
+    "rising intonation",
+    "the Russian phoneme inventory",
+    "intonation"
+   ],
+   "a": 3,
+   "s": "intonation: the pitch movement across an utterance.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the unclear vowel heard in unstressed position.",
+   "o": [
+    "the letter o pronounced as a",
+    "a yodised vowel",
+    "the reduced a sound",
+    "a stressed vowel"
+   ],
+   "a": 2,
+   "s": "the reduced a sound: the unclear vowel heard in unstressed position.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a consonant without a voicing partner?",
+   "o": [
+    "a paired consonant",
+    "a sonorant",
+    "an unpaired consonant",
+    "the Russian phoneme inventory"
+   ],
+   "a": 2,
+   "s": "an unpaired consonant: a consonant without a voicing partner.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the raising of the tongue towards the palate in a consonant”",
+   "o": [
+    "the Russian phoneme inventory",
+    "assimilation of voicing",
+    "palatalisation",
+    "a soft consonant"
+   ],
+   "a": 2,
+   "s": "palatalisation: the raising of the tongue towards the palate in a consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the writing of fine phonetic detail”",
+   "o": [
+    "narrow transcription",
+    "transcribing a Russian word",
+    "phonetic transcription",
+    "the stress mark in transcription"
+   ],
+   "a": 0,
+   "s": "narrow transcription: the writing of fine phonetic detail.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a contrastive vowel sound” describes which of the following?",
+   "o": [
+    "a vowel phoneme",
+    "a sonorant",
+    "a paired consonant",
+    "an unpaired consonant"
+   ],
+   "a": 0,
+   "s": "a vowel phoneme: a contrastive vowel sound.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a consonant without a voicing partner”",
+   "o": [
+    "a sonorant",
+    "the Russian phoneme inventory",
+    "voicing",
+    "an unpaired consonant"
+   ],
+   "a": 3,
+   "s": "an unpaired consonant: a consonant without a voicing partner.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a consonant pronounced with palatalisation” is the definition of",
+   "o": [
+    "a soft consonant",
+    "palatalisation",
+    "the Russian phoneme inventory",
+    "a hard consonant"
+   ],
+   "a": 0,
+   "s": "a soft consonant: a consonant pronounced with palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the emphasis placed on the word that carries the new information?",
+   "o": [
+    "logical stress",
+    "the Russian phoneme inventory",
+    "intonation",
+    "the intonation centre"
+   ],
+   "a": 0,
+   "s": "logical stress: the emphasis placed on the word that carries the new information.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the set of contrastive sounds in the language” describes which of the following?",
+   "o": [
+    "a consonant phoneme",
+    "the Russian phoneme inventory",
+    "a sonorant",
+    "voicing"
+   ],
+   "a": 1,
+   "s": "the Russian phoneme inventory: the set of contrastive sounds in the language.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the vibration of the vocal cords in a sound”",
+   "o": [
+    "a consonant phoneme",
+    "voicing",
+    "a sonorant",
+    "an unpaired consonant"
+   ],
+   "a": 1,
+   "s": "voicing: the vibration of the vocal cords in a sound.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the small mark showing a soft consonant” is the definition of",
+   "o": [
+    "the International Phonetic Alphabet",
+    "a diacritic for palatalisation",
+    "narrow transcription",
+    "transcribing a Russian word"
+   ],
+   "a": 1,
+   "s": "a diacritic for palatalisation: the small mark showing a soft consonant.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the letter that palatalises without adding a vowel?",
+   "o": [
+    "a stressed vowel",
+    "the reduced a sound",
+    "the soft sign after a consonant",
+    "a yodised vowel"
+   ],
+   "a": 2,
+   "s": "the soft sign after a consonant: the letter that palatalises without adding a vowel.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the drop of pitch that marks a statement” is the definition of",
+   "o": [
+    "the Russian phoneme inventory",
+    "intonation",
+    "logical stress",
+    "falling intonation"
+   ],
+   "a": 3,
+   "s": "falling intonation: the drop of pitch that marks a statement.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the small mark showing a soft consonant”",
+   "o": [
+    "transcribing a Russian word",
+    "the stress mark in transcription",
+    "a diacritic for palatalisation",
+    "narrow transcription"
+   ],
+   "a": 2,
+   "s": "a diacritic for palatalisation: the small mark showing a soft consonant.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a contrastive consonant sound” is the definition of",
+   "o": [
+    "the Russian phoneme inventory",
+    "a paired consonant",
+    "an unpaired consonant",
+    "a consonant phoneme"
+   ],
+   "a": 3,
+   "s": "a consonant phoneme: a contrastive consonant sound.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the emphasis placed on the word that carries the new information”",
+   "o": [
+    "falling intonation",
+    "logical stress",
+    "rising intonation",
+    "intonation"
+   ],
+   "a": 1,
+   "s": "logical stress: the emphasis placed on the word that carries the new information.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the vowel carrying the word's accent, pronounced fully” describes which of the following?",
+   "o": [
+    "the Russian phoneme inventory",
+    "a stressed vowel",
+    "vowel reduction",
+    "the letter o pronounced as a"
+   ],
+   "a": 1,
+   "s": "a stressed vowel: the vowel carrying the word's accent, pronounced fully.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a consonant that has both voiced and voiceless forms?",
+   "o": [
+    "a paired consonant",
+    "voicing",
+    "a vowel phoneme",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "a paired consonant: a consonant that has both voiced and voiceless forms.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the writing of only contrastive sounds” describes which of the following?",
+   "o": [
+    "the stress mark in transcription",
+    "narrow transcription",
+    "broad transcription",
+    "transcribing a Russian word"
+   ],
+   "a": 2,
+   "s": "broad transcription: the writing of only contrastive sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the shift of stress between forms of one word” is the definition of",
+   "o": [
+    "word stress",
+    "mobile stress",
+    "free stress",
+    "marking stress in a word list"
+   ],
+   "a": 1,
+   "s": "mobile stress: the shift of stress between forms of one word.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a vowel letter that carries a y sound before it” describes which of the following?",
+   "o": [
+    "a yodised vowel",
+    "a stressed vowel",
+    "the reduced a sound",
+    "the letter o pronounced as a"
+   ],
+   "a": 0,
+   "s": "a yodised vowel: a vowel letter that carries a y sound before it.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the single accented syllable of a Russian word”",
+   "o": [
+    "mobile stress",
+    "marking stress in a word list",
+    "free stress",
+    "word stress"
+   ],
+   "a": 3,
+   "s": "word stress: the single accented syllable of a Russian word.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a consonant pronounced with palatalisation.",
+   "o": [
+    "palatalisation",
+    "a hard consonant",
+    "a palatalisation pair",
+    "a soft consonant"
+   ],
+   "a": 3,
+   "s": "a soft consonant: a consonant pronounced with palatalisation.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the writing of an accent to show where the stress falls.",
+   "o": [
+    "word stress",
+    "marking stress in a word list",
+    "mobile stress",
+    "the Russian phoneme inventory"
+   ],
+   "a": 1,
+   "s": "marking stress in a word list: the writing of an accent to show where the stress falls.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a consonant without a voicing partner” describes which of the following?",
+   "o": [
+    "an unpaired consonant",
+    "a paired consonant",
+    "a sonorant",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "an unpaired consonant: a consonant without a voicing partner.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the writing of the word as actually pronounced”",
+   "o": [
+    "broad transcription",
+    "the stress mark in transcription",
+    "phonetic transcription",
+    "transcribing a Russian word"
+   ],
+   "a": 3,
+   "s": "transcribing a Russian word: the writing of the word as actually pronounced.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a vowel letter that carries a y sound before it.",
+   "o": [
+    "vowel reduction",
+    "a stressed vowel",
+    "a yodised vowel",
+    "the soft sign after a consonant"
+   ],
+   "a": 2,
+   "s": "a yodised vowel: a vowel letter that carries a y sound before it.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the syllables without the accent, where vowels reduce” is the definition of",
+   "o": [
+    "stress and meaning",
+    "mobile stress",
+    "unstressed position",
+    "free stress"
+   ],
+   "a": 2,
+   "s": "unstressed position: the syllables without the accent, where vowels reduce.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the writing of an accent to show where the stress falls” is the definition of",
+   "o": [
+    "unstressed position",
+    "stress and meaning",
+    "the Russian phoneme inventory",
+    "marking stress in a word list"
+   ],
+   "a": 3,
+   "s": "marking stress in a word list: the writing of an accent to show where the stress falls.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the shift of stress between forms of one word.",
+   "o": [
+    "mobile stress",
+    "free stress",
+    "word stress",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "mobile stress: the shift of stress between forms of one word.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the syllables without the accent, where vowels reduce?",
+   "o": [
+    "marking stress in a word list",
+    "unstressed position",
+    "stress and meaning",
+    "free stress"
+   ],
+   "a": 1,
+   "s": "unstressed position: the syllables without the accent, where vowels reduce.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the writing of speech in symbols?",
+   "o": [
+    "a diacritic for palatalisation",
+    "phonetic transcription",
+    "the stress mark in transcription",
+    "broad transcription"
+   ],
+   "a": 1,
+   "s": "phonetic transcription: the writing of speech in symbols.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the rise of pitch that marks a question.",
+   "o": [
+    "the Russian phoneme inventory",
+    "rising intonation",
+    "logical stress",
+    "the intonation centre"
+   ],
+   "a": 1,
+   "s": "rising intonation: the rise of pitch that marks a question.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the raising of the tongue towards the palate in a consonant” is the definition of",
+   "o": [
+    "palatalisation",
+    "final devoicing",
+    "assimilation of voicing",
+    "a soft consonant"
+   ],
+   "a": 0,
+   "s": "palatalisation: the raising of the tongue towards the palate in a consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the reduction of unstressed o to an a-like sound” is the definition of",
+   "o": [
+    "the Russian phoneme inventory",
+    "vowel reduction",
+    "the soft sign after a consonant",
+    "the letter o pronounced as a"
+   ],
+   "a": 3,
+   "s": "the letter o pronounced as a: the reduction of unstressed o to an a-like sound.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the vibration of the vocal cords in a sound.",
+   "o": [
+    "voicing",
+    "a sonorant",
+    "a paired consonant",
+    "a vowel phoneme"
+   ],
+   "a": 0,
+   "s": "voicing: the vibration of the vocal cords in a sound.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the weakening of unstressed vowels”",
+   "o": [
+    "the reduced a sound",
+    "vowel reduction",
+    "the letter o pronounced as a",
+    "the Russian phoneme inventory"
+   ],
+   "a": 1,
+   "s": "vowel reduction: the weakening of unstressed vowels.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the hard and soft forms of the same consonant” describes which of the following?",
+   "o": [
+    "palatalisation",
+    "assimilation of voicing",
+    "a hard consonant",
+    "a palatalisation pair"
+   ],
+   "a": 3,
+   "s": "a palatalisation pair: the hard and soft forms of the same consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the rise of pitch that marks a question?",
+   "o": [
+    "logical stress",
+    "emphatic intonation",
+    "rising intonation",
+    "falling intonation"
+   ],
+   "a": 2,
+   "s": "rising intonation: the rise of pitch that marks a question.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the raising of the tongue towards the palate in a consonant?",
+   "o": [
+    "palatalisation",
+    "final devoicing",
+    "a soft consonant",
+    "a palatalisation pair"
+   ],
+   "a": 0,
+   "s": "palatalisation: the raising of the tongue towards the palate in a consonant.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the writing of the word as actually pronounced?",
+   "o": [
+    "transcribing a Russian word",
+    "the International Phonetic Alphabet",
+    "a diacritic for palatalisation",
+    "narrow transcription"
+   ],
+   "a": 0,
+   "s": "transcribing a Russian word: the writing of the word as actually pronounced.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the syllables without the accent, where vowels reduce”",
+   "o": [
+    "the Russian phoneme inventory",
+    "marking stress in a word list",
+    "mobile stress",
+    "unstressed position"
+   ],
+   "a": 3,
+   "s": "unstressed position: the syllables without the accent, where vowels reduce.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the reduction of unstressed o to an a-like sound?",
+   "o": [
+    "the letter o pronounced as a",
+    "the soft sign after a consonant",
+    "the Russian phoneme inventory",
+    "a stressed vowel"
+   ],
+   "a": 0,
+   "s": "the letter o pronounced as a: the reduction of unstressed o to an a-like sound.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the loss of voice in a consonant at the end of a word”",
+   "o": [
+    "final devoicing",
+    "palatalisation",
+    "a hard consonant",
+    "the Russian phoneme inventory"
+   ],
+   "a": 0,
+   "s": "final devoicing: the loss of voice in a consonant at the end of a word.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a contrastive vowel sound”",
+   "o": [
+    "voicing",
+    "a vowel phoneme",
+    "a sonorant",
+    "the Russian phoneme inventory"
+   ],
+   "a": 1,
+   "s": "a vowel phoneme: a contrastive vowel sound.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the writing of the word as actually pronounced.",
+   "o": [
+    "narrow transcription",
+    "transcribing a Russian word",
+    "phonetic transcription",
+    "the stress mark in transcription"
+   ],
+   "a": 1,
+   "s": "transcribing a Russian word: the writing of the word as actually pronounced.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the shift of stress between forms of one word”",
+   "o": [
+    "unstressed position",
+    "mobile stress",
+    "marking stress in a word list",
+    "stress and meaning"
+   ],
+   "a": 1,
+   "s": "mobile stress: the shift of stress between forms of one word.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a contrastive consonant sound?",
+   "o": [
+    "a paired consonant",
+    "a sonorant",
+    "a vowel phoneme",
+    "a consonant phoneme"
+   ],
+   "a": 3,
+   "s": "a consonant phoneme: a contrastive consonant sound.",
+   "t": "The Russian sound system",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the unclear vowel heard in unstressed position?",
+   "o": [
+    "the Russian phoneme inventory",
+    "the soft sign after a consonant",
+    "the reduced a sound",
+    "the letter o pronounced as a"
+   ],
+   "a": 2,
+   "s": "the reduced a sound: the unclear vowel heard in unstressed position.",
+   "t": "Russian vowels and reduction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the matching of a consonant's voice to the next sound.",
+   "o": [
+    "assimilation of voicing",
+    "the Russian phoneme inventory",
+    "a soft consonant",
+    "final devoicing"
+   ],
+   "a": 0,
+   "s": "assimilation of voicing: the matching of a consonant's voice to the next sound.",
+   "t": "Russian consonants and palatalisation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the emphasis placed on the word that carries the new information” is the definition of",
+   "o": [
+    "rising intonation",
+    "emphatic intonation",
+    "the Russian phoneme inventory",
+    "logical stress"
+   ],
+   "a": 3,
+   "s": "logical stress: the emphasis placed on the word that carries the new information.",
+   "t": "Intonation patterns in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the writing of fine phonetic detail.",
+   "o": [
+    "the stress mark in transcription",
+    "narrow transcription",
+    "transcribing a Russian word",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 1,
+   "s": "narrow transcription: the writing of fine phonetic detail.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the standard symbol set for speech sounds”",
+   "o": [
+    "the International Phonetic Alphabet",
+    "a diacritic for palatalisation",
+    "narrow transcription",
+    "the stress mark in transcription"
+   ],
+   "a": 0,
+   "s": "the International Phonetic Alphabet: the standard symbol set for speech sounds.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the writing of speech in symbols”",
+   "o": [
+    "transcribing a Russian word",
+    "phonetic transcription",
+    "narrow transcription",
+    "the stress mark in transcription"
+   ],
+   "a": 1,
+   "s": "phonetic transcription: the writing of speech in symbols.",
+   "t": "Phonetic transcription of Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the placing of stress on any syllable, not fixed by rule?",
+   "o": [
+    "unstressed position",
+    "mobile stress",
+    "free stress",
+    "word stress"
+   ],
+   "a": 2,
+   "s": "free stress: the placing of stress on any syllable, not fixed by rule.",
+   "t": "Stress in Russian words",
+   "d": "very difficult"
+  }
+ ]
+}
