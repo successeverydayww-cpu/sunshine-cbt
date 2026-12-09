@@ -1,0 +1,4493 @@
+{
+ "code": "EFK 103",
+ "title": "Introduction to Linguistics I",
+ "count": 344,
+ "tiers": {
+  "simple": 86,
+  "medium": 86,
+  "difficult": 86,
+  "very difficult": 86
+ },
+ "topics": [
+  "Meaning and nature of language",
+  "Phonetics and the sounds of Efik",
+  "Phonology and tone in Efik",
+  "Morphology and word structure",
+  "Syntax of Efik sentences",
+  "Semantics and meaning in Efik"
+ ],
+ "items": [
+  {
+   "q": "Which of the following best describes linguistics?",
+   "o": [
+    "the group of people who share a language or variety",
+    "the lack of natural connection between a word and what it names",
+    "the scientific study of language and its structure",
+    "the building of utterances from separate units such as sounds and words"
+   ],
+   "a": 2,
+   "s": "linguistics: the scientific study of language and its structure. The other options describe discreteness in language, speech community, the arbitrariness of language.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "word order in Efik, as used in engineering drawing, means",
+   "o": [
+    "a sentence with one independent clause",
+    "the sequence in which subject, verb and object appear",
+    "the matching of forms such as subject and verb",
+    "a sentence with a main clause and one or more subordinate clauses"
+   ],
+   "a": 1,
+   "s": "word order in Efik: the sequence in which subject, verb and object appear. The other options describe a complex sentence, agreement in grammar, a simple sentence.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "a bound morpheme, as used in engineering drawing, means",
+   "o": [
+    "an affix added at the end of a word",
+    "the smallest unit of meaning in a word",
+    "a morpheme that must attach to another to carry meaning",
+    "the repetition of a word or part of it to form a new meaning"
+   ],
+   "a": 2,
+   "s": "a bound morpheme: a morpheme that must attach to another to carry meaning. The other options describe a morpheme, reduplication, a suffix.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains agreement in grammar.",
+   "o": [
+    "the sequence in which subject, verb and object appear",
+    "the study of how words are arranged into phrases and sentences",
+    "the matching of forms such as subject and verb",
+    "a sentence with a main clause and one or more subordinate clauses"
+   ],
+   "a": 2,
+   "s": "agreement in grammar: the matching of forms such as subject and verb. The other options describe word order in Efik, a complex sentence, syntax.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a complex sentence?",
+   "o": [
+    "a sentence with a main clause and one or more subordinate clauses",
+    "a sentence with one independent clause",
+    "a phrase built around a noun and its modifiers",
+    "the study of how words are arranged into phrases and sentences"
+   ],
+   "a": 0,
+   "s": "a complex sentence: a sentence with a main clause and one or more subordinate clauses. The other options describe a simple sentence, syntax, a noun phrase.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the International Phonetic Alphabet.",
+   "o": [
+    "a speech sound made by partly or fully blocking the airflow",
+    "a speech sound made without blocking the flow of air",
+    "the symbol system used to write the sounds of any language",
+    "the point in the mouth where a consonant is made"
+   ],
+   "a": 2,
+   "s": "the International Phonetic Alphabet: the symbol system used to write the sounds of any language. The other options describe the place of articulation, a consonant in Efik, a vowel in Efik.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "denotation is best described as",
+   "o": [
+    "the associations a word carries beyond its literal meaning",
+    "the possession of several related meanings by one word",
+    "the study of meaning as shaped by context and use",
+    "the direct, literal meaning of a word"
+   ],
+   "a": 3,
+   "s": "denotation: the direct, literal meaning of a word. The other options describe pragmatics, connotation, polysemy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes polysemy?",
+   "o": [
+    "the direct, literal meaning of a word",
+    "the relation in which one word's meaning falls within another's",
+    "the use of one thing's name for another to suggest likeness",
+    "the possession of several related meanings by one word"
+   ],
+   "a": 3,
+   "s": "polysemy: the possession of several related meanings by one word. The other options describe a metaphor in language, denotation, hyponymy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains pragmatics.",
+   "o": [
+    "the study of meaning as shaped by context and use",
+    "the possession of several related meanings by one word",
+    "the relation in which one word's meaning falls within another's",
+    "the associations a word carries beyond its literal meaning"
+   ],
+   "a": 0,
+   "s": "pragmatics: the study of meaning as shaped by context and use. The other options describe hyponymy, polysemy, connotation.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a free morpheme.",
+   "o": [
+    "the smallest unit of meaning in a word",
+    "the repetition of a word or part of it to form a new meaning",
+    "the study of the structure and formation of words",
+    "a morpheme that can stand alone as a word"
+   ],
+   "a": 3,
+   "s": "a free morpheme: a morpheme that can stand alone as a word. The other options describe a morpheme, reduplication, morphology.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "connotation, as used in engineering drawing, means",
+   "o": [
+    "the direct, literal meaning of a word",
+    "the possession of several related meanings by one word",
+    "the associations a word carries beyond its literal meaning",
+    "the relation in which one word's meaning falls within another's"
+   ],
+   "a": 2,
+   "s": "connotation: the associations a word carries beyond its literal meaning. The other options describe denotation, hyponymy, polysemy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "speech community, as used in engineering drawing, means",
+   "o": [
+    "the lack of natural connection between a word and what it names",
+    "the scientific study of language and its structure",
+    "the arrangement of language in levels such as sound, word and sentence",
+    "the group of people who share a language or variety"
+   ],
+   "a": 3,
+   "s": "speech community: the group of people who share a language or variety. The other options describe language as a system of systems, the arbitrariness of language, linguistics.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonology and tone in Efik, a minimal pair refers to",
+   "o": [
+    "a language in which pitch patterns carry meaning",
+    "the smallest sound unit that distinguishes meaning",
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the study of how sounds function as a system in a language"
+   ],
+   "a": 2,
+   "s": "a minimal pair: two words differing in one sound only, which shows that sound is meaningful. The other options describe a phoneme, a tone language, phonology.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "a noun phrase is best described as",
+   "o": [
+    "a phrase built around a verb and its objects or complements",
+    "the sequence in which subject, verb and object appear",
+    "a sentence with a main clause and one or more subordinate clauses",
+    "a phrase built around a noun and its modifiers"
+   ],
+   "a": 3,
+   "s": "a noun phrase: a phrase built around a noun and its modifiers. The other options describe a verb phrase, a complex sentence, word order in Efik.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines word formation by compounding.",
+   "o": [
+    "a morpheme that must attach to another to carry meaning",
+    "the building of a new word by joining existing words",
+    "an affix added at the end of a word",
+    "the study of the structure and formation of words"
+   ],
+   "a": 1,
+   "s": "word formation by compounding: the building of a new word by joining existing words. The other options describe a bound morpheme, a suffix, morphology.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "a free morpheme is best described as",
+   "o": [
+    "an affix added at the end of a word",
+    "the smallest unit of meaning in a word",
+    "a morpheme that can stand alone as a word",
+    "an affix added at the beginning of a word"
+   ],
+   "a": 2,
+   "s": "a free morpheme: a morpheme that can stand alone as a word. The other options describe a prefix, a morpheme, a suffix.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Syntax of Efik sentences, a verb phrase refers to",
+   "o": [
+    "a phrase built around a verb and its objects or complements",
+    "a sentence with one independent clause",
+    "the matching of forms such as subject and verb",
+    "the sequence in which subject, verb and object appear"
+   ],
+   "a": 0,
+   "s": "a verb phrase: a phrase built around a verb and its objects or complements. The other options describe agreement in grammar, word order in Efik, a simple sentence.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a prefix?",
+   "o": [
+    "the study of the structure and formation of words",
+    "the repetition of a word or part of it to form a new meaning",
+    "an affix added at the beginning of a word",
+    "a morpheme that can stand alone as a word"
+   ],
+   "a": 2,
+   "s": "a prefix: an affix added at the beginning of a word. The other options describe morphology, reduplication, a free morpheme.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines word order in Efik.",
+   "o": [
+    "a sentence with a main clause and one or more subordinate clauses",
+    "a sentence with one independent clause",
+    "the study of how words are arranged into phrases and sentences",
+    "the sequence in which subject, verb and object appear"
+   ],
+   "a": 3,
+   "s": "word order in Efik: the sequence in which subject, verb and object appear. The other options describe syntax, a simple sentence, a complex sentence.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "a minimal pair, as used in engineering drawing, means",
+   "o": [
+    "the use of pitch to distinguish meaning",
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the changing of a sound to resemble a neighbouring one",
+    "the study of how sounds function as a system in a language"
+   ],
+   "a": 1,
+   "s": "a minimal pair: two words differing in one sound only, which shows that sound is meaningful. The other options describe phonology, assimilation of sounds, tone.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonetics and the sounds of Efik, a nasal sound refers to",
+   "o": [
+    "the symbol system used to write the sounds of any language",
+    "a speech sound made without blocking the flow of air",
+    "the way the airflow is modified in making a consonant",
+    "a sound made with air passing through the nose, such as m or n"
+   ],
+   "a": 3,
+   "s": "a nasal sound: a sound made with air passing through the nose, such as m or n. The other options describe the manner of articulation, the International Phonetic Alphabet, a vowel in Efik.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a morpheme?",
+   "o": [
+    "the smallest unit of meaning in a word",
+    "a morpheme that must attach to another to carry meaning",
+    "an affix added at the end of a word",
+    "the study of the structure and formation of words"
+   ],
+   "a": 0,
+   "s": "a morpheme: the smallest unit of meaning in a word. The other options describe a suffix, morphology, a bound morpheme.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "the manner of articulation is best described as",
+   "o": [
+    "the way the airflow is modified in making a consonant",
+    "a speech sound made by partly or fully blocking the airflow",
+    "the point in the mouth where a consonant is made",
+    "the symbol system used to write the sounds of any language"
+   ],
+   "a": 0,
+   "s": "the manner of articulation: the way the airflow is modified in making a consonant. The other options describe a consonant in Efik, the International Phonetic Alphabet, the place of articulation.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "a suffix, as used in engineering drawing, means",
+   "o": [
+    "an affix added at the beginning of a word",
+    "a morpheme that can stand alone as a word",
+    "the repetition of a word or part of it to form a new meaning",
+    "an affix added at the end of a word"
+   ],
+   "a": 3,
+   "s": "a suffix: an affix added at the end of a word. The other options describe reduplication, a free morpheme, a prefix.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines morphology.",
+   "o": [
+    "the study of the structure and formation of words",
+    "the smallest unit of meaning in a word",
+    "a morpheme that can stand alone as a word",
+    "an affix added at the end of a word"
+   ],
+   "a": 0,
+   "s": "morphology: the study of the structure and formation of words. The other options describe a suffix, a morpheme, a free morpheme.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a bound morpheme?",
+   "o": [
+    "the smallest unit of meaning in a word",
+    "a morpheme that can stand alone as a word",
+    "the study of the structure and formation of words",
+    "a morpheme that must attach to another to carry meaning"
+   ],
+   "a": 3,
+   "s": "a bound morpheme: a morpheme that must attach to another to carry meaning. The other options describe a free morpheme, a morpheme, morphology.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a simple sentence?",
+   "o": [
+    "the matching of forms such as subject and verb",
+    "the study of how words are arranged into phrases and sentences",
+    "the sequence in which subject, verb and object appear",
+    "a sentence with one independent clause"
+   ],
+   "a": 3,
+   "s": "a simple sentence: a sentence with one independent clause. The other options describe agreement in grammar, syntax, word order in Efik.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a syllable in Efik?",
+   "o": [
+    "the unit of speech built around a vowel",
+    "the use of pitch to distinguish meaning",
+    "the study of how sounds function as a system in a language",
+    "a language in which pitch patterns carry meaning"
+   ],
+   "a": 0,
+   "s": "a syllable in Efik: the unit of speech built around a vowel. The other options describe tone, phonology, a tone language.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines reduplication.",
+   "o": [
+    "the study of the structure and formation of words",
+    "the repetition of a word or part of it to form a new meaning",
+    "a morpheme that can stand alone as a word",
+    "the smallest unit of meaning in a word"
+   ],
+   "a": 1,
+   "s": "reduplication: the repetition of a word or part of it to form a new meaning. The other options describe a morpheme, a free morpheme, morphology.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a metaphor in language.",
+   "o": [
+    "the study of meaning in language",
+    "the use of one thing's name for another to suggest likeness",
+    "the associations a word carries beyond its literal meaning",
+    "the study of meaning as shaped by context and use"
+   ],
+   "a": 1,
+   "s": "a metaphor in language: the use of one thing's name for another to suggest likeness. The other options describe semantics, pragmatics, connotation.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Syntax of Efik sentences, word order in Efik refers to",
+   "o": [
+    "the matching of forms such as subject and verb",
+    "the sequence in which subject, verb and object appear",
+    "a sentence with a main clause and one or more subordinate clauses",
+    "the study of how words are arranged into phrases and sentences"
+   ],
+   "a": 1,
+   "s": "word order in Efik: the sequence in which subject, verb and object appear. The other options describe syntax, agreement in grammar, a complex sentence.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a verb phrase.",
+   "o": [
+    "the matching of forms such as subject and verb",
+    "the study of how words are arranged into phrases and sentences",
+    "a phrase built around a verb and its objects or complements",
+    "a sentence with a main clause and one or more subordinate clauses"
+   ],
+   "a": 2,
+   "s": "a verb phrase: a phrase built around a verb and its objects or complements. The other options describe syntax, a complex sentence, agreement in grammar.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "assimilation of sounds, as used in engineering drawing, means",
+   "o": [
+    "the study of how sounds function as a system in a language",
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the changing of a sound to resemble a neighbouring one",
+    "the use of pitch to distinguish meaning"
+   ],
+   "a": 2,
+   "s": "assimilation of sounds: the changing of a sound to resemble a neighbouring one. The other options describe tone, a minimal pair, phonology.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Morphology and word structure, morphology refers to",
+   "o": [
+    "the study of the structure and formation of words",
+    "a morpheme that can stand alone as a word",
+    "the smallest unit of meaning in a word",
+    "the repetition of a word or part of it to form a new meaning"
+   ],
+   "a": 0,
+   "s": "morphology: the study of the structure and formation of words. The other options describe a free morpheme, reduplication, a morpheme.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines syntax.",
+   "o": [
+    "a sentence with a main clause and one or more subordinate clauses",
+    "a phrase built around a verb and its objects or complements",
+    "the study of how words are arranged into phrases and sentences",
+    "a sentence with one independent clause"
+   ],
+   "a": 2,
+   "s": "syntax: the study of how words are arranged into phrases and sentences. The other options describe a complex sentence, a verb phrase, a simple sentence.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes agreement in grammar?",
+   "o": [
+    "a phrase built around a verb and its objects or complements",
+    "the matching of forms such as subject and verb",
+    "the sequence in which subject, verb and object appear",
+    "a sentence with one independent clause"
+   ],
+   "a": 1,
+   "s": "agreement in grammar: the matching of forms such as subject and verb. The other options describe word order in Efik, a simple sentence, a verb phrase.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines tone.",
+   "o": [
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the changing of a sound to resemble a neighbouring one",
+    "the use of pitch to distinguish meaning",
+    "the study of how sounds function as a system in a language"
+   ],
+   "a": 2,
+   "s": "tone: the use of pitch to distinguish meaning. The other options describe phonology, a minimal pair, assimilation of sounds.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a tone language.",
+   "o": [
+    "a language in which pitch patterns carry meaning",
+    "the study of how sounds function as a system in a language",
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the smallest sound unit that distinguishes meaning"
+   ],
+   "a": 0,
+   "s": "a tone language: a language in which pitch patterns carry meaning. The other options describe phonology, a minimal pair, a phoneme.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Semantics and meaning in Efik, semantics refers to",
+   "o": [
+    "the direct, literal meaning of a word",
+    "the study of meaning in language",
+    "the relation in which one word's meaning falls within another's",
+    "the study of meaning as shaped by context and use"
+   ],
+   "a": 1,
+   "s": "semantics: the study of meaning in language. The other options describe denotation, pragmatics, hyponymy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "a vowel in Efik, as used in engineering drawing, means",
+   "o": [
+    "a speech sound made without blocking the flow of air",
+    "a sound made with air passing through the nose, such as m or n",
+    "the symbol system used to write the sounds of any language",
+    "a speech sound made by partly or fully blocking the airflow"
+   ],
+   "a": 0,
+   "s": "a vowel in Efik: a speech sound made without blocking the flow of air. The other options describe a consonant in Efik, a nasal sound, the International Phonetic Alphabet.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "pragmatics is best described as",
+   "o": [
+    "the direct, literal meaning of a word",
+    "the associations a word carries beyond its literal meaning",
+    "the study of meaning as shaped by context and use",
+    "the study of meaning in language"
+   ],
+   "a": 2,
+   "s": "pragmatics: the study of meaning as shaped by context and use. The other options describe semantics, denotation, connotation.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "a morpheme is best described as",
+   "o": [
+    "a morpheme that must attach to another to carry meaning",
+    "the repetition of a word or part of it to form a new meaning",
+    "the smallest unit of meaning in a word",
+    "the study of the structure and formation of words"
+   ],
+   "a": 2,
+   "s": "a morpheme: the smallest unit of meaning in a word. The other options describe a bound morpheme, reduplication, morphology.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a noun phrase.",
+   "o": [
+    "a phrase built around a noun and its modifiers",
+    "a phrase built around a verb and its objects or complements",
+    "the matching of forms such as subject and verb",
+    "a sentence with a main clause and one or more subordinate clauses"
+   ],
+   "a": 0,
+   "s": "a noun phrase: a phrase built around a noun and its modifiers. The other options describe a complex sentence, a verb phrase, agreement in grammar.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Morphology and word structure, a suffix refers to",
+   "o": [
+    "an affix added at the beginning of a word",
+    "the smallest unit of meaning in a word",
+    "an affix added at the end of a word",
+    "a morpheme that can stand alone as a word"
+   ],
+   "a": 2,
+   "s": "a suffix: an affix added at the end of a word. The other options describe a prefix, a free morpheme, a morpheme.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Syntax of Efik sentences, syntax refers to",
+   "o": [
+    "a phrase built around a verb and its objects or complements",
+    "the study of how words are arranged into phrases and sentences",
+    "a phrase built around a noun and its modifiers",
+    "the matching of forms such as subject and verb"
+   ],
+   "a": 1,
+   "s": "syntax: the study of how words are arranged into phrases and sentences. The other options describe a verb phrase, a noun phrase, agreement in grammar.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Morphology and word structure, a free morpheme refers to",
+   "o": [
+    "a morpheme that can stand alone as a word",
+    "the study of the structure and formation of words",
+    "the repetition of a word or part of it to form a new meaning",
+    "a morpheme that must attach to another to carry meaning"
+   ],
+   "a": 0,
+   "s": "a free morpheme: a morpheme that can stand alone as a word. The other options describe morphology, reduplication, a bound morpheme.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "the International Phonetic Alphabet is best described as",
+   "o": [
+    "the symbol system used to write the sounds of any language",
+    "a sound made with air passing through the nose, such as m or n",
+    "a speech sound made without blocking the flow of air",
+    "the point in the mouth where a consonant is made"
+   ],
+   "a": 0,
+   "s": "the International Phonetic Alphabet: the symbol system used to write the sounds of any language. The other options describe a vowel in Efik, a nasal sound, the place of articulation.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes pragmatics?",
+   "o": [
+    "the possession of several related meanings by one word",
+    "the study of meaning in language",
+    "the study of meaning as shaped by context and use",
+    "the relation in which one word's meaning falls within another's"
+   ],
+   "a": 2,
+   "s": "pragmatics: the study of meaning as shaped by context and use. The other options describe polysemy, hyponymy, semantics.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "hyponymy, as used in engineering drawing, means",
+   "o": [
+    "the study of meaning as shaped by context and use",
+    "the associations a word carries beyond its literal meaning",
+    "the possession of several related meanings by one word",
+    "the relation in which one word's meaning falls within another's"
+   ],
+   "a": 3,
+   "s": "hyponymy: the relation in which one word's meaning falls within another's. The other options describe connotation, pragmatics, polysemy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and nature of language, linguistics refers to",
+   "o": [
+    "the scientific study of language and its structure",
+    "a system of symbols used by a community to communicate",
+    "the ability to produce and understand sentences never heard before",
+    "the lack of natural connection between a word and what it names"
+   ],
+   "a": 0,
+   "s": "linguistics: the scientific study of language and its structure. The other options describe the arbitrariness of language, productivity of language, language.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains polysemy.",
+   "o": [
+    "the relation in which one word's meaning falls within another's",
+    "the use of one thing's name for another to suggest likeness",
+    "the associations a word carries beyond its literal meaning",
+    "the possession of several related meanings by one word"
+   ],
+   "a": 3,
+   "s": "polysemy: the possession of several related meanings by one word. The other options describe hyponymy, a metaphor in language, connotation.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines semantics.",
+   "o": [
+    "the use of one thing's name for another to suggest likeness",
+    "the direct, literal meaning of a word",
+    "the study of meaning as shaped by context and use",
+    "the study of meaning in language"
+   ],
+   "a": 3,
+   "s": "semantics: the study of meaning in language. The other options describe denotation, pragmatics, a metaphor in language.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "a syllable in Efik is best described as",
+   "o": [
+    "the use of pitch to distinguish meaning",
+    "the unit of speech built around a vowel",
+    "the study of how sounds function as a system in a language",
+    "the changing of a sound to resemble a neighbouring one"
+   ],
+   "a": 1,
+   "s": "a syllable in Efik: the unit of speech built around a vowel. The other options describe tone, assimilation of sounds, phonology.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a prefix.",
+   "o": [
+    "an affix added at the beginning of a word",
+    "a morpheme that can stand alone as a word",
+    "the study of the structure and formation of words",
+    "the smallest unit of meaning in a word"
+   ],
+   "a": 0,
+   "s": "a prefix: an affix added at the beginning of a word. The other options describe morphology, a morpheme, a free morpheme.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a tone language?",
+   "o": [
+    "the changing of a sound to resemble a neighbouring one",
+    "the unit of speech built around a vowel",
+    "a language in which pitch patterns carry meaning",
+    "the study of how sounds function as a system in a language"
+   ],
+   "a": 2,
+   "s": "a tone language: a language in which pitch patterns carry meaning. The other options describe assimilation of sounds, phonology, a syllable in Efik.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines discreteness in language.",
+   "o": [
+    "the building of utterances from separate units such as sounds and words",
+    "the arrangement of language in levels such as sound, word and sentence",
+    "a system of symbols used by a community to communicate",
+    "the group of people who share a language or variety"
+   ],
+   "a": 0,
+   "s": "discreteness in language: the building of utterances from separate units such as sounds and words. The other options describe language, language as a system of systems, speech community.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and nature of language, discreteness in language refers to",
+   "o": [
+    "the building of utterances from separate units such as sounds and words",
+    "a system of symbols used by a community to communicate",
+    "the scientific study of language and its structure",
+    "the lack of natural connection between a word and what it names"
+   ],
+   "a": 0,
+   "s": "discreteness in language: the building of utterances from separate units such as sounds and words. The other options describe language, the arbitrariness of language, linguistics.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "productivity of language is best described as",
+   "o": [
+    "the scientific study of language and its structure",
+    "the arrangement of language in levels such as sound, word and sentence",
+    "the ability to produce and understand sentences never heard before",
+    "the building of utterances from separate units such as sounds and words"
+   ],
+   "a": 2,
+   "s": "productivity of language: the ability to produce and understand sentences never heard before. The other options describe linguistics, language as a system of systems, discreteness in language.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "language as a system of systems, as used in engineering drawing, means",
+   "o": [
+    "the scientific study of language and its structure",
+    "the arrangement of language in levels such as sound, word and sentence",
+    "a system of symbols used by a community to communicate",
+    "the group of people who share a language or variety"
+   ],
+   "a": 1,
+   "s": "language as a system of systems: the arrangement of language in levels such as sound, word and sentence. The other options describe linguistics, language, speech community.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "the manner of articulation, as used in engineering drawing, means",
+   "o": [
+    "the way the airflow is modified in making a consonant",
+    "the study of the sounds of speech, how they are made and heard",
+    "a speech sound made without blocking the flow of air",
+    "a sound made with air passing through the nose, such as m or n"
+   ],
+   "a": 0,
+   "s": "the manner of articulation: the way the airflow is modified in making a consonant. The other options describe a nasal sound, phonetics, a vowel in Efik.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonetics and the sounds of Efik, the manner of articulation refers to",
+   "o": [
+    "the way the airflow is modified in making a consonant",
+    "the point in the mouth where a consonant is made",
+    "a sound made with air passing through the nose, such as m or n",
+    "the study of the sounds of speech, how they are made and heard"
+   ],
+   "a": 0,
+   "s": "the manner of articulation: the way the airflow is modified in making a consonant. The other options describe phonetics, a nasal sound, the place of articulation.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Morphology and word structure, word formation by compounding refers to",
+   "o": [
+    "a morpheme that can stand alone as a word",
+    "the building of a new word by joining existing words",
+    "an affix added at the end of a word",
+    "the study of the structure and formation of words"
+   ],
+   "a": 1,
+   "s": "word formation by compounding: the building of a new word by joining existing words. The other options describe a suffix, a free morpheme, morphology.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "phonetics is best described as",
+   "o": [
+    "a sound made with air passing through the nose, such as m or n",
+    "a speech sound made without blocking the flow of air",
+    "the study of the sounds of speech, how they are made and heard",
+    "the symbol system used to write the sounds of any language"
+   ],
+   "a": 2,
+   "s": "phonetics: the study of the sounds of speech, how they are made and heard. The other options describe a vowel in Efik, a nasal sound, the International Phonetic Alphabet.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "a minimal pair is best described as",
+   "o": [
+    "the changing of a sound to resemble a neighbouring one",
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the unit of speech built around a vowel",
+    "the use of pitch to distinguish meaning"
+   ],
+   "a": 1,
+   "s": "a minimal pair: two words differing in one sound only, which shows that sound is meaningful. The other options describe a syllable in Efik, tone, assimilation of sounds.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a nasal sound?",
+   "o": [
+    "the study of the sounds of speech, how they are made and heard",
+    "a speech sound made by partly or fully blocking the airflow",
+    "the point in the mouth where a consonant is made",
+    "a sound made with air passing through the nose, such as m or n"
+   ],
+   "a": 3,
+   "s": "a nasal sound: a sound made with air passing through the nose, such as m or n. The other options describe phonetics, the place of articulation, a consonant in Efik.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a phoneme.",
+   "o": [
+    "a language in which pitch patterns carry meaning",
+    "the study of how sounds function as a system in a language",
+    "the smallest sound unit that distinguishes meaning",
+    "two words differing in one sound only, which shows that sound is meaningful"
+   ],
+   "a": 2,
+   "s": "a phoneme: the smallest sound unit that distinguishes meaning. The other options describe a tone language, phonology, a minimal pair.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonetics and the sounds of Efik, phonetics refers to",
+   "o": [
+    "a speech sound made by partly or fully blocking the airflow",
+    "the point in the mouth where a consonant is made",
+    "the symbol system used to write the sounds of any language",
+    "the study of the sounds of speech, how they are made and heard"
+   ],
+   "a": 3,
+   "s": "phonetics: the study of the sounds of speech, how they are made and heard. The other options describe the International Phonetic Alphabet, a consonant in Efik, the place of articulation.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Syntax of Efik sentences, a noun phrase refers to",
+   "o": [
+    "a phrase built around a verb and its objects or complements",
+    "a phrase built around a noun and its modifiers",
+    "the sequence in which subject, verb and object appear",
+    "the study of how words are arranged into phrases and sentences"
+   ],
+   "a": 1,
+   "s": "a noun phrase: a phrase built around a noun and its modifiers. The other options describe a verb phrase, syntax, word order in Efik.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes syntax?",
+   "o": [
+    "the study of how words are arranged into phrases and sentences",
+    "the sequence in which subject, verb and object appear",
+    "a phrase built around a noun and its modifiers",
+    "a sentence with a main clause and one or more subordinate clauses"
+   ],
+   "a": 0,
+   "s": "syntax: the study of how words are arranged into phrases and sentences. The other options describe a complex sentence, word order in Efik, a noun phrase.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines productivity of language.",
+   "o": [
+    "the lack of natural connection between a word and what it names",
+    "the ability to produce and understand sentences never heard before",
+    "a system of symbols used by a community to communicate",
+    "the arrangement of language in levels such as sound, word and sentence"
+   ],
+   "a": 1,
+   "s": "productivity of language: the ability to produce and understand sentences never heard before. The other options describe language, language as a system of systems, the arbitrariness of language.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonetics and the sounds of Efik, a consonant in Efik refers to",
+   "o": [
+    "a sound made with air passing through the nose, such as m or n",
+    "a speech sound made without blocking the flow of air",
+    "the symbol system used to write the sounds of any language",
+    "a speech sound made by partly or fully blocking the airflow"
+   ],
+   "a": 3,
+   "s": "a consonant in Efik: a speech sound made by partly or fully blocking the airflow. The other options describe a nasal sound, the International Phonetic Alphabet, a vowel in Efik.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonology and tone in Efik, a phoneme refers to",
+   "o": [
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the smallest sound unit that distinguishes meaning",
+    "the unit of speech built around a vowel",
+    "a language in which pitch patterns carry meaning"
+   ],
+   "a": 1,
+   "s": "a phoneme: the smallest sound unit that distinguishes meaning. The other options describe a minimal pair, a tone language, a syllable in Efik.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and nature of language, speech community refers to",
+   "o": [
+    "the group of people who share a language or variety",
+    "the lack of natural connection between a word and what it names",
+    "a system of symbols used by a community to communicate",
+    "the ability to produce and understand sentences never heard before"
+   ],
+   "a": 0,
+   "s": "speech community: the group of people who share a language or variety. The other options describe the arbitrariness of language, language, productivity of language.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a tone language.",
+   "o": [
+    "the unit of speech built around a vowel",
+    "a language in which pitch patterns carry meaning",
+    "the study of how sounds function as a system in a language",
+    "the smallest sound unit that distinguishes meaning"
+   ],
+   "a": 1,
+   "s": "a tone language: a language in which pitch patterns carry meaning. The other options describe a phoneme, phonology, a syllable in Efik.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "phonology is best described as",
+   "o": [
+    "the use of pitch to distinguish meaning",
+    "the study of how sounds function as a system in a language",
+    "the unit of speech built around a vowel",
+    "a language in which pitch patterns carry meaning"
+   ],
+   "a": 1,
+   "s": "phonology: the study of how sounds function as a system in a language. The other options describe a tone language, tone, a syllable in Efik.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines assimilation of sounds.",
+   "o": [
+    "the unit of speech built around a vowel",
+    "the study of how sounds function as a system in a language",
+    "the changing of a sound to resemble a neighbouring one",
+    "a language in which pitch patterns carry meaning"
+   ],
+   "a": 2,
+   "s": "assimilation of sounds: the changing of a sound to resemble a neighbouring one. The other options describe phonology, a tone language, a syllable in Efik.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes denotation?",
+   "o": [
+    "the use of one thing's name for another to suggest likeness",
+    "the study of meaning in language",
+    "the associations a word carries beyond its literal meaning",
+    "the direct, literal meaning of a word"
+   ],
+   "a": 3,
+   "s": "denotation: the direct, literal meaning of a word. The other options describe semantics, connotation, a metaphor in language.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and nature of language, language refers to",
+   "o": [
+    "the lack of natural connection between a word and what it names",
+    "the ability to produce and understand sentences never heard before",
+    "the group of people who share a language or variety",
+    "a system of symbols used by a community to communicate"
+   ],
+   "a": 3,
+   "s": "language: a system of symbols used by a community to communicate. The other options describe speech community, productivity of language, the arbitrariness of language.",
+   "t": "Meaning and nature of language",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonology and tone in Efik, a syllable in Efik refers to",
+   "o": [
+    "the changing of a sound to resemble a neighbouring one",
+    "the smallest sound unit that distinguishes meaning",
+    "the use of pitch to distinguish meaning",
+    "the unit of speech built around a vowel"
+   ],
+   "a": 3,
+   "s": "a syllable in Efik: the unit of speech built around a vowel. The other options describe tone, assimilation of sounds, a phoneme.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "the International Phonetic Alphabet, as used in engineering drawing, means",
+   "o": [
+    "the point in the mouth where a consonant is made",
+    "a speech sound made by partly or fully blocking the airflow",
+    "a sound made with air passing through the nose, such as m or n",
+    "the symbol system used to write the sounds of any language"
+   ],
+   "a": 3,
+   "s": "the International Phonetic Alphabet: the symbol system used to write the sounds of any language. The other options describe a nasal sound, a consonant in Efik, the place of articulation.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "agreement in grammar, as used in engineering drawing, means",
+   "o": [
+    "a sentence with a main clause and one or more subordinate clauses",
+    "a phrase built around a noun and its modifiers",
+    "a sentence with one independent clause",
+    "the matching of forms such as subject and verb"
+   ],
+   "a": 3,
+   "s": "agreement in grammar: the matching of forms such as subject and verb. The other options describe a noun phrase, a complex sentence, a simple sentence.",
+   "t": "Syntax of Efik sentences",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a bound morpheme.",
+   "o": [
+    "a morpheme that must attach to another to carry meaning",
+    "a morpheme that can stand alone as a word",
+    "an affix added at the end of a word",
+    "the smallest unit of meaning in a word"
+   ],
+   "a": 0,
+   "s": "a bound morpheme: a morpheme that must attach to another to carry meaning. The other options describe a free morpheme, a suffix, a morpheme.",
+   "t": "Morphology and word structure",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Phonology and tone in Efik, phonology refers to",
+   "o": [
+    "the study of how sounds function as a system in a language",
+    "the unit of speech built around a vowel",
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the smallest sound unit that distinguishes meaning"
+   ],
+   "a": 0,
+   "s": "phonology: the study of how sounds function as a system in a language. The other options describe a syllable in Efik, a minimal pair, a phoneme.",
+   "t": "Phonology and tone in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a vowel in Efik.",
+   "o": [
+    "the study of the sounds of speech, how they are made and heard",
+    "the point in the mouth where a consonant is made",
+    "a speech sound made by partly or fully blocking the airflow",
+    "a speech sound made without blocking the flow of air"
+   ],
+   "a": 3,
+   "s": "a vowel in Efik: a speech sound made without blocking the flow of air. The other options describe the place of articulation, a consonant in Efik, phonetics.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "semantics, as used in engineering drawing, means",
+   "o": [
+    "the use of one thing's name for another to suggest likeness",
+    "the study of meaning as shaped by context and use",
+    "the possession of several related meanings by one word",
+    "the study of meaning in language"
+   ],
+   "a": 3,
+   "s": "semantics: the study of meaning in language. The other options describe pragmatics, polysemy, a metaphor in language.",
+   "t": "Semantics and meaning in Efik",
+   "d": "simple"
+  },
+  {
+   "q": "the place of articulation is best described as",
+   "o": [
+    "a sound made with air passing through the nose, such as m or n",
+    "the point in the mouth where a consonant is made",
+    "the study of the sounds of speech, how they are made and heard",
+    "the way the airflow is modified in making a consonant"
+   ],
+   "a": 1,
+   "s": "the place of articulation: the point in the mouth where a consonant is made. The other options describe phonetics, a nasal sound, the manner of articulation.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes connotation?",
+   "o": [
+    "the study of meaning in language",
+    "the possession of several related meanings by one word",
+    "the associations a word carries beyond its literal meaning",
+    "the relation in which one word's meaning falls within another's"
+   ],
+   "a": 2,
+   "s": "connotation: the associations a word carries beyond its literal meaning. The other options describe semantics, polysemy, hyponymy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "polysemy, as used in engineering drawing, means",
+   "o": [
+    "the study of meaning in language",
+    "the study of meaning as shaped by context and use",
+    "the possession of several related meanings by one word",
+    "the direct, literal meaning of a word"
+   ],
+   "a": 2,
+   "s": "polysemy: the possession of several related meanings by one word. The other options describe pragmatics, denotation, semantics.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "a simple sentence, as used in engineering drawing, means",
+   "o": [
+    "a sentence with a main clause and one or more subordinate clauses",
+    "the study of how words are arranged into phrases and sentences",
+    "a sentence with one independent clause",
+    "the matching of forms such as subject and verb"
+   ],
+   "a": 2,
+   "s": "a simple sentence: a sentence with one independent clause. The other options describe a complex sentence, syntax, agreement in grammar.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Semantics and meaning in Efik, a metaphor in language refers to",
+   "o": [
+    "the relation in which one word's meaning falls within another's",
+    "the use of one thing's name for another to suggest likeness",
+    "the associations a word carries beyond its literal meaning",
+    "the study of meaning in language"
+   ],
+   "a": 1,
+   "s": "a metaphor in language: the use of one thing's name for another to suggest likeness. The other options describe semantics, connotation, hyponymy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "reduplication is best described as",
+   "o": [
+    "a morpheme that can stand alone as a word",
+    "an affix added at the beginning of a word",
+    "the repetition of a word or part of it to form a new meaning",
+    "the smallest unit of meaning in a word"
+   ],
+   "a": 2,
+   "s": "reduplication: the repetition of a word or part of it to form a new meaning. The other options describe a morpheme, a free morpheme, a prefix.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the arbitrariness of language?",
+   "o": [
+    "a system of symbols used by a community to communicate",
+    "the arrangement of language in levels such as sound, word and sentence",
+    "the scientific study of language and its structure",
+    "the lack of natural connection between a word and what it names"
+   ],
+   "a": 3,
+   "s": "the arbitrariness of language: the lack of natural connection between a word and what it names. The other options describe language as a system of systems, linguistics, language.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "a complex sentence is best described as",
+   "o": [
+    "the matching of forms such as subject and verb",
+    "a sentence with one independent clause",
+    "a sentence with a main clause and one or more subordinate clauses",
+    "a phrase built around a verb and its objects or complements"
+   ],
+   "a": 2,
+   "s": "a complex sentence: a sentence with a main clause and one or more subordinate clauses. The other options describe a simple sentence, a verb phrase, agreement in grammar.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "tone is best described as",
+   "o": [
+    "the changing of a sound to resemble a neighbouring one",
+    "the smallest sound unit that distinguishes meaning",
+    "the use of pitch to distinguish meaning",
+    "a language in which pitch patterns carry meaning"
+   ],
+   "a": 2,
+   "s": "tone: the use of pitch to distinguish meaning. The other options describe a tone language, assimilation of sounds, a phoneme.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "a verb phrase is best described as",
+   "o": [
+    "the matching of forms such as subject and verb",
+    "a phrase built around a verb and its objects or complements",
+    "a phrase built around a noun and its modifiers",
+    "the study of how words are arranged into phrases and sentences"
+   ],
+   "a": 1,
+   "s": "a verb phrase: a phrase built around a verb and its objects or complements. The other options describe agreement in grammar, syntax, a noun phrase.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes morphology?",
+   "o": [
+    "an affix added at the beginning of a word",
+    "an affix added at the end of a word",
+    "the study of the structure and formation of words",
+    "the smallest unit of meaning in a word"
+   ],
+   "a": 2,
+   "s": "morphology: the study of the structure and formation of words. The other options describe a morpheme, a suffix, a prefix.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "discreteness in language, as used in engineering drawing, means",
+   "o": [
+    "the building of utterances from separate units such as sounds and words",
+    "a system of symbols used by a community to communicate",
+    "the lack of natural connection between a word and what it names",
+    "the arrangement of language in levels such as sound, word and sentence"
+   ],
+   "a": 0,
+   "s": "discreteness in language: the building of utterances from separate units such as sounds and words. The other options describe language as a system of systems, the arbitrariness of language, language.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Syntax of Efik sentences, a complex sentence refers to",
+   "o": [
+    "a sentence with a main clause and one or more subordinate clauses",
+    "the sequence in which subject, verb and object appear",
+    "the matching of forms such as subject and verb",
+    "a sentence with one independent clause"
+   ],
+   "a": 0,
+   "s": "a complex sentence: a sentence with a main clause and one or more subordinate clauses. The other options describe agreement in grammar, word order in Efik, a simple sentence.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Semantics and meaning in Efik, connotation refers to",
+   "o": [
+    "the possession of several related meanings by one word",
+    "the study of meaning as shaped by context and use",
+    "the associations a word carries beyond its literal meaning",
+    "the direct, literal meaning of a word"
+   ],
+   "a": 2,
+   "s": "connotation: the associations a word carries beyond its literal meaning. The other options describe pragmatics, denotation, polysemy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "tone, as used in engineering drawing, means",
+   "o": [
+    "the unit of speech built around a vowel",
+    "the use of pitch to distinguish meaning",
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "a language in which pitch patterns carry meaning"
+   ],
+   "a": 1,
+   "s": "tone: the use of pitch to distinguish meaning. The other options describe a tone language, a syllable in Efik, a minimal pair.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "the arbitrariness of language, as used in engineering drawing, means",
+   "o": [
+    "the group of people who share a language or variety",
+    "the lack of natural connection between a word and what it names",
+    "the arrangement of language in levels such as sound, word and sentence",
+    "a system of symbols used by a community to communicate"
+   ],
+   "a": 1,
+   "s": "the arbitrariness of language: the lack of natural connection between a word and what it names. The other options describe language, speech community, language as a system of systems.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "language as a system of systems is best described as",
+   "o": [
+    "the scientific study of language and its structure",
+    "the lack of natural connection between a word and what it names",
+    "the arrangement of language in levels such as sound, word and sentence",
+    "the building of utterances from separate units such as sounds and words"
+   ],
+   "a": 2,
+   "s": "language as a system of systems: the arrangement of language in levels such as sound, word and sentence. The other options describe the arbitrariness of language, discreteness in language, linguistics.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "a metaphor in language is best described as",
+   "o": [
+    "the study of meaning as shaped by context and use",
+    "the use of one thing's name for another to suggest likeness",
+    "the direct, literal meaning of a word",
+    "the relation in which one word's meaning falls within another's"
+   ],
+   "a": 1,
+   "s": "a metaphor in language: the use of one thing's name for another to suggest likeness. The other options describe denotation, pragmatics, hyponymy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a nasal sound.",
+   "o": [
+    "a sound made with air passing through the nose, such as m or n",
+    "a speech sound made without blocking the flow of air",
+    "the study of the sounds of speech, how they are made and heard",
+    "the way the airflow is modified in making a consonant"
+   ],
+   "a": 0,
+   "s": "a nasal sound: a sound made with air passing through the nose, such as m or n. The other options describe phonetics, the manner of articulation, a vowel in Efik.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains assimilation of sounds.",
+   "o": [
+    "the smallest sound unit that distinguishes meaning",
+    "a language in which pitch patterns carry meaning",
+    "the use of pitch to distinguish meaning",
+    "the changing of a sound to resemble a neighbouring one"
+   ],
+   "a": 3,
+   "s": "assimilation of sounds: the changing of a sound to resemble a neighbouring one. The other options describe tone, a phoneme, a tone language.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "the place of articulation, as used in engineering drawing, means",
+   "o": [
+    "the symbol system used to write the sounds of any language",
+    "a sound made with air passing through the nose, such as m or n",
+    "the point in the mouth where a consonant is made",
+    "a speech sound made by partly or fully blocking the airflow"
+   ],
+   "a": 2,
+   "s": "the place of articulation: the point in the mouth where a consonant is made. The other options describe a nasal sound, a consonant in Efik, the International Phonetic Alphabet.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "language, as used in engineering drawing, means",
+   "o": [
+    "the ability to produce and understand sentences never heard before",
+    "the group of people who share a language or variety",
+    "a system of symbols used by a community to communicate",
+    "the lack of natural connection between a word and what it names"
+   ],
+   "a": 2,
+   "s": "language: a system of symbols used by a community to communicate. The other options describe productivity of language, speech community, the arbitrariness of language.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a prefix.",
+   "o": [
+    "an affix added at the end of a word",
+    "the smallest unit of meaning in a word",
+    "an affix added at the beginning of a word",
+    "the study of the structure and formation of words"
+   ],
+   "a": 2,
+   "s": "a prefix: an affix added at the beginning of a word. The other options describe morphology, a morpheme, a suffix.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "phonology, as used in engineering drawing, means",
+   "o": [
+    "the use of pitch to distinguish meaning",
+    "a language in which pitch patterns carry meaning",
+    "two words differing in one sound only, which shows that sound is meaningful",
+    "the study of how sounds function as a system in a language"
+   ],
+   "a": 3,
+   "s": "phonology: the study of how sounds function as a system in a language. The other options describe a tone language, tone, a minimal pair.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a simple sentence.",
+   "o": [
+    "a phrase built around a noun and its modifiers",
+    "a sentence with one independent clause",
+    "the matching of forms such as subject and verb",
+    "the study of how words are arranged into phrases and sentences"
+   ],
+   "a": 1,
+   "s": "a simple sentence: a sentence with one independent clause. The other options describe syntax, a noun phrase, agreement in grammar.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains language as a system of systems.",
+   "o": [
+    "the arrangement of language in levels such as sound, word and sentence",
+    "the group of people who share a language or variety",
+    "the scientific study of language and its structure",
+    "a system of symbols used by a community to communicate"
+   ],
+   "a": 0,
+   "s": "language as a system of systems: the arrangement of language in levels such as sound, word and sentence. The other options describe speech community, linguistics, language.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "language is best described as",
+   "o": [
+    "the lack of natural connection between a word and what it names",
+    "the ability to produce and understand sentences never heard before",
+    "a system of symbols used by a community to communicate",
+    "the scientific study of language and its structure"
+   ],
+   "a": 2,
+   "s": "language: a system of symbols used by a community to communicate. The other options describe the arbitrariness of language, productivity of language, linguistics.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Semantics and meaning in Efik, denotation refers to",
+   "o": [
+    "the associations a word carries beyond its literal meaning",
+    "the direct, literal meaning of a word",
+    "the study of meaning as shaped by context and use",
+    "the study of meaning in language"
+   ],
+   "a": 1,
+   "s": "denotation: the direct, literal meaning of a word. The other options describe connotation, pragmatics, semantics.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains word formation by compounding.",
+   "o": [
+    "the building of a new word by joining existing words",
+    "the smallest unit of meaning in a word",
+    "an affix added at the end of a word",
+    "a morpheme that must attach to another to carry meaning"
+   ],
+   "a": 0,
+   "s": "word formation by compounding: the building of a new word by joining existing words. The other options describe a bound morpheme, a morpheme, a suffix.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a consonant in Efik?",
+   "o": [
+    "a speech sound made by partly or fully blocking the airflow",
+    "the symbol system used to write the sounds of any language",
+    "the point in the mouth where a consonant is made",
+    "the way the airflow is modified in making a consonant"
+   ],
+   "a": 0,
+   "s": "a consonant in Efik: a speech sound made by partly or fully blocking the airflow. The other options describe the International Phonetic Alphabet, the manner of articulation, the place of articulation.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the place of articulation.",
+   "o": [
+    "a speech sound made without blocking the flow of air",
+    "a sound made with air passing through the nose, such as m or n",
+    "the point in the mouth where a consonant is made",
+    "the way the airflow is modified in making a consonant"
+   ],
+   "a": 2,
+   "s": "the place of articulation: the point in the mouth where a consonant is made. The other options describe a vowel in Efik, a nasal sound, the manner of articulation.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains reduplication.",
+   "o": [
+    "the repetition of a word or part of it to form a new meaning",
+    "a morpheme that must attach to another to carry meaning",
+    "an affix added at the end of a word",
+    "the smallest unit of meaning in a word"
+   ],
+   "a": 0,
+   "s": "reduplication: the repetition of a word or part of it to form a new meaning. The other options describe a morpheme, a bound morpheme, a suffix.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines linguistics.",
+   "o": [
+    "the lack of natural connection between a word and what it names",
+    "the ability to produce and understand sentences never heard before",
+    "the scientific study of language and its structure",
+    "the group of people who share a language or variety"
+   ],
+   "a": 2,
+   "s": "linguistics: the scientific study of language and its structure. The other options describe the arbitrariness of language, productivity of language, speech community.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the arbitrariness of language.",
+   "o": [
+    "the building of utterances from separate units such as sounds and words",
+    "the scientific study of language and its structure",
+    "the lack of natural connection between a word and what it names",
+    "the arrangement of language in levels such as sound, word and sentence"
+   ],
+   "a": 2,
+   "s": "the arbitrariness of language: the lack of natural connection between a word and what it names. The other options describe discreteness in language, linguistics, language as a system of systems.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains speech community.",
+   "o": [
+    "a system of symbols used by a community to communicate",
+    "the lack of natural connection between a word and what it names",
+    "the group of people who share a language or variety",
+    "the arrangement of language in levels such as sound, word and sentence"
+   ],
+   "a": 2,
+   "s": "speech community: the group of people who share a language or variety. The other options describe language as a system of systems, language, the arbitrariness of language.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "hyponymy is best described as",
+   "o": [
+    "the direct, literal meaning of a word",
+    "the associations a word carries beyond its literal meaning",
+    "the relation in which one word's meaning falls within another's",
+    "the possession of several related meanings by one word"
+   ],
+   "a": 2,
+   "s": "hyponymy: the relation in which one word's meaning falls within another's. The other options describe polysemy, denotation, connotation.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains hyponymy.",
+   "o": [
+    "the possession of several related meanings by one word",
+    "the study of meaning in language",
+    "the use of one thing's name for another to suggest likeness",
+    "the relation in which one word's meaning falls within another's"
+   ],
+   "a": 3,
+   "s": "hyponymy: the relation in which one word's meaning falls within another's. The other options describe semantics, a metaphor in language, polysemy.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a vowel in Efik?",
+   "o": [
+    "the symbol system used to write the sounds of any language",
+    "the study of the sounds of speech, how they are made and heard",
+    "a speech sound made by partly or fully blocking the airflow",
+    "a speech sound made without blocking the flow of air"
+   ],
+   "a": 3,
+   "s": "a vowel in Efik: a speech sound made without blocking the flow of air. The other options describe phonetics, a consonant in Efik, the International Phonetic Alphabet.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a suffix?",
+   "o": [
+    "the smallest unit of meaning in a word",
+    "the study of the structure and formation of words",
+    "a morpheme that must attach to another to carry meaning",
+    "an affix added at the end of a word"
+   ],
+   "a": 3,
+   "s": "a suffix: an affix added at the end of a word. The other options describe a bound morpheme, a morpheme, morphology.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "productivity of language, as used in engineering drawing, means",
+   "o": [
+    "the group of people who share a language or variety",
+    "the ability to produce and understand sentences never heard before",
+    "the lack of natural connection between a word and what it names",
+    "a system of symbols used by a community to communicate"
+   ],
+   "a": 1,
+   "s": "productivity of language: the ability to produce and understand sentences never heard before. The other options describe language, the arbitrariness of language, speech community.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a consonant in Efik.",
+   "o": [
+    "the symbol system used to write the sounds of any language",
+    "a speech sound made without blocking the flow of air",
+    "a sound made with air passing through the nose, such as m or n",
+    "a speech sound made by partly or fully blocking the airflow"
+   ],
+   "a": 3,
+   "s": "a consonant in Efik: a speech sound made by partly or fully blocking the airflow. The other options describe a vowel in Efik, a nasal sound, the International Phonetic Alphabet.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "a morpheme, as used in engineering drawing, means",
+   "o": [
+    "the study of the structure and formation of words",
+    "an affix added at the end of a word",
+    "the smallest unit of meaning in a word",
+    "the repetition of a word or part of it to form a new meaning"
+   ],
+   "a": 2,
+   "s": "a morpheme: the smallest unit of meaning in a word. The other options describe reduplication, morphology, a suffix.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a phoneme?",
+   "o": [
+    "the study of how sounds function as a system in a language",
+    "the unit of speech built around a vowel",
+    "the smallest sound unit that distinguishes meaning",
+    "two words differing in one sound only, which shows that sound is meaningful"
+   ],
+   "a": 2,
+   "s": "a phoneme: the smallest sound unit that distinguishes meaning. The other options describe phonology, a syllable in Efik, a minimal pair.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes phonetics?",
+   "o": [
+    "the symbol system used to write the sounds of any language",
+    "a sound made with air passing through the nose, such as m or n",
+    "a speech sound made without blocking the flow of air",
+    "the study of the sounds of speech, how they are made and heard"
+   ],
+   "a": 3,
+   "s": "phonetics: the study of the sounds of speech, how they are made and heard. The other options describe the International Phonetic Alphabet, a vowel in Efik, a nasal sound.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the study of meaning in language.",
+   "o": [
+    "denotation",
+    "semantics",
+    "polysemy",
+    "pragmatics"
+   ],
+   "a": 1,
+   "s": "semantics: the study of meaning in language.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the symbol system used to write the sounds of any language.",
+   "o": [
+    "the place of articulation",
+    "a nasal sound",
+    "phonetics",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 3,
+   "s": "the International Phonetic Alphabet: the symbol system used to write the sounds of any language.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the lack of natural connection between a word and what it names”",
+   "o": [
+    "discreteness in language",
+    "the arbitrariness of language",
+    "linguistics",
+    "language"
+   ],
+   "a": 1,
+   "s": "the arbitrariness of language: the lack of natural connection between a word and what it names.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "“two words differing in one sound only, which shows that sound is meaningful” is the definition of",
+   "o": [
+    "tone",
+    "a minimal pair",
+    "a tone language",
+    "assimilation of sounds"
+   ],
+   "a": 1,
+   "s": "a minimal pair: two words differing in one sound only, which shows that sound is meaningful.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "“a sentence with a main clause and one or more subordinate clauses” is the definition of",
+   "o": [
+    "a noun phrase",
+    "a complex sentence",
+    "word order in Efik",
+    "a simple sentence"
+   ],
+   "a": 1,
+   "s": "a complex sentence: a sentence with a main clause and one or more subordinate clauses.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "“the study of meaning in language” is the definition of",
+   "o": [
+    "polysemy",
+    "hyponymy",
+    "pragmatics",
+    "semantics"
+   ],
+   "a": 3,
+   "s": "semantics: the study of meaning in language.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the possession of several related meanings by one word”",
+   "o": [
+    "connotation",
+    "hyponymy",
+    "a metaphor in language",
+    "polysemy"
+   ],
+   "a": 3,
+   "s": "polysemy: the possession of several related meanings by one word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the unit of speech built around a vowel.",
+   "o": [
+    "tone",
+    "a phoneme",
+    "a tone language",
+    "a syllable in Efik"
+   ],
+   "a": 3,
+   "s": "a syllable in Efik: the unit of speech built around a vowel.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "“the scientific study of language and its structure” is the definition of",
+   "o": [
+    "discreteness in language",
+    "language as a system of systems",
+    "linguistics",
+    "productivity of language"
+   ],
+   "a": 2,
+   "s": "linguistics: the scientific study of language and its structure.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a language in which pitch patterns carry meaning”",
+   "o": [
+    "a phoneme",
+    "a syllable in Efik",
+    "phonology",
+    "a tone language"
+   ],
+   "a": 3,
+   "s": "a tone language: a language in which pitch patterns carry meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means two words differing in one sound only, which shows that sound is meaningful?",
+   "o": [
+    "tone",
+    "a minimal pair",
+    "phonology",
+    "a phoneme"
+   ],
+   "a": 1,
+   "s": "a minimal pair: two words differing in one sound only, which shows that sound is meaningful.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "“a phrase built around a noun and its modifiers” is the definition of",
+   "o": [
+    "a complex sentence",
+    "a simple sentence",
+    "syntax",
+    "a noun phrase"
+   ],
+   "a": 3,
+   "s": "a noun phrase: a phrase built around a noun and its modifiers.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the study of how words are arranged into phrases and sentences” describes which of the following?",
+   "o": [
+    "word order in Efik",
+    "syntax",
+    "a verb phrase",
+    "a simple sentence"
+   ],
+   "a": 1,
+   "s": "syntax: the study of how words are arranged into phrases and sentences.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the associations a word carries beyond its literal meaning?",
+   "o": [
+    "denotation",
+    "pragmatics",
+    "a metaphor in language",
+    "connotation"
+   ],
+   "a": 3,
+   "s": "connotation: the associations a word carries beyond its literal meaning.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a morpheme that must attach to another to carry meaning?",
+   "o": [
+    "morphology",
+    "a morpheme",
+    "a bound morpheme",
+    "a suffix"
+   ],
+   "a": 2,
+   "s": "a bound morpheme: a morpheme that must attach to another to carry meaning.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a speech sound made without blocking the flow of air” describes which of the following?",
+   "o": [
+    "the International Phonetic Alphabet",
+    "a consonant in Efik",
+    "a vowel in Efik",
+    "a nasal sound"
+   ],
+   "a": 2,
+   "s": "a vowel in Efik: a speech sound made without blocking the flow of air.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the use of pitch to distinguish meaning” describes which of the following?",
+   "o": [
+    "assimilation of sounds",
+    "a phoneme",
+    "tone",
+    "a minimal pair"
+   ],
+   "a": 2,
+   "s": "tone: the use of pitch to distinguish meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the smallest sound unit that distinguishes meaning.",
+   "o": [
+    "phonology",
+    "tone",
+    "a tone language",
+    "a phoneme"
+   ],
+   "a": 3,
+   "s": "a phoneme: the smallest sound unit that distinguishes meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sound made with air passing through the nose, such as m or n”",
+   "o": [
+    "a vowel in Efik",
+    "the place of articulation",
+    "a nasal sound",
+    "a consonant in Efik"
+   ],
+   "a": 2,
+   "s": "a nasal sound: a sound made with air passing through the nose, such as m or n.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the direct, literal meaning of a word”",
+   "o": [
+    "semantics",
+    "denotation",
+    "hyponymy",
+    "polysemy"
+   ],
+   "a": 1,
+   "s": "denotation: the direct, literal meaning of a word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the smallest unit of meaning in a word”",
+   "o": [
+    "reduplication",
+    "a suffix",
+    "a bound morpheme",
+    "a morpheme"
+   ],
+   "a": 3,
+   "s": "a morpheme: the smallest unit of meaning in a word.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sentence with one independent clause”",
+   "o": [
+    "a simple sentence",
+    "a complex sentence",
+    "syntax",
+    "agreement in grammar"
+   ],
+   "a": 0,
+   "s": "a simple sentence: a sentence with one independent clause.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the smallest sound unit that distinguishes meaning?",
+   "o": [
+    "a phoneme",
+    "a tone language",
+    "phonology",
+    "tone"
+   ],
+   "a": 0,
+   "s": "a phoneme: the smallest sound unit that distinguishes meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the lack of natural connection between a word and what it names.",
+   "o": [
+    "language",
+    "discreteness in language",
+    "language as a system of systems",
+    "the arbitrariness of language"
+   ],
+   "a": 3,
+   "s": "the arbitrariness of language: the lack of natural connection between a word and what it names.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the possession of several related meanings by one word” describes which of the following?",
+   "o": [
+    "hyponymy",
+    "pragmatics",
+    "polysemy",
+    "semantics"
+   ],
+   "a": 2,
+   "s": "polysemy: the possession of several related meanings by one word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an affix added at the end of a word”",
+   "o": [
+    "a suffix",
+    "a free morpheme",
+    "a morpheme",
+    "a bound morpheme"
+   ],
+   "a": 0,
+   "s": "a suffix: an affix added at the end of a word.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "“the study of meaning as shaped by context and use” is the definition of",
+   "o": [
+    "hyponymy",
+    "polysemy",
+    "connotation",
+    "pragmatics"
+   ],
+   "a": 3,
+   "s": "pragmatics: the study of meaning as shaped by context and use.",
+   "t": "Semantics and meaning in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the arrangement of language in levels such as sound, word and sentence” describes which of the following?",
+   "o": [
+    "the arbitrariness of language",
+    "productivity of language",
+    "language as a system of systems",
+    "linguistics"
+   ],
+   "a": 2,
+   "s": "language as a system of systems: the arrangement of language in levels such as sound, word and sentence.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a morpheme that must attach to another to carry meaning”",
+   "o": [
+    "a suffix",
+    "a bound morpheme",
+    "a free morpheme",
+    "a morpheme"
+   ],
+   "a": 1,
+   "s": "a bound morpheme: a morpheme that must attach to another to carry meaning.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "“the point in the mouth where a consonant is made” is the definition of",
+   "o": [
+    "the International Phonetic Alphabet",
+    "phonetics",
+    "a consonant in Efik",
+    "the place of articulation"
+   ],
+   "a": 3,
+   "s": "the place of articulation: the point in the mouth where a consonant is made.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the smallest sound unit that distinguishes meaning” describes which of the following?",
+   "o": [
+    "phonology",
+    "a syllable in Efik",
+    "a minimal pair",
+    "a phoneme"
+   ],
+   "a": 3,
+   "s": "a phoneme: the smallest sound unit that distinguishes meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "“an affix added at the beginning of a word” is the definition of",
+   "o": [
+    "reduplication",
+    "morphology",
+    "a bound morpheme",
+    "a prefix"
+   ],
+   "a": 3,
+   "s": "a prefix: an affix added at the beginning of a word.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a sentence with a main clause and one or more subordinate clauses?",
+   "o": [
+    "a complex sentence",
+    "syntax",
+    "word order in Efik",
+    "a verb phrase"
+   ],
+   "a": 0,
+   "s": "a complex sentence: a sentence with a main clause and one or more subordinate clauses.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the use of pitch to distinguish meaning.",
+   "o": [
+    "tone",
+    "assimilation of sounds",
+    "a minimal pair",
+    "a syllable in Efik"
+   ],
+   "a": 0,
+   "s": "tone: the use of pitch to distinguish meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the study of the structure and formation of words” describes which of the following?",
+   "o": [
+    "reduplication",
+    "morphology",
+    "a morpheme",
+    "a suffix"
+   ],
+   "a": 1,
+   "s": "morphology: the study of the structure and formation of words.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of how words are arranged into phrases and sentences”",
+   "o": [
+    "syntax",
+    "a simple sentence",
+    "a verb phrase",
+    "word order in Efik"
+   ],
+   "a": 0,
+   "s": "syntax: the study of how words are arranged into phrases and sentences.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "“the matching of forms such as subject and verb” is the definition of",
+   "o": [
+    "a verb phrase",
+    "agreement in grammar",
+    "a simple sentence",
+    "a complex sentence"
+   ],
+   "a": 1,
+   "s": "agreement in grammar: the matching of forms such as subject and verb.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a sentence with one independent clause?",
+   "o": [
+    "word order in Efik",
+    "a verb phrase",
+    "syntax",
+    "a simple sentence"
+   ],
+   "a": 3,
+   "s": "a simple sentence: a sentence with one independent clause.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the way the airflow is modified in making a consonant?",
+   "o": [
+    "the manner of articulation",
+    "a nasal sound",
+    "a vowel in Efik",
+    "a consonant in Efik"
+   ],
+   "a": 0,
+   "s": "the manner of articulation: the way the airflow is modified in making a consonant.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the arrangement of language in levels such as sound, word and sentence.",
+   "o": [
+    "language",
+    "linguistics",
+    "language as a system of systems",
+    "discreteness in language"
+   ],
+   "a": 2,
+   "s": "language as a system of systems: the arrangement of language in levels such as sound, word and sentence.",
+   "t": "Meaning and nature of language",
+   "d": "medium"
+  },
+  {
+   "q": "“a morpheme that can stand alone as a word” is the definition of",
+   "o": [
+    "a suffix",
+    "a prefix",
+    "reduplication",
+    "a free morpheme"
+   ],
+   "a": 3,
+   "s": "a free morpheme: a morpheme that can stand alone as a word.",
+   "t": "Morphology and word structure",
+   "d": "medium"
+  },
+  {
+   "q": "“the study of how sounds function as a system in a language” is the definition of",
+   "o": [
+    "phonology",
+    "a phoneme",
+    "assimilation of sounds",
+    "a minimal pair"
+   ],
+   "a": 0,
+   "s": "phonology: the study of how sounds function as a system in a language.",
+   "t": "Phonology and tone in Efik",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a sentence with a main clause and one or more subordinate clauses.",
+   "o": [
+    "word order in Efik",
+    "syntax",
+    "a complex sentence",
+    "a noun phrase"
+   ],
+   "a": 2,
+   "s": "a complex sentence: a sentence with a main clause and one or more subordinate clauses.",
+   "t": "Syntax of Efik sentences",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the study of meaning as shaped by context and use” describes which of the following?",
+   "o": [
+    "pragmatics",
+    "polysemy",
+    "connotation",
+    "a metaphor in language"
+   ],
+   "a": 0,
+   "s": "pragmatics: the study of meaning as shaped by context and use.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the group of people who share a language or variety.",
+   "o": [
+    "the arbitrariness of language",
+    "speech community",
+    "productivity of language",
+    "language as a system of systems"
+   ],
+   "a": 1,
+   "s": "speech community: the group of people who share a language or variety.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the direct, literal meaning of a word.",
+   "o": [
+    "connotation",
+    "denotation",
+    "polysemy",
+    "hyponymy"
+   ],
+   "a": 1,
+   "s": "denotation: the direct, literal meaning of a word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the repetition of a word or part of it to form a new meaning.",
+   "o": [
+    "a suffix",
+    "reduplication",
+    "a prefix",
+    "a bound morpheme"
+   ],
+   "a": 1,
+   "s": "reduplication: the repetition of a word or part of it to form a new meaning.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a phrase built around a noun and its modifiers” describes which of the following?",
+   "o": [
+    "syntax",
+    "a complex sentence",
+    "a noun phrase",
+    "a simple sentence"
+   ],
+   "a": 2,
+   "s": "a noun phrase: a phrase built around a noun and its modifiers.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "“an affix added at the end of a word” is the definition of",
+   "o": [
+    "a suffix",
+    "a bound morpheme",
+    "morphology",
+    "a morpheme"
+   ],
+   "a": 0,
+   "s": "a suffix: an affix added at the end of a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the changing of a sound to resemble a neighbouring one?",
+   "o": [
+    "assimilation of sounds",
+    "a tone language",
+    "a syllable in Efik",
+    "tone"
+   ],
+   "a": 0,
+   "s": "assimilation of sounds: the changing of a sound to resemble a neighbouring one.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "“the study of the structure and formation of words” is the definition of",
+   "o": [
+    "a bound morpheme",
+    "a free morpheme",
+    "morphology",
+    "a suffix"
+   ],
+   "a": 2,
+   "s": "morphology: the study of the structure and formation of words.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "“the direct, literal meaning of a word” is the definition of",
+   "o": [
+    "polysemy",
+    "denotation",
+    "pragmatics",
+    "semantics"
+   ],
+   "a": 1,
+   "s": "denotation: the direct, literal meaning of a word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a morpheme that can stand alone as a word.",
+   "o": [
+    "morphology",
+    "a free morpheme",
+    "a bound morpheme",
+    "reduplication"
+   ],
+   "a": 1,
+   "s": "a free morpheme: a morpheme that can stand alone as a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "“the repetition of a word or part of it to form a new meaning” is the definition of",
+   "o": [
+    "a morpheme",
+    "reduplication",
+    "a bound morpheme",
+    "a suffix"
+   ],
+   "a": 1,
+   "s": "reduplication: the repetition of a word or part of it to form a new meaning.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of one thing's name for another to suggest likeness” is the definition of",
+   "o": [
+    "connotation",
+    "pragmatics",
+    "a metaphor in language",
+    "hyponymy"
+   ],
+   "a": 2,
+   "s": "a metaphor in language: the use of one thing's name for another to suggest likeness.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the matching of forms such as subject and verb?",
+   "o": [
+    "agreement in grammar",
+    "a noun phrase",
+    "a simple sentence",
+    "word order in Efik"
+   ],
+   "a": 0,
+   "s": "agreement in grammar: the matching of forms such as subject and verb.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the study of how sounds function as a system in a language.",
+   "o": [
+    "a phoneme",
+    "a minimal pair",
+    "tone",
+    "phonology"
+   ],
+   "a": 3,
+   "s": "phonology: the study of how sounds function as a system in a language.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of pitch to distinguish meaning” is the definition of",
+   "o": [
+    "assimilation of sounds",
+    "a tone language",
+    "tone",
+    "a phoneme"
+   ],
+   "a": 2,
+   "s": "tone: the use of pitch to distinguish meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "“a morpheme that must attach to another to carry meaning” is the definition of",
+   "o": [
+    "morphology",
+    "a morpheme",
+    "reduplication",
+    "a bound morpheme"
+   ],
+   "a": 3,
+   "s": "a bound morpheme: a morpheme that must attach to another to carry meaning.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the building of a new word by joining existing words” describes which of the following?",
+   "o": [
+    "a prefix",
+    "word formation by compounding",
+    "a free morpheme",
+    "morphology"
+   ],
+   "a": 1,
+   "s": "word formation by compounding: the building of a new word by joining existing words.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the associations a word carries beyond its literal meaning” describes which of the following?",
+   "o": [
+    "denotation",
+    "a metaphor in language",
+    "connotation",
+    "hyponymy"
+   ],
+   "a": 2,
+   "s": "connotation: the associations a word carries beyond its literal meaning.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a morpheme that can stand alone as a word”",
+   "o": [
+    "a morpheme",
+    "morphology",
+    "a free morpheme",
+    "reduplication"
+   ],
+   "a": 2,
+   "s": "a free morpheme: a morpheme that can stand alone as a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of meaning in language”",
+   "o": [
+    "denotation",
+    "connotation",
+    "semantics",
+    "pragmatics"
+   ],
+   "a": 2,
+   "s": "semantics: the study of meaning in language.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the point in the mouth where a consonant is made.",
+   "o": [
+    "the place of articulation",
+    "the manner of articulation",
+    "the International Phonetic Alphabet",
+    "a vowel in Efik"
+   ],
+   "a": 0,
+   "s": "the place of articulation: the point in the mouth where a consonant is made.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the smallest unit of meaning in a word.",
+   "o": [
+    "a suffix",
+    "reduplication",
+    "a morpheme",
+    "a prefix"
+   ],
+   "a": 2,
+   "s": "a morpheme: the smallest unit of meaning in a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the building of utterances from separate units such as sounds and words?",
+   "o": [
+    "the arbitrariness of language",
+    "discreteness in language",
+    "language",
+    "speech community"
+   ],
+   "a": 1,
+   "s": "discreteness in language: the building of utterances from separate units such as sounds and words.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a phrase built around a noun and its modifiers”",
+   "o": [
+    "a complex sentence",
+    "a noun phrase",
+    "word order in Efik",
+    "agreement in grammar"
+   ],
+   "a": 1,
+   "s": "a noun phrase: a phrase built around a noun and its modifiers.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a sentence with a main clause and one or more subordinate clauses” describes which of the following?",
+   "o": [
+    "a verb phrase",
+    "a complex sentence",
+    "word order in Efik",
+    "a simple sentence"
+   ],
+   "a": 1,
+   "s": "a complex sentence: a sentence with a main clause and one or more subordinate clauses.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of language in levels such as sound, word and sentence?",
+   "o": [
+    "language as a system of systems",
+    "discreteness in language",
+    "the arbitrariness of language",
+    "language"
+   ],
+   "a": 0,
+   "s": "language as a system of systems: the arrangement of language in levels such as sound, word and sentence.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the symbol system used to write the sounds of any language?",
+   "o": [
+    "the place of articulation",
+    "phonetics",
+    "a vowel in Efik",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 3,
+   "s": "the International Phonetic Alphabet: the symbol system used to write the sounds of any language.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the symbol system used to write the sounds of any language” describes which of the following?",
+   "o": [
+    "phonetics",
+    "a nasal sound",
+    "the place of articulation",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 3,
+   "s": "the International Phonetic Alphabet: the symbol system used to write the sounds of any language.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the study of meaning as shaped by context and use.",
+   "o": [
+    "denotation",
+    "connotation",
+    "semantics",
+    "pragmatics"
+   ],
+   "a": 3,
+   "s": "pragmatics: the study of meaning as shaped by context and use.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a phrase built around a noun and its modifiers.",
+   "o": [
+    "a noun phrase",
+    "a simple sentence",
+    "a verb phrase",
+    "word order in Efik"
+   ],
+   "a": 0,
+   "s": "a noun phrase: a phrase built around a noun and its modifiers.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the unit of speech built around a vowel” describes which of the following?",
+   "o": [
+    "assimilation of sounds",
+    "phonology",
+    "a syllable in Efik",
+    "tone"
+   ],
+   "a": 2,
+   "s": "a syllable in Efik: the unit of speech built around a vowel.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a sound made with air passing through the nose, such as m or n” describes which of the following?",
+   "o": [
+    "a nasal sound",
+    "phonetics",
+    "a consonant in Efik",
+    "the place of articulation"
+   ],
+   "a": 0,
+   "s": "a nasal sound: a sound made with air passing through the nose, such as m or n.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the study of how words are arranged into phrases and sentences.",
+   "o": [
+    "syntax",
+    "a complex sentence",
+    "word order in Efik",
+    "agreement in grammar"
+   ],
+   "a": 0,
+   "s": "syntax: the study of how words are arranged into phrases and sentences.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "“the building of utterances from separate units such as sounds and words” is the definition of",
+   "o": [
+    "discreteness in language",
+    "speech community",
+    "productivity of language",
+    "language"
+   ],
+   "a": 0,
+   "s": "discreteness in language: the building of utterances from separate units such as sounds and words.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the group of people who share a language or variety” describes which of the following?",
+   "o": [
+    "speech community",
+    "language as a system of systems",
+    "linguistics",
+    "language"
+   ],
+   "a": 0,
+   "s": "speech community: the group of people who share a language or variety.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a morpheme that must attach to another to carry meaning” describes which of the following?",
+   "o": [
+    "a suffix",
+    "morphology",
+    "a prefix",
+    "a bound morpheme"
+   ],
+   "a": 3,
+   "s": "a bound morpheme: a morpheme that must attach to another to carry meaning.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a speech sound made by partly or fully blocking the airflow.",
+   "o": [
+    "the manner of articulation",
+    "the place of articulation",
+    "phonetics",
+    "a consonant in Efik"
+   ],
+   "a": 3,
+   "s": "a consonant in Efik: a speech sound made by partly or fully blocking the airflow.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a morpheme that can stand alone as a word?",
+   "o": [
+    "a free morpheme",
+    "a prefix",
+    "reduplication",
+    "a suffix"
+   ],
+   "a": 0,
+   "s": "a free morpheme: a morpheme that can stand alone as a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the sequence in which subject, verb and object appear” describes which of the following?",
+   "o": [
+    "agreement in grammar",
+    "a verb phrase",
+    "word order in Efik",
+    "a complex sentence"
+   ],
+   "a": 2,
+   "s": "word order in Efik: the sequence in which subject, verb and object appear.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a sentence with one independent clause” describes which of the following?",
+   "o": [
+    "a verb phrase",
+    "a simple sentence",
+    "a complex sentence",
+    "a noun phrase"
+   ],
+   "a": 1,
+   "s": "a simple sentence: a sentence with one independent clause.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an affix added at the beginning of a word” describes which of the following?",
+   "o": [
+    "a morpheme",
+    "reduplication",
+    "morphology",
+    "a prefix"
+   ],
+   "a": 3,
+   "s": "a prefix: an affix added at the beginning of a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the way the airflow is modified in making a consonant”",
+   "o": [
+    "the International Phonetic Alphabet",
+    "the place of articulation",
+    "the manner of articulation",
+    "a vowel in Efik"
+   ],
+   "a": 2,
+   "s": "the manner of articulation: the way the airflow is modified in making a consonant.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of pitch to distinguish meaning”",
+   "o": [
+    "a phoneme",
+    "a syllable in Efik",
+    "a tone language",
+    "tone"
+   ],
+   "a": 3,
+   "s": "tone: the use of pitch to distinguish meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the study of the sounds of speech, how they are made and heard” describes which of the following?",
+   "o": [
+    "a nasal sound",
+    "a vowel in Efik",
+    "phonetics",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 2,
+   "s": "phonetics: the study of the sounds of speech, how they are made and heard.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the repetition of a word or part of it to form a new meaning” describes which of the following?",
+   "o": [
+    "a free morpheme",
+    "a morpheme",
+    "reduplication",
+    "a bound morpheme"
+   ],
+   "a": 2,
+   "s": "reduplication: the repetition of a word or part of it to form a new meaning.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a speech sound made without blocking the flow of air?",
+   "o": [
+    "the International Phonetic Alphabet",
+    "the manner of articulation",
+    "a vowel in Efik",
+    "a nasal sound"
+   ],
+   "a": 2,
+   "s": "a vowel in Efik: a speech sound made without blocking the flow of air.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability to produce and understand sentences never heard before”",
+   "o": [
+    "linguistics",
+    "the arbitrariness of language",
+    "language",
+    "productivity of language"
+   ],
+   "a": 3,
+   "s": "productivity of language: the ability to produce and understand sentences never heard before.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sentence with a main clause and one or more subordinate clauses”",
+   "o": [
+    "a simple sentence",
+    "agreement in grammar",
+    "a complex sentence",
+    "word order in Efik"
+   ],
+   "a": 2,
+   "s": "a complex sentence: a sentence with a main clause and one or more subordinate clauses.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the building of utterances from separate units such as sounds and words.",
+   "o": [
+    "discreteness in language",
+    "linguistics",
+    "language as a system of systems",
+    "the arbitrariness of language"
+   ],
+   "a": 0,
+   "s": "discreteness in language: the building of utterances from separate units such as sounds and words.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the building of a new word by joining existing words.",
+   "o": [
+    "a suffix",
+    "word formation by compounding",
+    "a morpheme",
+    "a bound morpheme"
+   ],
+   "a": 1,
+   "s": "word formation by compounding: the building of a new word by joining existing words.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "“the smallest unit of meaning in a word” is the definition of",
+   "o": [
+    "a prefix",
+    "a bound morpheme",
+    "a morpheme",
+    "a free morpheme"
+   ],
+   "a": 2,
+   "s": "a morpheme: the smallest unit of meaning in a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a language in which pitch patterns carry meaning.",
+   "o": [
+    "assimilation of sounds",
+    "a minimal pair",
+    "a phoneme",
+    "a tone language"
+   ],
+   "a": 3,
+   "s": "a tone language: a language in which pitch patterns carry meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of the sounds of speech, how they are made and heard”",
+   "o": [
+    "a consonant in Efik",
+    "phonetics",
+    "a nasal sound",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 1,
+   "s": "phonetics: the study of the sounds of speech, how they are made and heard.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the changing of a sound to resemble a neighbouring one.",
+   "o": [
+    "assimilation of sounds",
+    "a phoneme",
+    "phonology",
+    "a syllable in Efik"
+   ],
+   "a": 0,
+   "s": "assimilation of sounds: the changing of a sound to resemble a neighbouring one.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the building of utterances from separate units such as sounds and words” describes which of the following?",
+   "o": [
+    "productivity of language",
+    "discreteness in language",
+    "speech community",
+    "linguistics"
+   ],
+   "a": 1,
+   "s": "discreteness in language: the building of utterances from separate units such as sounds and words.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the associations a word carries beyond its literal meaning”",
+   "o": [
+    "denotation",
+    "hyponymy",
+    "pragmatics",
+    "connotation"
+   ],
+   "a": 3,
+   "s": "connotation: the associations a word carries beyond its literal meaning.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "“a speech sound made without blocking the flow of air” is the definition of",
+   "o": [
+    "the International Phonetic Alphabet",
+    "a nasal sound",
+    "a consonant in Efik",
+    "a vowel in Efik"
+   ],
+   "a": 3,
+   "s": "a vowel in Efik: a speech sound made without blocking the flow of air.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a phrase built around a verb and its objects or complements” describes which of the following?",
+   "o": [
+    "a verb phrase",
+    "syntax",
+    "a noun phrase",
+    "a simple sentence"
+   ],
+   "a": 0,
+   "s": "a verb phrase: a phrase built around a verb and its objects or complements.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "“the smallest sound unit that distinguishes meaning” is the definition of",
+   "o": [
+    "a minimal pair",
+    "tone",
+    "a phoneme",
+    "phonology"
+   ],
+   "a": 2,
+   "s": "a phoneme: the smallest sound unit that distinguishes meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the sequence in which subject, verb and object appear.",
+   "o": [
+    "syntax",
+    "word order in Efik",
+    "a verb phrase",
+    "agreement in grammar"
+   ],
+   "a": 1,
+   "s": "word order in Efik: the sequence in which subject, verb and object appear.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ability to produce and understand sentences never heard before” describes which of the following?",
+   "o": [
+    "the arbitrariness of language",
+    "discreteness in language",
+    "productivity of language",
+    "language as a system of systems"
+   ],
+   "a": 2,
+   "s": "productivity of language: the ability to produce and understand sentences never heard before.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the point in the mouth where a consonant is made” describes which of the following?",
+   "o": [
+    "the place of articulation",
+    "phonetics",
+    "a nasal sound",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 0,
+   "s": "the place of articulation: the point in the mouth where a consonant is made.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a speech sound made by partly or fully blocking the airflow?",
+   "o": [
+    "a consonant in Efik",
+    "the manner of articulation",
+    "the International Phonetic Alphabet",
+    "phonetics"
+   ],
+   "a": 0,
+   "s": "a consonant in Efik: a speech sound made by partly or fully blocking the airflow.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of language in levels such as sound, word and sentence”",
+   "o": [
+    "linguistics",
+    "discreteness in language",
+    "language as a system of systems",
+    "the arbitrariness of language"
+   ],
+   "a": 2,
+   "s": "language as a system of systems: the arrangement of language in levels such as sound, word and sentence.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an affix added at the end of a word?",
+   "o": [
+    "a bound morpheme",
+    "a prefix",
+    "a suffix",
+    "a morpheme"
+   ],
+   "a": 2,
+   "s": "a suffix: an affix added at the end of a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the relation in which one word's meaning falls within another's.",
+   "o": [
+    "denotation",
+    "a metaphor in language",
+    "hyponymy",
+    "semantics"
+   ],
+   "a": 2,
+   "s": "hyponymy: the relation in which one word's meaning falls within another's.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a system of symbols used by a community to communicate” describes which of the following?",
+   "o": [
+    "productivity of language",
+    "language",
+    "linguistics",
+    "discreteness in language"
+   ],
+   "a": 1,
+   "s": "language: a system of symbols used by a community to communicate.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the study of the structure and formation of words.",
+   "o": [
+    "a suffix",
+    "morphology",
+    "a free morpheme",
+    "a prefix"
+   ],
+   "a": 1,
+   "s": "morphology: the study of the structure and formation of words.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "“a speech sound made by partly or fully blocking the airflow” is the definition of",
+   "o": [
+    "the International Phonetic Alphabet",
+    "a vowel in Efik",
+    "the manner of articulation",
+    "a consonant in Efik"
+   ],
+   "a": 3,
+   "s": "a consonant in Efik: a speech sound made by partly or fully blocking the airflow.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the changing of a sound to resemble a neighbouring one” describes which of the following?",
+   "o": [
+    "assimilation of sounds",
+    "tone",
+    "a syllable in Efik",
+    "a minimal pair"
+   ],
+   "a": 0,
+   "s": "assimilation of sounds: the changing of a sound to resemble a neighbouring one.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the scientific study of language and its structure?",
+   "o": [
+    "linguistics",
+    "discreteness in language",
+    "speech community",
+    "language"
+   ],
+   "a": 0,
+   "s": "linguistics: the scientific study of language and its structure.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of how sounds function as a system in a language?",
+   "o": [
+    "tone",
+    "phonology",
+    "a phoneme",
+    "a minimal pair"
+   ],
+   "a": 1,
+   "s": "phonology: the study of how sounds function as a system in a language.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a phrase built around a noun and its modifiers?",
+   "o": [
+    "a simple sentence",
+    "a noun phrase",
+    "agreement in grammar",
+    "a verb phrase"
+   ],
+   "a": 1,
+   "s": "a noun phrase: a phrase built around a noun and its modifiers.",
+   "t": "Syntax of Efik sentences",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an affix added at the end of a word.",
+   "o": [
+    "reduplication",
+    "a suffix",
+    "a bound morpheme",
+    "a free morpheme"
+   ],
+   "a": 1,
+   "s": "a suffix: an affix added at the end of a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the possession of several related meanings by one word?",
+   "o": [
+    "denotation",
+    "a metaphor in language",
+    "polysemy",
+    "hyponymy"
+   ],
+   "a": 2,
+   "s": "polysemy: the possession of several related meanings by one word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a sound made with air passing through the nose, such as m or n?",
+   "o": [
+    "the place of articulation",
+    "phonetics",
+    "a consonant in Efik",
+    "a nasal sound"
+   ],
+   "a": 3,
+   "s": "a nasal sound: a sound made with air passing through the nose, such as m or n.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the study of the sounds of speech, how they are made and heard.",
+   "o": [
+    "a nasal sound",
+    "the place of articulation",
+    "phonetics",
+    "the manner of articulation"
+   ],
+   "a": 2,
+   "s": "phonetics: the study of the sounds of speech, how they are made and heard.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "“a system of symbols used by a community to communicate” is the definition of",
+   "o": [
+    "productivity of language",
+    "language",
+    "the arbitrariness of language",
+    "speech community"
+   ],
+   "a": 1,
+   "s": "language: a system of symbols used by a community to communicate.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a speech sound made without blocking the flow of air”",
+   "o": [
+    "a consonant in Efik",
+    "the manner of articulation",
+    "a vowel in Efik",
+    "a nasal sound"
+   ],
+   "a": 2,
+   "s": "a vowel in Efik: a speech sound made without blocking the flow of air.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the smallest unit of meaning in a word?",
+   "o": [
+    "a suffix",
+    "a morpheme",
+    "a prefix",
+    "a free morpheme"
+   ],
+   "a": 1,
+   "s": "a morpheme: the smallest unit of meaning in a word.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the building of a new word by joining existing words”",
+   "o": [
+    "a morpheme",
+    "word formation by compounding",
+    "a free morpheme",
+    "morphology"
+   ],
+   "a": 1,
+   "s": "word formation by compounding: the building of a new word by joining existing words.",
+   "t": "Morphology and word structure",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the use of one thing's name for another to suggest likeness” describes which of the following?",
+   "o": [
+    "semantics",
+    "hyponymy",
+    "a metaphor in language",
+    "denotation"
+   ],
+   "a": 2,
+   "s": "a metaphor in language: the use of one thing's name for another to suggest likeness.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of one thing's name for another to suggest likeness”",
+   "o": [
+    "polysemy",
+    "connotation",
+    "semantics",
+    "a metaphor in language"
+   ],
+   "a": 3,
+   "s": "a metaphor in language: the use of one thing's name for another to suggest likeness.",
+   "t": "Semantics and meaning in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of how sounds function as a system in a language”",
+   "o": [
+    "phonology",
+    "a phoneme",
+    "a tone language",
+    "tone"
+   ],
+   "a": 0,
+   "s": "phonology: the study of how sounds function as a system in a language.",
+   "t": "Phonology and tone in Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the building of utterances from separate units such as sounds and words”",
+   "o": [
+    "productivity of language",
+    "discreteness in language",
+    "linguistics",
+    "speech community"
+   ],
+   "a": 1,
+   "s": "discreteness in language: the building of utterances from separate units such as sounds and words.",
+   "t": "Meaning and nature of language",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a speech sound made without blocking the flow of air.",
+   "o": [
+    "a nasal sound",
+    "the place of articulation",
+    "a vowel in Efik",
+    "phonetics"
+   ],
+   "a": 2,
+   "s": "a vowel in Efik: a speech sound made without blocking the flow of air.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the smallest unit of meaning in a word” describes which of the following?",
+   "o": [
+    "a prefix",
+    "a free morpheme",
+    "morphology",
+    "a morpheme"
+   ],
+   "a": 3,
+   "s": "a morpheme: the smallest unit of meaning in a word.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the scientific study of language and its structure.",
+   "o": [
+    "speech community",
+    "language",
+    "productivity of language",
+    "linguistics"
+   ],
+   "a": 3,
+   "s": "linguistics: the scientific study of language and its structure.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the matching of forms such as subject and verb.",
+   "o": [
+    "word order in Efik",
+    "agreement in grammar",
+    "syntax",
+    "a complex sentence"
+   ],
+   "a": 1,
+   "s": "agreement in grammar: the matching of forms such as subject and verb.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the arrangement of language in levels such as sound, word and sentence” is the definition of",
+   "o": [
+    "linguistics",
+    "language",
+    "language as a system of systems",
+    "the arbitrariness of language"
+   ],
+   "a": 2,
+   "s": "language as a system of systems: the arrangement of language in levels such as sound, word and sentence.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a language in which pitch patterns carry meaning” is the definition of",
+   "o": [
+    "tone",
+    "a syllable in Efik",
+    "phonology",
+    "a tone language"
+   ],
+   "a": 3,
+   "s": "a tone language: a language in which pitch patterns carry meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the lack of natural connection between a word and what it names” is the definition of",
+   "o": [
+    "linguistics",
+    "the arbitrariness of language",
+    "productivity of language",
+    "language as a system of systems"
+   ],
+   "a": 1,
+   "s": "the arbitrariness of language: the lack of natural connection between a word and what it names.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the repetition of a word or part of it to form a new meaning?",
+   "o": [
+    "a bound morpheme",
+    "a morpheme",
+    "a free morpheme",
+    "reduplication"
+   ],
+   "a": 3,
+   "s": "reduplication: the repetition of a word or part of it to form a new meaning.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the study of the sounds of speech, how they are made and heard” is the definition of",
+   "o": [
+    "the manner of articulation",
+    "a vowel in Efik",
+    "phonetics",
+    "a consonant in Efik"
+   ],
+   "a": 2,
+   "s": "phonetics: the study of the sounds of speech, how they are made and heard.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the way the airflow is modified in making a consonant” is the definition of",
+   "o": [
+    "the manner of articulation",
+    "a nasal sound",
+    "the place of articulation",
+    "a vowel in Efik"
+   ],
+   "a": 0,
+   "s": "the manner of articulation: the way the airflow is modified in making a consonant.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability to produce and understand sentences never heard before?",
+   "o": [
+    "language as a system of systems",
+    "linguistics",
+    "the arbitrariness of language",
+    "productivity of language"
+   ],
+   "a": 3,
+   "s": "productivity of language: the ability to produce and understand sentences never heard before.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the repetition of a word or part of it to form a new meaning”",
+   "o": [
+    "a morpheme",
+    "a bound morpheme",
+    "a free morpheme",
+    "reduplication"
+   ],
+   "a": 3,
+   "s": "reduplication: the repetition of a word or part of it to form a new meaning.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “two words differing in one sound only, which shows that sound is meaningful”",
+   "o": [
+    "a minimal pair",
+    "phonology",
+    "a phoneme",
+    "assimilation of sounds"
+   ],
+   "a": 0,
+   "s": "a minimal pair: two words differing in one sound only, which shows that sound is meaningful.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a speech sound made by partly or fully blocking the airflow”",
+   "o": [
+    "phonetics",
+    "the manner of articulation",
+    "the place of articulation",
+    "a consonant in Efik"
+   ],
+   "a": 3,
+   "s": "a consonant in Efik: a speech sound made by partly or fully blocking the airflow.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the relation in which one word's meaning falls within another's” is the definition of",
+   "o": [
+    "semantics",
+    "a metaphor in language",
+    "hyponymy",
+    "polysemy"
+   ],
+   "a": 2,
+   "s": "hyponymy: the relation in which one word's meaning falls within another's.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a sentence with one independent clause” is the definition of",
+   "o": [
+    "a noun phrase",
+    "a verb phrase",
+    "syntax",
+    "a simple sentence"
+   ],
+   "a": 3,
+   "s": "a simple sentence: a sentence with one independent clause.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the way the airflow is modified in making a consonant” describes which of the following?",
+   "o": [
+    "a vowel in Efik",
+    "phonetics",
+    "the place of articulation",
+    "the manner of articulation"
+   ],
+   "a": 3,
+   "s": "the manner of articulation: the way the airflow is modified in making a consonant.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the use of one thing's name for another to suggest likeness.",
+   "o": [
+    "semantics",
+    "connotation",
+    "denotation",
+    "a metaphor in language"
+   ],
+   "a": 3,
+   "s": "a metaphor in language: the use of one thing's name for another to suggest likeness.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the study of how sounds function as a system in a language” describes which of the following?",
+   "o": [
+    "tone",
+    "phonology",
+    "assimilation of sounds",
+    "a minimal pair"
+   ],
+   "a": 1,
+   "s": "phonology: the study of how sounds function as a system in a language.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the building of a new word by joining existing words” is the definition of",
+   "o": [
+    "a free morpheme",
+    "a prefix",
+    "a suffix",
+    "word formation by compounding"
+   ],
+   "a": 3,
+   "s": "word formation by compounding: the building of a new word by joining existing words.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the sequence in which subject, verb and object appear” is the definition of",
+   "o": [
+    "syntax",
+    "a complex sentence",
+    "a simple sentence",
+    "word order in Efik"
+   ],
+   "a": 3,
+   "s": "word order in Efik: the sequence in which subject, verb and object appear.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of how words are arranged into phrases and sentences?",
+   "o": [
+    "word order in Efik",
+    "syntax",
+    "a simple sentence",
+    "a complex sentence"
+   ],
+   "a": 1,
+   "s": "syntax: the study of how words are arranged into phrases and sentences.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the sequence in which subject, verb and object appear?",
+   "o": [
+    "a simple sentence",
+    "agreement in grammar",
+    "syntax",
+    "word order in Efik"
+   ],
+   "a": 3,
+   "s": "word order in Efik: the sequence in which subject, verb and object appear.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of meaning as shaped by context and use?",
+   "o": [
+    "polysemy",
+    "pragmatics",
+    "connotation",
+    "hyponymy"
+   ],
+   "a": 1,
+   "s": "pragmatics: the study of meaning as shaped by context and use.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the sequence in which subject, verb and object appear”",
+   "o": [
+    "a simple sentence",
+    "syntax",
+    "word order in Efik",
+    "a noun phrase"
+   ],
+   "a": 2,
+   "s": "word order in Efik: the sequence in which subject, verb and object appear.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of the sounds of speech, how they are made and heard?",
+   "o": [
+    "a vowel in Efik",
+    "a consonant in Efik",
+    "a nasal sound",
+    "phonetics"
+   ],
+   "a": 3,
+   "s": "phonetics: the study of the sounds of speech, how they are made and heard.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the symbol system used to write the sounds of any language” is the definition of",
+   "o": [
+    "phonetics",
+    "a vowel in Efik",
+    "the International Phonetic Alphabet",
+    "a nasal sound"
+   ],
+   "a": 2,
+   "s": "the International Phonetic Alphabet: the symbol system used to write the sounds of any language.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the relation in which one word's meaning falls within another's”",
+   "o": [
+    "connotation",
+    "denotation",
+    "semantics",
+    "hyponymy"
+   ],
+   "a": 3,
+   "s": "hyponymy: the relation in which one word's meaning falls within another's.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a morpheme that must attach to another to carry meaning.",
+   "o": [
+    "a suffix",
+    "a morpheme",
+    "reduplication",
+    "a bound morpheme"
+   ],
+   "a": 3,
+   "s": "a bound morpheme: a morpheme that must attach to another to carry meaning.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of meaning as shaped by context and use”",
+   "o": [
+    "semantics",
+    "pragmatics",
+    "connotation",
+    "hyponymy"
+   ],
+   "a": 1,
+   "s": "pragmatics: the study of meaning as shaped by context and use.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the matching of forms such as subject and verb”",
+   "o": [
+    "a verb phrase",
+    "a complex sentence",
+    "syntax",
+    "agreement in grammar"
+   ],
+   "a": 3,
+   "s": "agreement in grammar: the matching of forms such as subject and verb.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an affix added at the beginning of a word”",
+   "o": [
+    "a bound morpheme",
+    "a prefix",
+    "morphology",
+    "a morpheme"
+   ],
+   "a": 1,
+   "s": "a prefix: an affix added at the beginning of a word.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the relation in which one word's meaning falls within another's?",
+   "o": [
+    "a metaphor in language",
+    "hyponymy",
+    "pragmatics",
+    "semantics"
+   ],
+   "a": 1,
+   "s": "hyponymy: the relation in which one word's meaning falls within another's.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a system of symbols used by a community to communicate?",
+   "o": [
+    "discreteness in language",
+    "the arbitrariness of language",
+    "language",
+    "speech community"
+   ],
+   "a": 2,
+   "s": "language: a system of symbols used by a community to communicate.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a system of symbols used by a community to communicate”",
+   "o": [
+    "discreteness in language",
+    "speech community",
+    "the arbitrariness of language",
+    "language"
+   ],
+   "a": 3,
+   "s": "language: a system of symbols used by a community to communicate.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the associations a word carries beyond its literal meaning” is the definition of",
+   "o": [
+    "polysemy",
+    "a metaphor in language",
+    "denotation",
+    "connotation"
+   ],
+   "a": 3,
+   "s": "connotation: the associations a word carries beyond its literal meaning.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the smallest sound unit that distinguishes meaning”",
+   "o": [
+    "a phoneme",
+    "a tone language",
+    "phonology",
+    "tone"
+   ],
+   "a": 0,
+   "s": "a phoneme: the smallest sound unit that distinguishes meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a system of symbols used by a community to communicate.",
+   "o": [
+    "language",
+    "linguistics",
+    "language as a system of systems",
+    "speech community"
+   ],
+   "a": 0,
+   "s": "language: a system of symbols used by a community to communicate.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the possession of several related meanings by one word” is the definition of",
+   "o": [
+    "polysemy",
+    "connotation",
+    "denotation",
+    "hyponymy"
+   ],
+   "a": 0,
+   "s": "polysemy: the possession of several related meanings by one word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the lack of natural connection between a word and what it names?",
+   "o": [
+    "language",
+    "speech community",
+    "language as a system of systems",
+    "the arbitrariness of language"
+   ],
+   "a": 3,
+   "s": "the arbitrariness of language: the lack of natural connection between a word and what it names.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the building of a new word by joining existing words?",
+   "o": [
+    "word formation by compounding",
+    "a suffix",
+    "morphology",
+    "a bound morpheme"
+   ],
+   "a": 0,
+   "s": "word formation by compounding: the building of a new word by joining existing words.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the scientific study of language and its structure” describes which of the following?",
+   "o": [
+    "speech community",
+    "linguistics",
+    "language",
+    "productivity of language"
+   ],
+   "a": 1,
+   "s": "linguistics: the scientific study of language and its structure.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a phrase built around a verb and its objects or complements.",
+   "o": [
+    "a verb phrase",
+    "a noun phrase",
+    "word order in Efik",
+    "a simple sentence"
+   ],
+   "a": 0,
+   "s": "a verb phrase: a phrase built around a verb and its objects or complements.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the study of meaning in language” describes which of the following?",
+   "o": [
+    "a metaphor in language",
+    "denotation",
+    "hyponymy",
+    "semantics"
+   ],
+   "a": 3,
+   "s": "semantics: the study of meaning in language.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the ability to produce and understand sentences never heard before.",
+   "o": [
+    "productivity of language",
+    "speech community",
+    "language as a system of systems",
+    "linguistics"
+   ],
+   "a": 0,
+   "s": "productivity of language: the ability to produce and understand sentences never heard before.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the symbol system used to write the sounds of any language”",
+   "o": [
+    "the International Phonetic Alphabet",
+    "phonetics",
+    "a vowel in Efik",
+    "the manner of articulation"
+   ],
+   "a": 0,
+   "s": "the International Phonetic Alphabet: the symbol system used to write the sounds of any language.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the direct, literal meaning of a word” describes which of the following?",
+   "o": [
+    "pragmatics",
+    "denotation",
+    "semantics",
+    "connotation"
+   ],
+   "a": 1,
+   "s": "denotation: the direct, literal meaning of a word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of the structure and formation of words?",
+   "o": [
+    "reduplication",
+    "a morpheme",
+    "morphology",
+    "a bound morpheme"
+   ],
+   "a": 2,
+   "s": "morphology: the study of the structure and formation of words.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an affix added at the beginning of a word.",
+   "o": [
+    "a free morpheme",
+    "a prefix",
+    "reduplication",
+    "a suffix"
+   ],
+   "a": 1,
+   "s": "a prefix: an affix added at the beginning of a word.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “two words differing in one sound only, which shows that sound is meaningful” describes which of the following?",
+   "o": [
+    "tone",
+    "a tone language",
+    "a minimal pair",
+    "assimilation of sounds"
+   ],
+   "a": 2,
+   "s": "a minimal pair: two words differing in one sound only, which shows that sound is meaningful.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as two words differing in one sound only, which shows that sound is meaningful.",
+   "o": [
+    "tone",
+    "a syllable in Efik",
+    "a minimal pair",
+    "assimilation of sounds"
+   ],
+   "a": 2,
+   "s": "a minimal pair: two words differing in one sound only, which shows that sound is meaningful.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a morpheme that can stand alone as a word” describes which of the following?",
+   "o": [
+    "a suffix",
+    "a free morpheme",
+    "a morpheme",
+    "morphology"
+   ],
+   "a": 1,
+   "s": "a free morpheme: a morpheme that can stand alone as a word.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a sound made with air passing through the nose, such as m or n.",
+   "o": [
+    "a vowel in Efik",
+    "phonetics",
+    "a nasal sound",
+    "the manner of articulation"
+   ],
+   "a": 2,
+   "s": "a nasal sound: a sound made with air passing through the nose, such as m or n.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the associations a word carries beyond its literal meaning.",
+   "o": [
+    "hyponymy",
+    "polysemy",
+    "denotation",
+    "connotation"
+   ],
+   "a": 3,
+   "s": "connotation: the associations a word carries beyond its literal meaning.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the relation in which one word's meaning falls within another's” describes which of the following?",
+   "o": [
+    "semantics",
+    "connotation",
+    "hyponymy",
+    "polysemy"
+   ],
+   "a": 2,
+   "s": "hyponymy: the relation in which one word's meaning falls within another's.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of meaning in language?",
+   "o": [
+    "connotation",
+    "a metaphor in language",
+    "semantics",
+    "hyponymy"
+   ],
+   "a": 2,
+   "s": "semantics: the study of meaning in language.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an affix added at the beginning of a word?",
+   "o": [
+    "reduplication",
+    "a prefix",
+    "a free morpheme",
+    "morphology"
+   ],
+   "a": 1,
+   "s": "a prefix: an affix added at the beginning of a word.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the group of people who share a language or variety”",
+   "o": [
+    "linguistics",
+    "language",
+    "discreteness in language",
+    "speech community"
+   ],
+   "a": 3,
+   "s": "speech community: the group of people who share a language or variety.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the matching of forms such as subject and verb” describes which of the following?",
+   "o": [
+    "word order in Efik",
+    "a noun phrase",
+    "agreement in grammar",
+    "syntax"
+   ],
+   "a": 2,
+   "s": "agreement in grammar: the matching of forms such as subject and verb.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the group of people who share a language or variety?",
+   "o": [
+    "language as a system of systems",
+    "linguistics",
+    "speech community",
+    "language"
+   ],
+   "a": 2,
+   "s": "speech community: the group of people who share a language or variety.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the study of how words are arranged into phrases and sentences” is the definition of",
+   "o": [
+    "word order in Efik",
+    "syntax",
+    "a simple sentence",
+    "agreement in grammar"
+   ],
+   "a": 1,
+   "s": "syntax: the study of how words are arranged into phrases and sentences.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unit of speech built around a vowel”",
+   "o": [
+    "a tone language",
+    "a syllable in Efik",
+    "a minimal pair",
+    "a phoneme"
+   ],
+   "a": 1,
+   "s": "a syllable in Efik: the unit of speech built around a vowel.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a phrase built around a verb and its objects or complements”",
+   "o": [
+    "a verb phrase",
+    "a simple sentence",
+    "word order in Efik",
+    "agreement in grammar"
+   ],
+   "a": 0,
+   "s": "a verb phrase: a phrase built around a verb and its objects or complements.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the lack of natural connection between a word and what it names” describes which of the following?",
+   "o": [
+    "the arbitrariness of language",
+    "linguistics",
+    "language as a system of systems",
+    "speech community"
+   ],
+   "a": 0,
+   "s": "the arbitrariness of language: the lack of natural connection between a word and what it names.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the ability to produce and understand sentences never heard before” is the definition of",
+   "o": [
+    "language",
+    "language as a system of systems",
+    "speech community",
+    "productivity of language"
+   ],
+   "a": 3,
+   "s": "productivity of language: the ability to produce and understand sentences never heard before.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of the structure and formation of words”",
+   "o": [
+    "a bound morpheme",
+    "a free morpheme",
+    "morphology",
+    "a suffix"
+   ],
+   "a": 2,
+   "s": "morphology: the study of the structure and formation of words.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a phrase built around a verb and its objects or complements” is the definition of",
+   "o": [
+    "a verb phrase",
+    "syntax",
+    "a simple sentence",
+    "word order in Efik"
+   ],
+   "a": 0,
+   "s": "a verb phrase: a phrase built around a verb and its objects or complements.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the point in the mouth where a consonant is made”",
+   "o": [
+    "a consonant in Efik",
+    "the place of articulation",
+    "the International Phonetic Alphabet",
+    "phonetics"
+   ],
+   "a": 1,
+   "s": "the place of articulation: the point in the mouth where a consonant is made.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a language in which pitch patterns carry meaning” describes which of the following?",
+   "o": [
+    "assimilation of sounds",
+    "a phoneme",
+    "a tone language",
+    "a minimal pair"
+   ],
+   "a": 2,
+   "s": "a tone language: a language in which pitch patterns carry meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the unit of speech built around a vowel?",
+   "o": [
+    "tone",
+    "a phoneme",
+    "a syllable in Efik",
+    "phonology"
+   ],
+   "a": 2,
+   "s": "a syllable in Efik: the unit of speech built around a vowel.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of pitch to distinguish meaning?",
+   "o": [
+    "a syllable in Efik",
+    "a minimal pair",
+    "a phoneme",
+    "tone"
+   ],
+   "a": 3,
+   "s": "tone: the use of pitch to distinguish meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a phrase built around a verb and its objects or complements?",
+   "o": [
+    "word order in Efik",
+    "agreement in grammar",
+    "a noun phrase",
+    "a verb phrase"
+   ],
+   "a": 3,
+   "s": "a verb phrase: a phrase built around a verb and its objects or complements.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a sentence with one independent clause.",
+   "o": [
+    "agreement in grammar",
+    "a simple sentence",
+    "a complex sentence",
+    "a noun phrase"
+   ],
+   "a": 1,
+   "s": "a simple sentence: a sentence with one independent clause.",
+   "t": "Syntax of Efik sentences",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the direct, literal meaning of a word?",
+   "o": [
+    "hyponymy",
+    "denotation",
+    "connotation",
+    "semantics"
+   ],
+   "a": 1,
+   "s": "denotation: the direct, literal meaning of a word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the scientific study of language and its structure”",
+   "o": [
+    "speech community",
+    "language",
+    "linguistics",
+    "language as a system of systems"
+   ],
+   "a": 2,
+   "s": "linguistics: the scientific study of language and its structure.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the possession of several related meanings by one word.",
+   "o": [
+    "denotation",
+    "pragmatics",
+    "hyponymy",
+    "polysemy"
+   ],
+   "a": 3,
+   "s": "polysemy: the possession of several related meanings by one word.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the unit of speech built around a vowel” is the definition of",
+   "o": [
+    "assimilation of sounds",
+    "a syllable in Efik",
+    "phonology",
+    "tone"
+   ],
+   "a": 1,
+   "s": "a syllable in Efik: the unit of speech built around a vowel.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the changing of a sound to resemble a neighbouring one” is the definition of",
+   "o": [
+    "phonology",
+    "assimilation of sounds",
+    "a phoneme",
+    "a tone language"
+   ],
+   "a": 1,
+   "s": "assimilation of sounds: the changing of a sound to resemble a neighbouring one.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an affix added at the end of a word” describes which of the following?",
+   "o": [
+    "morphology",
+    "a bound morpheme",
+    "reduplication",
+    "a suffix"
+   ],
+   "a": 3,
+   "s": "a suffix: an affix added at the end of a word.",
+   "t": "Morphology and word structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the group of people who share a language or variety” is the definition of",
+   "o": [
+    "speech community",
+    "the arbitrariness of language",
+    "productivity of language",
+    "language as a system of systems"
+   ],
+   "a": 0,
+   "s": "speech community: the group of people who share a language or variety.",
+   "t": "Meaning and nature of language",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a language in which pitch patterns carry meaning?",
+   "o": [
+    "tone",
+    "a phoneme",
+    "a syllable in Efik",
+    "a tone language"
+   ],
+   "a": 3,
+   "s": "a tone language: a language in which pitch patterns carry meaning.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the changing of a sound to resemble a neighbouring one”",
+   "o": [
+    "tone",
+    "assimilation of sounds",
+    "a tone language",
+    "a minimal pair"
+   ],
+   "a": 1,
+   "s": "assimilation of sounds: the changing of a sound to resemble a neighbouring one.",
+   "t": "Phonology and tone in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of one thing's name for another to suggest likeness?",
+   "o": [
+    "semantics",
+    "hyponymy",
+    "a metaphor in language",
+    "denotation"
+   ],
+   "a": 2,
+   "s": "a metaphor in language: the use of one thing's name for another to suggest likeness.",
+   "t": "Semantics and meaning in Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a sound made with air passing through the nose, such as m or n” is the definition of",
+   "o": [
+    "a nasal sound",
+    "the manner of articulation",
+    "a consonant in Efik",
+    "the International Phonetic Alphabet"
+   ],
+   "a": 0,
+   "s": "a nasal sound: a sound made with air passing through the nose, such as m or n.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the point in the mouth where a consonant is made?",
+   "o": [
+    "phonetics",
+    "a consonant in Efik",
+    "the place of articulation",
+    "the manner of articulation"
+   ],
+   "a": 2,
+   "s": "the place of articulation: the point in the mouth where a consonant is made.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the way the airflow is modified in making a consonant.",
+   "o": [
+    "phonetics",
+    "a consonant in Efik",
+    "the manner of articulation",
+    "the place of articulation"
+   ],
+   "a": 2,
+   "s": "the manner of articulation: the way the airflow is modified in making a consonant.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a speech sound made by partly or fully blocking the airflow” describes which of the following?",
+   "o": [
+    "the manner of articulation",
+    "a consonant in Efik",
+    "the International Phonetic Alphabet",
+    "a vowel in Efik"
+   ],
+   "a": 1,
+   "s": "a consonant in Efik: a speech sound made by partly or fully blocking the airflow.",
+   "t": "Phonetics and the sounds of Efik",
+   "d": "very difficult"
+  }
+ ]
+}
