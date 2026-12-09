@@ -1,0 +1,3973 @@
+{
+ "code": "RUS 122",
+ "title": "Introduction to Composition in Russian II",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Narrative composition in Russian",
+  "Expressing opinion in Russian",
+  "Formal and informal letters",
+  "Paraphrasing a Russian text",
+  "Translating into Russian",
+  "Style and register in Russian writing"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines navemoye.",
+   "o": [
+    "the Russian word meaning firstly",
+    "the Russian phrase meaning in my opinion",
+    "a conclusion drawn in argument",
+    "the Russian word meaning probably"
+   ],
+   "a": 3,
+   "s": "navemoye: the Russian word meaning probably. The other options describe po-moemu mneniyu, zaklyuchenie, vo-pervykh.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "zaklyuchenie, as used in engineering drawing, means",
+   "o": [
+    "the Russian word meaning probably",
+    "to object or disagree",
+    "a conclusion drawn in argument",
+    "to agree"
+   ],
+   "a": 2,
+   "s": "zaklyuchenie: a conclusion drawn in argument. The other options describe vozrazhat, soglashatsya, navemoye.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "shortening a long sentence is best described as",
+   "o": [
+    "the reordering of a sentence while keeping its sense",
+    "the telling of events using the past tense",
+    "the splitting of a complex sentence for clarity",
+    "the restatement of a text in other words"
+   ],
+   "a": 2,
+   "s": "shortening a long sentence: the splitting of a complex sentence for clarity. The other options describe changing the structure, narration in the past, paraphrase.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the climax of a narrative.",
+   "o": [
+    "the point of greatest tension",
+    "the close that resolves the account",
+    "the Russian phrase meaning in my opinion",
+    "the telling of events using the past tense"
+   ],
+   "a": 0,
+   "s": "the climax of a narrative: the point of greatest tension. The other options describe the conclusion of a narrative, po-moemu mneniyu, narration in the past.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "changing the structure, as used in engineering drawing, means",
+   "o": [
+    "the restatement of a text in other words",
+    "the rule that paraphrase must not alter the sense",
+    "the reordering of a sentence while keeping its sense",
+    "the splitting of a complex sentence for clarity"
+   ],
+   "a": 2,
+   "s": "changing the structure: the reordering of a sentence while keeping its sense. The other options describe shortening a long sentence, keeping the meaning intact, paraphrase.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Paraphrasing a Russian text, avoiding copying refers to",
+   "o": [
+    "the rule against lifting the original wording",
+    "the restatement of a text in other words",
+    "the telling of events using the past tense",
+    "the reordering of a sentence while keeping its sense"
+   ],
+   "a": 0,
+   "s": "avoiding copying: the rule against lifting the original wording. The other options describe paraphrase, narration in the past, changing the structure.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Style and register in Russian writing, style refers to",
+   "o": [
+    "the language of official and academic writing",
+    "the manner in which a writer uses language",
+    "the language of everyday speech",
+    "the level of formality suited to the situation"
+   ],
+   "a": 1,
+   "s": "style: the manner in which a writer uses language. The other options describe the formal register, register, the colloquial register.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines register.",
+   "o": [
+    "the impersonal style of academic writing",
+    "the manner in which a writer uses language",
+    "the level of formality suited to the situation",
+    "the use of synonyms and pronouns to keep writing varied"
+   ],
+   "a": 2,
+   "s": "register: the level of formality suited to the situation. The other options describe style, avoiding repetition, the scientific register.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "narration in the past is best described as",
+   "o": [
+    "the use of perfective verbs for single completed events",
+    "the words such as snachala and potom that order events",
+    "the telling of events using the past tense",
+    "the Russian phrase meaning in my opinion"
+   ],
+   "a": 2,
+   "s": "narration in the past: the telling of events using the past tense. The other options describe verb aspect in narration, time markers, po-moemu mneniyu.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes shortening a long sentence?",
+   "o": [
+    "the splitting of a complex sentence for clarity",
+    "the reordering of a sentence while keeping its sense",
+    "the rule against lifting the original wording",
+    "the restatement of a text in other words"
+   ],
+   "a": 0,
+   "s": "shortening a long sentence: the splitting of a complex sentence for clarity. The other options describe avoiding copying, paraphrase, changing the structure.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes soglashatsya?",
+   "o": [
+    "the Russian word meaning probably",
+    "the Russian phrase meaning in my opinion",
+    "the Russian phrase meaning I think that",
+    "to agree"
+   ],
+   "a": 3,
+   "s": "soglashatsya: to agree. The other options describe po-moemu mneniyu, ya dumayu chto, navemoye.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains paraphrase.",
+   "o": [
+    "the restatement of a text in other words",
+    "the replacing of a word with one of similar meaning",
+    "the rule that paraphrase must not alter the sense",
+    "the reordering of a sentence while keeping its sense"
+   ],
+   "a": 0,
+   "s": "paraphrase: the restatement of a text in other words. The other options describe using a synonym, keeping the meaning intact, changing the structure.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the formal register.",
+   "o": [
+    "the use of synonyms and pronouns to keep writing varied",
+    "the varying of sentence length for readability",
+    "the manner in which a writer uses language",
+    "the language of official and academic writing"
+   ],
+   "a": 3,
+   "s": "the formal register: the language of official and academic writing. The other options describe style, sentence length and rhythm, avoiding repetition.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Formal and informal letters, a formal letter refers to",
+   "o": [
+    "a letter written to an institution in an official style",
+    "a letter to a friend or relative",
+    "the set words ending a formal Russian letter",
+    "the use of the respectful form of you"
+   ],
+   "a": 0,
+   "s": "a formal letter: a letter written to an institution in an official style. The other options describe the polite form of address, the official closing formula, a personal letter.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Narrative composition in Russian, the conclusion of a narrative refers to",
+   "o": [
+    "the close that resolves the account",
+    "the use of perfective verbs for single completed events",
+    "the telling of events using the past tense",
+    "the words such as snachala and potom that order events"
+   ],
+   "a": 0,
+   "s": "the conclusion of a narrative: the close that resolves the account. The other options describe verb aspect in narration, narration in the past, time markers.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "using a synonym is best described as",
+   "o": [
+    "the splitting of a complex sentence for clarity",
+    "the replacing of a word with one of similar meaning",
+    "the restatement of a text in other words",
+    "the telling of events using the past tense"
+   ],
+   "a": 1,
+   "s": "using a synonym: the replacing of a word with one of similar meaning. The other options describe shortening a long sentence, narration in the past, paraphrase.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Translating into Russian, choosing the right aspect refers to",
+   "o": [
+    "the comparing of the translation with the source",
+    "the selecting of the case required by the verb or preposition",
+    "the selecting of perfective or imperfective for the sense",
+    "the deciding how a name is written in Cyrillic"
+   ],
+   "a": 2,
+   "s": "choosing the right aspect: the selecting of perfective or imperfective for the sense. The other options describe checking against the original, handling proper names, choosing the right case.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes po-moemu mneniyu?",
+   "o": [
+    "the Russian word meaning probably",
+    "to agree",
+    "the Russian phrase meaning in my opinion",
+    "the Russian word meaning firstly"
+   ],
+   "a": 2,
+   "s": "po-moemu mneniyu: the Russian phrase meaning in my opinion. The other options describe vo-pervykh, navemoye, soglashatsya.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes using a synonym?",
+   "o": [
+    "the replacing of a word with one of similar meaning",
+    "the splitting of a complex sentence for clarity",
+    "the restatement of a text in other words",
+    "the rule against lifting the original wording"
+   ],
+   "a": 0,
+   "s": "using a synonym: the replacing of a word with one of similar meaning. The other options describe shortening a long sentence, paraphrase, avoiding copying.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a letter of complaint?",
+   "o": [
+    "a letter written to an institution in an official style",
+    "a letter to a friend or relative",
+    "the letter setting out a grievance and seeking remedy",
+    "the use of the respectful form of you"
+   ],
+   "a": 2,
+   "s": "a letter of complaint: the letter setting out a grievance and seeking remedy. The other options describe a formal letter, a personal letter, the polite form of address.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a letter of complaint.",
+   "o": [
+    "the set words ending a formal Russian letter",
+    "a letter written to an institution in an official style",
+    "the letter setting out a grievance and seeking remedy",
+    "the use of the respectful form of you"
+   ],
+   "a": 2,
+   "s": "a letter of complaint: the letter setting out a grievance and seeking remedy. The other options describe the official closing formula, a formal letter, the polite form of address.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "time markers, as used in engineering drawing, means",
+   "o": [
+    "the close that resolves the account",
+    "the words such as snachala and potom that order events",
+    "the use of perfective verbs for single completed events",
+    "the telling of events using the past tense"
+   ],
+   "a": 1,
+   "s": "time markers: the words such as snachala and potom that order events. The other options describe narration in the past, verb aspect in narration, the conclusion of a narrative.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "time markers is best described as",
+   "o": [
+    "the Russian phrase meaning in my opinion",
+    "the point of greatest tension",
+    "the words such as snachala and potom that order events",
+    "the place and time where the story happens"
+   ],
+   "a": 2,
+   "s": "time markers: the words such as snachala and potom that order events. The other options describe po-moemu mneniyu, the climax of a narrative, the setting of a narrative.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "navemoye, as used in engineering drawing, means",
+   "o": [
+    "the Russian word meaning firstly",
+    "a conclusion drawn in argument",
+    "to object or disagree",
+    "the Russian word meaning probably"
+   ],
+   "a": 3,
+   "s": "navemoye: the Russian word meaning probably. The other options describe zaklyuchenie, vozrazhat, vo-pervykh.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Narrative composition in Russian, narration in the past refers to",
+   "o": [
+    "the use of perfective verbs for single completed events",
+    "the words such as snachala and potom that order events",
+    "the close that resolves the account",
+    "the telling of events using the past tense"
+   ],
+   "a": 3,
+   "s": "narration in the past: the telling of events using the past tense. The other options describe the conclusion of a narrative, time markers, verb aspect in narration.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines handling proper names.",
+   "o": [
+    "the rendering of a text into Russian",
+    "the deciding how a name is written in Cyrillic",
+    "the selecting of perfective or imperfective for the sense",
+    "the selecting of the case required by the verb or preposition"
+   ],
+   "a": 1,
+   "s": "handling proper names: the deciding how a name is written in Cyrillic. The other options describe choosing the right case, choosing the right aspect, translation into the target language.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "a letter of application, as used in engineering drawing, means",
+   "o": [
+    "the letter setting out a grievance and seeking remedy",
+    "the set words ending a formal Russian letter",
+    "the use of the respectful form of you",
+    "the letter applying for a post or place"
+   ],
+   "a": 3,
+   "s": "a letter of application: the letter applying for a post or place. The other options describe the official closing formula, a letter of complaint, the polite form of address.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes translation into the target language?",
+   "o": [
+    "the selecting of perfective or imperfective for the sense",
+    "the deciding how a name is written in Cyrillic",
+    "the selecting of the case required by the verb or preposition",
+    "the rendering of a text into Russian"
+   ],
+   "a": 3,
+   "s": "translation into the target language: the rendering of a text into Russian. The other options describe handling proper names, choosing the right aspect, choosing the right case.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the formal register, as used in engineering drawing, means",
+   "o": [
+    "the varying of sentence length for readability",
+    "the language of official and academic writing",
+    "the impersonal style of academic writing",
+    "the use of synonyms and pronouns to keep writing varied"
+   ],
+   "a": 1,
+   "s": "the formal register: the language of official and academic writing. The other options describe avoiding repetition, the scientific register, sentence length and rhythm.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "sentence length and rhythm is best described as",
+   "o": [
+    "the impersonal style of academic writing",
+    "the use of synonyms and pronouns to keep writing varied",
+    "the varying of sentence length for readability",
+    "the language of official and academic writing"
+   ],
+   "a": 2,
+   "s": "sentence length and rhythm: the varying of sentence length for readability. The other options describe avoiding repetition, the formal register, the scientific register.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "a formal letter, as used in engineering drawing, means",
+   "o": [
+    "a letter written to an institution in an official style",
+    "the use of the respectful form of you",
+    "the letter applying for a post or place",
+    "the set words ending a formal Russian letter"
+   ],
+   "a": 0,
+   "s": "a formal letter: a letter written to an institution in an official style. The other options describe the official closing formula, the polite form of address, a letter of application.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Paraphrasing a Russian text, using a synonym refers to",
+   "o": [
+    "the telling of events using the past tense",
+    "the reordering of a sentence while keeping its sense",
+    "the splitting of a complex sentence for clarity",
+    "the replacing of a word with one of similar meaning"
+   ],
+   "a": 3,
+   "s": "using a synonym: the replacing of a word with one of similar meaning. The other options describe shortening a long sentence, narration in the past, changing the structure.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines paraphrase.",
+   "o": [
+    "the rule against lifting the original wording",
+    "the restatement of a text in other words",
+    "the replacing of a word with one of similar meaning",
+    "the reordering of a sentence while keeping its sense"
+   ],
+   "a": 1,
+   "s": "paraphrase: the restatement of a text in other words. The other options describe changing the structure, using a synonym, avoiding copying.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "handling proper names is best described as",
+   "o": [
+    "the selecting of perfective or imperfective for the sense",
+    "the comparing of the translation with the source",
+    "the deciding how a name is written in Cyrillic",
+    "the selecting of the case required by the verb or preposition"
+   ],
+   "a": 2,
+   "s": "handling proper names: the deciding how a name is written in Cyrillic. The other options describe choosing the right case, choosing the right aspect, checking against the original.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains avoiding repetition.",
+   "o": [
+    "the language of everyday speech",
+    "the manner in which a writer uses language",
+    "the use of synonyms and pronouns to keep writing varied",
+    "the impersonal style of academic writing"
+   ],
+   "a": 2,
+   "s": "avoiding repetition: the use of synonyms and pronouns to keep writing varied. The other options describe the colloquial register, the scientific register, style.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "shortening a long sentence, as used in engineering drawing, means",
+   "o": [
+    "the restatement of a text in other words",
+    "the rule against lifting the original wording",
+    "the splitting of a complex sentence for clarity",
+    "the telling of events using the past tense"
+   ],
+   "a": 2,
+   "s": "shortening a long sentence: the splitting of a complex sentence for clarity. The other options describe narration in the past, paraphrase, avoiding copying.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "ya dumayu chto is best described as",
+   "o": [
+    "to object or disagree",
+    "the Russian phrase meaning in my opinion",
+    "the Russian phrase meaning I think that",
+    "the Russian word meaning probably"
+   ],
+   "a": 2,
+   "s": "ya dumayu chto: the Russian phrase meaning I think that. The other options describe po-moemu mneniyu, vozrazhat, navemoye.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a false friend in translation.",
+   "o": [
+    "a word that looks alike but means differently",
+    "the selecting of the case required by the verb or preposition",
+    "the telling of events using the past tense",
+    "the deciding how a name is written in Cyrillic"
+   ],
+   "a": 0,
+   "s": "a false friend in translation: a word that looks alike but means differently. The other options describe handling proper names, choosing the right case, narration in the past.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the colloquial register, as used in engineering drawing, means",
+   "o": [
+    "the use of synonyms and pronouns to keep writing varied",
+    "the manner in which a writer uses language",
+    "the language of everyday speech",
+    "the impersonal style of academic writing"
+   ],
+   "a": 2,
+   "s": "the colloquial register: the language of everyday speech. The other options describe avoiding repetition, style, the scientific register.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the colloquial register?",
+   "o": [
+    "the impersonal style of academic writing",
+    "the manner in which a writer uses language",
+    "the varying of sentence length for readability",
+    "the language of everyday speech"
+   ],
+   "a": 3,
+   "s": "the colloquial register: the language of everyday speech. The other options describe the scientific register, style, sentence length and rhythm.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains vozrazhat.",
+   "o": [
+    "the Russian word meaning probably",
+    "the Russian phrase meaning I think that",
+    "to agree",
+    "to object or disagree"
+   ],
+   "a": 3,
+   "s": "vozrazhat: to object or disagree. The other options describe ya dumayu chto, soglashatsya, navemoye.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the climax of a narrative is best described as",
+   "o": [
+    "the Russian phrase meaning in my opinion",
+    "the use of perfective verbs for single completed events",
+    "the point of greatest tension",
+    "the place and time where the story happens"
+   ],
+   "a": 2,
+   "s": "the climax of a narrative: the point of greatest tension. The other options describe verb aspect in narration, the setting of a narrative, po-moemu mneniyu.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes choosing the right case?",
+   "o": [
+    "the rendering of a text into Russian",
+    "the telling of events using the past tense",
+    "the selecting of the case required by the verb or preposition",
+    "the deciding how a name is written in Cyrillic"
+   ],
+   "a": 2,
+   "s": "choosing the right case: the selecting of the case required by the verb or preposition. The other options describe translation into the target language, narration in the past, handling proper names.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Style and register in Russian writing, sentence length and rhythm refers to",
+   "o": [
+    "the varying of sentence length for readability",
+    "the language of everyday speech",
+    "the impersonal style of academic writing",
+    "the use of synonyms and pronouns to keep writing varied"
+   ],
+   "a": 0,
+   "s": "sentence length and rhythm: the varying of sentence length for readability. The other options describe the scientific register, the colloquial register, avoiding repetition.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines time markers.",
+   "o": [
+    "the use of perfective verbs for single completed events",
+    "the words such as snachala and potom that order events",
+    "the telling of events using the past tense",
+    "the point of greatest tension"
+   ],
+   "a": 1,
+   "s": "time markers: the words such as snachala and potom that order events. The other options describe narration in the past, the climax of a narrative, verb aspect in narration.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the climax of a narrative, as used in engineering drawing, means",
+   "o": [
+    "the Russian phrase meaning in my opinion",
+    "the point of greatest tension",
+    "the telling of events using the past tense",
+    "the close that resolves the account"
+   ],
+   "a": 1,
+   "s": "the climax of a narrative: the point of greatest tension. The other options describe po-moemu mneniyu, narration in the past, the conclusion of a narrative.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "register is best described as",
+   "o": [
+    "the impersonal style of academic writing",
+    "the level of formality suited to the situation",
+    "the language of official and academic writing",
+    "the manner in which a writer uses language"
+   ],
+   "a": 1,
+   "s": "register: the level of formality suited to the situation. The other options describe the scientific register, style, the formal register.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Translating into Russian, checking against the original refers to",
+   "o": [
+    "the selecting of the case required by the verb or preposition",
+    "the comparing of the translation with the source",
+    "the rendering of a text into Russian",
+    "the telling of events using the past tense"
+   ],
+   "a": 1,
+   "s": "checking against the original: the comparing of the translation with the source. The other options describe choosing the right case, translation into the target language, narration in the past.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the scientific register is best described as",
+   "o": [
+    "the level of formality suited to the situation",
+    "the language of everyday speech",
+    "the use of synonyms and pronouns to keep writing varied",
+    "the impersonal style of academic writing"
+   ],
+   "a": 3,
+   "s": "the scientific register: the impersonal style of academic writing. The other options describe avoiding repetition, register, the colloquial register.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Narrative composition in Russian, the setting of a narrative refers to",
+   "o": [
+    "the place and time where the story happens",
+    "the telling of events using the past tense",
+    "the Russian phrase meaning in my opinion",
+    "the use of perfective verbs for single completed events"
+   ],
+   "a": 0,
+   "s": "the setting of a narrative: the place and time where the story happens. The other options describe narration in the past, verb aspect in narration, po-moemu mneniyu.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "zaklyuchenie is best described as",
+   "o": [
+    "to object or disagree",
+    "a conclusion drawn in argument",
+    "the Russian phrase meaning in my opinion",
+    "the Russian word meaning firstly"
+   ],
+   "a": 1,
+   "s": "zaklyuchenie: a conclusion drawn in argument. The other options describe po-moemu mneniyu, vozrazhat, vo-pervykh.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains changing the structure.",
+   "o": [
+    "the replacing of a word with one of similar meaning",
+    "the rule against lifting the original wording",
+    "the splitting of a complex sentence for clarity",
+    "the reordering of a sentence while keeping its sense"
+   ],
+   "a": 3,
+   "s": "changing the structure: the reordering of a sentence while keeping its sense. The other options describe shortening a long sentence, using a synonym, avoiding copying.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "narration in the past, as used in engineering drawing, means",
+   "o": [
+    "the words such as snachala and potom that order events",
+    "the close that resolves the account",
+    "the telling of events using the past tense",
+    "the use of perfective verbs for single completed events"
+   ],
+   "a": 2,
+   "s": "narration in the past: the telling of events using the past tense. The other options describe time markers, the conclusion of a narrative, verb aspect in narration.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the polite form of address is best described as",
+   "o": [
+    "the use of the respectful form of you",
+    "the set words ending a formal Russian letter",
+    "the letter applying for a post or place",
+    "a letter to a friend or relative"
+   ],
+   "a": 0,
+   "s": "the polite form of address: the use of the respectful form of you. The other options describe a letter of application, the official closing formula, a personal letter.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "a letter of application is best described as",
+   "o": [
+    "the letter setting out a grievance and seeking remedy",
+    "the letter applying for a post or place",
+    "a letter to a friend or relative",
+    "the set words ending a formal Russian letter"
+   ],
+   "a": 1,
+   "s": "a letter of application: the letter applying for a post or place. The other options describe the official closing formula, a letter of complaint, a personal letter.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "the setting of a narrative, as used in engineering drawing, means",
+   "o": [
+    "the place and time where the story happens",
+    "the telling of events using the past tense",
+    "the use of perfective verbs for single completed events",
+    "the point of greatest tension"
+   ],
+   "a": 0,
+   "s": "the setting of a narrative: the place and time where the story happens. The other options describe the climax of a narrative, verb aspect in narration, narration in the past.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Translating into Russian, a false friend in translation refers to",
+   "o": [
+    "the selecting of perfective or imperfective for the sense",
+    "a word that looks alike but means differently",
+    "the telling of events using the past tense",
+    "the rendering of a text into Russian"
+   ],
+   "a": 1,
+   "s": "a false friend in translation: a word that looks alike but means differently. The other options describe narration in the past, choosing the right aspect, translation into the target language.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes ya dumayu chto?",
+   "o": [
+    "the Russian word meaning probably",
+    "to object or disagree",
+    "the Russian phrase meaning in my opinion",
+    "the Russian phrase meaning I think that"
+   ],
+   "a": 3,
+   "s": "ya dumayu chto: the Russian phrase meaning I think that. The other options describe navemoye, po-moemu mneniyu, vozrazhat.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the colloquial register.",
+   "o": [
+    "the level of formality suited to the situation",
+    "the language of everyday speech",
+    "the impersonal style of academic writing",
+    "the manner in which a writer uses language"
+   ],
+   "a": 1,
+   "s": "the colloquial register: the language of everyday speech. The other options describe style, register, the scientific register.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes sentence length and rhythm?",
+   "o": [
+    "the varying of sentence length for readability",
+    "the use of synonyms and pronouns to keep writing varied",
+    "the level of formality suited to the situation",
+    "the manner in which a writer uses language"
+   ],
+   "a": 0,
+   "s": "sentence length and rhythm: the varying of sentence length for readability. The other options describe avoiding repetition, style, register.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes choosing the right aspect?",
+   "o": [
+    "the selecting of the case required by the verb or preposition",
+    "the rendering of a text into Russian",
+    "a word that looks alike but means differently",
+    "the selecting of perfective or imperfective for the sense"
+   ],
+   "a": 3,
+   "s": "choosing the right aspect: the selecting of perfective or imperfective for the sense. The other options describe a false friend in translation, choosing the right case, translation into the target language.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains choosing the right case.",
+   "o": [
+    "the comparing of the translation with the source",
+    "the selecting of perfective or imperfective for the sense",
+    "the selecting of the case required by the verb or preposition",
+    "the rendering of a text into Russian"
+   ],
+   "a": 2,
+   "s": "choosing the right case: the selecting of the case required by the verb or preposition. The other options describe translation into the target language, choosing the right aspect, checking against the original.",
+   "t": "Translating into Russian",
+   "d": "simple"
+  },
+  {
+   "q": "a formal letter is best described as",
+   "o": [
+    "a letter written to an institution in an official style",
+    "the letter setting out a grievance and seeking remedy",
+    "a letter to a friend or relative",
+    "the telling of events using the past tense"
+   ],
+   "a": 0,
+   "s": "a formal letter: a letter written to an institution in an official style. The other options describe a letter of complaint, narration in the past, a personal letter.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes verb aspect in narration?",
+   "o": [
+    "the telling of events using the past tense",
+    "the point of greatest tension",
+    "the Russian phrase meaning in my opinion",
+    "the use of perfective verbs for single completed events"
+   ],
+   "a": 3,
+   "s": "verb aspect in narration: the use of perfective verbs for single completed events. The other options describe the climax of a narrative, po-moemu mneniyu, narration in the past.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Expressing opinion in Russian, vozrazhat refers to",
+   "o": [
+    "to agree",
+    "the Russian phrase meaning I think that",
+    "the Russian word meaning probably",
+    "to object or disagree"
+   ],
+   "a": 3,
+   "s": "vozrazhat: to object or disagree. The other options describe soglashatsya, navemoye, ya dumayu chto.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Formal and informal letters, a letter of application refers to",
+   "o": [
+    "the letter applying for a post or place",
+    "a letter to a friend or relative",
+    "the use of the respectful form of you",
+    "a letter written to an institution in an official style"
+   ],
+   "a": 0,
+   "s": "a letter of application: the letter applying for a post or place. The other options describe a personal letter, the polite form of address, a formal letter.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines avoiding copying.",
+   "o": [
+    "the replacing of a word with one of similar meaning",
+    "the telling of events using the past tense",
+    "the restatement of a text in other words",
+    "the rule against lifting the original wording"
+   ],
+   "a": 3,
+   "s": "avoiding copying: the rule against lifting the original wording. The other options describe using a synonym, narration in the past, paraphrase.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "the official closing formula, as used in engineering drawing, means",
+   "o": [
+    "the letter applying for a post or place",
+    "the set words ending a formal Russian letter",
+    "the telling of events using the past tense",
+    "a letter written to an institution in an official style"
+   ],
+   "a": 1,
+   "s": "the official closing formula: the set words ending a formal Russian letter. The other options describe a formal letter, narration in the past, a letter of application.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "the conclusion of a narrative, as used in engineering drawing, means",
+   "o": [
+    "the use of perfective verbs for single completed events",
+    "the Russian phrase meaning in my opinion",
+    "the point of greatest tension",
+    "the close that resolves the account"
+   ],
+   "a": 3,
+   "s": "the conclusion of a narrative: the close that resolves the account. The other options describe the climax of a narrative, verb aspect in narration, po-moemu mneniyu.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "the official closing formula is best described as",
+   "o": [
+    "the telling of events using the past tense",
+    "the set words ending a formal Russian letter",
+    "a letter to a friend or relative",
+    "the letter applying for a post or place"
+   ],
+   "a": 1,
+   "s": "the official closing formula: the set words ending a formal Russian letter. The other options describe a personal letter, a letter of application, narration in the past.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "avoiding repetition, as used in engineering drawing, means",
+   "o": [
+    "the impersonal style of academic writing",
+    "the level of formality suited to the situation",
+    "the varying of sentence length for readability",
+    "the use of synonyms and pronouns to keep writing varied"
+   ],
+   "a": 3,
+   "s": "avoiding repetition: the use of synonyms and pronouns to keep writing varied. The other options describe register, the scientific register, sentence length and rhythm.",
+   "t": "Style and register in Russian writing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes keeping the meaning intact?",
+   "o": [
+    "the splitting of a complex sentence for clarity",
+    "the rule against lifting the original wording",
+    "the rule that paraphrase must not alter the sense",
+    "the restatement of a text in other words"
+   ],
+   "a": 2,
+   "s": "keeping the meaning intact: the rule that paraphrase must not alter the sense. The other options describe paraphrase, avoiding copying, shortening a long sentence.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines keeping the meaning intact.",
+   "o": [
+    "the rule that paraphrase must not alter the sense",
+    "the restatement of a text in other words",
+    "the replacing of a word with one of similar meaning",
+    "the rule against lifting the original wording"
+   ],
+   "a": 0,
+   "s": "keeping the meaning intact: the rule that paraphrase must not alter the sense. The other options describe avoiding copying, paraphrase, using a synonym.",
+   "t": "Paraphrasing a Russian text",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines po-moemu mneniyu.",
+   "o": [
+    "to agree",
+    "to object or disagree",
+    "the Russian phrase meaning in my opinion",
+    "the Russian word meaning probably"
+   ],
+   "a": 2,
+   "s": "po-moemu mneniyu: the Russian phrase meaning in my opinion. The other options describe soglashatsya, vozrazhat, navemoye.",
+   "t": "Expressing opinion in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the polite form of address.",
+   "o": [
+    "the letter setting out a grievance and seeking remedy",
+    "the letter applying for a post or place",
+    "the use of the respectful form of you",
+    "a letter to a friend or relative"
+   ],
+   "a": 2,
+   "s": "the polite form of address: the use of the respectful form of you. The other options describe a personal letter, a letter of complaint, a letter of application.",
+   "t": "Formal and informal letters",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the setting of a narrative.",
+   "o": [
+    "the place and time where the story happens",
+    "the point of greatest tension",
+    "the telling of events using the past tense",
+    "the close that resolves the account"
+   ],
+   "a": 0,
+   "s": "the setting of a narrative: the place and time where the story happens. The other options describe narration in the past, the climax of a narrative, the conclusion of a narrative.",
+   "t": "Narrative composition in Russian",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a false friend in translation.",
+   "o": [
+    "the deciding how a name is written in Cyrillic",
+    "a word that looks alike but means differently",
+    "the telling of events using the past tense",
+    "the rendering of a text into Russian"
+   ],
+   "a": 1,
+   "s": "a false friend in translation: a word that looks alike but means differently. The other options describe handling proper names, narration in the past, translation into the target language.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines soglashatsya.",
+   "o": [
+    "the Russian phrase meaning in my opinion",
+    "the Russian word meaning firstly",
+    "the Russian phrase meaning I think that",
+    "to agree"
+   ],
+   "a": 3,
+   "s": "soglashatsya: to agree. The other options describe vo-pervykh, ya dumayu chto, po-moemu mneniyu.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Formal and informal letters, a letter of complaint refers to",
+   "o": [
+    "the use of the respectful form of you",
+    "the letter setting out a grievance and seeking remedy",
+    "a letter to a friend or relative",
+    "the set words ending a formal Russian letter"
+   ],
+   "a": 1,
+   "s": "a letter of complaint: the letter setting out a grievance and seeking remedy. The other options describe the polite form of address, the official closing formula, a personal letter.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Expressing opinion in Russian, po-moemu mneniyu refers to",
+   "o": [
+    "the Russian phrase meaning in my opinion",
+    "the Russian phrase meaning I think that",
+    "to object or disagree",
+    "to agree"
+   ],
+   "a": 0,
+   "s": "po-moemu mneniyu: the Russian phrase meaning in my opinion. The other options describe soglashatsya, vozrazhat, ya dumayu chto.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes checking against the original?",
+   "o": [
+    "the comparing of the translation with the source",
+    "the selecting of perfective or imperfective for the sense",
+    "the rendering of a text into Russian",
+    "a word that looks alike but means differently"
+   ],
+   "a": 0,
+   "s": "checking against the original: the comparing of the translation with the source. The other options describe a false friend in translation, choosing the right aspect, translation into the target language.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes paraphrase?",
+   "o": [
+    "the telling of events using the past tense",
+    "the rule against lifting the original wording",
+    "the restatement of a text in other words",
+    "the replacing of a word with one of similar meaning"
+   ],
+   "a": 2,
+   "s": "paraphrase: the restatement of a text in other words. The other options describe narration in the past, using a synonym, avoiding copying.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Formal and informal letters, the official closing formula refers to",
+   "o": [
+    "the letter setting out a grievance and seeking remedy",
+    "the use of the respectful form of you",
+    "the set words ending a formal Russian letter",
+    "a letter written to an institution in an official style"
+   ],
+   "a": 2,
+   "s": "the official closing formula: the set words ending a formal Russian letter. The other options describe the polite form of address, a letter of complaint, a formal letter.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Style and register in Russian writing, register refers to",
+   "o": [
+    "the level of formality suited to the situation",
+    "the varying of sentence length for readability",
+    "the impersonal style of academic writing",
+    "the language of everyday speech"
+   ],
+   "a": 0,
+   "s": "register: the level of formality suited to the situation. The other options describe the scientific register, the colloquial register, sentence length and rhythm.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a personal letter.",
+   "o": [
+    "the letter applying for a post or place",
+    "the telling of events using the past tense",
+    "a letter to a friend or relative",
+    "a letter written to an institution in an official style"
+   ],
+   "a": 2,
+   "s": "a personal letter: a letter to a friend or relative. The other options describe a formal letter, a letter of application, narration in the past.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the scientific register?",
+   "o": [
+    "the varying of sentence length for readability",
+    "the manner in which a writer uses language",
+    "the level of formality suited to the situation",
+    "the impersonal style of academic writing"
+   ],
+   "a": 3,
+   "s": "the scientific register: the impersonal style of academic writing. The other options describe style, register, sentence length and rhythm.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains zaklyuchenie.",
+   "o": [
+    "the Russian phrase meaning I think that",
+    "to object or disagree",
+    "a conclusion drawn in argument",
+    "the Russian word meaning firstly"
+   ],
+   "a": 2,
+   "s": "zaklyuchenie: a conclusion drawn in argument. The other options describe ya dumayu chto, vozrazhat, vo-pervykh.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "translation into the target language, as used in engineering drawing, means",
+   "o": [
+    "the comparing of the translation with the source",
+    "the selecting of perfective or imperfective for the sense",
+    "the rendering of a text into Russian",
+    "the telling of events using the past tense"
+   ],
+   "a": 2,
+   "s": "translation into the target language: the rendering of a text into Russian. The other options describe choosing the right aspect, narration in the past, checking against the original.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains translation into the target language.",
+   "o": [
+    "the rendering of a text into Russian",
+    "the deciding how a name is written in Cyrillic",
+    "the comparing of the translation with the source",
+    "the selecting of perfective or imperfective for the sense"
+   ],
+   "a": 0,
+   "s": "translation into the target language: the rendering of a text into Russian. The other options describe handling proper names, checking against the original, choosing the right aspect.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "soglashatsya, as used in engineering drawing, means",
+   "o": [
+    "to agree",
+    "to object or disagree",
+    "the Russian word meaning probably",
+    "the Russian phrase meaning I think that"
+   ],
+   "a": 0,
+   "s": "soglashatsya: to agree. The other options describe ya dumayu chto, vozrazhat, navemoye.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Expressing opinion in Russian, vo-pervykh refers to",
+   "o": [
+    "the Russian word meaning probably",
+    "the Russian phrase meaning I think that",
+    "a conclusion drawn in argument",
+    "the Russian word meaning firstly"
+   ],
+   "a": 3,
+   "s": "vo-pervykh: the Russian word meaning firstly. The other options describe zaklyuchenie, navemoye, ya dumayu chto.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Paraphrasing a Russian text, keeping the meaning intact refers to",
+   "o": [
+    "the rule that paraphrase must not alter the sense",
+    "the replacing of a word with one of similar meaning",
+    "the restatement of a text in other words",
+    "the telling of events using the past tense"
+   ],
+   "a": 0,
+   "s": "keeping the meaning intact: the rule that paraphrase must not alter the sense. The other options describe using a synonym, narration in the past, paraphrase.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Style and register in Russian writing, the scientific register refers to",
+   "o": [
+    "the level of formality suited to the situation",
+    "the impersonal style of academic writing",
+    "the use of synonyms and pronouns to keep writing varied",
+    "the manner in which a writer uses language"
+   ],
+   "a": 1,
+   "s": "the scientific register: the impersonal style of academic writing. The other options describe register, avoiding repetition, style.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the conclusion of a narrative.",
+   "o": [
+    "the telling of events using the past tense",
+    "the use of perfective verbs for single completed events",
+    "the close that resolves the account",
+    "the point of greatest tension"
+   ],
+   "a": 2,
+   "s": "the conclusion of a narrative: the close that resolves the account. The other options describe the climax of a narrative, narration in the past, verb aspect in narration.",
+   "t": "Narrative composition in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes vo-pervykh?",
+   "o": [
+    "the Russian phrase meaning in my opinion",
+    "to agree",
+    "to object or disagree",
+    "the Russian word meaning firstly"
+   ],
+   "a": 3,
+   "s": "vo-pervykh: the Russian word meaning firstly. The other options describe po-moemu mneniyu, vozrazhat, soglashatsya.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains verb aspect in narration.",
+   "o": [
+    "the place and time where the story happens",
+    "the Russian phrase meaning in my opinion",
+    "the use of perfective verbs for single completed events",
+    "the point of greatest tension"
+   ],
+   "a": 2,
+   "s": "verb aspect in narration: the use of perfective verbs for single completed events. The other options describe the setting of a narrative, po-moemu mneniyu, the climax of a narrative.",
+   "t": "Narrative composition in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "the polite form of address, as used in engineering drawing, means",
+   "o": [
+    "a letter to a friend or relative",
+    "the letter setting out a grievance and seeking remedy",
+    "the set words ending a formal Russian letter",
+    "the use of the respectful form of you"
+   ],
+   "a": 3,
+   "s": "the polite form of address: the use of the respectful form of you. The other options describe the official closing formula, a letter of complaint, a personal letter.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "a personal letter, as used in engineering drawing, means",
+   "o": [
+    "the set words ending a formal Russian letter",
+    "a letter to a friend or relative",
+    "the letter applying for a post or place",
+    "the letter setting out a grievance and seeking remedy"
+   ],
+   "a": 1,
+   "s": "a personal letter: a letter to a friend or relative. The other options describe a letter of complaint, the official closing formula, a letter of application.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "style is best described as",
+   "o": [
+    "the language of official and academic writing",
+    "the language of everyday speech",
+    "the use of synonyms and pronouns to keep writing varied",
+    "the manner in which a writer uses language"
+   ],
+   "a": 3,
+   "s": "style: the manner in which a writer uses language. The other options describe the formal register, avoiding repetition, the colloquial register.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "a personal letter is best described as",
+   "o": [
+    "the telling of events using the past tense",
+    "the use of the respectful form of you",
+    "a letter to a friend or relative",
+    "the letter setting out a grievance and seeking remedy"
+   ],
+   "a": 2,
+   "s": "a personal letter: a letter to a friend or relative. The other options describe a letter of complaint, narration in the past, the polite form of address.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Style and register in Russian writing, the formal register refers to",
+   "o": [
+    "the impersonal style of academic writing",
+    "the language of official and academic writing",
+    "the use of synonyms and pronouns to keep writing varied",
+    "the manner in which a writer uses language"
+   ],
+   "a": 1,
+   "s": "the formal register: the language of official and academic writing. The other options describe style, the scientific register, avoiding repetition.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains style.",
+   "o": [
+    "the manner in which a writer uses language",
+    "the language of official and academic writing",
+    "the impersonal style of academic writing",
+    "the use of synonyms and pronouns to keep writing varied"
+   ],
+   "a": 0,
+   "s": "style: the manner in which a writer uses language. The other options describe avoiding repetition, the formal register, the scientific register.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes vozrazhat?",
+   "o": [
+    "to object or disagree",
+    "the Russian word meaning probably",
+    "the Russian word meaning firstly",
+    "a conclusion drawn in argument"
+   ],
+   "a": 0,
+   "s": "vozrazhat: to object or disagree. The other options describe navemoye, zaklyuchenie, vo-pervykh.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains handling proper names.",
+   "o": [
+    "the deciding how a name is written in Cyrillic",
+    "a word that looks alike but means differently",
+    "the telling of events using the past tense",
+    "the selecting of the case required by the verb or preposition"
+   ],
+   "a": 0,
+   "s": "handling proper names: the deciding how a name is written in Cyrillic. The other options describe choosing the right case, a false friend in translation, narration in the past.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines choosing the right case.",
+   "o": [
+    "the selecting of the case required by the verb or preposition",
+    "the deciding how a name is written in Cyrillic",
+    "the rendering of a text into Russian",
+    "the selecting of perfective or imperfective for the sense"
+   ],
+   "a": 0,
+   "s": "choosing the right case: the selecting of the case required by the verb or preposition. The other options describe translation into the target language, choosing the right aspect, handling proper names.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Expressing opinion in Russian, navemoye refers to",
+   "o": [
+    "the Russian phrase meaning in my opinion",
+    "the Russian word meaning probably",
+    "to agree",
+    "a conclusion drawn in argument"
+   ],
+   "a": 1,
+   "s": "navemoye: the Russian word meaning probably. The other options describe po-moemu mneniyu, zaklyuchenie, soglashatsya.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains vo-pervykh.",
+   "o": [
+    "the Russian word meaning firstly",
+    "the Russian phrase meaning I think that",
+    "the Russian phrase meaning in my opinion",
+    "a conclusion drawn in argument"
+   ],
+   "a": 0,
+   "s": "vo-pervykh: the Russian word meaning firstly. The other options describe po-moemu mneniyu, zaklyuchenie, ya dumayu chto.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Expressing opinion in Russian, ya dumayu chto refers to",
+   "o": [
+    "to agree",
+    "the Russian word meaning firstly",
+    "the Russian word meaning probably",
+    "the Russian phrase meaning I think that"
+   ],
+   "a": 3,
+   "s": "ya dumayu chto: the Russian phrase meaning I think that. The other options describe navemoye, soglashatsya, vo-pervykh.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "verb aspect in narration, as used in engineering drawing, means",
+   "o": [
+    "the close that resolves the account",
+    "the use of perfective verbs for single completed events",
+    "the point of greatest tension",
+    "the telling of events using the past tense"
+   ],
+   "a": 1,
+   "s": "verb aspect in narration: the use of perfective verbs for single completed events. The other options describe narration in the past, the conclusion of a narrative, the climax of a narrative.",
+   "t": "Narrative composition in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "avoiding copying is best described as",
+   "o": [
+    "the splitting of a complex sentence for clarity",
+    "the replacing of a word with one of similar meaning",
+    "the rule against lifting the original wording",
+    "the rule that paraphrase must not alter the sense"
+   ],
+   "a": 2,
+   "s": "avoiding copying: the rule against lifting the original wording. The other options describe keeping the meaning intact, using a synonym, shortening a long sentence.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines checking against the original.",
+   "o": [
+    "a word that looks alike but means differently",
+    "the selecting of the case required by the verb or preposition",
+    "the comparing of the translation with the source",
+    "the deciding how a name is written in Cyrillic"
+   ],
+   "a": 2,
+   "s": "checking against the original: the comparing of the translation with the source. The other options describe a false friend in translation, choosing the right case, handling proper names.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes avoiding repetition?",
+   "o": [
+    "the language of official and academic writing",
+    "the use of synonyms and pronouns to keep writing varied",
+    "the language of everyday speech",
+    "the varying of sentence length for readability"
+   ],
+   "a": 1,
+   "s": "avoiding repetition: the use of synonyms and pronouns to keep writing varied. The other options describe the colloquial register, sentence length and rhythm, the formal register.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "choosing the right aspect, as used in engineering drawing, means",
+   "o": [
+    "the comparing of the translation with the source",
+    "the deciding how a name is written in Cyrillic",
+    "the telling of events using the past tense",
+    "the selecting of perfective or imperfective for the sense"
+   ],
+   "a": 3,
+   "s": "choosing the right aspect: the selecting of perfective or imperfective for the sense. The other options describe narration in the past, handling proper names, checking against the original.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines changing the structure.",
+   "o": [
+    "the telling of events using the past tense",
+    "the restatement of a text in other words",
+    "the reordering of a sentence while keeping its sense",
+    "the rule against lifting the original wording"
+   ],
+   "a": 2,
+   "s": "changing the structure: the reordering of a sentence while keeping its sense. The other options describe paraphrase, avoiding copying, narration in the past.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the language of everyday speech?",
+   "o": [
+    "sentence length and rhythm",
+    "the formal register",
+    "style",
+    "the colloquial register"
+   ],
+   "a": 3,
+   "s": "the colloquial register: the language of everyday speech.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the Russian phrase meaning in my opinion.",
+   "o": [
+    "navemoye",
+    "ya dumayu chto",
+    "vozrazhat",
+    "po-moemu mneniyu"
+   ],
+   "a": 3,
+   "s": "po-moemu mneniyu: the Russian phrase meaning in my opinion.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the impersonal style of academic writing?",
+   "o": [
+    "the formal register",
+    "the scientific register",
+    "register",
+    "style"
+   ],
+   "a": 1,
+   "s": "the scientific register: the impersonal style of academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "“the restatement of a text in other words” is the definition of",
+   "o": [
+    "shortening a long sentence",
+    "avoiding copying",
+    "using a synonym",
+    "paraphrase"
+   ],
+   "a": 3,
+   "s": "paraphrase: the restatement of a text in other words.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "“the rule that paraphrase must not alter the sense” is the definition of",
+   "o": [
+    "changing the structure",
+    "using a synonym",
+    "keeping the meaning intact",
+    "avoiding copying"
+   ],
+   "a": 2,
+   "s": "keeping the meaning intact: the rule that paraphrase must not alter the sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the letter setting out a grievance and seeking remedy”",
+   "o": [
+    "a letter of complaint",
+    "the official closing formula",
+    "a formal letter",
+    "a letter of application"
+   ],
+   "a": 0,
+   "s": "a letter of complaint: the letter setting out a grievance and seeking remedy.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a letter written to an institution in an official style” describes which of the following?",
+   "o": [
+    "a letter of application",
+    "the polite form of address",
+    "a personal letter",
+    "a formal letter"
+   ],
+   "a": 3,
+   "s": "a formal letter: a letter written to an institution in an official style.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "“the deciding how a name is written in Cyrillic” is the definition of",
+   "o": [
+    "choosing the right case",
+    "handling proper names",
+    "a false friend in translation",
+    "narration in the past"
+   ],
+   "a": 1,
+   "s": "handling proper names: the deciding how a name is written in Cyrillic.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the selecting of the case required by the verb or preposition” describes which of the following?",
+   "o": [
+    "choosing the right aspect",
+    "narration in the past",
+    "translation into the target language",
+    "choosing the right case"
+   ],
+   "a": 3,
+   "s": "choosing the right case: the selecting of the case required by the verb or preposition.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rule that paraphrase must not alter the sense”",
+   "o": [
+    "changing the structure",
+    "using a synonym",
+    "keeping the meaning intact",
+    "avoiding copying"
+   ],
+   "a": 2,
+   "s": "keeping the meaning intact: the rule that paraphrase must not alter the sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the set words ending a formal Russian letter.",
+   "o": [
+    "a letter of application",
+    "a personal letter",
+    "the official closing formula",
+    "narration in the past"
+   ],
+   "a": 2,
+   "s": "the official closing formula: the set words ending a formal Russian letter.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "“to agree” is the definition of",
+   "o": [
+    "navemoye",
+    "vozrazhat",
+    "ya dumayu chto",
+    "soglashatsya"
+   ],
+   "a": 3,
+   "s": "soglashatsya: to agree.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the reordering of a sentence while keeping its sense” describes which of the following?",
+   "o": [
+    "changing the structure",
+    "shortening a long sentence",
+    "narration in the past",
+    "keeping the meaning intact"
+   ],
+   "a": 0,
+   "s": "changing the structure: the reordering of a sentence while keeping its sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the impersonal style of academic writing”",
+   "o": [
+    "style",
+    "the scientific register",
+    "the formal register",
+    "the colloquial register"
+   ],
+   "a": 1,
+   "s": "the scientific register: the impersonal style of academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the set words ending a formal Russian letter” describes which of the following?",
+   "o": [
+    "a letter of application",
+    "a letter of complaint",
+    "the official closing formula",
+    "narration in the past"
+   ],
+   "a": 2,
+   "s": "the official closing formula: the set words ending a formal Russian letter.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the deciding how a name is written in Cyrillic” describes which of the following?",
+   "o": [
+    "choosing the right aspect",
+    "choosing the right case",
+    "handling proper names",
+    "a false friend in translation"
+   ],
+   "a": 2,
+   "s": "handling proper names: the deciding how a name is written in Cyrillic.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the splitting of a complex sentence for clarity” describes which of the following?",
+   "o": [
+    "keeping the meaning intact",
+    "using a synonym",
+    "paraphrase",
+    "shortening a long sentence"
+   ],
+   "a": 3,
+   "s": "shortening a long sentence: the splitting of a complex sentence for clarity.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to object or disagree”",
+   "o": [
+    "po-moemu mneniyu",
+    "zaklyuchenie",
+    "vo-pervykh",
+    "vozrazhat"
+   ],
+   "a": 3,
+   "s": "vozrazhat: to object or disagree.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "“a conclusion drawn in argument” is the definition of",
+   "o": [
+    "navemoye",
+    "po-moemu mneniyu",
+    "soglashatsya",
+    "zaklyuchenie"
+   ],
+   "a": 3,
+   "s": "zaklyuchenie: a conclusion drawn in argument.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the Russian phrase meaning I think that” describes which of the following?",
+   "o": [
+    "vozrazhat",
+    "po-moemu mneniyu",
+    "ya dumayu chto",
+    "navemoye"
+   ],
+   "a": 2,
+   "s": "ya dumayu chto: the Russian phrase meaning I think that.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the use of the respectful form of you.",
+   "o": [
+    "a personal letter",
+    "the official closing formula",
+    "a formal letter",
+    "the polite form of address"
+   ],
+   "a": 3,
+   "s": "the polite form of address: the use of the respectful form of you.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the rule that paraphrase must not alter the sense.",
+   "o": [
+    "avoiding copying",
+    "keeping the meaning intact",
+    "using a synonym",
+    "shortening a long sentence"
+   ],
+   "a": 1,
+   "s": "keeping the meaning intact: the rule that paraphrase must not alter the sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the Russian word meaning firstly”",
+   "o": [
+    "ya dumayu chto",
+    "vozrazhat",
+    "vo-pervykh",
+    "soglashatsya"
+   ],
+   "a": 2,
+   "s": "vo-pervykh: the Russian word meaning firstly.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the restatement of a text in other words?",
+   "o": [
+    "shortening a long sentence",
+    "changing the structure",
+    "avoiding copying",
+    "paraphrase"
+   ],
+   "a": 3,
+   "s": "paraphrase: the restatement of a text in other words.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the letter applying for a post or place?",
+   "o": [
+    "a letter of complaint",
+    "a letter of application",
+    "a formal letter",
+    "the polite form of address"
+   ],
+   "a": 1,
+   "s": "a letter of application: the letter applying for a post or place.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the language of official and academic writing?",
+   "o": [
+    "sentence length and rhythm",
+    "the scientific register",
+    "style",
+    "the formal register"
+   ],
+   "a": 3,
+   "s": "the formal register: the language of official and academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the level of formality suited to the situation.",
+   "o": [
+    "register",
+    "the formal register",
+    "the colloquial register",
+    "sentence length and rhythm"
+   ],
+   "a": 0,
+   "s": "register: the level of formality suited to the situation.",
+   "t": "Style and register in Russian writing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the use of perfective verbs for single completed events.",
+   "o": [
+    "narration in the past",
+    "the setting of a narrative",
+    "the climax of a narrative",
+    "verb aspect in narration"
+   ],
+   "a": 3,
+   "s": "verb aspect in narration: the use of perfective verbs for single completed events.",
+   "t": "Narrative composition in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the letter applying for a post or place”",
+   "o": [
+    "a letter of application",
+    "a formal letter",
+    "the official closing formula",
+    "a letter of complaint"
+   ],
+   "a": 0,
+   "s": "a letter of application: the letter applying for a post or place.",
+   "t": "Formal and informal letters",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the rule that paraphrase must not alter the sense?",
+   "o": [
+    "narration in the past",
+    "paraphrase",
+    "keeping the meaning intact",
+    "changing the structure"
+   ],
+   "a": 2,
+   "s": "keeping the meaning intact: the rule that paraphrase must not alter the sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a conclusion drawn in argument”",
+   "o": [
+    "soglashatsya",
+    "zaklyuchenie",
+    "navemoye",
+    "po-moemu mneniyu"
+   ],
+   "a": 1,
+   "s": "zaklyuchenie: a conclusion drawn in argument.",
+   "t": "Expressing opinion in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the close that resolves the account.",
+   "o": [
+    "verb aspect in narration",
+    "the conclusion of a narrative",
+    "time markers",
+    "the climax of a narrative"
+   ],
+   "a": 1,
+   "s": "the conclusion of a narrative: the close that resolves the account.",
+   "t": "Narrative composition in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the comparing of the translation with the source”",
+   "o": [
+    "checking against the original",
+    "handling proper names",
+    "choosing the right case",
+    "choosing the right aspect"
+   ],
+   "a": 0,
+   "s": "checking against the original: the comparing of the translation with the source.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the words such as snachala and potom that order events”",
+   "o": [
+    "po-moemu mneniyu",
+    "verb aspect in narration",
+    "narration in the past",
+    "time markers"
+   ],
+   "a": 3,
+   "s": "time markers: the words such as snachala and potom that order events.",
+   "t": "Narrative composition in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the telling of events using the past tense?",
+   "o": [
+    "the setting of a narrative",
+    "verb aspect in narration",
+    "narration in the past",
+    "the conclusion of a narrative"
+   ],
+   "a": 2,
+   "s": "narration in the past: the telling of events using the past tense.",
+   "t": "Narrative composition in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the words such as snachala and potom that order events.",
+   "o": [
+    "time markers",
+    "the conclusion of a narrative",
+    "the climax of a narrative",
+    "po-moemu mneniyu"
+   ],
+   "a": 0,
+   "s": "time markers: the words such as snachala and potom that order events.",
+   "t": "Narrative composition in Russian",
+   "d": "medium"
+  },
+  {
+   "q": "“the selecting of perfective or imperfective for the sense” is the definition of",
+   "o": [
+    "choosing the right aspect",
+    "a false friend in translation",
+    "translation into the target language",
+    "choosing the right case"
+   ],
+   "a": 0,
+   "s": "choosing the right aspect: the selecting of perfective or imperfective for the sense.",
+   "t": "Translating into Russian",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the splitting of a complex sentence for clarity.",
+   "o": [
+    "avoiding copying",
+    "narration in the past",
+    "shortening a long sentence",
+    "keeping the meaning intact"
+   ],
+   "a": 2,
+   "s": "shortening a long sentence: the splitting of a complex sentence for clarity.",
+   "t": "Paraphrasing a Russian text",
+   "d": "medium"
+  },
+  {
+   "q": "“the close that resolves the account” is the definition of",
+   "o": [
+    "the conclusion of a narrative",
+    "verb aspect in narration",
+    "time markers",
+    "the climax of a narrative"
+   ],
+   "a": 0,
+   "s": "the conclusion of a narrative: the close that resolves the account.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of the respectful form of you?",
+   "o": [
+    "a personal letter",
+    "a formal letter",
+    "a letter of application",
+    "the polite form of address"
+   ],
+   "a": 3,
+   "s": "the polite form of address: the use of the respectful form of you.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the point of greatest tension.",
+   "o": [
+    "narration in the past",
+    "po-moemu mneniyu",
+    "the climax of a narrative",
+    "the setting of a narrative"
+   ],
+   "a": 2,
+   "s": "the climax of a narrative: the point of greatest tension.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the comparing of the translation with the source” is the definition of",
+   "o": [
+    "choosing the right aspect",
+    "checking against the original",
+    "handling proper names",
+    "narration in the past"
+   ],
+   "a": 1,
+   "s": "checking against the original: the comparing of the translation with the source.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the deciding how a name is written in Cyrillic?",
+   "o": [
+    "a false friend in translation",
+    "choosing the right case",
+    "choosing the right aspect",
+    "handling proper names"
+   ],
+   "a": 3,
+   "s": "handling proper names: the deciding how a name is written in Cyrillic.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the rendering of a text into Russian?",
+   "o": [
+    "choosing the right case",
+    "choosing the right aspect",
+    "translation into the target language",
+    "checking against the original"
+   ],
+   "a": 2,
+   "s": "translation into the target language: the rendering of a text into Russian.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the replacing of a word with one of similar meaning” is the definition of",
+   "o": [
+    "narration in the past",
+    "using a synonym",
+    "paraphrase",
+    "shortening a long sentence"
+   ],
+   "a": 1,
+   "s": "using a synonym: the replacing of a word with one of similar meaning.",
+   "t": "Paraphrasing a Russian text",
+   "d": "difficult"
+  },
+  {
+   "q": "“the point of greatest tension” is the definition of",
+   "o": [
+    "po-moemu mneniyu",
+    "narration in the past",
+    "the climax of a narrative",
+    "verb aspect in narration"
+   ],
+   "a": 2,
+   "s": "the climax of a narrative: the point of greatest tension.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the varying of sentence length for readability” describes which of the following?",
+   "o": [
+    "the formal register",
+    "sentence length and rhythm",
+    "the colloquial register",
+    "avoiding repetition"
+   ],
+   "a": 1,
+   "s": "sentence length and rhythm: the varying of sentence length for readability.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the rule that paraphrase must not alter the sense” describes which of the following?",
+   "o": [
+    "narration in the past",
+    "keeping the meaning intact",
+    "paraphrase",
+    "avoiding copying"
+   ],
+   "a": 1,
+   "s": "keeping the meaning intact: the rule that paraphrase must not alter the sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of the respectful form of you”",
+   "o": [
+    "the polite form of address",
+    "a formal letter",
+    "a letter of application",
+    "narration in the past"
+   ],
+   "a": 0,
+   "s": "the polite form of address: the use of the respectful form of you.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of synonyms and pronouns to keep writing varied” is the definition of",
+   "o": [
+    "the formal register",
+    "avoiding repetition",
+    "sentence length and rhythm",
+    "the scientific register"
+   ],
+   "a": 1,
+   "s": "avoiding repetition: the use of synonyms and pronouns to keep writing varied.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a conclusion drawn in argument” describes which of the following?",
+   "o": [
+    "zaklyuchenie",
+    "po-moemu mneniyu",
+    "vozrazhat",
+    "navemoye"
+   ],
+   "a": 0,
+   "s": "zaklyuchenie: a conclusion drawn in argument.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as to object or disagree.",
+   "o": [
+    "zaklyuchenie",
+    "vo-pervykh",
+    "po-moemu mneniyu",
+    "vozrazhat"
+   ],
+   "a": 3,
+   "s": "vozrazhat: to object or disagree.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to agree”",
+   "o": [
+    "ya dumayu chto",
+    "zaklyuchenie",
+    "soglashatsya",
+    "vozrazhat"
+   ],
+   "a": 2,
+   "s": "soglashatsya: to agree.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a letter written to an institution in an official style.",
+   "o": [
+    "the polite form of address",
+    "a letter of complaint",
+    "a formal letter",
+    "a personal letter"
+   ],
+   "a": 2,
+   "s": "a formal letter: a letter written to an institution in an official style.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of perfective verbs for single completed events” is the definition of",
+   "o": [
+    "po-moemu mneniyu",
+    "verb aspect in narration",
+    "time markers",
+    "the climax of a narrative"
+   ],
+   "a": 1,
+   "s": "verb aspect in narration: the use of perfective verbs for single completed events.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the manner in which a writer uses language” is the definition of",
+   "o": [
+    "avoiding repetition",
+    "sentence length and rhythm",
+    "register",
+    "style"
+   ],
+   "a": 3,
+   "s": "style: the manner in which a writer uses language.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the comparing of the translation with the source?",
+   "o": [
+    "choosing the right aspect",
+    "checking against the original",
+    "handling proper names",
+    "a false friend in translation"
+   ],
+   "a": 1,
+   "s": "checking against the original: the comparing of the translation with the source.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the point of greatest tension”",
+   "o": [
+    "po-moemu mneniyu",
+    "the setting of a narrative",
+    "the climax of a narrative",
+    "verb aspect in narration"
+   ],
+   "a": 2,
+   "s": "the climax of a narrative: the point of greatest tension.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the Russian phrase meaning I think that.",
+   "o": [
+    "vozrazhat",
+    "vo-pervykh",
+    "ya dumayu chto",
+    "zaklyuchenie"
+   ],
+   "a": 2,
+   "s": "ya dumayu chto: the Russian phrase meaning I think that.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the place and time where the story happens” is the definition of",
+   "o": [
+    "the setting of a narrative",
+    "the conclusion of a narrative",
+    "time markers",
+    "narration in the past"
+   ],
+   "a": 0,
+   "s": "the setting of a narrative: the place and time where the story happens.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the rendering of a text into Russian” describes which of the following?",
+   "o": [
+    "checking against the original",
+    "choosing the right case",
+    "a false friend in translation",
+    "translation into the target language"
+   ],
+   "a": 3,
+   "s": "translation into the target language: the rendering of a text into Russian.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the language of official and academic writing” is the definition of",
+   "o": [
+    "style",
+    "avoiding repetition",
+    "sentence length and rhythm",
+    "the formal register"
+   ],
+   "a": 3,
+   "s": "the formal register: the language of official and academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the Russian word meaning firstly?",
+   "o": [
+    "vozrazhat",
+    "po-moemu mneniyu",
+    "soglashatsya",
+    "vo-pervykh"
+   ],
+   "a": 3,
+   "s": "vo-pervykh: the Russian word meaning firstly.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the Russian word meaning probably.",
+   "o": [
+    "po-moemu mneniyu",
+    "navemoye",
+    "vozrazhat",
+    "zaklyuchenie"
+   ],
+   "a": 1,
+   "s": "navemoye: the Russian word meaning probably.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the selecting of the case required by the verb or preposition?",
+   "o": [
+    "narration in the past",
+    "choosing the right case",
+    "handling proper names",
+    "translation into the target language"
+   ],
+   "a": 1,
+   "s": "choosing the right case: the selecting of the case required by the verb or preposition.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the Russian phrase meaning in my opinion” is the definition of",
+   "o": [
+    "vo-pervykh",
+    "zaklyuchenie",
+    "po-moemu mneniyu",
+    "vozrazhat"
+   ],
+   "a": 2,
+   "s": "po-moemu mneniyu: the Russian phrase meaning in my opinion.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the Russian word meaning probably” describes which of the following?",
+   "o": [
+    "vo-pervykh",
+    "po-moemu mneniyu",
+    "soglashatsya",
+    "navemoye"
+   ],
+   "a": 3,
+   "s": "navemoye: the Russian word meaning probably.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“a letter to a friend or relative” is the definition of",
+   "o": [
+    "narration in the past",
+    "a letter of complaint",
+    "a personal letter",
+    "the polite form of address"
+   ],
+   "a": 2,
+   "s": "a personal letter: a letter to a friend or relative.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the selecting of perfective or imperfective for the sense”",
+   "o": [
+    "choosing the right aspect",
+    "handling proper names",
+    "choosing the right case",
+    "a false friend in translation"
+   ],
+   "a": 0,
+   "s": "choosing the right aspect: the selecting of perfective or imperfective for the sense.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the use of synonyms and pronouns to keep writing varied” describes which of the following?",
+   "o": [
+    "the colloquial register",
+    "register",
+    "avoiding repetition",
+    "style"
+   ],
+   "a": 2,
+   "s": "avoiding repetition: the use of synonyms and pronouns to keep writing varied.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the selecting of the case required by the verb or preposition”",
+   "o": [
+    "a false friend in translation",
+    "choosing the right case",
+    "translation into the target language",
+    "choosing the right aspect"
+   ],
+   "a": 1,
+   "s": "choosing the right case: the selecting of the case required by the verb or preposition.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of the respectful form of you” is the definition of",
+   "o": [
+    "a formal letter",
+    "a letter of application",
+    "the polite form of address",
+    "the official closing formula"
+   ],
+   "a": 2,
+   "s": "the polite form of address: the use of the respectful form of you.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the restatement of a text in other words.",
+   "o": [
+    "narration in the past",
+    "keeping the meaning intact",
+    "changing the structure",
+    "paraphrase"
+   ],
+   "a": 3,
+   "s": "paraphrase: the restatement of a text in other words.",
+   "t": "Paraphrasing a Russian text",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a word that looks alike but means differently” describes which of the following?",
+   "o": [
+    "checking against the original",
+    "a false friend in translation",
+    "choosing the right aspect",
+    "translation into the target language"
+   ],
+   "a": 1,
+   "s": "a false friend in translation: a word that looks alike but means differently.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “to object or disagree” describes which of the following?",
+   "o": [
+    "zaklyuchenie",
+    "vozrazhat",
+    "navemoye",
+    "ya dumayu chto"
+   ],
+   "a": 1,
+   "s": "vozrazhat: to object or disagree.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the set words ending a formal Russian letter?",
+   "o": [
+    "a letter of application",
+    "the official closing formula",
+    "a formal letter",
+    "the polite form of address"
+   ],
+   "a": 1,
+   "s": "the official closing formula: the set words ending a formal Russian letter.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the varying of sentence length for readability.",
+   "o": [
+    "the colloquial register",
+    "style",
+    "sentence length and rhythm",
+    "register"
+   ],
+   "a": 2,
+   "s": "sentence length and rhythm: the varying of sentence length for readability.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the rendering of a text into Russian” is the definition of",
+   "o": [
+    "choosing the right case",
+    "choosing the right aspect",
+    "narration in the past",
+    "translation into the target language"
+   ],
+   "a": 3,
+   "s": "translation into the target language: the rendering of a text into Russian.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the selecting of perfective or imperfective for the sense” describes which of the following?",
+   "o": [
+    "translation into the target language",
+    "a false friend in translation",
+    "narration in the past",
+    "choosing the right aspect"
+   ],
+   "a": 3,
+   "s": "choosing the right aspect: the selecting of perfective or imperfective for the sense.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the letter setting out a grievance and seeking remedy?",
+   "o": [
+    "a letter of complaint",
+    "the official closing formula",
+    "a formal letter",
+    "a letter of application"
+   ],
+   "a": 0,
+   "s": "a letter of complaint: the letter setting out a grievance and seeking remedy.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the replacing of a word with one of similar meaning” describes which of the following?",
+   "o": [
+    "narration in the past",
+    "paraphrase",
+    "using a synonym",
+    "shortening a long sentence"
+   ],
+   "a": 2,
+   "s": "using a synonym: the replacing of a word with one of similar meaning.",
+   "t": "Paraphrasing a Russian text",
+   "d": "difficult"
+  },
+  {
+   "q": "“the level of formality suited to the situation” is the definition of",
+   "o": [
+    "register",
+    "style",
+    "sentence length and rhythm",
+    "the colloquial register"
+   ],
+   "a": 0,
+   "s": "register: the level of formality suited to the situation.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a letter to a friend or relative” describes which of the following?",
+   "o": [
+    "narration in the past",
+    "the polite form of address",
+    "a personal letter",
+    "a letter of application"
+   ],
+   "a": 2,
+   "s": "a personal letter: a letter to a friend or relative.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "“the set words ending a formal Russian letter” is the definition of",
+   "o": [
+    "a letter of application",
+    "the official closing formula",
+    "a letter of complaint",
+    "narration in the past"
+   ],
+   "a": 1,
+   "s": "the official closing formula: the set words ending a formal Russian letter.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "“the Russian phrase meaning I think that” is the definition of",
+   "o": [
+    "zaklyuchenie",
+    "po-moemu mneniyu",
+    "ya dumayu chto",
+    "soglashatsya"
+   ],
+   "a": 2,
+   "s": "ya dumayu chto: the Russian phrase meaning I think that.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the level of formality suited to the situation” describes which of the following?",
+   "o": [
+    "register",
+    "style",
+    "the formal register",
+    "sentence length and rhythm"
+   ],
+   "a": 0,
+   "s": "register: the level of formality suited to the situation.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the words such as snachala and potom that order events” describes which of the following?",
+   "o": [
+    "verb aspect in narration",
+    "the setting of a narrative",
+    "time markers",
+    "the climax of a narrative"
+   ],
+   "a": 2,
+   "s": "time markers: the words such as snachala and potom that order events.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the replacing of a word with one of similar meaning”",
+   "o": [
+    "avoiding copying",
+    "using a synonym",
+    "keeping the meaning intact",
+    "changing the structure"
+   ],
+   "a": 1,
+   "s": "using a synonym: the replacing of a word with one of similar meaning.",
+   "t": "Paraphrasing a Russian text",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of perfective verbs for single completed events?",
+   "o": [
+    "narration in the past",
+    "the conclusion of a narrative",
+    "the climax of a narrative",
+    "verb aspect in narration"
+   ],
+   "a": 3,
+   "s": "verb aspect in narration: the use of perfective verbs for single completed events.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the varying of sentence length for readability?",
+   "o": [
+    "sentence length and rhythm",
+    "style",
+    "the colloquial register",
+    "the formal register"
+   ],
+   "a": 0,
+   "s": "sentence length and rhythm: the varying of sentence length for readability.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the Russian word meaning probably” is the definition of",
+   "o": [
+    "vozrazhat",
+    "soglashatsya",
+    "zaklyuchenie",
+    "navemoye"
+   ],
+   "a": 3,
+   "s": "navemoye: the Russian word meaning probably.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the rule against lifting the original wording” describes which of the following?",
+   "o": [
+    "shortening a long sentence",
+    "avoiding copying",
+    "using a synonym",
+    "paraphrase"
+   ],
+   "a": 1,
+   "s": "avoiding copying: the rule against lifting the original wording.",
+   "t": "Paraphrasing a Russian text",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the place and time where the story happens” describes which of the following?",
+   "o": [
+    "time markers",
+    "the setting of a narrative",
+    "the conclusion of a narrative",
+    "po-moemu mneniyu"
+   ],
+   "a": 1,
+   "s": "the setting of a narrative: the place and time where the story happens.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the use of the respectful form of you” describes which of the following?",
+   "o": [
+    "a formal letter",
+    "the official closing formula",
+    "a personal letter",
+    "the polite form of address"
+   ],
+   "a": 3,
+   "s": "the polite form of address: the use of the respectful form of you.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the impersonal style of academic writing.",
+   "o": [
+    "register",
+    "the scientific register",
+    "the colloquial register",
+    "the formal register"
+   ],
+   "a": 1,
+   "s": "the scientific register: the impersonal style of academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rendering of a text into Russian”",
+   "o": [
+    "checking against the original",
+    "translation into the target language",
+    "handling proper names",
+    "choosing the right aspect"
+   ],
+   "a": 1,
+   "s": "translation into the target language: the rendering of a text into Russian.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the letter setting out a grievance and seeking remedy” is the definition of",
+   "o": [
+    "the polite form of address",
+    "a letter of application",
+    "a letter of complaint",
+    "a formal letter"
+   ],
+   "a": 2,
+   "s": "a letter of complaint: the letter setting out a grievance and seeking remedy.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "“the impersonal style of academic writing” is the definition of",
+   "o": [
+    "the colloquial register",
+    "the scientific register",
+    "avoiding repetition",
+    "style"
+   ],
+   "a": 1,
+   "s": "the scientific register: the impersonal style of academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the selecting of the case required by the verb or preposition.",
+   "o": [
+    "handling proper names",
+    "choosing the right case",
+    "narration in the past",
+    "checking against the original"
+   ],
+   "a": 1,
+   "s": "choosing the right case: the selecting of the case required by the verb or preposition.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "“the telling of events using the past tense” is the definition of",
+   "o": [
+    "time markers",
+    "narration in the past",
+    "verb aspect in narration",
+    "the conclusion of a narrative"
+   ],
+   "a": 1,
+   "s": "narration in the past: the telling of events using the past tense.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the place and time where the story happens?",
+   "o": [
+    "verb aspect in narration",
+    "the setting of a narrative",
+    "narration in the past",
+    "the conclusion of a narrative"
+   ],
+   "a": 1,
+   "s": "the setting of a narrative: the place and time where the story happens.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the rule against lifting the original wording?",
+   "o": [
+    "avoiding copying",
+    "keeping the meaning intact",
+    "narration in the past",
+    "shortening a long sentence"
+   ],
+   "a": 0,
+   "s": "avoiding copying: the rule against lifting the original wording.",
+   "t": "Paraphrasing a Russian text",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the telling of events using the past tense”",
+   "o": [
+    "the setting of a narrative",
+    "the conclusion of a narrative",
+    "verb aspect in narration",
+    "narration in the past"
+   ],
+   "a": 3,
+   "s": "narration in the past: the telling of events using the past tense.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the Russian phrase meaning in my opinion”",
+   "o": [
+    "navemoye",
+    "ya dumayu chto",
+    "po-moemu mneniyu",
+    "zaklyuchenie"
+   ],
+   "a": 2,
+   "s": "po-moemu mneniyu: the Russian phrase meaning in my opinion.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a word that looks alike but means differently.",
+   "o": [
+    "narration in the past",
+    "a false friend in translation",
+    "choosing the right case",
+    "handling proper names"
+   ],
+   "a": 1,
+   "s": "a false friend in translation: a word that looks alike but means differently.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the point of greatest tension” describes which of the following?",
+   "o": [
+    "verb aspect in narration",
+    "time markers",
+    "the climax of a narrative",
+    "po-moemu mneniyu"
+   ],
+   "a": 2,
+   "s": "the climax of a narrative: the point of greatest tension.",
+   "t": "Narrative composition in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the Russian word meaning probably?",
+   "o": [
+    "ya dumayu chto",
+    "vo-pervykh",
+    "navemoye",
+    "soglashatsya"
+   ],
+   "a": 2,
+   "s": "navemoye: the Russian word meaning probably.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the letter applying for a post or place” describes which of the following?",
+   "o": [
+    "a letter of complaint",
+    "a letter of application",
+    "narration in the past",
+    "the polite form of address"
+   ],
+   "a": 1,
+   "s": "a letter of application: the letter applying for a post or place.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the level of formality suited to the situation?",
+   "o": [
+    "the colloquial register",
+    "the scientific register",
+    "the formal register",
+    "register"
+   ],
+   "a": 3,
+   "s": "register: the level of formality suited to the situation.",
+   "t": "Style and register in Russian writing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the deciding how a name is written in Cyrillic”",
+   "o": [
+    "choosing the right case",
+    "a false friend in translation",
+    "choosing the right aspect",
+    "handling proper names"
+   ],
+   "a": 3,
+   "s": "handling proper names: the deciding how a name is written in Cyrillic.",
+   "t": "Translating into Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a letter to a friend or relative?",
+   "o": [
+    "the official closing formula",
+    "a letter of application",
+    "the polite form of address",
+    "a personal letter"
+   ],
+   "a": 3,
+   "s": "a personal letter: a letter to a friend or relative.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “to agree” describes which of the following?",
+   "o": [
+    "navemoye",
+    "ya dumayu chto",
+    "soglashatsya",
+    "vozrazhat"
+   ],
+   "a": 2,
+   "s": "soglashatsya: to agree.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a letter to a friend or relative”",
+   "o": [
+    "the polite form of address",
+    "the official closing formula",
+    "a letter of complaint",
+    "a personal letter"
+   ],
+   "a": 3,
+   "s": "a personal letter: a letter to a friend or relative.",
+   "t": "Formal and informal letters",
+   "d": "difficult"
+  },
+  {
+   "q": "“the Russian word meaning firstly” is the definition of",
+   "o": [
+    "vo-pervykh",
+    "zaklyuchenie",
+    "soglashatsya",
+    "navemoye"
+   ],
+   "a": 0,
+   "s": "vo-pervykh: the Russian word meaning firstly.",
+   "t": "Expressing opinion in Russian",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rule against lifting the original wording”",
+   "o": [
+    "using a synonym",
+    "paraphrase",
+    "avoiding copying",
+    "narration in the past"
+   ],
+   "a": 2,
+   "s": "avoiding copying: the rule against lifting the original wording.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the language of everyday speech” describes which of the following?",
+   "o": [
+    "the formal register",
+    "the colloquial register",
+    "avoiding repetition",
+    "register"
+   ],
+   "a": 1,
+   "s": "the colloquial register: the language of everyday speech.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the deciding how a name is written in Cyrillic.",
+   "o": [
+    "narration in the past",
+    "handling proper names",
+    "checking against the original",
+    "a false friend in translation"
+   ],
+   "a": 1,
+   "s": "handling proper names: the deciding how a name is written in Cyrillic.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the comparing of the translation with the source.",
+   "o": [
+    "checking against the original",
+    "a false friend in translation",
+    "choosing the right aspect",
+    "narration in the past"
+   ],
+   "a": 0,
+   "s": "checking against the original: the comparing of the translation with the source.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a conclusion drawn in argument.",
+   "o": [
+    "zaklyuchenie",
+    "vo-pervykh",
+    "navemoye",
+    "ya dumayu chto"
+   ],
+   "a": 0,
+   "s": "zaklyuchenie: a conclusion drawn in argument.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the Russian word meaning probably”",
+   "o": [
+    "po-moemu mneniyu",
+    "ya dumayu chto",
+    "navemoye",
+    "zaklyuchenie"
+   ],
+   "a": 2,
+   "s": "navemoye: the Russian word meaning probably.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the reordering of a sentence while keeping its sense?",
+   "o": [
+    "changing the structure",
+    "avoiding copying",
+    "narration in the past",
+    "shortening a long sentence"
+   ],
+   "a": 0,
+   "s": "changing the structure: the reordering of a sentence while keeping its sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the language of official and academic writing”",
+   "o": [
+    "sentence length and rhythm",
+    "style",
+    "the formal register",
+    "register"
+   ],
+   "a": 2,
+   "s": "the formal register: the language of official and academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the manner in which a writer uses language.",
+   "o": [
+    "style",
+    "sentence length and rhythm",
+    "the formal register",
+    "the colloquial register"
+   ],
+   "a": 0,
+   "s": "style: the manner in which a writer uses language.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the telling of events using the past tense.",
+   "o": [
+    "narration in the past",
+    "po-moemu mneniyu",
+    "the climax of a narrative",
+    "the conclusion of a narrative"
+   ],
+   "a": 0,
+   "s": "narration in the past: the telling of events using the past tense.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the manner in which a writer uses language” describes which of the following?",
+   "o": [
+    "register",
+    "avoiding repetition",
+    "style",
+    "sentence length and rhythm"
+   ],
+   "a": 2,
+   "s": "style: the manner in which a writer uses language.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the letter setting out a grievance and seeking remedy.",
+   "o": [
+    "a formal letter",
+    "a letter of application",
+    "the official closing formula",
+    "a letter of complaint"
+   ],
+   "a": 3,
+   "s": "a letter of complaint: the letter setting out a grievance and seeking remedy.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the Russian phrase meaning I think that?",
+   "o": [
+    "po-moemu mneniyu",
+    "soglashatsya",
+    "vozrazhat",
+    "ya dumayu chto"
+   ],
+   "a": 3,
+   "s": "ya dumayu chto: the Russian phrase meaning I think that.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the language of everyday speech” is the definition of",
+   "o": [
+    "register",
+    "the formal register",
+    "style",
+    "the colloquial register"
+   ],
+   "a": 3,
+   "s": "the colloquial register: the language of everyday speech.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the restatement of a text in other words” describes which of the following?",
+   "o": [
+    "narration in the past",
+    "changing the structure",
+    "paraphrase",
+    "keeping the meaning intact"
+   ],
+   "a": 2,
+   "s": "paraphrase: the restatement of a text in other words.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the comparing of the translation with the source” describes which of the following?",
+   "o": [
+    "choosing the right aspect",
+    "checking against the original",
+    "choosing the right case",
+    "handling proper names"
+   ],
+   "a": 1,
+   "s": "checking against the original: the comparing of the translation with the source.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the replacing of a word with one of similar meaning.",
+   "o": [
+    "shortening a long sentence",
+    "changing the structure",
+    "avoiding copying",
+    "using a synonym"
+   ],
+   "a": 3,
+   "s": "using a synonym: the replacing of a word with one of similar meaning.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the impersonal style of academic writing” describes which of the following?",
+   "o": [
+    "avoiding repetition",
+    "the scientific register",
+    "style",
+    "register"
+   ],
+   "a": 1,
+   "s": "the scientific register: the impersonal style of academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the Russian phrase meaning in my opinion?",
+   "o": [
+    "po-moemu mneniyu",
+    "vo-pervykh",
+    "navemoye",
+    "ya dumayu chto"
+   ],
+   "a": 0,
+   "s": "po-moemu mneniyu: the Russian phrase meaning in my opinion.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the language of official and academic writing.",
+   "o": [
+    "style",
+    "the formal register",
+    "the colloquial register",
+    "the scientific register"
+   ],
+   "a": 1,
+   "s": "the formal register: the language of official and academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the rendering of a text into Russian.",
+   "o": [
+    "checking against the original",
+    "choosing the right aspect",
+    "narration in the past",
+    "translation into the target language"
+   ],
+   "a": 3,
+   "s": "translation into the target language: the rendering of a text into Russian.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as to agree.",
+   "o": [
+    "vozrazhat",
+    "vo-pervykh",
+    "soglashatsya",
+    "po-moemu mneniyu"
+   ],
+   "a": 2,
+   "s": "soglashatsya: to agree.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the close that resolves the account?",
+   "o": [
+    "the climax of a narrative",
+    "po-moemu mneniyu",
+    "the conclusion of a narrative",
+    "narration in the past"
+   ],
+   "a": 2,
+   "s": "the conclusion of a narrative: the close that resolves the account.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a letter written to an institution in an official style”",
+   "o": [
+    "narration in the past",
+    "a personal letter",
+    "a formal letter",
+    "a letter of application"
+   ],
+   "a": 2,
+   "s": "a formal letter: a letter written to an institution in an official style.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the language of everyday speech”",
+   "o": [
+    "the colloquial register",
+    "avoiding repetition",
+    "style",
+    "the scientific register"
+   ],
+   "a": 0,
+   "s": "the colloquial register: the language of everyday speech.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of perfective verbs for single completed events” describes which of the following?",
+   "o": [
+    "verb aspect in narration",
+    "po-moemu mneniyu",
+    "the climax of a narrative",
+    "the conclusion of a narrative"
+   ],
+   "a": 0,
+   "s": "verb aspect in narration: the use of perfective verbs for single completed events.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the close that resolves the account”",
+   "o": [
+    "po-moemu mneniyu",
+    "narration in the past",
+    "the setting of a narrative",
+    "the conclusion of a narrative"
+   ],
+   "a": 3,
+   "s": "the conclusion of a narrative: the close that resolves the account.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the letter applying for a post or place” is the definition of",
+   "o": [
+    "a letter of application",
+    "a formal letter",
+    "narration in the past",
+    "the polite form of address"
+   ],
+   "a": 0,
+   "s": "a letter of application: the letter applying for a post or place.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a word that looks alike but means differently?",
+   "o": [
+    "a false friend in translation",
+    "narration in the past",
+    "translation into the target language",
+    "handling proper names"
+   ],
+   "a": 0,
+   "s": "a false friend in translation: a word that looks alike but means differently.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the telling of events using the past tense” describes which of the following?",
+   "o": [
+    "time markers",
+    "narration in the past",
+    "po-moemu mneniyu",
+    "the setting of a narrative"
+   ],
+   "a": 1,
+   "s": "narration in the past: the telling of events using the past tense.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the place and time where the story happens”",
+   "o": [
+    "time markers",
+    "the setting of a narrative",
+    "po-moemu mneniyu",
+    "the conclusion of a narrative"
+   ],
+   "a": 1,
+   "s": "the setting of a narrative: the place and time where the story happens.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the varying of sentence length for readability” is the definition of",
+   "o": [
+    "register",
+    "sentence length and rhythm",
+    "the colloquial register",
+    "avoiding repetition"
+   ],
+   "a": 1,
+   "s": "sentence length and rhythm: the varying of sentence length for readability.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a conclusion drawn in argument?",
+   "o": [
+    "po-moemu mneniyu",
+    "soglashatsya",
+    "zaklyuchenie",
+    "vo-pervykh"
+   ],
+   "a": 2,
+   "s": "zaklyuchenie: a conclusion drawn in argument.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the selecting of the case required by the verb or preposition” is the definition of",
+   "o": [
+    "narration in the past",
+    "translation into the target language",
+    "a false friend in translation",
+    "choosing the right case"
+   ],
+   "a": 3,
+   "s": "choosing the right case: the selecting of the case required by the verb or preposition.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the varying of sentence length for readability”",
+   "o": [
+    "avoiding repetition",
+    "the scientific register",
+    "sentence length and rhythm",
+    "the colloquial register"
+   ],
+   "a": 2,
+   "s": "sentence length and rhythm: the varying of sentence length for readability.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the words such as snachala and potom that order events” is the definition of",
+   "o": [
+    "narration in the past",
+    "the climax of a narrative",
+    "the conclusion of a narrative",
+    "time markers"
+   ],
+   "a": 3,
+   "s": "time markers: the words such as snachala and potom that order events.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a word that looks alike but means differently”",
+   "o": [
+    "choosing the right case",
+    "a false friend in translation",
+    "choosing the right aspect",
+    "translation into the target language"
+   ],
+   "a": 1,
+   "s": "a false friend in translation: a word that looks alike but means differently.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the Russian phrase meaning in my opinion” describes which of the following?",
+   "o": [
+    "navemoye",
+    "po-moemu mneniyu",
+    "ya dumayu chto",
+    "vozrazhat"
+   ],
+   "a": 1,
+   "s": "po-moemu mneniyu: the Russian phrase meaning in my opinion.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the point of greatest tension?",
+   "o": [
+    "the climax of a narrative",
+    "the setting of a narrative",
+    "verb aspect in narration",
+    "narration in the past"
+   ],
+   "a": 0,
+   "s": "the climax of a narrative: the point of greatest tension.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the language of official and academic writing” describes which of the following?",
+   "o": [
+    "the scientific register",
+    "the colloquial register",
+    "the formal register",
+    "avoiding repetition"
+   ],
+   "a": 2,
+   "s": "the formal register: the language of official and academic writing.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the reordering of a sentence while keeping its sense” is the definition of",
+   "o": [
+    "paraphrase",
+    "changing the structure",
+    "using a synonym",
+    "avoiding copying"
+   ],
+   "a": 1,
+   "s": "changing the structure: the reordering of a sentence while keeping its sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the Russian word meaning firstly” describes which of the following?",
+   "o": [
+    "vo-pervykh",
+    "po-moemu mneniyu",
+    "soglashatsya",
+    "vozrazhat"
+   ],
+   "a": 0,
+   "s": "vo-pervykh: the Russian word meaning firstly.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the restatement of a text in other words”",
+   "o": [
+    "changing the structure",
+    "avoiding copying",
+    "using a synonym",
+    "paraphrase"
+   ],
+   "a": 3,
+   "s": "paraphrase: the restatement of a text in other words.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the letter applying for a post or place.",
+   "o": [
+    "a formal letter",
+    "the polite form of address",
+    "a letter of complaint",
+    "a letter of application"
+   ],
+   "a": 3,
+   "s": "a letter of application: the letter applying for a post or place.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the rule against lifting the original wording.",
+   "o": [
+    "paraphrase",
+    "avoiding copying",
+    "changing the structure",
+    "narration in the past"
+   ],
+   "a": 1,
+   "s": "avoiding copying: the rule against lifting the original wording.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the close that resolves the account” describes which of the following?",
+   "o": [
+    "the conclusion of a narrative",
+    "the climax of a narrative",
+    "po-moemu mneniyu",
+    "narration in the past"
+   ],
+   "a": 0,
+   "s": "the conclusion of a narrative: the close that resolves the account.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of synonyms and pronouns to keep writing varied”",
+   "o": [
+    "the formal register",
+    "the scientific register",
+    "style",
+    "avoiding repetition"
+   ],
+   "a": 3,
+   "s": "avoiding repetition: the use of synonyms and pronouns to keep writing varied.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the Russian word meaning firstly.",
+   "o": [
+    "ya dumayu chto",
+    "po-moemu mneniyu",
+    "vo-pervykh",
+    "zaklyuchenie"
+   ],
+   "a": 2,
+   "s": "vo-pervykh: the Russian word meaning firstly.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the splitting of a complex sentence for clarity” is the definition of",
+   "o": [
+    "keeping the meaning intact",
+    "changing the structure",
+    "shortening a long sentence",
+    "using a synonym"
+   ],
+   "a": 2,
+   "s": "shortening a long sentence: the splitting of a complex sentence for clarity.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the rule against lifting the original wording” is the definition of",
+   "o": [
+    "shortening a long sentence",
+    "keeping the meaning intact",
+    "narration in the past",
+    "avoiding copying"
+   ],
+   "a": 3,
+   "s": "avoiding copying: the rule against lifting the original wording.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the reordering of a sentence while keeping its sense.",
+   "o": [
+    "changing the structure",
+    "using a synonym",
+    "paraphrase",
+    "narration in the past"
+   ],
+   "a": 0,
+   "s": "changing the structure: the reordering of a sentence while keeping its sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the splitting of a complex sentence for clarity?",
+   "o": [
+    "avoiding copying",
+    "shortening a long sentence",
+    "keeping the meaning intact",
+    "using a synonym"
+   ],
+   "a": 1,
+   "s": "shortening a long sentence: the splitting of a complex sentence for clarity.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the manner in which a writer uses language?",
+   "o": [
+    "sentence length and rhythm",
+    "style",
+    "the scientific register",
+    "the formal register"
+   ],
+   "a": 1,
+   "s": "style: the manner in which a writer uses language.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the selecting of perfective or imperfective for the sense.",
+   "o": [
+    "narration in the past",
+    "choosing the right aspect",
+    "a false friend in translation",
+    "handling proper names"
+   ],
+   "a": 1,
+   "s": "choosing the right aspect: the selecting of perfective or imperfective for the sense.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a letter written to an institution in an official style” is the definition of",
+   "o": [
+    "a formal letter",
+    "the official closing formula",
+    "a personal letter",
+    "a letter of application"
+   ],
+   "a": 0,
+   "s": "a formal letter: a letter written to an institution in an official style.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "“to object or disagree” is the definition of",
+   "o": [
+    "navemoye",
+    "ya dumayu chto",
+    "zaklyuchenie",
+    "vozrazhat"
+   ],
+   "a": 3,
+   "s": "vozrazhat: to object or disagree.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the place and time where the story happens.",
+   "o": [
+    "the setting of a narrative",
+    "po-moemu mneniyu",
+    "the climax of a narrative",
+    "verb aspect in narration"
+   ],
+   "a": 0,
+   "s": "the setting of a narrative: the place and time where the story happens.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the Russian phrase meaning I think that”",
+   "o": [
+    "soglashatsya",
+    "ya dumayu chto",
+    "vozrazhat",
+    "navemoye"
+   ],
+   "a": 1,
+   "s": "ya dumayu chto: the Russian phrase meaning I think that.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the letter setting out a grievance and seeking remedy” describes which of the following?",
+   "o": [
+    "a formal letter",
+    "a personal letter",
+    "the polite form of address",
+    "a letter of complaint"
+   ],
+   "a": 3,
+   "s": "a letter of complaint: the letter setting out a grievance and seeking remedy.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the selecting of perfective or imperfective for the sense?",
+   "o": [
+    "a false friend in translation",
+    "checking against the original",
+    "choosing the right aspect",
+    "choosing the right case"
+   ],
+   "a": 2,
+   "s": "choosing the right aspect: the selecting of perfective or imperfective for the sense.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a letter written to an institution in an official style?",
+   "o": [
+    "a formal letter",
+    "the official closing formula",
+    "a letter of application",
+    "a letter of complaint"
+   ],
+   "a": 0,
+   "s": "a formal letter: a letter written to an institution in an official style.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of synonyms and pronouns to keep writing varied?",
+   "o": [
+    "avoiding repetition",
+    "register",
+    "sentence length and rhythm",
+    "the colloquial register"
+   ],
+   "a": 0,
+   "s": "avoiding repetition: the use of synonyms and pronouns to keep writing varied.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the splitting of a complex sentence for clarity”",
+   "o": [
+    "narration in the past",
+    "avoiding copying",
+    "changing the structure",
+    "shortening a long sentence"
+   ],
+   "a": 3,
+   "s": "shortening a long sentence: the splitting of a complex sentence for clarity.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means to object or disagree?",
+   "o": [
+    "vozrazhat",
+    "zaklyuchenie",
+    "navemoye",
+    "po-moemu mneniyu"
+   ],
+   "a": 0,
+   "s": "vozrazhat: to object or disagree.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the set words ending a formal Russian letter”",
+   "o": [
+    "the official closing formula",
+    "a formal letter",
+    "the polite form of address",
+    "narration in the past"
+   ],
+   "a": 0,
+   "s": "the official closing formula: the set words ending a formal Russian letter.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of perfective verbs for single completed events”",
+   "o": [
+    "the setting of a narrative",
+    "verb aspect in narration",
+    "po-moemu mneniyu",
+    "narration in the past"
+   ],
+   "a": 1,
+   "s": "verb aspect in narration: the use of perfective verbs for single completed events.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the use of synonyms and pronouns to keep writing varied.",
+   "o": [
+    "the colloquial register",
+    "avoiding repetition",
+    "style",
+    "the scientific register"
+   ],
+   "a": 1,
+   "s": "avoiding repetition: the use of synonyms and pronouns to keep writing varied.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reordering of a sentence while keeping its sense”",
+   "o": [
+    "shortening a long sentence",
+    "changing the structure",
+    "avoiding copying",
+    "keeping the meaning intact"
+   ],
+   "a": 1,
+   "s": "changing the structure: the reordering of a sentence while keeping its sense.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the words such as snachala and potom that order events?",
+   "o": [
+    "the climax of a narrative",
+    "po-moemu mneniyu",
+    "verb aspect in narration",
+    "time markers"
+   ],
+   "a": 3,
+   "s": "time markers: the words such as snachala and potom that order events.",
+   "t": "Narrative composition in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means to agree?",
+   "o": [
+    "navemoye",
+    "zaklyuchenie",
+    "soglashatsya",
+    "vozrazhat"
+   ],
+   "a": 2,
+   "s": "soglashatsya: to agree.",
+   "t": "Expressing opinion in Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a letter to a friend or relative.",
+   "o": [
+    "a personal letter",
+    "narration in the past",
+    "a letter of application",
+    "the official closing formula"
+   ],
+   "a": 0,
+   "s": "a personal letter: a letter to a friend or relative.",
+   "t": "Formal and informal letters",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a word that looks alike but means differently” is the definition of",
+   "o": [
+    "choosing the right aspect",
+    "checking against the original",
+    "narration in the past",
+    "a false friend in translation"
+   ],
+   "a": 3,
+   "s": "a false friend in translation: a word that looks alike but means differently.",
+   "t": "Translating into Russian",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the language of everyday speech.",
+   "o": [
+    "the scientific register",
+    "the colloquial register",
+    "avoiding repetition",
+    "register"
+   ],
+   "a": 1,
+   "s": "the colloquial register: the language of everyday speech.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the level of formality suited to the situation”",
+   "o": [
+    "register",
+    "sentence length and rhythm",
+    "the colloquial register",
+    "the scientific register"
+   ],
+   "a": 0,
+   "s": "register: the level of formality suited to the situation.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the manner in which a writer uses language”",
+   "o": [
+    "avoiding repetition",
+    "style",
+    "the colloquial register",
+    "the scientific register"
+   ],
+   "a": 1,
+   "s": "style: the manner in which a writer uses language.",
+   "t": "Style and register in Russian writing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the replacing of a word with one of similar meaning?",
+   "o": [
+    "shortening a long sentence",
+    "changing the structure",
+    "using a synonym",
+    "paraphrase"
+   ],
+   "a": 2,
+   "s": "using a synonym: the replacing of a word with one of similar meaning.",
+   "t": "Paraphrasing a Russian text",
+   "d": "very difficult"
+  }
+ ]
+}
