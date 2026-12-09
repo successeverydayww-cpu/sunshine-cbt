@@ -1,0 +1,4181 @@
+{
+ "code": "GEO 103",
+ "title": "Introduction to Practical Geography II",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "Maps, scales and map reading",
+  "Map projections and coordinates",
+  "Topographic map interpretation",
+  "Measuring distance, area and gradient",
+  "Graphs, charts and climatic data",
+  "Field sketching and cross-sections"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines a histogram.",
+   "o": [
+    "a chart of plotted points used to show the relationship between two variables",
+    "a chart in which values are plotted as points joined by a line to show change over time",
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a graph showing the intensity of rainfall over time"
+   ],
+   "a": 2,
+   "s": "a histogram: a chart of adjoining bars showing the frequency of grouped data. The other options describe a line graph, a hyetograph, a scatter graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Topographic map interpretation, a settlement pattern refers to",
+   "o": [
+    "a marked point of known height used as a reference on maps and in the field",
+    "a line joining points of equal height above sea level",
+    "the differences in height and slope of the land shown on a map",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear"
+   ],
+   "a": 3,
+   "s": "a settlement pattern: the way buildings are spread over an area, whether dispersed, nucleated or linear. The other options describe relief, a bench mark, a contour.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Topographic map interpretation, a topographic map refers to",
+   "o": [
+    "a map that shows relief, drainage, settlements and land use together",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "a figure printed on a map giving the exact height of a point",
+    "a line joining points of equal height above sea level"
+   ],
+   "a": 0,
+   "s": "a topographic map: a map that shows relief, drainage, settlements and land use together. The other options describe a settlement pattern, a spot height, a contour.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "a map projection is best described as",
+   "o": [
+    "the network of crossing lines on a map used to locate points",
+    "the angular distance of a place north or south of the equator",
+    "the method of transferring the curved surface of the earth onto a flat sheet",
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points"
+   ],
+   "a": 2,
+   "s": "a map projection: the method of transferring the curved surface of the earth onto a flat sheet. The other options describe latitude, a grid, a great circle.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "a map, as used in engineering drawing, means",
+   "o": [
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement",
+    "a map that shows a small area in great detail",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the ratio between a distance on a map and the same distance on the ground"
+   ],
+   "a": 2,
+   "s": "a map: a scaled representation of part of the earth's surface as seen from above. The other options describe a representative fraction, a large scale map, scale.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines annotation on a sketch.",
+   "o": [
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a simple drawing made on the spot to record the main features of a landscape",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "the labels and notes added to a sketch to explain what it shows"
+   ],
+   "a": 3,
+   "s": "annotation on a sketch: the labels and notes added to a sketch to explain what it shows. The other options describe a field sketch, scale, a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Topographic map interpretation, a spot height refers to",
+   "o": [
+    "the arrangement of streams and rivers over an area",
+    "a line joining points of equal height above sea level",
+    "a figure printed on a map giving the exact height of a point",
+    "a map that shows relief, drainage, settlements and land use together"
+   ],
+   "a": 2,
+   "s": "a spot height: a figure printed on a map giving the exact height of a point. The other options describe a contour, a drainage pattern, a topographic map.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a panoramic sketch?",
+   "o": [
+    "a wide view drawing of a landscape as seen from one standing point",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a side view of the land drawn along a line between two points on a map",
+    "a simple drawing made on the spot to record the main features of a landscape"
+   ],
+   "a": 0,
+   "s": "a panoramic sketch: a wide view drawing of a landscape as seen from one standing point. The other options describe a map, a field sketch, a cross-section.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Map projections and coordinates, the Universal Transverse Mercator system refers to",
+   "o": [
+    "the metric grid system that divides the world into zones for mapping",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the network of crossing lines on a map used to locate points",
+    "the method of transferring the curved surface of the earth onto a flat sheet"
+   ],
+   "a": 0,
+   "s": "the Universal Transverse Mercator system: the metric grid system that divides the world into zones for mapping. The other options describe a map projection, a grid, the Mercator projection.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Graphs, charts and climatic data, a line graph refers to",
+   "o": [
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart in which values are plotted as points joined by a line to show change over time",
+    "a combined graph showing mean monthly temperature and rainfall for a place"
+   ],
+   "a": 2,
+   "s": "a line graph: a chart in which values are plotted as points joined by a line to show change over time. The other options describe a histogram, a climograph, a pie chart.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "vertical exaggeration, as used in engineering drawing, means",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a side view of the land drawn along a line between two points on a map",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer"
+   ],
+   "a": 3,
+   "s": "vertical exaggeration: the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer. The other options describe a cross-section, scale, a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Map projections and coordinates, a grid refers to",
+   "o": [
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the angular distance of a place north or south of the equator",
+    "the metric grid system that divides the world into zones for mapping",
+    "the network of crossing lines on a map used to locate points"
+   ],
+   "a": 3,
+   "s": "a grid: the network of crossing lines on a map used to locate points. The other options describe the Universal Transverse Mercator system, a great circle, latitude.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "a cross-section, as used in engineering drawing, means",
+   "o": [
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a simple drawing made on the spot to record the main features of a landscape",
+    "a side view of the land drawn along a line between two points on a map",
+    "the ratio between a distance on a map and the same distance on the ground"
+   ],
+   "a": 2,
+   "s": "a cross-section: a side view of the land drawn along a line between two points on a map. The other options describe a map, a field sketch, scale.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "the Mercator projection, as used in engineering drawing, means",
+   "o": [
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the network of crossing lines on a map used to locate points",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the angular distance of a place east or west of the prime meridian"
+   ],
+   "a": 2,
+   "s": "the Mercator projection: a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated. The other options describe a grid, longitude, a great circle.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "gradient, as used in engineering drawing, means",
+   "o": [
+    "the length measured on the map between two points",
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 2,
+   "s": "gradient: the steepness of a slope expressed as the ratio of vertical rise to horizontal distance. The other options describe a map, map distance, a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a linear scale.",
+   "o": [
+    "a scale drawn as a line divided into units so distances can be read off directly",
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a map that shows a small area in great detail"
+   ],
+   "a": 0,
+   "s": "a linear scale: a scale drawn as a line divided into units so distances can be read off directly. The other options describe a map, a statement of scale, a large scale map.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "the Mercator projection is best described as",
+   "o": [
+    "the network of crossing lines on a map used to locate points",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the method of transferring the curved surface of the earth onto a flat sheet",
+    "the metric grid system that divides the world into zones for mapping"
+   ],
+   "a": 1,
+   "s": "the Mercator projection: a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated. The other options describe a map projection, a grid, the Universal Transverse Mercator system.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "relief, as used in engineering drawing, means",
+   "o": [
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "the differences in height and slope of the land shown on a map",
+    "a figure printed on a map giving the exact height of a point",
+    "the arrangement of streams and rivers over an area"
+   ],
+   "a": 1,
+   "s": "relief: the differences in height and slope of the land shown on a map. The other options describe a drainage pattern, a settlement pattern, a spot height.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Graphs, charts and climatic data, a climograph refers to",
+   "o": [
+    "a chart in which values are shown as bars of different heights",
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a chart in which values are plotted as points joined by a line to show change over time",
+    "a chart of plotted points used to show the relationship between two variables"
+   ],
+   "a": 1,
+   "s": "a climograph: a combined graph showing mean monthly temperature and rainfall for a place. The other options describe a bar chart, a line graph, a scatter graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a cross-section?",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a simple drawing made on the spot to record the main features of a landscape",
+    "the labels and notes added to a sketch to explain what it shows",
+    "a side view of the land drawn along a line between two points on a map"
+   ],
+   "a": 3,
+   "s": "a cross-section: a side view of the land drawn along a line between two points on a map. The other options describe scale, a field sketch, annotation on a sketch.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains vertical exaggeration.",
+   "o": [
+    "the labels and notes added to a sketch to explain what it shows",
+    "a simple drawing made on the spot to record the main features of a landscape",
+    "the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer",
+    "the ratio between a distance on a map and the same distance on the ground"
+   ],
+   "a": 2,
+   "s": "vertical exaggeration: the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer. The other options describe annotation on a sketch, scale, a field sketch.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "gradient is best described as",
+   "o": [
+    "the height difference between two successive contours",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "the length measured on the map between two points"
+   ],
+   "a": 2,
+   "s": "gradient: the steepness of a slope expressed as the ratio of vertical rise to horizontal distance. The other options describe vertical interval, a map, map distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a bench mark?",
+   "o": [
+    "a map that shows relief, drainage, settlements and land use together",
+    "the differences in height and slope of the land shown on a map",
+    "a marked point of known height used as a reference on maps and in the field",
+    "a figure printed on a map giving the exact height of a point"
+   ],
+   "a": 2,
+   "s": "a bench mark: a marked point of known height used as a reference on maps and in the field. The other options describe a topographic map, relief, a spot height.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "a scatter graph is best described as",
+   "o": [
+    "a chart in which values are shown as bars of different heights",
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart of plotted points used to show the relationship between two variables",
+    "a combined graph showing mean monthly temperature and rainfall for a place"
+   ],
+   "a": 2,
+   "s": "a scatter graph: a chart of plotted points used to show the relationship between two variables. The other options describe a climograph, a bar chart, a pie chart.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes map reading?",
+   "o": [
+    "a map that shows a small area in great detail",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "the skill of extracting information from a map using its key, scale and grid",
+    "a scale drawn as a line divided into units so distances can be read off directly"
+   ],
+   "a": 2,
+   "s": "map reading: the skill of extracting information from a map using its key, scale and grid. The other options describe a linear scale, a large scale map, scale.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Maps, scales and map reading, a map refers to",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement",
+    "a map that shows a small area in great detail",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 3,
+   "s": "a map: a scaled representation of part of the earth's surface as seen from above. The other options describe a large scale map, a representative fraction, scale.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "a field sketch, as used in engineering drawing, means",
+   "o": [
+    "the labels and notes added to a sketch to explain what it shows",
+    "a simple drawing made on the spot to record the main features of a landscape",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 1,
+   "s": "a field sketch: a simple drawing made on the spot to record the main features of a landscape. The other options describe a map, scale, annotation on a sketch.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes vertical exaggeration?",
+   "o": [
+    "a wide view drawing of a landscape as seen from one standing point",
+    "the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer",
+    "the labels and notes added to a sketch to explain what it shows",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 1,
+   "s": "vertical exaggeration: the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer. The other options describe annotation on a sketch, a map, a panoramic sketch.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a representative fraction.",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a scale written in words, such as one centimetre to half a kilometre"
+   ],
+   "a": 1,
+   "s": "a representative fraction: a scale written as a ratio such as 1:50,000 without any unit of measurement. The other options describe a map, a statement of scale, scale.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a contour.",
+   "o": [
+    "the arrangement of streams and rivers over an area",
+    "a map that shows relief, drainage, settlements and land use together",
+    "a line joining points of equal height above sea level",
+    "a figure printed on a map giving the exact height of a point"
+   ],
+   "a": 2,
+   "s": "a contour: a line joining points of equal height above sea level. The other options describe a drainage pattern, a topographic map, a spot height.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Topographic map interpretation, a contour refers to",
+   "o": [
+    "a figure printed on a map giving the exact height of a point",
+    "a line joining points of equal height above sea level",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "the arrangement of streams and rivers over an area"
+   ],
+   "a": 1,
+   "s": "a contour: a line joining points of equal height above sea level. The other options describe a spot height, a drainage pattern, a settlement pattern.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes gradient?",
+   "o": [
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "the height difference between two successive contours",
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the length measured on the map between two points"
+   ],
+   "a": 0,
+   "s": "gradient: the steepness of a slope expressed as the ratio of vertical rise to horizontal distance. The other options describe a planimeter, map distance, vertical interval.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a grid?",
+   "o": [
+    "the method of transferring the curved surface of the earth onto a flat sheet",
+    "the angular distance of a place east or west of the prime meridian",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the network of crossing lines on a map used to locate points"
+   ],
+   "a": 3,
+   "s": "a grid: the network of crossing lines on a map used to locate points. The other options describe a map projection, the Mercator projection, longitude.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Graphs, charts and climatic data, a histogram refers to",
+   "o": [
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a chart of plotted points used to show the relationship between two variables",
+    "a circle divided into sectors to show the parts of a whole"
+   ],
+   "a": 0,
+   "s": "a histogram: a chart of adjoining bars showing the frequency of grouped data. The other options describe a scatter graph, a pie chart, a climograph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "a small scale map is best described as",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale drawn as a line divided into units so distances can be read off directly",
+    "a map that shows a small area in great detail",
+    "a map that shows a large area with little detail"
+   ],
+   "a": 3,
+   "s": "a small scale map: a map that shows a large area with little detail. The other options describe a large scale map, scale, a linear scale.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines relief.",
+   "o": [
+    "a figure printed on a map giving the exact height of a point",
+    "a marked point of known height used as a reference on maps and in the field",
+    "the differences in height and slope of the land shown on a map",
+    "a map that shows relief, drainage, settlements and land use together"
+   ],
+   "a": 2,
+   "s": "relief: the differences in height and slope of the land shown on a map. The other options describe a topographic map, a spot height, a bench mark.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "relief is best described as",
+   "o": [
+    "a marked point of known height used as a reference on maps and in the field",
+    "a line joining points of equal height above sea level",
+    "the differences in height and slope of the land shown on a map",
+    "the arrangement of streams and rivers over an area"
+   ],
+   "a": 2,
+   "s": "relief: the differences in height and slope of the land shown on a map. The other options describe a drainage pattern, a bench mark, a contour.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a hyetograph.",
+   "o": [
+    "a graph showing the intensity of rainfall over time",
+    "a chart in which values are shown as bars of different heights",
+    "a chart of plotted points used to show the relationship between two variables",
+    "a chart of adjoining bars showing the frequency of grouped data"
+   ],
+   "a": 0,
+   "s": "a hyetograph: a graph showing the intensity of rainfall over time. The other options describe a histogram, a bar chart, a scatter graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a planimeter.",
+   "o": [
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "the length measured on the map between two points",
+    "the calculation of ground area by counting grid squares or using a planimeter"
+   ],
+   "a": 0,
+   "s": "a planimeter: an instrument used to measure the area of an irregular shape on a map. The other options describe map distance, area measurement on a map, gradient.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a line graph?",
+   "o": [
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart in which values are shown as bars of different heights",
+    "a graph showing the intensity of rainfall over time",
+    "a chart in which values are plotted as points joined by a line to show change over time"
+   ],
+   "a": 3,
+   "s": "a line graph: a chart in which values are plotted as points joined by a line to show change over time. The other options describe a hyetograph, a pie chart, a bar chart.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "a topographic map, as used in engineering drawing, means",
+   "o": [
+    "the differences in height and slope of the land shown on a map",
+    "the arrangement of streams and rivers over an area",
+    "a figure printed on a map giving the exact height of a point",
+    "a map that shows relief, drainage, settlements and land use together"
+   ],
+   "a": 3,
+   "s": "a topographic map: a map that shows relief, drainage, settlements and land use together. The other options describe a drainage pattern, relief, a spot height.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Measuring distance, area and gradient, area measurement on a map refers to",
+   "o": [
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "the length measured on the map between two points",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 0,
+   "s": "area measurement on a map: the calculation of ground area by counting grid squares or using a planimeter. The other options describe gradient, a map, map distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "a spot height, as used in engineering drawing, means",
+   "o": [
+    "the differences in height and slope of the land shown on a map",
+    "a figure printed on a map giving the exact height of a point",
+    "a marked point of known height used as a reference on maps and in the field",
+    "a map that shows relief, drainage, settlements and land use together"
+   ],
+   "a": 1,
+   "s": "a spot height: a figure printed on a map giving the exact height of a point. The other options describe a topographic map, a bench mark, relief.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a planimeter?",
+   "o": [
+    "the length measured on the map between two points",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance"
+   ],
+   "a": 2,
+   "s": "a planimeter: an instrument used to measure the area of an irregular shape on a map. The other options describe map distance, a map, gradient.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes area measurement on a map?",
+   "o": [
+    "the ground distance between two points measured on the horizontal plane",
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "the length measured on the map between two points"
+   ],
+   "a": 2,
+   "s": "area measurement on a map: the calculation of ground area by counting grid squares or using a planimeter. The other options describe map distance, a planimeter, horizontal equivalent.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "a statement of scale, as used in engineering drawing, means",
+   "o": [
+    "the skill of extracting information from a map using its key, scale and grid",
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a map that shows a small area in great detail"
+   ],
+   "a": 1,
+   "s": "a statement of scale: a scale written in words, such as one centimetre to half a kilometre. The other options describe map reading, a map, a large scale map.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "a line graph, as used in engineering drawing, means",
+   "o": [
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a chart of plotted points used to show the relationship between two variables",
+    "a chart in which values are plotted as points joined by a line to show change over time"
+   ],
+   "a": 3,
+   "s": "a line graph: a chart in which values are plotted as points joined by a line to show change over time. The other options describe a scatter graph, a climograph, a histogram.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a climograph.",
+   "o": [
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a chart in which values are shown as bars of different heights",
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a graph showing the intensity of rainfall over time"
+   ],
+   "a": 2,
+   "s": "a climograph: a combined graph showing mean monthly temperature and rainfall for a place. The other options describe a histogram, a bar chart, a hyetograph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Map projections and coordinates, a map projection refers to",
+   "o": [
+    "the angular distance of a place east or west of the prime meridian",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the method of transferring the curved surface of the earth onto a flat sheet"
+   ],
+   "a": 3,
+   "s": "a map projection: the method of transferring the curved surface of the earth onto a flat sheet. The other options describe a great circle, longitude, the Mercator projection.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Maps, scales and map reading, a large scale map refers to",
+   "o": [
+    "a map that shows a small area in great detail",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement"
+   ],
+   "a": 0,
+   "s": "a large scale map: a map that shows a small area in great detail. The other options describe scale, a map, a representative fraction.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "a spot height is best described as",
+   "o": [
+    "a marked point of known height used as a reference on maps and in the field",
+    "a figure printed on a map giving the exact height of a point",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "the differences in height and slope of the land shown on a map"
+   ],
+   "a": 1,
+   "s": "a spot height: a figure printed on a map giving the exact height of a point. The other options describe a settlement pattern, relief, a bench mark.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "a bar chart is best described as",
+   "o": [
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a chart in which values are shown as bars of different heights",
+    "a circle divided into sectors to show the parts of a whole"
+   ],
+   "a": 2,
+   "s": "a bar chart: a chart in which values are shown as bars of different heights. The other options describe a pie chart, a climograph, a histogram.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "a great circle, as used in engineering drawing, means",
+   "o": [
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the angular distance of a place east or west of the prime meridian",
+    "the network of crossing lines on a map used to locate points",
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points"
+   ],
+   "a": 3,
+   "s": "a great circle: the largest circle that can be drawn on the earth's surface, marking the shortest route between two points. The other options describe a grid, longitude, the Mercator projection.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a scatter graph.",
+   "o": [
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a chart in which values are plotted as points joined by a line to show change over time",
+    "a graph showing the intensity of rainfall over time",
+    "a chart of plotted points used to show the relationship between two variables"
+   ],
+   "a": 3,
+   "s": "a scatter graph: a chart of plotted points used to show the relationship between two variables. The other options describe a line graph, a hyetograph, a climograph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "a representative fraction is best described as",
+   "o": [
+    "the skill of extracting information from a map using its key, scale and grid",
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement",
+    "a scale drawn as a line divided into units so distances can be read off directly"
+   ],
+   "a": 2,
+   "s": "a representative fraction: a scale written as a ratio such as 1:50,000 without any unit of measurement. The other options describe map reading, a statement of scale, a linear scale.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Topographic map interpretation, a bench mark refers to",
+   "o": [
+    "the differences in height and slope of the land shown on a map",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "a marked point of known height used as a reference on maps and in the field",
+    "a line joining points of equal height above sea level"
+   ],
+   "a": 2,
+   "s": "a bench mark: a marked point of known height used as a reference on maps and in the field. The other options describe a settlement pattern, a contour, relief.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "horizontal equivalent, as used in engineering drawing, means",
+   "o": [
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "the ground distance between two points measured on the horizontal plane",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 2,
+   "s": "horizontal equivalent: the ground distance between two points measured on the horizontal plane. The other options describe area measurement on a map, a map, a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a field sketch.",
+   "o": [
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the labels and notes added to a sketch to explain what it shows",
+    "a side view of the land drawn along a line between two points on a map",
+    "a simple drawing made on the spot to record the main features of a landscape"
+   ],
+   "a": 3,
+   "s": "a field sketch: a simple drawing made on the spot to record the main features of a landscape. The other options describe a cross-section, annotation on a sketch, a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "a representative fraction, as used in engineering drawing, means",
+   "o": [
+    "a map that shows a small area in great detail",
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 1,
+   "s": "a representative fraction: a scale written as a ratio such as 1:50,000 without any unit of measurement. The other options describe a map, scale, a large scale map.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a map projection?",
+   "o": [
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the network of crossing lines on a map used to locate points",
+    "the angular distance of a place north or south of the equator",
+    "the method of transferring the curved surface of the earth onto a flat sheet"
+   ],
+   "a": 3,
+   "s": "a map projection: the method of transferring the curved surface of the earth onto a flat sheet. The other options describe a great circle, latitude, a grid.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Graphs, charts and climatic data, a pie chart refers to",
+   "o": [
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart of plotted points used to show the relationship between two variables",
+    "a chart in which values are plotted as points joined by a line to show change over time"
+   ],
+   "a": 1,
+   "s": "a pie chart: a circle divided into sectors to show the parts of a whole. The other options describe a scatter graph, a climograph, a line graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes scale?",
+   "o": [
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "the skill of extracting information from a map using its key, scale and grid",
+    "the ratio between a distance on a map and the same distance on the ground"
+   ],
+   "a": 3,
+   "s": "scale: the ratio between a distance on a map and the same distance on the ground. The other options describe a statement of scale, map reading, a map.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a statement of scale.",
+   "o": [
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "a map that shows a small area in great detail",
+    "the skill of extracting information from a map using its key, scale and grid",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 0,
+   "s": "a statement of scale: a scale written in words, such as one centimetre to half a kilometre. The other options describe a large scale map, map reading, a map.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the Mercator projection.",
+   "o": [
+    "the angular distance of a place north or south of the equator",
+    "the network of crossing lines on a map used to locate points",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the metric grid system that divides the world into zones for mapping"
+   ],
+   "a": 2,
+   "s": "the Mercator projection: a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated. The other options describe latitude, a grid, the Universal Transverse Mercator system.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Map projections and coordinates, longitude refers to",
+   "o": [
+    "the network of crossing lines on a map used to locate points",
+    "the angular distance of a place north or south of the equator",
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the angular distance of a place east or west of the prime meridian"
+   ],
+   "a": 3,
+   "s": "longitude: the angular distance of a place east or west of the prime meridian. The other options describe a grid, a great circle, latitude.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "the Universal Transverse Mercator system, as used in engineering drawing, means",
+   "o": [
+    "the metric grid system that divides the world into zones for mapping",
+    "the method of transferring the curved surface of the earth onto a flat sheet",
+    "the angular distance of a place north or south of the equator",
+    "the network of crossing lines on a map used to locate points"
+   ],
+   "a": 0,
+   "s": "the Universal Transverse Mercator system: the metric grid system that divides the world into zones for mapping. The other options describe a grid, a map projection, latitude.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a great circle.",
+   "o": [
+    "the angular distance of a place east or west of the prime meridian",
+    "the angular distance of a place north or south of the equator",
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated"
+   ],
+   "a": 2,
+   "s": "a great circle: the largest circle that can be drawn on the earth's surface, marking the shortest route between two points. The other options describe the Mercator projection, longitude, latitude.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Field sketching and cross-sections, a field sketch refers to",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a simple drawing made on the spot to record the main features of a landscape",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a side view of the land drawn along a line between two points on a map"
+   ],
+   "a": 1,
+   "s": "a field sketch: a simple drawing made on the spot to record the main features of a landscape. The other options describe a cross-section, scale, a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines area measurement on a map.",
+   "o": [
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "the length measured on the map between two points",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "an instrument used to measure the area of an irregular shape on a map"
+   ],
+   "a": 0,
+   "s": "area measurement on a map: the calculation of ground area by counting grid squares or using a planimeter. The other options describe a planimeter, map distance, gradient.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes horizontal equivalent?",
+   "o": [
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "the length measured on the map between two points",
+    "the ground distance between two points measured on the horizontal plane"
+   ],
+   "a": 3,
+   "s": "horizontal equivalent: the ground distance between two points measured on the horizontal plane. The other options describe gradient, area measurement on a map, map distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Maps, scales and map reading, a linear scale refers to",
+   "o": [
+    "a scale drawn as a line divided into units so distances can be read off directly",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the skill of extracting information from a map using its key, scale and grid",
+    "the ratio between a distance on a map and the same distance on the ground"
+   ],
+   "a": 0,
+   "s": "a linear scale: a scale drawn as a line divided into units so distances can be read off directly. The other options describe a map, scale, map reading.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "scale, as used in engineering drawing, means",
+   "o": [
+    "a map that shows a small area in great detail",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 1,
+   "s": "scale: the ratio between a distance on a map and the same distance on the ground. The other options describe a map, a large scale map, a statement of scale.",
+   "t": "Maps, scales and map reading",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Field sketching and cross-sections, annotation on a sketch refers to",
+   "o": [
+    "a simple drawing made on the spot to record the main features of a landscape",
+    "the labels and notes added to a sketch to explain what it shows",
+    "a wide view drawing of a landscape as seen from one standing point",
+    "the ratio between a distance on a map and the same distance on the ground"
+   ],
+   "a": 1,
+   "s": "annotation on a sketch: the labels and notes added to a sketch to explain what it shows. The other options describe a field sketch, scale, a panoramic sketch.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "a topographic map is best described as",
+   "o": [
+    "the differences in height and slope of the land shown on a map",
+    "a map that shows relief, drainage, settlements and land use together",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "the arrangement of streams and rivers over an area"
+   ],
+   "a": 1,
+   "s": "a topographic map: a map that shows relief, drainage, settlements and land use together. The other options describe a drainage pattern, relief, a settlement pattern.",
+   "t": "Topographic map interpretation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Graphs, charts and climatic data, a hyetograph refers to",
+   "o": [
+    "a chart in which values are shown as bars of different heights",
+    "a graph showing the intensity of rainfall over time",
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart in which values are plotted as points joined by a line to show change over time"
+   ],
+   "a": 1,
+   "s": "a hyetograph: a graph showing the intensity of rainfall over time. The other options describe a bar chart, a line graph, a pie chart.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines map distance.",
+   "o": [
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "the length measured on the map between two points",
+    "an instrument used to measure the area of an irregular shape on a map"
+   ],
+   "a": 2,
+   "s": "map distance: the length measured on the map between two points. The other options describe area measurement on a map, a planimeter, a map.",
+   "t": "Measuring distance, area and gradient",
+   "d": "simple"
+  },
+  {
+   "q": "a great circle is best described as",
+   "o": [
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the network of crossing lines on a map used to locate points",
+    "the angular distance of a place north or south of the equator",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated"
+   ],
+   "a": 0,
+   "s": "a great circle: the largest circle that can be drawn on the earth's surface, marking the shortest route between two points. The other options describe latitude, a grid, the Mercator projection.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Field sketching and cross-sections, a panoramic sketch refers to",
+   "o": [
+    "a wide view drawing of a landscape as seen from one standing point",
+    "the labels and notes added to a sketch to explain what it shows",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 0,
+   "s": "a panoramic sketch: a wide view drawing of a landscape as seen from one standing point. The other options describe scale, annotation on a sketch, a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains longitude.",
+   "o": [
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the angular distance of a place north or south of the equator",
+    "the network of crossing lines on a map used to locate points",
+    "the angular distance of a place east or west of the prime meridian"
+   ],
+   "a": 3,
+   "s": "longitude: the angular distance of a place east or west of the prime meridian. The other options describe latitude, a grid, a great circle.",
+   "t": "Map projections and coordinates",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a bar chart.",
+   "o": [
+    "a chart in which values are plotted as points joined by a line to show change over time",
+    "a chart in which values are shown as bars of different heights",
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a circle divided into sectors to show the parts of a whole"
+   ],
+   "a": 1,
+   "s": "a bar chart: a chart in which values are shown as bars of different heights. The other options describe a pie chart, a climograph, a line graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "simple"
+  },
+  {
+   "q": "a hyetograph is best described as",
+   "o": [
+    "a chart in which values are shown as bars of different heights",
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a graph showing the intensity of rainfall over time"
+   ],
+   "a": 3,
+   "s": "a hyetograph: a graph showing the intensity of rainfall over time. The other options describe a bar chart, a histogram, a pie chart.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a grid.",
+   "o": [
+    "the network of crossing lines on a map used to locate points",
+    "the angular distance of a place north or south of the equator",
+    "the method of transferring the curved surface of the earth onto a flat sheet",
+    "the metric grid system that divides the world into zones for mapping"
+   ],
+   "a": 0,
+   "s": "a grid: the network of crossing lines on a map used to locate points. The other options describe a map projection, the Universal Transverse Mercator system, latitude.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a planimeter.",
+   "o": [
+    "the ground distance between two points measured on the horizontal plane",
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the length measured on the map between two points"
+   ],
+   "a": 2,
+   "s": "a planimeter: an instrument used to measure the area of an irregular shape on a map. The other options describe map distance, area measurement on a map, horizontal equivalent.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "a histogram is best described as",
+   "o": [
+    "a chart of plotted points used to show the relationship between two variables",
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a chart in which values are shown as bars of different heights",
+    "a chart in which values are plotted as points joined by a line to show change over time"
+   ],
+   "a": 1,
+   "s": "a histogram: a chart of adjoining bars showing the frequency of grouped data. The other options describe a scatter graph, a line graph, a bar chart.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains scale.",
+   "o": [
+    "a scale drawn as a line divided into units so distances can be read off directly",
+    "the skill of extracting information from a map using its key, scale and grid",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale written in words, such as one centimetre to half a kilometre"
+   ],
+   "a": 2,
+   "s": "scale: the ratio between a distance on a map and the same distance on the ground. The other options describe a linear scale, map reading, a statement of scale.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a drainage pattern.",
+   "o": [
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "the arrangement of streams and rivers over an area",
+    "a map that shows relief, drainage, settlements and land use together",
+    "a line joining points of equal height above sea level"
+   ],
+   "a": 1,
+   "s": "a drainage pattern: the arrangement of streams and rivers over an area. The other options describe a contour, a topographic map, a settlement pattern.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a drainage pattern.",
+   "o": [
+    "the arrangement of streams and rivers over an area",
+    "a map that shows relief, drainage, settlements and land use together",
+    "a figure printed on a map giving the exact height of a point",
+    "a line joining points of equal height above sea level"
+   ],
+   "a": 0,
+   "s": "a drainage pattern: the arrangement of streams and rivers over an area. The other options describe a topographic map, a spot height, a contour.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "a linear scale, as used in engineering drawing, means",
+   "o": [
+    "a scale drawn as a line divided into units so distances can be read off directly",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale written in words, such as one centimetre to half a kilometre"
+   ],
+   "a": 0,
+   "s": "a linear scale: a scale drawn as a line divided into units so distances can be read off directly. The other options describe a statement of scale, scale, a map.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a cross-section.",
+   "o": [
+    "a wide view drawing of a landscape as seen from one standing point",
+    "a side view of the land drawn along a line between two points on a map",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a simple drawing made on the spot to record the main features of a landscape"
+   ],
+   "a": 1,
+   "s": "a cross-section: a side view of the land drawn along a line between two points on a map. The other options describe a field sketch, a panoramic sketch, scale.",
+   "t": "Field sketching and cross-sections",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a drainage pattern?",
+   "o": [
+    "a marked point of known height used as a reference on maps and in the field",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "the arrangement of streams and rivers over an area",
+    "a map that shows relief, drainage, settlements and land use together"
+   ],
+   "a": 2,
+   "s": "a drainage pattern: the arrangement of streams and rivers over an area. The other options describe a bench mark, a topographic map, a settlement pattern.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a settlement pattern?",
+   "o": [
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "the differences in height and slope of the land shown on a map",
+    "a map that shows relief, drainage, settlements and land use together",
+    "the arrangement of streams and rivers over an area"
+   ],
+   "a": 0,
+   "s": "a settlement pattern: the way buildings are spread over an area, whether dispersed, nucleated or linear. The other options describe relief, a topographic map, a drainage pattern.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains map distance.",
+   "o": [
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the ground distance between two points measured on the horizontal plane",
+    "the length measured on the map between two points"
+   ],
+   "a": 3,
+   "s": "map distance: the length measured on the map between two points. The other options describe horizontal equivalent, gradient, a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "a scatter graph, as used in engineering drawing, means",
+   "o": [
+    "a chart of adjoining bars showing the frequency of grouped data",
+    "a circle divided into sectors to show the parts of a whole",
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a chart of plotted points used to show the relationship between two variables"
+   ],
+   "a": 3,
+   "s": "a scatter graph: a chart of plotted points used to show the relationship between two variables. The other options describe a pie chart, a histogram, a climograph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a large scale map.",
+   "o": [
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a map that shows a small area in great detail",
+    "a scale written in words, such as one centimetre to half a kilometre"
+   ],
+   "a": 2,
+   "s": "a large scale map: a map that shows a small area in great detail. The other options describe a statement of scale, a map, scale.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "a panoramic sketch is best described as",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a wide view drawing of a landscape as seen from one standing point",
+    "the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer"
+   ],
+   "a": 2,
+   "s": "a panoramic sketch: a wide view drawing of a landscape as seen from one standing point. The other options describe a map, vertical exaggeration, scale.",
+   "t": "Field sketching and cross-sections",
+   "d": "medium"
+  },
+  {
+   "q": "latitude, as used in engineering drawing, means",
+   "o": [
+    "the angular distance of a place north or south of the equator",
+    "the network of crossing lines on a map used to locate points",
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the angular distance of a place east or west of the prime meridian"
+   ],
+   "a": 0,
+   "s": "latitude: the angular distance of a place north or south of the equator. The other options describe longitude, a grid, a great circle.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "a map is best described as",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the skill of extracting information from a map using its key, scale and grid"
+   ],
+   "a": 2,
+   "s": "a map: a scaled representation of part of the earth's surface as seen from above. The other options describe scale, a representative fraction, map reading.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a pie chart.",
+   "o": [
+    "a graph showing the intensity of rainfall over time",
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart of plotted points used to show the relationship between two variables",
+    "a chart in which values are plotted as points joined by a line to show change over time"
+   ],
+   "a": 1,
+   "s": "a pie chart: a circle divided into sectors to show the parts of a whole. The other options describe a hyetograph, a scatter graph, a line graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines vertical interval.",
+   "o": [
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the length measured on the map between two points",
+    "the height difference between two successive contours"
+   ],
+   "a": 3,
+   "s": "vertical interval: the height difference between two successive contours. The other options describe area measurement on a map, a map, map distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "a statement of scale is best described as",
+   "o": [
+    "the skill of extracting information from a map using its key, scale and grid",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "a scale drawn as a line divided into units so distances can be read off directly"
+   ],
+   "a": 2,
+   "s": "a statement of scale: a scale written in words, such as one centimetre to half a kilometre. The other options describe scale, a linear scale, map reading.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "the Universal Transverse Mercator system is best described as",
+   "o": [
+    "the metric grid system that divides the world into zones for mapping",
+    "the angular distance of a place east or west of the prime meridian",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points"
+   ],
+   "a": 0,
+   "s": "the Universal Transverse Mercator system: the metric grid system that divides the world into zones for mapping. The other options describe longitude, a great circle, the Mercator projection.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Measuring distance, area and gradient, vertical interval refers to",
+   "o": [
+    "the height difference between two successive contours",
+    "the length measured on the map between two points",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance"
+   ],
+   "a": 0,
+   "s": "vertical interval: the height difference between two successive contours. The other options describe map distance, a map, gradient.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a small scale map?",
+   "o": [
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a map that shows a large area with little detail"
+   ],
+   "a": 3,
+   "s": "a small scale map: a map that shows a large area with little detail. The other options describe a map, scale, a statement of scale.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "a settlement pattern is best described as",
+   "o": [
+    "the differences in height and slope of the land shown on a map",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "a map that shows relief, drainage, settlements and land use together",
+    "a marked point of known height used as a reference on maps and in the field"
+   ],
+   "a": 1,
+   "s": "a settlement pattern: the way buildings are spread over an area, whether dispersed, nucleated or linear. The other options describe relief, a bench mark, a topographic map.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "map distance, as used in engineering drawing, means",
+   "o": [
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "the height difference between two successive contours",
+    "the length measured on the map between two points",
+    "the ground distance between two points measured on the horizontal plane"
+   ],
+   "a": 2,
+   "s": "map distance: the length measured on the map between two points. The other options describe horizontal equivalent, vertical interval, area measurement on a map.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes latitude?",
+   "o": [
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "the method of transferring the curved surface of the earth onto a flat sheet",
+    "the angular distance of a place east or west of the prime meridian",
+    "the angular distance of a place north or south of the equator"
+   ],
+   "a": 3,
+   "s": "latitude: the angular distance of a place north or south of the equator. The other options describe a map projection, longitude, a great circle.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines latitude.",
+   "o": [
+    "the method of transferring the curved surface of the earth onto a flat sheet",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the angular distance of a place east or west of the prime meridian",
+    "the angular distance of a place north or south of the equator"
+   ],
+   "a": 3,
+   "s": "latitude: the angular distance of a place north or south of the equator. The other options describe the Mercator projection, longitude, a map projection.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a climograph?",
+   "o": [
+    "a combined graph showing mean monthly temperature and rainfall for a place",
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart in which values are plotted as points joined by a line to show change over time",
+    "a chart of adjoining bars showing the frequency of grouped data"
+   ],
+   "a": 0,
+   "s": "a climograph: a combined graph showing mean monthly temperature and rainfall for a place. The other options describe a histogram, a pie chart, a line graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "annotation on a sketch, as used in engineering drawing, means",
+   "o": [
+    "a scaled representation of part of the earth's surface as seen from above",
+    "the ratio between a distance on a map and the same distance on the ground",
+    "the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer",
+    "the labels and notes added to a sketch to explain what it shows"
+   ],
+   "a": 3,
+   "s": "annotation on a sketch: the labels and notes added to a sketch to explain what it shows. The other options describe scale, vertical exaggeration, a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains horizontal equivalent.",
+   "o": [
+    "the ground distance between two points measured on the horizontal plane",
+    "the steepness of a slope expressed as the ratio of vertical rise to horizontal distance",
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the calculation of ground area by counting grid squares or using a planimeter"
+   ],
+   "a": 0,
+   "s": "horizontal equivalent: the ground distance between two points measured on the horizontal plane. The other options describe gradient, a planimeter, area measurement on a map.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes longitude?",
+   "o": [
+    "the angular distance of a place east or west of the prime meridian",
+    "the largest circle that can be drawn on the earth's surface, marking the shortest route between two points",
+    "a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated",
+    "the metric grid system that divides the world into zones for mapping"
+   ],
+   "a": 0,
+   "s": "longitude: the angular distance of a place east or west of the prime meridian. The other options describe a great circle, the Universal Transverse Mercator system, the Mercator projection.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Maps, scales and map reading, a small scale map refers to",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a map that shows a large area with little detail",
+    "a map that shows a small area in great detail",
+    "a scaled representation of part of the earth's surface as seen from above"
+   ],
+   "a": 1,
+   "s": "a small scale map: a map that shows a large area with little detail. The other options describe scale, a large scale map, a map.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines map reading.",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement",
+    "the skill of extracting information from a map using its key, scale and grid",
+    "a map that shows a small area in great detail"
+   ],
+   "a": 2,
+   "s": "map reading: the skill of extracting information from a map using its key, scale and grid. The other options describe scale, a representative fraction, a large scale map.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "a bench mark, as used in engineering drawing, means",
+   "o": [
+    "a line joining points of equal height above sea level",
+    "the differences in height and slope of the land shown on a map",
+    "a marked point of known height used as a reference on maps and in the field",
+    "a figure printed on a map giving the exact height of a point"
+   ],
+   "a": 2,
+   "s": "a bench mark: a marked point of known height used as a reference on maps and in the field. The other options describe a contour, a spot height, relief.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Maps, scales and map reading, map reading refers to",
+   "o": [
+    "the skill of extracting information from a map using its key, scale and grid",
+    "a scaled representation of part of the earth's surface as seen from above",
+    "a scale written as a ratio such as 1:50,000 without any unit of measurement",
+    "the ratio between a distance on a map and the same distance on the ground"
+   ],
+   "a": 0,
+   "s": "map reading: the skill of extracting information from a map using its key, scale and grid. The other options describe scale, a representative fraction, a map.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "vertical interval is best described as",
+   "o": [
+    "an instrument used to measure the area of an irregular shape on a map",
+    "the calculation of ground area by counting grid squares or using a planimeter",
+    "the height difference between two successive contours",
+    "the ground distance between two points measured on the horizontal plane"
+   ],
+   "a": 2,
+   "s": "vertical interval: the height difference between two successive contours. The other options describe horizontal equivalent, area measurement on a map, a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a pie chart.",
+   "o": [
+    "a circle divided into sectors to show the parts of a whole",
+    "a chart in which values are shown as bars of different heights",
+    "a chart of plotted points used to show the relationship between two variables",
+    "a graph showing the intensity of rainfall over time"
+   ],
+   "a": 0,
+   "s": "a pie chart: a circle divided into sectors to show the parts of a whole. The other options describe a hyetograph, a bar chart, a scatter graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "a large scale map, as used in engineering drawing, means",
+   "o": [
+    "the ratio between a distance on a map and the same distance on the ground",
+    "the skill of extracting information from a map using its key, scale and grid",
+    "a scale written in words, such as one centimetre to half a kilometre",
+    "a map that shows a small area in great detail"
+   ],
+   "a": 3,
+   "s": "a large scale map: a map that shows a small area in great detail. The other options describe a statement of scale, scale, map reading.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a contour?",
+   "o": [
+    "a map that shows relief, drainage, settlements and land use together",
+    "the way buildings are spread over an area, whether dispersed, nucleated or linear",
+    "a line joining points of equal height above sea level",
+    "a figure printed on a map giving the exact height of a point"
+   ],
+   "a": 2,
+   "s": "a contour: a line joining points of equal height above sea level. The other options describe a topographic map, a settlement pattern, a spot height.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a bar chart.",
+   "o": [
+    "a chart in which values are shown as bars of different heights",
+    "a graph showing the intensity of rainfall over time",
+    "a chart of plotted points used to show the relationship between two variables",
+    "a circle divided into sectors to show the parts of a whole"
+   ],
+   "a": 0,
+   "s": "a bar chart: a chart in which values are shown as bars of different heights. The other options describe a pie chart, a hyetograph, a scatter graph.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "“the height difference between two successive contours” is the definition of",
+   "o": [
+    "a planimeter",
+    "horizontal equivalent",
+    "a map",
+    "vertical interval"
+   ],
+   "a": 3,
+   "s": "vertical interval: the height difference between two successive contours.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "“a wide view drawing of a landscape as seen from one standing point” is the definition of",
+   "o": [
+    "a cross-section",
+    "a panoramic sketch",
+    "annotation on a sketch",
+    "a map"
+   ],
+   "a": 1,
+   "s": "a panoramic sketch: a wide view drawing of a landscape as seen from one standing point.",
+   "t": "Field sketching and cross-sections",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a scaled representation of part of the earth's surface as seen from above.",
+   "o": [
+    "a map",
+    "map reading",
+    "a statement of scale",
+    "a large scale map"
+   ],
+   "a": 0,
+   "s": "a map: a scaled representation of part of the earth's surface as seen from above.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the angular distance of a place north or south of the equator”",
+   "o": [
+    "longitude",
+    "the Universal Transverse Mercator system",
+    "latitude",
+    "a grid"
+   ],
+   "a": 2,
+   "s": "latitude: the angular distance of a place north or south of the equator.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "“a graph showing the intensity of rainfall over time” is the definition of",
+   "o": [
+    "a histogram",
+    "a climograph",
+    "a line graph",
+    "a hyetograph"
+   ],
+   "a": 3,
+   "s": "a hyetograph: a graph showing the intensity of rainfall over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "“the labels and notes added to a sketch to explain what it shows” is the definition of",
+   "o": [
+    "vertical exaggeration",
+    "a panoramic sketch",
+    "scale",
+    "annotation on a sketch"
+   ],
+   "a": 3,
+   "s": "annotation on a sketch: the labels and notes added to a sketch to explain what it shows.",
+   "t": "Field sketching and cross-sections",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the ratio between a distance on a map and the same distance on the ground?",
+   "o": [
+    "a map",
+    "a large scale map",
+    "a statement of scale",
+    "scale"
+   ],
+   "a": 3,
+   "s": "scale: the ratio between a distance on a map and the same distance on the ground.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the height difference between two successive contours”",
+   "o": [
+    "area measurement on a map",
+    "map distance",
+    "vertical interval",
+    "a map"
+   ],
+   "a": 2,
+   "s": "vertical interval: the height difference between two successive contours.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "“a map that shows a small area in great detail” is the definition of",
+   "o": [
+    "a large scale map",
+    "scale",
+    "a representative fraction",
+    "a statement of scale"
+   ],
+   "a": 0,
+   "s": "a large scale map: a map that shows a small area in great detail.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a line joining points of equal height above sea level” describes which of the following?",
+   "o": [
+    "a topographic map",
+    "a settlement pattern",
+    "a spot height",
+    "a contour"
+   ],
+   "a": 3,
+   "s": "a contour: a line joining points of equal height above sea level.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the skill of extracting information from a map using its key, scale and grid” describes which of the following?",
+   "o": [
+    "a large scale map",
+    "map reading",
+    "a map",
+    "a representative fraction"
+   ],
+   "a": 1,
+   "s": "map reading: the skill of extracting information from a map using its key, scale and grid.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the steepness of a slope expressed as the ratio of vertical rise to horizontal distance”",
+   "o": [
+    "a map",
+    "a planimeter",
+    "vertical interval",
+    "gradient"
+   ],
+   "a": 3,
+   "s": "gradient: the steepness of a slope expressed as the ratio of vertical rise to horizontal distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "“a scaled representation of part of the earth's surface as seen from above” is the definition of",
+   "o": [
+    "a representative fraction",
+    "a map",
+    "scale",
+    "a large scale map"
+   ],
+   "a": 1,
+   "s": "a map: a scaled representation of part of the earth's surface as seen from above.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "“a side view of the land drawn along a line between two points on a map” is the definition of",
+   "o": [
+    "a panoramic sketch",
+    "vertical exaggeration",
+    "a field sketch",
+    "a cross-section"
+   ],
+   "a": 3,
+   "s": "a cross-section: a side view of the land drawn along a line between two points on a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the ratio between a distance on a map and the same distance on the ground.",
+   "o": [
+    "a map",
+    "a linear scale",
+    "a statement of scale",
+    "scale"
+   ],
+   "a": 3,
+   "s": "scale: the ratio between a distance on a map and the same distance on the ground.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a side view of the land drawn along a line between two points on a map” describes which of the following?",
+   "o": [
+    "vertical exaggeration",
+    "a cross-section",
+    "a map",
+    "a panoramic sketch"
+   ],
+   "a": 1,
+   "s": "a cross-section: a side view of the land drawn along a line between two points on a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a figure printed on a map giving the exact height of a point”",
+   "o": [
+    "a spot height",
+    "a topographic map",
+    "a contour",
+    "a bench mark"
+   ],
+   "a": 0,
+   "s": "a spot height: a figure printed on a map giving the exact height of a point.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a circle divided into sectors to show the parts of a whole”",
+   "o": [
+    "a bar chart",
+    "a pie chart",
+    "a climograph",
+    "a line graph"
+   ],
+   "a": 1,
+   "s": "a pie chart: a circle divided into sectors to show the parts of a whole.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a scale written as a ratio such as 1:50,000 without any unit of measurement” describes which of the following?",
+   "o": [
+    "scale",
+    "a linear scale",
+    "a representative fraction",
+    "a statement of scale"
+   ],
+   "a": 2,
+   "s": "a representative fraction: a scale written as a ratio such as 1:50,000 without any unit of measurement.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "“the ratio between a distance on a map and the same distance on the ground” is the definition of",
+   "o": [
+    "map reading",
+    "scale",
+    "a representative fraction",
+    "a statement of scale"
+   ],
+   "a": 1,
+   "s": "scale: the ratio between a distance on a map and the same distance on the ground.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of streams and rivers over an area?",
+   "o": [
+    "relief",
+    "a contour",
+    "a settlement pattern",
+    "a drainage pattern"
+   ],
+   "a": 3,
+   "s": "a drainage pattern: the arrangement of streams and rivers over an area.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated?",
+   "o": [
+    "a map projection",
+    "longitude",
+    "the Mercator projection",
+    "the Universal Transverse Mercator system"
+   ],
+   "a": 2,
+   "s": "the Mercator projection: a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "“a scale written as a ratio such as 1:50,000 without any unit of measurement” is the definition of",
+   "o": [
+    "a map",
+    "a statement of scale",
+    "a large scale map",
+    "a representative fraction"
+   ],
+   "a": 3,
+   "s": "a representative fraction: a scale written as a ratio such as 1:50,000 without any unit of measurement.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the method of transferring the curved surface of the earth onto a flat sheet.",
+   "o": [
+    "a grid",
+    "the Mercator projection",
+    "a map projection",
+    "the Universal Transverse Mercator system"
+   ],
+   "a": 2,
+   "s": "a map projection: the method of transferring the curved surface of the earth onto a flat sheet.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a line joining points of equal height above sea level?",
+   "o": [
+    "a contour",
+    "a drainage pattern",
+    "a topographic map",
+    "relief"
+   ],
+   "a": 0,
+   "s": "a contour: a line joining points of equal height above sea level.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a scale drawn as a line divided into units so distances can be read off directly?",
+   "o": [
+    "scale",
+    "a linear scale",
+    "a map",
+    "a large scale map"
+   ],
+   "a": 1,
+   "s": "a linear scale: a scale drawn as a line divided into units so distances can be read off directly.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a side view of the land drawn along a line between two points on a map?",
+   "o": [
+    "annotation on a sketch",
+    "vertical exaggeration",
+    "a field sketch",
+    "a cross-section"
+   ],
+   "a": 3,
+   "s": "a cross-section: a side view of the land drawn along a line between two points on a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a chart in which values are shown as bars of different heights”",
+   "o": [
+    "a pie chart",
+    "a hyetograph",
+    "a climograph",
+    "a bar chart"
+   ],
+   "a": 3,
+   "s": "a bar chart: a chart in which values are shown as bars of different heights.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a chart of plotted points used to show the relationship between two variables”",
+   "o": [
+    "a pie chart",
+    "a bar chart",
+    "a line graph",
+    "a scatter graph"
+   ],
+   "a": 3,
+   "s": "a scatter graph: a chart of plotted points used to show the relationship between two variables.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a combined graph showing mean monthly temperature and rainfall for a place?",
+   "o": [
+    "a pie chart",
+    "a climograph",
+    "a hyetograph",
+    "a histogram"
+   ],
+   "a": 1,
+   "s": "a climograph: a combined graph showing mean monthly temperature and rainfall for a place.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a chart of plotted points used to show the relationship between two variables” describes which of the following?",
+   "o": [
+    "a line graph",
+    "a pie chart",
+    "a scatter graph",
+    "a climograph"
+   ],
+   "a": 2,
+   "s": "a scatter graph: a chart of plotted points used to show the relationship between two variables.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a combined graph showing mean monthly temperature and rainfall for a place.",
+   "o": [
+    "a climograph",
+    "a histogram",
+    "a pie chart",
+    "a scatter graph"
+   ],
+   "a": 0,
+   "s": "a climograph: a combined graph showing mean monthly temperature and rainfall for a place.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a scaled representation of part of the earth's surface as seen from above”",
+   "o": [
+    "a linear scale",
+    "a large scale map",
+    "scale",
+    "a map"
+   ],
+   "a": 3,
+   "s": "a map: a scaled representation of part of the earth's surface as seen from above.",
+   "t": "Maps, scales and map reading",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a chart of adjoining bars showing the frequency of grouped data”",
+   "o": [
+    "a histogram",
+    "a climograph",
+    "a pie chart",
+    "a scatter graph"
+   ],
+   "a": 0,
+   "s": "a histogram: a chart of adjoining bars showing the frequency of grouped data.",
+   "t": "Graphs, charts and climatic data",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the metric grid system that divides the world into zones for mapping”",
+   "o": [
+    "a great circle",
+    "the Mercator projection",
+    "the Universal Transverse Mercator system",
+    "latitude"
+   ],
+   "a": 2,
+   "s": "the Universal Transverse Mercator system: the metric grid system that divides the world into zones for mapping.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the height difference between two successive contours” describes which of the following?",
+   "o": [
+    "a planimeter",
+    "vertical interval",
+    "area measurement on a map",
+    "map distance"
+   ],
+   "a": 1,
+   "s": "vertical interval: the height difference between two successive contours.",
+   "t": "Measuring distance, area and gradient",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a marked point of known height used as a reference on maps and in the field.",
+   "o": [
+    "a spot height",
+    "relief",
+    "a contour",
+    "a bench mark"
+   ],
+   "a": 3,
+   "s": "a bench mark: a marked point of known height used as a reference on maps and in the field.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the largest circle that can be drawn on the earth's surface, marking the shortest route between two points.",
+   "o": [
+    "the Mercator projection",
+    "a grid",
+    "a map projection",
+    "a great circle"
+   ],
+   "a": 3,
+   "s": "a great circle: the largest circle that can be drawn on the earth's surface, marking the shortest route between two points.",
+   "t": "Map projections and coordinates",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a figure printed on a map giving the exact height of a point” describes which of the following?",
+   "o": [
+    "relief",
+    "a drainage pattern",
+    "a spot height",
+    "a bench mark"
+   ],
+   "a": 2,
+   "s": "a spot height: a figure printed on a map giving the exact height of a point.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a map that shows relief, drainage, settlements and land use together”",
+   "o": [
+    "a topographic map",
+    "a contour",
+    "a drainage pattern",
+    "relief"
+   ],
+   "a": 0,
+   "s": "a topographic map: a map that shows relief, drainage, settlements and land use together.",
+   "t": "Topographic map interpretation",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a scale written in words, such as one centimetre to half a kilometre” describes which of the following?",
+   "o": [
+    "scale",
+    "a representative fraction",
+    "a statement of scale",
+    "map reading"
+   ],
+   "a": 2,
+   "s": "a statement of scale: a scale written in words, such as one centimetre to half a kilometre.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "“the largest circle that can be drawn on the earth's surface, marking the shortest route between two points” is the definition of",
+   "o": [
+    "a map projection",
+    "latitude",
+    "a great circle",
+    "a grid"
+   ],
+   "a": 2,
+   "s": "a great circle: the largest circle that can be drawn on the earth's surface, marking the shortest route between two points.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated.",
+   "o": [
+    "the Mercator projection",
+    "the Universal Transverse Mercator system",
+    "a great circle",
+    "latitude"
+   ],
+   "a": 0,
+   "s": "the Mercator projection: a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the labels and notes added to a sketch to explain what it shows”",
+   "o": [
+    "a field sketch",
+    "a cross-section",
+    "annotation on a sketch",
+    "scale"
+   ],
+   "a": 2,
+   "s": "annotation on a sketch: the labels and notes added to a sketch to explain what it shows.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "“the angular distance of a place east or west of the prime meridian” is the definition of",
+   "o": [
+    "a great circle",
+    "latitude",
+    "the Universal Transverse Mercator system",
+    "longitude"
+   ],
+   "a": 3,
+   "s": "longitude: the angular distance of a place east or west of the prime meridian.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the angular distance of a place north or south of the equator?",
+   "o": [
+    "a great circle",
+    "the Universal Transverse Mercator system",
+    "latitude",
+    "a grid"
+   ],
+   "a": 2,
+   "s": "latitude: the angular distance of a place north or south of the equator.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the network of crossing lines on a map used to locate points?",
+   "o": [
+    "the Mercator projection",
+    "a map projection",
+    "longitude",
+    "a grid"
+   ],
+   "a": 3,
+   "s": "a grid: the network of crossing lines on a map used to locate points.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the angular distance of a place north or south of the equator.",
+   "o": [
+    "a grid",
+    "the Mercator projection",
+    "latitude",
+    "a map projection"
+   ],
+   "a": 2,
+   "s": "latitude: the angular distance of a place north or south of the equator.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the angular distance of a place east or west of the prime meridian.",
+   "o": [
+    "the Universal Transverse Mercator system",
+    "the Mercator projection",
+    "a map projection",
+    "longitude"
+   ],
+   "a": 3,
+   "s": "longitude: the angular distance of a place east or west of the prime meridian.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "“a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated” is the definition of",
+   "o": [
+    "a great circle",
+    "a map projection",
+    "longitude",
+    "the Mercator projection"
+   ],
+   "a": 3,
+   "s": "the Mercator projection: a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a combined graph showing mean monthly temperature and rainfall for a place” describes which of the following?",
+   "o": [
+    "a pie chart",
+    "a climograph",
+    "a bar chart",
+    "a hyetograph"
+   ],
+   "a": 1,
+   "s": "a climograph: a combined graph showing mean monthly temperature and rainfall for a place.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a chart of plotted points used to show the relationship between two variables.",
+   "o": [
+    "a bar chart",
+    "a hyetograph",
+    "a scatter graph",
+    "a line graph"
+   ],
+   "a": 2,
+   "s": "a scatter graph: a chart of plotted points used to show the relationship between two variables.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the length measured on the map between two points.",
+   "o": [
+    "map distance",
+    "gradient",
+    "area measurement on a map",
+    "a map"
+   ],
+   "a": 0,
+   "s": "map distance: the length measured on the map between two points.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated”",
+   "o": [
+    "longitude",
+    "the Mercator projection",
+    "a great circle",
+    "a map projection"
+   ],
+   "a": 1,
+   "s": "the Mercator projection: a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a map that shows a large area with little detail” describes which of the following?",
+   "o": [
+    "a large scale map",
+    "a small scale map",
+    "a map",
+    "scale"
+   ],
+   "a": 1,
+   "s": "a small scale map: a map that shows a large area with little detail.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a chart of adjoining bars showing the frequency of grouped data” describes which of the following?",
+   "o": [
+    "a histogram",
+    "a line graph",
+    "a bar chart",
+    "a climograph"
+   ],
+   "a": 0,
+   "s": "a histogram: a chart of adjoining bars showing the frequency of grouped data.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a marked point of known height used as a reference on maps and in the field” describes which of the following?",
+   "o": [
+    "a contour",
+    "a drainage pattern",
+    "a bench mark",
+    "a spot height"
+   ],
+   "a": 2,
+   "s": "a bench mark: a marked point of known height used as a reference on maps and in the field.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the largest circle that can be drawn on the earth's surface, marking the shortest route between two points” describes which of the following?",
+   "o": [
+    "a map projection",
+    "a grid",
+    "the Mercator projection",
+    "a great circle"
+   ],
+   "a": 3,
+   "s": "a great circle: the largest circle that can be drawn on the earth's surface, marking the shortest route between two points.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a chart in which values are shown as bars of different heights.",
+   "o": [
+    "a scatter graph",
+    "a bar chart",
+    "a histogram",
+    "a hyetograph"
+   ],
+   "a": 1,
+   "s": "a bar chart: a chart in which values are shown as bars of different heights.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the calculation of ground area by counting grid squares or using a planimeter”",
+   "o": [
+    "vertical interval",
+    "gradient",
+    "area measurement on a map",
+    "a planimeter"
+   ],
+   "a": 2,
+   "s": "area measurement on a map: the calculation of ground area by counting grid squares or using a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a wide view drawing of a landscape as seen from one standing point.",
+   "o": [
+    "annotation on a sketch",
+    "a field sketch",
+    "a panoramic sketch",
+    "a cross-section"
+   ],
+   "a": 2,
+   "s": "a panoramic sketch: a wide view drawing of a landscape as seen from one standing point.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "“the steepness of a slope expressed as the ratio of vertical rise to horizontal distance” is the definition of",
+   "o": [
+    "horizontal equivalent",
+    "vertical interval",
+    "gradient",
+    "area measurement on a map"
+   ],
+   "a": 2,
+   "s": "gradient: the steepness of a slope expressed as the ratio of vertical rise to horizontal distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "“a scale written in words, such as one centimetre to half a kilometre” is the definition of",
+   "o": [
+    "map reading",
+    "a map",
+    "a statement of scale",
+    "scale"
+   ],
+   "a": 2,
+   "s": "a statement of scale: a scale written in words, such as one centimetre to half a kilometre.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a scale written in words, such as one centimetre to half a kilometre?",
+   "o": [
+    "a statement of scale",
+    "a linear scale",
+    "scale",
+    "a map"
+   ],
+   "a": 0,
+   "s": "a statement of scale: a scale written in words, such as one centimetre to half a kilometre.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a chart in which values are shown as bars of different heights?",
+   "o": [
+    "a hyetograph",
+    "a pie chart",
+    "a climograph",
+    "a bar chart"
+   ],
+   "a": 3,
+   "s": "a bar chart: a chart in which values are shown as bars of different heights.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer.",
+   "o": [
+    "annotation on a sketch",
+    "vertical exaggeration",
+    "a field sketch",
+    "scale"
+   ],
+   "a": 1,
+   "s": "vertical exaggeration: the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an instrument used to measure the area of an irregular shape on a map.",
+   "o": [
+    "gradient",
+    "a planimeter",
+    "a map",
+    "horizontal equivalent"
+   ],
+   "a": 1,
+   "s": "a planimeter: an instrument used to measure the area of an irregular shape on a map.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "“a map that shows relief, drainage, settlements and land use together” is the definition of",
+   "o": [
+    "a topographic map",
+    "a contour",
+    "a bench mark",
+    "a spot height"
+   ],
+   "a": 0,
+   "s": "a topographic map: a map that shows relief, drainage, settlements and land use together.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a wide view drawing of a landscape as seen from one standing point”",
+   "o": [
+    "a map",
+    "scale",
+    "a panoramic sketch",
+    "annotation on a sketch"
+   ],
+   "a": 2,
+   "s": "a panoramic sketch: a wide view drawing of a landscape as seen from one standing point.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a chart of plotted points used to show the relationship between two variables?",
+   "o": [
+    "a hyetograph",
+    "a scatter graph",
+    "a histogram",
+    "a line graph"
+   ],
+   "a": 1,
+   "s": "a scatter graph: a chart of plotted points used to show the relationship between two variables.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the skill of extracting information from a map using its key, scale and grid?",
+   "o": [
+    "map reading",
+    "a linear scale",
+    "a large scale map",
+    "a map"
+   ],
+   "a": 0,
+   "s": "map reading: the skill of extracting information from a map using its key, scale and grid.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the length measured on the map between two points”",
+   "o": [
+    "horizontal equivalent",
+    "map distance",
+    "a planimeter",
+    "vertical interval"
+   ],
+   "a": 1,
+   "s": "map distance: the length measured on the map between two points.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer?",
+   "o": [
+    "vertical exaggeration",
+    "a cross-section",
+    "a map",
+    "annotation on a sketch"
+   ],
+   "a": 0,
+   "s": "vertical exaggeration: the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a scale drawn as a line divided into units so distances can be read off directly.",
+   "o": [
+    "a linear scale",
+    "map reading",
+    "a statement of scale",
+    "scale"
+   ],
+   "a": 0,
+   "s": "a linear scale: a scale drawn as a line divided into units so distances can be read off directly.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a marked point of known height used as a reference on maps and in the field”",
+   "o": [
+    "a contour",
+    "a spot height",
+    "a settlement pattern",
+    "a bench mark"
+   ],
+   "a": 3,
+   "s": "a bench mark: a marked point of known height used as a reference on maps and in the field.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a scale written as a ratio such as 1:50,000 without any unit of measurement.",
+   "o": [
+    "a representative fraction",
+    "a large scale map",
+    "a statement of scale",
+    "map reading"
+   ],
+   "a": 0,
+   "s": "a representative fraction: a scale written as a ratio such as 1:50,000 without any unit of measurement.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated” describes which of the following?",
+   "o": [
+    "the Mercator projection",
+    "a map projection",
+    "a grid",
+    "a great circle"
+   ],
+   "a": 0,
+   "s": "the Mercator projection: a cylindrical projection on which compass bearings are straight lines but areas near the poles are exaggerated.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "“a simple drawing made on the spot to record the main features of a landscape” is the definition of",
+   "o": [
+    "a cross-section",
+    "a map",
+    "annotation on a sketch",
+    "a field sketch"
+   ],
+   "a": 3,
+   "s": "a field sketch: a simple drawing made on the spot to record the main features of a landscape.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a graph showing the intensity of rainfall over time.",
+   "o": [
+    "a hyetograph",
+    "a climograph",
+    "a bar chart",
+    "a pie chart"
+   ],
+   "a": 0,
+   "s": "a hyetograph: a graph showing the intensity of rainfall over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the way buildings are spread over an area, whether dispersed, nucleated or linear?",
+   "o": [
+    "relief",
+    "a contour",
+    "a settlement pattern",
+    "a topographic map"
+   ],
+   "a": 2,
+   "s": "a settlement pattern: the way buildings are spread over an area, whether dispersed, nucleated or linear.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "“a scale drawn as a line divided into units so distances can be read off directly” is the definition of",
+   "o": [
+    "a linear scale",
+    "a large scale map",
+    "a representative fraction",
+    "a map"
+   ],
+   "a": 0,
+   "s": "a linear scale: a scale drawn as a line divided into units so distances can be read off directly.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "“the skill of extracting information from a map using its key, scale and grid” is the definition of",
+   "o": [
+    "a linear scale",
+    "a statement of scale",
+    "map reading",
+    "a representative fraction"
+   ],
+   "a": 2,
+   "s": "map reading: the skill of extracting information from a map using its key, scale and grid.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the height difference between two successive contours?",
+   "o": [
+    "vertical interval",
+    "horizontal equivalent",
+    "a map",
+    "a planimeter"
+   ],
+   "a": 0,
+   "s": "vertical interval: the height difference between two successive contours.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the angular distance of a place east or west of the prime meridian”",
+   "o": [
+    "a map projection",
+    "the Universal Transverse Mercator system",
+    "the Mercator projection",
+    "longitude"
+   ],
+   "a": 3,
+   "s": "longitude: the angular distance of a place east or west of the prime meridian.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the labels and notes added to a sketch to explain what it shows?",
+   "o": [
+    "a cross-section",
+    "a map",
+    "annotation on a sketch",
+    "a panoramic sketch"
+   ],
+   "a": 2,
+   "s": "annotation on a sketch: the labels and notes added to a sketch to explain what it shows.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a line joining points of equal height above sea level.",
+   "o": [
+    "a topographic map",
+    "relief",
+    "a drainage pattern",
+    "a contour"
+   ],
+   "a": 3,
+   "s": "a contour: a line joining points of equal height above sea level.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the calculation of ground area by counting grid squares or using a planimeter” describes which of the following?",
+   "o": [
+    "a map",
+    "area measurement on a map",
+    "map distance",
+    "a planimeter"
+   ],
+   "a": 1,
+   "s": "area measurement on a map: the calculation of ground area by counting grid squares or using a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer”",
+   "o": [
+    "a panoramic sketch",
+    "scale",
+    "a field sketch",
+    "vertical exaggeration"
+   ],
+   "a": 3,
+   "s": "vertical exaggeration: the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the length measured on the map between two points” describes which of the following?",
+   "o": [
+    "map distance",
+    "horizontal equivalent",
+    "a map",
+    "vertical interval"
+   ],
+   "a": 0,
+   "s": "map distance: the length measured on the map between two points.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "“the length measured on the map between two points” is the definition of",
+   "o": [
+    "area measurement on a map",
+    "map distance",
+    "gradient",
+    "a planimeter"
+   ],
+   "a": 1,
+   "s": "map distance: the length measured on the map between two points.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the network of crossing lines on a map used to locate points”",
+   "o": [
+    "latitude",
+    "the Mercator projection",
+    "a grid",
+    "longitude"
+   ],
+   "a": 2,
+   "s": "a grid: the network of crossing lines on a map used to locate points.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the largest circle that can be drawn on the earth's surface, marking the shortest route between two points”",
+   "o": [
+    "a great circle",
+    "a map projection",
+    "latitude",
+    "the Universal Transverse Mercator system"
+   ],
+   "a": 0,
+   "s": "a great circle: the largest circle that can be drawn on the earth's surface, marking the shortest route between two points.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement of streams and rivers over an area.",
+   "o": [
+    "a bench mark",
+    "a spot height",
+    "a contour",
+    "a drainage pattern"
+   ],
+   "a": 3,
+   "s": "a drainage pattern: the arrangement of streams and rivers over an area.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a chart in which values are plotted as points joined by a line to show change over time”",
+   "o": [
+    "a line graph",
+    "a climograph",
+    "a pie chart",
+    "a hyetograph"
+   ],
+   "a": 0,
+   "s": "a line graph: a chart in which values are plotted as points joined by a line to show change over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a map that shows relief, drainage, settlements and land use together” describes which of the following?",
+   "o": [
+    "relief",
+    "a topographic map",
+    "a bench mark",
+    "a spot height"
+   ],
+   "a": 1,
+   "s": "a topographic map: a map that shows relief, drainage, settlements and land use together.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the way buildings are spread over an area, whether dispersed, nucleated or linear” is the definition of",
+   "o": [
+    "a bench mark",
+    "a settlement pattern",
+    "a topographic map",
+    "relief"
+   ],
+   "a": 1,
+   "s": "a settlement pattern: the way buildings are spread over an area, whether dispersed, nucleated or linear.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the calculation of ground area by counting grid squares or using a planimeter” is the definition of",
+   "o": [
+    "vertical interval",
+    "gradient",
+    "area measurement on a map",
+    "a planimeter"
+   ],
+   "a": 2,
+   "s": "area measurement on a map: the calculation of ground area by counting grid squares or using a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "“a combined graph showing mean monthly temperature and rainfall for a place” is the definition of",
+   "o": [
+    "a pie chart",
+    "a climograph",
+    "a hyetograph",
+    "a scatter graph"
+   ],
+   "a": 1,
+   "s": "a climograph: a combined graph showing mean monthly temperature and rainfall for a place.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a combined graph showing mean monthly temperature and rainfall for a place”",
+   "o": [
+    "a climograph",
+    "a hyetograph",
+    "a bar chart",
+    "a pie chart"
+   ],
+   "a": 0,
+   "s": "a climograph: a combined graph showing mean monthly temperature and rainfall for a place.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the largest circle that can be drawn on the earth's surface, marking the shortest route between two points?",
+   "o": [
+    "the Mercator projection",
+    "a map projection",
+    "latitude",
+    "a great circle"
+   ],
+   "a": 3,
+   "s": "a great circle: the largest circle that can be drawn on the earth's surface, marking the shortest route between two points.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the network of crossing lines on a map used to locate points.",
+   "o": [
+    "latitude",
+    "a map projection",
+    "a grid",
+    "the Universal Transverse Mercator system"
+   ],
+   "a": 2,
+   "s": "a grid: the network of crossing lines on a map used to locate points.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ground distance between two points measured on the horizontal plane” is the definition of",
+   "o": [
+    "map distance",
+    "area measurement on a map",
+    "a map",
+    "horizontal equivalent"
+   ],
+   "a": 3,
+   "s": "horizontal equivalent: the ground distance between two points measured on the horizontal plane.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a map that shows a small area in great detail.",
+   "o": [
+    "scale",
+    "a large scale map",
+    "a representative fraction",
+    "a statement of scale"
+   ],
+   "a": 1,
+   "s": "a large scale map: a map that shows a small area in great detail.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the ground distance between two points measured on the horizontal plane?",
+   "o": [
+    "map distance",
+    "area measurement on a map",
+    "horizontal equivalent",
+    "a planimeter"
+   ],
+   "a": 2,
+   "s": "horizontal equivalent: the ground distance between two points measured on the horizontal plane.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the differences in height and slope of the land shown on a map?",
+   "o": [
+    "a settlement pattern",
+    "a spot height",
+    "a contour",
+    "relief"
+   ],
+   "a": 3,
+   "s": "relief: the differences in height and slope of the land shown on a map.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the angular distance of a place east or west of the prime meridian?",
+   "o": [
+    "longitude",
+    "the Universal Transverse Mercator system",
+    "a great circle",
+    "a map projection"
+   ],
+   "a": 0,
+   "s": "longitude: the angular distance of a place east or west of the prime meridian.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a side view of the land drawn along a line between two points on a map”",
+   "o": [
+    "a cross-section",
+    "a map",
+    "a field sketch",
+    "scale"
+   ],
+   "a": 0,
+   "s": "a cross-section: a side view of the land drawn along a line between two points on a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an instrument used to measure the area of an irregular shape on a map”",
+   "o": [
+    "vertical interval",
+    "a planimeter",
+    "map distance",
+    "area measurement on a map"
+   ],
+   "a": 1,
+   "s": "a planimeter: an instrument used to measure the area of an irregular shape on a map.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a chart in which values are shown as bars of different heights” describes which of the following?",
+   "o": [
+    "a climograph",
+    "a pie chart",
+    "a bar chart",
+    "a hyetograph"
+   ],
+   "a": 2,
+   "s": "a bar chart: a chart in which values are shown as bars of different heights.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the skill of extracting information from a map using its key, scale and grid”",
+   "o": [
+    "a large scale map",
+    "a map",
+    "map reading",
+    "a statement of scale"
+   ],
+   "a": 2,
+   "s": "map reading: the skill of extracting information from a map using its key, scale and grid.",
+   "t": "Maps, scales and map reading",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a simple drawing made on the spot to record the main features of a landscape?",
+   "o": [
+    "annotation on a sketch",
+    "scale",
+    "a cross-section",
+    "a field sketch"
+   ],
+   "a": 3,
+   "s": "a field sketch: a simple drawing made on the spot to record the main features of a landscape.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ground distance between two points measured on the horizontal plane”",
+   "o": [
+    "a planimeter",
+    "horizontal equivalent",
+    "gradient",
+    "area measurement on a map"
+   ],
+   "a": 1,
+   "s": "horizontal equivalent: the ground distance between two points measured on the horizontal plane.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a map that shows relief, drainage, settlements and land use together.",
+   "o": [
+    "a contour",
+    "a spot height",
+    "relief",
+    "a topographic map"
+   ],
+   "a": 3,
+   "s": "a topographic map: a map that shows relief, drainage, settlements and land use together.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a chart in which values are plotted as points joined by a line to show change over time” describes which of the following?",
+   "o": [
+    "a bar chart",
+    "a hyetograph",
+    "a scatter graph",
+    "a line graph"
+   ],
+   "a": 3,
+   "s": "a line graph: a chart in which values are plotted as points joined by a line to show change over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the metric grid system that divides the world into zones for mapping” describes which of the following?",
+   "o": [
+    "latitude",
+    "a map projection",
+    "the Mercator projection",
+    "the Universal Transverse Mercator system"
+   ],
+   "a": 3,
+   "s": "the Universal Transverse Mercator system: the metric grid system that divides the world into zones for mapping.",
+   "t": "Map projections and coordinates",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the way buildings are spread over an area, whether dispersed, nucleated or linear” describes which of the following?",
+   "o": [
+    "a bench mark",
+    "a topographic map",
+    "a settlement pattern",
+    "relief"
+   ],
+   "a": 2,
+   "s": "a settlement pattern: the way buildings are spread over an area, whether dispersed, nucleated or linear.",
+   "t": "Topographic map interpretation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a chart in which values are plotted as points joined by a line to show change over time.",
+   "o": [
+    "a scatter graph",
+    "a line graph",
+    "a hyetograph",
+    "a climograph"
+   ],
+   "a": 1,
+   "s": "a line graph: a chart in which values are plotted as points joined by a line to show change over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a simple drawing made on the spot to record the main features of a landscape.",
+   "o": [
+    "a cross-section",
+    "a field sketch",
+    "vertical exaggeration",
+    "scale"
+   ],
+   "a": 1,
+   "s": "a field sketch: a simple drawing made on the spot to record the main features of a landscape.",
+   "t": "Field sketching and cross-sections",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the steepness of a slope expressed as the ratio of vertical rise to horizontal distance.",
+   "o": [
+    "a planimeter",
+    "a map",
+    "gradient",
+    "horizontal equivalent"
+   ],
+   "a": 2,
+   "s": "gradient: the steepness of a slope expressed as the ratio of vertical rise to horizontal distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the steepness of a slope expressed as the ratio of vertical rise to horizontal distance” describes which of the following?",
+   "o": [
+    "horizontal equivalent",
+    "area measurement on a map",
+    "map distance",
+    "gradient"
+   ],
+   "a": 3,
+   "s": "gradient: the steepness of a slope expressed as the ratio of vertical rise to horizontal distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer” describes which of the following?",
+   "o": [
+    "annotation on a sketch",
+    "a cross-section",
+    "vertical exaggeration",
+    "a field sketch"
+   ],
+   "a": 2,
+   "s": "vertical exaggeration: the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the way buildings are spread over an area, whether dispersed, nucleated or linear.",
+   "o": [
+    "relief",
+    "a contour",
+    "a drainage pattern",
+    "a settlement pattern"
+   ],
+   "a": 3,
+   "s": "a settlement pattern: the way buildings are spread over an area, whether dispersed, nucleated or linear.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a chart of adjoining bars showing the frequency of grouped data.",
+   "o": [
+    "a histogram",
+    "a bar chart",
+    "a pie chart",
+    "a climograph"
+   ],
+   "a": 0,
+   "s": "a histogram: a chart of adjoining bars showing the frequency of grouped data.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a scale written as a ratio such as 1:50,000 without any unit of measurement?",
+   "o": [
+    "a statement of scale",
+    "map reading",
+    "scale",
+    "a representative fraction"
+   ],
+   "a": 3,
+   "s": "a representative fraction: a scale written as a ratio such as 1:50,000 without any unit of measurement.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the network of crossing lines on a map used to locate points” describes which of the following?",
+   "o": [
+    "a grid",
+    "a map projection",
+    "longitude",
+    "the Mercator projection"
+   ],
+   "a": 0,
+   "s": "a grid: the network of crossing lines on a map used to locate points.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an instrument used to measure the area of an irregular shape on a map?",
+   "o": [
+    "a map",
+    "a planimeter",
+    "gradient",
+    "map distance"
+   ],
+   "a": 1,
+   "s": "a planimeter: an instrument used to measure the area of an irregular shape on a map.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a scaled representation of part of the earth's surface as seen from above” describes which of the following?",
+   "o": [
+    "a representative fraction",
+    "a map",
+    "map reading",
+    "a linear scale"
+   ],
+   "a": 1,
+   "s": "a map: a scaled representation of part of the earth's surface as seen from above.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a map that shows a large area with little detail.",
+   "o": [
+    "scale",
+    "a small scale map",
+    "a linear scale",
+    "a representative fraction"
+   ],
+   "a": 1,
+   "s": "a small scale map: a map that shows a large area with little detail.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the metric grid system that divides the world into zones for mapping?",
+   "o": [
+    "the Universal Transverse Mercator system",
+    "a grid",
+    "latitude",
+    "longitude"
+   ],
+   "a": 0,
+   "s": "the Universal Transverse Mercator system: the metric grid system that divides the world into zones for mapping.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the differences in height and slope of the land shown on a map.",
+   "o": [
+    "relief",
+    "a bench mark",
+    "a spot height",
+    "a settlement pattern"
+   ],
+   "a": 0,
+   "s": "relief: the differences in height and slope of the land shown on a map.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the labels and notes added to a sketch to explain what it shows” describes which of the following?",
+   "o": [
+    "a map",
+    "a field sketch",
+    "a panoramic sketch",
+    "annotation on a sketch"
+   ],
+   "a": 3,
+   "s": "annotation on a sketch: the labels and notes added to a sketch to explain what it shows.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the skill of extracting information from a map using its key, scale and grid.",
+   "o": [
+    "a large scale map",
+    "a map",
+    "a representative fraction",
+    "map reading"
+   ],
+   "a": 3,
+   "s": "map reading: the skill of extracting information from a map using its key, scale and grid.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the method of transferring the curved surface of the earth onto a flat sheet” is the definition of",
+   "o": [
+    "the Universal Transverse Mercator system",
+    "latitude",
+    "a map projection",
+    "longitude"
+   ],
+   "a": 2,
+   "s": "a map projection: the method of transferring the curved surface of the earth onto a flat sheet.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a graph showing the intensity of rainfall over time”",
+   "o": [
+    "a histogram",
+    "a hyetograph",
+    "a pie chart",
+    "a scatter graph"
+   ],
+   "a": 1,
+   "s": "a hyetograph: a graph showing the intensity of rainfall over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the angular distance of a place north or south of the equator” describes which of the following?",
+   "o": [
+    "a great circle",
+    "longitude",
+    "latitude",
+    "a grid"
+   ],
+   "a": 2,
+   "s": "latitude: the angular distance of a place north or south of the equator.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a simple drawing made on the spot to record the main features of a landscape”",
+   "o": [
+    "annotation on a sketch",
+    "a cross-section",
+    "a field sketch",
+    "a panoramic sketch"
+   ],
+   "a": 2,
+   "s": "a field sketch: a simple drawing made on the spot to record the main features of a landscape.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the metric grid system that divides the world into zones for mapping” is the definition of",
+   "o": [
+    "the Universal Transverse Mercator system",
+    "a grid",
+    "the Mercator projection",
+    "latitude"
+   ],
+   "a": 0,
+   "s": "the Universal Transverse Mercator system: the metric grid system that divides the world into zones for mapping.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a chart of adjoining bars showing the frequency of grouped data” is the definition of",
+   "o": [
+    "a histogram",
+    "a line graph",
+    "a climograph",
+    "a pie chart"
+   ],
+   "a": 0,
+   "s": "a histogram: a chart of adjoining bars showing the frequency of grouped data.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the differences in height and slope of the land shown on a map”",
+   "o": [
+    "a contour",
+    "a settlement pattern",
+    "a drainage pattern",
+    "relief"
+   ],
+   "a": 3,
+   "s": "relief: the differences in height and slope of the land shown on a map.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an instrument used to measure the area of an irregular shape on a map” describes which of the following?",
+   "o": [
+    "area measurement on a map",
+    "a map",
+    "map distance",
+    "a planimeter"
+   ],
+   "a": 3,
+   "s": "a planimeter: an instrument used to measure the area of an irregular shape on a map.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the angular distance of a place north or south of the equator” is the definition of",
+   "o": [
+    "a great circle",
+    "a grid",
+    "longitude",
+    "latitude"
+   ],
+   "a": 3,
+   "s": "latitude: the angular distance of a place north or south of the equator.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a circle divided into sectors to show the parts of a whole?",
+   "o": [
+    "a pie chart",
+    "a scatter graph",
+    "a line graph",
+    "a hyetograph"
+   ],
+   "a": 0,
+   "s": "a pie chart: a circle divided into sectors to show the parts of a whole.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a scaled representation of part of the earth's surface as seen from above?",
+   "o": [
+    "a linear scale",
+    "scale",
+    "a map",
+    "a large scale map"
+   ],
+   "a": 2,
+   "s": "a map: a scaled representation of part of the earth's surface as seen from above.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the arrangement of streams and rivers over an area” describes which of the following?",
+   "o": [
+    "a bench mark",
+    "a contour",
+    "a drainage pattern",
+    "a spot height"
+   ],
+   "a": 2,
+   "s": "a drainage pattern: the arrangement of streams and rivers over an area.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the metric grid system that divides the world into zones for mapping.",
+   "o": [
+    "a map projection",
+    "longitude",
+    "the Universal Transverse Mercator system",
+    "the Mercator projection"
+   ],
+   "a": 2,
+   "s": "the Universal Transverse Mercator system: the metric grid system that divides the world into zones for mapping.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a wide view drawing of a landscape as seen from one standing point” describes which of the following?",
+   "o": [
+    "vertical exaggeration",
+    "a panoramic sketch",
+    "annotation on a sketch",
+    "a map"
+   ],
+   "a": 1,
+   "s": "a panoramic sketch: a wide view drawing of a landscape as seen from one standing point.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ratio between a distance on a map and the same distance on the ground”",
+   "o": [
+    "a linear scale",
+    "scale",
+    "map reading",
+    "a map"
+   ],
+   "a": 1,
+   "s": "scale: the ratio between a distance on a map and the same distance on the ground.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a marked point of known height used as a reference on maps and in the field” is the definition of",
+   "o": [
+    "relief",
+    "a drainage pattern",
+    "a contour",
+    "a bench mark"
+   ],
+   "a": 3,
+   "s": "a bench mark: a marked point of known height used as a reference on maps and in the field.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the length measured on the map between two points?",
+   "o": [
+    "map distance",
+    "a planimeter",
+    "a map",
+    "horizontal equivalent"
+   ],
+   "a": 0,
+   "s": "map distance: the length measured on the map between two points.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a figure printed on a map giving the exact height of a point.",
+   "o": [
+    "relief",
+    "a settlement pattern",
+    "a spot height",
+    "a bench mark"
+   ],
+   "a": 2,
+   "s": "a spot height: a figure printed on a map giving the exact height of a point.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a figure printed on a map giving the exact height of a point” is the definition of",
+   "o": [
+    "relief",
+    "a spot height",
+    "a drainage pattern",
+    "a bench mark"
+   ],
+   "a": 1,
+   "s": "a spot height: a figure printed on a map giving the exact height of a point.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a wide view drawing of a landscape as seen from one standing point?",
+   "o": [
+    "a panoramic sketch",
+    "a field sketch",
+    "annotation on a sketch",
+    "vertical exaggeration"
+   ],
+   "a": 0,
+   "s": "a panoramic sketch: a wide view drawing of a landscape as seen from one standing point.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a line joining points of equal height above sea level” is the definition of",
+   "o": [
+    "a spot height",
+    "relief",
+    "a contour",
+    "a topographic map"
+   ],
+   "a": 2,
+   "s": "a contour: a line joining points of equal height above sea level.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ground distance between two points measured on the horizontal plane” describes which of the following?",
+   "o": [
+    "a planimeter",
+    "map distance",
+    "vertical interval",
+    "horizontal equivalent"
+   ],
+   "a": 3,
+   "s": "horizontal equivalent: the ground distance between two points measured on the horizontal plane.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the method of transferring the curved surface of the earth onto a flat sheet”",
+   "o": [
+    "longitude",
+    "a map projection",
+    "a grid",
+    "a great circle"
+   ],
+   "a": 1,
+   "s": "a map projection: the method of transferring the curved surface of the earth onto a flat sheet.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a scale written in words, such as one centimetre to half a kilometre.",
+   "o": [
+    "a map",
+    "map reading",
+    "a statement of scale",
+    "a linear scale"
+   ],
+   "a": 2,
+   "s": "a statement of scale: a scale written in words, such as one centimetre to half a kilometre.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of streams and rivers over an area”",
+   "o": [
+    "a contour",
+    "a settlement pattern",
+    "a topographic map",
+    "a drainage pattern"
+   ],
+   "a": 3,
+   "s": "a drainage pattern: the arrangement of streams and rivers over an area.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the calculation of ground area by counting grid squares or using a planimeter.",
+   "o": [
+    "a planimeter",
+    "area measurement on a map",
+    "gradient",
+    "horizontal equivalent"
+   ],
+   "a": 1,
+   "s": "area measurement on a map: the calculation of ground area by counting grid squares or using a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a graph showing the intensity of rainfall over time” describes which of the following?",
+   "o": [
+    "a line graph",
+    "a histogram",
+    "a hyetograph",
+    "a climograph"
+   ],
+   "a": 2,
+   "s": "a hyetograph: a graph showing the intensity of rainfall over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a map that shows a small area in great detail?",
+   "o": [
+    "a statement of scale",
+    "map reading",
+    "a large scale map",
+    "a map"
+   ],
+   "a": 2,
+   "s": "a large scale map: a map that shows a small area in great detail.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a chart in which values are shown as bars of different heights” is the definition of",
+   "o": [
+    "a pie chart",
+    "a bar chart",
+    "a hyetograph",
+    "a scatter graph"
+   ],
+   "a": 1,
+   "s": "a bar chart: a chart in which values are shown as bars of different heights.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a map that shows a large area with little detail”",
+   "o": [
+    "a map",
+    "a small scale map",
+    "a representative fraction",
+    "a linear scale"
+   ],
+   "a": 1,
+   "s": "a small scale map: a map that shows a large area with little detail.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a circle divided into sectors to show the parts of a whole.",
+   "o": [
+    "a scatter graph",
+    "a pie chart",
+    "a bar chart",
+    "a hyetograph"
+   ],
+   "a": 1,
+   "s": "a pie chart: a circle divided into sectors to show the parts of a whole.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the differences in height and slope of the land shown on a map” describes which of the following?",
+   "o": [
+    "a bench mark",
+    "a contour",
+    "relief",
+    "a spot height"
+   ],
+   "a": 2,
+   "s": "relief: the differences in height and slope of the land shown on a map.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a side view of the land drawn along a line between two points on a map.",
+   "o": [
+    "scale",
+    "a cross-section",
+    "a map",
+    "a panoramic sketch"
+   ],
+   "a": 1,
+   "s": "a cross-section: a side view of the land drawn along a line between two points on a map.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a scale drawn as a line divided into units so distances can be read off directly” describes which of the following?",
+   "o": [
+    "a representative fraction",
+    "a linear scale",
+    "a large scale map",
+    "map reading"
+   ],
+   "a": 1,
+   "s": "a linear scale: a scale drawn as a line divided into units so distances can be read off directly.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a chart of adjoining bars showing the frequency of grouped data?",
+   "o": [
+    "a pie chart",
+    "a scatter graph",
+    "a bar chart",
+    "a histogram"
+   ],
+   "a": 3,
+   "s": "a histogram: a chart of adjoining bars showing the frequency of grouped data.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a map that shows a small area in great detail”",
+   "o": [
+    "map reading",
+    "a map",
+    "a linear scale",
+    "a large scale map"
+   ],
+   "a": 3,
+   "s": "a large scale map: a map that shows a small area in great detail.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the calculation of ground area by counting grid squares or using a planimeter?",
+   "o": [
+    "a map",
+    "map distance",
+    "area measurement on a map",
+    "vertical interval"
+   ],
+   "a": 2,
+   "s": "area measurement on a map: the calculation of ground area by counting grid squares or using a planimeter.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the differences in height and slope of the land shown on a map” is the definition of",
+   "o": [
+    "a bench mark",
+    "a drainage pattern",
+    "relief",
+    "a contour"
+   ],
+   "a": 2,
+   "s": "relief: the differences in height and slope of the land shown on a map.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a scale written as a ratio such as 1:50,000 without any unit of measurement”",
+   "o": [
+    "map reading",
+    "scale",
+    "a map",
+    "a representative fraction"
+   ],
+   "a": 3,
+   "s": "a representative fraction: a scale written as a ratio such as 1:50,000 without any unit of measurement.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a map that shows relief, drainage, settlements and land use together?",
+   "o": [
+    "relief",
+    "a topographic map",
+    "a contour",
+    "a spot height"
+   ],
+   "a": 1,
+   "s": "a topographic map: a map that shows relief, drainage, settlements and land use together.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ratio between a distance on a map and the same distance on the ground” describes which of the following?",
+   "o": [
+    "scale",
+    "map reading",
+    "a statement of scale",
+    "a large scale map"
+   ],
+   "a": 0,
+   "s": "scale: the ratio between a distance on a map and the same distance on the ground.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a line joining points of equal height above sea level”",
+   "o": [
+    "a contour",
+    "a drainage pattern",
+    "a topographic map",
+    "relief"
+   ],
+   "a": 0,
+   "s": "a contour: a line joining points of equal height above sea level.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a marked point of known height used as a reference on maps and in the field?",
+   "o": [
+    "a contour",
+    "a settlement pattern",
+    "a drainage pattern",
+    "a bench mark"
+   ],
+   "a": 3,
+   "s": "a bench mark: a marked point of known height used as a reference on maps and in the field.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a chart in which values are plotted as points joined by a line to show change over time” is the definition of",
+   "o": [
+    "a line graph",
+    "a hyetograph",
+    "a bar chart",
+    "a pie chart"
+   ],
+   "a": 0,
+   "s": "a line graph: a chart in which values are plotted as points joined by a line to show change over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a circle divided into sectors to show the parts of a whole” describes which of the following?",
+   "o": [
+    "a histogram",
+    "a pie chart",
+    "a climograph",
+    "a line graph"
+   ],
+   "a": 1,
+   "s": "a pie chart: a circle divided into sectors to show the parts of a whole.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a map that shows a large area with little detail” is the definition of",
+   "o": [
+    "a linear scale",
+    "a small scale map",
+    "a large scale map",
+    "a map"
+   ],
+   "a": 1,
+   "s": "a small scale map: a map that shows a large area with little detail.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer” is the definition of",
+   "o": [
+    "a panoramic sketch",
+    "vertical exaggeration",
+    "a map",
+    "scale"
+   ],
+   "a": 1,
+   "s": "vertical exaggeration: the drawing of a cross-section at a larger vertical than horizontal scale to make relief clearer.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the height difference between two successive contours.",
+   "o": [
+    "map distance",
+    "vertical interval",
+    "gradient",
+    "a map"
+   ],
+   "a": 1,
+   "s": "vertical interval: the height difference between two successive contours.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a map that shows a small area in great detail” describes which of the following?",
+   "o": [
+    "a large scale map",
+    "a statement of scale",
+    "map reading",
+    "a map"
+   ],
+   "a": 0,
+   "s": "a large scale map: a map that shows a small area in great detail.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the arrangement of streams and rivers over an area” is the definition of",
+   "o": [
+    "relief",
+    "a settlement pattern",
+    "a topographic map",
+    "a drainage pattern"
+   ],
+   "a": 3,
+   "s": "a drainage pattern: the arrangement of streams and rivers over an area.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the steepness of a slope expressed as the ratio of vertical rise to horizontal distance?",
+   "o": [
+    "a planimeter",
+    "gradient",
+    "horizontal equivalent",
+    "area measurement on a map"
+   ],
+   "a": 1,
+   "s": "gradient: the steepness of a slope expressed as the ratio of vertical rise to horizontal distance.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the method of transferring the curved surface of the earth onto a flat sheet” describes which of the following?",
+   "o": [
+    "a grid",
+    "latitude",
+    "a map projection",
+    "a great circle"
+   ],
+   "a": 2,
+   "s": "a map projection: the method of transferring the curved surface of the earth onto a flat sheet.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a scale drawn as a line divided into units so distances can be read off directly”",
+   "o": [
+    "a representative fraction",
+    "a linear scale",
+    "map reading",
+    "a large scale map"
+   ],
+   "a": 1,
+   "s": "a linear scale: a scale drawn as a line divided into units so distances can be read off directly.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a scale written in words, such as one centimetre to half a kilometre”",
+   "o": [
+    "map reading",
+    "a linear scale",
+    "a statement of scale",
+    "scale"
+   ],
+   "a": 2,
+   "s": "a statement of scale: a scale written in words, such as one centimetre to half a kilometre.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an instrument used to measure the area of an irregular shape on a map” is the definition of",
+   "o": [
+    "a map",
+    "map distance",
+    "vertical interval",
+    "a planimeter"
+   ],
+   "a": 3,
+   "s": "a planimeter: an instrument used to measure the area of an irregular shape on a map.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the angular distance of a place east or west of the prime meridian” describes which of the following?",
+   "o": [
+    "the Universal Transverse Mercator system",
+    "longitude",
+    "a great circle",
+    "latitude"
+   ],
+   "a": 1,
+   "s": "longitude: the angular distance of a place east or west of the prime meridian.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the network of crossing lines on a map used to locate points” is the definition of",
+   "o": [
+    "a grid",
+    "the Universal Transverse Mercator system",
+    "longitude",
+    "a great circle"
+   ],
+   "a": 0,
+   "s": "a grid: the network of crossing lines on a map used to locate points.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a figure printed on a map giving the exact height of a point?",
+   "o": [
+    "relief",
+    "a spot height",
+    "a topographic map",
+    "a contour"
+   ],
+   "a": 1,
+   "s": "a spot height: a figure printed on a map giving the exact height of a point.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the labels and notes added to a sketch to explain what it shows.",
+   "o": [
+    "a field sketch",
+    "annotation on a sketch",
+    "vertical exaggeration",
+    "scale"
+   ],
+   "a": 1,
+   "s": "annotation on a sketch: the labels and notes added to a sketch to explain what it shows.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a map that shows a large area with little detail?",
+   "o": [
+    "a representative fraction",
+    "a small scale map",
+    "scale",
+    "a map"
+   ],
+   "a": 1,
+   "s": "a small scale map: a map that shows a large area with little detail.",
+   "t": "Maps, scales and map reading",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the way buildings are spread over an area, whether dispersed, nucleated or linear”",
+   "o": [
+    "a drainage pattern",
+    "a settlement pattern",
+    "a spot height",
+    "a contour"
+   ],
+   "a": 1,
+   "s": "a settlement pattern: the way buildings are spread over an area, whether dispersed, nucleated or linear.",
+   "t": "Topographic map interpretation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a chart in which values are plotted as points joined by a line to show change over time?",
+   "o": [
+    "a hyetograph",
+    "a histogram",
+    "a line graph",
+    "a pie chart"
+   ],
+   "a": 2,
+   "s": "a line graph: a chart in which values are plotted as points joined by a line to show change over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the method of transferring the curved surface of the earth onto a flat sheet?",
+   "o": [
+    "latitude",
+    "longitude",
+    "a grid",
+    "a map projection"
+   ],
+   "a": 3,
+   "s": "a map projection: the method of transferring the curved surface of the earth onto a flat sheet.",
+   "t": "Map projections and coordinates",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a chart of plotted points used to show the relationship between two variables” is the definition of",
+   "o": [
+    "a line graph",
+    "a hyetograph",
+    "a scatter graph",
+    "a climograph"
+   ],
+   "a": 2,
+   "s": "a scatter graph: a chart of plotted points used to show the relationship between two variables.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a circle divided into sectors to show the parts of a whole” is the definition of",
+   "o": [
+    "a climograph",
+    "a histogram",
+    "a scatter graph",
+    "a pie chart"
+   ],
+   "a": 3,
+   "s": "a pie chart: a circle divided into sectors to show the parts of a whole.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a graph showing the intensity of rainfall over time?",
+   "o": [
+    "a climograph",
+    "a hyetograph",
+    "a scatter graph",
+    "a bar chart"
+   ],
+   "a": 1,
+   "s": "a hyetograph: a graph showing the intensity of rainfall over time.",
+   "t": "Graphs, charts and climatic data",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a simple drawing made on the spot to record the main features of a landscape” describes which of the following?",
+   "o": [
+    "scale",
+    "vertical exaggeration",
+    "a field sketch",
+    "a map"
+   ],
+   "a": 2,
+   "s": "a field sketch: a simple drawing made on the spot to record the main features of a landscape.",
+   "t": "Field sketching and cross-sections",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the ground distance between two points measured on the horizontal plane.",
+   "o": [
+    "a planimeter",
+    "area measurement on a map",
+    "a map",
+    "horizontal equivalent"
+   ],
+   "a": 3,
+   "s": "horizontal equivalent: the ground distance between two points measured on the horizontal plane.",
+   "t": "Measuring distance, area and gradient",
+   "d": "very difficult"
+  }
+ ]
+}
