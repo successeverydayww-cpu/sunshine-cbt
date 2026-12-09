@@ -1,0 +1,3973 @@
+{
+ "code": "FAA 111",
+ "title": "Basic Drawing I",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Drawing materials, tools and studio practice",
+  "Line, shape and form in drawing",
+  "Proportion and scale in drawing",
+  "Perspective drawing",
+  "Tone, shading and light",
+  "Still life drawing from observation"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines a kneaded eraser.",
+   "o": [
+    "the stand holding the drawing surface upright",
+    "the drawing tool graded from hard to soft by its lead",
+    "the habits of working space, care of tools and discipline",
+    "the soft putty rubber used to lift graphite"
+   ],
+   "a": 3,
+   "s": "a kneaded eraser: the soft putty rubber used to lift graphite. The other options describe a graphite pencil, studio practice, an easel.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "a geometric form, as used in engineering drawing, means",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "a three dimensional object with volume",
+    "a regular form such as a cube, sphere or cylinder",
+    "a flat enclosed area defined by its outline"
+   ],
+   "a": 2,
+   "s": "a geometric form: a regular form such as a cube, sphere or cylinder. The other options describe a form, a shape, a graphite pencil.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "two point perspective is best described as",
+   "o": [
+    "the point where parallel lines appear to meet",
+    "the drawing tool graded from hard to soft by its lead",
+    "perspective with two vanishing points for a corner view",
+    "the system for showing depth on a flat surface"
+   ],
+   "a": 2,
+   "s": "two point perspective: perspective with two vanishing points for a corner view. The other options describe a vanishing point, a graphite pencil, perspective.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an easel.",
+   "o": [
+    "the stand holding the drawing surface upright",
+    "the habits of working space, care of tools and discipline",
+    "the spray that keeps a charcoal drawing from smudging",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 0,
+   "s": "an easel: the stand holding the drawing surface upright. The other options describe studio practice, fixative, a graphite pencil.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "a vanishing point, as used in engineering drawing, means",
+   "o": [
+    "the system for showing depth on a flat surface",
+    "perspective with a single vanishing point",
+    "the point where parallel lines appear to meet",
+    "perspective with two vanishing points for a corner view"
+   ],
+   "a": 2,
+   "s": "a vanishing point: the point where parallel lines appear to meet. The other options describe two point perspective, one point perspective, perspective.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Perspective drawing, an eye level view refers to",
+   "o": [
+    "a drawing made from the height of the viewer's eyes",
+    "the system for showing depth on a flat surface",
+    "the drawing tool graded from hard to soft by its lead",
+    "the point where parallel lines appear to meet"
+   ],
+   "a": 0,
+   "s": "an eye level view: a drawing made from the height of the viewer's eyes. The other options describe perspective, a graphite pencil, a vanishing point.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Still life drawing from observation, a still life refers to",
+   "o": [
+    "the direction from which the arrangement is lit",
+    "a drawing of arranged objects that do not move",
+    "the arrangement of items for balance and interest",
+    "drawing what is actually seen rather than remembered"
+   ],
+   "a": 1,
+   "s": "a still life: a drawing of arranged objects that do not move. The other options describe the light source in a setup, observation drawing, composition of objects.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines observation drawing.",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "a drawing of arranged objects that do not move",
+    "drawing what is actually seen rather than remembered",
+    "the light bounced back into shadowed areas"
+   ],
+   "a": 2,
+   "s": "observation drawing: drawing what is actually seen rather than remembered. The other options describe a still life, reflected light, a graphite pencil.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "a graphite pencil is best described as",
+   "o": [
+    "the burnt wood used for soft dark drawing",
+    "the surface chosen for its weight and tooth",
+    "the drawing tool graded from hard to soft by its lead",
+    "the spray that keeps a charcoal drawing from smudging"
+   ],
+   "a": 2,
+   "s": "a graphite pencil: the drawing tool graded from hard to soft by its lead. The other options describe charcoal, drawing paper, fixative.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes two point perspective?",
+   "o": [
+    "perspective with two vanishing points for a corner view",
+    "the point where parallel lines appear to meet",
+    "a drawing made from the height of the viewer's eyes",
+    "the system for showing depth on a flat surface"
+   ],
+   "a": 0,
+   "s": "two point perspective: perspective with two vanishing points for a corner view. The other options describe an eye level view, perspective, a vanishing point.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes line weight?",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the line describing the edge of a form",
+    "a flat enclosed area defined by its outline",
+    "the thickness or thinness of a drawn line"
+   ],
+   "a": 3,
+   "s": "line weight: the thickness or thinness of a drawn line. The other options describe a contour line, a shape, a graphite pencil.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains perspective.",
+   "o": [
+    "the system for showing depth on a flat surface",
+    "the level of the viewer's eye in a perspective drawing",
+    "perspective with a single vanishing point",
+    "the point where parallel lines appear to meet"
+   ],
+   "a": 0,
+   "s": "perspective: the system for showing depth on a flat surface. The other options describe the horizon line, one point perspective, a vanishing point.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the light source in a setup.",
+   "o": [
+    "the light bounced back into shadowed areas",
+    "the space between and around the objects",
+    "a drawing of arranged objects that do not move",
+    "the direction from which the arrangement is lit"
+   ],
+   "a": 3,
+   "s": "the light source in a setup: the direction from which the arrangement is lit. The other options describe a still life, negative space in a setup, reflected light.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Line, shape and form in drawing, an organic form refers to",
+   "o": [
+    "a form with irregular natural contours",
+    "a regular form such as a cube, sphere or cylinder",
+    "a three dimensional object with volume",
+    "the line describing the edge of a form"
+   ],
+   "a": 0,
+   "s": "an organic form: a form with irregular natural contours. The other options describe a contour line, a form, a geometric form.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drawing materials, tools and studio practice, studio practice refers to",
+   "o": [
+    "the habits of working space, care of tools and discipline",
+    "the burnt wood used for soft dark drawing",
+    "the drawing tool graded from hard to soft by its lead",
+    "the surface chosen for its weight and tooth"
+   ],
+   "a": 0,
+   "s": "studio practice: the habits of working space, care of tools and discipline. The other options describe charcoal, a graphite pencil, drawing paper.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "the horizon line is best described as",
+   "o": [
+    "perspective with two vanishing points for a corner view",
+    "the level of the viewer's eye in a perspective drawing",
+    "the system for showing depth on a flat surface",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 1,
+   "s": "the horizon line: the level of the viewer's eye in a perspective drawing. The other options describe two point perspective, a graphite pencil, perspective.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Tone, shading and light, a highlight refers to",
+   "o": [
+    "the building of tone with crossed sets of lines",
+    "the graded strip from white to black used to judge tone",
+    "the lightest area where light strikes directly",
+    "the shadow thrown by an object onto another surface"
+   ],
+   "a": 2,
+   "s": "a highlight: the lightest area where light strikes directly. The other options describe cross hatching, a cast shadow, a value scale.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes fixative?",
+   "o": [
+    "the habits of working space, care of tools and discipline",
+    "the burnt wood used for soft dark drawing",
+    "the spray that keeps a charcoal drawing from smudging",
+    "the tool used to remove or lighten marks"
+   ],
+   "a": 2,
+   "s": "fixative: the spray that keeps a charcoal drawing from smudging. The other options describe an eraser, studio practice, charcoal.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the horizon line?",
+   "o": [
+    "the level of the viewer's eye in a perspective drawing",
+    "perspective with two vanishing points for a corner view",
+    "the system for showing depth on a flat surface",
+    "a drawing made from the height of the viewer's eyes"
+   ],
+   "a": 0,
+   "s": "the horizon line: the level of the viewer's eye in a perspective drawing. The other options describe two point perspective, perspective, an eye level view.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a plumb line?",
+   "o": [
+    "the relation of sizes between parts of a drawing",
+    "the drawing tool graded from hard to soft by its lead",
+    "the vertical reference used to check alignment",
+    "the judging of relative lengths with the pencil held at arm's length"
+   ],
+   "a": 2,
+   "s": "a plumb line: the vertical reference used to check alignment. The other options describe proportion, a graphite pencil, measuring by sight.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a plumb line.",
+   "o": [
+    "the apparent shortening of a form pointing towards the viewer",
+    "the relation of sizes between parts of a drawing",
+    "the vertical reference used to check alignment",
+    "the judging of relative lengths with the pencil held at arm's length"
+   ],
+   "a": 2,
+   "s": "a plumb line: the vertical reference used to check alignment. The other options describe foreshortening, proportion, measuring by sight.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "drawing paper, as used in engineering drawing, means",
+   "o": [
+    "the habits of working space, care of tools and discipline",
+    "the surface chosen for its weight and tooth",
+    "the burnt wood used for soft dark drawing",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 1,
+   "s": "drawing paper: the surface chosen for its weight and tooth. The other options describe a graphite pencil, charcoal, studio practice.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "drawing paper is best described as",
+   "o": [
+    "the spray that keeps a charcoal drawing from smudging",
+    "the stand holding the drawing surface upright",
+    "the surface chosen for its weight and tooth",
+    "the tool used to remove or lighten marks"
+   ],
+   "a": 2,
+   "s": "drawing paper: the surface chosen for its weight and tooth. The other options describe fixative, an easel, an eraser.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "a kneaded eraser, as used in engineering drawing, means",
+   "o": [
+    "the stand holding the drawing surface upright",
+    "the habits of working space, care of tools and discipline",
+    "the tool used to remove or lighten marks",
+    "the soft putty rubber used to lift graphite"
+   ],
+   "a": 3,
+   "s": "a kneaded eraser: the soft putty rubber used to lift graphite. The other options describe studio practice, an eraser, an easel.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drawing materials, tools and studio practice, a graphite pencil refers to",
+   "o": [
+    "the burnt wood used for soft dark drawing",
+    "the surface chosen for its weight and tooth",
+    "the habits of working space, care of tools and discipline",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 3,
+   "s": "a graphite pencil: the drawing tool graded from hard to soft by its lead. The other options describe studio practice, drawing paper, charcoal.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a cast shadow.",
+   "o": [
+    "the lightness or darkness of an area",
+    "the shadow thrown by an object onto another surface",
+    "the lightest area where light strikes directly",
+    "the graded strip from white to black used to judge tone"
+   ],
+   "a": 1,
+   "s": "a cast shadow: the shadow thrown by an object onto another surface. The other options describe a value scale, a highlight, tone.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "measuring by sight, as used in engineering drawing, means",
+   "o": [
+    "the size of the drawing relative to the subject",
+    "the apparent shortening of a form pointing towards the viewer",
+    "the vertical reference used to check alignment",
+    "the judging of relative lengths with the pencil held at arm's length"
+   ],
+   "a": 3,
+   "s": "measuring by sight: the judging of relative lengths with the pencil held at arm's length. The other options describe foreshortening, scale in a drawing, a plumb line.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes tone?",
+   "o": [
+    "the lightest area where light strikes directly",
+    "the shadow thrown by an object onto another surface",
+    "the graded strip from white to black used to judge tone",
+    "the lightness or darkness of an area"
+   ],
+   "a": 3,
+   "s": "tone: the lightness or darkness of an area. The other options describe a cast shadow, a highlight, a value scale.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "the light source in a setup, as used in engineering drawing, means",
+   "o": [
+    "the space between and around the objects",
+    "the direction from which the arrangement is lit",
+    "the drawing tool graded from hard to soft by its lead",
+    "the light bounced back into shadowed areas"
+   ],
+   "a": 1,
+   "s": "the light source in a setup: the direction from which the arrangement is lit. The other options describe reflected light, a graphite pencil, negative space in a setup.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "negative space in a setup is best described as",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the light bounced back into shadowed areas",
+    "the space between and around the objects",
+    "the direction from which the arrangement is lit"
+   ],
+   "a": 2,
+   "s": "negative space in a setup: the space between and around the objects. The other options describe reflected light, the light source in a setup, a graphite pencil.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "an organic form, as used in engineering drawing, means",
+   "o": [
+    "a form with irregular natural contours",
+    "the line describing the edge of a form",
+    "the thickness or thinness of a drawn line",
+    "a three dimensional object with volume"
+   ],
+   "a": 0,
+   "s": "an organic form: a form with irregular natural contours. The other options describe a form, a contour line, line weight.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Perspective drawing, the horizon line refers to",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the point where parallel lines appear to meet",
+    "perspective with two vanishing points for a corner view",
+    "the level of the viewer's eye in a perspective drawing"
+   ],
+   "a": 3,
+   "s": "the horizon line: the level of the viewer's eye in a perspective drawing. The other options describe two point perspective, a graphite pencil, a vanishing point.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines perspective.",
+   "o": [
+    "a drawing made from the height of the viewer's eyes",
+    "the system for showing depth on a flat surface",
+    "the level of the viewer's eye in a perspective drawing",
+    "the point where parallel lines appear to meet"
+   ],
+   "a": 1,
+   "s": "perspective: the system for showing depth on a flat surface. The other options describe a vanishing point, the horizon line, an eye level view.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "a cast shadow is best described as",
+   "o": [
+    "the lightest area where light strikes directly",
+    "the building of tone with crossed sets of lines",
+    "the shadow thrown by an object onto another surface",
+    "the graded strip from white to black used to judge tone"
+   ],
+   "a": 2,
+   "s": "a cast shadow: the shadow thrown by an object onto another surface. The other options describe a value scale, a highlight, cross hatching.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains reflected light.",
+   "o": [
+    "the arrangement of items for balance and interest",
+    "a drawing of arranged objects that do not move",
+    "the light bounced back into shadowed areas",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 2,
+   "s": "reflected light: the light bounced back into shadowed areas. The other options describe composition of objects, a graphite pencil, a still life.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "two point perspective, as used in engineering drawing, means",
+   "o": [
+    "the system for showing depth on a flat surface",
+    "a drawing made from the height of the viewer's eyes",
+    "perspective with two vanishing points for a corner view",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 2,
+   "s": "two point perspective: perspective with two vanishing points for a corner view. The other options describe a graphite pencil, perspective, an eye level view.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "a contour line is best described as",
+   "o": [
+    "a three dimensional object with volume",
+    "the thickness or thinness of a drawn line",
+    "the line describing the edge of a form",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 2,
+   "s": "a contour line: the line describing the edge of a form. The other options describe line weight, a form, a graphite pencil.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains hatching.",
+   "o": [
+    "the building of tone with parallel lines",
+    "the graded strip from white to black used to judge tone",
+    "the lightening of distant forms to show depth",
+    "the shadow thrown by an object onto another surface"
+   ],
+   "a": 0,
+   "s": "hatching: the building of tone with parallel lines. The other options describe a cast shadow, a value scale, atmospheric perspective in tone.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "composition of objects, as used in engineering drawing, means",
+   "o": [
+    "the light bounced back into shadowed areas",
+    "a drawing of arranged objects that do not move",
+    "the arrangement of items for balance and interest",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 2,
+   "s": "composition of objects: the arrangement of items for balance and interest. The other options describe reflected light, a still life, a graphite pencil.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes composition of objects?",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "a drawing of arranged objects that do not move",
+    "the space between and around the objects",
+    "the arrangement of items for balance and interest"
+   ],
+   "a": 3,
+   "s": "composition of objects: the arrangement of items for balance and interest. The other options describe a graphite pencil, a still life, negative space in a setup.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a shape.",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the thickness or thinness of a drawn line",
+    "a three dimensional object with volume",
+    "a flat enclosed area defined by its outline"
+   ],
+   "a": 3,
+   "s": "a shape: a flat enclosed area defined by its outline. The other options describe line weight, a form, a graphite pencil.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "an easel is best described as",
+   "o": [
+    "the spray that keeps a charcoal drawing from smudging",
+    "the burnt wood used for soft dark drawing",
+    "the stand holding the drawing surface upright",
+    "the tool used to remove or lighten marks"
+   ],
+   "a": 2,
+   "s": "an easel: the stand holding the drawing surface upright. The other options describe charcoal, an eraser, fixative.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a value scale?",
+   "o": [
+    "the lightness or darkness of an area",
+    "the lightening of distant forms to show depth",
+    "the graded strip from white to black used to judge tone",
+    "the shadow thrown by an object onto another surface"
+   ],
+   "a": 2,
+   "s": "a value scale: the graded strip from white to black used to judge tone. The other options describe tone, atmospheric perspective in tone, a cast shadow.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Still life drawing from observation, negative space in a setup refers to",
+   "o": [
+    "the space between and around the objects",
+    "the arrangement of items for balance and interest",
+    "the drawing tool graded from hard to soft by its lead",
+    "the light bounced back into shadowed areas"
+   ],
+   "a": 0,
+   "s": "negative space in a setup: the space between and around the objects. The other options describe a graphite pencil, composition of objects, reflected light.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines drawing paper.",
+   "o": [
+    "the burnt wood used for soft dark drawing",
+    "the surface chosen for its weight and tooth",
+    "the drawing tool graded from hard to soft by its lead",
+    "the stand holding the drawing surface upright"
+   ],
+   "a": 1,
+   "s": "drawing paper: the surface chosen for its weight and tooth. The other options describe a graphite pencil, an easel, charcoal.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "an easel, as used in engineering drawing, means",
+   "o": [
+    "the spray that keeps a charcoal drawing from smudging",
+    "the stand holding the drawing surface upright",
+    "the drawing tool graded from hard to soft by its lead",
+    "the habits of working space, care of tools and discipline"
+   ],
+   "a": 1,
+   "s": "an easel: the stand holding the drawing surface upright. The other options describe fixative, a graphite pencil, studio practice.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "observation drawing is best described as",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "drawing what is actually seen rather than remembered",
+    "the direction from which the arrangement is lit",
+    "a drawing of arranged objects that do not move"
+   ],
+   "a": 1,
+   "s": "observation drawing: drawing what is actually seen rather than remembered. The other options describe a graphite pencil, a still life, the light source in a setup.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Tone, shading and light, cross hatching refers to",
+   "o": [
+    "the graded strip from white to black used to judge tone",
+    "the building of tone with crossed sets of lines",
+    "the lightness or darkness of an area",
+    "the lightening of distant forms to show depth"
+   ],
+   "a": 1,
+   "s": "cross hatching: the building of tone with crossed sets of lines. The other options describe a value scale, tone, atmospheric perspective in tone.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "atmospheric perspective in tone is best described as",
+   "o": [
+    "the graded strip from white to black used to judge tone",
+    "the shadow thrown by an object onto another surface",
+    "the building of tone with crossed sets of lines",
+    "the lightening of distant forms to show depth"
+   ],
+   "a": 3,
+   "s": "atmospheric perspective in tone: the lightening of distant forms to show depth. The other options describe cross hatching, a value scale, a cast shadow.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drawing materials, tools and studio practice, an eraser refers to",
+   "o": [
+    "the tool used to remove or lighten marks",
+    "the drawing tool graded from hard to soft by its lead",
+    "the spray that keeps a charcoal drawing from smudging",
+    "the burnt wood used for soft dark drawing"
+   ],
+   "a": 0,
+   "s": "an eraser: the tool used to remove or lighten marks. The other options describe a graphite pencil, charcoal, fixative.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "a geometric form is best described as",
+   "o": [
+    "a three dimensional object with volume",
+    "a regular form such as a cube, sphere or cylinder",
+    "the line describing the edge of a form",
+    "a form with irregular natural contours"
+   ],
+   "a": 1,
+   "s": "a geometric form: a regular form such as a cube, sphere or cylinder. The other options describe a contour line, a form, an organic form.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a vanishing point.",
+   "o": [
+    "the level of the viewer's eye in a perspective drawing",
+    "a drawing made from the height of the viewer's eyes",
+    "perspective with two vanishing points for a corner view",
+    "the point where parallel lines appear to meet"
+   ],
+   "a": 3,
+   "s": "a vanishing point: the point where parallel lines appear to meet. The other options describe two point perspective, the horizon line, an eye level view.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "a graphite pencil, as used in engineering drawing, means",
+   "o": [
+    "the surface chosen for its weight and tooth",
+    "the habits of working space, care of tools and discipline",
+    "the drawing tool graded from hard to soft by its lead",
+    "the burnt wood used for soft dark drawing"
+   ],
+   "a": 2,
+   "s": "a graphite pencil: the drawing tool graded from hard to soft by its lead. The other options describe drawing paper, studio practice, charcoal.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "proportion is best described as",
+   "o": [
+    "the relation of sizes between parts of a drawing",
+    "the apparent shortening of a form pointing towards the viewer",
+    "the vertical reference used to check alignment",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 0,
+   "s": "proportion: the relation of sizes between parts of a drawing. The other options describe a plumb line, foreshortening, a graphite pencil.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "measuring by sight is best described as",
+   "o": [
+    "the size of the drawing relative to the subject",
+    "the judging of relative lengths with the pencil held at arm's length",
+    "the drawing tool graded from hard to soft by its lead",
+    "the apparent shortening of a form pointing towards the viewer"
+   ],
+   "a": 1,
+   "s": "measuring by sight: the judging of relative lengths with the pencil held at arm's length. The other options describe foreshortening, scale in a drawing, a graphite pencil.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "an eraser, as used in engineering drawing, means",
+   "o": [
+    "the tool used to remove or lighten marks",
+    "the drawing tool graded from hard to soft by its lead",
+    "the burnt wood used for soft dark drawing",
+    "the stand holding the drawing surface upright"
+   ],
+   "a": 0,
+   "s": "an eraser: the tool used to remove or lighten marks. The other options describe an easel, charcoal, a graphite pencil.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Tone, shading and light, hatching refers to",
+   "o": [
+    "the lightest area where light strikes directly",
+    "the building of tone with parallel lines",
+    "the lightening of distant forms to show depth",
+    "the lightness or darkness of an area"
+   ],
+   "a": 1,
+   "s": "hatching: the building of tone with parallel lines. The other options describe atmospheric perspective in tone, a highlight, tone.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a contour line?",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "a three dimensional object with volume",
+    "the thickness or thinness of a drawn line",
+    "the line describing the edge of a form"
+   ],
+   "a": 3,
+   "s": "a contour line: the line describing the edge of a form. The other options describe a graphite pencil, line weight, a form.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines composition of objects.",
+   "o": [
+    "drawing what is actually seen rather than remembered",
+    "the arrangement of items for balance and interest",
+    "the drawing tool graded from hard to soft by its lead",
+    "a drawing of arranged objects that do not move"
+   ],
+   "a": 1,
+   "s": "composition of objects: the arrangement of items for balance and interest. The other options describe a still life, observation drawing, a graphite pencil.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes negative space in a setup?",
+   "o": [
+    "the space between and around the objects",
+    "the light bounced back into shadowed areas",
+    "drawing what is actually seen rather than remembered",
+    "a drawing of arranged objects that do not move"
+   ],
+   "a": 0,
+   "s": "negative space in a setup: the space between and around the objects. The other options describe reflected light, a still life, observation drawing.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a highlight?",
+   "o": [
+    "the graded strip from white to black used to judge tone",
+    "the lightness or darkness of an area",
+    "the building of tone with parallel lines",
+    "the lightest area where light strikes directly"
+   ],
+   "a": 3,
+   "s": "a highlight: the lightest area where light strikes directly. The other options describe hatching, a value scale, tone.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a value scale.",
+   "o": [
+    "the building of tone with crossed sets of lines",
+    "the lightest area where light strikes directly",
+    "the graded strip from white to black used to judge tone",
+    "the lightness or darkness of an area"
+   ],
+   "a": 2,
+   "s": "a value scale: the graded strip from white to black used to judge tone. The other options describe tone, a highlight, cross hatching.",
+   "t": "Tone, shading and light",
+   "d": "simple"
+  },
+  {
+   "q": "an organic form is best described as",
+   "o": [
+    "a form with irregular natural contours",
+    "a flat enclosed area defined by its outline",
+    "a regular form such as a cube, sphere or cylinder",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 0,
+   "s": "an organic form: a form with irregular natural contours. The other options describe a shape, a graphite pencil, a geometric form.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes charcoal?",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the stand holding the drawing surface upright",
+    "the spray that keeps a charcoal drawing from smudging",
+    "the burnt wood used for soft dark drawing"
+   ],
+   "a": 3,
+   "s": "charcoal: the burnt wood used for soft dark drawing. The other options describe an easel, fixative, a graphite pencil.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Line, shape and form in drawing, a shape refers to",
+   "o": [
+    "a three dimensional object with volume",
+    "the thickness or thinness of a drawn line",
+    "the drawing tool graded from hard to soft by its lead",
+    "a flat enclosed area defined by its outline"
+   ],
+   "a": 3,
+   "s": "a shape: a flat enclosed area defined by its outline. The other options describe a form, a graphite pencil, line weight.",
+   "t": "Line, shape and form in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Proportion and scale in drawing, measuring by sight refers to",
+   "o": [
+    "the judging of relative lengths with the pencil held at arm's length",
+    "the drawing tool graded from hard to soft by its lead",
+    "the vertical reference used to check alignment",
+    "the relation of sizes between parts of a drawing"
+   ],
+   "a": 0,
+   "s": "measuring by sight: the judging of relative lengths with the pencil held at arm's length. The other options describe a graphite pencil, a plumb line, proportion.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an eye level view.",
+   "o": [
+    "the level of the viewer's eye in a perspective drawing",
+    "the drawing tool graded from hard to soft by its lead",
+    "the system for showing depth on a flat surface",
+    "a drawing made from the height of the viewer's eyes"
+   ],
+   "a": 3,
+   "s": "an eye level view: a drawing made from the height of the viewer's eyes. The other options describe the horizon line, a graphite pencil, perspective.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "scale in a drawing, as used in engineering drawing, means",
+   "o": [
+    "the vertical reference used to check alignment",
+    "the size of the drawing relative to the subject",
+    "the burnt wood used for soft dark drawing",
+    "the relation of sizes between parts of a drawing"
+   ],
+   "a": 1,
+   "s": "scale in a drawing: the size of the drawing relative to the subject. The other options describe proportion, charcoal, a plumb line.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "studio practice, as used in engineering drawing, means",
+   "o": [
+    "the burnt wood used for soft dark drawing",
+    "the spray that keeps a charcoal drawing from smudging",
+    "the stand holding the drawing surface upright",
+    "the habits of working space, care of tools and discipline"
+   ],
+   "a": 3,
+   "s": "studio practice: the habits of working space, care of tools and discipline. The other options describe an easel, charcoal, fixative.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "scale in a drawing is best described as",
+   "o": [
+    "the burnt wood used for soft dark drawing",
+    "the size of the drawing relative to the subject",
+    "the drawing tool graded from hard to soft by its lead",
+    "the vertical reference used to check alignment"
+   ],
+   "a": 1,
+   "s": "scale in a drawing: the size of the drawing relative to the subject. The other options describe a graphite pencil, a plumb line, charcoal.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "reflected light, as used in engineering drawing, means",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "drawing what is actually seen rather than remembered",
+    "the space between and around the objects",
+    "the light bounced back into shadowed areas"
+   ],
+   "a": 3,
+   "s": "reflected light: the light bounced back into shadowed areas. The other options describe observation drawing, a graphite pencil, negative space in a setup.",
+   "t": "Still life drawing from observation",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes one point perspective?",
+   "o": [
+    "perspective with two vanishing points for a corner view",
+    "a drawing made from the height of the viewer's eyes",
+    "perspective with a single vanishing point",
+    "the system for showing depth on a flat surface"
+   ],
+   "a": 2,
+   "s": "one point perspective: perspective with a single vanishing point. The other options describe perspective, an eye level view, two point perspective.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines one point perspective.",
+   "o": [
+    "perspective with a single vanishing point",
+    "the system for showing depth on a flat surface",
+    "the level of the viewer's eye in a perspective drawing",
+    "a drawing made from the height of the viewer's eyes"
+   ],
+   "a": 0,
+   "s": "one point perspective: perspective with a single vanishing point. The other options describe an eye level view, perspective, the horizon line.",
+   "t": "Perspective drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines fixative.",
+   "o": [
+    "the burnt wood used for soft dark drawing",
+    "the surface chosen for its weight and tooth",
+    "the spray that keeps a charcoal drawing from smudging",
+    "the habits of working space, care of tools and discipline"
+   ],
+   "a": 2,
+   "s": "fixative: the spray that keeps a charcoal drawing from smudging. The other options describe charcoal, drawing paper, studio practice.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains proportion.",
+   "o": [
+    "the size of the drawing relative to the subject",
+    "the vertical reference used to check alignment",
+    "the relation of sizes between parts of a drawing",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 2,
+   "s": "proportion: the relation of sizes between parts of a drawing. The other options describe a graphite pencil, scale in a drawing, a plumb line.",
+   "t": "Proportion and scale in drawing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an eraser.",
+   "o": [
+    "the tool used to remove or lighten marks",
+    "the stand holding the drawing surface upright",
+    "the drawing tool graded from hard to soft by its lead",
+    "the habits of working space, care of tools and discipline"
+   ],
+   "a": 0,
+   "s": "an eraser: the tool used to remove or lighten marks. The other options describe a graphite pencil, an easel, studio practice.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines hatching.",
+   "o": [
+    "the shadow thrown by an object onto another surface",
+    "the building of tone with parallel lines",
+    "the lightening of distant forms to show depth",
+    "the lightness or darkness of an area"
+   ],
+   "a": 1,
+   "s": "hatching: the building of tone with parallel lines. The other options describe a cast shadow, atmospheric perspective in tone, tone.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines line weight.",
+   "o": [
+    "the line describing the edge of a form",
+    "a regular form such as a cube, sphere or cylinder",
+    "a flat enclosed area defined by its outline",
+    "the thickness or thinness of a drawn line"
+   ],
+   "a": 3,
+   "s": "line weight: the thickness or thinness of a drawn line. The other options describe a geometric form, a shape, a contour line.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Proportion and scale in drawing, a plumb line refers to",
+   "o": [
+    "the judging of relative lengths with the pencil held at arm's length",
+    "the vertical reference used to check alignment",
+    "the drawing tool graded from hard to soft by its lead",
+    "the apparent shortening of a form pointing towards the viewer"
+   ],
+   "a": 1,
+   "s": "a plumb line: the vertical reference used to check alignment. The other options describe measuring by sight, foreshortening, a graphite pencil.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drawing materials, tools and studio practice, fixative refers to",
+   "o": [
+    "the spray that keeps a charcoal drawing from smudging",
+    "the drawing tool graded from hard to soft by its lead",
+    "the surface chosen for its weight and tooth",
+    "the burnt wood used for soft dark drawing"
+   ],
+   "a": 0,
+   "s": "fixative: the spray that keeps a charcoal drawing from smudging. The other options describe charcoal, drawing paper, a graphite pencil.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes cross hatching?",
+   "o": [
+    "the building of tone with crossed sets of lines",
+    "the lightest area where light strikes directly",
+    "the lightness or darkness of an area",
+    "the building of tone with parallel lines"
+   ],
+   "a": 0,
+   "s": "cross hatching: the building of tone with crossed sets of lines. The other options describe hatching, a highlight, tone.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes perspective?",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "a drawing made from the height of the viewer's eyes",
+    "the system for showing depth on a flat surface",
+    "the level of the viewer's eye in a perspective drawing"
+   ],
+   "a": 2,
+   "s": "perspective: the system for showing depth on a flat surface. The other options describe a graphite pencil, the horizon line, an eye level view.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Proportion and scale in drawing, scale in a drawing refers to",
+   "o": [
+    "the apparent shortening of a form pointing towards the viewer",
+    "the judging of relative lengths with the pencil held at arm's length",
+    "the size of the drawing relative to the subject",
+    "the relation of sizes between parts of a drawing"
+   ],
+   "a": 2,
+   "s": "scale in a drawing: the size of the drawing relative to the subject. The other options describe measuring by sight, foreshortening, proportion.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Still life drawing from observation, observation drawing refers to",
+   "o": [
+    "drawing what is actually seen rather than remembered",
+    "the space between and around the objects",
+    "the drawing tool graded from hard to soft by its lead",
+    "the arrangement of items for balance and interest"
+   ],
+   "a": 0,
+   "s": "observation drawing: drawing what is actually seen rather than remembered. The other options describe a graphite pencil, composition of objects, negative space in a setup.",
+   "t": "Still life drawing from observation",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines foreshortening.",
+   "o": [
+    "the vertical reference used to check alignment",
+    "the burnt wood used for soft dark drawing",
+    "the apparent shortening of a form pointing towards the viewer",
+    "the relation of sizes between parts of a drawing"
+   ],
+   "a": 2,
+   "s": "foreshortening: the apparent shortening of a form pointing towards the viewer. The other options describe proportion, a plumb line, charcoal.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes atmospheric perspective in tone?",
+   "o": [
+    "the building of tone with parallel lines",
+    "the lightness or darkness of an area",
+    "the graded strip from white to black used to judge tone",
+    "the lightening of distant forms to show depth"
+   ],
+   "a": 3,
+   "s": "atmospheric perspective in tone: the lightening of distant forms to show depth. The other options describe tone, a value scale, hatching.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a geometric form.",
+   "o": [
+    "the thickness or thinness of a drawn line",
+    "a three dimensional object with volume",
+    "a regular form such as a cube, sphere or cylinder",
+    "a form with irregular natural contours"
+   ],
+   "a": 2,
+   "s": "a geometric form: a regular form such as a cube, sphere or cylinder. The other options describe line weight, a form, an organic form.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "tone, as used in engineering drawing, means",
+   "o": [
+    "the building of tone with crossed sets of lines",
+    "the lightest area where light strikes directly",
+    "the lightness or darkness of an area",
+    "the lightening of distant forms to show depth"
+   ],
+   "a": 2,
+   "s": "tone: the lightness or darkness of an area. The other options describe a highlight, atmospheric perspective in tone, cross hatching.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains tone.",
+   "o": [
+    "the lightness or darkness of an area",
+    "the shadow thrown by an object onto another surface",
+    "the building of tone with crossed sets of lines",
+    "the lightest area where light strikes directly"
+   ],
+   "a": 0,
+   "s": "tone: the lightness or darkness of an area. The other options describe a cast shadow, cross hatching, a highlight.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "line weight, as used in engineering drawing, means",
+   "o": [
+    "the thickness or thinness of a drawn line",
+    "a three dimensional object with volume",
+    "the drawing tool graded from hard to soft by its lead",
+    "a flat enclosed area defined by its outline"
+   ],
+   "a": 0,
+   "s": "line weight: the thickness or thinness of a drawn line. The other options describe a shape, a form, a graphite pencil.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Line, shape and form in drawing, a form refers to",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the thickness or thinness of a drawn line",
+    "a form with irregular natural contours",
+    "a three dimensional object with volume"
+   ],
+   "a": 3,
+   "s": "a form: a three dimensional object with volume. The other options describe an organic form, a graphite pencil, line weight.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Perspective drawing, one point perspective refers to",
+   "o": [
+    "perspective with a single vanishing point",
+    "the level of the viewer's eye in a perspective drawing",
+    "the system for showing depth on a flat surface",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 0,
+   "s": "one point perspective: perspective with a single vanishing point. The other options describe the horizon line, a graphite pencil, perspective.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Tone, shading and light, atmospheric perspective in tone refers to",
+   "o": [
+    "the graded strip from white to black used to judge tone",
+    "the lightening of distant forms to show depth",
+    "the building of tone with crossed sets of lines",
+    "the lightness or darkness of an area"
+   ],
+   "a": 1,
+   "s": "atmospheric perspective in tone: the lightening of distant forms to show depth. The other options describe a value scale, cross hatching, tone.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains studio practice.",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the burnt wood used for soft dark drawing",
+    "the habits of working space, care of tools and discipline",
+    "the stand holding the drawing surface upright"
+   ],
+   "a": 2,
+   "s": "studio practice: the habits of working space, care of tools and discipline. The other options describe an easel, a graphite pencil, charcoal.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a form?",
+   "o": [
+    "the line describing the edge of a form",
+    "a flat enclosed area defined by its outline",
+    "a regular form such as a cube, sphere or cylinder",
+    "a three dimensional object with volume"
+   ],
+   "a": 3,
+   "s": "a form: a three dimensional object with volume. The other options describe a contour line, a geometric form, a shape.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains charcoal.",
+   "o": [
+    "the tool used to remove or lighten marks",
+    "the spray that keeps a charcoal drawing from smudging",
+    "the burnt wood used for soft dark drawing",
+    "the stand holding the drawing surface upright"
+   ],
+   "a": 2,
+   "s": "charcoal: the burnt wood used for soft dark drawing. The other options describe an eraser, fixative, an easel.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "proportion, as used in engineering drawing, means",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the size of the drawing relative to the subject",
+    "the apparent shortening of a form pointing towards the viewer",
+    "the relation of sizes between parts of a drawing"
+   ],
+   "a": 3,
+   "s": "proportion: the relation of sizes between parts of a drawing. The other options describe foreshortening, scale in a drawing, a graphite pencil.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "foreshortening, as used in engineering drawing, means",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the apparent shortening of a form pointing towards the viewer",
+    "the vertical reference used to check alignment",
+    "the size of the drawing relative to the subject"
+   ],
+   "a": 1,
+   "s": "foreshortening: the apparent shortening of a form pointing towards the viewer. The other options describe scale in a drawing, a graphite pencil, a plumb line.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "a still life is best described as",
+   "o": [
+    "the direction from which the arrangement is lit",
+    "the arrangement of items for balance and interest",
+    "the light bounced back into shadowed areas",
+    "a drawing of arranged objects that do not move"
+   ],
+   "a": 3,
+   "s": "a still life: a drawing of arranged objects that do not move. The other options describe the light source in a setup, reflected light, composition of objects.",
+   "t": "Still life drawing from observation",
+   "d": "medium"
+  },
+  {
+   "q": "foreshortening is best described as",
+   "o": [
+    "the burnt wood used for soft dark drawing",
+    "the judging of relative lengths with the pencil held at arm's length",
+    "the apparent shortening of a form pointing towards the viewer",
+    "the size of the drawing relative to the subject"
+   ],
+   "a": 2,
+   "s": "foreshortening: the apparent shortening of a form pointing towards the viewer. The other options describe scale in a drawing, charcoal, measuring by sight.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Still life drawing from observation, the light source in a setup refers to",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the direction from which the arrangement is lit",
+    "the light bounced back into shadowed areas",
+    "a drawing of arranged objects that do not move"
+   ],
+   "a": 1,
+   "s": "the light source in a setup: the direction from which the arrangement is lit. The other options describe a still life, a graphite pencil, reflected light.",
+   "t": "Still life drawing from observation",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a still life.",
+   "o": [
+    "a drawing of arranged objects that do not move",
+    "the direction from which the arrangement is lit",
+    "the drawing tool graded from hard to soft by its lead",
+    "the light bounced back into shadowed areas"
+   ],
+   "a": 0,
+   "s": "a still life: a drawing of arranged objects that do not move. The other options describe reflected light, the light source in a setup, a graphite pencil.",
+   "t": "Still life drawing from observation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a shape?",
+   "o": [
+    "a flat enclosed area defined by its outline",
+    "the drawing tool graded from hard to soft by its lead",
+    "a regular form such as a cube, sphere or cylinder",
+    "a form with irregular natural contours"
+   ],
+   "a": 0,
+   "s": "a shape: a flat enclosed area defined by its outline. The other options describe a graphite pencil, an organic form, a geometric form.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a cast shadow.",
+   "o": [
+    "the shadow thrown by an object onto another surface",
+    "the building of tone with parallel lines",
+    "the lightening of distant forms to show depth",
+    "the graded strip from white to black used to judge tone"
+   ],
+   "a": 0,
+   "s": "a cast shadow: the shadow thrown by an object onto another surface. The other options describe a value scale, hatching, atmospheric perspective in tone.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a value scale.",
+   "o": [
+    "the graded strip from white to black used to judge tone",
+    "the shadow thrown by an object onto another surface",
+    "the lightness or darkness of an area",
+    "the lightest area where light strikes directly"
+   ],
+   "a": 0,
+   "s": "a value scale: the graded strip from white to black used to judge tone. The other options describe tone, a highlight, a cast shadow.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drawing materials, tools and studio practice, a kneaded eraser refers to",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the soft putty rubber used to lift graphite",
+    "the surface chosen for its weight and tooth",
+    "the habits of working space, care of tools and discipline"
+   ],
+   "a": 1,
+   "s": "a kneaded eraser: the soft putty rubber used to lift graphite. The other options describe a graphite pencil, studio practice, drawing paper.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a form.",
+   "o": [
+    "a three dimensional object with volume",
+    "the thickness or thinness of a drawn line",
+    "the line describing the edge of a form",
+    "a form with irregular natural contours"
+   ],
+   "a": 0,
+   "s": "a form: a three dimensional object with volume. The other options describe a contour line, an organic form, line weight.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Line, shape and form in drawing, a contour line refers to",
+   "o": [
+    "a flat enclosed area defined by its outline",
+    "a regular form such as a cube, sphere or cylinder",
+    "the drawing tool graded from hard to soft by its lead",
+    "the line describing the edge of a form"
+   ],
+   "a": 3,
+   "s": "a contour line: the line describing the edge of a form. The other options describe a graphite pencil, a shape, a geometric form.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "charcoal, as used in engineering drawing, means",
+   "o": [
+    "the habits of working space, care of tools and discipline",
+    "the burnt wood used for soft dark drawing",
+    "the stand holding the drawing surface upright",
+    "the drawing tool graded from hard to soft by its lead"
+   ],
+   "a": 1,
+   "s": "charcoal: the burnt wood used for soft dark drawing. The other options describe a graphite pencil, studio practice, an easel.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "an eye level view is best described as",
+   "o": [
+    "perspective with two vanishing points for a corner view",
+    "the level of the viewer's eye in a perspective drawing",
+    "a drawing made from the height of the viewer's eyes",
+    "perspective with a single vanishing point"
+   ],
+   "a": 2,
+   "s": "an eye level view: a drawing made from the height of the viewer's eyes. The other options describe one point perspective, the horizon line, two point perspective.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines cross hatching.",
+   "o": [
+    "the building of tone with parallel lines",
+    "the graded strip from white to black used to judge tone",
+    "the building of tone with crossed sets of lines",
+    "the shadow thrown by an object onto another surface"
+   ],
+   "a": 2,
+   "s": "cross hatching: the building of tone with crossed sets of lines. The other options describe hatching, a value scale, a cast shadow.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes reflected light?",
+   "o": [
+    "the direction from which the arrangement is lit",
+    "the light bounced back into shadowed areas",
+    "the arrangement of items for balance and interest",
+    "the space between and around the objects"
+   ],
+   "a": 1,
+   "s": "reflected light: the light bounced back into shadowed areas. The other options describe composition of objects, negative space in a setup, the light source in a setup.",
+   "t": "Still life drawing from observation",
+   "d": "medium"
+  },
+  {
+   "q": "a highlight, as used in engineering drawing, means",
+   "o": [
+    "the building of tone with crossed sets of lines",
+    "the shadow thrown by an object onto another surface",
+    "the lightening of distant forms to show depth",
+    "the lightest area where light strikes directly"
+   ],
+   "a": 3,
+   "s": "a highlight: the lightest area where light strikes directly. The other options describe atmospheric perspective in tone, a cast shadow, cross hatching.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a vanishing point.",
+   "o": [
+    "the drawing tool graded from hard to soft by its lead",
+    "the system for showing depth on a flat surface",
+    "the point where parallel lines appear to meet",
+    "a drawing made from the height of the viewer's eyes"
+   ],
+   "a": 2,
+   "s": "a vanishing point: the point where parallel lines appear to meet. The other options describe perspective, an eye level view, a graphite pencil.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of items for balance and interest?",
+   "o": [
+    "negative space in a setup",
+    "the light source in a setup",
+    "a still life",
+    "composition of objects"
+   ],
+   "a": 3,
+   "s": "composition of objects: the arrangement of items for balance and interest.",
+   "t": "Still life drawing from observation",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the spray that keeps a charcoal drawing from smudging.",
+   "o": [
+    "studio practice",
+    "a graphite pencil",
+    "drawing paper",
+    "fixative"
+   ],
+   "a": 3,
+   "s": "fixative: the spray that keeps a charcoal drawing from smudging.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the lightening of distant forms to show depth?",
+   "o": [
+    "a highlight",
+    "atmospheric perspective in tone",
+    "a value scale",
+    "tone"
+   ],
+   "a": 1,
+   "s": "atmospheric perspective in tone: the lightening of distant forms to show depth.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "“the system for showing depth on a flat surface” is the definition of",
+   "o": [
+    "two point perspective",
+    "an eye level view",
+    "the horizon line",
+    "perspective"
+   ],
+   "a": 3,
+   "s": "perspective: the system for showing depth on a flat surface.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "“perspective with a single vanishing point” is the definition of",
+   "o": [
+    "a vanishing point",
+    "the horizon line",
+    "one point perspective",
+    "an eye level view"
+   ],
+   "a": 2,
+   "s": "one point perspective: perspective with a single vanishing point.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the vertical reference used to check alignment”",
+   "o": [
+    "a plumb line",
+    "foreshortening",
+    "proportion",
+    "scale in a drawing"
+   ],
+   "a": 0,
+   "s": "a plumb line: the vertical reference used to check alignment.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a form with irregular natural contours” describes which of the following?",
+   "o": [
+    "line weight",
+    "a contour line",
+    "a geometric form",
+    "an organic form"
+   ],
+   "a": 3,
+   "s": "an organic form: a form with irregular natural contours.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "“the shadow thrown by an object onto another surface” is the definition of",
+   "o": [
+    "a value scale",
+    "a cast shadow",
+    "hatching",
+    "atmospheric perspective in tone"
+   ],
+   "a": 1,
+   "s": "a cast shadow: the shadow thrown by an object onto another surface.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the graded strip from white to black used to judge tone” describes which of the following?",
+   "o": [
+    "a highlight",
+    "atmospheric perspective in tone",
+    "tone",
+    "a value scale"
+   ],
+   "a": 3,
+   "s": "a value scale: the graded strip from white to black used to judge tone.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “perspective with a single vanishing point”",
+   "o": [
+    "a vanishing point",
+    "the horizon line",
+    "one point perspective",
+    "an eye level view"
+   ],
+   "a": 2,
+   "s": "one point perspective: perspective with a single vanishing point.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the size of the drawing relative to the subject.",
+   "o": [
+    "a plumb line",
+    "a graphite pencil",
+    "scale in a drawing",
+    "charcoal"
+   ],
+   "a": 2,
+   "s": "scale in a drawing: the size of the drawing relative to the subject.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "“the thickness or thinness of a drawn line” is the definition of",
+   "o": [
+    "a graphite pencil",
+    "a form",
+    "a shape",
+    "line weight"
+   ],
+   "a": 3,
+   "s": "line weight: the thickness or thinness of a drawn line.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the point where parallel lines appear to meet” describes which of the following?",
+   "o": [
+    "a vanishing point",
+    "two point perspective",
+    "a graphite pencil",
+    "one point perspective"
+   ],
+   "a": 0,
+   "s": "a vanishing point: the point where parallel lines appear to meet.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the lightening of distant forms to show depth”",
+   "o": [
+    "tone",
+    "atmospheric perspective in tone",
+    "a highlight",
+    "a cast shadow"
+   ],
+   "a": 1,
+   "s": "atmospheric perspective in tone: the lightening of distant forms to show depth.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the size of the drawing relative to the subject” describes which of the following?",
+   "o": [
+    "a plumb line",
+    "foreshortening",
+    "scale in a drawing",
+    "charcoal"
+   ],
+   "a": 2,
+   "s": "scale in a drawing: the size of the drawing relative to the subject.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the shadow thrown by an object onto another surface” describes which of the following?",
+   "o": [
+    "a highlight",
+    "a value scale",
+    "a cast shadow",
+    "hatching"
+   ],
+   "a": 2,
+   "s": "a cast shadow: the shadow thrown by an object onto another surface.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “perspective with two vanishing points for a corner view” describes which of the following?",
+   "o": [
+    "one point perspective",
+    "the horizon line",
+    "perspective",
+    "two point perspective"
+   ],
+   "a": 3,
+   "s": "two point perspective: perspective with two vanishing points for a corner view.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a flat enclosed area defined by its outline”",
+   "o": [
+    "a contour line",
+    "an organic form",
+    "a geometric form",
+    "a shape"
+   ],
+   "a": 3,
+   "s": "a shape: a flat enclosed area defined by its outline.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "“a regular form such as a cube, sphere or cylinder” is the definition of",
+   "o": [
+    "a graphite pencil",
+    "a contour line",
+    "a shape",
+    "a geometric form"
+   ],
+   "a": 3,
+   "s": "a geometric form: a regular form such as a cube, sphere or cylinder.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the line describing the edge of a form” describes which of the following?",
+   "o": [
+    "a form",
+    "line weight",
+    "a contour line",
+    "a graphite pencil"
+   ],
+   "a": 2,
+   "s": "a contour line: the line describing the edge of a form.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the relation of sizes between parts of a drawing.",
+   "o": [
+    "a graphite pencil",
+    "foreshortening",
+    "measuring by sight",
+    "proportion"
+   ],
+   "a": 3,
+   "s": "proportion: the relation of sizes between parts of a drawing.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as perspective with a single vanishing point.",
+   "o": [
+    "an eye level view",
+    "one point perspective",
+    "the horizon line",
+    "two point perspective"
+   ],
+   "a": 1,
+   "s": "one point perspective: perspective with a single vanishing point.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a three dimensional object with volume”",
+   "o": [
+    "line weight",
+    "a geometric form",
+    "a form",
+    "a shape"
+   ],
+   "a": 2,
+   "s": "a form: a three dimensional object with volume.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the system for showing depth on a flat surface?",
+   "o": [
+    "two point perspective",
+    "a vanishing point",
+    "an eye level view",
+    "perspective"
+   ],
+   "a": 3,
+   "s": "perspective: the system for showing depth on a flat surface.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the judging of relative lengths with the pencil held at arm's length?",
+   "o": [
+    "scale in a drawing",
+    "measuring by sight",
+    "proportion",
+    "a plumb line"
+   ],
+   "a": 1,
+   "s": "measuring by sight: the judging of relative lengths with the pencil held at arm's length.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the direction from which the arrangement is lit?",
+   "o": [
+    "negative space in a setup",
+    "a graphite pencil",
+    "a still life",
+    "the light source in a setup"
+   ],
+   "a": 3,
+   "s": "the light source in a setup: the direction from which the arrangement is lit.",
+   "t": "Still life drawing from observation",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as drawing what is actually seen rather than remembered.",
+   "o": [
+    "observation drawing",
+    "the light source in a setup",
+    "composition of objects",
+    "negative space in a setup"
+   ],
+   "a": 0,
+   "s": "observation drawing: drawing what is actually seen rather than remembered.",
+   "t": "Still life drawing from observation",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the burnt wood used for soft dark drawing.",
+   "o": [
+    "a graphite pencil",
+    "an eraser",
+    "an easel",
+    "charcoal"
+   ],
+   "a": 3,
+   "s": "charcoal: the burnt wood used for soft dark drawing.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the judging of relative lengths with the pencil held at arm's length”",
+   "o": [
+    "measuring by sight",
+    "proportion",
+    "foreshortening",
+    "scale in a drawing"
+   ],
+   "a": 0,
+   "s": "measuring by sight: the judging of relative lengths with the pencil held at arm's length.",
+   "t": "Proportion and scale in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means perspective with a single vanishing point?",
+   "o": [
+    "a graphite pencil",
+    "perspective",
+    "one point perspective",
+    "a vanishing point"
+   ],
+   "a": 2,
+   "s": "one point perspective: perspective with a single vanishing point.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a regular form such as a cube, sphere or cylinder”",
+   "o": [
+    "a shape",
+    "a geometric form",
+    "a graphite pencil",
+    "a contour line"
+   ],
+   "a": 1,
+   "s": "a geometric form: a regular form such as a cube, sphere or cylinder.",
+   "t": "Line, shape and form in drawing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the habits of working space, care of tools and discipline.",
+   "o": [
+    "charcoal",
+    "studio practice",
+    "drawing paper",
+    "an easel"
+   ],
+   "a": 1,
+   "s": "studio practice: the habits of working space, care of tools and discipline.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the building of tone with crossed sets of lines”",
+   "o": [
+    "cross hatching",
+    "a cast shadow",
+    "a value scale",
+    "a highlight"
+   ],
+   "a": 0,
+   "s": "cross hatching: the building of tone with crossed sets of lines.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the surface chosen for its weight and tooth”",
+   "o": [
+    "fixative",
+    "charcoal",
+    "a graphite pencil",
+    "drawing paper"
+   ],
+   "a": 3,
+   "s": "drawing paper: the surface chosen for its weight and tooth.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the drawing tool graded from hard to soft by its lead?",
+   "o": [
+    "an eraser",
+    "charcoal",
+    "a graphite pencil",
+    "studio practice"
+   ],
+   "a": 2,
+   "s": "a graphite pencil: the drawing tool graded from hard to soft by its lead.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the surface chosen for its weight and tooth.",
+   "o": [
+    "drawing paper",
+    "studio practice",
+    "an easel",
+    "fixative"
+   ],
+   "a": 0,
+   "s": "drawing paper: the surface chosen for its weight and tooth.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "medium"
+  },
+  {
+   "q": "“the lightest area where light strikes directly” is the definition of",
+   "o": [
+    "a highlight",
+    "hatching",
+    "tone",
+    "a value scale"
+   ],
+   "a": 0,
+   "s": "a highlight: the lightest area where light strikes directly.",
+   "t": "Tone, shading and light",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as perspective with two vanishing points for a corner view.",
+   "o": [
+    "an eye level view",
+    "a graphite pencil",
+    "two point perspective",
+    "one point perspective"
+   ],
+   "a": 2,
+   "s": "two point perspective: perspective with two vanishing points for a corner view.",
+   "t": "Perspective drawing",
+   "d": "medium"
+  },
+  {
+   "q": "“the habits of working space, care of tools and discipline” is the definition of",
+   "o": [
+    "studio practice",
+    "charcoal",
+    "drawing paper",
+    "an easel"
+   ],
+   "a": 0,
+   "s": "studio practice: the habits of working space, care of tools and discipline.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the relation of sizes between parts of a drawing?",
+   "o": [
+    "a graphite pencil",
+    "measuring by sight",
+    "a plumb line",
+    "proportion"
+   ],
+   "a": 3,
+   "s": "proportion: the relation of sizes between parts of a drawing.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the stand holding the drawing surface upright.",
+   "o": [
+    "a graphite pencil",
+    "fixative",
+    "an easel",
+    "an eraser"
+   ],
+   "a": 2,
+   "s": "an easel: the stand holding the drawing surface upright.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“the building of tone with crossed sets of lines” is the definition of",
+   "o": [
+    "a highlight",
+    "cross hatching",
+    "a cast shadow",
+    "atmospheric perspective in tone"
+   ],
+   "a": 1,
+   "s": "cross hatching: the building of tone with crossed sets of lines.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the shadow thrown by an object onto another surface?",
+   "o": [
+    "hatching",
+    "a value scale",
+    "a highlight",
+    "a cast shadow"
+   ],
+   "a": 3,
+   "s": "a cast shadow: the shadow thrown by an object onto another surface.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the lightness or darkness of an area?",
+   "o": [
+    "a value scale",
+    "a highlight",
+    "tone",
+    "cross hatching"
+   ],
+   "a": 2,
+   "s": "tone: the lightness or darkness of an area.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "“the level of the viewer's eye in a perspective drawing” is the definition of",
+   "o": [
+    "a graphite pencil",
+    "the horizon line",
+    "perspective",
+    "two point perspective"
+   ],
+   "a": 1,
+   "s": "the horizon line: the level of the viewer's eye in a perspective drawing.",
+   "t": "Perspective drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the stand holding the drawing surface upright” is the definition of",
+   "o": [
+    "fixative",
+    "a graphite pencil",
+    "an easel",
+    "charcoal"
+   ],
+   "a": 2,
+   "s": "an easel: the stand holding the drawing surface upright.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the space between and around the objects” describes which of the following?",
+   "o": [
+    "the light source in a setup",
+    "negative space in a setup",
+    "composition of objects",
+    "reflected light"
+   ],
+   "a": 1,
+   "s": "negative space in a setup: the space between and around the objects.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “perspective with a single vanishing point” describes which of the following?",
+   "o": [
+    "a graphite pencil",
+    "one point perspective",
+    "perspective",
+    "an eye level view"
+   ],
+   "a": 1,
+   "s": "one point perspective: perspective with a single vanishing point.",
+   "t": "Perspective drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the relation of sizes between parts of a drawing”",
+   "o": [
+    "proportion",
+    "measuring by sight",
+    "a plumb line",
+    "charcoal"
+   ],
+   "a": 0,
+   "s": "proportion: the relation of sizes between parts of a drawing.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the light bounced back into shadowed areas” is the definition of",
+   "o": [
+    "the light source in a setup",
+    "reflected light",
+    "negative space in a setup",
+    "a graphite pencil"
+   ],
+   "a": 1,
+   "s": "reflected light: the light bounced back into shadowed areas.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a regular form such as a cube, sphere or cylinder” describes which of the following?",
+   "o": [
+    "a geometric form",
+    "a contour line",
+    "a form",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "a geometric form: a regular form such as a cube, sphere or cylinder.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a flat enclosed area defined by its outline.",
+   "o": [
+    "an organic form",
+    "a geometric form",
+    "a contour line",
+    "a shape"
+   ],
+   "a": 3,
+   "s": "a shape: a flat enclosed area defined by its outline.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the thickness or thinness of a drawn line”",
+   "o": [
+    "a shape",
+    "an organic form",
+    "line weight",
+    "a form"
+   ],
+   "a": 2,
+   "s": "line weight: the thickness or thinness of a drawn line.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a form with irregular natural contours.",
+   "o": [
+    "a contour line",
+    "a shape",
+    "an organic form",
+    "a geometric form"
+   ],
+   "a": 2,
+   "s": "an organic form: a form with irregular natural contours.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the burnt wood used for soft dark drawing” is the definition of",
+   "o": [
+    "fixative",
+    "charcoal",
+    "drawing paper",
+    "an easel"
+   ],
+   "a": 1,
+   "s": "charcoal: the burnt wood used for soft dark drawing.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“a drawing of arranged objects that do not move” is the definition of",
+   "o": [
+    "reflected light",
+    "negative space in a setup",
+    "observation drawing",
+    "a still life"
+   ],
+   "a": 3,
+   "s": "a still life: a drawing of arranged objects that do not move.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the building of tone with crossed sets of lines?",
+   "o": [
+    "a highlight",
+    "cross hatching",
+    "a cast shadow",
+    "hatching"
+   ],
+   "a": 1,
+   "s": "cross hatching: the building of tone with crossed sets of lines.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stand holding the drawing surface upright”",
+   "o": [
+    "fixative",
+    "an eraser",
+    "an easel",
+    "charcoal"
+   ],
+   "a": 2,
+   "s": "an easel: the stand holding the drawing surface upright.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the line describing the edge of a form.",
+   "o": [
+    "a form",
+    "a geometric form",
+    "a contour line",
+    "an organic form"
+   ],
+   "a": 2,
+   "s": "a contour line: the line describing the edge of a form.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the tool used to remove or lighten marks” is the definition of",
+   "o": [
+    "an eraser",
+    "studio practice",
+    "drawing paper",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "an eraser: the tool used to remove or lighten marks.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the lightness or darkness of an area” describes which of the following?",
+   "o": [
+    "cross hatching",
+    "a value scale",
+    "hatching",
+    "tone"
+   ],
+   "a": 3,
+   "s": "tone: the lightness or darkness of an area.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "“the direction from which the arrangement is lit” is the definition of",
+   "o": [
+    "a still life",
+    "reflected light",
+    "negative space in a setup",
+    "the light source in a setup"
+   ],
+   "a": 3,
+   "s": "the light source in a setup: the direction from which the arrangement is lit.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a three dimensional object with volume?",
+   "o": [
+    "a geometric form",
+    "a contour line",
+    "a shape",
+    "a form"
+   ],
+   "a": 3,
+   "s": "a form: a three dimensional object with volume.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the soft putty rubber used to lift graphite.",
+   "o": [
+    "a graphite pencil",
+    "a kneaded eraser",
+    "an eraser",
+    "studio practice"
+   ],
+   "a": 1,
+   "s": "a kneaded eraser: the soft putty rubber used to lift graphite.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the graded strip from white to black used to judge tone?",
+   "o": [
+    "atmospheric perspective in tone",
+    "a value scale",
+    "a cast shadow",
+    "tone"
+   ],
+   "a": 1,
+   "s": "a value scale: the graded strip from white to black used to judge tone.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "“the spray that keeps a charcoal drawing from smudging” is the definition of",
+   "o": [
+    "an eraser",
+    "an easel",
+    "fixative",
+    "drawing paper"
+   ],
+   "a": 2,
+   "s": "fixative: the spray that keeps a charcoal drawing from smudging.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the soft putty rubber used to lift graphite” describes which of the following?",
+   "o": [
+    "an easel",
+    "a graphite pencil",
+    "drawing paper",
+    "a kneaded eraser"
+   ],
+   "a": 3,
+   "s": "a kneaded eraser: the soft putty rubber used to lift graphite.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“the apparent shortening of a form pointing towards the viewer” is the definition of",
+   "o": [
+    "charcoal",
+    "scale in a drawing",
+    "foreshortening",
+    "measuring by sight"
+   ],
+   "a": 2,
+   "s": "foreshortening: the apparent shortening of a form pointing towards the viewer.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the lightest area where light strikes directly”",
+   "o": [
+    "a highlight",
+    "a cast shadow",
+    "a value scale",
+    "hatching"
+   ],
+   "a": 0,
+   "s": "a highlight: the lightest area where light strikes directly.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the light bounced back into shadowed areas” describes which of the following?",
+   "o": [
+    "composition of objects",
+    "observation drawing",
+    "reflected light",
+    "a still life"
+   ],
+   "a": 2,
+   "s": "reflected light: the light bounced back into shadowed areas.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the graded strip from white to black used to judge tone”",
+   "o": [
+    "hatching",
+    "a value scale",
+    "tone",
+    "a highlight"
+   ],
+   "a": 1,
+   "s": "a value scale: the graded strip from white to black used to judge tone.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "“the relation of sizes between parts of a drawing” is the definition of",
+   "o": [
+    "measuring by sight",
+    "a plumb line",
+    "proportion",
+    "foreshortening"
+   ],
+   "a": 2,
+   "s": "proportion: the relation of sizes between parts of a drawing.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the system for showing depth on a flat surface.",
+   "o": [
+    "a graphite pencil",
+    "one point perspective",
+    "a vanishing point",
+    "perspective"
+   ],
+   "a": 3,
+   "s": "perspective: the system for showing depth on a flat surface.",
+   "t": "Perspective drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the building of tone with parallel lines” describes which of the following?",
+   "o": [
+    "cross hatching",
+    "hatching",
+    "a highlight",
+    "tone"
+   ],
+   "a": 1,
+   "s": "hatching: the building of tone with parallel lines.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a flat enclosed area defined by its outline” describes which of the following?",
+   "o": [
+    "an organic form",
+    "a shape",
+    "a graphite pencil",
+    "line weight"
+   ],
+   "a": 1,
+   "s": "a shape: a flat enclosed area defined by its outline.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the size of the drawing relative to the subject?",
+   "o": [
+    "a plumb line",
+    "scale in a drawing",
+    "proportion",
+    "measuring by sight"
+   ],
+   "a": 1,
+   "s": "scale in a drawing: the size of the drawing relative to the subject.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the space between and around the objects.",
+   "o": [
+    "composition of objects",
+    "a still life",
+    "negative space in a setup",
+    "observation drawing"
+   ],
+   "a": 2,
+   "s": "negative space in a setup: the space between and around the objects.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the lightness or darkness of an area” is the definition of",
+   "o": [
+    "a value scale",
+    "a highlight",
+    "atmospheric perspective in tone",
+    "tone"
+   ],
+   "a": 3,
+   "s": "tone: the lightness or darkness of an area.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the lightest area where light strikes directly” describes which of the following?",
+   "o": [
+    "tone",
+    "hatching",
+    "atmospheric perspective in tone",
+    "a highlight"
+   ],
+   "a": 3,
+   "s": "a highlight: the lightest area where light strikes directly.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the vertical reference used to check alignment?",
+   "o": [
+    "a plumb line",
+    "foreshortening",
+    "proportion",
+    "scale in a drawing"
+   ],
+   "a": 0,
+   "s": "a plumb line: the vertical reference used to check alignment.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the level of the viewer's eye in a perspective drawing” describes which of the following?",
+   "o": [
+    "a graphite pencil",
+    "perspective",
+    "the horizon line",
+    "two point perspective"
+   ],
+   "a": 2,
+   "s": "the horizon line: the level of the viewer's eye in a perspective drawing.",
+   "t": "Perspective drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“drawing what is actually seen rather than remembered” is the definition of",
+   "o": [
+    "observation drawing",
+    "a still life",
+    "negative space in a setup",
+    "composition of objects"
+   ],
+   "a": 0,
+   "s": "observation drawing: drawing what is actually seen rather than remembered.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the apparent shortening of a form pointing towards the viewer” describes which of the following?",
+   "o": [
+    "charcoal",
+    "measuring by sight",
+    "foreshortening",
+    "a plumb line"
+   ],
+   "a": 2,
+   "s": "foreshortening: the apparent shortening of a form pointing towards the viewer.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the size of the drawing relative to the subject” is the definition of",
+   "o": [
+    "a plumb line",
+    "scale in a drawing",
+    "foreshortening",
+    "charcoal"
+   ],
+   "a": 1,
+   "s": "scale in a drawing: the size of the drawing relative to the subject.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the line describing the edge of a form” is the definition of",
+   "o": [
+    "an organic form",
+    "line weight",
+    "a contour line",
+    "a shape"
+   ],
+   "a": 2,
+   "s": "a contour line: the line describing the edge of a form.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “drawing what is actually seen rather than remembered” describes which of the following?",
+   "o": [
+    "observation drawing",
+    "a still life",
+    "the light source in a setup",
+    "negative space in a setup"
+   ],
+   "a": 0,
+   "s": "observation drawing: drawing what is actually seen rather than remembered.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the surface chosen for its weight and tooth” describes which of the following?",
+   "o": [
+    "charcoal",
+    "an eraser",
+    "drawing paper",
+    "an easel"
+   ],
+   "a": 2,
+   "s": "drawing paper: the surface chosen for its weight and tooth.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the level of the viewer's eye in a perspective drawing”",
+   "o": [
+    "an eye level view",
+    "the horizon line",
+    "one point perspective",
+    "a vanishing point"
+   ],
+   "a": 1,
+   "s": "the horizon line: the level of the viewer's eye in a perspective drawing.",
+   "t": "Perspective drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the burnt wood used for soft dark drawing?",
+   "o": [
+    "a graphite pencil",
+    "studio practice",
+    "an easel",
+    "charcoal"
+   ],
+   "a": 3,
+   "s": "charcoal: the burnt wood used for soft dark drawing.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the space between and around the objects?",
+   "o": [
+    "negative space in a setup",
+    "a still life",
+    "composition of objects",
+    "the light source in a setup"
+   ],
+   "a": 0,
+   "s": "negative space in a setup: the space between and around the objects.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the soft putty rubber used to lift graphite” is the definition of",
+   "o": [
+    "an eraser",
+    "drawing paper",
+    "studio practice",
+    "a kneaded eraser"
+   ],
+   "a": 3,
+   "s": "a kneaded eraser: the soft putty rubber used to lift graphite.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a drawing made from the height of the viewer's eyes” describes which of the following?",
+   "o": [
+    "two point perspective",
+    "an eye level view",
+    "the horizon line",
+    "perspective"
+   ],
+   "a": 1,
+   "s": "an eye level view: a drawing made from the height of the viewer's eyes.",
+   "t": "Perspective drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the tool used to remove or lighten marks” describes which of the following?",
+   "o": [
+    "drawing paper",
+    "an eraser",
+    "studio practice",
+    "fixative"
+   ],
+   "a": 1,
+   "s": "an eraser: the tool used to remove or lighten marks.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the relation of sizes between parts of a drawing” describes which of the following?",
+   "o": [
+    "measuring by sight",
+    "foreshortening",
+    "a graphite pencil",
+    "proportion"
+   ],
+   "a": 3,
+   "s": "proportion: the relation of sizes between parts of a drawing.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the lightening of distant forms to show depth.",
+   "o": [
+    "a value scale",
+    "atmospheric perspective in tone",
+    "a cast shadow",
+    "a highlight"
+   ],
+   "a": 1,
+   "s": "atmospheric perspective in tone: the lightening of distant forms to show depth.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the lightness or darkness of an area”",
+   "o": [
+    "cross hatching",
+    "tone",
+    "a cast shadow",
+    "a highlight"
+   ],
+   "a": 1,
+   "s": "tone: the lightness or darkness of an area.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "“the vertical reference used to check alignment” is the definition of",
+   "o": [
+    "measuring by sight",
+    "scale in a drawing",
+    "a plumb line",
+    "proportion"
+   ],
+   "a": 2,
+   "s": "a plumb line: the vertical reference used to check alignment.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the lightening of distant forms to show depth” is the definition of",
+   "o": [
+    "a cast shadow",
+    "atmospheric perspective in tone",
+    "cross hatching",
+    "tone"
+   ],
+   "a": 1,
+   "s": "atmospheric perspective in tone: the lightening of distant forms to show depth.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the graded strip from white to black used to judge tone.",
+   "o": [
+    "a cast shadow",
+    "a value scale",
+    "atmospheric perspective in tone",
+    "cross hatching"
+   ],
+   "a": 1,
+   "s": "a value scale: the graded strip from white to black used to judge tone.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "“the drawing tool graded from hard to soft by its lead” is the definition of",
+   "o": [
+    "drawing paper",
+    "a graphite pencil",
+    "charcoal",
+    "studio practice"
+   ],
+   "a": 1,
+   "s": "a graphite pencil: the drawing tool graded from hard to soft by its lead.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the tool used to remove or lighten marks?",
+   "o": [
+    "charcoal",
+    "an eraser",
+    "a graphite pencil",
+    "studio practice"
+   ],
+   "a": 1,
+   "s": "an eraser: the tool used to remove or lighten marks.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a drawing made from the height of the viewer's eyes?",
+   "o": [
+    "an eye level view",
+    "one point perspective",
+    "a graphite pencil",
+    "two point perspective"
+   ],
+   "a": 0,
+   "s": "an eye level view: a drawing made from the height of the viewer's eyes.",
+   "t": "Perspective drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the drawing tool graded from hard to soft by its lead”",
+   "o": [
+    "an eraser",
+    "studio practice",
+    "charcoal",
+    "a graphite pencil"
+   ],
+   "a": 3,
+   "s": "a graphite pencil: the drawing tool graded from hard to soft by its lead.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the spray that keeps a charcoal drawing from smudging”",
+   "o": [
+    "studio practice",
+    "a graphite pencil",
+    "fixative",
+    "an easel"
+   ],
+   "a": 2,
+   "s": "fixative: the spray that keeps a charcoal drawing from smudging.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the building of tone with parallel lines.",
+   "o": [
+    "atmospheric perspective in tone",
+    "hatching",
+    "a value scale",
+    "a cast shadow"
+   ],
+   "a": 1,
+   "s": "hatching: the building of tone with parallel lines.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the stand holding the drawing surface upright” describes which of the following?",
+   "o": [
+    "charcoal",
+    "drawing paper",
+    "an easel",
+    "fixative"
+   ],
+   "a": 2,
+   "s": "an easel: the stand holding the drawing surface upright.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the soft putty rubber used to lift graphite?",
+   "o": [
+    "charcoal",
+    "an easel",
+    "a kneaded eraser",
+    "drawing paper"
+   ],
+   "a": 2,
+   "s": "a kneaded eraser: the soft putty rubber used to lift graphite.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the judging of relative lengths with the pencil held at arm's length” describes which of the following?",
+   "o": [
+    "scale in a drawing",
+    "measuring by sight",
+    "charcoal",
+    "a plumb line"
+   ],
+   "a": 1,
+   "s": "measuring by sight: the judging of relative lengths with the pencil held at arm's length.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means drawing what is actually seen rather than remembered?",
+   "o": [
+    "composition of objects",
+    "a graphite pencil",
+    "the light source in a setup",
+    "observation drawing"
+   ],
+   "a": 3,
+   "s": "observation drawing: drawing what is actually seen rather than remembered.",
+   "t": "Still life drawing from observation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the shadow thrown by an object onto another surface”",
+   "o": [
+    "a value scale",
+    "hatching",
+    "a highlight",
+    "a cast shadow"
+   ],
+   "a": 3,
+   "s": "a cast shadow: the shadow thrown by an object onto another surface.",
+   "t": "Tone, shading and light",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the apparent shortening of a form pointing towards the viewer?",
+   "o": [
+    "a graphite pencil",
+    "a plumb line",
+    "measuring by sight",
+    "foreshortening"
+   ],
+   "a": 3,
+   "s": "foreshortening: the apparent shortening of a form pointing towards the viewer.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the thickness or thinness of a drawn line” describes which of the following?",
+   "o": [
+    "a graphite pencil",
+    "a shape",
+    "line weight",
+    "a form"
+   ],
+   "a": 2,
+   "s": "line weight: the thickness or thinness of a drawn line.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the apparent shortening of a form pointing towards the viewer”",
+   "o": [
+    "measuring by sight",
+    "a graphite pencil",
+    "scale in a drawing",
+    "foreshortening"
+   ],
+   "a": 3,
+   "s": "foreshortening: the apparent shortening of a form pointing towards the viewer.",
+   "t": "Proportion and scale in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "“a three dimensional object with volume” is the definition of",
+   "o": [
+    "a form",
+    "an organic form",
+    "a shape",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "a form: a three dimensional object with volume.",
+   "t": "Line, shape and form in drawing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a drawing made from the height of the viewer's eyes”",
+   "o": [
+    "the horizon line",
+    "perspective",
+    "an eye level view",
+    "a graphite pencil"
+   ],
+   "a": 2,
+   "s": "an eye level view: a drawing made from the height of the viewer's eyes.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the arrangement of items for balance and interest” describes which of the following?",
+   "o": [
+    "the light source in a setup",
+    "composition of objects",
+    "reflected light",
+    "observation drawing"
+   ],
+   "a": 1,
+   "s": "composition of objects: the arrangement of items for balance and interest.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the shadow thrown by an object onto another surface.",
+   "o": [
+    "atmospheric perspective in tone",
+    "a cast shadow",
+    "cross hatching",
+    "hatching"
+   ],
+   "a": 1,
+   "s": "a cast shadow: the shadow thrown by an object onto another surface.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the building of tone with crossed sets of lines.",
+   "o": [
+    "cross hatching",
+    "hatching",
+    "a highlight",
+    "atmospheric perspective in tone"
+   ],
+   "a": 0,
+   "s": "cross hatching: the building of tone with crossed sets of lines.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a regular form such as a cube, sphere or cylinder.",
+   "o": [
+    "a geometric form",
+    "an organic form",
+    "a graphite pencil",
+    "line weight"
+   ],
+   "a": 0,
+   "s": "a geometric form: a regular form such as a cube, sphere or cylinder.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the soft putty rubber used to lift graphite”",
+   "o": [
+    "a graphite pencil",
+    "charcoal",
+    "a kneaded eraser",
+    "studio practice"
+   ],
+   "a": 2,
+   "s": "a kneaded eraser: the soft putty rubber used to lift graphite.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the point where parallel lines appear to meet?",
+   "o": [
+    "a vanishing point",
+    "an eye level view",
+    "a graphite pencil",
+    "two point perspective"
+   ],
+   "a": 0,
+   "s": "a vanishing point: the point where parallel lines appear to meet.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the direction from which the arrangement is lit”",
+   "o": [
+    "negative space in a setup",
+    "a still life",
+    "the light source in a setup",
+    "observation drawing"
+   ],
+   "a": 2,
+   "s": "the light source in a setup: the direction from which the arrangement is lit.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a drawing of arranged objects that do not move.",
+   "o": [
+    "a still life",
+    "negative space in a setup",
+    "the light source in a setup",
+    "composition of objects"
+   ],
+   "a": 0,
+   "s": "a still life: a drawing of arranged objects that do not move.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the drawing tool graded from hard to soft by its lead.",
+   "o": [
+    "a graphite pencil",
+    "fixative",
+    "an easel",
+    "studio practice"
+   ],
+   "a": 0,
+   "s": "a graphite pencil: the drawing tool graded from hard to soft by its lead.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a drawing of arranged objects that do not move” describes which of the following?",
+   "o": [
+    "observation drawing",
+    "reflected light",
+    "a still life",
+    "negative space in a setup"
+   ],
+   "a": 2,
+   "s": "a still life: a drawing of arranged objects that do not move.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the vertical reference used to check alignment.",
+   "o": [
+    "proportion",
+    "scale in a drawing",
+    "foreshortening",
+    "a plumb line"
+   ],
+   "a": 3,
+   "s": "a plumb line: the vertical reference used to check alignment.",
+   "t": "Proportion and scale in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the line describing the edge of a form?",
+   "o": [
+    "line weight",
+    "a shape",
+    "a form",
+    "a contour line"
+   ],
+   "a": 3,
+   "s": "a contour line: the line describing the edge of a form.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the arrangement of items for balance and interest” is the definition of",
+   "o": [
+    "observation drawing",
+    "the light source in a setup",
+    "a still life",
+    "composition of objects"
+   ],
+   "a": 3,
+   "s": "composition of objects: the arrangement of items for balance and interest.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the system for showing depth on a flat surface” describes which of the following?",
+   "o": [
+    "a graphite pencil",
+    "a vanishing point",
+    "perspective",
+    "one point perspective"
+   ],
+   "a": 2,
+   "s": "perspective: the system for showing depth on a flat surface.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the building of tone with crossed sets of lines” describes which of the following?",
+   "o": [
+    "a highlight",
+    "cross hatching",
+    "a value scale",
+    "a cast shadow"
+   ],
+   "a": 1,
+   "s": "cross hatching: the building of tone with crossed sets of lines.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the level of the viewer's eye in a perspective drawing.",
+   "o": [
+    "two point perspective",
+    "a vanishing point",
+    "an eye level view",
+    "the horizon line"
+   ],
+   "a": 3,
+   "s": "the horizon line: the level of the viewer's eye in a perspective drawing.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the lightening of distant forms to show depth” describes which of the following?",
+   "o": [
+    "cross hatching",
+    "atmospheric perspective in tone",
+    "tone",
+    "a value scale"
+   ],
+   "a": 1,
+   "s": "atmospheric perspective in tone: the lightening of distant forms to show depth.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the spray that keeps a charcoal drawing from smudging?",
+   "o": [
+    "fixative",
+    "an eraser",
+    "studio practice",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "fixative: the spray that keeps a charcoal drawing from smudging.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the direction from which the arrangement is lit.",
+   "o": [
+    "a still life",
+    "the light source in a setup",
+    "composition of objects",
+    "a graphite pencil"
+   ],
+   "a": 1,
+   "s": "the light source in a setup: the direction from which the arrangement is lit.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the lightness or darkness of an area.",
+   "o": [
+    "cross hatching",
+    "a highlight",
+    "atmospheric perspective in tone",
+    "tone"
+   ],
+   "a": 3,
+   "s": "tone: the lightness or darkness of an area.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the thickness or thinness of a drawn line.",
+   "o": [
+    "a form",
+    "a geometric form",
+    "line weight",
+    "a contour line"
+   ],
+   "a": 2,
+   "s": "line weight: the thickness or thinness of a drawn line.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the habits of working space, care of tools and discipline?",
+   "o": [
+    "an easel",
+    "fixative",
+    "studio practice",
+    "a graphite pencil"
+   ],
+   "a": 2,
+   "s": "studio practice: the habits of working space, care of tools and discipline.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a form with irregular natural contours”",
+   "o": [
+    "a graphite pencil",
+    "a geometric form",
+    "an organic form",
+    "line weight"
+   ],
+   "a": 2,
+   "s": "an organic form: a form with irregular natural contours.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of items for balance and interest”",
+   "o": [
+    "composition of objects",
+    "reflected light",
+    "a still life",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "composition of objects: the arrangement of items for balance and interest.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the burnt wood used for soft dark drawing” describes which of the following?",
+   "o": [
+    "charcoal",
+    "fixative",
+    "an easel",
+    "studio practice"
+   ],
+   "a": 0,
+   "s": "charcoal: the burnt wood used for soft dark drawing.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the habits of working space, care of tools and discipline”",
+   "o": [
+    "fixative",
+    "a graphite pencil",
+    "an eraser",
+    "studio practice"
+   ],
+   "a": 3,
+   "s": "studio practice: the habits of working space, care of tools and discipline.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the judging of relative lengths with the pencil held at arm's length” is the definition of",
+   "o": [
+    "measuring by sight",
+    "proportion",
+    "charcoal",
+    "a plumb line"
+   ],
+   "a": 0,
+   "s": "measuring by sight: the judging of relative lengths with the pencil held at arm's length.",
+   "t": "Proportion and scale in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the building of tone with parallel lines?",
+   "o": [
+    "hatching",
+    "atmospheric perspective in tone",
+    "tone",
+    "a cast shadow"
+   ],
+   "a": 0,
+   "s": "hatching: the building of tone with parallel lines.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the drawing tool graded from hard to soft by its lead” describes which of the following?",
+   "o": [
+    "drawing paper",
+    "a graphite pencil",
+    "fixative",
+    "an eraser"
+   ],
+   "a": 1,
+   "s": "a graphite pencil: the drawing tool graded from hard to soft by its lead.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the tool used to remove or lighten marks”",
+   "o": [
+    "drawing paper",
+    "an eraser",
+    "fixative",
+    "studio practice"
+   ],
+   "a": 1,
+   "s": "an eraser: the tool used to remove or lighten marks.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the space between and around the objects” is the definition of",
+   "o": [
+    "observation drawing",
+    "negative space in a setup",
+    "composition of objects",
+    "reflected light"
+   ],
+   "a": 1,
+   "s": "negative space in a setup: the space between and around the objects.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a regular form such as a cube, sphere or cylinder?",
+   "o": [
+    "a contour line",
+    "a shape",
+    "a geometric form",
+    "an organic form"
+   ],
+   "a": 2,
+   "s": "a geometric form: a regular form such as a cube, sphere or cylinder.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the graded strip from white to black used to judge tone” is the definition of",
+   "o": [
+    "atmospheric perspective in tone",
+    "tone",
+    "hatching",
+    "a value scale"
+   ],
+   "a": 3,
+   "s": "a value scale: the graded strip from white to black used to judge tone.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the space between and around the objects”",
+   "o": [
+    "reflected light",
+    "a graphite pencil",
+    "negative space in a setup",
+    "composition of objects"
+   ],
+   "a": 2,
+   "s": "negative space in a setup: the space between and around the objects.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the surface chosen for its weight and tooth” is the definition of",
+   "o": [
+    "a graphite pencil",
+    "an easel",
+    "studio practice",
+    "drawing paper"
+   ],
+   "a": 3,
+   "s": "drawing paper: the surface chosen for its weight and tooth.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the building of tone with parallel lines”",
+   "o": [
+    "a value scale",
+    "hatching",
+    "a highlight",
+    "tone"
+   ],
+   "a": 1,
+   "s": "hatching: the building of tone with parallel lines.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the spray that keeps a charcoal drawing from smudging” describes which of the following?",
+   "o": [
+    "studio practice",
+    "fixative",
+    "a graphite pencil",
+    "drawing paper"
+   ],
+   "a": 1,
+   "s": "fixative: the spray that keeps a charcoal drawing from smudging.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the stand holding the drawing surface upright?",
+   "o": [
+    "an easel",
+    "an eraser",
+    "charcoal",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "an easel: the stand holding the drawing surface upright.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the direction from which the arrangement is lit” describes which of the following?",
+   "o": [
+    "a graphite pencil",
+    "composition of objects",
+    "the light source in a setup",
+    "reflected light"
+   ],
+   "a": 2,
+   "s": "the light source in a setup: the direction from which the arrangement is lit.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the point where parallel lines appear to meet” is the definition of",
+   "o": [
+    "perspective",
+    "a vanishing point",
+    "the horizon line",
+    "an eye level view"
+   ],
+   "a": 1,
+   "s": "a vanishing point: the point where parallel lines appear to meet.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a three dimensional object with volume” describes which of the following?",
+   "o": [
+    "a form",
+    "a contour line",
+    "a shape",
+    "a geometric form"
+   ],
+   "a": 0,
+   "s": "a form: a three dimensional object with volume.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the system for showing depth on a flat surface”",
+   "o": [
+    "a vanishing point",
+    "an eye level view",
+    "the horizon line",
+    "perspective"
+   ],
+   "a": 3,
+   "s": "perspective: the system for showing depth on a flat surface.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the judging of relative lengths with the pencil held at arm's length.",
+   "o": [
+    "proportion",
+    "a plumb line",
+    "scale in a drawing",
+    "measuring by sight"
+   ],
+   "a": 3,
+   "s": "measuring by sight: the judging of relative lengths with the pencil held at arm's length.",
+   "t": "Proportion and scale in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a drawing made from the height of the viewer's eyes.",
+   "o": [
+    "perspective",
+    "an eye level view",
+    "a vanishing point",
+    "a graphite pencil"
+   ],
+   "a": 1,
+   "s": "an eye level view: a drawing made from the height of the viewer's eyes.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the habits of working space, care of tools and discipline” describes which of the following?",
+   "o": [
+    "studio practice",
+    "an easel",
+    "fixative",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "studio practice: the habits of working space, care of tools and discipline.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the light bounced back into shadowed areas”",
+   "o": [
+    "the light source in a setup",
+    "a graphite pencil",
+    "a still life",
+    "reflected light"
+   ],
+   "a": 3,
+   "s": "reflected light: the light bounced back into shadowed areas.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a three dimensional object with volume.",
+   "o": [
+    "line weight",
+    "a contour line",
+    "a form",
+    "an organic form"
+   ],
+   "a": 2,
+   "s": "a form: a three dimensional object with volume.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“perspective with two vanishing points for a corner view” is the definition of",
+   "o": [
+    "one point perspective",
+    "a vanishing point",
+    "two point perspective",
+    "the horizon line"
+   ],
+   "a": 2,
+   "s": "two point perspective: perspective with two vanishing points for a corner view.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a drawing made from the height of the viewer's eyes” is the definition of",
+   "o": [
+    "two point perspective",
+    "one point perspective",
+    "a graphite pencil",
+    "an eye level view"
+   ],
+   "a": 3,
+   "s": "an eye level view: a drawing made from the height of the viewer's eyes.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the point where parallel lines appear to meet.",
+   "o": [
+    "a vanishing point",
+    "the horizon line",
+    "perspective",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "a vanishing point: the point where parallel lines appear to meet.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means perspective with two vanishing points for a corner view?",
+   "o": [
+    "an eye level view",
+    "two point perspective",
+    "one point perspective",
+    "the horizon line"
+   ],
+   "a": 1,
+   "s": "two point perspective: perspective with two vanishing points for a corner view.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a drawing of arranged objects that do not move?",
+   "o": [
+    "negative space in a setup",
+    "a still life",
+    "a graphite pencil",
+    "the light source in a setup"
+   ],
+   "a": 1,
+   "s": "a still life: a drawing of arranged objects that do not move.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the lightest area where light strikes directly.",
+   "o": [
+    "atmospheric perspective in tone",
+    "a highlight",
+    "hatching",
+    "a cast shadow"
+   ],
+   "a": 1,
+   "s": "a highlight: the lightest area where light strikes directly.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a form with irregular natural contours” is the definition of",
+   "o": [
+    "an organic form",
+    "a form",
+    "a geometric form",
+    "line weight"
+   ],
+   "a": 0,
+   "s": "an organic form: a form with irregular natural contours.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a flat enclosed area defined by its outline” is the definition of",
+   "o": [
+    "a graphite pencil",
+    "line weight",
+    "an organic form",
+    "a shape"
+   ],
+   "a": 3,
+   "s": "a shape: a flat enclosed area defined by its outline.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the tool used to remove or lighten marks.",
+   "o": [
+    "an eraser",
+    "fixative",
+    "an easel",
+    "charcoal"
+   ],
+   "a": 0,
+   "s": "an eraser: the tool used to remove or lighten marks.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the line describing the edge of a form”",
+   "o": [
+    "a shape",
+    "a contour line",
+    "a form",
+    "a graphite pencil"
+   ],
+   "a": 1,
+   "s": "a contour line: the line describing the edge of a form.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the vertical reference used to check alignment” describes which of the following?",
+   "o": [
+    "proportion",
+    "a graphite pencil",
+    "measuring by sight",
+    "a plumb line"
+   ],
+   "a": 3,
+   "s": "a plumb line: the vertical reference used to check alignment.",
+   "t": "Proportion and scale in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the lightest area where light strikes directly?",
+   "o": [
+    "hatching",
+    "cross hatching",
+    "a highlight",
+    "a value scale"
+   ],
+   "a": 2,
+   "s": "a highlight: the lightest area where light strikes directly.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a form with irregular natural contours?",
+   "o": [
+    "an organic form",
+    "a form",
+    "line weight",
+    "a shape"
+   ],
+   "a": 0,
+   "s": "an organic form: a form with irregular natural contours.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the light bounced back into shadowed areas?",
+   "o": [
+    "reflected light",
+    "observation drawing",
+    "negative space in a setup",
+    "composition of objects"
+   ],
+   "a": 0,
+   "s": "reflected light: the light bounced back into shadowed areas.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “perspective with two vanishing points for a corner view”",
+   "o": [
+    "a graphite pencil",
+    "an eye level view",
+    "a vanishing point",
+    "two point perspective"
+   ],
+   "a": 3,
+   "s": "two point perspective: perspective with two vanishing points for a corner view.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a flat enclosed area defined by its outline?",
+   "o": [
+    "a shape",
+    "an organic form",
+    "a graphite pencil",
+    "a contour line"
+   ],
+   "a": 0,
+   "s": "a shape: a flat enclosed area defined by its outline.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the size of the drawing relative to the subject”",
+   "o": [
+    "scale in a drawing",
+    "proportion",
+    "measuring by sight",
+    "charcoal"
+   ],
+   "a": 0,
+   "s": "scale in a drawing: the size of the drawing relative to the subject.",
+   "t": "Proportion and scale in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the burnt wood used for soft dark drawing”",
+   "o": [
+    "an eraser",
+    "charcoal",
+    "fixative",
+    "a graphite pencil"
+   ],
+   "a": 1,
+   "s": "charcoal: the burnt wood used for soft dark drawing.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the light bounced back into shadowed areas.",
+   "o": [
+    "composition of objects",
+    "reflected light",
+    "a still life",
+    "a graphite pencil"
+   ],
+   "a": 1,
+   "s": "reflected light: the light bounced back into shadowed areas.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the point where parallel lines appear to meet”",
+   "o": [
+    "two point perspective",
+    "a vanishing point",
+    "an eye level view",
+    "one point perspective"
+   ],
+   "a": 1,
+   "s": "a vanishing point: the point where parallel lines appear to meet.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the surface chosen for its weight and tooth?",
+   "o": [
+    "an easel",
+    "fixative",
+    "charcoal",
+    "drawing paper"
+   ],
+   "a": 3,
+   "s": "drawing paper: the surface chosen for its weight and tooth.",
+   "t": "Drawing materials, tools and studio practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the thickness or thinness of a drawn line?",
+   "o": [
+    "a graphite pencil",
+    "an organic form",
+    "line weight",
+    "a form"
+   ],
+   "a": 2,
+   "s": "line weight: the thickness or thinness of a drawn line.",
+   "t": "Line, shape and form in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the apparent shortening of a form pointing towards the viewer.",
+   "o": [
+    "foreshortening",
+    "charcoal",
+    "a plumb line",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "foreshortening: the apparent shortening of a form pointing towards the viewer.",
+   "t": "Proportion and scale in drawing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the building of tone with parallel lines” is the definition of",
+   "o": [
+    "a highlight",
+    "cross hatching",
+    "atmospheric perspective in tone",
+    "hatching"
+   ],
+   "a": 3,
+   "s": "hatching: the building of tone with parallel lines.",
+   "t": "Tone, shading and light",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement of items for balance and interest.",
+   "o": [
+    "a graphite pencil",
+    "composition of objects",
+    "reflected light",
+    "observation drawing"
+   ],
+   "a": 1,
+   "s": "composition of objects: the arrangement of items for balance and interest.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “drawing what is actually seen rather than remembered”",
+   "o": [
+    "observation drawing",
+    "negative space in a setup",
+    "composition of objects",
+    "a graphite pencil"
+   ],
+   "a": 0,
+   "s": "observation drawing: drawing what is actually seen rather than remembered.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a drawing of arranged objects that do not move”",
+   "o": [
+    "reflected light",
+    "a still life",
+    "composition of objects",
+    "a graphite pencil"
+   ],
+   "a": 1,
+   "s": "a still life: a drawing of arranged objects that do not move.",
+   "t": "Still life drawing from observation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the level of the viewer's eye in a perspective drawing?",
+   "o": [
+    "two point perspective",
+    "a vanishing point",
+    "the horizon line",
+    "perspective"
+   ],
+   "a": 2,
+   "s": "the horizon line: the level of the viewer's eye in a perspective drawing.",
+   "t": "Perspective drawing",
+   "d": "very difficult"
+  }
+ ]
+}
