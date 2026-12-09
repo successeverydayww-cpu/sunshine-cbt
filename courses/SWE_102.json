@@ -1,0 +1,4183 @@
+{
+ "code": "SWE 102",
+ "title": "Software Engineering Practice and Tools",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "Software process models",
+  "Agile methods and Scrum",
+  "Modelling with UML",
+  "Version control with Git",
+  "Testing in practice",
+  "User interface and usability",
+  "Documentation and maintenance",
+  "Software configuration and deployment"
+ ],
+ "items": [
+  {
+   "q": "In the study of Documentation and maintenance, Technical documentation refers to",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "improving the internal structure of code without changing what it does",
+    "written material that explains how a system is built and how to maintain it",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 2,
+   "s": "Technical documentation: written material that explains how a system is built and how to maintain it. The other options describe Refactoring, Iterative development, Waterfall model. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Software process models, Iterative development refers to",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "a process model in which each phase is completed before the next begins",
+    "releasing a system in usable parts rather than all at once",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 3,
+   "s": "Iterative development: building a system in repeated cycles, each cycle adding to the last. The other options describe Incremental delivery, Waterfall model, Agile. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "Rollback is best described as",
+   "o": [
+    "the discipline of controlling and recording changes to software items",
+    "the process of turning source code into a runnable program",
+    "returning a system to its previous working version after a failed change",
+    "automatically building and testing every change as soon as it is committed"
+   ],
+   "a": 2,
+   "s": "Rollback: returning a system to its previous working version after a failed change. The other options describe Continuous integration, Configuration management, Build. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Build.",
+   "o": [
+    "the activity of putting a system into the environment where users will use it",
+    "a process model in which each phase is completed before the next begins",
+    "the process of turning source code into a runnable program",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 2,
+   "s": "Build: the process of turning source code into a runnable program. The other options describe Iterative development, Waterfall model, Deployment. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Usability is best described as",
+   "o": [
+    "the whole of a person's feelings and results while using a product",
+    "a simple outline drawing of a screen layout",
+    "the ease with which a person can learn and use a system to achieve a goal",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 2,
+   "s": "Usability: the ease with which a person can learn and use a system to achieve a goal. The other options describe User experience, Wireframe, Iterative development. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines User experience.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the ease with which a person can learn and use a system to achieve a goal",
+    "the whole of a person's feelings and results while using a product",
+    "a simple outline drawing of a screen layout"
+   ],
+   "a": 2,
+   "s": "User experience: the whole of a person's feelings and results while using a product. The other options describe Wireframe, Usability, Iterative development. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Git means",
+   "o": [
+    "a distributed version control system that records changes as commits",
+    "a process model in which each phase is completed before the next begins",
+    "a separate line of development that can be worked on without disturbing the main line",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 0,
+   "s": "Git: a distributed version control system that records changes as commits. The other options describe Waterfall model, Branch, Iterative development. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Use case diagram.",
+   "o": [
+    "a person or external system that interacts with the system being modelled",
+    "a diagram showing how objects exchange messages over time",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a diagram showing the actors of a system and the functions they use"
+   ],
+   "a": 3,
+   "s": "Use case diagram: a diagram showing the actors of a system and the functions they use. The other options describe Sequence diagram, Iterative development, Actor. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Agile.",
+   "o": [
+    "the person who helps a team follow the Scrum process and removes obstacles",
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "a process model in which each phase is completed before the next begins",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished"
+   ],
+   "a": 1,
+   "s": "Agile: an approach that values working software, collaboration and response to change over heavy documentation. The other options describe Scrum master, Sprint, Waterfall model. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Incremental delivery?",
+   "o": [
+    "an early working model built to test an idea or to clarify requirements",
+    "releasing a system in usable parts rather than all at once",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished"
+   ],
+   "a": 1,
+   "s": "Incremental delivery: releasing a system in usable parts rather than all at once. The other options describe Sprint, Iterative development, Prototype. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Refactoring means",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a process model in which each phase is completed before the next begins",
+    "the document that tells a user how to operate the system",
+    "improving the internal structure of code without changing what it does"
+   ],
+   "a": 3,
+   "s": "Refactoring: improving the internal structure of code without changing what it does. The other options describe Iterative development, User manual, Waterfall model. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "Waterfall model is best described as",
+   "o": [
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished",
+    "a process model in which each phase is completed before the next begins",
+    "a process model that repeats cycles of risk analysis, engineering and review",
+    "an approach that values working software, collaboration and response to change over heavy documentation"
+   ],
+   "a": 1,
+   "s": "Waterfall model: a process model in which each phase is completed before the next begins. The other options describe Agile, Spiral model, Sprint. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "Merge is best described as",
+   "o": [
+    "a distributed version control system that records changes as commits",
+    "a request for other developers to review and accept changes from a branch",
+    "the joining of changes from one branch into another",
+    "a separate line of development that can be worked on without disturbing the main line"
+   ],
+   "a": 2,
+   "s": "Merge: the joining of changes from one branch into another. The other options describe Branch, Git, Pull request. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Use case diagram means",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a diagram showing the classes of a system, their attributes and their relationships",
+    "a person or external system that interacts with the system being modelled",
+    "a diagram showing the actors of a system and the functions they use"
+   ],
+   "a": 3,
+   "s": "Use case diagram: a diagram showing the actors of a system and the functions they use. The other options describe Actor, Class diagram, Iterative development. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "simple"
+  },
+  {
+   "q": "Accessibility is best described as",
+   "o": [
+    "the part of a system through which a person interacts with it",
+    "the whole of a person's feelings and results while using a product",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the design of systems so that people with disabilities can use them"
+   ],
+   "a": 3,
+   "s": "Accessibility: the design of systems so that people with disabilities can use them. The other options describe Iterative development, User interface, User experience. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains User manual.",
+   "o": [
+    "the document that tells a user how to operate the system",
+    "an old system still in use that is hard to change and costly to replace",
+    "a process model in which each phase is completed before the next begins",
+    "an explanatory note written in source code for human readers"
+   ],
+   "a": 0,
+   "s": "User manual: the document that tells a user how to operate the system. The other options describe Code comment, Waterfall model, Legacy system. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Pull request.",
+   "o": [
+    "a request for other developers to review and accept changes from a branch",
+    "the joining of changes from one branch into another",
+    "a separate line of development that can be worked on without disturbing the main line",
+    "a distributed version control system that records changes as commits"
+   ],
+   "a": 0,
+   "s": "Pull request: a request for other developers to review and accept changes from a branch. The other options describe Merge, Git, Branch. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Refactoring.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "improving the internal structure of code without changing what it does",
+    "an explanatory note written in source code for human readers",
+    "an old system still in use that is hard to change and costly to replace"
+   ],
+   "a": 1,
+   "s": "Refactoring: improving the internal structure of code without changing what it does. The other options describe Code comment, Legacy system, Iterative development. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Clone.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the joining of changes from one branch into another",
+    "a full local copy of a remote repository",
+    "a request for other developers to review and accept changes from a branch"
+   ],
+   "a": 2,
+   "s": "Clone: a full local copy of a remote repository. The other options describe Iterative development, Merge, Pull request. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Test case means",
+   "o": [
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "a set of inputs, steps and expected results used to check a piece of software",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a defect in software that causes it to behave incorrectly"
+   ],
+   "a": 1,
+   "s": "Test case: a set of inputs, steps and expected results used to check a piece of software. The other options describe Acceptance testing, Iterative development, Bug. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Legacy system means",
+   "o": [
+    "the document that tells a user how to operate the system",
+    "an explanatory note written in source code for human readers",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "an old system still in use that is hard to change and costly to replace"
+   ],
+   "a": 3,
+   "s": "Legacy system: an old system still in use that is hard to change and costly to replace. The other options describe Code comment, User manual, Iterative development. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Test case.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "a set of inputs, steps and expected results used to check a piece of software",
+    "writing the test before the code so that the code is written to pass it"
+   ],
+   "a": 2,
+   "s": "Test case: a set of inputs, steps and expected results used to check a piece of software. The other options describe Acceptance testing, Iterative development, Test-driven development. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Technical documentation.",
+   "o": [
+    "an old system still in use that is hard to change and costly to replace",
+    "the document that tells a user how to operate the system",
+    "a process model in which each phase is completed before the next begins",
+    "written material that explains how a system is built and how to maintain it"
+   ],
+   "a": 3,
+   "s": "Technical documentation: written material that explains how a system is built and how to maintain it. The other options describe User manual, Legacy system, Waterfall model. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "Wireframe is best described as",
+   "o": [
+    "the whole of a person's feelings and results while using a product",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a simple outline drawing of a screen layout",
+    "the ease with which a person can learn and use a system to achieve a goal"
+   ],
+   "a": 2,
+   "s": "Wireframe: a simple outline drawing of a screen layout. The other options describe User experience, Usability, Iterative development. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Class diagram?",
+   "o": [
+    "a diagram showing the actors of a system and the functions they use",
+    "a diagram showing how objects exchange messages over time",
+    "the Unified Modeling Language, a standard notation for drawing software designs",
+    "a diagram showing the classes of a system, their attributes and their relationships"
+   ],
+   "a": 3,
+   "s": "Class diagram: a diagram showing the classes of a system, their attributes and their relationships. The other options describe UML, Sequence diagram, Use case diagram. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Deployment.",
+   "o": [
+    "the activity of putting a system into the environment where users will use it",
+    "automatically building and testing every change as soon as it is committed",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "returning a system to its previous working version after a failed change"
+   ],
+   "a": 0,
+   "s": "Deployment: the activity of putting a system into the environment where users will use it. The other options describe Continuous integration, Rollback, Iterative development. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Rollback means",
+   "o": [
+    "the process of turning source code into a runnable program",
+    "returning a system to its previous working version after a failed change",
+    "a process model in which each phase is completed before the next begins",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 1,
+   "s": "Rollback: returning a system to its previous working version after a failed change. The other options describe Build, Waterfall model, Iterative development. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Prototype is best described as",
+   "o": [
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "an early working model built to test an idea or to clarify requirements"
+   ],
+   "a": 3,
+   "s": "Prototype: an early working model built to test an idea or to clarify requirements. The other options describe Agile, Sprint, Iterative development. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Deployment means",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a process model in which each phase is completed before the next begins",
+    "automatically building and testing every change as soon as it is committed",
+    "the activity of putting a system into the environment where users will use it"
+   ],
+   "a": 3,
+   "s": "Deployment: the activity of putting a system into the environment where users will use it. The other options describe Iterative development, Continuous integration, Waterfall model. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Spiral model.",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "a process model that repeats cycles of risk analysis, engineering and review",
+    "a process model in which each phase is completed before the next begins",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished"
+   ],
+   "a": 1,
+   "s": "Spiral model: a process model that repeats cycles of risk analysis, engineering and review. The other options describe Agile, Sprint, Waterfall model. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Configuration management.",
+   "o": [
+    "the activity of putting a system into the environment where users will use it",
+    "automatically building and testing every change as soon as it is committed",
+    "the process of turning source code into a runnable program",
+    "the discipline of controlling and recording changes to software items"
+   ],
+   "a": 3,
+   "s": "Configuration management: the discipline of controlling and recording changes to software items. The other options describe Continuous integration, Build, Deployment. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines User manual.",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "the document that tells a user how to operate the system",
+    "an old system still in use that is hard to change and costly to replace",
+    "written material that explains how a system is built and how to maintain it"
+   ],
+   "a": 1,
+   "s": "User manual: the document that tells a user how to operate the system. The other options describe Technical documentation, Waterfall model, Legacy system. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Configuration management.",
+   "o": [
+    "returning a system to its previous working version after a failed change",
+    "the discipline of controlling and recording changes to software items",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the activity of putting a system into the environment where users will use it"
+   ],
+   "a": 1,
+   "s": "Configuration management: the discipline of controlling and recording changes to software items. The other options describe Rollback, Deployment, Iterative development. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Branch?",
+   "o": [
+    "a full local copy of a remote repository",
+    "a separate line of development that can be worked on without disturbing the main line",
+    "a process model in which each phase is completed before the next begins",
+    "a request for other developers to review and accept changes from a branch"
+   ],
+   "a": 1,
+   "s": "Branch: a separate line of development that can be worked on without disturbing the main line. The other options describe Clone, Pull request, Waterfall model. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Pull request?",
+   "o": [
+    "a request for other developers to review and accept changes from a branch",
+    "a full local copy of a remote repository",
+    "a process model in which each phase is completed before the next begins",
+    "a distributed version control system that records changes as commits"
+   ],
+   "a": 0,
+   "s": "Pull request: a request for other developers to review and accept changes from a branch. The other options describe Git, Waterfall model, Clone. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Rollback.",
+   "o": [
+    "the activity of putting a system into the environment where users will use it",
+    "the process of turning source code into a runnable program",
+    "returning a system to its previous working version after a failed change",
+    "the discipline of controlling and recording changes to software items"
+   ],
+   "a": 2,
+   "s": "Rollback: returning a system to its previous working version after a failed change. The other options describe Build, Deployment, Configuration management. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Branch means",
+   "o": [
+    "a separate line of development that can be worked on without disturbing the main line",
+    "a full local copy of a remote repository",
+    "the joining of changes from one branch into another",
+    "a request for other developers to review and accept changes from a branch"
+   ],
+   "a": 0,
+   "s": "Branch: a separate line of development that can be worked on without disturbing the main line. The other options describe Clone, Pull request, Merge. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Acceptance testing is best described as",
+   "o": [
+    "writing the test before the code so that the code is written to pass it",
+    "a defect in software that causes it to behave incorrectly",
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 2,
+   "s": "Acceptance testing: testing by the customer to decide whether the system meets the agreed requirements. The other options describe Test-driven development, Bug, Waterfall model. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes User manual?",
+   "o": [
+    "the document that tells a user how to operate the system",
+    "an old system still in use that is hard to change and costly to replace",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "improving the internal structure of code without changing what it does"
+   ],
+   "a": 0,
+   "s": "User manual: the document that tells a user how to operate the system. The other options describe Refactoring, Legacy system, Iterative development. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "Sprint is best described as",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished",
+    "a short daily meeting in which each member states what was done, what is next and what is blocking",
+    "the person who helps a team follow the Scrum process and removes obstacles"
+   ],
+   "a": 1,
+   "s": "Sprint: a fixed short period, usually two to four weeks, in which an agreed set of work is finished. The other options describe Daily stand-up, Waterfall model, Scrum master. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Sprint means",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished",
+    "a short daily meeting in which each member states what was done, what is next and what is blocking",
+    "the ordered list of everything that might be built into the product"
+   ],
+   "a": 1,
+   "s": "Sprint: a fixed short period, usually two to four weeks, in which an agreed set of work is finished. The other options describe Product backlog, Daily stand-up, Waterfall model. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Acceptance testing.",
+   "o": [
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "a defect in software that causes it to behave incorrectly",
+    "a set of inputs, steps and expected results used to check a piece of software",
+    "the activity of locating and correcting a defect"
+   ],
+   "a": 0,
+   "s": "Acceptance testing: testing by the customer to decide whether the system meets the agreed requirements. The other options describe Test case, Debugging, Bug. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Pull request means",
+   "o": [
+    "a request for other developers to review and accept changes from a branch",
+    "a separate line of development that can be worked on without disturbing the main line",
+    "the joining of changes from one branch into another",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 0,
+   "s": "Pull request: a request for other developers to review and accept changes from a branch. The other options describe Merge, Iterative development, Branch. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Waterfall model?",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 3,
+   "s": "Waterfall model: a process model in which each phase is completed before the next begins. The other options describe Agile, Iterative development, Sprint. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Use case diagram?",
+   "o": [
+    "the Unified Modeling Language, a standard notation for drawing software designs",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a diagram showing the actors of a system and the functions they use",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 2,
+   "s": "Use case diagram: a diagram showing the actors of a system and the functions they use. The other options describe Iterative development, UML, Waterfall model. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Waterfall model.",
+   "o": [
+    "an early working model built to test an idea or to clarify requirements",
+    "a process model that repeats cycles of risk analysis, engineering and review",
+    "a process model in which each phase is completed before the next begins",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 2,
+   "s": "Waterfall model: a process model in which each phase is completed before the next begins. The other options describe Iterative development, Spiral model, Prototype. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines User interface.",
+   "o": [
+    "the part of a system through which a person interacts with it",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the ease with which a person can learn and use a system to achieve a goal",
+    "the design of systems so that people with disabilities can use them"
+   ],
+   "a": 0,
+   "s": "User interface: the part of a system through which a person interacts with it. The other options describe Accessibility, Iterative development, Usability. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Version control with Git, Clone refers to",
+   "o": [
+    "a full local copy of a remote repository",
+    "the joining of changes from one branch into another",
+    "a request for other developers to review and accept changes from a branch",
+    "a distributed version control system that records changes as commits"
+   ],
+   "a": 0,
+   "s": "Clone: a full local copy of a remote repository. The other options describe Pull request, Git, Merge. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Wireframe.",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a simple outline drawing of a screen layout",
+    "the design of systems so that people with disabilities can use them"
+   ],
+   "a": 2,
+   "s": "Wireframe: a simple outline drawing of a screen layout. The other options describe Accessibility, Iterative development, Waterfall model. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "Build is best described as",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "the activity of putting a system into the environment where users will use it",
+    "returning a system to its previous working version after a failed change",
+    "the process of turning source code into a runnable program"
+   ],
+   "a": 3,
+   "s": "Build: the process of turning source code into a runnable program. The other options describe Deployment, Waterfall model, Rollback. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Incremental delivery.",
+   "o": [
+    "releasing a system in usable parts rather than all at once",
+    "a process model in which each phase is completed before the next begins",
+    "an early working model built to test an idea or to clarify requirements",
+    "an approach that values working software, collaboration and response to change over heavy documentation"
+   ],
+   "a": 0,
+   "s": "Incremental delivery: releasing a system in usable parts rather than all at once. The other options describe Waterfall model, Agile, Prototype. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Merge.",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "a distributed version control system that records changes as commits",
+    "a full local copy of a remote repository",
+    "the joining of changes from one branch into another"
+   ],
+   "a": 3,
+   "s": "Merge: the joining of changes from one branch into another. The other options describe Git, Waterfall model, Clone. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Bug?",
+   "o": [
+    "writing the test before the code so that the code is written to pass it",
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "a defect in software that causes it to behave incorrectly",
+    "a set of inputs, steps and expected results used to check a piece of software"
+   ],
+   "a": 2,
+   "s": "Bug: a defect in software that causes it to behave incorrectly. The other options describe Acceptance testing, Test-driven development, Test case. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Configuration management means",
+   "o": [
+    "automatically building and testing every change as soon as it is committed",
+    "a process model in which each phase is completed before the next begins",
+    "the discipline of controlling and recording changes to software items",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 2,
+   "s": "Configuration management: the discipline of controlling and recording changes to software items. The other options describe Continuous integration, Waterfall model, Iterative development. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Version control with Git, Git refers to",
+   "o": [
+    "a distributed version control system that records changes as commits",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a process model in which each phase is completed before the next begins",
+    "a full local copy of a remote repository"
+   ],
+   "a": 0,
+   "s": "Git: a distributed version control system that records changes as commits. The other options describe Clone, Iterative development, Waterfall model. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Agile methods and Scrum, Agile refers to",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "a process model in which each phase is completed before the next begins",
+    "the person who helps a team follow the Scrum process and removes obstacles"
+   ],
+   "a": 1,
+   "s": "Agile: an approach that values working software, collaboration and response to change over heavy documentation. The other options describe Iterative development, Scrum master, Waterfall model. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of User interface and usability, Accessibility refers to",
+   "o": [
+    "the design of systems so that people with disabilities can use them",
+    "the whole of a person's feelings and results while using a product",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the ease with which a person can learn and use a system to achieve a goal"
+   ],
+   "a": 0,
+   "s": "Accessibility: the design of systems so that people with disabilities can use them. The other options describe User experience, Usability, Iterative development. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Agile methods and Scrum, Daily stand-up refers to",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a short daily meeting in which each member states what was done, what is next and what is blocking",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished"
+   ],
+   "a": 2,
+   "s": "Daily stand-up: a short daily meeting in which each member states what was done, what is next and what is blocking. The other options describe Sprint, Agile, Iterative development. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "simple"
+  },
+  {
+   "q": "Deployment is best described as",
+   "o": [
+    "the activity of putting a system into the environment where users will use it",
+    "automatically building and testing every change as soon as it is committed",
+    "returning a system to its previous working version after a failed change",
+    "the discipline of controlling and recording changes to software items"
+   ],
+   "a": 0,
+   "s": "Deployment: the activity of putting a system into the environment where users will use it. The other options describe Configuration management, Rollback, Continuous integration. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Actor means",
+   "o": [
+    "a diagram showing the classes of a system, their attributes and their relationships",
+    "the Unified Modeling Language, a standard notation for drawing software designs",
+    "a person or external system that interacts with the system being modelled",
+    "a diagram showing how objects exchange messages over time"
+   ],
+   "a": 2,
+   "s": "Actor: a person or external system that interacts with the system being modelled. The other options describe UML, Class diagram, Sequence diagram. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "simple"
+  },
+  {
+   "q": "User interface is best described as",
+   "o": [
+    "a simple outline drawing of a screen layout",
+    "a process model in which each phase is completed before the next begins",
+    "the whole of a person's feelings and results while using a product",
+    "the part of a system through which a person interacts with it"
+   ],
+   "a": 3,
+   "s": "User interface: the part of a system through which a person interacts with it. The other options describe User experience, Waterfall model, Wireframe. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Git.",
+   "o": [
+    "a separate line of development that can be worked on without disturbing the main line",
+    "a distributed version control system that records changes as commits",
+    "a request for other developers to review and accept changes from a branch",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 1,
+   "s": "Git: a distributed version control system that records changes as commits. The other options describe Branch, Pull request, Iterative development. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Merge.",
+   "o": [
+    "the joining of changes from one branch into another",
+    "a full local copy of a remote repository",
+    "a process model in which each phase is completed before the next begins",
+    "a distributed version control system that records changes as commits"
+   ],
+   "a": 0,
+   "s": "Merge: the joining of changes from one branch into another. The other options describe Clone, Waterfall model, Git. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Bug.",
+   "o": [
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "a process model in which each phase is completed before the next begins",
+    "the activity of locating and correcting a defect",
+    "a defect in software that causes it to behave incorrectly"
+   ],
+   "a": 3,
+   "s": "Bug: a defect in software that causes it to behave incorrectly. The other options describe Waterfall model, Acceptance testing, Debugging. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Modelling with UML, Sequence diagram refers to",
+   "o": [
+    "a diagram showing how objects exchange messages over time",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a diagram showing the classes of a system, their attributes and their relationships",
+    "a person or external system that interacts with the system being modelled"
+   ],
+   "a": 0,
+   "s": "Sequence diagram: a diagram showing how objects exchange messages over time. The other options describe Actor, Iterative development, Class diagram. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Usability.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the ease with which a person can learn and use a system to achieve a goal",
+    "a process model in which each phase is completed before the next begins",
+    "the design of systems so that people with disabilities can use them"
+   ],
+   "a": 1,
+   "s": "Usability: the ease with which a person can learn and use a system to achieve a goal. The other options describe Iterative development, Accessibility, Waterfall model. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Acceptance testing?",
+   "o": [
+    "the activity of locating and correcting a defect",
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "writing the test before the code so that the code is written to pass it"
+   ],
+   "a": 1,
+   "s": "Acceptance testing: testing by the customer to decide whether the system meets the agreed requirements. The other options describe Test-driven development, Debugging, Iterative development. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Agile?",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "a short daily meeting in which each member states what was done, what is next and what is blocking",
+    "a process model in which each phase is completed before the next begins",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 0,
+   "s": "Agile: an approach that values working software, collaboration and response to change over heavy documentation. The other options describe Daily stand-up, Iterative development, Waterfall model. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Continuous integration means",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "automatically building and testing every change as soon as it is committed",
+    "the activity of putting a system into the environment where users will use it"
+   ],
+   "a": 2,
+   "s": "Continuous integration: automatically building and testing every change as soon as it is committed. The other options describe Iterative development, Waterfall model, Deployment. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Continuous integration.",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "returning a system to its previous working version after a failed change",
+    "the discipline of controlling and recording changes to software items",
+    "automatically building and testing every change as soon as it is committed"
+   ],
+   "a": 3,
+   "s": "Continuous integration: automatically building and testing every change as soon as it is committed. The other options describe Waterfall model, Rollback, Configuration management. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Usability means",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "the ease with which a person can learn and use a system to achieve a goal",
+    "a simple outline drawing of a screen layout",
+    "the design of systems so that people with disabilities can use them"
+   ],
+   "a": 1,
+   "s": "Usability: the ease with which a person can learn and use a system to achieve a goal. The other options describe Waterfall model, Wireframe, Accessibility. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Debugging means",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "writing the test before the code so that the code is written to pass it",
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "the activity of locating and correcting a defect"
+   ],
+   "a": 3,
+   "s": "Debugging: the activity of locating and correcting a defect. The other options describe Test-driven development, Acceptance testing, Iterative development. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Spiral model.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a process model in which each phase is completed before the next begins",
+    "an early working model built to test an idea or to clarify requirements",
+    "a process model that repeats cycles of risk analysis, engineering and review"
+   ],
+   "a": 3,
+   "s": "Spiral model: a process model that repeats cycles of risk analysis, engineering and review. The other options describe Prototype, Waterfall model, Iterative development. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "Incremental delivery is best described as",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "releasing a system in usable parts rather than all at once",
+    "a process model that repeats cycles of risk analysis, engineering and review",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 1,
+   "s": "Incremental delivery: releasing a system in usable parts rather than all at once. The other options describe Iterative development, Agile, Spiral model. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Software configuration and deployment, Continuous integration refers to",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "automatically building and testing every change as soon as it is committed",
+    "a process model in which each phase is completed before the next begins",
+    "the process of turning source code into a runnable program"
+   ],
+   "a": 1,
+   "s": "Continuous integration: automatically building and testing every change as soon as it is committed. The other options describe Waterfall model, Iterative development, Build. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "simple"
+  },
+  {
+   "q": "Legacy system is best described as",
+   "o": [
+    "an old system still in use that is hard to change and costly to replace",
+    "the document that tells a user how to operate the system",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "written material that explains how a system is built and how to maintain it"
+   ],
+   "a": 0,
+   "s": "Legacy system: an old system still in use that is hard to change and costly to replace. The other options describe Iterative development, Technical documentation, User manual. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "In software engineering, Test-driven development means",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "writing the test before the code so that the code is written to pass it",
+    "a defect in software that causes it to behave incorrectly",
+    "the activity of locating and correcting a defect"
+   ],
+   "a": 1,
+   "s": "Test-driven development: writing the test before the code so that the code is written to pass it. The other options describe Iterative development, Debugging, Bug. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Code comment?",
+   "o": [
+    "an explanatory note written in source code for human readers",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "an old system still in use that is hard to change and costly to replace",
+    "written material that explains how a system is built and how to maintain it"
+   ],
+   "a": 0,
+   "s": "Code comment: an explanatory note written in source code for human readers. The other options describe Legacy system, Iterative development, Technical documentation. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Product backlog?",
+   "o": [
+    "the ordered list of everything that might be built into the product",
+    "the person who helps a team follow the Scrum process and removes obstacles",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 0,
+   "s": "Product backlog: the ordered list of everything that might be built into the product. The other options describe Waterfall model, Sprint, Scrum master. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Scrum master?",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "the person who helps a team follow the Scrum process and removes obstacles",
+    "the ordered list of everything that might be built into the product"
+   ],
+   "a": 2,
+   "s": "Scrum master: the person who helps a team follow the Scrum process and removes obstacles. The other options describe Agile, Product backlog, Waterfall model. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Debugging.",
+   "o": [
+    "a defect in software that causes it to behave incorrectly",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the activity of locating and correcting a defect",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 2,
+   "s": "Debugging: the activity of locating and correcting a defect. The other options describe Bug, Waterfall model, Iterative development. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Iterative development.",
+   "o": [
+    "releasing a system in usable parts rather than all at once",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a process model that repeats cycles of risk analysis, engineering and review",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 1,
+   "s": "Iterative development: building a system in repeated cycles, each cycle adding to the last. The other options describe Spiral model, Waterfall model, Incremental delivery. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Daily stand-up means",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "the ordered list of everything that might be built into the product",
+    "a short daily meeting in which each member states what was done, what is next and what is blocking",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 2,
+   "s": "Daily stand-up: a short daily meeting in which each member states what was done, what is next and what is blocking. The other options describe Iterative development, Waterfall model, Product backlog. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes User experience?",
+   "o": [
+    "the part of a system through which a person interacts with it",
+    "the whole of a person's feelings and results while using a product",
+    "the design of systems so that people with disabilities can use them",
+    "a simple outline drawing of a screen layout"
+   ],
+   "a": 1,
+   "s": "User experience: the whole of a person's feelings and results while using a product. The other options describe Wireframe, Accessibility, User interface. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Product backlog means",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "the ordered list of everything that might be built into the product",
+    "a short daily meeting in which each member states what was done, what is next and what is blocking",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished"
+   ],
+   "a": 1,
+   "s": "Product backlog: the ordered list of everything that might be built into the product. The other options describe Waterfall model, Daily stand-up, Sprint. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Actor is best described as",
+   "o": [
+    "a diagram showing the actors of a system and the functions they use",
+    "a process model in which each phase is completed before the next begins",
+    "a diagram showing how objects exchange messages over time",
+    "a person or external system that interacts with the system being modelled"
+   ],
+   "a": 3,
+   "s": "Actor: a person or external system that interacts with the system being modelled. The other options describe Sequence diagram, Waterfall model, Use case diagram. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains User interface.",
+   "o": [
+    "the whole of a person's feelings and results while using a product",
+    "the ease with which a person can learn and use a system to achieve a goal",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the part of a system through which a person interacts with it"
+   ],
+   "a": 3,
+   "s": "User interface: the part of a system through which a person interacts with it. The other options describe User experience, Iterative development, Usability. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Technical documentation is best described as",
+   "o": [
+    "written material that explains how a system is built and how to maintain it",
+    "improving the internal structure of code without changing what it does",
+    "an old system still in use that is hard to change and costly to replace",
+    "the document that tells a user how to operate the system"
+   ],
+   "a": 0,
+   "s": "Technical documentation: written material that explains how a system is built and how to maintain it. The other options describe Legacy system, User manual, Refactoring. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "User experience is best described as",
+   "o": [
+    "the whole of a person's feelings and results while using a product",
+    "the part of a system through which a person interacts with it",
+    "the design of systems so that people with disabilities can use them",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 0,
+   "s": "User experience: the whole of a person's feelings and results while using a product. The other options describe Waterfall model, Accessibility, User interface. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Debugging is best described as",
+   "o": [
+    "writing the test before the code so that the code is written to pass it",
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "a set of inputs, steps and expected results used to check a piece of software",
+    "the activity of locating and correcting a defect"
+   ],
+   "a": 3,
+   "s": "Debugging: the activity of locating and correcting a defect. The other options describe Acceptance testing, Test case, Test-driven development. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Class diagram.",
+   "o": [
+    "a diagram showing the classes of a system, their attributes and their relationships",
+    "a diagram showing the actors of a system and the functions they use",
+    "a process model in which each phase is completed before the next begins",
+    "a person or external system that interacts with the system being modelled"
+   ],
+   "a": 0,
+   "s": "Class diagram: a diagram showing the classes of a system, their attributes and their relationships. The other options describe Use case diagram, Actor, Waterfall model. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes UML?",
+   "o": [
+    "the Unified Modeling Language, a standard notation for drawing software designs",
+    "a diagram showing the actors of a system and the functions they use",
+    "a diagram showing the classes of a system, their attributes and their relationships",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 0,
+   "s": "UML: the Unified Modeling Language, a standard notation for drawing software designs. The other options describe Class diagram, Iterative development, Use case diagram. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains UML.",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "a diagram showing how objects exchange messages over time",
+    "the Unified Modeling Language, a standard notation for drawing software designs",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 2,
+   "s": "UML: the Unified Modeling Language, a standard notation for drawing software designs. The other options describe Sequence diagram, Waterfall model, Iterative development. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Iterative development.",
+   "o": [
+    "an early working model built to test an idea or to clarify requirements",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 2,
+   "s": "Iterative development: building a system in repeated cycles, each cycle adding to the last. The other options describe Prototype, Sprint, Waterfall model. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Product backlog.",
+   "o": [
+    "the ordered list of everything that might be built into the product",
+    "a process model in which each phase is completed before the next begins",
+    "the person who helps a team follow the Scrum process and removes obstacles",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 0,
+   "s": "Product backlog: the ordered list of everything that might be built into the product. The other options describe Waterfall model, Iterative development, Scrum master. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Software configuration and deployment, Build refers to",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "the process of turning source code into a runnable program",
+    "the discipline of controlling and recording changes to software items",
+    "automatically building and testing every change as soon as it is committed"
+   ],
+   "a": 1,
+   "s": "Build: the process of turning source code into a runnable program. The other options describe Configuration management, Continuous integration, Waterfall model. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Prototype means",
+   "o": [
+    "releasing a system in usable parts rather than all at once",
+    "a process model that repeats cycles of risk analysis, engineering and review",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "an early working model built to test an idea or to clarify requirements"
+   ],
+   "a": 3,
+   "s": "Prototype: an early working model built to test an idea or to clarify requirements. The other options describe Spiral model, Incremental delivery, Iterative development. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Sequence diagram means",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a person or external system that interacts with the system being modelled",
+    "a diagram showing how objects exchange messages over time",
+    "a diagram showing the classes of a system, their attributes and their relationships"
+   ],
+   "a": 2,
+   "s": "Sequence diagram: a diagram showing how objects exchange messages over time. The other options describe Actor, Iterative development, Class diagram. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Documentation and maintenance, Code comment refers to",
+   "o": [
+    "the document that tells a user how to operate the system",
+    "an explanatory note written in source code for human readers",
+    "a process model in which each phase is completed before the next begins",
+    "written material that explains how a system is built and how to maintain it"
+   ],
+   "a": 1,
+   "s": "Code comment: an explanatory note written in source code for human readers. The other options describe Waterfall model, Technical documentation, User manual. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Daily stand-up.",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a short daily meeting in which each member states what was done, what is next and what is blocking",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 2,
+   "s": "Daily stand-up: a short daily meeting in which each member states what was done, what is next and what is blocking. The other options describe Agile, Iterative development, Waterfall model. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Branch.",
+   "o": [
+    "the joining of changes from one branch into another",
+    "a separate line of development that can be worked on without disturbing the main line",
+    "a request for other developers to review and accept changes from a branch",
+    "a process model in which each phase is completed before the next begins"
+   ],
+   "a": 1,
+   "s": "Branch: a separate line of development that can be worked on without disturbing the main line. The other options describe Waterfall model, Merge, Pull request. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Actor.",
+   "o": [
+    "a process model in which each phase is completed before the next begins",
+    "a person or external system that interacts with the system being modelled",
+    "a diagram showing how objects exchange messages over time",
+    "a diagram showing the classes of a system, their attributes and their relationships"
+   ],
+   "a": 1,
+   "s": "Actor: a person or external system that interacts with the system being modelled. The other options describe Sequence diagram, Waterfall model, Class diagram. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Scrum master means",
+   "o": [
+    "a short daily meeting in which each member states what was done, what is next and what is blocking",
+    "a process model in which each phase is completed before the next begins",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the person who helps a team follow the Scrum process and removes obstacles"
+   ],
+   "a": 3,
+   "s": "Scrum master: the person who helps a team follow the Scrum process and removes obstacles. The other options describe Iterative development, Waterfall model, Daily stand-up. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Bug.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a process model in which each phase is completed before the next begins",
+    "a set of inputs, steps and expected results used to check a piece of software",
+    "a defect in software that causes it to behave incorrectly"
+   ],
+   "a": 3,
+   "s": "Bug: a defect in software that causes it to behave incorrectly. The other options describe Waterfall model, Test case, Iterative development. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Test-driven development is best described as",
+   "o": [
+    "writing the test before the code so that the code is written to pass it",
+    "the activity of locating and correcting a defect",
+    "a set of inputs, steps and expected results used to check a piece of software",
+    "testing by the customer to decide whether the system meets the agreed requirements"
+   ],
+   "a": 0,
+   "s": "Test-driven development: writing the test before the code so that the code is written to pass it. The other options describe Acceptance testing, Test case, Debugging. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines UML.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the Unified Modeling Language, a standard notation for drawing software designs",
+    "a diagram showing the actors of a system and the functions they use",
+    "a diagram showing how objects exchange messages over time"
+   ],
+   "a": 1,
+   "s": "UML: the Unified Modeling Language, a standard notation for drawing software designs. The other options describe Sequence diagram, Iterative development, Use case diagram. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Prototype.",
+   "o": [
+    "an early working model built to test an idea or to clarify requirements",
+    "a process model in which each phase is completed before the next begins",
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 0,
+   "s": "Prototype: an early working model built to test an idea or to clarify requirements. The other options describe Iterative development, Waterfall model, Agile. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Legacy system.",
+   "o": [
+    "written material that explains how a system is built and how to maintain it",
+    "a process model in which each phase is completed before the next begins",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "an old system still in use that is hard to change and costly to replace"
+   ],
+   "a": 3,
+   "s": "Legacy system: an old system still in use that is hard to change and costly to replace. The other options describe Waterfall model, Iterative development, Technical documentation. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Sequence diagram.",
+   "o": [
+    "a diagram showing the actors of a system and the functions they use",
+    "the Unified Modeling Language, a standard notation for drawing software designs",
+    "a person or external system that interacts with the system being modelled",
+    "a diagram showing how objects exchange messages over time"
+   ],
+   "a": 3,
+   "s": "Sequence diagram: a diagram showing how objects exchange messages over time. The other options describe Actor, Use case diagram, UML. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Spiral model?",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "a process model that repeats cycles of risk analysis, engineering and review",
+    "an early working model built to test an idea or to clarify requirements",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished"
+   ],
+   "a": 1,
+   "s": "Spiral model: a process model that repeats cycles of risk analysis, engineering and review. The other options describe Prototype, Agile, Sprint. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Accessibility means",
+   "o": [
+    "the design of systems so that people with disabilities can use them",
+    "a simple outline drawing of a screen layout",
+    "the whole of a person's feelings and results while using a product",
+    "the part of a system through which a person interacts with it"
+   ],
+   "a": 0,
+   "s": "Accessibility: the design of systems so that people with disabilities can use them. The other options describe User experience, Wireframe, User interface. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Refactoring.",
+   "o": [
+    "written material that explains how a system is built and how to maintain it",
+    "improving the internal structure of code without changing what it does",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "an explanatory note written in source code for human readers"
+   ],
+   "a": 1,
+   "s": "Refactoring: improving the internal structure of code without changing what it does. The other options describe Iterative development, Code comment, Technical documentation. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Scrum master.",
+   "o": [
+    "an approach that values working software, collaboration and response to change over heavy documentation",
+    "the person who helps a team follow the Scrum process and removes obstacles",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a short daily meeting in which each member states what was done, what is next and what is blocking"
+   ],
+   "a": 1,
+   "s": "Scrum master: the person who helps a team follow the Scrum process and removes obstacles. The other options describe Agile, Daily stand-up, Iterative development. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Class diagram.",
+   "o": [
+    "the Unified Modeling Language, a standard notation for drawing software designs",
+    "a process model in which each phase is completed before the next begins",
+    "a diagram showing the classes of a system, their attributes and their relationships",
+    "a person or external system that interacts with the system being modelled"
+   ],
+   "a": 2,
+   "s": "Class diagram: a diagram showing the classes of a system, their attributes and their relationships. The other options describe UML, Waterfall model, Actor. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Wireframe?",
+   "o": [
+    "a simple outline drawing of a screen layout",
+    "the whole of a person's feelings and results while using a product",
+    "the ease with which a person can learn and use a system to achieve a goal",
+    "building a system in repeated cycles, each cycle adding to the last"
+   ],
+   "a": 0,
+   "s": "Wireframe: a simple outline drawing of a screen layout. The other options describe Iterative development, User experience, Usability. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Test-driven development?",
+   "o": [
+    "writing the test before the code so that the code is written to pass it",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "the activity of locating and correcting a defect",
+    "a set of inputs, steps and expected results used to check a piece of software"
+   ],
+   "a": 0,
+   "s": "Test-driven development: writing the test before the code so that the code is written to pass it. The other options describe Test case, Debugging, Iterative development. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "In software engineering, Clone means",
+   "o": [
+    "the joining of changes from one branch into another",
+    "a distributed version control system that records changes as commits",
+    "a full local copy of a remote repository",
+    "a request for other developers to review and accept changes from a branch"
+   ],
+   "a": 2,
+   "s": "Clone: a full local copy of a remote repository. The other options describe Merge, Pull request, Git. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Test case.",
+   "o": [
+    "testing by the customer to decide whether the system meets the agreed requirements",
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a set of inputs, steps and expected results used to check a piece of software",
+    "the activity of locating and correcting a defect"
+   ],
+   "a": 2,
+   "s": "Test case: a set of inputs, steps and expected results used to check a piece of software. The other options describe Acceptance testing, Iterative development, Debugging. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Code comment.",
+   "o": [
+    "improving the internal structure of code without changing what it does",
+    "the document that tells a user how to operate the system",
+    "an old system still in use that is hard to change and costly to replace",
+    "an explanatory note written in source code for human readers"
+   ],
+   "a": 3,
+   "s": "Code comment: an explanatory note written in source code for human readers. The other options describe Refactoring, User manual, Legacy system. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Sprint.",
+   "o": [
+    "building a system in repeated cycles, each cycle adding to the last",
+    "a fixed short period, usually two to four weeks, in which an agreed set of work is finished",
+    "the ordered list of everything that might be built into the product",
+    "an approach that values working software, collaboration and response to change over heavy documentation"
+   ],
+   "a": 1,
+   "s": "Sprint: a fixed short period, usually two to four weeks, in which an agreed set of work is finished. The other options describe Agile, Iterative development, Product backlog. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the ease with which a person can learn and use a system to achieve a goal.",
+   "o": [
+    "Accessibility",
+    "User experience",
+    "Usability",
+    "Wireframe"
+   ],
+   "a": 2,
+   "s": "Usability: the ease with which a person can learn and use a system to achieve a goal. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a diagram showing how objects exchange messages over time?",
+   "o": [
+    "Class diagram",
+    "Sequence diagram",
+    "Actor",
+    "UML"
+   ],
+   "a": 1,
+   "s": "Sequence diagram: a diagram showing how objects exchange messages over time. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “automatically building and testing every change as soon as it is committed”",
+   "o": [
+    "Configuration management",
+    "Continuous integration",
+    "Rollback",
+    "Build"
+   ],
+   "a": 1,
+   "s": "Continuous integration: automatically building and testing every change as soon as it is committed. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means testing by the customer to decide whether the system meets the agreed requirements?",
+   "o": [
+    "Acceptance testing",
+    "Bug",
+    "Iterative development",
+    "Test case"
+   ],
+   "a": 0,
+   "s": "Acceptance testing: testing by the customer to decide whether the system meets the agreed requirements. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an approach that values working software, collaboration and response to change over heavy documentation”",
+   "o": [
+    "Daily stand-up",
+    "Scrum master",
+    "Sprint",
+    "Agile"
+   ],
+   "a": 3,
+   "s": "Agile: an approach that values working software, collaboration and response to change over heavy documentation. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means returning a system to its previous working version after a failed change?",
+   "o": [
+    "Rollback",
+    "Continuous integration",
+    "Configuration management",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "Rollback: returning a system to its previous working version after a failed change. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "medium"
+  },
+  {
+   "q": "“a distributed version control system that records changes as commits” is the definition of",
+   "o": [
+    "Clone",
+    "Git",
+    "Pull request",
+    "Branch"
+   ],
+   "a": 1,
+   "s": "Git: a distributed version control system that records changes as commits. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an early working model built to test an idea or to clarify requirements.",
+   "o": [
+    "Incremental delivery",
+    "Waterfall model",
+    "Sprint",
+    "Prototype"
+   ],
+   "a": 3,
+   "s": "Prototype: an early working model built to test an idea or to clarify requirements. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a separate line of development that can be worked on without disturbing the main line?",
+   "o": [
+    "Pull request",
+    "Git",
+    "Branch",
+    "Clone"
+   ],
+   "a": 2,
+   "s": "Branch: a separate line of development that can be worked on without disturbing the main line. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "medium"
+  },
+  {
+   "q": "“automatically building and testing every change as soon as it is committed” is the definition of",
+   "o": [
+    "Waterfall model",
+    "Configuration management",
+    "Iterative development",
+    "Continuous integration"
+   ],
+   "a": 3,
+   "s": "Continuous integration: automatically building and testing every change as soon as it is committed. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "medium"
+  },
+  {
+   "q": "“testing by the customer to decide whether the system meets the agreed requirements” is the definition of",
+   "o": [
+    "Test-driven development",
+    "Waterfall model",
+    "Acceptance testing",
+    "Iterative development"
+   ],
+   "a": 2,
+   "s": "Acceptance testing: testing by the customer to decide whether the system meets the agreed requirements. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an old system still in use that is hard to change and costly to replace.",
+   "o": [
+    "Code comment",
+    "Technical documentation",
+    "Refactoring",
+    "Legacy system"
+   ],
+   "a": 3,
+   "s": "Legacy system: an old system still in use that is hard to change and costly to replace. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "“the person who helps a team follow the Scrum process and removes obstacles” is the definition of",
+   "o": [
+    "Scrum master",
+    "Iterative development",
+    "Sprint",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "Scrum master: the person who helps a team follow the Scrum process and removes obstacles. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "“a fixed short period, usually two to four weeks, in which an agreed set of work is finished” is the definition of",
+   "o": [
+    "Waterfall model",
+    "Daily stand-up",
+    "Sprint",
+    "Scrum master"
+   ],
+   "a": 2,
+   "s": "Sprint: a fixed short period, usually two to four weeks, in which an agreed set of work is finished. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means written material that explains how a system is built and how to maintain it?",
+   "o": [
+    "Refactoring",
+    "Code comment",
+    "Technical documentation",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Technical documentation: written material that explains how a system is built and how to maintain it. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a defect in software that causes it to behave incorrectly” describes which of the following?",
+   "o": [
+    "Bug",
+    "Test-driven development",
+    "Iterative development",
+    "Test case"
+   ],
+   "a": 0,
+   "s": "Bug: a defect in software that causes it to behave incorrectly. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "“a process model that repeats cycles of risk analysis, engineering and review” is the definition of",
+   "o": [
+    "Sprint",
+    "Spiral model",
+    "Iterative development",
+    "Agile"
+   ],
+   "a": 1,
+   "s": "Spiral model: a process model that repeats cycles of risk analysis, engineering and review. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as returning a system to its previous working version after a failed change.",
+   "o": [
+    "Rollback",
+    "Waterfall model",
+    "Deployment",
+    "Configuration management"
+   ],
+   "a": 0,
+   "s": "Rollback: returning a system to its previous working version after a failed change. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "medium"
+  },
+  {
+   "q": "“the whole of a person's feelings and results while using a product” is the definition of",
+   "o": [
+    "User experience",
+    "Wireframe",
+    "Waterfall model",
+    "Accessibility"
+   ],
+   "a": 0,
+   "s": "User experience: the whole of a person's feelings and results while using a product. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a set of inputs, steps and expected results used to check a piece of software.",
+   "o": [
+    "Iterative development",
+    "Test case",
+    "Test-driven development",
+    "Acceptance testing"
+   ],
+   "a": 1,
+   "s": "Test case: a set of inputs, steps and expected results used to check a piece of software. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means writing the test before the code so that the code is written to pass it?",
+   "o": [
+    "Acceptance testing",
+    "Iterative development",
+    "Debugging",
+    "Test-driven development"
+   ],
+   "a": 3,
+   "s": "Test-driven development: writing the test before the code so that the code is written to pass it. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the Unified Modeling Language, a standard notation for drawing software designs”",
+   "o": [
+    "Iterative development",
+    "UML",
+    "Class diagram",
+    "Use case diagram"
+   ],
+   "a": 1,
+   "s": "UML: the Unified Modeling Language, a standard notation for drawing software designs. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an early working model built to test an idea or to clarify requirements”",
+   "o": [
+    "Waterfall model",
+    "Incremental delivery",
+    "Spiral model",
+    "Prototype"
+   ],
+   "a": 3,
+   "s": "Prototype: an early working model built to test an idea or to clarify requirements. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a defect in software that causes it to behave incorrectly?",
+   "o": [
+    "Test-driven development",
+    "Bug",
+    "Waterfall model",
+    "Iterative development"
+   ],
+   "a": 1,
+   "s": "Bug: a defect in software that causes it to behave incorrectly. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a fixed short period, usually two to four weeks, in which an agreed set of work is finished?",
+   "o": [
+    "Sprint",
+    "Iterative development",
+    "Daily stand-up",
+    "Agile"
+   ],
+   "a": 0,
+   "s": "Sprint: a fixed short period, usually two to four weeks, in which an agreed set of work is finished. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the whole of a person's feelings and results while using a product.",
+   "o": [
+    "Accessibility",
+    "User experience",
+    "Waterfall model",
+    "Wireframe"
+   ],
+   "a": 1,
+   "s": "User experience: the whole of a person's feelings and results while using a product. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the person who helps a team follow the Scrum process and removes obstacles”",
+   "o": [
+    "Waterfall model",
+    "Scrum master",
+    "Sprint",
+    "Agile"
+   ],
+   "a": 1,
+   "s": "Scrum master: the person who helps a team follow the Scrum process and removes obstacles. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a simple outline drawing of a screen layout.",
+   "o": [
+    "Accessibility",
+    "Wireframe",
+    "Usability",
+    "User experience"
+   ],
+   "a": 1,
+   "s": "Wireframe: a simple outline drawing of a screen layout. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a simple outline drawing of a screen layout?",
+   "o": [
+    "Waterfall model",
+    "Accessibility",
+    "Usability",
+    "Wireframe"
+   ],
+   "a": 3,
+   "s": "Wireframe: a simple outline drawing of a screen layout. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a person or external system that interacts with the system being modelled?",
+   "o": [
+    "Waterfall model",
+    "Class diagram",
+    "UML",
+    "Actor"
+   ],
+   "a": 3,
+   "s": "Actor: a person or external system that interacts with the system being modelled. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means improving the internal structure of code without changing what it does?",
+   "o": [
+    "Refactoring",
+    "Iterative development",
+    "Technical documentation",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "Refactoring: improving the internal structure of code without changing what it does. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an approach that values working software, collaboration and response to change over heavy documentation.",
+   "o": [
+    "Scrum master",
+    "Agile",
+    "Daily stand-up",
+    "Product backlog"
+   ],
+   "a": 1,
+   "s": "Agile: an approach that values working software, collaboration and response to change over heavy documentation. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the joining of changes from one branch into another”",
+   "o": [
+    "Iterative development",
+    "Merge",
+    "Branch",
+    "Pull request"
+   ],
+   "a": 1,
+   "s": "Merge: the joining of changes from one branch into another. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as testing by the customer to decide whether the system meets the agreed requirements.",
+   "o": [
+    "Acceptance testing",
+    "Waterfall model",
+    "Bug",
+    "Test-driven development"
+   ],
+   "a": 0,
+   "s": "Acceptance testing: testing by the customer to decide whether the system meets the agreed requirements. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the document that tells a user how to operate the system”",
+   "o": [
+    "User manual",
+    "Refactoring",
+    "Code comment",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "User manual: the document that tells a user how to operate the system. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "medium"
+  },
+  {
+   "q": "“a diagram showing the actors of a system and the functions they use” is the definition of",
+   "o": [
+    "Actor",
+    "Waterfall model",
+    "Use case diagram",
+    "Sequence diagram"
+   ],
+   "a": 2,
+   "s": "Use case diagram: a diagram showing the actors of a system and the functions they use. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an approach that values working software, collaboration and response to change over heavy documentation?",
+   "o": [
+    "Waterfall model",
+    "Sprint",
+    "Agile",
+    "Daily stand-up"
+   ],
+   "a": 2,
+   "s": "Agile: an approach that values working software, collaboration and response to change over heavy documentation. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a defect in software that causes it to behave incorrectly”",
+   "o": [
+    "Acceptance testing",
+    "Bug",
+    "Test case",
+    "Debugging"
+   ],
+   "a": 1,
+   "s": "Bug: a defect in software that causes it to behave incorrectly. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a request for other developers to review and accept changes from a branch.",
+   "o": [
+    "Git",
+    "Branch",
+    "Pull request",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Pull request: a request for other developers to review and accept changes from a branch. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a process model in which each phase is completed before the next begins” describes which of the following?",
+   "o": [
+    "Agile",
+    "Incremental delivery",
+    "Waterfall model",
+    "Prototype"
+   ],
+   "a": 2,
+   "s": "Waterfall model: a process model in which each phase is completed before the next begins. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an explanatory note written in source code for human readers?",
+   "o": [
+    "User manual",
+    "Code comment",
+    "Waterfall model",
+    "Legacy system"
+   ],
+   "a": 1,
+   "s": "Code comment: an explanatory note written in source code for human readers. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the person who helps a team follow the Scrum process and removes obstacles?",
+   "o": [
+    "Sprint",
+    "Scrum master",
+    "Iterative development",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Scrum master: the person who helps a team follow the Scrum process and removes obstacles. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “writing the test before the code so that the code is written to pass it”",
+   "o": [
+    "Waterfall model",
+    "Iterative development",
+    "Test case",
+    "Test-driven development"
+   ],
+   "a": 3,
+   "s": "Test-driven development: writing the test before the code so that the code is written to pass it. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a separate line of development that can be worked on without disturbing the main line.",
+   "o": [
+    "Merge",
+    "Branch",
+    "Pull request",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Branch: a separate line of development that can be worked on without disturbing the main line. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an early working model built to test an idea or to clarify requirements?",
+   "o": [
+    "Spiral model",
+    "Incremental delivery",
+    "Prototype",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Prototype: an early working model built to test an idea or to clarify requirements. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the activity of putting a system into the environment where users will use it?",
+   "o": [
+    "Configuration management",
+    "Iterative development",
+    "Deployment",
+    "Continuous integration"
+   ],
+   "a": 2,
+   "s": "Deployment: the activity of putting a system into the environment where users will use it. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "“the joining of changes from one branch into another” is the definition of",
+   "o": [
+    "Merge",
+    "Branch",
+    "Waterfall model",
+    "Pull request"
+   ],
+   "a": 0,
+   "s": "Merge: the joining of changes from one branch into another. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ordered list of everything that might be built into the product”",
+   "o": [
+    "Waterfall model",
+    "Daily stand-up",
+    "Agile",
+    "Product backlog"
+   ],
+   "a": 3,
+   "s": "Product backlog: the ordered list of everything that might be built into the product. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "“a separate line of development that can be worked on without disturbing the main line” is the definition of",
+   "o": [
+    "Pull request",
+    "Merge",
+    "Iterative development",
+    "Branch"
+   ],
+   "a": 3,
+   "s": "Branch: a separate line of development that can be worked on without disturbing the main line. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the part of a system through which a person interacts with it”",
+   "o": [
+    "Accessibility",
+    "User interface",
+    "Usability",
+    "Wireframe"
+   ],
+   "a": 1,
+   "s": "User interface: the part of a system through which a person interacts with it. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the discipline of controlling and recording changes to software items”",
+   "o": [
+    "Build",
+    "Configuration management",
+    "Waterfall model",
+    "Rollback"
+   ],
+   "a": 1,
+   "s": "Configuration management: the discipline of controlling and recording changes to software items. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "“the activity of putting a system into the environment where users will use it” is the definition of",
+   "o": [
+    "Rollback",
+    "Continuous integration",
+    "Deployment",
+    "Iterative development"
+   ],
+   "a": 2,
+   "s": "Deployment: the activity of putting a system into the environment where users will use it. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "“an approach that values working software, collaboration and response to change over heavy documentation” is the definition of",
+   "o": [
+    "Iterative development",
+    "Product backlog",
+    "Agile",
+    "Daily stand-up"
+   ],
+   "a": 2,
+   "s": "Agile: an approach that values working software, collaboration and response to change over heavy documentation. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the discipline of controlling and recording changes to software items” describes which of the following?",
+   "o": [
+    "Configuration management",
+    "Waterfall model",
+    "Build",
+    "Rollback"
+   ],
+   "a": 0,
+   "s": "Configuration management: the discipline of controlling and recording changes to software items. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means releasing a system in usable parts rather than all at once?",
+   "o": [
+    "Incremental delivery",
+    "Prototype",
+    "Sprint",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "Incremental delivery: releasing a system in usable parts rather than all at once. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an approach that values working software, collaboration and response to change over heavy documentation” describes which of the following?",
+   "o": [
+    "Scrum master",
+    "Waterfall model",
+    "Product backlog",
+    "Agile"
+   ],
+   "a": 3,
+   "s": "Agile: an approach that values working software, collaboration and response to change over heavy documentation. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “written material that explains how a system is built and how to maintain it” describes which of the following?",
+   "o": [
+    "Waterfall model",
+    "Legacy system",
+    "Technical documentation",
+    "Iterative development"
+   ],
+   "a": 2,
+   "s": "Technical documentation: written material that explains how a system is built and how to maintain it. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the part of a system through which a person interacts with it?",
+   "o": [
+    "Iterative development",
+    "User interface",
+    "Waterfall model",
+    "Wireframe"
+   ],
+   "a": 1,
+   "s": "User interface: the part of a system through which a person interacts with it. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a diagram showing the actors of a system and the functions they use”",
+   "o": [
+    "Use case diagram",
+    "Waterfall model",
+    "UML",
+    "Class diagram"
+   ],
+   "a": 0,
+   "s": "Use case diagram: a diagram showing the actors of a system and the functions they use. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “improving the internal structure of code without changing what it does” describes which of the following?",
+   "o": [
+    "Code comment",
+    "Refactoring",
+    "User manual",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Refactoring: improving the internal structure of code without changing what it does. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “improving the internal structure of code without changing what it does”",
+   "o": [
+    "Code comment",
+    "User manual",
+    "Refactoring",
+    "Iterative development"
+   ],
+   "a": 2,
+   "s": "Refactoring: improving the internal structure of code without changing what it does. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ease with which a person can learn and use a system to achieve a goal” is the definition of",
+   "o": [
+    "Iterative development",
+    "Usability",
+    "User experience",
+    "User interface"
+   ],
+   "a": 1,
+   "s": "Usability: the ease with which a person can learn and use a system to achieve a goal. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the activity of locating and correcting a defect” describes which of the following?",
+   "o": [
+    "Test-driven development",
+    "Waterfall model",
+    "Debugging",
+    "Test case"
+   ],
+   "a": 2,
+   "s": "Debugging: the activity of locating and correcting a defect. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “automatically building and testing every change as soon as it is committed” describes which of the following?",
+   "o": [
+    "Deployment",
+    "Configuration management",
+    "Rollback",
+    "Continuous integration"
+   ],
+   "a": 3,
+   "s": "Continuous integration: automatically building and testing every change as soon as it is committed. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an explanatory note written in source code for human readers” describes which of the following?",
+   "o": [
+    "Iterative development",
+    "Technical documentation",
+    "Code comment",
+    "User manual"
+   ],
+   "a": 2,
+   "s": "Code comment: an explanatory note written in source code for human readers. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a process model in which each phase is completed before the next begins?",
+   "o": [
+    "Prototype",
+    "Incremental delivery",
+    "Sprint",
+    "Waterfall model"
+   ],
+   "a": 3,
+   "s": "Waterfall model: a process model in which each phase is completed before the next begins. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a diagram showing how objects exchange messages over time” describes which of the following?",
+   "o": [
+    "Use case diagram",
+    "Sequence diagram",
+    "Class diagram",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Sequence diagram: a diagram showing how objects exchange messages over time. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a set of inputs, steps and expected results used to check a piece of software?",
+   "o": [
+    "Test case",
+    "Bug",
+    "Acceptance testing",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "Test case: a set of inputs, steps and expected results used to check a piece of software. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ordered list of everything that might be built into the product.",
+   "o": [
+    "Waterfall model",
+    "Daily stand-up",
+    "Scrum master",
+    "Product backlog"
+   ],
+   "a": 3,
+   "s": "Product backlog: the ordered list of everything that might be built into the product. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a fixed short period, usually two to four weeks, in which an agreed set of work is finished” describes which of the following?",
+   "o": [
+    "Sprint",
+    "Daily stand-up",
+    "Product backlog",
+    "Iterative development"
+   ],
+   "a": 0,
+   "s": "Sprint: a fixed short period, usually two to four weeks, in which an agreed set of work is finished. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "“a request for other developers to review and accept changes from a branch” is the definition of",
+   "o": [
+    "Iterative development",
+    "Clone",
+    "Merge",
+    "Pull request"
+   ],
+   "a": 3,
+   "s": "Pull request: a request for other developers to review and accept changes from a branch. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an early working model built to test an idea or to clarify requirements” describes which of the following?",
+   "o": [
+    "Spiral model",
+    "Prototype",
+    "Waterfall model",
+    "Sprint"
+   ],
+   "a": 1,
+   "s": "Prototype: an early working model built to test an idea or to clarify requirements. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the discipline of controlling and recording changes to software items?",
+   "o": [
+    "Build",
+    "Iterative development",
+    "Configuration management",
+    "Rollback"
+   ],
+   "a": 2,
+   "s": "Configuration management: the discipline of controlling and recording changes to software items. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a distributed version control system that records changes as commits.",
+   "o": [
+    "Merge",
+    "Git",
+    "Iterative development",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Git: a distributed version control system that records changes as commits. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of turning source code into a runnable program”",
+   "o": [
+    "Build",
+    "Configuration management",
+    "Deployment",
+    "Iterative development"
+   ],
+   "a": 0,
+   "s": "Build: the process of turning source code into a runnable program. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a simple outline drawing of a screen layout” describes which of the following?",
+   "o": [
+    "User interface",
+    "Wireframe",
+    "Iterative development",
+    "User experience"
+   ],
+   "a": 1,
+   "s": "Wireframe: a simple outline drawing of a screen layout. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a short daily meeting in which each member states what was done, what is next and what is blocking.",
+   "o": [
+    "Scrum master",
+    "Daily stand-up",
+    "Iterative development",
+    "Product backlog"
+   ],
+   "a": 1,
+   "s": "Daily stand-up: a short daily meeting in which each member states what was done, what is next and what is blocking. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "“a full local copy of a remote repository” is the definition of",
+   "o": [
+    "Clone",
+    "Branch",
+    "Iterative development",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "Clone: a full local copy of a remote repository. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "“releasing a system in usable parts rather than all at once” is the definition of",
+   "o": [
+    "Spiral model",
+    "Agile",
+    "Incremental delivery",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Incremental delivery: releasing a system in usable parts rather than all at once. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as writing the test before the code so that the code is written to pass it.",
+   "o": [
+    "Test-driven development",
+    "Acceptance testing",
+    "Debugging",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "Test-driven development: writing the test before the code so that the code is written to pass it. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “building a system in repeated cycles, each cycle adding to the last” describes which of the following?",
+   "o": [
+    "Incremental delivery",
+    "Iterative development",
+    "Agile",
+    "Sprint"
+   ],
+   "a": 1,
+   "s": "Iterative development: building a system in repeated cycles, each cycle adding to the last. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a set of inputs, steps and expected results used to check a piece of software” describes which of the following?",
+   "o": [
+    "Debugging",
+    "Waterfall model",
+    "Test case",
+    "Test-driven development"
+   ],
+   "a": 2,
+   "s": "Test case: a set of inputs, steps and expected results used to check a piece of software. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an old system still in use that is hard to change and costly to replace” describes which of the following?",
+   "o": [
+    "Legacy system",
+    "Waterfall model",
+    "Code comment",
+    "Refactoring"
+   ],
+   "a": 0,
+   "s": "Legacy system: an old system still in use that is hard to change and costly to replace. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a process model that repeats cycles of risk analysis, engineering and review?",
+   "o": [
+    "Spiral model",
+    "Prototype",
+    "Sprint",
+    "Iterative development"
+   ],
+   "a": 0,
+   "s": "Spiral model: a process model that repeats cycles of risk analysis, engineering and review. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a diagram showing how objects exchange messages over time”",
+   "o": [
+    "Actor",
+    "Sequence diagram",
+    "Iterative development",
+    "Class diagram"
+   ],
+   "a": 1,
+   "s": "Sequence diagram: a diagram showing how objects exchange messages over time. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "“a process model in which each phase is completed before the next begins” is the definition of",
+   "o": [
+    "Sprint",
+    "Spiral model",
+    "Prototype",
+    "Waterfall model"
+   ],
+   "a": 3,
+   "s": "Waterfall model: a process model in which each phase is completed before the next begins. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "“the discipline of controlling and recording changes to software items” is the definition of",
+   "o": [
+    "Iterative development",
+    "Build",
+    "Configuration management",
+    "Continuous integration"
+   ],
+   "a": 2,
+   "s": "Configuration management: the discipline of controlling and recording changes to software items. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fixed short period, usually two to four weeks, in which an agreed set of work is finished”",
+   "o": [
+    "Agile",
+    "Waterfall model",
+    "Scrum master",
+    "Sprint"
+   ],
+   "a": 3,
+   "s": "Sprint: a fixed short period, usually two to four weeks, in which an agreed set of work is finished. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the Unified Modeling Language, a standard notation for drawing software designs” describes which of the following?",
+   "o": [
+    "Iterative development",
+    "Use case diagram",
+    "Sequence diagram",
+    "UML"
+   ],
+   "a": 3,
+   "s": "UML: the Unified Modeling Language, a standard notation for drawing software designs. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a diagram showing the actors of a system and the functions they use.",
+   "o": [
+    "Actor",
+    "UML",
+    "Sequence diagram",
+    "Use case diagram"
+   ],
+   "a": 3,
+   "s": "Use case diagram: a diagram showing the actors of a system and the functions they use. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a distributed version control system that records changes as commits”",
+   "o": [
+    "Git",
+    "Clone",
+    "Merge",
+    "Pull request"
+   ],
+   "a": 0,
+   "s": "Git: a distributed version control system that records changes as commits. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a separate line of development that can be worked on without disturbing the main line”",
+   "o": [
+    "Clone",
+    "Branch",
+    "Merge",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Branch: a separate line of development that can be worked on without disturbing the main line. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process of turning source code into a runnable program” is the definition of",
+   "o": [
+    "Iterative development",
+    "Continuous integration",
+    "Configuration management",
+    "Build"
+   ],
+   "a": 3,
+   "s": "Build: the process of turning source code into a runnable program. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "“improving the internal structure of code without changing what it does” is the definition of",
+   "o": [
+    "Waterfall model",
+    "Code comment",
+    "User manual",
+    "Refactoring"
+   ],
+   "a": 3,
+   "s": "Refactoring: improving the internal structure of code without changing what it does. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the activity of locating and correcting a defect?",
+   "o": [
+    "Debugging",
+    "Bug",
+    "Acceptance testing",
+    "Test case"
+   ],
+   "a": 0,
+   "s": "Debugging: the activity of locating and correcting a defect. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the document that tells a user how to operate the system” describes which of the following?",
+   "o": [
+    "Iterative development",
+    "Code comment",
+    "Refactoring",
+    "User manual"
+   ],
+   "a": 3,
+   "s": "User manual: the document that tells a user how to operate the system. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a diagram showing the classes of a system, their attributes and their relationships” describes which of the following?",
+   "o": [
+    "Class diagram",
+    "Use case diagram",
+    "UML",
+    "Actor"
+   ],
+   "a": 0,
+   "s": "Class diagram: a diagram showing the classes of a system, their attributes and their relationships. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the design of systems so that people with disabilities can use them.",
+   "o": [
+    "User interface",
+    "Waterfall model",
+    "Accessibility",
+    "User experience"
+   ],
+   "a": 2,
+   "s": "Accessibility: the design of systems so that people with disabilities can use them. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “returning a system to its previous working version after a failed change”",
+   "o": [
+    "Waterfall model",
+    "Continuous integration",
+    "Rollback",
+    "Deployment"
+   ],
+   "a": 2,
+   "s": "Rollback: returning a system to its previous working version after a failed change. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a full local copy of a remote repository.",
+   "o": [
+    "Branch",
+    "Iterative development",
+    "Clone",
+    "Git"
+   ],
+   "a": 2,
+   "s": "Clone: a full local copy of a remote repository. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a person or external system that interacts with the system being modelled”",
+   "o": [
+    "UML",
+    "Actor",
+    "Class diagram",
+    "Sequence diagram"
+   ],
+   "a": 1,
+   "s": "Actor: a person or external system that interacts with the system being modelled. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ordered list of everything that might be built into the product” is the definition of",
+   "o": [
+    "Product backlog",
+    "Daily stand-up",
+    "Waterfall model",
+    "Sprint"
+   ],
+   "a": 0,
+   "s": "Product backlog: the ordered list of everything that might be built into the product. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a diagram showing the classes of a system, their attributes and their relationships”",
+   "o": [
+    "UML",
+    "Sequence diagram",
+    "Class diagram",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Class diagram: a diagram showing the classes of a system, their attributes and their relationships. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a full local copy of a remote repository”",
+   "o": [
+    "Iterative development",
+    "Pull request",
+    "Branch",
+    "Clone"
+   ],
+   "a": 3,
+   "s": "Clone: a full local copy of a remote repository. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a full local copy of a remote repository” describes which of the following?",
+   "o": [
+    "Git",
+    "Clone",
+    "Waterfall model",
+    "Branch"
+   ],
+   "a": 1,
+   "s": "Clone: a full local copy of a remote repository. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a fixed short period, usually two to four weeks, in which an agreed set of work is finished.",
+   "o": [
+    "Scrum master",
+    "Sprint",
+    "Iterative development",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Sprint: a fixed short period, usually two to four weeks, in which an agreed set of work is finished. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a diagram showing the classes of a system, their attributes and their relationships?",
+   "o": [
+    "Sequence diagram",
+    "Class diagram",
+    "Use case diagram",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Class diagram: a diagram showing the classes of a system, their attributes and their relationships. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the joining of changes from one branch into another.",
+   "o": [
+    "Pull request",
+    "Iterative development",
+    "Merge",
+    "Git"
+   ],
+   "a": 2,
+   "s": "Merge: the joining of changes from one branch into another. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “returning a system to its previous working version after a failed change” describes which of the following?",
+   "o": [
+    "Build",
+    "Rollback",
+    "Continuous integration",
+    "Deployment"
+   ],
+   "a": 1,
+   "s": "Rollback: returning a system to its previous working version after a failed change. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as automatically building and testing every change as soon as it is committed.",
+   "o": [
+    "Deployment",
+    "Continuous integration",
+    "Build",
+    "Configuration management"
+   ],
+   "a": 1,
+   "s": "Continuous integration: automatically building and testing every change as soon as it is committed. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a diagram showing the classes of a system, their attributes and their relationships.",
+   "o": [
+    "Use case diagram",
+    "Iterative development",
+    "Waterfall model",
+    "Class diagram"
+   ],
+   "a": 3,
+   "s": "Class diagram: a diagram showing the classes of a system, their attributes and their relationships. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "difficult"
+  },
+  {
+   "q": "“building a system in repeated cycles, each cycle adding to the last” is the definition of",
+   "o": [
+    "Iterative development",
+    "Spiral model",
+    "Waterfall model",
+    "Incremental delivery"
+   ],
+   "a": 0,
+   "s": "Iterative development: building a system in repeated cycles, each cycle adding to the last. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of turning source code into a runnable program” describes which of the following?",
+   "o": [
+    "Build",
+    "Deployment",
+    "Configuration management",
+    "Iterative development"
+   ],
+   "a": 0,
+   "s": "Build: the process of turning source code into a runnable program. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as building a system in repeated cycles, each cycle adding to the last.",
+   "o": [
+    "Waterfall model",
+    "Iterative development",
+    "Incremental delivery",
+    "Agile"
+   ],
+   "a": 1,
+   "s": "Iterative development: building a system in repeated cycles, each cycle adding to the last. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a process model in which each phase is completed before the next begins.",
+   "o": [
+    "Spiral model",
+    "Waterfall model",
+    "Agile",
+    "Iterative development"
+   ],
+   "a": 1,
+   "s": "Waterfall model: a process model in which each phase is completed before the next begins. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the document that tells a user how to operate the system?",
+   "o": [
+    "Iterative development",
+    "Code comment",
+    "Legacy system",
+    "User manual"
+   ],
+   "a": 3,
+   "s": "User manual: the document that tells a user how to operate the system. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the design of systems so that people with disabilities can use them” describes which of the following?",
+   "o": [
+    "User interface",
+    "Waterfall model",
+    "Usability",
+    "Accessibility"
+   ],
+   "a": 3,
+   "s": "Accessibility: the design of systems so that people with disabilities can use them. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the activity of locating and correcting a defect.",
+   "o": [
+    "Acceptance testing",
+    "Bug",
+    "Test-driven development",
+    "Debugging"
+   ],
+   "a": 3,
+   "s": "Debugging: the activity of locating and correcting a defect. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ordered list of everything that might be built into the product” describes which of the following?",
+   "o": [
+    "Waterfall model",
+    "Daily stand-up",
+    "Product backlog",
+    "Agile"
+   ],
+   "a": 2,
+   "s": "Product backlog: the ordered list of everything that might be built into the product. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an explanatory note written in source code for human readers”",
+   "o": [
+    "Technical documentation",
+    "Waterfall model",
+    "User manual",
+    "Code comment"
+   ],
+   "a": 3,
+   "s": "Code comment: an explanatory note written in source code for human readers. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a person or external system that interacts with the system being modelled” describes which of the following?",
+   "o": [
+    "Use case diagram",
+    "Waterfall model",
+    "Actor",
+    "Sequence diagram"
+   ],
+   "a": 2,
+   "s": "Actor: a person or external system that interacts with the system being modelled. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the activity of putting a system into the environment where users will use it.",
+   "o": [
+    "Waterfall model",
+    "Configuration management",
+    "Deployment",
+    "Rollback"
+   ],
+   "a": 2,
+   "s": "Deployment: the activity of putting a system into the environment where users will use it. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the whole of a person's feelings and results while using a product” describes which of the following?",
+   "o": [
+    "User experience",
+    "User interface",
+    "Iterative development",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "User experience: the whole of a person's feelings and results while using a product. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the joining of changes from one branch into another?",
+   "o": [
+    "Pull request",
+    "Merge",
+    "Git",
+    "Clone"
+   ],
+   "a": 1,
+   "s": "Merge: the joining of changes from one branch into another. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a distributed version control system that records changes as commits” describes which of the following?",
+   "o": [
+    "Branch",
+    "Clone",
+    "Waterfall model",
+    "Git"
+   ],
+   "a": 3,
+   "s": "Git: a distributed version control system that records changes as commits. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the part of a system through which a person interacts with it” is the definition of",
+   "o": [
+    "User experience",
+    "Usability",
+    "Wireframe",
+    "User interface"
+   ],
+   "a": 3,
+   "s": "User interface: the part of a system through which a person interacts with it. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a process model that repeats cycles of risk analysis, engineering and review.",
+   "o": [
+    "Spiral model",
+    "Sprint",
+    "Prototype",
+    "Incremental delivery"
+   ],
+   "a": 0,
+   "s": "Spiral model: a process model that repeats cycles of risk analysis, engineering and review. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a diagram showing how objects exchange messages over time.",
+   "o": [
+    "Class diagram",
+    "Waterfall model",
+    "Sequence diagram",
+    "UML"
+   ],
+   "a": 2,
+   "s": "Sequence diagram: a diagram showing how objects exchange messages over time. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of turning source code into a runnable program?",
+   "o": [
+    "Waterfall model",
+    "Rollback",
+    "Build",
+    "Continuous integration"
+   ],
+   "a": 2,
+   "s": "Build: the process of turning source code into a runnable program. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the activity of locating and correcting a defect”",
+   "o": [
+    "Waterfall model",
+    "Bug",
+    "Test-driven development",
+    "Debugging"
+   ],
+   "a": 3,
+   "s": "Debugging: the activity of locating and correcting a defect. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the Unified Modeling Language, a standard notation for drawing software designs” is the definition of",
+   "o": [
+    "UML",
+    "Waterfall model",
+    "Class diagram",
+    "Use case diagram"
+   ],
+   "a": 0,
+   "s": "UML: the Unified Modeling Language, a standard notation for drawing software designs. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a simple outline drawing of a screen layout” is the definition of",
+   "o": [
+    "Wireframe",
+    "User interface",
+    "User experience",
+    "Iterative development"
+   ],
+   "a": 0,
+   "s": "Wireframe: a simple outline drawing of a screen layout. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "“writing the test before the code so that the code is written to pass it” is the definition of",
+   "o": [
+    "Iterative development",
+    "Test case",
+    "Test-driven development",
+    "Bug"
+   ],
+   "a": 2,
+   "s": "Test-driven development: writing the test before the code so that the code is written to pass it. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an old system still in use that is hard to change and costly to replace”",
+   "o": [
+    "Technical documentation",
+    "Refactoring",
+    "Waterfall model",
+    "Legacy system"
+   ],
+   "a": 3,
+   "s": "Legacy system: an old system still in use that is hard to change and costly to replace. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the activity of putting a system into the environment where users will use it”",
+   "o": [
+    "Deployment",
+    "Configuration management",
+    "Continuous integration",
+    "Rollback"
+   ],
+   "a": 0,
+   "s": "Deployment: the activity of putting a system into the environment where users will use it. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the joining of changes from one branch into another” describes which of the following?",
+   "o": [
+    "Branch",
+    "Clone",
+    "Git",
+    "Merge"
+   ],
+   "a": 3,
+   "s": "Merge: the joining of changes from one branch into another. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "“returning a system to its previous working version after a failed change” is the definition of",
+   "o": [
+    "Deployment",
+    "Configuration management",
+    "Build",
+    "Rollback"
+   ],
+   "a": 3,
+   "s": "Rollback: returning a system to its previous working version after a failed change. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the person who helps a team follow the Scrum process and removes obstacles.",
+   "o": [
+    "Waterfall model",
+    "Product backlog",
+    "Scrum master",
+    "Sprint"
+   ],
+   "a": 2,
+   "s": "Scrum master: the person who helps a team follow the Scrum process and removes obstacles. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “releasing a system in usable parts rather than all at once”",
+   "o": [
+    "Incremental delivery",
+    "Agile",
+    "Iterative development",
+    "Sprint"
+   ],
+   "a": 0,
+   "s": "Incremental delivery: releasing a system in usable parts rather than all at once. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the Unified Modeling Language, a standard notation for drawing software designs.",
+   "o": [
+    "UML",
+    "Waterfall model",
+    "Sequence diagram",
+    "Iterative development"
+   ],
+   "a": 0,
+   "s": "UML: the Unified Modeling Language, a standard notation for drawing software designs. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “releasing a system in usable parts rather than all at once” describes which of the following?",
+   "o": [
+    "Waterfall model",
+    "Incremental delivery",
+    "Iterative development",
+    "Sprint"
+   ],
+   "a": 1,
+   "s": "Incremental delivery: releasing a system in usable parts rather than all at once. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a person or external system that interacts with the system being modelled” is the definition of",
+   "o": [
+    "Class diagram",
+    "UML",
+    "Iterative development",
+    "Actor"
+   ],
+   "a": 3,
+   "s": "Actor: a person or external system that interacts with the system being modelled. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the part of a system through which a person interacts with it” describes which of the following?",
+   "o": [
+    "User interface",
+    "Iterative development",
+    "Usability",
+    "User experience"
+   ],
+   "a": 0,
+   "s": "User interface: the part of a system through which a person interacts with it. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a short daily meeting in which each member states what was done, what is next and what is blocking” describes which of the following?",
+   "o": [
+    "Daily stand-up",
+    "Iterative development",
+    "Agile",
+    "Product backlog"
+   ],
+   "a": 0,
+   "s": "Daily stand-up: a short daily meeting in which each member states what was done, what is next and what is blocking. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means building a system in repeated cycles, each cycle adding to the last?",
+   "o": [
+    "Incremental delivery",
+    "Iterative development",
+    "Waterfall model",
+    "Agile"
+   ],
+   "a": 1,
+   "s": "Iterative development: building a system in repeated cycles, each cycle adding to the last. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a request for other developers to review and accept changes from a branch” describes which of the following?",
+   "o": [
+    "Waterfall model",
+    "Pull request",
+    "Branch",
+    "Clone"
+   ],
+   "a": 1,
+   "s": "Pull request: a request for other developers to review and accept changes from a branch. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means automatically building and testing every change as soon as it is committed?",
+   "o": [
+    "Build",
+    "Waterfall model",
+    "Continuous integration",
+    "Rollback"
+   ],
+   "a": 2,
+   "s": "Continuous integration: automatically building and testing every change as soon as it is committed. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ease with which a person can learn and use a system to achieve a goal” describes which of the following?",
+   "o": [
+    "User interface",
+    "Iterative development",
+    "Wireframe",
+    "Usability"
+   ],
+   "a": 3,
+   "s": "Usability: the ease with which a person can learn and use a system to achieve a goal. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a defect in software that causes it to behave incorrectly” is the definition of",
+   "o": [
+    "Test-driven development",
+    "Waterfall model",
+    "Bug",
+    "Test case"
+   ],
+   "a": 2,
+   "s": "Bug: a defect in software that causes it to behave incorrectly. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the person who helps a team follow the Scrum process and removes obstacles” describes which of the following?",
+   "o": [
+    "Daily stand-up",
+    "Scrum master",
+    "Product backlog",
+    "Agile"
+   ],
+   "a": 1,
+   "s": "Scrum master: the person who helps a team follow the Scrum process and removes obstacles. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an early working model built to test an idea or to clarify requirements” is the definition of",
+   "o": [
+    "Sprint",
+    "Incremental delivery",
+    "Prototype",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Prototype: an early working model built to test an idea or to clarify requirements. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an old system still in use that is hard to change and costly to replace?",
+   "o": [
+    "Refactoring",
+    "Legacy system",
+    "Iterative development",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Legacy system: an old system still in use that is hard to change and costly to replace. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an explanatory note written in source code for human readers” is the definition of",
+   "o": [
+    "Legacy system",
+    "Code comment",
+    "Waterfall model",
+    "Iterative development"
+   ],
+   "a": 1,
+   "s": "Code comment: an explanatory note written in source code for human readers. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a person or external system that interacts with the system being modelled.",
+   "o": [
+    "Class diagram",
+    "Waterfall model",
+    "Use case diagram",
+    "Actor"
+   ],
+   "a": 3,
+   "s": "Actor: a person or external system that interacts with the system being modelled. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the activity of locating and correcting a defect” is the definition of",
+   "o": [
+    "Waterfall model",
+    "Debugging",
+    "Test case",
+    "Test-driven development"
+   ],
+   "a": 1,
+   "s": "Debugging: the activity of locating and correcting a defect. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a set of inputs, steps and expected results used to check a piece of software”",
+   "o": [
+    "Test case",
+    "Bug",
+    "Debugging",
+    "Iterative development"
+   ],
+   "a": 0,
+   "s": "Test case: a set of inputs, steps and expected results used to check a piece of software. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “testing by the customer to decide whether the system meets the agreed requirements” describes which of the following?",
+   "o": [
+    "Test-driven development",
+    "Acceptance testing",
+    "Iterative development",
+    "Bug"
+   ],
+   "a": 1,
+   "s": "Acceptance testing: testing by the customer to decide whether the system meets the agreed requirements. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the document that tells a user how to operate the system” is the definition of",
+   "o": [
+    "Refactoring",
+    "Waterfall model",
+    "Iterative development",
+    "User manual"
+   ],
+   "a": 3,
+   "s": "User manual: the document that tells a user how to operate the system. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a diagram showing the classes of a system, their attributes and their relationships” is the definition of",
+   "o": [
+    "Sequence diagram",
+    "Use case diagram",
+    "Class diagram",
+    "Iterative development"
+   ],
+   "a": 2,
+   "s": "Class diagram: a diagram showing the classes of a system, their attributes and their relationships. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a defect in software that causes it to behave incorrectly.",
+   "o": [
+    "Debugging",
+    "Iterative development",
+    "Bug",
+    "Test case"
+   ],
+   "a": 2,
+   "s": "Bug: a defect in software that causes it to behave incorrectly. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a set of inputs, steps and expected results used to check a piece of software” is the definition of",
+   "o": [
+    "Debugging",
+    "Waterfall model",
+    "Iterative development",
+    "Test case"
+   ],
+   "a": 3,
+   "s": "Test case: a set of inputs, steps and expected results used to check a piece of software. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a process model that repeats cycles of risk analysis, engineering and review” describes which of the following?",
+   "o": [
+    "Incremental delivery",
+    "Sprint",
+    "Spiral model",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Spiral model: a process model that repeats cycles of risk analysis, engineering and review. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a process model in which each phase is completed before the next begins”",
+   "o": [
+    "Spiral model",
+    "Iterative development",
+    "Waterfall model",
+    "Prototype"
+   ],
+   "a": 2,
+   "s": "Waterfall model: a process model in which each phase is completed before the next begins. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a diagram showing how objects exchange messages over time” is the definition of",
+   "o": [
+    "Sequence diagram",
+    "Waterfall model",
+    "UML",
+    "Actor"
+   ],
+   "a": 0,
+   "s": "Sequence diagram: a diagram showing how objects exchange messages over time. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ordered list of everything that might be built into the product?",
+   "o": [
+    "Product backlog",
+    "Waterfall model",
+    "Agile",
+    "Daily stand-up"
+   ],
+   "a": 0,
+   "s": "Product backlog: the ordered list of everything that might be built into the product. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a short daily meeting in which each member states what was done, what is next and what is blocking”",
+   "o": [
+    "Daily stand-up",
+    "Scrum master",
+    "Product backlog",
+    "Waterfall model"
+   ],
+   "a": 0,
+   "s": "Daily stand-up: a short daily meeting in which each member states what was done, what is next and what is blocking. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a request for other developers to review and accept changes from a branch?",
+   "o": [
+    "Git",
+    "Branch",
+    "Pull request",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Pull request: a request for other developers to review and accept changes from a branch. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the Unified Modeling Language, a standard notation for drawing software designs?",
+   "o": [
+    "UML",
+    "Waterfall model",
+    "Iterative development",
+    "Use case diagram"
+   ],
+   "a": 0,
+   "s": "UML: the Unified Modeling Language, a standard notation for drawing software designs. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the document that tells a user how to operate the system.",
+   "o": [
+    "Iterative development",
+    "User manual",
+    "Technical documentation",
+    "Legacy system"
+   ],
+   "a": 1,
+   "s": "User manual: the document that tells a user how to operate the system. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the whole of a person's feelings and results while using a product”",
+   "o": [
+    "Usability",
+    "Waterfall model",
+    "User experience",
+    "Iterative development"
+   ],
+   "a": 2,
+   "s": "User experience: the whole of a person's feelings and results while using a product. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the part of a system through which a person interacts with it.",
+   "o": [
+    "Iterative development",
+    "Wireframe",
+    "User interface",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "User interface: the part of a system through which a person interacts with it. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “writing the test before the code so that the code is written to pass it” describes which of the following?",
+   "o": [
+    "Waterfall model",
+    "Debugging",
+    "Test case",
+    "Test-driven development"
+   ],
+   "a": 3,
+   "s": "Test-driven development: writing the test before the code so that the code is written to pass it. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a diagram showing the actors of a system and the functions they use” describes which of the following?",
+   "o": [
+    "Class diagram",
+    "Use case diagram",
+    "UML",
+    "Actor"
+   ],
+   "a": 1,
+   "s": "Use case diagram: a diagram showing the actors of a system and the functions they use. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a short daily meeting in which each member states what was done, what is next and what is blocking?",
+   "o": [
+    "Daily stand-up",
+    "Waterfall model",
+    "Agile",
+    "Iterative development"
+   ],
+   "a": 0,
+   "s": "Daily stand-up: a short daily meeting in which each member states what was done, what is next and what is blocking. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an explanatory note written in source code for human readers.",
+   "o": [
+    "Refactoring",
+    "Technical documentation",
+    "Waterfall model",
+    "Code comment"
+   ],
+   "a": 3,
+   "s": "Code comment: an explanatory note written in source code for human readers. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the discipline of controlling and recording changes to software items.",
+   "o": [
+    "Rollback",
+    "Build",
+    "Configuration management",
+    "Deployment"
+   ],
+   "a": 2,
+   "s": "Configuration management: the discipline of controlling and recording changes to software items. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “written material that explains how a system is built and how to maintain it”",
+   "o": [
+    "Refactoring",
+    "Code comment",
+    "Technical documentation",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Technical documentation: written material that explains how a system is built and how to maintain it. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as written material that explains how a system is built and how to maintain it.",
+   "o": [
+    "Technical documentation",
+    "Refactoring",
+    "Waterfall model",
+    "Code comment"
+   ],
+   "a": 0,
+   "s": "Technical documentation: written material that explains how a system is built and how to maintain it. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a separate line of development that can be worked on without disturbing the main line” describes which of the following?",
+   "o": [
+    "Pull request",
+    "Clone",
+    "Waterfall model",
+    "Branch"
+   ],
+   "a": 3,
+   "s": "Branch: a separate line of development that can be worked on without disturbing the main line. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the activity of putting a system into the environment where users will use it” describes which of the following?",
+   "o": [
+    "Configuration management",
+    "Rollback",
+    "Deployment",
+    "Waterfall model"
+   ],
+   "a": 2,
+   "s": "Deployment: the activity of putting a system into the environment where users will use it. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the design of systems so that people with disabilities can use them” is the definition of",
+   "o": [
+    "Waterfall model",
+    "Accessibility",
+    "Iterative development",
+    "User experience"
+   ],
+   "a": 1,
+   "s": "Accessibility: the design of systems so that people with disabilities can use them. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a distributed version control system that records changes as commits?",
+   "o": [
+    "Merge",
+    "Waterfall model",
+    "Clone",
+    "Git"
+   ],
+   "a": 3,
+   "s": "Git: a distributed version control system that records changes as commits. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the whole of a person's feelings and results while using a product?",
+   "o": [
+    "User experience",
+    "Wireframe",
+    "Iterative development",
+    "User interface"
+   ],
+   "a": 0,
+   "s": "User experience: the whole of a person's feelings and results while using a product. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ease with which a person can learn and use a system to achieve a goal”",
+   "o": [
+    "User interface",
+    "Accessibility",
+    "Iterative development",
+    "Usability"
+   ],
+   "a": 3,
+   "s": "Usability: the ease with which a person can learn and use a system to achieve a goal. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the process of turning source code into a runnable program.",
+   "o": [
+    "Continuous integration",
+    "Build",
+    "Rollback",
+    "Configuration management"
+   ],
+   "a": 1,
+   "s": "Build: the process of turning source code into a runnable program. Topic: Software configuration and deployment.",
+   "t": "Software configuration and deployment",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ease with which a person can learn and use a system to achieve a goal?",
+   "o": [
+    "Waterfall model",
+    "Wireframe",
+    "Iterative development",
+    "Usability"
+   ],
+   "a": 3,
+   "s": "Usability: the ease with which a person can learn and use a system to achieve a goal. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "“written material that explains how a system is built and how to maintain it” is the definition of",
+   "o": [
+    "Code comment",
+    "Technical documentation",
+    "Waterfall model",
+    "Iterative development"
+   ],
+   "a": 1,
+   "s": "Technical documentation: written material that explains how a system is built and how to maintain it. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “testing by the customer to decide whether the system meets the agreed requirements”",
+   "o": [
+    "Test-driven development",
+    "Bug",
+    "Iterative development",
+    "Acceptance testing"
+   ],
+   "a": 3,
+   "s": "Acceptance testing: testing by the customer to decide whether the system meets the agreed requirements. Topic: Testing in practice.",
+   "t": "Testing in practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a process model that repeats cycles of risk analysis, engineering and review”",
+   "o": [
+    "Iterative development",
+    "Spiral model",
+    "Agile",
+    "Incremental delivery"
+   ],
+   "a": 1,
+   "s": "Spiral model: a process model that repeats cycles of risk analysis, engineering and review. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a diagram showing the actors of a system and the functions they use?",
+   "o": [
+    "Use case diagram",
+    "Iterative development",
+    "Actor",
+    "Sequence diagram"
+   ],
+   "a": 0,
+   "s": "Use case diagram: a diagram showing the actors of a system and the functions they use. Topic: Modelling with UML.",
+   "t": "Modelling with UML",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a simple outline drawing of a screen layout”",
+   "o": [
+    "Accessibility",
+    "Iterative development",
+    "Wireframe",
+    "User interface"
+   ],
+   "a": 2,
+   "s": "Wireframe: a simple outline drawing of a screen layout. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “building a system in repeated cycles, each cycle adding to the last”",
+   "o": [
+    "Incremental delivery",
+    "Sprint",
+    "Iterative development",
+    "Spiral model"
+   ],
+   "a": 2,
+   "s": "Iterative development: building a system in repeated cycles, each cycle adding to the last. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a short daily meeting in which each member states what was done, what is next and what is blocking” is the definition of",
+   "o": [
+    "Daily stand-up",
+    "Iterative development",
+    "Sprint",
+    "Agile"
+   ],
+   "a": 0,
+   "s": "Daily stand-up: a short daily meeting in which each member states what was done, what is next and what is blocking. Topic: Agile methods and Scrum.",
+   "t": "Agile methods and Scrum",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an old system still in use that is hard to change and costly to replace” is the definition of",
+   "o": [
+    "Refactoring",
+    "User manual",
+    "Waterfall model",
+    "Legacy system"
+   ],
+   "a": 3,
+   "s": "Legacy system: an old system still in use that is hard to change and costly to replace. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as releasing a system in usable parts rather than all at once.",
+   "o": [
+    "Prototype",
+    "Incremental delivery",
+    "Agile",
+    "Spiral model"
+   ],
+   "a": 1,
+   "s": "Incremental delivery: releasing a system in usable parts rather than all at once. Topic: Software process models.",
+   "t": "Software process models",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a full local copy of a remote repository?",
+   "o": [
+    "Pull request",
+    "Clone",
+    "Git",
+    "Merge"
+   ],
+   "a": 1,
+   "s": "Clone: a full local copy of a remote repository. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the design of systems so that people with disabilities can use them?",
+   "o": [
+    "User experience",
+    "Wireframe",
+    "Waterfall model",
+    "Accessibility"
+   ],
+   "a": 3,
+   "s": "Accessibility: the design of systems so that people with disabilities can use them. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the design of systems so that people with disabilities can use them”",
+   "o": [
+    "Waterfall model",
+    "Accessibility",
+    "Wireframe",
+    "Iterative development"
+   ],
+   "a": 1,
+   "s": "Accessibility: the design of systems so that people with disabilities can use them. Topic: User interface and usability.",
+   "t": "User interface and usability",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a request for other developers to review and accept changes from a branch”",
+   "o": [
+    "Merge",
+    "Pull request",
+    "Branch",
+    "Waterfall model"
+   ],
+   "a": 1,
+   "s": "Pull request: a request for other developers to review and accept changes from a branch. Topic: Version control with Git.",
+   "t": "Version control with Git",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as improving the internal structure of code without changing what it does.",
+   "o": [
+    "Iterative development",
+    "Legacy system",
+    "Technical documentation",
+    "Refactoring"
+   ],
+   "a": 3,
+   "s": "Refactoring: improving the internal structure of code without changing what it does. Topic: Documentation and maintenance.",
+   "t": "Documentation and maintenance",
+   "d": "very difficult"
+  }
+ ]
+}
