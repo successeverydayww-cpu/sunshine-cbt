@@ -1,0 +1,4077 @@
+{
+ "code": "FIN 101",
+ "title": "Introduction to Finance",
+ "count": 312,
+ "tiers": {
+  "simple": 78,
+  "medium": 78,
+  "difficult": 78,
+  "very difficult": 78
+ },
+ "topics": [
+  "Meaning and scope of finance",
+  "Forms of business organisation and finance",
+  "Sources of short-term finance",
+  "Sources of long-term finance",
+  "Time value of money",
+  "Financial markets and institutions"
+ ],
+ "items": [
+  {
+   "q": "Select the statement that correctly explains compounding.",
+   "o": [
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest",
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the process of finding the present value of a future cash flow"
+   ],
+   "a": 0,
+   "s": "compounding: the process of calculating the future value of money by adding interest to principal and earning interest on that interest. The other options describe discounting, future value, the discount rate.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "the money market, as used in engineering drawing, means",
+   "o": [
+    "a financial institution that accepts deposits, grants loans and provides payment services",
+    "the market for short term funds and instruments maturing within one year",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the organised stock market in Nigeria where listed shares and bonds are traded"
+   ],
+   "a": 1,
+   "s": "the money market: the market for short term funds and instruments maturing within one year. The other options describe the Nigerian Exchange, a stockbroker, a commercial bank.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains trade credit.",
+   "o": [
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied",
+    "the excess of current assets over current liabilities available for the daily running of a business"
+   ],
+   "a": 2,
+   "s": "trade credit: the arrangement by which a supplier allows a buyer to pay later for goods supplied. The other options describe working capital, debt factoring, commercial paper.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "debt factoring, as used in engineering drawing, means",
+   "o": [
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied"
+   ],
+   "a": 1,
+   "s": "debt factoring: the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once. The other options describe trade credit, finance, commercial paper.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a stockbroker?",
+   "o": [
+    "the market for short term funds and instruments maturing within one year",
+    "the market in which existing securities are bought and sold among investors",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market in which new securities are issued and sold for the first time"
+   ],
+   "a": 2,
+   "s": "a stockbroker: a licensed dealer who buys and sells securities on behalf of investors. The other options describe the money market, the secondary market, the primary market.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a public limited company.",
+   "o": [
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "a business owned and controlled by one person who bears its risks and keeps its profits",
+    "the position in which the owners personal property may be used to settle the debts of a business"
+   ],
+   "a": 0,
+   "s": "a public limited company: a company whose shares may be offered to the general public and traded on a stock exchange. The other options describe a sole proprietorship, unlimited liability, a partnership.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "retained earnings is best described as",
+   "o": [
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "profits kept in the business instead of being distributed to owners",
+    "money raised by issuing shares that carry ownership rights and a variable dividend"
+   ],
+   "a": 2,
+   "s": "retained earnings: profits kept in the business instead of being distributed to owners. The other options describe a debenture, finance, ordinary share capital.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "preference shares, as used in engineering drawing, means",
+   "o": [
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "profits kept in the business instead of being distributed to owners",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments"
+   ],
+   "a": 2,
+   "s": "preference shares: shares that carry a fixed rate of dividend paid before ordinary dividends. The other options describe a term loan, retained earnings, ordinary share capital.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of finance, the investment decision refers to",
+   "o": [
+    "the decision about which assets a firm should acquire and hold",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation"
+   ],
+   "a": 0,
+   "s": "the investment decision: the decision about which assets a firm should acquire and hold. The other options describe finance, financial management, wealth maximisation.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a cooperative society.",
+   "o": [
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "the position in which the owners personal property may be used to settle the debts of a business"
+   ],
+   "a": 2,
+   "s": "a cooperative society: a member owned business that raises capital from members shares and serves their common needs. The other options describe a partnership, a public limited company, unlimited liability.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "the financing decision is best described as",
+   "o": [
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the decision about how a firm should raise the funds it needs",
+    "the decision about which assets a firm should acquire and hold"
+   ],
+   "a": 2,
+   "s": "the financing decision: the decision about how a firm should raise the funds it needs. The other options describe financial management, the investment decision, wealth maximisation.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines wealth maximisation.",
+   "o": [
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the money and other resources invested in a business to generate returns",
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained"
+   ],
+   "a": 2,
+   "s": "wealth maximisation: the objective of increasing the long term value of the owners investment in a firm. The other options describe financial management, capital, the dividend decision.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "capital, as used in engineering drawing, means",
+   "o": [
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained",
+    "the money and other resources invested in a business to generate returns",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 1,
+   "s": "capital: the money and other resources invested in a business to generate returns. The other options describe finance, financial management, the dividend decision.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the primary market?",
+   "o": [
+    "the market in which new securities are issued and sold for the first time",
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "the market for long term funds, including shares and bonds",
+    "the market for short term funds and instruments maturing within one year"
+   ],
+   "a": 0,
+   "s": "the primary market: the market in which new securities are issued and sold for the first time. The other options describe the Nigerian Exchange, the money market, the capital market.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a partnership?",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a business owned and controlled by one person who bears its risks and keeps its profits",
+    "a business registered as a separate legal person whose owners liability is limited to their shares",
+    "a business owned by two or more persons who share its capital, profits and risks"
+   ],
+   "a": 3,
+   "s": "a partnership: a business owned by two or more persons who share its capital, profits and risks. The other options describe a sole proprietorship, a limited liability company, finance.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "a stockbroker, as used in engineering drawing, means",
+   "o": [
+    "the market for long term funds, including shares and bonds",
+    "the market in which existing securities are bought and sold among investors",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market in which new securities are issued and sold for the first time"
+   ],
+   "a": 2,
+   "s": "a stockbroker: a licensed dealer who buys and sells securities on behalf of investors. The other options describe the capital market, the primary market, the secondary market.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the dividend decision.",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained",
+    "the decision about how a firm should raise the funds it needs"
+   ],
+   "a": 2,
+   "s": "the dividend decision: the decision about how much of a firm's profit should be paid out to owners and how much retained. The other options describe the financing decision, finance, financial management.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "trade credit is best described as",
+   "o": [
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "the excess of current assets over current liabilities available for the daily running of a business"
+   ],
+   "a": 0,
+   "s": "trade credit: the arrangement by which a supplier allows a buyer to pay later for goods supplied. The other options describe commercial paper, accruals, working capital.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Time value of money, future value refers to",
+   "o": [
+    "a series of equal payments made at regular intervals",
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest"
+   ],
+   "a": 2,
+   "s": "future value: the amount to which a present sum will grow after earning interest over a period. The other options describe an annuity, compounding, present value.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Forms of business organisation and finance, a limited liability company refers to",
+   "o": [
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a business registered as a separate legal person whose owners liability is limited to their shares"
+   ],
+   "a": 3,
+   "s": "a limited liability company: a business registered as a separate legal person whose owners liability is limited to their shares. The other options describe a public limited company, finance, a partnership.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sources of short-term finance, debt factoring refers to",
+   "o": [
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit",
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied"
+   ],
+   "a": 2,
+   "s": "debt factoring: the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once. The other options describe a bank overdraft, accruals, trade credit.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "finance, as used in engineering drawing, means",
+   "o": [
+    "the money and other resources invested in a business to generate returns",
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation"
+   ],
+   "a": 2,
+   "s": "finance: the science and art of managing money, including how funds are raised, allocated and controlled. The other options describe capital, the dividend decision, financial management.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the capital market?",
+   "o": [
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market for short term funds and instruments maturing within one year",
+    "a financial institution that accepts deposits, grants loans and provides payment services",
+    "the market for long term funds, including shares and bonds"
+   ],
+   "a": 3,
+   "s": "the capital market: the market for long term funds, including shares and bonds. The other options describe a stockbroker, the money market, a commercial bank.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a debenture?",
+   "o": [
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "obtaining the use of an asset by paying rentals instead of buying it outright",
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "money raised by issuing shares that carry ownership rights and a variable dividend"
+   ],
+   "a": 2,
+   "s": "a debenture: a written acknowledgement of a long term loan to a company which carries fixed interest. The other options describe ordinary share capital, lease financing, a term loan.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "finance is best described as",
+   "o": [
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the money and other resources invested in a business to generate returns",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the objective of increasing the long term value of the owners investment in a firm"
+   ],
+   "a": 2,
+   "s": "finance: the science and art of managing money, including how funds are raised, allocated and controlled. The other options describe financial management, capital, wealth maximisation.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a partnership.",
+   "o": [
+    "a business owned and controlled by one person who bears its risks and keeps its profits",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "a business registered as a separate legal person whose owners liability is limited to their shares",
+    "a business owned by two or more persons who share its capital, profits and risks"
+   ],
+   "a": 3,
+   "s": "a partnership: a business owned by two or more persons who share its capital, profits and risks. The other options describe a cooperative society, a limited liability company, a sole proprietorship.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the capital market.",
+   "o": [
+    "the market in which new securities are issued and sold for the first time",
+    "the market for long term funds, including shares and bonds",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market for short term funds and instruments maturing within one year"
+   ],
+   "a": 1,
+   "s": "the capital market: the market for long term funds, including shares and bonds. The other options describe the money market, the primary market, a stockbroker.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes lease financing?",
+   "o": [
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "obtaining the use of an asset by paying rentals instead of buying it outright"
+   ],
+   "a": 3,
+   "s": "lease financing: obtaining the use of an asset by paying rentals instead of buying it outright. The other options describe a debenture, preference shares, ordinary share capital.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "a commercial bank, as used in engineering drawing, means",
+   "o": [
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market in which existing securities are bought and sold among investors",
+    "a financial institution that accepts deposits, grants loans and provides payment services"
+   ],
+   "a": 3,
+   "s": "a commercial bank: a financial institution that accepts deposits, grants loans and provides payment services. The other options describe a stockbroker, the secondary market, the Nigerian Exchange.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sources of long-term finance, ordinary share capital refers to",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "money raised by issuing shares that carry ownership rights and a variable dividend"
+   ],
+   "a": 3,
+   "s": "ordinary share capital: money raised by issuing shares that carry ownership rights and a variable dividend. The other options describe a term loan, finance, a debenture.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines discounting.",
+   "o": [
+    "a series of equal payments made at regular intervals",
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the process of finding the present value of a future cash flow",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest"
+   ],
+   "a": 2,
+   "s": "discounting: the process of finding the present value of a future cash flow. The other options describe an annuity, future value, compounding.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "debt factoring is best described as",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once",
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors"
+   ],
+   "a": 1,
+   "s": "debt factoring: the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once. The other options describe working capital, commercial paper, finance.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of finance, wealth maximisation refers to",
+   "o": [
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the money and other resources invested in a business to generate returns",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation"
+   ],
+   "a": 0,
+   "s": "wealth maximisation: the objective of increasing the long term value of the owners investment in a firm. The other options describe financial management, capital, finance.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "the financing decision, as used in engineering drawing, means",
+   "o": [
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the decision about how a firm should raise the funds it needs",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained"
+   ],
+   "a": 1,
+   "s": "the financing decision: the decision about how a firm should raise the funds it needs. The other options describe wealth maximisation, finance, the dividend decision.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "a sole proprietorship is best described as",
+   "o": [
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "a business owned and controlled by one person who bears its risks and keeps its profits",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 2,
+   "s": "a sole proprietorship: a business owned and controlled by one person who bears its risks and keeps its profits. The other options describe a partnership, a public limited company, finance.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the time value of money.",
+   "o": [
+    "a series of equal payments made at regular intervals",
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the principle that money available now is worth more than the same amount available later",
+    "the amount to which a present sum will grow after earning interest over a period"
+   ],
+   "a": 2,
+   "s": "the time value of money: the principle that money available now is worth more than the same amount available later. The other options describe future value, present value, an annuity.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains lease financing.",
+   "o": [
+    "obtaining the use of an asset by paying rentals instead of buying it outright",
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends"
+   ],
+   "a": 0,
+   "s": "lease financing: obtaining the use of an asset by paying rentals instead of buying it outright. The other options describe a debenture, a term loan, preference shares.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains present value.",
+   "o": [
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the process of finding the present value of a future cash flow",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the amount to which a present sum will grow after earning interest over a period"
+   ],
+   "a": 0,
+   "s": "present value: the current worth of a future sum after allowing for the interest it could have earned. The other options describe future value, discounting, the discount rate.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "the dividend decision, as used in engineering drawing, means",
+   "o": [
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the decision about how a firm should raise the funds it needs",
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained"
+   ],
+   "a": 3,
+   "s": "the dividend decision: the decision about how much of a firm's profit should be paid out to owners and how much retained. The other options describe the financing decision, financial management, wealth maximisation.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the secondary market?",
+   "o": [
+    "the market in which new securities are issued and sold for the first time",
+    "the market in which existing securities are bought and sold among investors",
+    "a financial institution that accepts deposits, grants loans and provides payment services",
+    "the organised stock market in Nigeria where listed shares and bonds are traded"
+   ],
+   "a": 1,
+   "s": "the secondary market: the market in which existing securities are bought and sold among investors. The other options describe a commercial bank, the Nigerian Exchange, the primary market.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Time value of money, the discount rate refers to",
+   "o": [
+    "the rate of interest used to convert future cash flows into their present value",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest",
+    "a series of equal payments made at regular intervals",
+    "the current worth of a future sum after allowing for the interest it could have earned"
+   ],
+   "a": 0,
+   "s": "the discount rate: the rate of interest used to convert future cash flows into their present value. The other options describe an annuity, present value, compounding.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Forms of business organisation and finance, unlimited liability refers to",
+   "o": [
+    "the position in which the owners personal property may be used to settle the debts of a business",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a business owned and controlled by one person who bears its risks and keeps its profits"
+   ],
+   "a": 0,
+   "s": "unlimited liability: the position in which the owners personal property may be used to settle the debts of a business. The other options describe a sole proprietorship, a public limited company, a cooperative society.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sources of long-term finance, a debenture refers to",
+   "o": [
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 0,
+   "s": "a debenture: a written acknowledgement of a long term loan to a company which carries fixed interest. The other options describe preference shares, finance, ordinary share capital.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines preference shares.",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "obtaining the use of an asset by paying rentals instead of buying it outright"
+   ],
+   "a": 2,
+   "s": "preference shares: shares that carry a fixed rate of dividend paid before ordinary dividends. The other options describe ordinary share capital, lease financing, finance.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "the secondary market, as used in engineering drawing, means",
+   "o": [
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market for long term funds, including shares and bonds",
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "the market in which existing securities are bought and sold among investors"
+   ],
+   "a": 3,
+   "s": "the secondary market: the market in which existing securities are bought and sold among investors. The other options describe the capital market, a stockbroker, the Nigerian Exchange.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "a partnership, as used in engineering drawing, means",
+   "o": [
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a business registered as a separate legal person whose owners liability is limited to their shares"
+   ],
+   "a": 0,
+   "s": "a partnership: a business owned by two or more persons who share its capital, profits and risks. The other options describe a limited liability company, a public limited company, finance.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the financing decision.",
+   "o": [
+    "the decision about how a firm should raise the funds it needs",
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained",
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 0,
+   "s": "the financing decision: the decision about how a firm should raise the funds it needs. The other options describe the dividend decision, wealth maximisation, finance.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "a cooperative society is best described as",
+   "o": [
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "a business owned and controlled by one person who bears its risks and keeps its profits",
+    "the position in which the owners personal property may be used to settle the debts of a business"
+   ],
+   "a": 1,
+   "s": "a cooperative society: a member owned business that raises capital from members shares and serves their common needs. The other options describe a sole proprietorship, a public limited company, unlimited liability.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes discounting?",
+   "o": [
+    "the process of finding the present value of a future cash flow",
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the principle that money available now is worth more than the same amount available later",
+    "a series of equal payments made at regular intervals"
+   ],
+   "a": 0,
+   "s": "discounting: the process of finding the present value of a future cash flow. The other options describe an annuity, present value, the time value of money.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes ordinary share capital?",
+   "o": [
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "obtaining the use of an asset by paying rentals instead of buying it outright"
+   ],
+   "a": 0,
+   "s": "ordinary share capital: money raised by issuing shares that carry ownership rights and a variable dividend. The other options describe a term loan, preference shares, lease financing.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "a bank overdraft is best described as",
+   "o": [
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once",
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit",
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds"
+   ],
+   "a": 1,
+   "s": "a bank overdraft: an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit. The other options describe accruals, debt factoring, working capital.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes future value?",
+   "o": [
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the principle that money available now is worth more than the same amount available later",
+    "the process of finding the present value of a future cash flow",
+    "the amount to which a present sum will grow after earning interest over a period"
+   ],
+   "a": 3,
+   "s": "future value: the amount to which a present sum will grow after earning interest over a period. The other options describe discounting, present value, the time value of money.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Financial markets and institutions, a stockbroker refers to",
+   "o": [
+    "the market in which existing securities are bought and sold among investors",
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market for long term funds, including shares and bonds"
+   ],
+   "a": 2,
+   "s": "a stockbroker: a licensed dealer who buys and sells securities on behalf of investors. The other options describe the Nigerian Exchange, the capital market, the secondary market.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "unlimited liability, as used in engineering drawing, means",
+   "o": [
+    "the position in which the owners personal property may be used to settle the debts of a business",
+    "a business owned and controlled by one person who bears its risks and keeps its profits",
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "a company whose shares may be offered to the general public and traded on a stock exchange"
+   ],
+   "a": 0,
+   "s": "unlimited liability: the position in which the owners personal property may be used to settle the debts of a business. The other options describe a public limited company, a sole proprietorship, a partnership.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "a cooperative society, as used in engineering drawing, means",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "a business registered as a separate legal person whose owners liability is limited to their shares"
+   ],
+   "a": 2,
+   "s": "a cooperative society: a member owned business that raises capital from members shares and serves their common needs. The other options describe a public limited company, a limited liability company, finance.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines capital.",
+   "o": [
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the money and other resources invested in a business to generate returns",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the decision about how a firm should raise the funds it needs"
+   ],
+   "a": 1,
+   "s": "capital: the money and other resources invested in a business to generate returns. The other options describe finance, the financing decision, financial management.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "a bank overdraft, as used in engineering drawing, means",
+   "o": [
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit"
+   ],
+   "a": 3,
+   "s": "a bank overdraft: an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit. The other options describe accruals, debt factoring, commercial paper.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the discount rate.",
+   "o": [
+    "a series of equal payments made at regular intervals",
+    "the principle that money available now is worth more than the same amount available later",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the process of finding the present value of a future cash flow"
+   ],
+   "a": 2,
+   "s": "the discount rate: the rate of interest used to convert future cash flows into their present value. The other options describe the time value of money, discounting, an annuity.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Financial markets and institutions, the money market refers to",
+   "o": [
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market for short term funds and instruments maturing within one year",
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "the market for long term funds, including shares and bonds"
+   ],
+   "a": 1,
+   "s": "the money market: the market for short term funds and instruments maturing within one year. The other options describe the capital market, a stockbroker, the Nigerian Exchange.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes financial management?",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the decision about how a firm should raise the funds it needs",
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation"
+   ],
+   "a": 3,
+   "s": "financial management: the process of planning, organising, directing and controlling the financial activities of an organisation. The other options describe the financing decision, wealth maximisation, finance.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a term loan.",
+   "o": [
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments"
+   ],
+   "a": 3,
+   "s": "a term loan: a loan advanced for a fixed period of more than one year, usually repayable in instalments. The other options describe preference shares, finance, ordinary share capital.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a limited liability company.",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a business registered as a separate legal person whose owners liability is limited to their shares"
+   ],
+   "a": 3,
+   "s": "a limited liability company: a business registered as a separate legal person whose owners liability is limited to their shares. The other options describe a partnership, a public limited company, finance.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes retained earnings?",
+   "o": [
+    "profits kept in the business instead of being distributed to owners",
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "obtaining the use of an asset by paying rentals instead of buying it outright",
+    "money raised by issuing shares that carry ownership rights and a variable dividend"
+   ],
+   "a": 0,
+   "s": "retained earnings: profits kept in the business instead of being distributed to owners. The other options describe lease financing, ordinary share capital, a debenture.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "unlimited liability is best described as",
+   "o": [
+    "the position in which the owners personal property may be used to settle the debts of a business",
+    "a business registered as a separate legal person whose owners liability is limited to their shares",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 0,
+   "s": "unlimited liability: the position in which the owners personal property may be used to settle the debts of a business. The other options describe a limited liability company, finance, a cooperative society.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes working capital?",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied"
+   ],
+   "a": 2,
+   "s": "working capital: the excess of current assets over current liabilities available for the daily running of a business. The other options describe finance, trade credit, accruals.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "retained earnings, as used in engineering drawing, means",
+   "o": [
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "obtaining the use of an asset by paying rentals instead of buying it outright",
+    "profits kept in the business instead of being distributed to owners",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 2,
+   "s": "retained earnings: profits kept in the business instead of being distributed to owners. The other options describe finance, ordinary share capital, lease financing.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "lease financing, as used in engineering drawing, means",
+   "o": [
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "obtaining the use of an asset by paying rentals instead of buying it outright",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 2,
+   "s": "lease financing: obtaining the use of an asset by paying rentals instead of buying it outright. The other options describe preference shares, finance, a term loan.",
+   "t": "Sources of long-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes wealth maximisation?",
+   "o": [
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the decision about which assets a firm should acquire and hold"
+   ],
+   "a": 2,
+   "s": "wealth maximisation: the objective of increasing the long term value of the owners investment in a firm. The other options describe the investment decision, the dividend decision, financial management.",
+   "t": "Meaning and scope of finance",
+   "d": "simple"
+  },
+  {
+   "q": "the discount rate is best described as",
+   "o": [
+    "a series of equal payments made at regular intervals",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the principle that money available now is worth more than the same amount available later"
+   ],
+   "a": 1,
+   "s": "the discount rate: the rate of interest used to convert future cash flows into their present value. The other options describe an annuity, the time value of money, future value.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes commercial paper?",
+   "o": [
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied",
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit"
+   ],
+   "a": 2,
+   "s": "commercial paper: an unsecured short term promissory note issued by a large firm to raise money from investors. The other options describe trade credit, working capital, a bank overdraft.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the time value of money?",
+   "o": [
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the principle that money available now is worth more than the same amount available later",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest"
+   ],
+   "a": 2,
+   "s": "the time value of money: the principle that money available now is worth more than the same amount available later. The other options describe future value, the discount rate, compounding.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Financial markets and institutions, the Nigerian Exchange refers to",
+   "o": [
+    "the market for long term funds, including shares and bonds",
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the market for short term funds and instruments maturing within one year"
+   ],
+   "a": 1,
+   "s": "the Nigerian Exchange: the organised stock market in Nigeria where listed shares and bonds are traded. The other options describe the capital market, a stockbroker, the money market.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the time value of money.",
+   "o": [
+    "the principle that money available now is worth more than the same amount available later",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest",
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the current worth of a future sum after allowing for the interest it could have earned"
+   ],
+   "a": 0,
+   "s": "the time value of money: the principle that money available now is worth more than the same amount available later. The other options describe future value, present value, compounding.",
+   "t": "Time value of money",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Forms of business organisation and finance, a public limited company refers to",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "the position in which the owners personal property may be used to settle the debts of a business",
+    "a company whose shares may be offered to the general public and traded on a stock exchange"
+   ],
+   "a": 3,
+   "s": "a public limited company: a company whose shares may be offered to the general public and traded on a stock exchange. The other options describe unlimited liability, finance, a partnership.",
+   "t": "Forms of business organisation and finance",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the secondary market.",
+   "o": [
+    "a financial institution that accepts deposits, grants loans and provides payment services",
+    "the market for short term funds and instruments maturing within one year",
+    "the market in which existing securities are bought and sold among investors",
+    "a licensed dealer who buys and sells securities on behalf of investors"
+   ],
+   "a": 2,
+   "s": "the secondary market: the market in which existing securities are bought and sold among investors. The other options describe a commercial bank, a stockbroker, the money market.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "trade credit, as used in engineering drawing, means",
+   "o": [
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied"
+   ],
+   "a": 3,
+   "s": "trade credit: the arrangement by which a supplier allows a buyer to pay later for goods supplied. The other options describe accruals, debt factoring, working capital.",
+   "t": "Sources of short-term finance",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the money market.",
+   "o": [
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "a financial institution that accepts deposits, grants loans and provides payment services",
+    "the market for long term funds, including shares and bonds",
+    "the market for short term funds and instruments maturing within one year"
+   ],
+   "a": 3,
+   "s": "the money market: the market for short term funds and instruments maturing within one year. The other options describe the capital market, a commercial bank, the Nigerian Exchange.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Financial markets and institutions, the primary market refers to",
+   "o": [
+    "the market in which new securities are issued and sold for the first time",
+    "a financial institution that accepts deposits, grants loans and provides payment services",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the organised stock market in Nigeria where listed shares and bonds are traded"
+   ],
+   "a": 0,
+   "s": "the primary market: the market in which new securities are issued and sold for the first time. The other options describe a stockbroker, a commercial bank, the Nigerian Exchange.",
+   "t": "Financial markets and institutions",
+   "d": "simple"
+  },
+  {
+   "q": "the Nigerian Exchange is best described as",
+   "o": [
+    "the market for long term funds, including shares and bonds",
+    "the market in which existing securities are bought and sold among investors",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the organised stock market in Nigeria where listed shares and bonds are traded"
+   ],
+   "a": 3,
+   "s": "the Nigerian Exchange: the organised stock market in Nigeria where listed shares and bonds are traded. The other options describe a stockbroker, the capital market, the secondary market.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "financial management, as used in engineering drawing, means",
+   "o": [
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the decision about how a firm should raise the funds it needs",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 1,
+   "s": "financial management: the process of planning, organising, directing and controlling the financial activities of an organisation. The other options describe finance, the dividend decision, the financing decision.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines present value.",
+   "o": [
+    "the principle that money available now is worth more than the same amount available later",
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest",
+    "the amount to which a present sum will grow after earning interest over a period"
+   ],
+   "a": 1,
+   "s": "present value: the current worth of a future sum after allowing for the interest it could have earned. The other options describe future value, compounding, the time value of money.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "ordinary share capital is best described as",
+   "o": [
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 1,
+   "s": "ordinary share capital: money raised by issuing shares that carry ownership rights and a variable dividend. The other options describe a term loan, finance, preference shares.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "the investment decision, as used in engineering drawing, means",
+   "o": [
+    "the decision about which assets a firm should acquire and hold",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the decision about how a firm should raise the funds it needs"
+   ],
+   "a": 0,
+   "s": "the investment decision: the decision about which assets a firm should acquire and hold. The other options describe the financing decision, financial management, finance.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the Nigerian Exchange?",
+   "o": [
+    "a financial institution that accepts deposits, grants loans and provides payment services",
+    "the market for short term funds and instruments maturing within one year",
+    "the market for long term funds, including shares and bonds",
+    "the organised stock market in Nigeria where listed shares and bonds are traded"
+   ],
+   "a": 3,
+   "s": "the Nigerian Exchange: the organised stock market in Nigeria where listed shares and bonds are traded. The other options describe the money market, the capital market, a commercial bank.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a sole proprietorship?",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a company whose shares may be offered to the general public and traded on a stock exchange",
+    "a business owned by two or more persons who share its capital, profits and risks",
+    "a business owned and controlled by one person who bears its risks and keeps its profits"
+   ],
+   "a": 3,
+   "s": "a sole proprietorship: a business owned and controlled by one person who bears its risks and keeps its profits. The other options describe finance, a partnership, a public limited company.",
+   "t": "Forms of business organisation and finance",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines compounding.",
+   "o": [
+    "the process of finding the present value of a future cash flow",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the principle that money available now is worth more than the same amount available later"
+   ],
+   "a": 1,
+   "s": "compounding: the process of calculating the future value of money by adding interest to principal and earning interest on that interest. The other options describe discounting, the discount rate, the time value of money.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "the primary market is best described as",
+   "o": [
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "the market in which new securities are issued and sold for the first time",
+    "the market in which existing securities are bought and sold among investors"
+   ],
+   "a": 2,
+   "s": "the primary market: the market in which new securities are issued and sold for the first time. The other options describe the Nigerian Exchange, the secondary market, a stockbroker.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of finance, finance refers to",
+   "o": [
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the money and other resources invested in a business to generate returns",
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained",
+    "the science and art of managing money, including how funds are raised, allocated and controlled"
+   ],
+   "a": 3,
+   "s": "finance: the science and art of managing money, including how funds are raised, allocated and controlled. The other options describe the dividend decision, capital, financial management.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Sources of long-term finance, a term loan refers to",
+   "o": [
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a written acknowledgement of a long term loan to a company which carries fixed interest"
+   ],
+   "a": 0,
+   "s": "a term loan: a loan advanced for a fixed period of more than one year, usually repayable in instalments. The other options describe ordinary share capital, finance, a debenture.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a commercial bank.",
+   "o": [
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "the market for short term funds and instruments maturing within one year",
+    "a licensed dealer who buys and sells securities on behalf of investors",
+    "a financial institution that accepts deposits, grants loans and provides payment services"
+   ],
+   "a": 3,
+   "s": "a commercial bank: a financial institution that accepts deposits, grants loans and provides payment services. The other options describe the money market, a stockbroker, the Nigerian Exchange.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains preference shares.",
+   "o": [
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "obtaining the use of an asset by paying rentals instead of buying it outright",
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends"
+   ],
+   "a": 3,
+   "s": "preference shares: shares that carry a fixed rate of dividend paid before ordinary dividends. The other options describe a term loan, a debenture, lease financing.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Time value of money, discounting refers to",
+   "o": [
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the process of finding the present value of a future cash flow",
+    "the principle that money available now is worth more than the same amount available later",
+    "the rate of interest used to convert future cash flows into their present value"
+   ],
+   "a": 1,
+   "s": "discounting: the process of finding the present value of a future cash flow. The other options describe future value, the time value of money, the discount rate.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains financial management.",
+   "o": [
+    "the decision about which assets a firm should acquire and hold",
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the decision about how a firm should raise the funds it needs"
+   ],
+   "a": 2,
+   "s": "financial management: the process of planning, organising, directing and controlling the financial activities of an organisation. The other options describe the investment decision, wealth maximisation, the financing decision.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "present value is best described as",
+   "o": [
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest",
+    "a series of equal payments made at regular intervals",
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the amount to which a present sum will grow after earning interest over a period"
+   ],
+   "a": 2,
+   "s": "present value: the current worth of a future sum after allowing for the interest it could have earned. The other options describe future value, compounding, an annuity.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains commercial paper.",
+   "o": [
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit"
+   ],
+   "a": 2,
+   "s": "commercial paper: an unsecured short term promissory note issued by a large firm to raise money from investors. The other options describe accruals, trade credit, a bank overdraft.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a limited liability company?",
+   "o": [
+    "a business registered as a separate legal person whose owners liability is limited to their shares",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "the position in which the owners personal property may be used to settle the debts of a business"
+   ],
+   "a": 0,
+   "s": "a limited liability company: a business registered as a separate legal person whose owners liability is limited to their shares. The other options describe finance, unlimited liability, a cooperative society.",
+   "t": "Forms of business organisation and finance",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines working capital.",
+   "o": [
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied",
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit"
+   ],
+   "a": 1,
+   "s": "working capital: the excess of current assets over current liabilities available for the daily running of a business. The other options describe a bank overdraft, trade credit, accruals.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Time value of money, an annuity refers to",
+   "o": [
+    "the amount to which a present sum will grow after earning interest over a period",
+    "a series of equal payments made at regular intervals",
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the principle that money available now is worth more than the same amount available later"
+   ],
+   "a": 1,
+   "s": "an annuity: a series of equal payments made at regular intervals. The other options describe future value, the time value of money, present value.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Financial markets and institutions, a commercial bank refers to",
+   "o": [
+    "the market for short term funds and instruments maturing within one year",
+    "a financial institution that accepts deposits, grants loans and provides payment services",
+    "the market in which new securities are issued and sold for the first time",
+    "a licensed dealer who buys and sells securities on behalf of investors"
+   ],
+   "a": 1,
+   "s": "a commercial bank: a financial institution that accepts deposits, grants loans and provides payment services. The other options describe the money market, a stockbroker, the primary market.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of finance, the dividend decision refers to",
+   "o": [
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained",
+    "the process of planning, organising, directing and controlling the financial activities of an organisation",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the money and other resources invested in a business to generate returns"
+   ],
+   "a": 0,
+   "s": "the dividend decision: the decision about how much of a firm's profit should be paid out to owners and how much retained. The other options describe financial management, finance, capital.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "accruals is best described as",
+   "o": [
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once"
+   ],
+   "a": 2,
+   "s": "accruals: expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds. The other options describe debt factoring, finance, a bank overdraft.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains working capital.",
+   "o": [
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit"
+   ],
+   "a": 0,
+   "s": "working capital: the excess of current assets over current liabilities available for the daily running of a business. The other options describe trade credit, commercial paper, a bank overdraft.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Sources of short-term finance, commercial paper refers to",
+   "o": [
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds"
+   ],
+   "a": 1,
+   "s": "commercial paper: an unsecured short term promissory note issued by a large firm to raise money from investors. The other options describe a bank overdraft, accruals, working capital.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines accruals.",
+   "o": [
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied"
+   ],
+   "a": 2,
+   "s": "accruals: expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds. The other options describe trade credit, commercial paper, finance.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Forms of business organisation and finance, a sole proprietorship refers to",
+   "o": [
+    "a business registered as a separate legal person whose owners liability is limited to their shares",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "a business owned and controlled by one person who bears its risks and keeps its profits"
+   ],
+   "a": 3,
+   "s": "a sole proprietorship: a business owned and controlled by one person who bears its risks and keeps its profits. The other options describe finance, a limited liability company, a cooperative society.",
+   "t": "Forms of business organisation and finance",
+   "d": "medium"
+  },
+  {
+   "q": "the capital market, as used in engineering drawing, means",
+   "o": [
+    "the organised stock market in Nigeria where listed shares and bonds are traded",
+    "the market for short term funds and instruments maturing within one year",
+    "the market for long term funds, including shares and bonds",
+    "a licensed dealer who buys and sells securities on behalf of investors"
+   ],
+   "a": 2,
+   "s": "the capital market: the market for long term funds, including shares and bonds. The other options describe the Nigerian Exchange, the money market, a stockbroker.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "capital is best described as",
+   "o": [
+    "the objective of increasing the long term value of the owners investment in a firm",
+    "the decision about how a firm should raise the funds it needs",
+    "the money and other resources invested in a business to generate returns",
+    "the decision about which assets a firm should acquire and hold"
+   ],
+   "a": 2,
+   "s": "capital: the money and other resources invested in a business to generate returns. The other options describe wealth maximisation, the financing decision, the investment decision.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a public limited company?",
+   "o": [
+    "a business owned and controlled by one person who bears its risks and keeps its profits",
+    "a business registered as a separate legal person whose owners liability is limited to their shares",
+    "a member owned business that raises capital from members shares and serves their common needs",
+    "a company whose shares may be offered to the general public and traded on a stock exchange"
+   ],
+   "a": 3,
+   "s": "a public limited company: a company whose shares may be offered to the general public and traded on a stock exchange. The other options describe a sole proprietorship, a cooperative society, a limited liability company.",
+   "t": "Forms of business organisation and finance",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a debenture.",
+   "o": [
+    "a written acknowledgement of a long term loan to a company which carries fixed interest",
+    "money raised by issuing shares that carry ownership rights and a variable dividend",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "obtaining the use of an asset by paying rentals instead of buying it outright"
+   ],
+   "a": 0,
+   "s": "a debenture: a written acknowledgement of a long term loan to a company which carries fixed interest. The other options describe lease financing, ordinary share capital, preference shares.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains an annuity.",
+   "o": [
+    "a series of equal payments made at regular intervals",
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the process of finding the present value of a future cash flow"
+   ],
+   "a": 0,
+   "s": "an annuity: a series of equal payments made at regular intervals. The other options describe discounting, future value, the discount rate.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "accruals, as used in engineering drawing, means",
+   "o": [
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once"
+   ],
+   "a": 1,
+   "s": "accruals: expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds. The other options describe debt factoring, working capital, commercial paper.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "an annuity is best described as",
+   "o": [
+    "the amount to which a present sum will grow after earning interest over a period",
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the process of finding the present value of a future cash flow",
+    "a series of equal payments made at regular intervals"
+   ],
+   "a": 3,
+   "s": "an annuity: a series of equal payments made at regular intervals. The other options describe future value, discounting, present value.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the investment decision.",
+   "o": [
+    "the decision about which assets a firm should acquire and hold",
+    "the decision about how a firm should raise the funds it needs",
+    "the science and art of managing money, including how funds are raised, allocated and controlled",
+    "the decision about how much of a firm's profit should be paid out to owners and how much retained"
+   ],
+   "a": 0,
+   "s": "the investment decision: the decision about which assets a firm should acquire and hold. The other options describe finance, the financing decision, the dividend decision.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "a term loan is best described as",
+   "o": [
+    "obtaining the use of an asset by paying rentals instead of buying it outright",
+    "shares that carry a fixed rate of dividend paid before ordinary dividends",
+    "a loan advanced for a fixed period of more than one year, usually repayable in instalments",
+    "profits kept in the business instead of being distributed to owners"
+   ],
+   "a": 2,
+   "s": "a term loan: a loan advanced for a fixed period of more than one year, usually repayable in instalments. The other options describe retained earnings, preference shares, lease financing.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Time value of money, compounding refers to",
+   "o": [
+    "the current worth of a future sum after allowing for the interest it could have earned",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the principle that money available now is worth more than the same amount available later"
+   ],
+   "a": 1,
+   "s": "compounding: the process of calculating the future value of money by adding interest to principal and earning interest on that interest. The other options describe the discount rate, present value, the time value of money.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "future value, as used in engineering drawing, means",
+   "o": [
+    "a series of equal payments made at regular intervals",
+    "the process of calculating the future value of money by adding interest to principal and earning interest on that interest",
+    "the rate of interest used to convert future cash flows into their present value",
+    "the amount to which a present sum will grow after earning interest over a period"
+   ],
+   "a": 3,
+   "s": "future value: the amount to which a present sum will grow after earning interest over a period. The other options describe the discount rate, compounding, an annuity.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Sources of short-term finance, a bank overdraft refers to",
+   "o": [
+    "an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit",
+    "the excess of current assets over current liabilities available for the daily running of a business",
+    "an unsecured short term promissory note issued by a large firm to raise money from investors",
+    "the arrangement by which a supplier allows a buyer to pay later for goods supplied"
+   ],
+   "a": 0,
+   "s": "a bank overdraft: an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit. The other options describe working capital, commercial paper, trade credit.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the organised stock market in Nigeria where listed shares and bonds are traded”",
+   "o": [
+    "the money market",
+    "the Nigerian Exchange",
+    "the primary market",
+    "the secondary market"
+   ],
+   "a": 1,
+   "s": "the Nigerian Exchange: the organised stock market in Nigeria where listed shares and bonds are traded.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the science and art of managing money, including how funds are raised, allocated and controlled” describes which of the following?",
+   "o": [
+    "capital",
+    "finance",
+    "wealth maximisation",
+    "the investment decision"
+   ],
+   "a": 1,
+   "s": "finance: the science and art of managing money, including how funds are raised, allocated and controlled.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "“the organised stock market in Nigeria where listed shares and bonds are traded” is the definition of",
+   "o": [
+    "the secondary market",
+    "the Nigerian Exchange",
+    "a stockbroker",
+    "the money market"
+   ],
+   "a": 1,
+   "s": "the Nigerian Exchange: the organised stock market in Nigeria where listed shares and bonds are traded.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the objective of increasing the long term value of the owners investment in a firm” describes which of the following?",
+   "o": [
+    "the dividend decision",
+    "wealth maximisation",
+    "finance",
+    "capital"
+   ],
+   "a": 1,
+   "s": "wealth maximisation: the objective of increasing the long term value of the owners investment in a firm.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a series of equal payments made at regular intervals?",
+   "o": [
+    "compounding",
+    "an annuity",
+    "the discount rate",
+    "future value"
+   ],
+   "a": 1,
+   "s": "an annuity: a series of equal payments made at regular intervals.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the decision about how much of a firm's profit should be paid out to owners and how much retained”",
+   "o": [
+    "wealth maximisation",
+    "finance",
+    "the investment decision",
+    "the dividend decision"
+   ],
+   "a": 3,
+   "s": "the dividend decision: the decision about how much of a firm's profit should be paid out to owners and how much retained.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a licensed dealer who buys and sells securities on behalf of investors”",
+   "o": [
+    "the capital market",
+    "the primary market",
+    "the Nigerian Exchange",
+    "a stockbroker"
+   ],
+   "a": 3,
+   "s": "a stockbroker: a licensed dealer who buys and sells securities on behalf of investors.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an unsecured short term promissory note issued by a large firm to raise money from investors”",
+   "o": [
+    "commercial paper",
+    "accruals",
+    "trade credit",
+    "debt factoring"
+   ],
+   "a": 0,
+   "s": "commercial paper: an unsecured short term promissory note issued by a large firm to raise money from investors.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a company whose shares may be offered to the general public and traded on a stock exchange?",
+   "o": [
+    "a cooperative society",
+    "a sole proprietorship",
+    "a limited liability company",
+    "a public limited company"
+   ],
+   "a": 3,
+   "s": "a public limited company: a company whose shares may be offered to the general public and traded on a stock exchange.",
+   "t": "Forms of business organisation and finance",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once.",
+   "o": [
+    "commercial paper",
+    "working capital",
+    "debt factoring",
+    "finance"
+   ],
+   "a": 2,
+   "s": "debt factoring: the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit” describes which of the following?",
+   "o": [
+    "debt factoring",
+    "a bank overdraft",
+    "finance",
+    "commercial paper"
+   ],
+   "a": 1,
+   "s": "a bank overdraft: an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rate of interest used to convert future cash flows into their present value”",
+   "o": [
+    "the discount rate",
+    "compounding",
+    "present value",
+    "an annuity"
+   ],
+   "a": 0,
+   "s": "the discount rate: the rate of interest used to convert future cash flows into their present value.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit?",
+   "o": [
+    "debt factoring",
+    "a bank overdraft",
+    "trade credit",
+    "commercial paper"
+   ],
+   "a": 1,
+   "s": "a bank overdraft: an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a written acknowledgement of a long term loan to a company which carries fixed interest” describes which of the following?",
+   "o": [
+    "finance",
+    "a debenture",
+    "ordinary share capital",
+    "lease financing"
+   ],
+   "a": 1,
+   "s": "a debenture: a written acknowledgement of a long term loan to a company which carries fixed interest.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a financial institution that accepts deposits, grants loans and provides payment services?",
+   "o": [
+    "the capital market",
+    "the Nigerian Exchange",
+    "a commercial bank",
+    "the primary market"
+   ],
+   "a": 2,
+   "s": "a commercial bank: a financial institution that accepts deposits, grants loans and provides payment services.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "“the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once” is the definition of",
+   "o": [
+    "commercial paper",
+    "debt factoring",
+    "accruals",
+    "finance"
+   ],
+   "a": 1,
+   "s": "debt factoring: the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the market for short term funds and instruments maturing within one year”",
+   "o": [
+    "a commercial bank",
+    "the capital market",
+    "the money market",
+    "the primary market"
+   ],
+   "a": 2,
+   "s": "the money market: the market for short term funds and instruments maturing within one year.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the market in which new securities are issued and sold for the first time.",
+   "o": [
+    "a commercial bank",
+    "the money market",
+    "the primary market",
+    "the capital market"
+   ],
+   "a": 2,
+   "s": "the primary market: the market in which new securities are issued and sold for the first time.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds”",
+   "o": [
+    "a bank overdraft",
+    "working capital",
+    "debt factoring",
+    "accruals"
+   ],
+   "a": 3,
+   "s": "accruals: expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “obtaining the use of an asset by paying rentals instead of buying it outright”",
+   "o": [
+    "a term loan",
+    "lease financing",
+    "a debenture",
+    "preference shares"
+   ],
+   "a": 1,
+   "s": "lease financing: obtaining the use of an asset by paying rentals instead of buying it outright.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an unsecured short term promissory note issued by a large firm to raise money from investors.",
+   "o": [
+    "trade credit",
+    "debt factoring",
+    "accruals",
+    "commercial paper"
+   ],
+   "a": 3,
+   "s": "commercial paper: an unsecured short term promissory note issued by a large firm to raise money from investors.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "“the principle that money available now is worth more than the same amount available later” is the definition of",
+   "o": [
+    "the discount rate",
+    "future value",
+    "discounting",
+    "the time value of money"
+   ],
+   "a": 3,
+   "s": "the time value of money: the principle that money available now is worth more than the same amount available later.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a financial institution that accepts deposits, grants loans and provides payment services”",
+   "o": [
+    "the money market",
+    "the capital market",
+    "a commercial bank",
+    "a stockbroker"
+   ],
+   "a": 2,
+   "s": "a commercial bank: a financial institution that accepts deposits, grants loans and provides payment services.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a business owned by two or more persons who share its capital, profits and risks.",
+   "o": [
+    "a public limited company",
+    "a cooperative society",
+    "a partnership",
+    "a sole proprietorship"
+   ],
+   "a": 2,
+   "s": "a partnership: a business owned by two or more persons who share its capital, profits and risks.",
+   "t": "Forms of business organisation and finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the amount to which a present sum will grow after earning interest over a period”",
+   "o": [
+    "future value",
+    "compounding",
+    "present value",
+    "discounting"
+   ],
+   "a": 0,
+   "s": "future value: the amount to which a present sum will grow after earning interest over a period.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once”",
+   "o": [
+    "debt factoring",
+    "trade credit",
+    "a bank overdraft",
+    "finance"
+   ],
+   "a": 0,
+   "s": "debt factoring: the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the money and other resources invested in a business to generate returns.",
+   "o": [
+    "capital",
+    "the dividend decision",
+    "the financing decision",
+    "wealth maximisation"
+   ],
+   "a": 0,
+   "s": "capital: the money and other resources invested in a business to generate returns.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the decision about how much of a firm's profit should be paid out to owners and how much retained.",
+   "o": [
+    "financial management",
+    "the dividend decision",
+    "capital",
+    "the financing decision"
+   ],
+   "a": 1,
+   "s": "the dividend decision: the decision about how much of a firm's profit should be paid out to owners and how much retained.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a loan advanced for a fixed period of more than one year, usually repayable in instalments”",
+   "o": [
+    "preference shares",
+    "ordinary share capital",
+    "a term loan",
+    "finance"
+   ],
+   "a": 2,
+   "s": "a term loan: a loan advanced for a fixed period of more than one year, usually repayable in instalments.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the position in which the owners personal property may be used to settle the debts of a business” describes which of the following?",
+   "o": [
+    "a partnership",
+    "a sole proprietorship",
+    "a cooperative society",
+    "unlimited liability"
+   ],
+   "a": 3,
+   "s": "unlimited liability: the position in which the owners personal property may be used to settle the debts of a business.",
+   "t": "Forms of business organisation and finance",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the amount to which a present sum will grow after earning interest over a period” describes which of the following?",
+   "o": [
+    "the time value of money",
+    "discounting",
+    "the discount rate",
+    "future value"
+   ],
+   "a": 3,
+   "s": "future value: the amount to which a present sum will grow after earning interest over a period.",
+   "t": "Time value of money",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once?",
+   "o": [
+    "commercial paper",
+    "debt factoring",
+    "trade credit",
+    "a bank overdraft"
+   ],
+   "a": 1,
+   "s": "debt factoring: the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "“the objective of increasing the long term value of the owners investment in a firm” is the definition of",
+   "o": [
+    "the investment decision",
+    "the financing decision",
+    "wealth maximisation",
+    "capital"
+   ],
+   "a": 2,
+   "s": "wealth maximisation: the objective of increasing the long term value of the owners investment in a firm.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "“a licensed dealer who buys and sells securities on behalf of investors” is the definition of",
+   "o": [
+    "the secondary market",
+    "a commercial bank",
+    "the capital market",
+    "a stockbroker"
+   ],
+   "a": 3,
+   "s": "a stockbroker: a licensed dealer who buys and sells securities on behalf of investors.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the market in which new securities are issued and sold for the first time”",
+   "o": [
+    "the Nigerian Exchange",
+    "a stockbroker",
+    "the primary market",
+    "a commercial bank"
+   ],
+   "a": 2,
+   "s": "the primary market: the market in which new securities are issued and sold for the first time.",
+   "t": "Financial markets and institutions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement by which a supplier allows a buyer to pay later for goods supplied”",
+   "o": [
+    "trade credit",
+    "a bank overdraft",
+    "commercial paper",
+    "finance"
+   ],
+   "a": 0,
+   "s": "trade credit: the arrangement by which a supplier allows a buyer to pay later for goods supplied.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “shares that carry a fixed rate of dividend paid before ordinary dividends”",
+   "o": [
+    "a term loan",
+    "preference shares",
+    "lease financing",
+    "retained earnings"
+   ],
+   "a": 1,
+   "s": "preference shares: shares that carry a fixed rate of dividend paid before ordinary dividends.",
+   "t": "Sources of long-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the science and art of managing money, including how funds are raised, allocated and controlled”",
+   "o": [
+    "the investment decision",
+    "the dividend decision",
+    "financial management",
+    "finance"
+   ],
+   "a": 3,
+   "s": "finance: the science and art of managing money, including how funds are raised, allocated and controlled.",
+   "t": "Meaning and scope of finance",
+   "d": "medium"
+  },
+  {
+   "q": "“the arrangement by which a supplier allows a buyer to pay later for goods supplied” is the definition of",
+   "o": [
+    "a bank overdraft",
+    "commercial paper",
+    "trade credit",
+    "accruals"
+   ],
+   "a": 2,
+   "s": "trade credit: the arrangement by which a supplier allows a buyer to pay later for goods supplied.",
+   "t": "Sources of short-term finance",
+   "d": "medium"
+  },
+  {
+   "q": "“a written acknowledgement of a long term loan to a company which carries fixed interest” is the definition of",
+   "o": [
+    "retained earnings",
+    "preference shares",
+    "a debenture",
+    "lease financing"
+   ],
+   "a": 2,
+   "s": "a debenture: a written acknowledgement of a long term loan to a company which carries fixed interest.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement by which a supplier allows a buyer to pay later for goods supplied?",
+   "o": [
+    "working capital",
+    "a bank overdraft",
+    "commercial paper",
+    "trade credit"
+   ],
+   "a": 3,
+   "s": "trade credit: the arrangement by which a supplier allows a buyer to pay later for goods supplied.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a business registered as a separate legal person whose owners liability is limited to their shares?",
+   "o": [
+    "a limited liability company",
+    "unlimited liability",
+    "finance",
+    "a sole proprietorship"
+   ],
+   "a": 0,
+   "s": "a limited liability company: a business registered as a separate legal person whose owners liability is limited to their shares.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“a business registered as a separate legal person whose owners liability is limited to their shares” is the definition of",
+   "o": [
+    "finance",
+    "a partnership",
+    "unlimited liability",
+    "a limited liability company"
+   ],
+   "a": 3,
+   "s": "a limited liability company: a business registered as a separate legal person whose owners liability is limited to their shares.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the market for short term funds and instruments maturing within one year?",
+   "o": [
+    "a commercial bank",
+    "a stockbroker",
+    "the capital market",
+    "the money market"
+   ],
+   "a": 3,
+   "s": "the money market: the market for short term funds and instruments maturing within one year.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a business owned and controlled by one person who bears its risks and keeps its profits” describes which of the following?",
+   "o": [
+    "a public limited company",
+    "a partnership",
+    "a sole proprietorship",
+    "finance"
+   ],
+   "a": 2,
+   "s": "a sole proprietorship: a business owned and controlled by one person who bears its risks and keeps its profits.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process of finding the present value of a future cash flow.",
+   "o": [
+    "discounting",
+    "an annuity",
+    "present value",
+    "the discount rate"
+   ],
+   "a": 0,
+   "s": "discounting: the process of finding the present value of a future cash flow.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the money and other resources invested in a business to generate returns?",
+   "o": [
+    "the financing decision",
+    "wealth maximisation",
+    "financial management",
+    "capital"
+   ],
+   "a": 3,
+   "s": "capital: the money and other resources invested in a business to generate returns.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a series of equal payments made at regular intervals”",
+   "o": [
+    "discounting",
+    "an annuity",
+    "present value",
+    "the discount rate"
+   ],
+   "a": 1,
+   "s": "an annuity: a series of equal payments made at regular intervals.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a written acknowledgement of a long term loan to a company which carries fixed interest.",
+   "o": [
+    "lease financing",
+    "a debenture",
+    "preference shares",
+    "a term loan"
+   ],
+   "a": 1,
+   "s": "a debenture: a written acknowledgement of a long term loan to a company which carries fixed interest.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a business owned by two or more persons who share its capital, profits and risks”",
+   "o": [
+    "a limited liability company",
+    "unlimited liability",
+    "a partnership",
+    "a public limited company"
+   ],
+   "a": 2,
+   "s": "a partnership: a business owned by two or more persons who share its capital, profits and risks.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the excess of current assets over current liabilities available for the daily running of a business.",
+   "o": [
+    "finance",
+    "commercial paper",
+    "a bank overdraft",
+    "working capital"
+   ],
+   "a": 3,
+   "s": "working capital: the excess of current assets over current liabilities available for the daily running of a business.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“the amount to which a present sum will grow after earning interest over a period” is the definition of",
+   "o": [
+    "future value",
+    "discounting",
+    "the time value of money",
+    "present value"
+   ],
+   "a": 0,
+   "s": "future value: the amount to which a present sum will grow after earning interest over a period.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of planning, organising, directing and controlling the financial activities of an organisation?",
+   "o": [
+    "finance",
+    "the dividend decision",
+    "the financing decision",
+    "financial management"
+   ],
+   "a": 3,
+   "s": "financial management: the process of planning, organising, directing and controlling the financial activities of an organisation.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“the excess of current assets over current liabilities available for the daily running of a business” is the definition of",
+   "o": [
+    "debt factoring",
+    "accruals",
+    "trade credit",
+    "working capital"
+   ],
+   "a": 3,
+   "s": "working capital: the excess of current assets over current liabilities available for the daily running of a business.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a series of equal payments made at regular intervals.",
+   "o": [
+    "an annuity",
+    "compounding",
+    "future value",
+    "present value"
+   ],
+   "a": 0,
+   "s": "an annuity: a series of equal payments made at regular intervals.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of calculating the future value of money by adding interest to principal and earning interest on that interest” describes which of the following?",
+   "o": [
+    "an annuity",
+    "compounding",
+    "present value",
+    "the time value of money"
+   ],
+   "a": 1,
+   "s": "compounding: the process of calculating the future value of money by adding interest to principal and earning interest on that interest.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “money raised by issuing shares that carry ownership rights and a variable dividend” describes which of the following?",
+   "o": [
+    "finance",
+    "preference shares",
+    "ordinary share capital",
+    "a term loan"
+   ],
+   "a": 2,
+   "s": "ordinary share capital: money raised by issuing shares that carry ownership rights and a variable dividend.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the science and art of managing money, including how funds are raised, allocated and controlled.",
+   "o": [
+    "finance",
+    "wealth maximisation",
+    "the financing decision",
+    "the dividend decision"
+   ],
+   "a": 0,
+   "s": "finance: the science and art of managing money, including how funds are raised, allocated and controlled.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the market in which new securities are issued and sold for the first time” describes which of the following?",
+   "o": [
+    "the secondary market",
+    "the primary market",
+    "a commercial bank",
+    "the Nigerian Exchange"
+   ],
+   "a": 1,
+   "s": "the primary market: the market in which new securities are issued and sold for the first time.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the objective of increasing the long term value of the owners investment in a firm.",
+   "o": [
+    "the dividend decision",
+    "finance",
+    "capital",
+    "wealth maximisation"
+   ],
+   "a": 3,
+   "s": "wealth maximisation: the objective of increasing the long term value of the owners investment in a firm.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the arrangement by which a supplier allows a buyer to pay later for goods supplied” describes which of the following?",
+   "o": [
+    "a bank overdraft",
+    "accruals",
+    "working capital",
+    "trade credit"
+   ],
+   "a": 3,
+   "s": "trade credit: the arrangement by which a supplier allows a buyer to pay later for goods supplied.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the position in which the owners personal property may be used to settle the debts of a business?",
+   "o": [
+    "unlimited liability",
+    "a public limited company",
+    "a partnership",
+    "a limited liability company"
+   ],
+   "a": 0,
+   "s": "unlimited liability: the position in which the owners personal property may be used to settle the debts of a business.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a written acknowledgement of a long term loan to a company which carries fixed interest”",
+   "o": [
+    "retained earnings",
+    "preference shares",
+    "a debenture",
+    "lease financing"
+   ],
+   "a": 2,
+   "s": "a debenture: a written acknowledgement of a long term loan to a company which carries fixed interest.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of finding the present value of a future cash flow?",
+   "o": [
+    "present value",
+    "discounting",
+    "compounding",
+    "an annuity"
+   ],
+   "a": 1,
+   "s": "discounting: the process of finding the present value of a future cash flow.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of finding the present value of a future cash flow” describes which of the following?",
+   "o": [
+    "present value",
+    "discounting",
+    "future value",
+    "compounding"
+   ],
+   "a": 1,
+   "s": "discounting: the process of finding the present value of a future cash flow.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once” describes which of the following?",
+   "o": [
+    "commercial paper",
+    "accruals",
+    "debt factoring",
+    "finance"
+   ],
+   "a": 2,
+   "s": "debt factoring: the sale of a firm's accounts receivable to a specialist at a discount in order to obtain cash at once.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of planning, organising, directing and controlling the financial activities of an organisation”",
+   "o": [
+    "the investment decision",
+    "financial management",
+    "wealth maximisation",
+    "finance"
+   ],
+   "a": 1,
+   "s": "financial management: the process of planning, organising, directing and controlling the financial activities of an organisation.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as profits kept in the business instead of being distributed to owners.",
+   "o": [
+    "lease financing",
+    "finance",
+    "retained earnings",
+    "a term loan"
+   ],
+   "a": 2,
+   "s": "retained earnings: profits kept in the business instead of being distributed to owners.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the current worth of a future sum after allowing for the interest it could have earned?",
+   "o": [
+    "discounting",
+    "future value",
+    "compounding",
+    "present value"
+   ],
+   "a": 3,
+   "s": "present value: the current worth of a future sum after allowing for the interest it could have earned.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the current worth of a future sum after allowing for the interest it could have earned” describes which of the following?",
+   "o": [
+    "compounding",
+    "future value",
+    "present value",
+    "discounting"
+   ],
+   "a": 2,
+   "s": "present value: the current worth of a future sum after allowing for the interest it could have earned.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the position in which the owners personal property may be used to settle the debts of a business”",
+   "o": [
+    "finance",
+    "a cooperative society",
+    "unlimited liability",
+    "a partnership"
+   ],
+   "a": 2,
+   "s": "unlimited liability: the position in which the owners personal property may be used to settle the debts of a business.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“profits kept in the business instead of being distributed to owners” is the definition of",
+   "o": [
+    "a term loan",
+    "a debenture",
+    "retained earnings",
+    "preference shares"
+   ],
+   "a": 2,
+   "s": "retained earnings: profits kept in the business instead of being distributed to owners.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the decision about which assets a firm should acquire and hold”",
+   "o": [
+    "capital",
+    "the investment decision",
+    "wealth maximisation",
+    "the dividend decision"
+   ],
+   "a": 1,
+   "s": "the investment decision: the decision about which assets a firm should acquire and hold.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“the market in which new securities are issued and sold for the first time” is the definition of",
+   "o": [
+    "the capital market",
+    "the primary market",
+    "a commercial bank",
+    "the Nigerian Exchange"
+   ],
+   "a": 1,
+   "s": "the primary market: the market in which new securities are issued and sold for the first time.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the market in which new securities are issued and sold for the first time?",
+   "o": [
+    "the primary market",
+    "the money market",
+    "a commercial bank",
+    "the secondary market"
+   ],
+   "a": 0,
+   "s": "the primary market: the market in which new securities are issued and sold for the first time.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "“money raised by issuing shares that carry ownership rights and a variable dividend” is the definition of",
+   "o": [
+    "finance",
+    "ordinary share capital",
+    "preference shares",
+    "a term loan"
+   ],
+   "a": 1,
+   "s": "ordinary share capital: money raised by issuing shares that carry ownership rights and a variable dividend.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of calculating the future value of money by adding interest to principal and earning interest on that interest”",
+   "o": [
+    "future value",
+    "compounding",
+    "present value",
+    "the time value of money"
+   ],
+   "a": 1,
+   "s": "compounding: the process of calculating the future value of money by adding interest to principal and earning interest on that interest.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means shares that carry a fixed rate of dividend paid before ordinary dividends?",
+   "o": [
+    "preference shares",
+    "lease financing",
+    "finance",
+    "a term loan"
+   ],
+   "a": 0,
+   "s": "preference shares: shares that carry a fixed rate of dividend paid before ordinary dividends.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a business registered as a separate legal person whose owners liability is limited to their shares.",
+   "o": [
+    "unlimited liability",
+    "a cooperative society",
+    "a sole proprietorship",
+    "a limited liability company"
+   ],
+   "a": 3,
+   "s": "a limited liability company: a business registered as a separate legal person whose owners liability is limited to their shares.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“the market for long term funds, including shares and bonds” is the definition of",
+   "o": [
+    "the primary market",
+    "the secondary market",
+    "the money market",
+    "the capital market"
+   ],
+   "a": 3,
+   "s": "the capital market: the market for long term funds, including shares and bonds.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the market for short term funds and instruments maturing within one year” describes which of the following?",
+   "o": [
+    "a stockbroker",
+    "the secondary market",
+    "the money market",
+    "the Nigerian Exchange"
+   ],
+   "a": 2,
+   "s": "the money market: the market for short term funds and instruments maturing within one year.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the principle that money available now is worth more than the same amount available later” describes which of the following?",
+   "o": [
+    "present value",
+    "the discount rate",
+    "future value",
+    "the time value of money"
+   ],
+   "a": 3,
+   "s": "the time value of money: the principle that money available now is worth more than the same amount available later.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a financial institution that accepts deposits, grants loans and provides payment services.",
+   "o": [
+    "the money market",
+    "a commercial bank",
+    "the secondary market",
+    "a stockbroker"
+   ],
+   "a": 1,
+   "s": "a commercial bank: a financial institution that accepts deposits, grants loans and provides payment services.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the principle that money available now is worth more than the same amount available later.",
+   "o": [
+    "compounding",
+    "the time value of money",
+    "the discount rate",
+    "an annuity"
+   ],
+   "a": 1,
+   "s": "the time value of money: the principle that money available now is worth more than the same amount available later.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a loan advanced for a fixed period of more than one year, usually repayable in instalments.",
+   "o": [
+    "ordinary share capital",
+    "a term loan",
+    "a debenture",
+    "finance"
+   ],
+   "a": 1,
+   "s": "a term loan: a loan advanced for a fixed period of more than one year, usually repayable in instalments.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the market for long term funds, including shares and bonds” describes which of the following?",
+   "o": [
+    "the secondary market",
+    "the capital market",
+    "the Nigerian Exchange",
+    "the primary market"
+   ],
+   "a": 1,
+   "s": "the capital market: the market for long term funds, including shares and bonds.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the rate of interest used to convert future cash flows into their present value.",
+   "o": [
+    "the discount rate",
+    "future value",
+    "present value",
+    "compounding"
+   ],
+   "a": 0,
+   "s": "the discount rate: the rate of interest used to convert future cash flows into their present value.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process of calculating the future value of money by adding interest to principal and earning interest on that interest” is the definition of",
+   "o": [
+    "present value",
+    "an annuity",
+    "the discount rate",
+    "compounding"
+   ],
+   "a": 3,
+   "s": "compounding: the process of calculating the future value of money by adding interest to principal and earning interest on that interest.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds” describes which of the following?",
+   "o": [
+    "finance",
+    "a bank overdraft",
+    "accruals",
+    "commercial paper"
+   ],
+   "a": 2,
+   "s": "accruals: expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“a business owned and controlled by one person who bears its risks and keeps its profits” is the definition of",
+   "o": [
+    "unlimited liability",
+    "a partnership",
+    "a sole proprietorship",
+    "a limited liability company"
+   ],
+   "a": 2,
+   "s": "a sole proprietorship: a business owned and controlled by one person who bears its risks and keeps its profits.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the decision about how much of a firm's profit should be paid out to owners and how much retained?",
+   "o": [
+    "the financing decision",
+    "wealth maximisation",
+    "the dividend decision",
+    "finance"
+   ],
+   "a": 2,
+   "s": "the dividend decision: the decision about how much of a firm's profit should be paid out to owners and how much retained.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit” is the definition of",
+   "o": [
+    "a bank overdraft",
+    "trade credit",
+    "finance",
+    "commercial paper"
+   ],
+   "a": 0,
+   "s": "a bank overdraft: an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the excess of current assets over current liabilities available for the daily running of a business?",
+   "o": [
+    "debt factoring",
+    "a bank overdraft",
+    "accruals",
+    "working capital"
+   ],
+   "a": 3,
+   "s": "working capital: the excess of current assets over current liabilities available for the daily running of a business.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a business registered as a separate legal person whose owners liability is limited to their shares” describes which of the following?",
+   "o": [
+    "unlimited liability",
+    "a limited liability company",
+    "finance",
+    "a partnership"
+   ],
+   "a": 1,
+   "s": "a limited liability company: a business registered as a separate legal person whose owners liability is limited to their shares.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a business owned and controlled by one person who bears its risks and keeps its profits”",
+   "o": [
+    "a limited liability company",
+    "a sole proprietorship",
+    "a public limited company",
+    "finance"
+   ],
+   "a": 1,
+   "s": "a sole proprietorship: a business owned and controlled by one person who bears its risks and keeps its profits.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“the rate of interest used to convert future cash flows into their present value” is the definition of",
+   "o": [
+    "the discount rate",
+    "the time value of money",
+    "compounding",
+    "present value"
+   ],
+   "a": 0,
+   "s": "the discount rate: the rate of interest used to convert future cash flows into their present value.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a business owned by two or more persons who share its capital, profits and risks” describes which of the following?",
+   "o": [
+    "finance",
+    "a limited liability company",
+    "a partnership",
+    "a public limited company"
+   ],
+   "a": 2,
+   "s": "a partnership: a business owned by two or more persons who share its capital, profits and risks.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means money raised by issuing shares that carry ownership rights and a variable dividend?",
+   "o": [
+    "a term loan",
+    "a debenture",
+    "ordinary share capital",
+    "preference shares"
+   ],
+   "a": 2,
+   "s": "ordinary share capital: money raised by issuing shares that carry ownership rights and a variable dividend.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the market for short term funds and instruments maturing within one year.",
+   "o": [
+    "the capital market",
+    "the money market",
+    "the secondary market",
+    "a stockbroker"
+   ],
+   "a": 1,
+   "s": "the money market: the market for short term funds and instruments maturing within one year.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the market in which existing securities are bought and sold among investors” describes which of the following?",
+   "o": [
+    "a commercial bank",
+    "the capital market",
+    "the secondary market",
+    "the money market"
+   ],
+   "a": 2,
+   "s": "the secondary market: the market in which existing securities are bought and sold among investors.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds?",
+   "o": [
+    "working capital",
+    "commercial paper",
+    "a bank overdraft",
+    "accruals"
+   ],
+   "a": 3,
+   "s": "accruals: expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds.",
+   "t": "Sources of short-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “profits kept in the business instead of being distributed to owners”",
+   "o": [
+    "finance",
+    "lease financing",
+    "a debenture",
+    "retained earnings"
+   ],
+   "a": 3,
+   "s": "retained earnings: profits kept in the business instead of being distributed to owners.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of planning, organising, directing and controlling the financial activities of an organisation” describes which of the following?",
+   "o": [
+    "financial management",
+    "wealth maximisation",
+    "the financing decision",
+    "the dividend decision"
+   ],
+   "a": 0,
+   "s": "financial management: the process of planning, organising, directing and controlling the financial activities of an organisation.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the market in which existing securities are bought and sold among investors?",
+   "o": [
+    "the secondary market",
+    "the capital market",
+    "the Nigerian Exchange",
+    "a commercial bank"
+   ],
+   "a": 0,
+   "s": "the secondary market: the market in which existing securities are bought and sold among investors.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the current worth of a future sum after allowing for the interest it could have earned” is the definition of",
+   "o": [
+    "future value",
+    "present value",
+    "discounting",
+    "the discount rate"
+   ],
+   "a": 1,
+   "s": "present value: the current worth of a future sum after allowing for the interest it could have earned.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a series of equal payments made at regular intervals” describes which of the following?",
+   "o": [
+    "the time value of money",
+    "discounting",
+    "an annuity",
+    "compounding"
+   ],
+   "a": 2,
+   "s": "an annuity: a series of equal payments made at regular intervals.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of calculating the future value of money by adding interest to principal and earning interest on that interest?",
+   "o": [
+    "compounding",
+    "the discount rate",
+    "the time value of money",
+    "discounting"
+   ],
+   "a": 0,
+   "s": "compounding: the process of calculating the future value of money by adding interest to principal and earning interest on that interest.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “shares that carry a fixed rate of dividend paid before ordinary dividends” describes which of the following?",
+   "o": [
+    "preference shares",
+    "a term loan",
+    "finance",
+    "retained earnings"
+   ],
+   "a": 0,
+   "s": "preference shares: shares that carry a fixed rate of dividend paid before ordinary dividends.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as money raised by issuing shares that carry ownership rights and a variable dividend.",
+   "o": [
+    "a term loan",
+    "a debenture",
+    "lease financing",
+    "ordinary share capital"
+   ],
+   "a": 3,
+   "s": "ordinary share capital: money raised by issuing shares that carry ownership rights and a variable dividend.",
+   "t": "Sources of long-term finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the principle that money available now is worth more than the same amount available later”",
+   "o": [
+    "discounting",
+    "the time value of money",
+    "future value",
+    "present value"
+   ],
+   "a": 1,
+   "s": "the time value of money: the principle that money available now is worth more than the same amount available later.",
+   "t": "Time value of money",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the organised stock market in Nigeria where listed shares and bonds are traded.",
+   "o": [
+    "the capital market",
+    "the Nigerian Exchange",
+    "the secondary market",
+    "the primary market"
+   ],
+   "a": 1,
+   "s": "the Nigerian Exchange: the organised stock market in Nigeria where listed shares and bonds are traded.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the objective of increasing the long term value of the owners investment in a firm?",
+   "o": [
+    "wealth maximisation",
+    "the investment decision",
+    "the dividend decision",
+    "finance"
+   ],
+   "a": 0,
+   "s": "wealth maximisation: the objective of increasing the long term value of the owners investment in a firm.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the money and other resources invested in a business to generate returns”",
+   "o": [
+    "wealth maximisation",
+    "financial management",
+    "finance",
+    "capital"
+   ],
+   "a": 3,
+   "s": "capital: the money and other resources invested in a business to generate returns.",
+   "t": "Meaning and scope of finance",
+   "d": "difficult"
+  },
+  {
+   "q": "“a member owned business that raises capital from members shares and serves their common needs” is the definition of",
+   "o": [
+    "finance",
+    "a sole proprietorship",
+    "a limited liability company",
+    "a cooperative society"
+   ],
+   "a": 3,
+   "s": "a cooperative society: a member owned business that raises capital from members shares and serves their common needs.",
+   "t": "Forms of business organisation and finance",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a financial institution that accepts deposits, grants loans and provides payment services” describes which of the following?",
+   "o": [
+    "the Nigerian Exchange",
+    "the money market",
+    "the primary market",
+    "a commercial bank"
+   ],
+   "a": 3,
+   "s": "a commercial bank: a financial institution that accepts deposits, grants loans and provides payment services.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a licensed dealer who buys and sells securities on behalf of investors” describes which of the following?",
+   "o": [
+    "the capital market",
+    "a commercial bank",
+    "a stockbroker",
+    "the primary market"
+   ],
+   "a": 2,
+   "s": "a stockbroker: a licensed dealer who buys and sells securities on behalf of investors.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "“a financial institution that accepts deposits, grants loans and provides payment services” is the definition of",
+   "o": [
+    "the secondary market",
+    "the primary market",
+    "a stockbroker",
+    "a commercial bank"
+   ],
+   "a": 3,
+   "s": "a commercial bank: a financial institution that accepts deposits, grants loans and provides payment services.",
+   "t": "Financial markets and institutions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the decision about which assets a firm should acquire and hold?",
+   "o": [
+    "financial management",
+    "the investment decision",
+    "finance",
+    "the dividend decision"
+   ],
+   "a": 1,
+   "s": "the investment decision: the decision about which assets a firm should acquire and hold.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the decision about how a firm should raise the funds it needs” is the definition of",
+   "o": [
+    "wealth maximisation",
+    "finance",
+    "the financing decision",
+    "financial management"
+   ],
+   "a": 2,
+   "s": "the financing decision: the decision about how a firm should raise the funds it needs.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a business owned by two or more persons who share its capital, profits and risks?",
+   "o": [
+    "finance",
+    "unlimited liability",
+    "a partnership",
+    "a public limited company"
+   ],
+   "a": 2,
+   "s": "a partnership: a business owned by two or more persons who share its capital, profits and risks.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the market for long term funds, including shares and bonds.",
+   "o": [
+    "a stockbroker",
+    "the capital market",
+    "the Nigerian Exchange",
+    "the primary market"
+   ],
+   "a": 1,
+   "s": "the capital market: the market for long term funds, including shares and bonds.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds.",
+   "o": [
+    "accruals",
+    "finance",
+    "commercial paper",
+    "working capital"
+   ],
+   "a": 0,
+   "s": "accruals: expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the current worth of a future sum after allowing for the interest it could have earned”",
+   "o": [
+    "future value",
+    "discounting",
+    "compounding",
+    "present value"
+   ],
+   "a": 3,
+   "s": "present value: the current worth of a future sum after allowing for the interest it could have earned.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a company whose shares may be offered to the general public and traded on a stock exchange” is the definition of",
+   "o": [
+    "a public limited company",
+    "unlimited liability",
+    "a limited liability company",
+    "finance"
+   ],
+   "a": 0,
+   "s": "a public limited company: a company whose shares may be offered to the general public and traded on a stock exchange.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a company whose shares may be offered to the general public and traded on a stock exchange.",
+   "o": [
+    "a partnership",
+    "a sole proprietorship",
+    "a public limited company",
+    "unlimited liability"
+   ],
+   "a": 2,
+   "s": "a public limited company: a company whose shares may be offered to the general public and traded on a stock exchange.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the process of finding the present value of a future cash flow” is the definition of",
+   "o": [
+    "present value",
+    "discounting",
+    "compounding",
+    "the discount rate"
+   ],
+   "a": 1,
+   "s": "discounting: the process of finding the present value of a future cash flow.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the amount to which a present sum will grow after earning interest over a period?",
+   "o": [
+    "discounting",
+    "an annuity",
+    "future value",
+    "present value"
+   ],
+   "a": 2,
+   "s": "future value: the amount to which a present sum will grow after earning interest over a period.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an unsecured short term promissory note issued by a large firm to raise money from investors” is the definition of",
+   "o": [
+    "a bank overdraft",
+    "debt factoring",
+    "commercial paper",
+    "trade credit"
+   ],
+   "a": 2,
+   "s": "commercial paper: an unsecured short term promissory note issued by a large firm to raise money from investors.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an unsecured short term promissory note issued by a large firm to raise money from investors?",
+   "o": [
+    "commercial paper",
+    "accruals",
+    "trade credit",
+    "debt factoring"
+   ],
+   "a": 0,
+   "s": "commercial paper: an unsecured short term promissory note issued by a large firm to raise money from investors.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the science and art of managing money, including how funds are raised, allocated and controlled?",
+   "o": [
+    "the investment decision",
+    "financial management",
+    "finance",
+    "the dividend decision"
+   ],
+   "a": 2,
+   "s": "finance: the science and art of managing money, including how funds are raised, allocated and controlled.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the market in which existing securities are bought and sold among investors”",
+   "o": [
+    "the primary market",
+    "a stockbroker",
+    "the money market",
+    "the secondary market"
+   ],
+   "a": 3,
+   "s": "the secondary market: the market in which existing securities are bought and sold among investors.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a business owned and controlled by one person who bears its risks and keeps its profits?",
+   "o": [
+    "a partnership",
+    "a limited liability company",
+    "a public limited company",
+    "a sole proprietorship"
+   ],
+   "a": 3,
+   "s": "a sole proprietorship: a business owned and controlled by one person who bears its risks and keeps its profits.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the process of planning, organising, directing and controlling the financial activities of an organisation” is the definition of",
+   "o": [
+    "wealth maximisation",
+    "financial management",
+    "capital",
+    "the financing decision"
+   ],
+   "a": 1,
+   "s": "financial management: the process of planning, organising, directing and controlling the financial activities of an organisation.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the current worth of a future sum after allowing for the interest it could have earned.",
+   "o": [
+    "the discount rate",
+    "present value",
+    "an annuity",
+    "discounting"
+   ],
+   "a": 1,
+   "s": "present value: the current worth of a future sum after allowing for the interest it could have earned.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the market for short term funds and instruments maturing within one year” is the definition of",
+   "o": [
+    "the capital market",
+    "the Nigerian Exchange",
+    "a commercial bank",
+    "the money market"
+   ],
+   "a": 3,
+   "s": "the money market: the market for short term funds and instruments maturing within one year.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “profits kept in the business instead of being distributed to owners” describes which of the following?",
+   "o": [
+    "a term loan",
+    "preference shares",
+    "ordinary share capital",
+    "retained earnings"
+   ],
+   "a": 3,
+   "s": "retained earnings: profits kept in the business instead of being distributed to owners.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the money and other resources invested in a business to generate returns” is the definition of",
+   "o": [
+    "finance",
+    "the financing decision",
+    "the dividend decision",
+    "capital"
+   ],
+   "a": 3,
+   "s": "capital: the money and other resources invested in a business to generate returns.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a loan advanced for a fixed period of more than one year, usually repayable in instalments” is the definition of",
+   "o": [
+    "lease financing",
+    "retained earnings",
+    "finance",
+    "a term loan"
+   ],
+   "a": 3,
+   "s": "a term loan: a loan advanced for a fixed period of more than one year, usually repayable in instalments.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a business registered as a separate legal person whose owners liability is limited to their shares”",
+   "o": [
+    "a sole proprietorship",
+    "unlimited liability",
+    "a cooperative society",
+    "a limited liability company"
+   ],
+   "a": 3,
+   "s": "a limited liability company: a business registered as a separate legal person whose owners liability is limited to their shares.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement by which a supplier allows a buyer to pay later for goods supplied.",
+   "o": [
+    "working capital",
+    "accruals",
+    "a bank overdraft",
+    "trade credit"
+   ],
+   "a": 3,
+   "s": "trade credit: the arrangement by which a supplier allows a buyer to pay later for goods supplied.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the science and art of managing money, including how funds are raised, allocated and controlled” is the definition of",
+   "o": [
+    "capital",
+    "finance",
+    "financial management",
+    "the dividend decision"
+   ],
+   "a": 1,
+   "s": "finance: the science and art of managing money, including how funds are raised, allocated and controlled.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a loan advanced for a fixed period of more than one year, usually repayable in instalments” describes which of the following?",
+   "o": [
+    "lease financing",
+    "a term loan",
+    "preference shares",
+    "ordinary share capital"
+   ],
+   "a": 1,
+   "s": "a term loan: a loan advanced for a fixed period of more than one year, usually repayable in instalments.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the position in which the owners personal property may be used to settle the debts of a business” is the definition of",
+   "o": [
+    "unlimited liability",
+    "a public limited company",
+    "a cooperative society",
+    "a partnership"
+   ],
+   "a": 0,
+   "s": "unlimited liability: the position in which the owners personal property may be used to settle the debts of a business.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a company whose shares may be offered to the general public and traded on a stock exchange” describes which of the following?",
+   "o": [
+    "a public limited company",
+    "a sole proprietorship",
+    "a limited liability company",
+    "a cooperative society"
+   ],
+   "a": 0,
+   "s": "a public limited company: a company whose shares may be offered to the general public and traded on a stock exchange.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the principle that money available now is worth more than the same amount available later?",
+   "o": [
+    "the discount rate",
+    "the time value of money",
+    "compounding",
+    "future value"
+   ],
+   "a": 1,
+   "s": "the time value of money: the principle that money available now is worth more than the same amount available later.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the organised stock market in Nigeria where listed shares and bonds are traded” describes which of the following?",
+   "o": [
+    "a stockbroker",
+    "the Nigerian Exchange",
+    "the money market",
+    "the capital market"
+   ],
+   "a": 1,
+   "s": "the Nigerian Exchange: the organised stock market in Nigeria where listed shares and bonds are traded.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a member owned business that raises capital from members shares and serves their common needs”",
+   "o": [
+    "a limited liability company",
+    "a cooperative society",
+    "finance",
+    "a sole proprietorship"
+   ],
+   "a": 1,
+   "s": "a cooperative society: a member owned business that raises capital from members shares and serves their common needs.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the rate of interest used to convert future cash flows into their present value?",
+   "o": [
+    "present value",
+    "an annuity",
+    "future value",
+    "the discount rate"
+   ],
+   "a": 3,
+   "s": "the discount rate: the rate of interest used to convert future cash flows into their present value.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the decision about how much of a firm's profit should be paid out to owners and how much retained” describes which of the following?",
+   "o": [
+    "the dividend decision",
+    "the financing decision",
+    "wealth maximisation",
+    "finance"
+   ],
+   "a": 0,
+   "s": "the dividend decision: the decision about how much of a firm's profit should be paid out to owners and how much retained.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the excess of current assets over current liabilities available for the daily running of a business”",
+   "o": [
+    "a bank overdraft",
+    "accruals",
+    "trade credit",
+    "working capital"
+   ],
+   "a": 3,
+   "s": "working capital: the excess of current assets over current liabilities available for the daily running of a business.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the excess of current assets over current liabilities available for the daily running of a business” describes which of the following?",
+   "o": [
+    "finance",
+    "a bank overdraft",
+    "working capital",
+    "commercial paper"
+   ],
+   "a": 2,
+   "s": "working capital: the excess of current assets over current liabilities available for the daily running of a business.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a business owned by two or more persons who share its capital, profits and risks” is the definition of",
+   "o": [
+    "finance",
+    "a public limited company",
+    "a limited liability company",
+    "a partnership"
+   ],
+   "a": 3,
+   "s": "a partnership: a business owned by two or more persons who share its capital, profits and risks.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the money and other resources invested in a business to generate returns” describes which of the following?",
+   "o": [
+    "financial management",
+    "the investment decision",
+    "capital",
+    "the financing decision"
+   ],
+   "a": 2,
+   "s": "capital: the money and other resources invested in a business to generate returns.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the market for long term funds, including shares and bonds?",
+   "o": [
+    "a commercial bank",
+    "the secondary market",
+    "the money market",
+    "the capital market"
+   ],
+   "a": 3,
+   "s": "the capital market: the market for long term funds, including shares and bonds.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a licensed dealer who buys and sells securities on behalf of investors.",
+   "o": [
+    "the primary market",
+    "the secondary market",
+    "the capital market",
+    "a stockbroker"
+   ],
+   "a": 3,
+   "s": "a stockbroker: a licensed dealer who buys and sells securities on behalf of investors.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the decision about how a firm should raise the funds it needs?",
+   "o": [
+    "the financing decision",
+    "the investment decision",
+    "financial management",
+    "finance"
+   ],
+   "a": 0,
+   "s": "the financing decision: the decision about how a firm should raise the funds it needs.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the process of calculating the future value of money by adding interest to principal and earning interest on that interest.",
+   "o": [
+    "the discount rate",
+    "compounding",
+    "future value",
+    "discounting"
+   ],
+   "a": 1,
+   "s": "compounding: the process of calculating the future value of money by adding interest to principal and earning interest on that interest.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the decision about how much of a firm's profit should be paid out to owners and how much retained” is the definition of",
+   "o": [
+    "the dividend decision",
+    "financial management",
+    "capital",
+    "the financing decision"
+   ],
+   "a": 0,
+   "s": "the dividend decision: the decision about how much of a firm's profit should be paid out to owners and how much retained.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an unsecured short term promissory note issued by a large firm to raise money from investors” describes which of the following?",
+   "o": [
+    "trade credit",
+    "working capital",
+    "a bank overdraft",
+    "commercial paper"
+   ],
+   "a": 3,
+   "s": "commercial paper: an unsecured short term promissory note issued by a large firm to raise money from investors.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the rate of interest used to convert future cash flows into their present value” describes which of the following?",
+   "o": [
+    "the discount rate",
+    "the time value of money",
+    "future value",
+    "compounding"
+   ],
+   "a": 0,
+   "s": "the discount rate: the rate of interest used to convert future cash flows into their present value.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the decision about how a firm should raise the funds it needs”",
+   "o": [
+    "wealth maximisation",
+    "the investment decision",
+    "the financing decision",
+    "financial management"
+   ],
+   "a": 2,
+   "s": "the financing decision: the decision about how a firm should raise the funds it needs.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means profits kept in the business instead of being distributed to owners?",
+   "o": [
+    "lease financing",
+    "retained earnings",
+    "a term loan",
+    "preference shares"
+   ],
+   "a": 1,
+   "s": "retained earnings: profits kept in the business instead of being distributed to owners.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a business owned and controlled by one person who bears its risks and keeps its profits.",
+   "o": [
+    "a public limited company",
+    "a cooperative society",
+    "a sole proprietorship",
+    "unlimited liability"
+   ],
+   "a": 2,
+   "s": "a sole proprietorship: a business owned and controlled by one person who bears its risks and keeps its profits.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a member owned business that raises capital from members shares and serves their common needs?",
+   "o": [
+    "a sole proprietorship",
+    "a limited liability company",
+    "a cooperative society",
+    "unlimited liability"
+   ],
+   "a": 2,
+   "s": "a cooperative society: a member owned business that raises capital from members shares and serves their common needs.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “obtaining the use of an asset by paying rentals instead of buying it outright” describes which of the following?",
+   "o": [
+    "a term loan",
+    "ordinary share capital",
+    "retained earnings",
+    "lease financing"
+   ],
+   "a": 3,
+   "s": "lease financing: obtaining the use of an asset by paying rentals instead of buying it outright.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a member owned business that raises capital from members shares and serves their common needs” describes which of the following?",
+   "o": [
+    "a cooperative society",
+    "a sole proprietorship",
+    "a public limited company",
+    "finance"
+   ],
+   "a": 0,
+   "s": "a cooperative society: a member owned business that raises capital from members shares and serves their common needs.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the amount to which a present sum will grow after earning interest over a period.",
+   "o": [
+    "the discount rate",
+    "future value",
+    "discounting",
+    "compounding"
+   ],
+   "a": 1,
+   "s": "future value: the amount to which a present sum will grow after earning interest over a period.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as obtaining the use of an asset by paying rentals instead of buying it outright.",
+   "o": [
+    "a term loan",
+    "preference shares",
+    "finance",
+    "lease financing"
+   ],
+   "a": 3,
+   "s": "lease financing: obtaining the use of an asset by paying rentals instead of buying it outright.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the decision about which assets a firm should acquire and hold” describes which of the following?",
+   "o": [
+    "capital",
+    "the investment decision",
+    "the dividend decision",
+    "wealth maximisation"
+   ],
+   "a": 1,
+   "s": "the investment decision: the decision about which assets a firm should acquire and hold.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the decision about how a firm should raise the funds it needs” describes which of the following?",
+   "o": [
+    "financial management",
+    "capital",
+    "the financing decision",
+    "wealth maximisation"
+   ],
+   "a": 2,
+   "s": "the financing decision: the decision about how a firm should raise the funds it needs.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the position in which the owners personal property may be used to settle the debts of a business.",
+   "o": [
+    "a sole proprietorship",
+    "a limited liability company",
+    "unlimited liability",
+    "a cooperative society"
+   ],
+   "a": 2,
+   "s": "unlimited liability: the position in which the owners personal property may be used to settle the debts of a business.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a licensed dealer who buys and sells securities on behalf of investors?",
+   "o": [
+    "the capital market",
+    "the Nigerian Exchange",
+    "a commercial bank",
+    "a stockbroker"
+   ],
+   "a": 3,
+   "s": "a stockbroker: a licensed dealer who buys and sells securities on behalf of investors.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a written acknowledgement of a long term loan to a company which carries fixed interest?",
+   "o": [
+    "finance",
+    "ordinary share capital",
+    "a debenture",
+    "retained earnings"
+   ],
+   "a": 2,
+   "s": "a debenture: a written acknowledgement of a long term loan to a company which carries fixed interest.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “money raised by issuing shares that carry ownership rights and a variable dividend”",
+   "o": [
+    "lease financing",
+    "ordinary share capital",
+    "retained earnings",
+    "a debenture"
+   ],
+   "a": 1,
+   "s": "ordinary share capital: money raised by issuing shares that carry ownership rights and a variable dividend.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a series of equal payments made at regular intervals” is the definition of",
+   "o": [
+    "discounting",
+    "compounding",
+    "the time value of money",
+    "an annuity"
+   ],
+   "a": 3,
+   "s": "an annuity: a series of equal payments made at regular intervals.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the market for long term funds, including shares and bonds”",
+   "o": [
+    "the capital market",
+    "the Nigerian Exchange",
+    "the money market",
+    "a stockbroker"
+   ],
+   "a": 0,
+   "s": "the capital market: the market for long term funds, including shares and bonds.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the decision about how a firm should raise the funds it needs.",
+   "o": [
+    "finance",
+    "wealth maximisation",
+    "the financing decision",
+    "the investment decision"
+   ],
+   "a": 2,
+   "s": "the financing decision: the decision about how a firm should raise the funds it needs.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the process of planning, organising, directing and controlling the financial activities of an organisation.",
+   "o": [
+    "finance",
+    "the investment decision",
+    "the financing decision",
+    "financial management"
+   ],
+   "a": 3,
+   "s": "financial management: the process of planning, organising, directing and controlling the financial activities of an organisation.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the organised stock market in Nigeria where listed shares and bonds are traded?",
+   "o": [
+    "the primary market",
+    "the Nigerian Exchange",
+    "the capital market",
+    "the money market"
+   ],
+   "a": 1,
+   "s": "the Nigerian Exchange: the organised stock market in Nigeria where listed shares and bonds are traded.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means obtaining the use of an asset by paying rentals instead of buying it outright?",
+   "o": [
+    "ordinary share capital",
+    "preference shares",
+    "lease financing",
+    "a term loan"
+   ],
+   "a": 2,
+   "s": "lease financing: obtaining the use of an asset by paying rentals instead of buying it outright.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as shares that carry a fixed rate of dividend paid before ordinary dividends.",
+   "o": [
+    "preference shares",
+    "a debenture",
+    "ordinary share capital",
+    "finance"
+   ],
+   "a": 0,
+   "s": "preference shares: shares that carry a fixed rate of dividend paid before ordinary dividends.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds” is the definition of",
+   "o": [
+    "finance",
+    "debt factoring",
+    "accruals",
+    "a bank overdraft"
+   ],
+   "a": 2,
+   "s": "accruals: expenses that have been incurred but not yet paid, which provide a spontaneous source of short term funds.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the decision about which assets a firm should acquire and hold.",
+   "o": [
+    "the investment decision",
+    "wealth maximisation",
+    "the financing decision",
+    "financial management"
+   ],
+   "a": 0,
+   "s": "the investment decision: the decision about which assets a firm should acquire and hold.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a loan advanced for a fixed period of more than one year, usually repayable in instalments?",
+   "o": [
+    "a term loan",
+    "retained earnings",
+    "finance",
+    "lease financing"
+   ],
+   "a": 0,
+   "s": "a term loan: a loan advanced for a fixed period of more than one year, usually repayable in instalments.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the market in which existing securities are bought and sold among investors” is the definition of",
+   "o": [
+    "the primary market",
+    "the secondary market",
+    "the Nigerian Exchange",
+    "a stockbroker"
+   ],
+   "a": 1,
+   "s": "the secondary market: the market in which existing securities are bought and sold among investors.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the objective of increasing the long term value of the owners investment in a firm”",
+   "o": [
+    "the dividend decision",
+    "finance",
+    "wealth maximisation",
+    "the financing decision"
+   ],
+   "a": 2,
+   "s": "wealth maximisation: the objective of increasing the long term value of the owners investment in a firm.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the decision about which assets a firm should acquire and hold” is the definition of",
+   "o": [
+    "the investment decision",
+    "the dividend decision",
+    "capital",
+    "finance"
+   ],
+   "a": 0,
+   "s": "the investment decision: the decision about which assets a firm should acquire and hold.",
+   "t": "Meaning and scope of finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of finding the present value of a future cash flow”",
+   "o": [
+    "discounting",
+    "compounding",
+    "future value",
+    "present value"
+   ],
+   "a": 0,
+   "s": "discounting: the process of finding the present value of a future cash flow.",
+   "t": "Time value of money",
+   "d": "very difficult"
+  },
+  {
+   "q": "“shares that carry a fixed rate of dividend paid before ordinary dividends” is the definition of",
+   "o": [
+    "ordinary share capital",
+    "preference shares",
+    "a debenture",
+    "lease financing"
+   ],
+   "a": 1,
+   "s": "preference shares: shares that carry a fixed rate of dividend paid before ordinary dividends.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a company whose shares may be offered to the general public and traded on a stock exchange”",
+   "o": [
+    "a partnership",
+    "a cooperative society",
+    "a public limited company",
+    "a limited liability company"
+   ],
+   "a": 2,
+   "s": "a public limited company: a company whose shares may be offered to the general public and traded on a stock exchange.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the market in which existing securities are bought and sold among investors.",
+   "o": [
+    "a commercial bank",
+    "the secondary market",
+    "the money market",
+    "a stockbroker"
+   ],
+   "a": 1,
+   "s": "the secondary market: the market in which existing securities are bought and sold among investors.",
+   "t": "Financial markets and institutions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit.",
+   "o": [
+    "trade credit",
+    "commercial paper",
+    "debt factoring",
+    "a bank overdraft"
+   ],
+   "a": 3,
+   "s": "a bank overdraft: an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit”",
+   "o": [
+    "a bank overdraft",
+    "trade credit",
+    "accruals",
+    "debt factoring"
+   ],
+   "a": 0,
+   "s": "a bank overdraft: an arrangement allowing a customer to draw more than the balance in a current account up to an agreed limit.",
+   "t": "Sources of short-term finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a member owned business that raises capital from members shares and serves their common needs.",
+   "o": [
+    "a cooperative society",
+    "unlimited liability",
+    "finance",
+    "a partnership"
+   ],
+   "a": 0,
+   "s": "a cooperative society: a member owned business that raises capital from members shares and serves their common needs.",
+   "t": "Forms of business organisation and finance",
+   "d": "very difficult"
+  },
+  {
+   "q": "“obtaining the use of an asset by paying rentals instead of buying it outright” is the definition of",
+   "o": [
+    "ordinary share capital",
+    "preference shares",
+    "finance",
+    "lease financing"
+   ],
+   "a": 3,
+   "s": "lease financing: obtaining the use of an asset by paying rentals instead of buying it outright.",
+   "t": "Sources of long-term finance",
+   "d": "very difficult"
+  }
+ ]
+}
