@@ -1,0 +1,4597 @@
+{
+ "code": "MSE 101",
+ "title": "Frontiers in Materials Science and Engineering",
+ "count": 352,
+ "tiers": {
+  "simple": 88,
+  "medium": 88,
+  "difficult": 88,
+  "very difficult": 88
+ },
+ "topics": [
+  "Meaning and scope of materials science",
+  "Classification of engineering materials",
+  "Atomic structure and bonding",
+  "Crystal structure and defects",
+  "Mechanical properties of materials",
+  "Frontiers: nanomaterials and smart materials"
+ ],
+ "items": [
+  {
+   "q": "In the study of Classification of engineering materials, ceramics refers to",
+   "o": [
+    "materials built from long chain molecules, including plastics and rubbers",
+    "a metal made by melting two or more elements together to improve properties",
+    "the study of the structure, properties, processing and performance of materials",
+    "inorganic non metallic materials that are hard, brittle and heat resistant"
+   ],
+   "a": 3,
+   "s": "ceramics: inorganic non metallic materials that are hard, brittle and heat resistant. The other options describe materials science, polymers, an alloy.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "graphene is best described as",
+   "o": [
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour",
+    "a material that changes its properties in response to an outside stimulus",
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "an alloy that returns to a set shape when heated"
+   ],
+   "a": 2,
+   "s": "graphene: a single layer of carbon atoms arranged in a honeycomb lattice. The other options describe a shape memory alloy, a carbon nanotube, a smart material.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Atomic structure and bonding, an atom refers to",
+   "o": [
+    "the smallest unit of an element that keeps its chemical properties",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the region around a nucleus occupied by electrons of similar energy"
+   ],
+   "a": 0,
+   "s": "an atom: the smallest unit of an element that keeps its chemical properties. The other options describe an electron shell, metallic bonding, secondary bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes covalent bonding?",
+   "o": [
+    "the smallest unit of an element that keeps its chemical properties",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the sharing of electrons between atoms",
+    "the region around a nucleus occupied by electrons of similar energy"
+   ],
+   "a": 2,
+   "s": "covalent bonding: the sharing of electrons between atoms. The other options describe an atom, secondary bonding, an electron shell.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "semiconductors is best described as",
+   "o": [
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "materials whose ability to conduct electricity lies between metals and insulators",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "a metal made by melting two or more elements together to improve properties"
+   ],
+   "a": 1,
+   "s": "semiconductors: materials whose ability to conduct electricity lies between metals and insulators. The other options describe metals, composites, an alloy.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "ultimate tensile strength is best described as",
+   "o": [
+    "the tendency of a material to break with little deformation",
+    "the greatest stress a material can carry before breaking",
+    "the change in dimension of a material divided by its original dimension",
+    "the internal force per unit area within a material"
+   ],
+   "a": 1,
+   "s": "ultimate tensile strength: the greatest stress a material can carry before breaking. The other options describe brittleness, stress, strain.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Classification of engineering materials, metals refers to",
+   "o": [
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "materials built from long chain molecules, including plastics and rubbers"
+   ],
+   "a": 0,
+   "s": "metals: materials of metallic elements that conduct heat and electricity and are strong and ductile. The other options describe polymers, composites, ceramics.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Atomic structure and bonding, ionic bonding refers to",
+   "o": [
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the region around a nucleus occupied by electrons of similar energy",
+    "the smallest unit of an element that keeps its chemical properties"
+   ],
+   "a": 0,
+   "s": "ionic bonding: the attraction between oppositely charged ions formed by transfer of electrons. The other options describe secondary bonding, an electron shell, an atom.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains performance of a material.",
+   "o": [
+    "how well a material carries out its intended function in service",
+    "a substance with properties that make it useful in making things",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "the study of the structure, properties, processing and performance of materials"
+   ],
+   "a": 0,
+   "s": "performance of a material: how well a material carries out its intended function in service. The other options describe a material, metals, materials science.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines stress.",
+   "o": [
+    "the change in dimension of a material divided by its original dimension",
+    "the internal force per unit area within a material",
+    "the stress at which a material begins to deform permanently",
+    "the ratio of stress to strain in the region where a material returns to shape"
+   ],
+   "a": 1,
+   "s": "stress: the internal force per unit area within a material. The other options describe the elastic modulus, yield strength, strain.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes metals?",
+   "o": [
+    "the study of the structure, properties, processing and performance of materials",
+    "materials built from long chain molecules, including plastics and rubbers",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "a metal made by melting two or more elements together to improve properties"
+   ],
+   "a": 2,
+   "s": "metals: materials of metallic elements that conduct heat and electricity and are strong and ductile. The other options describe an alloy, materials science, polymers.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "yield strength is best described as",
+   "o": [
+    "the change in dimension of a material divided by its original dimension",
+    "the ratio of stress to strain in the region where a material returns to shape",
+    "the ability of a material to stretch into wire without breaking",
+    "the stress at which a material begins to deform permanently"
+   ],
+   "a": 3,
+   "s": "yield strength: the stress at which a material begins to deform permanently. The other options describe strain, ductility, the elastic modulus.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Frontiers: nanomaterials and smart materials, a carbon nanotube refers to",
+   "o": [
+    "an alloy that returns to a set shape when heated",
+    "a material designed to work in contact with living tissue",
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour",
+    "a single layer of carbon atoms arranged in a honeycomb lattice"
+   ],
+   "a": 2,
+   "s": "a carbon nanotube: a rolled sheet of carbon atoms with exceptional strength and electrical behaviour. The other options describe a biomaterial, graphene, a shape memory alloy.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes valence electrons?",
+   "o": [
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the outermost electrons that take part in bonding",
+    "the smallest unit of an element that keeps its chemical properties"
+   ],
+   "a": 2,
+   "s": "valence electrons: the outermost electrons that take part in bonding. The other options describe secondary bonding, an atom, metallic bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Frontiers: nanomaterials and smart materials, a nanomaterial refers to",
+   "o": [
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "a material with at least one dimension on the scale of one to a hundred nanometres",
+    "a material designed to work in contact with living tissue",
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour"
+   ],
+   "a": 1,
+   "s": "a nanomaterial: a material with at least one dimension on the scale of one to a hundred nanometres. The other options describe graphene, a biomaterial, a carbon nanotube.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "fatigue, as used in engineering drawing, means",
+   "o": [
+    "the greatest stress a material can carry before breaking",
+    "the ability of a material to stretch into wire without breaking",
+    "the stress at which a material begins to deform permanently",
+    "failure of a material after repeated cycles of stress below its strength"
+   ],
+   "a": 3,
+   "s": "fatigue: failure of a material after repeated cycles of stress below its strength. The other options describe ductility, yield strength, ultimate tensile strength.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes composites?",
+   "o": [
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "the study of the structure, properties, processing and performance of materials",
+    "a metal made by melting two or more elements together to improve properties",
+    "materials whose ability to conduct electricity lies between metals and insulators"
+   ],
+   "a": 0,
+   "s": "composites: materials made by combining two or more distinct materials to gain the strengths of both. The other options describe materials science, semiconductors, an alloy.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "an electron shell, as used in engineering drawing, means",
+   "o": [
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the sharing of electrons between atoms",
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the region around a nucleus occupied by electrons of similar energy"
+   ],
+   "a": 3,
+   "s": "an electron shell: the region around a nucleus occupied by electrons of similar energy. The other options describe metallic bonding, covalent bonding, secondary bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a smart material.",
+   "o": [
+    "an alloy that returns to a set shape when heated",
+    "a material that produces an electric charge when stressed",
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "a material that changes its properties in response to an outside stimulus"
+   ],
+   "a": 3,
+   "s": "a smart material: a material that changes its properties in response to an outside stimulus. The other options describe a shape memory alloy, a piezoelectric material, graphene.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains toughness.",
+   "o": [
+    "the stress at which a material begins to deform permanently",
+    "the internal force per unit area within a material",
+    "the energy a material absorbs before fracture",
+    "the ability of a material to stretch into wire without breaking"
+   ],
+   "a": 2,
+   "s": "toughness: the energy a material absorbs before fracture. The other options describe yield strength, ductility, stress.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "an electron shell is best described as",
+   "o": [
+    "the region around a nucleus occupied by electrons of similar energy",
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "weak attraction such as van der Waals forces that holds molecules together"
+   ],
+   "a": 0,
+   "s": "an electron shell: the region around a nucleus occupied by electrons of similar energy. The other options describe ionic bonding, metallic bonding, secondary bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "polymers, as used in engineering drawing, means",
+   "o": [
+    "materials built from long chain molecules, including plastics and rubbers",
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "the study of the structure, properties, processing and performance of materials",
+    "inorganic non metallic materials that are hard, brittle and heat resistant"
+   ],
+   "a": 0,
+   "s": "polymers: materials built from long chain molecules, including plastics and rubbers. The other options describe ceramics, composites, materials science.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "a dislocation, as used in engineering drawing, means",
+   "o": [
+    "a missing or displaced atom at a single lattice position",
+    "the smallest repeating block that builds the whole crystal",
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "the surface where crystals of different orientation meet in a metal"
+   ],
+   "a": 2,
+   "s": "a dislocation: a line defect in the lattice that allows crystals to deform without breaking. The other options describe a unit cell, a grain boundary, a point defect.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "a unit cell, as used in engineering drawing, means",
+   "o": [
+    "the regular repeating arrangement of atoms in a solid",
+    "a lattice with atoms at the corners and one in the centre of the unit cell",
+    "the smallest repeating block that builds the whole crystal",
+    "a missing or displaced atom at a single lattice position"
+   ],
+   "a": 2,
+   "s": "a unit cell: the smallest repeating block that builds the whole crystal. The other options describe a point defect, a body centred cubic structure, a crystal lattice.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains graphene.",
+   "o": [
+    "an alloy that returns to a set shape when heated",
+    "a material with at least one dimension on the scale of one to a hundred nanometres",
+    "a material that produces an electric charge when stressed",
+    "a single layer of carbon atoms arranged in a honeycomb lattice"
+   ],
+   "a": 3,
+   "s": "graphene: a single layer of carbon atoms arranged in a honeycomb lattice. The other options describe a nanomaterial, a piezoelectric material, a shape memory alloy.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "an atom, as used in engineering drawing, means",
+   "o": [
+    "the smallest unit of an element that keeps its chemical properties",
+    "the region around a nucleus occupied by electrons of similar energy",
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "the attraction between positive metal ions and a sea of delocalised electrons"
+   ],
+   "a": 0,
+   "s": "an atom: the smallest unit of an element that keeps its chemical properties. The other options describe metallic bonding, an electron shell, ionic bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "ductility, as used in engineering drawing, means",
+   "o": [
+    "the stress at which a material begins to deform permanently",
+    "the ability of a material to stretch into wire without breaking",
+    "the tendency of a material to break with little deformation",
+    "the greatest stress a material can carry before breaking"
+   ],
+   "a": 1,
+   "s": "ductility: the ability of a material to stretch into wire without breaking. The other options describe ultimate tensile strength, brittleness, yield strength.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the elastic modulus.",
+   "o": [
+    "the ability of a material to stretch into wire without breaking",
+    "the change in dimension of a material divided by its original dimension",
+    "the ratio of stress to strain in the region where a material returns to shape",
+    "the greatest stress a material can carry before breaking"
+   ],
+   "a": 2,
+   "s": "the elastic modulus: the ratio of stress to strain in the region where a material returns to shape. The other options describe ductility, strain, ultimate tensile strength.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "the structure property relationship is best described as",
+   "o": [
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "how well a material carries out its intended function in service",
+    "the link between a material's internal arrangement and the behaviour it shows",
+    "the steps by which a raw material is turned into a finished component"
+   ],
+   "a": 2,
+   "s": "the structure property relationship: the link between a material's internal arrangement and the behaviour it shows. The other options describe metals, performance of a material, processing.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "a point defect is best described as",
+   "o": [
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "the smallest repeating block that builds the whole crystal",
+    "a missing or displaced atom at a single lattice position",
+    "a lattice with atoms at the corners and one in the centre of the unit cell"
+   ],
+   "a": 2,
+   "s": "a point defect: a missing or displaced atom at a single lattice position. The other options describe a body centred cubic structure, a unit cell, a dislocation.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "toughness, as used in engineering drawing, means",
+   "o": [
+    "the ability of a material to stretch into wire without breaking",
+    "the change in dimension of a material divided by its original dimension",
+    "the greatest stress a material can carry before breaking",
+    "the energy a material absorbs before fracture"
+   ],
+   "a": 3,
+   "s": "toughness: the energy a material absorbs before fracture. The other options describe strain, ductility, ultimate tensile strength.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Crystal structure and defects, a crystal lattice refers to",
+   "o": [
+    "the surface where crystals of different orientation meet in a metal",
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "a missing or displaced atom at a single lattice position",
+    "the regular repeating arrangement of atoms in a solid"
+   ],
+   "a": 3,
+   "s": "a crystal lattice: the regular repeating arrangement of atoms in a solid. The other options describe a point defect, a grain boundary, a face centred cubic structure.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains valence electrons.",
+   "o": [
+    "the outermost electrons that take part in bonding",
+    "the smallest unit of an element that keeps its chemical properties",
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "the region around a nucleus occupied by electrons of similar energy"
+   ],
+   "a": 0,
+   "s": "valence electrons: the outermost electrons that take part in bonding. The other options describe an atom, ionic bonding, an electron shell.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of materials science, materials science refers to",
+   "o": [
+    "the design and selection of materials for useful applications",
+    "the link between a material's internal arrangement and the behaviour it shows",
+    "a substance with properties that make it useful in making things",
+    "the study of the structure, properties, processing and performance of materials"
+   ],
+   "a": 3,
+   "s": "materials science: the study of the structure, properties, processing and performance of materials. The other options describe a material, the structure property relationship, materials engineering.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains semiconductors.",
+   "o": [
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "materials whose ability to conduct electricity lies between metals and insulators",
+    "a metal made by melting two or more elements together to improve properties"
+   ],
+   "a": 2,
+   "s": "semiconductors: materials whose ability to conduct electricity lies between metals and insulators. The other options describe ceramics, composites, an alloy.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains stress.",
+   "o": [
+    "the internal force per unit area within a material",
+    "the greatest stress a material can carry before breaking",
+    "the tendency of a material to break with little deformation",
+    "the ratio of stress to strain in the region where a material returns to shape"
+   ],
+   "a": 0,
+   "s": "stress: the internal force per unit area within a material. The other options describe the elastic modulus, ultimate tensile strength, brittleness.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "materials science, as used in engineering drawing, means",
+   "o": [
+    "the link between a material's internal arrangement and the behaviour it shows",
+    "a substance with properties that make it useful in making things",
+    "the study of the structure, properties, processing and performance of materials",
+    "the design and selection of materials for useful applications"
+   ],
+   "a": 2,
+   "s": "materials science: the study of the structure, properties, processing and performance of materials. The other options describe the structure property relationship, a material, materials engineering.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a smart material?",
+   "o": [
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour",
+    "an alloy that returns to a set shape when heated",
+    "a material that produces an electric charge when stressed",
+    "a material that changes its properties in response to an outside stimulus"
+   ],
+   "a": 3,
+   "s": "a smart material: a material that changes its properties in response to an outside stimulus. The other options describe a piezoelectric material, a carbon nanotube, a shape memory alloy.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "performance of a material, as used in engineering drawing, means",
+   "o": [
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "how well a material carries out its intended function in service",
+    "the study of the structure, properties, processing and performance of materials",
+    "a substance with properties that make it useful in making things"
+   ],
+   "a": 1,
+   "s": "performance of a material: how well a material carries out its intended function in service. The other options describe metals, materials science, a material.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines ultimate tensile strength.",
+   "o": [
+    "the tendency of a material to break with little deformation",
+    "the internal force per unit area within a material",
+    "the greatest stress a material can carry before breaking",
+    "the ability of a material to stretch into wire without breaking"
+   ],
+   "a": 2,
+   "s": "ultimate tensile strength: the greatest stress a material can carry before breaking. The other options describe stress, ductility, brittleness.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "metallic bonding is best described as",
+   "o": [
+    "the outermost electrons that take part in bonding",
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the attraction between oppositely charged ions formed by transfer of electrons"
+   ],
+   "a": 1,
+   "s": "metallic bonding: the attraction between positive metal ions and a sea of delocalised electrons. The other options describe secondary bonding, ionic bonding, valence electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "metallic bonding, as used in engineering drawing, means",
+   "o": [
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the outermost electrons that take part in bonding",
+    "the smallest unit of an element that keeps its chemical properties"
+   ],
+   "a": 1,
+   "s": "metallic bonding: the attraction between positive metal ions and a sea of delocalised electrons. The other options describe an atom, valence electrons, ionic bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "performance of a material is best described as",
+   "o": [
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "the design and selection of materials for useful applications",
+    "how well a material carries out its intended function in service",
+    "the steps by which a raw material is turned into a finished component"
+   ],
+   "a": 2,
+   "s": "performance of a material: how well a material carries out its intended function in service. The other options describe materials engineering, processing, metals.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a crystal lattice?",
+   "o": [
+    "the regular repeating arrangement of atoms in a solid",
+    "a missing or displaced atom at a single lattice position",
+    "the smallest repeating block that builds the whole crystal",
+    "a line defect in the lattice that allows crystals to deform without breaking"
+   ],
+   "a": 0,
+   "s": "a crystal lattice: the regular repeating arrangement of atoms in a solid. The other options describe a point defect, a unit cell, a dislocation.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "secondary bonding is best described as",
+   "o": [
+    "the outermost electrons that take part in bonding",
+    "the region around a nucleus occupied by electrons of similar energy",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the sharing of electrons between atoms"
+   ],
+   "a": 2,
+   "s": "secondary bonding: weak attraction such as van der Waals forces that holds molecules together. The other options describe covalent bonding, valence electrons, an electron shell.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "an atom is best described as",
+   "o": [
+    "the smallest unit of an element that keeps its chemical properties",
+    "the sharing of electrons between atoms",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the outermost electrons that take part in bonding"
+   ],
+   "a": 0,
+   "s": "an atom: the smallest unit of an element that keeps its chemical properties. The other options describe covalent bonding, valence electrons, secondary bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Atomic structure and bonding, metallic bonding refers to",
+   "o": [
+    "the sharing of electrons between atoms",
+    "the region around a nucleus occupied by electrons of similar energy",
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the smallest unit of an element that keeps its chemical properties"
+   ],
+   "a": 2,
+   "s": "metallic bonding: the attraction between positive metal ions and a sea of delocalised electrons. The other options describe an electron shell, covalent bonding, an atom.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines processing.",
+   "o": [
+    "the steps by which a raw material is turned into a finished component",
+    "how well a material carries out its intended function in service",
+    "the study of the structure, properties, processing and performance of materials",
+    "a substance with properties that make it useful in making things"
+   ],
+   "a": 0,
+   "s": "processing: the steps by which a raw material is turned into a finished component. The other options describe materials science, performance of a material, a material.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Crystal structure and defects, a face centred cubic structure refers to",
+   "o": [
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "the smallest repeating block that builds the whole crystal",
+    "the regular repeating arrangement of atoms in a solid",
+    "the surface where crystals of different orientation meet in a metal"
+   ],
+   "a": 0,
+   "s": "a face centred cubic structure: a lattice with atoms at the corners and face centres of the unit cell. The other options describe a unit cell, a grain boundary, a crystal lattice.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "the structure property relationship, as used in engineering drawing, means",
+   "o": [
+    "a substance with properties that make it useful in making things",
+    "the link between a material's internal arrangement and the behaviour it shows",
+    "the design and selection of materials for useful applications",
+    "the study of the structure, properties, processing and performance of materials"
+   ],
+   "a": 1,
+   "s": "the structure property relationship: the link between a material's internal arrangement and the behaviour it shows. The other options describe materials science, materials engineering, a material.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "a carbon nanotube, as used in engineering drawing, means",
+   "o": [
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "an alloy that returns to a set shape when heated",
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour",
+    "a material that changes its properties in response to an outside stimulus"
+   ],
+   "a": 2,
+   "s": "a carbon nanotube: a rolled sheet of carbon atoms with exceptional strength and electrical behaviour. The other options describe graphene, a smart material, a shape memory alloy.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes materials engineering?",
+   "o": [
+    "the study of the structure, properties, processing and performance of materials",
+    "how well a material carries out its intended function in service",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "the design and selection of materials for useful applications"
+   ],
+   "a": 3,
+   "s": "materials engineering: the design and selection of materials for useful applications. The other options describe performance of a material, metals, materials science.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an alloy.",
+   "o": [
+    "a metal made by melting two or more elements together to improve properties",
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "materials whose ability to conduct electricity lies between metals and insulators"
+   ],
+   "a": 0,
+   "s": "an alloy: a metal made by melting two or more elements together to improve properties. The other options describe metals, semiconductors, ceramics.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines strain.",
+   "o": [
+    "the greatest stress a material can carry before breaking",
+    "the change in dimension of a material divided by its original dimension",
+    "the tendency of a material to break with little deformation",
+    "the internal force per unit area within a material"
+   ],
+   "a": 1,
+   "s": "strain: the change in dimension of a material divided by its original dimension. The other options describe ultimate tensile strength, brittleness, stress.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains materials engineering.",
+   "o": [
+    "the steps by which a raw material is turned into a finished component",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "the design and selection of materials for useful applications",
+    "how well a material carries out its intended function in service"
+   ],
+   "a": 2,
+   "s": "materials engineering: the design and selection of materials for useful applications. The other options describe processing, metals, performance of a material.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a grain boundary?",
+   "o": [
+    "the regular repeating arrangement of atoms in a solid",
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "the surface where crystals of different orientation meet in a metal",
+    "a lattice with atoms at the corners and face centres of the unit cell"
+   ],
+   "a": 2,
+   "s": "a grain boundary: the surface where crystals of different orientation meet in a metal. The other options describe a crystal lattice, a dislocation, a face centred cubic structure.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an alloy?",
+   "o": [
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "materials built from long chain molecules, including plastics and rubbers",
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "a metal made by melting two or more elements together to improve properties"
+   ],
+   "a": 3,
+   "s": "an alloy: a metal made by melting two or more elements together to improve properties. The other options describe metals, composites, polymers.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Frontiers: nanomaterials and smart materials, a shape memory alloy refers to",
+   "o": [
+    "a material that changes its properties in response to an outside stimulus",
+    "an alloy that returns to a set shape when heated",
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "a material with at least one dimension on the scale of one to a hundred nanometres"
+   ],
+   "a": 1,
+   "s": "a shape memory alloy: an alloy that returns to a set shape when heated. The other options describe a nanomaterial, graphene, a smart material.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a unit cell.",
+   "o": [
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "a missing or displaced atom at a single lattice position",
+    "the smallest repeating block that builds the whole crystal"
+   ],
+   "a": 3,
+   "s": "a unit cell: the smallest repeating block that builds the whole crystal. The other options describe a point defect, a face centred cubic structure, a dislocation.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a shape memory alloy.",
+   "o": [
+    "a material with at least one dimension on the scale of one to a hundred nanometres",
+    "an alloy that returns to a set shape when heated",
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "a material designed to work in contact with living tissue"
+   ],
+   "a": 1,
+   "s": "a shape memory alloy: an alloy that returns to a set shape when heated. The other options describe a nanomaterial, a biomaterial, graphene.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "a piezoelectric material is best described as",
+   "o": [
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour",
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "a material that produces an electric charge when stressed",
+    "a material with at least one dimension on the scale of one to a hundred nanometres"
+   ],
+   "a": 2,
+   "s": "a piezoelectric material: a material that produces an electric charge when stressed. The other options describe a nanomaterial, a carbon nanotube, graphene.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes hardness?",
+   "o": [
+    "the resistance of a material to indentation or scratching",
+    "the greatest stress a material can carry before breaking",
+    "the change in dimension of a material divided by its original dimension",
+    "the internal force per unit area within a material"
+   ],
+   "a": 0,
+   "s": "hardness: the resistance of a material to indentation or scratching. The other options describe ultimate tensile strength, stress, strain.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mechanical properties of materials, the elastic modulus refers to",
+   "o": [
+    "the change in dimension of a material divided by its original dimension",
+    "the ratio of stress to strain in the region where a material returns to shape",
+    "the internal force per unit area within a material",
+    "the tendency of a material to break with little deformation"
+   ],
+   "a": 1,
+   "s": "the elastic modulus: the ratio of stress to strain in the region where a material returns to shape. The other options describe strain, stress, brittleness.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the structure property relationship.",
+   "o": [
+    "the design and selection of materials for useful applications",
+    "the link between a material's internal arrangement and the behaviour it shows",
+    "the study of the structure, properties, processing and performance of materials",
+    "how well a material carries out its intended function in service"
+   ],
+   "a": 1,
+   "s": "the structure property relationship: the link between a material's internal arrangement and the behaviour it shows. The other options describe materials science, performance of a material, materials engineering.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "brittleness, as used in engineering drawing, means",
+   "o": [
+    "the greatest stress a material can carry before breaking",
+    "the internal force per unit area within a material",
+    "the tendency of a material to break with little deformation",
+    "the ability of a material to stretch into wire without breaking"
+   ],
+   "a": 2,
+   "s": "brittleness: the tendency of a material to break with little deformation. The other options describe ultimate tensile strength, stress, ductility.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of materials science, a material refers to",
+   "o": [
+    "a substance with properties that make it useful in making things",
+    "the design and selection of materials for useful applications",
+    "the study of the structure, properties, processing and performance of materials",
+    "the link between a material's internal arrangement and the behaviour it shows"
+   ],
+   "a": 0,
+   "s": "a material: a substance with properties that make it useful in making things. The other options describe materials engineering, materials science, the structure property relationship.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains composites.",
+   "o": [
+    "the study of the structure, properties, processing and performance of materials",
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "materials built from long chain molecules, including plastics and rubbers",
+    "materials made by combining two or more distinct materials to gain the strengths of both"
+   ],
+   "a": 3,
+   "s": "composites: materials made by combining two or more distinct materials to gain the strengths of both. The other options describe ceramics, polymers, materials science.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a face centred cubic structure.",
+   "o": [
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "the regular repeating arrangement of atoms in a solid",
+    "the smallest repeating block that builds the whole crystal",
+    "a line defect in the lattice that allows crystals to deform without breaking"
+   ],
+   "a": 0,
+   "s": "a face centred cubic structure: a lattice with atoms at the corners and face centres of the unit cell. The other options describe a dislocation, a crystal lattice, a unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "ceramics is best described as",
+   "o": [
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "the study of the structure, properties, processing and performance of materials"
+   ],
+   "a": 2,
+   "s": "ceramics: inorganic non metallic materials that are hard, brittle and heat resistant. The other options describe metals, composites, materials science.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines secondary bonding.",
+   "o": [
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "the outermost electrons that take part in bonding",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the smallest unit of an element that keeps its chemical properties"
+   ],
+   "a": 2,
+   "s": "secondary bonding: weak attraction such as van der Waals forces that holds molecules together. The other options describe an atom, ionic bonding, valence electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the elastic modulus?",
+   "o": [
+    "the ratio of stress to strain in the region where a material returns to shape",
+    "the stress at which a material begins to deform permanently",
+    "the internal force per unit area within a material",
+    "the ability of a material to stretch into wire without breaking"
+   ],
+   "a": 0,
+   "s": "the elastic modulus: the ratio of stress to strain in the region where a material returns to shape. The other options describe ductility, yield strength, stress.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines metals.",
+   "o": [
+    "materials built from long chain molecules, including plastics and rubbers",
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "the study of the structure, properties, processing and performance of materials"
+   ],
+   "a": 2,
+   "s": "metals: materials of metallic elements that conduct heat and electricity and are strong and ductile. The other options describe polymers, composites, materials science.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines polymers.",
+   "o": [
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "a metal made by melting two or more elements together to improve properties",
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "materials built from long chain molecules, including plastics and rubbers"
+   ],
+   "a": 3,
+   "s": "polymers: materials built from long chain molecules, including plastics and rubbers. The other options describe an alloy, ceramics, metals.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an electron shell.",
+   "o": [
+    "the sharing of electrons between atoms",
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "the region around a nucleus occupied by electrons of similar energy",
+    "weak attraction such as van der Waals forces that holds molecules together"
+   ],
+   "a": 2,
+   "s": "an electron shell: the region around a nucleus occupied by electrons of similar energy. The other options describe secondary bonding, covalent bonding, ionic bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Classification of engineering materials, composites refers to",
+   "o": [
+    "materials built from long chain molecules, including plastics and rubbers",
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "the study of the structure, properties, processing and performance of materials",
+    "materials made by combining two or more distinct materials to gain the strengths of both"
+   ],
+   "a": 3,
+   "s": "composites: materials made by combining two or more distinct materials to gain the strengths of both. The other options describe polymers, materials science, ceramics.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains strain.",
+   "o": [
+    "the change in dimension of a material divided by its original dimension",
+    "the ratio of stress to strain in the region where a material returns to shape",
+    "the tendency of a material to break with little deformation",
+    "the greatest stress a material can carry before breaking"
+   ],
+   "a": 0,
+   "s": "strain: the change in dimension of a material divided by its original dimension. The other options describe ultimate tensile strength, the elastic modulus, brittleness.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mechanical properties of materials, ductility refers to",
+   "o": [
+    "the tendency of a material to break with little deformation",
+    "the ability of a material to stretch into wire without breaking",
+    "the greatest stress a material can carry before breaking",
+    "the internal force per unit area within a material"
+   ],
+   "a": 1,
+   "s": "ductility: the ability of a material to stretch into wire without breaking. The other options describe stress, brittleness, ultimate tensile strength.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a grain boundary.",
+   "o": [
+    "the surface where crystals of different orientation meet in a metal",
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "the regular repeating arrangement of atoms in a solid",
+    "the smallest repeating block that builds the whole crystal"
+   ],
+   "a": 0,
+   "s": "a grain boundary: the surface where crystals of different orientation meet in a metal. The other options describe a crystal lattice, a unit cell, a face centred cubic structure.",
+   "t": "Crystal structure and defects",
+   "d": "simple"
+  },
+  {
+   "q": "semiconductors, as used in engineering drawing, means",
+   "o": [
+    "the study of the structure, properties, processing and performance of materials",
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "materials whose ability to conduct electricity lies between metals and insulators",
+    "materials built from long chain molecules, including plastics and rubbers"
+   ],
+   "a": 2,
+   "s": "semiconductors: materials whose ability to conduct electricity lies between metals and insulators. The other options describe composites, polymers, materials science.",
+   "t": "Classification of engineering materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a material.",
+   "o": [
+    "the study of the structure, properties, processing and performance of materials",
+    "the design and selection of materials for useful applications",
+    "a substance with properties that make it useful in making things",
+    "how well a material carries out its intended function in service"
+   ],
+   "a": 2,
+   "s": "a material: a substance with properties that make it useful in making things. The other options describe performance of a material, materials science, materials engineering.",
+   "t": "Meaning and scope of materials science",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines fatigue.",
+   "o": [
+    "the greatest stress a material can carry before breaking",
+    "the internal force per unit area within a material",
+    "the ability of a material to stretch into wire without breaking",
+    "failure of a material after repeated cycles of stress below its strength"
+   ],
+   "a": 3,
+   "s": "fatigue: failure of a material after repeated cycles of stress below its strength. The other options describe stress, ductility, ultimate tensile strength.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a nanomaterial?",
+   "o": [
+    "a material that produces an electric charge when stressed",
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour",
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "a material with at least one dimension on the scale of one to a hundred nanometres"
+   ],
+   "a": 3,
+   "s": "a nanomaterial: a material with at least one dimension on the scale of one to a hundred nanometres. The other options describe a carbon nanotube, graphene, a piezoelectric material.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a biomaterial.",
+   "o": [
+    "a material designed to work in contact with living tissue",
+    "a material that changes its properties in response to an outside stimulus",
+    "an alloy that returns to a set shape when heated",
+    "a material that produces an electric charge when stressed"
+   ],
+   "a": 0,
+   "s": "a biomaterial: a material designed to work in contact with living tissue. The other options describe a smart material, a piezoelectric material, a shape memory alloy.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains yield strength.",
+   "o": [
+    "the stress at which a material begins to deform permanently",
+    "the change in dimension of a material divided by its original dimension",
+    "the tendency of a material to break with little deformation",
+    "the ability of a material to stretch into wire without breaking"
+   ],
+   "a": 0,
+   "s": "yield strength: the stress at which a material begins to deform permanently. The other options describe ductility, strain, brittleness.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mechanical properties of materials, ultimate tensile strength refers to",
+   "o": [
+    "the greatest stress a material can carry before breaking",
+    "the stress at which a material begins to deform permanently",
+    "the tendency of a material to break with little deformation",
+    "the ratio of stress to strain in the region where a material returns to shape"
+   ],
+   "a": 0,
+   "s": "ultimate tensile strength: the greatest stress a material can carry before breaking. The other options describe brittleness, the elastic modulus, yield strength.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mechanical properties of materials, fatigue refers to",
+   "o": [
+    "the internal force per unit area within a material",
+    "failure of a material after repeated cycles of stress below its strength",
+    "the ratio of stress to strain in the region where a material returns to shape",
+    "the ability of a material to stretch into wire without breaking"
+   ],
+   "a": 1,
+   "s": "fatigue: failure of a material after repeated cycles of stress below its strength. The other options describe stress, ductility, the elastic modulus.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes brittleness?",
+   "o": [
+    "the ability of a material to stretch into wire without breaking",
+    "the internal force per unit area within a material",
+    "the stress at which a material begins to deform permanently",
+    "the tendency of a material to break with little deformation"
+   ],
+   "a": 3,
+   "s": "brittleness: the tendency of a material to break with little deformation. The other options describe ductility, stress, yield strength.",
+   "t": "Mechanical properties of materials",
+   "d": "simple"
+  },
+  {
+   "q": "graphene, as used in engineering drawing, means",
+   "o": [
+    "a material designed to work in contact with living tissue",
+    "a material that changes its properties in response to an outside stimulus",
+    "an alloy that returns to a set shape when heated",
+    "a single layer of carbon atoms arranged in a honeycomb lattice"
+   ],
+   "a": 3,
+   "s": "graphene: a single layer of carbon atoms arranged in a honeycomb lattice. The other options describe a smart material, a biomaterial, a shape memory alloy.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an amorphous solid?",
+   "o": [
+    "the smallest repeating block that builds the whole crystal",
+    "the regular repeating arrangement of atoms in a solid",
+    "a lattice with atoms at the corners and one in the centre of the unit cell",
+    "a solid without long range order in its atomic arrangement, such as glass"
+   ],
+   "a": 3,
+   "s": "an amorphous solid: a solid without long range order in its atomic arrangement, such as glass. The other options describe a body centred cubic structure, a unit cell, a crystal lattice.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Crystal structure and defects, a point defect refers to",
+   "o": [
+    "a missing or displaced atom at a single lattice position",
+    "the regular repeating arrangement of atoms in a solid",
+    "the surface where crystals of different orientation meet in a metal",
+    "a lattice with atoms at the corners and face centres of the unit cell"
+   ],
+   "a": 0,
+   "s": "a point defect: a missing or displaced atom at a single lattice position. The other options describe a crystal lattice, a grain boundary, a face centred cubic structure.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "a nanomaterial is best described as",
+   "o": [
+    "a single layer of carbon atoms arranged in a honeycomb lattice",
+    "an alloy that returns to a set shape when heated",
+    "a material designed to work in contact with living tissue",
+    "a material with at least one dimension on the scale of one to a hundred nanometres"
+   ],
+   "a": 3,
+   "s": "a nanomaterial: a material with at least one dimension on the scale of one to a hundred nanometres. The other options describe a biomaterial, graphene, a shape memory alloy.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "a biomaterial is best described as",
+   "o": [
+    "a material that produces an electric charge when stressed",
+    "a material designed to work in contact with living tissue",
+    "a material that changes its properties in response to an outside stimulus",
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour"
+   ],
+   "a": 1,
+   "s": "a biomaterial: a material designed to work in contact with living tissue. The other options describe a smart material, a piezoelectric material, a carbon nanotube.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes ceramics?",
+   "o": [
+    "the study of the structure, properties, processing and performance of materials",
+    "materials made by combining two or more distinct materials to gain the strengths of both",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "inorganic non metallic materials that are hard, brittle and heat resistant"
+   ],
+   "a": 3,
+   "s": "ceramics: inorganic non metallic materials that are hard, brittle and heat resistant. The other options describe materials science, metals, composites.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains covalent bonding.",
+   "o": [
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the smallest unit of an element that keeps its chemical properties",
+    "the sharing of electrons between atoms",
+    "the region around a nucleus occupied by electrons of similar energy"
+   ],
+   "a": 2,
+   "s": "covalent bonding: the sharing of electrons between atoms. The other options describe metallic bonding, an atom, an electron shell.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a dislocation.",
+   "o": [
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "a missing or displaced atom at a single lattice position",
+    "the smallest repeating block that builds the whole crystal"
+   ],
+   "a": 0,
+   "s": "a dislocation: a line defect in the lattice that allows crystals to deform without breaking. The other options describe a face centred cubic structure, a point defect, a unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "materials engineering, as used in engineering drawing, means",
+   "o": [
+    "a substance with properties that make it useful in making things",
+    "the design and selection of materials for useful applications",
+    "how well a material carries out its intended function in service",
+    "the study of the structure, properties, processing and performance of materials"
+   ],
+   "a": 1,
+   "s": "materials engineering: the design and selection of materials for useful applications. The other options describe materials science, a material, performance of a material.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a biomaterial?",
+   "o": [
+    "a material that changes its properties in response to an outside stimulus",
+    "a material designed to work in contact with living tissue",
+    "a material with at least one dimension on the scale of one to a hundred nanometres",
+    "an alloy that returns to a set shape when heated"
+   ],
+   "a": 1,
+   "s": "a biomaterial: a material designed to work in contact with living tissue. The other options describe a smart material, a nanomaterial, a shape memory alloy.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a body centred cubic structure?",
+   "o": [
+    "a lattice with atoms at the corners and one in the centre of the unit cell",
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "the regular repeating arrangement of atoms in a solid"
+   ],
+   "a": 0,
+   "s": "a body centred cubic structure: a lattice with atoms at the corners and one in the centre of the unit cell. The other options describe a dislocation, a crystal lattice, a face centred cubic structure.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Mechanical properties of materials, strain refers to",
+   "o": [
+    "the stress at which a material begins to deform permanently",
+    "the change in dimension of a material divided by its original dimension",
+    "the tendency of a material to break with little deformation",
+    "the internal force per unit area within a material"
+   ],
+   "a": 1,
+   "s": "strain: the change in dimension of a material divided by its original dimension. The other options describe brittleness, yield strength, stress.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a dislocation?",
+   "o": [
+    "the smallest repeating block that builds the whole crystal",
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "the regular repeating arrangement of atoms in a solid",
+    "a line defect in the lattice that allows crystals to deform without breaking"
+   ],
+   "a": 3,
+   "s": "a dislocation: a line defect in the lattice that allows crystals to deform without breaking. The other options describe a face centred cubic structure, a unit cell, a crystal lattice.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Mechanical properties of materials, yield strength refers to",
+   "o": [
+    "the change in dimension of a material divided by its original dimension",
+    "the stress at which a material begins to deform permanently",
+    "the ratio of stress to strain in the region where a material returns to shape",
+    "the internal force per unit area within a material"
+   ],
+   "a": 1,
+   "s": "yield strength: the stress at which a material begins to deform permanently. The other options describe strain, stress, the elastic modulus.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "a body centred cubic structure, as used in engineering drawing, means",
+   "o": [
+    "the regular repeating arrangement of atoms in a solid",
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "a lattice with atoms at the corners and one in the centre of the unit cell",
+    "the surface where crystals of different orientation meet in a metal"
+   ],
+   "a": 2,
+   "s": "a body centred cubic structure: a lattice with atoms at the corners and one in the centre of the unit cell. The other options describe a grain boundary, a crystal lattice, a dislocation.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of materials science, processing refers to",
+   "o": [
+    "the steps by which a raw material is turned into a finished component",
+    "the study of the structure, properties, processing and performance of materials",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "the design and selection of materials for useful applications"
+   ],
+   "a": 0,
+   "s": "processing: the steps by which a raw material is turned into a finished component. The other options describe materials science, materials engineering, metals.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes polymers?",
+   "o": [
+    "the study of the structure, properties, processing and performance of materials",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "materials built from long chain molecules, including plastics and rubbers"
+   ],
+   "a": 3,
+   "s": "polymers: materials built from long chain molecules, including plastics and rubbers. The other options describe metals, ceramics, materials science.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a point defect.",
+   "o": [
+    "the smallest repeating block that builds the whole crystal",
+    "the surface where crystals of different orientation meet in a metal",
+    "the regular repeating arrangement of atoms in a solid",
+    "a missing or displaced atom at a single lattice position"
+   ],
+   "a": 3,
+   "s": "a point defect: a missing or displaced atom at a single lattice position. The other options describe a unit cell, a grain boundary, a crystal lattice.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "hardness is best described as",
+   "o": [
+    "the ability of a material to stretch into wire without breaking",
+    "the greatest stress a material can carry before breaking",
+    "the resistance of a material to indentation or scratching",
+    "the ratio of stress to strain in the region where a material returns to shape"
+   ],
+   "a": 2,
+   "s": "hardness: the resistance of a material to indentation or scratching. The other options describe ultimate tensile strength, the elastic modulus, ductility.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes toughness?",
+   "o": [
+    "the ratio of stress to strain in the region where a material returns to shape",
+    "the energy a material absorbs before fracture",
+    "the stress at which a material begins to deform permanently",
+    "the greatest stress a material can carry before breaking"
+   ],
+   "a": 1,
+   "s": "toughness: the energy a material absorbs before fracture. The other options describe yield strength, ultimate tensile strength, the elastic modulus.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a piezoelectric material?",
+   "o": [
+    "an alloy that returns to a set shape when heated",
+    "a material with at least one dimension on the scale of one to a hundred nanometres",
+    "a material that produces an electric charge when stressed",
+    "a material that changes its properties in response to an outside stimulus"
+   ],
+   "a": 2,
+   "s": "a piezoelectric material: a material that produces an electric charge when stressed. The other options describe a shape memory alloy, a smart material, a nanomaterial.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "a crystal lattice is best described as",
+   "o": [
+    "a missing or displaced atom at a single lattice position",
+    "the regular repeating arrangement of atoms in a solid",
+    "the smallest repeating block that builds the whole crystal",
+    "the surface where crystals of different orientation meet in a metal"
+   ],
+   "a": 1,
+   "s": "a crystal lattice: the regular repeating arrangement of atoms in a solid. The other options describe a point defect, a grain boundary, a unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Crystal structure and defects, an amorphous solid refers to",
+   "o": [
+    "a missing or displaced atom at a single lattice position",
+    "the smallest repeating block that builds the whole crystal",
+    "a solid without long range order in its atomic arrangement, such as glass",
+    "a lattice with atoms at the corners and face centres of the unit cell"
+   ],
+   "a": 2,
+   "s": "an amorphous solid: a solid without long range order in its atomic arrangement, such as glass. The other options describe a point defect, a face centred cubic structure, a unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Classification of engineering materials, an alloy refers to",
+   "o": [
+    "the study of the structure, properties, processing and performance of materials",
+    "inorganic non metallic materials that are hard, brittle and heat resistant",
+    "materials whose ability to conduct electricity lies between metals and insulators",
+    "a metal made by melting two or more elements together to improve properties"
+   ],
+   "a": 3,
+   "s": "an alloy: a metal made by melting two or more elements together to improve properties. The other options describe semiconductors, materials science, ceramics.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines valence electrons.",
+   "o": [
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the outermost electrons that take part in bonding",
+    "the smallest unit of an element that keeps its chemical properties",
+    "the region around a nucleus occupied by electrons of similar energy"
+   ],
+   "a": 1,
+   "s": "valence electrons: the outermost electrons that take part in bonding. The other options describe an electron shell, an atom, metallic bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines brittleness.",
+   "o": [
+    "the change in dimension of a material divided by its original dimension",
+    "the tendency of a material to break with little deformation",
+    "the ability of a material to stretch into wire without breaking",
+    "the internal force per unit area within a material"
+   ],
+   "a": 1,
+   "s": "brittleness: the tendency of a material to break with little deformation. The other options describe stress, strain, ductility.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a grain boundary.",
+   "o": [
+    "a missing or displaced atom at a single lattice position",
+    "the smallest repeating block that builds the whole crystal",
+    "the surface where crystals of different orientation meet in a metal",
+    "the regular repeating arrangement of atoms in a solid"
+   ],
+   "a": 2,
+   "s": "a grain boundary: the surface where crystals of different orientation meet in a metal. The other options describe a crystal lattice, a unit cell, a point defect.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Mechanical properties of materials, hardness refers to",
+   "o": [
+    "the resistance of a material to indentation or scratching",
+    "the stress at which a material begins to deform permanently",
+    "the ability of a material to stretch into wire without breaking",
+    "the greatest stress a material can carry before breaking"
+   ],
+   "a": 0,
+   "s": "hardness: the resistance of a material to indentation or scratching. The other options describe ductility, yield strength, ultimate tensile strength.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "a body centred cubic structure is best described as",
+   "o": [
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "the surface where crystals of different orientation meet in a metal",
+    "a lattice with atoms at the corners and one in the centre of the unit cell",
+    "the regular repeating arrangement of atoms in a solid"
+   ],
+   "a": 2,
+   "s": "a body centred cubic structure: a lattice with atoms at the corners and one in the centre of the unit cell. The other options describe a face centred cubic structure, a grain boundary, a crystal lattice.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a unit cell.",
+   "o": [
+    "the surface where crystals of different orientation meet in a metal",
+    "the regular repeating arrangement of atoms in a solid",
+    "the smallest repeating block that builds the whole crystal",
+    "a line defect in the lattice that allows crystals to deform without breaking"
+   ],
+   "a": 2,
+   "s": "a unit cell: the smallest repeating block that builds the whole crystal. The other options describe a crystal lattice, a dislocation, a grain boundary.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Atomic structure and bonding, covalent bonding refers to",
+   "o": [
+    "the region around a nucleus occupied by electrons of similar energy",
+    "the sharing of electrons between atoms",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the attraction between positive metal ions and a sea of delocalised electrons"
+   ],
+   "a": 1,
+   "s": "covalent bonding: the sharing of electrons between atoms. The other options describe an electron shell, metallic bonding, secondary bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "ionic bonding, as used in engineering drawing, means",
+   "o": [
+    "the sharing of electrons between atoms",
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "the region around a nucleus occupied by electrons of similar energy",
+    "the attraction between oppositely charged ions formed by transfer of electrons"
+   ],
+   "a": 3,
+   "s": "ionic bonding: the attraction between oppositely charged ions formed by transfer of electrons. The other options describe metallic bonding, covalent bonding, an electron shell.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "materials science is best described as",
+   "o": [
+    "the design and selection of materials for useful applications",
+    "the link between a material's internal arrangement and the behaviour it shows",
+    "the study of the structure, properties, processing and performance of materials",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile"
+   ],
+   "a": 2,
+   "s": "materials science: the study of the structure, properties, processing and performance of materials. The other options describe materials engineering, the structure property relationship, metals.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "an amorphous solid, as used in engineering drawing, means",
+   "o": [
+    "a missing or displaced atom at a single lattice position",
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "a solid without long range order in its atomic arrangement, such as glass"
+   ],
+   "a": 3,
+   "s": "an amorphous solid: a solid without long range order in its atomic arrangement, such as glass. The other options describe a dislocation, a face centred cubic structure, a point defect.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "processing, as used in engineering drawing, means",
+   "o": [
+    "the steps by which a raw material is turned into a finished component",
+    "the study of the structure, properties, processing and performance of materials",
+    "the design and selection of materials for useful applications",
+    "how well a material carries out its intended function in service"
+   ],
+   "a": 0,
+   "s": "processing: the steps by which a raw material is turned into a finished component. The other options describe performance of a material, materials engineering, materials science.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "stress is best described as",
+   "o": [
+    "the stress at which a material begins to deform permanently",
+    "the ability of a material to stretch into wire without breaking",
+    "the internal force per unit area within a material",
+    "the ratio of stress to strain in the region where a material returns to shape"
+   ],
+   "a": 2,
+   "s": "stress: the internal force per unit area within a material. The other options describe the elastic modulus, yield strength, ductility.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "secondary bonding, as used in engineering drawing, means",
+   "o": [
+    "the attraction between positive metal ions and a sea of delocalised electrons",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "the sharing of electrons between atoms"
+   ],
+   "a": 1,
+   "s": "secondary bonding: weak attraction such as van der Waals forces that holds molecules together. The other options describe covalent bonding, metallic bonding, ionic bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a carbon nanotube?",
+   "o": [
+    "a material with at least one dimension on the scale of one to a hundred nanometres",
+    "an alloy that returns to a set shape when heated",
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour",
+    "a material that changes its properties in response to an outside stimulus"
+   ],
+   "a": 2,
+   "s": "a carbon nanotube: a rolled sheet of carbon atoms with exceptional strength and electrical behaviour. The other options describe a nanomaterial, a shape memory alloy, a smart material.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a piezoelectric material.",
+   "o": [
+    "a material that produces an electric charge when stressed",
+    "an alloy that returns to a set shape when heated",
+    "a material that changes its properties in response to an outside stimulus",
+    "a single layer of carbon atoms arranged in a honeycomb lattice"
+   ],
+   "a": 0,
+   "s": "a piezoelectric material: a material that produces an electric charge when stressed. The other options describe a smart material, a shape memory alloy, graphene.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "a smart material, as used in engineering drawing, means",
+   "o": [
+    "a material with at least one dimension on the scale of one to a hundred nanometres",
+    "a material designed to work in contact with living tissue",
+    "a material that changes its properties in response to an outside stimulus",
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour"
+   ],
+   "a": 2,
+   "s": "a smart material: a material that changes its properties in response to an outside stimulus. The other options describe a biomaterial, a carbon nanotube, a nanomaterial.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "a material, as used in engineering drawing, means",
+   "o": [
+    "the design and selection of materials for useful applications",
+    "materials of metallic elements that conduct heat and electricity and are strong and ductile",
+    "how well a material carries out its intended function in service",
+    "a substance with properties that make it useful in making things"
+   ],
+   "a": 3,
+   "s": "a material: a substance with properties that make it useful in making things. The other options describe performance of a material, materials engineering, metals.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "ionic bonding is best described as",
+   "o": [
+    "the sharing of electrons between atoms",
+    "the attraction between oppositely charged ions formed by transfer of electrons",
+    "weak attraction such as van der Waals forces that holds molecules together",
+    "the attraction between positive metal ions and a sea of delocalised electrons"
+   ],
+   "a": 1,
+   "s": "ionic bonding: the attraction between oppositely charged ions formed by transfer of electrons. The other options describe metallic bonding, covalent bonding, secondary bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "a shape memory alloy is best described as",
+   "o": [
+    "a material designed to work in contact with living tissue",
+    "an alloy that returns to a set shape when heated",
+    "a rolled sheet of carbon atoms with exceptional strength and electrical behaviour",
+    "a material that changes its properties in response to an outside stimulus"
+   ],
+   "a": 1,
+   "s": "a shape memory alloy: an alloy that returns to a set shape when heated. The other options describe a carbon nanotube, a biomaterial, a smart material.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a face centred cubic structure?",
+   "o": [
+    "a missing or displaced atom at a single lattice position",
+    "a line defect in the lattice that allows crystals to deform without breaking",
+    "a lattice with atoms at the corners and face centres of the unit cell",
+    "the regular repeating arrangement of atoms in a solid"
+   ],
+   "a": 2,
+   "s": "a face centred cubic structure: a lattice with atoms at the corners and face centres of the unit cell. The other options describe a crystal lattice, a dislocation, a point defect.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines ductility.",
+   "o": [
+    "the greatest stress a material can carry before breaking",
+    "the stress at which a material begins to deform permanently",
+    "the internal force per unit area within a material",
+    "the ability of a material to stretch into wire without breaking"
+   ],
+   "a": 3,
+   "s": "ductility: the ability of a material to stretch into wire without breaking. The other options describe stress, yield strength, ultimate tensile strength.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “failure of a material after repeated cycles of stress below its strength”",
+   "o": [
+    "stress",
+    "strain",
+    "fatigue",
+    "ductility"
+   ],
+   "a": 2,
+   "s": "fatigue: failure of a material after repeated cycles of stress below its strength.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the region around a nucleus occupied by electrons of similar energy”",
+   "o": [
+    "an electron shell",
+    "an atom",
+    "ionic bonding",
+    "valence electrons"
+   ],
+   "a": 0,
+   "s": "an electron shell: the region around a nucleus occupied by electrons of similar energy.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the sharing of electrons between atoms”",
+   "o": [
+    "covalent bonding",
+    "metallic bonding",
+    "an atom",
+    "ionic bonding"
+   ],
+   "a": 0,
+   "s": "covalent bonding: the sharing of electrons between atoms.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the design and selection of materials for useful applications?",
+   "o": [
+    "materials science",
+    "a material",
+    "performance of a material",
+    "materials engineering"
+   ],
+   "a": 3,
+   "s": "materials engineering: the design and selection of materials for useful applications.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “materials of metallic elements that conduct heat and electricity and are strong and ductile” describes which of the following?",
+   "o": [
+    "materials science",
+    "metals",
+    "ceramics",
+    "composites"
+   ],
+   "a": 1,
+   "s": "metals: materials of metallic elements that conduct heat and electricity and are strong and ductile.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a lattice with atoms at the corners and one in the centre of the unit cell?",
+   "o": [
+    "a dislocation",
+    "a body centred cubic structure",
+    "a point defect",
+    "a unit cell"
+   ],
+   "a": 1,
+   "s": "a body centred cubic structure: a lattice with atoms at the corners and one in the centre of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “inorganic non metallic materials that are hard, brittle and heat resistant” describes which of the following?",
+   "o": [
+    "composites",
+    "metals",
+    "ceramics",
+    "materials science"
+   ],
+   "a": 2,
+   "s": "ceramics: inorganic non metallic materials that are hard, brittle and heat resistant.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a solid without long range order in its atomic arrangement, such as glass” describes which of the following?",
+   "o": [
+    "a crystal lattice",
+    "a body centred cubic structure",
+    "a dislocation",
+    "an amorphous solid"
+   ],
+   "a": 3,
+   "s": "an amorphous solid: a solid without long range order in its atomic arrangement, such as glass.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means weak attraction such as van der Waals forces that holds molecules together?",
+   "o": [
+    "metallic bonding",
+    "ionic bonding",
+    "an electron shell",
+    "secondary bonding"
+   ],
+   "a": 3,
+   "s": "secondary bonding: weak attraction such as van der Waals forces that holds molecules together.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a material designed to work in contact with living tissue.",
+   "o": [
+    "a biomaterial",
+    "a shape memory alloy",
+    "graphene",
+    "a carbon nanotube"
+   ],
+   "a": 0,
+   "s": "a biomaterial: a material designed to work in contact with living tissue.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a lattice with atoms at the corners and one in the centre of the unit cell.",
+   "o": [
+    "a dislocation",
+    "a grain boundary",
+    "a body centred cubic structure",
+    "a point defect"
+   ],
+   "a": 2,
+   "s": "a body centred cubic structure: a lattice with atoms at the corners and one in the centre of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means materials made by combining two or more distinct materials to gain the strengths of both?",
+   "o": [
+    "composites",
+    "semiconductors",
+    "materials science",
+    "metals"
+   ],
+   "a": 0,
+   "s": "composites: materials made by combining two or more distinct materials to gain the strengths of both.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "“inorganic non metallic materials that are hard, brittle and heat resistant” is the definition of",
+   "o": [
+    "semiconductors",
+    "metals",
+    "ceramics",
+    "polymers"
+   ],
+   "a": 2,
+   "s": "ceramics: inorganic non metallic materials that are hard, brittle and heat resistant.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the design and selection of materials for useful applications.",
+   "o": [
+    "materials science",
+    "processing",
+    "performance of a material",
+    "materials engineering"
+   ],
+   "a": 3,
+   "s": "materials engineering: the design and selection of materials for useful applications.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a single layer of carbon atoms arranged in a honeycomb lattice?",
+   "o": [
+    "a piezoelectric material",
+    "graphene",
+    "a biomaterial",
+    "a nanomaterial"
+   ],
+   "a": 1,
+   "s": "graphene: a single layer of carbon atoms arranged in a honeycomb lattice.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the smallest unit of an element that keeps its chemical properties” describes which of the following?",
+   "o": [
+    "ionic bonding",
+    "an electron shell",
+    "secondary bonding",
+    "an atom"
+   ],
+   "a": 3,
+   "s": "an atom: the smallest unit of an element that keeps its chemical properties.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a material that changes its properties in response to an outside stimulus”",
+   "o": [
+    "graphene",
+    "a shape memory alloy",
+    "a piezoelectric material",
+    "a smart material"
+   ],
+   "a": 3,
+   "s": "a smart material: a material that changes its properties in response to an outside stimulus.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "“the smallest unit of an element that keeps its chemical properties” is the definition of",
+   "o": [
+    "an atom",
+    "metallic bonding",
+    "secondary bonding",
+    "ionic bonding"
+   ],
+   "a": 0,
+   "s": "an atom: the smallest unit of an element that keeps its chemical properties.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “materials whose ability to conduct electricity lies between metals and insulators” describes which of the following?",
+   "o": [
+    "semiconductors",
+    "metals",
+    "composites",
+    "materials science"
+   ],
+   "a": 0,
+   "s": "semiconductors: materials whose ability to conduct electricity lies between metals and insulators.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a missing or displaced atom at a single lattice position.",
+   "o": [
+    "a crystal lattice",
+    "a point defect",
+    "a face centred cubic structure",
+    "a grain boundary"
+   ],
+   "a": 1,
+   "s": "a point defect: a missing or displaced atom at a single lattice position.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "“the design and selection of materials for useful applications” is the definition of",
+   "o": [
+    "metals",
+    "materials engineering",
+    "the structure property relationship",
+    "performance of a material"
+   ],
+   "a": 1,
+   "s": "materials engineering: the design and selection of materials for useful applications.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “materials made by combining two or more distinct materials to gain the strengths of both”",
+   "o": [
+    "metals",
+    "semiconductors",
+    "an alloy",
+    "composites"
+   ],
+   "a": 3,
+   "s": "composites: materials made by combining two or more distinct materials to gain the strengths of both.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a material designed to work in contact with living tissue”",
+   "o": [
+    "a biomaterial",
+    "graphene",
+    "a piezoelectric material",
+    "a smart material"
+   ],
+   "a": 0,
+   "s": "a biomaterial: a material designed to work in contact with living tissue.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "“the sharing of electrons between atoms” is the definition of",
+   "o": [
+    "an electron shell",
+    "ionic bonding",
+    "covalent bonding",
+    "an atom"
+   ],
+   "a": 2,
+   "s": "covalent bonding: the sharing of electrons between atoms.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a line defect in the lattice that allows crystals to deform without breaking” describes which of the following?",
+   "o": [
+    "a point defect",
+    "a crystal lattice",
+    "a body centred cubic structure",
+    "a dislocation"
+   ],
+   "a": 3,
+   "s": "a dislocation: a line defect in the lattice that allows crystals to deform without breaking.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "“a material that produces an electric charge when stressed” is the definition of",
+   "o": [
+    "a smart material",
+    "a shape memory alloy",
+    "graphene",
+    "a piezoelectric material"
+   ],
+   "a": 3,
+   "s": "a piezoelectric material: a material that produces an electric charge when stressed.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a lattice with atoms at the corners and face centres of the unit cell” describes which of the following?",
+   "o": [
+    "a grain boundary",
+    "a face centred cubic structure",
+    "a crystal lattice",
+    "a dislocation"
+   ],
+   "a": 1,
+   "s": "a face centred cubic structure: a lattice with atoms at the corners and face centres of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the steps by which a raw material is turned into a finished component.",
+   "o": [
+    "processing",
+    "metals",
+    "performance of a material",
+    "materials engineering"
+   ],
+   "a": 0,
+   "s": "processing: the steps by which a raw material is turned into a finished component.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the energy a material absorbs before fracture?",
+   "o": [
+    "toughness",
+    "strain",
+    "ultimate tensile strength",
+    "yield strength"
+   ],
+   "a": 0,
+   "s": "toughness: the energy a material absorbs before fracture.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “inorganic non metallic materials that are hard, brittle and heat resistant”",
+   "o": [
+    "polymers",
+    "ceramics",
+    "composites",
+    "materials science"
+   ],
+   "a": 1,
+   "s": "ceramics: inorganic non metallic materials that are hard, brittle and heat resistant.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a single layer of carbon atoms arranged in a honeycomb lattice.",
+   "o": [
+    "a carbon nanotube",
+    "a piezoelectric material",
+    "graphene",
+    "a nanomaterial"
+   ],
+   "a": 2,
+   "s": "graphene: a single layer of carbon atoms arranged in a honeycomb lattice.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a lattice with atoms at the corners and face centres of the unit cell.",
+   "o": [
+    "a dislocation",
+    "a face centred cubic structure",
+    "a unit cell",
+    "a point defect"
+   ],
+   "a": 1,
+   "s": "a face centred cubic structure: a lattice with atoms at the corners and face centres of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "“a material with at least one dimension on the scale of one to a hundred nanometres” is the definition of",
+   "o": [
+    "a shape memory alloy",
+    "a nanomaterial",
+    "a biomaterial",
+    "a carbon nanotube"
+   ],
+   "a": 1,
+   "s": "a nanomaterial: a material with at least one dimension on the scale of one to a hundred nanometres.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "“materials built from long chain molecules, including plastics and rubbers” is the definition of",
+   "o": [
+    "materials science",
+    "composites",
+    "ceramics",
+    "polymers"
+   ],
+   "a": 3,
+   "s": "polymers: materials built from long chain molecules, including plastics and rubbers.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a metal made by melting two or more elements together to improve properties?",
+   "o": [
+    "composites",
+    "metals",
+    "polymers",
+    "an alloy"
+   ],
+   "a": 3,
+   "s": "an alloy: a metal made by melting two or more elements together to improve properties.",
+   "t": "Classification of engineering materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a lattice with atoms at the corners and one in the centre of the unit cell”",
+   "o": [
+    "a grain boundary",
+    "a dislocation",
+    "a face centred cubic structure",
+    "a body centred cubic structure"
+   ],
+   "a": 3,
+   "s": "a body centred cubic structure: a lattice with atoms at the corners and one in the centre of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a material designed to work in contact with living tissue?",
+   "o": [
+    "graphene",
+    "a carbon nanotube",
+    "a smart material",
+    "a biomaterial"
+   ],
+   "a": 3,
+   "s": "a biomaterial: a material designed to work in contact with living tissue.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "“the link between a material's internal arrangement and the behaviour it shows” is the definition of",
+   "o": [
+    "materials science",
+    "performance of a material",
+    "a material",
+    "the structure property relationship"
+   ],
+   "a": 3,
+   "s": "the structure property relationship: the link between a material's internal arrangement and the behaviour it shows.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "“a rolled sheet of carbon atoms with exceptional strength and electrical behaviour” is the definition of",
+   "o": [
+    "a shape memory alloy",
+    "a piezoelectric material",
+    "graphene",
+    "a carbon nanotube"
+   ],
+   "a": 3,
+   "s": "a carbon nanotube: a rolled sheet of carbon atoms with exceptional strength and electrical behaviour.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the change in dimension of a material divided by its original dimension”",
+   "o": [
+    "the elastic modulus",
+    "strain",
+    "yield strength",
+    "stress"
+   ],
+   "a": 1,
+   "s": "strain: the change in dimension of a material divided by its original dimension.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the energy a material absorbs before fracture.",
+   "o": [
+    "yield strength",
+    "toughness",
+    "stress",
+    "ductility"
+   ],
+   "a": 1,
+   "s": "toughness: the energy a material absorbs before fracture.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the sharing of electrons between atoms?",
+   "o": [
+    "covalent bonding",
+    "metallic bonding",
+    "an atom",
+    "ionic bonding"
+   ],
+   "a": 0,
+   "s": "covalent bonding: the sharing of electrons between atoms.",
+   "t": "Atomic structure and bonding",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the resistance of a material to indentation or scratching”",
+   "o": [
+    "ultimate tensile strength",
+    "ductility",
+    "hardness",
+    "yield strength"
+   ],
+   "a": 2,
+   "s": "hardness: the resistance of a material to indentation or scratching.",
+   "t": "Mechanical properties of materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “how well a material carries out its intended function in service”",
+   "o": [
+    "metals",
+    "processing",
+    "performance of a material",
+    "materials engineering"
+   ],
+   "a": 2,
+   "s": "performance of a material: how well a material carries out its intended function in service.",
+   "t": "Meaning and scope of materials science",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the surface where crystals of different orientation meet in a metal” describes which of the following?",
+   "o": [
+    "a unit cell",
+    "a dislocation",
+    "a crystal lattice",
+    "a grain boundary"
+   ],
+   "a": 3,
+   "s": "a grain boundary: the surface where crystals of different orientation meet in a metal.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the link between a material's internal arrangement and the behaviour it shows?",
+   "o": [
+    "performance of a material",
+    "metals",
+    "materials engineering",
+    "the structure property relationship"
+   ],
+   "a": 3,
+   "s": "the structure property relationship: the link between a material's internal arrangement and the behaviour it shows.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a missing or displaced atom at a single lattice position” describes which of the following?",
+   "o": [
+    "a dislocation",
+    "a point defect",
+    "a unit cell",
+    "a crystal lattice"
+   ],
+   "a": 1,
+   "s": "a point defect: a missing or displaced atom at a single lattice position.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "“the resistance of a material to indentation or scratching” is the definition of",
+   "o": [
+    "strain",
+    "hardness",
+    "yield strength",
+    "ultimate tensile strength"
+   ],
+   "a": 1,
+   "s": "hardness: the resistance of a material to indentation or scratching.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“materials whose ability to conduct electricity lies between metals and insulators” is the definition of",
+   "o": [
+    "materials science",
+    "metals",
+    "polymers",
+    "semiconductors"
+   ],
+   "a": 3,
+   "s": "semiconductors: materials whose ability to conduct electricity lies between metals and insulators.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the outermost electrons that take part in bonding.",
+   "o": [
+    "secondary bonding",
+    "ionic bonding",
+    "an electron shell",
+    "valence electrons"
+   ],
+   "a": 3,
+   "s": "valence electrons: the outermost electrons that take part in bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as materials built from long chain molecules, including plastics and rubbers.",
+   "o": [
+    "composites",
+    "an alloy",
+    "polymers",
+    "metals"
+   ],
+   "a": 2,
+   "s": "polymers: materials built from long chain molecules, including plastics and rubbers.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the tendency of a material to break with little deformation”",
+   "o": [
+    "brittleness",
+    "ultimate tensile strength",
+    "stress",
+    "ductility"
+   ],
+   "a": 0,
+   "s": "brittleness: the tendency of a material to break with little deformation.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a substance with properties that make it useful in making things”",
+   "o": [
+    "metals",
+    "materials science",
+    "processing",
+    "a material"
+   ],
+   "a": 3,
+   "s": "a material: a substance with properties that make it useful in making things.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the regular repeating arrangement of atoms in a solid.",
+   "o": [
+    "a point defect",
+    "a face centred cubic structure",
+    "a dislocation",
+    "a crystal lattice"
+   ],
+   "a": 3,
+   "s": "a crystal lattice: the regular repeating arrangement of atoms in a solid.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "“the internal force per unit area within a material” is the definition of",
+   "o": [
+    "the elastic modulus",
+    "stress",
+    "ultimate tensile strength",
+    "brittleness"
+   ],
+   "a": 1,
+   "s": "stress: the internal force per unit area within a material.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the smallest unit of an element that keeps its chemical properties.",
+   "o": [
+    "an electron shell",
+    "covalent bonding",
+    "an atom",
+    "secondary bonding"
+   ],
+   "a": 2,
+   "s": "an atom: the smallest unit of an element that keeps its chemical properties.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a metal made by melting two or more elements together to improve properties”",
+   "o": [
+    "ceramics",
+    "composites",
+    "an alloy",
+    "polymers"
+   ],
+   "a": 2,
+   "s": "an alloy: a metal made by melting two or more elements together to improve properties.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the smallest unit of an element that keeps its chemical properties”",
+   "o": [
+    "valence electrons",
+    "secondary bonding",
+    "an atom",
+    "ionic bonding"
+   ],
+   "a": 2,
+   "s": "an atom: the smallest unit of an element that keeps its chemical properties.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a material with at least one dimension on the scale of one to a hundred nanometres.",
+   "o": [
+    "graphene",
+    "a nanomaterial",
+    "a shape memory alloy",
+    "a smart material"
+   ],
+   "a": 1,
+   "s": "a nanomaterial: a material with at least one dimension on the scale of one to a hundred nanometres.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the region around a nucleus occupied by electrons of similar energy?",
+   "o": [
+    "secondary bonding",
+    "an atom",
+    "ionic bonding",
+    "an electron shell"
+   ],
+   "a": 3,
+   "s": "an electron shell: the region around a nucleus occupied by electrons of similar energy.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "“the energy a material absorbs before fracture” is the definition of",
+   "o": [
+    "the elastic modulus",
+    "toughness",
+    "ultimate tensile strength",
+    "ductility"
+   ],
+   "a": 1,
+   "s": "toughness: the energy a material absorbs before fracture.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an alloy that returns to a set shape when heated” describes which of the following?",
+   "o": [
+    "a nanomaterial",
+    "a smart material",
+    "a shape memory alloy",
+    "a carbon nanotube"
+   ],
+   "a": 2,
+   "s": "a shape memory alloy: an alloy that returns to a set shape when heated.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the internal force per unit area within a material?",
+   "o": [
+    "ultimate tensile strength",
+    "the elastic modulus",
+    "yield strength",
+    "stress"
+   ],
+   "a": 3,
+   "s": "stress: the internal force per unit area within a material.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “weak attraction such as van der Waals forces that holds molecules together” describes which of the following?",
+   "o": [
+    "valence electrons",
+    "an electron shell",
+    "secondary bonding",
+    "ionic bonding"
+   ],
+   "a": 2,
+   "s": "secondary bonding: weak attraction such as van der Waals forces that holds molecules together.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a material that produces an electric charge when stressed”",
+   "o": [
+    "a nanomaterial",
+    "a piezoelectric material",
+    "graphene",
+    "a smart material"
+   ],
+   "a": 1,
+   "s": "a piezoelectric material: a material that produces an electric charge when stressed.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a line defect in the lattice that allows crystals to deform without breaking”",
+   "o": [
+    "a point defect",
+    "a dislocation",
+    "a face centred cubic structure",
+    "a unit cell"
+   ],
+   "a": 1,
+   "s": "a dislocation: a line defect in the lattice that allows crystals to deform without breaking.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a material that changes its properties in response to an outside stimulus” describes which of the following?",
+   "o": [
+    "a shape memory alloy",
+    "a biomaterial",
+    "a smart material",
+    "a nanomaterial"
+   ],
+   "a": 2,
+   "s": "a smart material: a material that changes its properties in response to an outside stimulus.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means how well a material carries out its intended function in service?",
+   "o": [
+    "performance of a material",
+    "processing",
+    "materials engineering",
+    "materials science"
+   ],
+   "a": 0,
+   "s": "performance of a material: how well a material carries out its intended function in service.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the regular repeating arrangement of atoms in a solid?",
+   "o": [
+    "a point defect",
+    "a face centred cubic structure",
+    "a crystal lattice",
+    "a unit cell"
+   ],
+   "a": 2,
+   "s": "a crystal lattice: the regular repeating arrangement of atoms in a solid.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "“a single layer of carbon atoms arranged in a honeycomb lattice” is the definition of",
+   "o": [
+    "a nanomaterial",
+    "a piezoelectric material",
+    "graphene",
+    "a shape memory alloy"
+   ],
+   "a": 2,
+   "s": "graphene: a single layer of carbon atoms arranged in a honeycomb lattice.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of the structure, properties, processing and performance of materials?",
+   "o": [
+    "processing",
+    "materials engineering",
+    "materials science",
+    "a material"
+   ],
+   "a": 2,
+   "s": "materials science: the study of the structure, properties, processing and performance of materials.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a material that produces an electric charge when stressed” describes which of the following?",
+   "o": [
+    "a piezoelectric material",
+    "a shape memory alloy",
+    "graphene",
+    "a biomaterial"
+   ],
+   "a": 0,
+   "s": "a piezoelectric material: a material that produces an electric charge when stressed.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an alloy that returns to a set shape when heated?",
+   "o": [
+    "a nanomaterial",
+    "a smart material",
+    "a shape memory alloy",
+    "a carbon nanotube"
+   ],
+   "a": 2,
+   "s": "a shape memory alloy: an alloy that returns to a set shape when heated.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the attraction between positive metal ions and a sea of delocalised electrons”",
+   "o": [
+    "metallic bonding",
+    "an atom",
+    "an electron shell",
+    "valence electrons"
+   ],
+   "a": 0,
+   "s": "metallic bonding: the attraction between positive metal ions and a sea of delocalised electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ability of a material to stretch into wire without breaking” is the definition of",
+   "o": [
+    "stress",
+    "ultimate tensile strength",
+    "yield strength",
+    "ductility"
+   ],
+   "a": 3,
+   "s": "ductility: the ability of a material to stretch into wire without breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “how well a material carries out its intended function in service” describes which of the following?",
+   "o": [
+    "materials engineering",
+    "the structure property relationship",
+    "performance of a material",
+    "metals"
+   ],
+   "a": 2,
+   "s": "performance of a material: how well a material carries out its intended function in service.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as weak attraction such as van der Waals forces that holds molecules together.",
+   "o": [
+    "secondary bonding",
+    "valence electrons",
+    "ionic bonding",
+    "metallic bonding"
+   ],
+   "a": 0,
+   "s": "secondary bonding: weak attraction such as van der Waals forces that holds molecules together.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the greatest stress a material can carry before breaking?",
+   "o": [
+    "the elastic modulus",
+    "brittleness",
+    "strain",
+    "ultimate tensile strength"
+   ],
+   "a": 3,
+   "s": "ultimate tensile strength: the greatest stress a material can carry before breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the energy a material absorbs before fracture”",
+   "o": [
+    "the elastic modulus",
+    "ductility",
+    "stress",
+    "toughness"
+   ],
+   "a": 3,
+   "s": "toughness: the energy a material absorbs before fracture.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability of a material to stretch into wire without breaking?",
+   "o": [
+    "yield strength",
+    "brittleness",
+    "stress",
+    "ductility"
+   ],
+   "a": 3,
+   "s": "ductility: the ability of a material to stretch into wire without breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“a line defect in the lattice that allows crystals to deform without breaking” is the definition of",
+   "o": [
+    "a crystal lattice",
+    "a unit cell",
+    "a grain boundary",
+    "a dislocation"
+   ],
+   "a": 3,
+   "s": "a dislocation: a line defect in the lattice that allows crystals to deform without breaking.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a material that produces an electric charge when stressed.",
+   "o": [
+    "a carbon nanotube",
+    "graphene",
+    "a nanomaterial",
+    "a piezoelectric material"
+   ],
+   "a": 3,
+   "s": "a piezoelectric material: a material that produces an electric charge when stressed.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“the steps by which a raw material is turned into a finished component” is the definition of",
+   "o": [
+    "processing",
+    "a material",
+    "the structure property relationship",
+    "materials science"
+   ],
+   "a": 0,
+   "s": "processing: the steps by which a raw material is turned into a finished component.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the surface where crystals of different orientation meet in a metal”",
+   "o": [
+    "a body centred cubic structure",
+    "a grain boundary",
+    "a crystal lattice",
+    "a unit cell"
+   ],
+   "a": 1,
+   "s": "a grain boundary: the surface where crystals of different orientation meet in a metal.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the sharing of electrons between atoms” describes which of the following?",
+   "o": [
+    "an atom",
+    "secondary bonding",
+    "an electron shell",
+    "covalent bonding"
+   ],
+   "a": 3,
+   "s": "covalent bonding: the sharing of electrons between atoms.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "“a material designed to work in contact with living tissue” is the definition of",
+   "o": [
+    "a nanomaterial",
+    "a biomaterial",
+    "a shape memory alloy",
+    "a carbon nanotube"
+   ],
+   "a": 1,
+   "s": "a biomaterial: a material designed to work in contact with living tissue.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means inorganic non metallic materials that are hard, brittle and heat resistant?",
+   "o": [
+    "metals",
+    "polymers",
+    "composites",
+    "ceramics"
+   ],
+   "a": 3,
+   "s": "ceramics: inorganic non metallic materials that are hard, brittle and heat resistant.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the attraction between oppositely charged ions formed by transfer of electrons” describes which of the following?",
+   "o": [
+    "covalent bonding",
+    "ionic bonding",
+    "valence electrons",
+    "an electron shell"
+   ],
+   "a": 1,
+   "s": "ionic bonding: the attraction between oppositely charged ions formed by transfer of electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a line defect in the lattice that allows crystals to deform without breaking?",
+   "o": [
+    "a crystal lattice",
+    "a unit cell",
+    "a dislocation",
+    "a point defect"
+   ],
+   "a": 2,
+   "s": "a dislocation: a line defect in the lattice that allows crystals to deform without breaking.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a solid without long range order in its atomic arrangement, such as glass”",
+   "o": [
+    "an amorphous solid",
+    "a face centred cubic structure",
+    "a unit cell",
+    "a body centred cubic structure"
+   ],
+   "a": 0,
+   "s": "an amorphous solid: a solid without long range order in its atomic arrangement, such as glass.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the internal force per unit area within a material.",
+   "o": [
+    "brittleness",
+    "stress",
+    "ductility",
+    "ultimate tensile strength"
+   ],
+   "a": 1,
+   "s": "stress: the internal force per unit area within a material.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“the regular repeating arrangement of atoms in a solid” is the definition of",
+   "o": [
+    "a grain boundary",
+    "a crystal lattice",
+    "a unit cell",
+    "a point defect"
+   ],
+   "a": 1,
+   "s": "a crystal lattice: the regular repeating arrangement of atoms in a solid.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a rolled sheet of carbon atoms with exceptional strength and electrical behaviour?",
+   "o": [
+    "graphene",
+    "a biomaterial",
+    "a piezoelectric material",
+    "a carbon nanotube"
+   ],
+   "a": 3,
+   "s": "a carbon nanotube: a rolled sheet of carbon atoms with exceptional strength and electrical behaviour.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a substance with properties that make it useful in making things.",
+   "o": [
+    "materials engineering",
+    "a material",
+    "the structure property relationship",
+    "performance of a material"
+   ],
+   "a": 1,
+   "s": "a material: a substance with properties that make it useful in making things.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the attraction between oppositely charged ions formed by transfer of electrons.",
+   "o": [
+    "an atom",
+    "an electron shell",
+    "covalent bonding",
+    "ionic bonding"
+   ],
+   "a": 3,
+   "s": "ionic bonding: the attraction between oppositely charged ions formed by transfer of electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "“the greatest stress a material can carry before breaking” is the definition of",
+   "o": [
+    "ultimate tensile strength",
+    "stress",
+    "yield strength",
+    "the elastic modulus"
+   ],
+   "a": 0,
+   "s": "ultimate tensile strength: the greatest stress a material can carry before breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the region around a nucleus occupied by electrons of similar energy.",
+   "o": [
+    "secondary bonding",
+    "metallic bonding",
+    "an atom",
+    "an electron shell"
+   ],
+   "a": 3,
+   "s": "an electron shell: the region around a nucleus occupied by electrons of similar energy.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the link between a material's internal arrangement and the behaviour it shows”",
+   "o": [
+    "metals",
+    "materials engineering",
+    "materials science",
+    "the structure property relationship"
+   ],
+   "a": 3,
+   "s": "the structure property relationship: the link between a material's internal arrangement and the behaviour it shows.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "“the attraction between positive metal ions and a sea of delocalised electrons” is the definition of",
+   "o": [
+    "ionic bonding",
+    "metallic bonding",
+    "covalent bonding",
+    "valence electrons"
+   ],
+   "a": 1,
+   "s": "metallic bonding: the attraction between positive metal ions and a sea of delocalised electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "“weak attraction such as van der Waals forces that holds molecules together” is the definition of",
+   "o": [
+    "valence electrons",
+    "covalent bonding",
+    "secondary bonding",
+    "an electron shell"
+   ],
+   "a": 2,
+   "s": "secondary bonding: weak attraction such as van der Waals forces that holds molecules together.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the study of the structure, properties, processing and performance of materials.",
+   "o": [
+    "materials science",
+    "metals",
+    "performance of a material",
+    "a material"
+   ],
+   "a": 0,
+   "s": "materials science: the study of the structure, properties, processing and performance of materials.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the smallest repeating block that builds the whole crystal.",
+   "o": [
+    "a unit cell",
+    "a face centred cubic structure",
+    "a crystal lattice",
+    "a grain boundary"
+   ],
+   "a": 0,
+   "s": "a unit cell: the smallest repeating block that builds the whole crystal.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ability of a material to stretch into wire without breaking.",
+   "o": [
+    "stress",
+    "ductility",
+    "the elastic modulus",
+    "brittleness"
+   ],
+   "a": 1,
+   "s": "ductility: the ability of a material to stretch into wire without breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a material that changes its properties in response to an outside stimulus?",
+   "o": [
+    "a carbon nanotube",
+    "a piezoelectric material",
+    "a smart material",
+    "a shape memory alloy"
+   ],
+   "a": 2,
+   "s": "a smart material: a material that changes its properties in response to an outside stimulus.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the design and selection of materials for useful applications”",
+   "o": [
+    "processing",
+    "materials engineering",
+    "metals",
+    "materials science"
+   ],
+   "a": 1,
+   "s": "materials engineering: the design and selection of materials for useful applications.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "“the region around a nucleus occupied by electrons of similar energy” is the definition of",
+   "o": [
+    "an atom",
+    "ionic bonding",
+    "an electron shell",
+    "metallic bonding"
+   ],
+   "a": 2,
+   "s": "an electron shell: the region around a nucleus occupied by electrons of similar energy.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "“a solid without long range order in its atomic arrangement, such as glass” is the definition of",
+   "o": [
+    "an amorphous solid",
+    "a body centred cubic structure",
+    "a crystal lattice",
+    "a unit cell"
+   ],
+   "a": 0,
+   "s": "an amorphous solid: a solid without long range order in its atomic arrangement, such as glass.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “weak attraction such as van der Waals forces that holds molecules together”",
+   "o": [
+    "an electron shell",
+    "metallic bonding",
+    "covalent bonding",
+    "secondary bonding"
+   ],
+   "a": 3,
+   "s": "secondary bonding: weak attraction such as van der Waals forces that holds molecules together.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the outermost electrons that take part in bonding?",
+   "o": [
+    "covalent bonding",
+    "an electron shell",
+    "metallic bonding",
+    "valence electrons"
+   ],
+   "a": 3,
+   "s": "valence electrons: the outermost electrons that take part in bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means failure of a material after repeated cycles of stress below its strength?",
+   "o": [
+    "strain",
+    "ultimate tensile strength",
+    "fatigue",
+    "the elastic modulus"
+   ],
+   "a": 2,
+   "s": "fatigue: failure of a material after repeated cycles of stress below its strength.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as failure of a material after repeated cycles of stress below its strength.",
+   "o": [
+    "stress",
+    "fatigue",
+    "yield strength",
+    "ductility"
+   ],
+   "a": 1,
+   "s": "fatigue: failure of a material after repeated cycles of stress below its strength.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a single layer of carbon atoms arranged in a honeycomb lattice”",
+   "o": [
+    "a smart material",
+    "a carbon nanotube",
+    "a nanomaterial",
+    "graphene"
+   ],
+   "a": 3,
+   "s": "graphene: a single layer of carbon atoms arranged in a honeycomb lattice.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as materials made by combining two or more distinct materials to gain the strengths of both.",
+   "o": [
+    "semiconductors",
+    "an alloy",
+    "metals",
+    "composites"
+   ],
+   "a": 3,
+   "s": "composites: materials made by combining two or more distinct materials to gain the strengths of both.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“the tendency of a material to break with little deformation” is the definition of",
+   "o": [
+    "strain",
+    "the elastic modulus",
+    "stress",
+    "brittleness"
+   ],
+   "a": 3,
+   "s": "brittleness: the tendency of a material to break with little deformation.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“materials made by combining two or more distinct materials to gain the strengths of both” is the definition of",
+   "o": [
+    "materials science",
+    "ceramics",
+    "semiconductors",
+    "composites"
+   ],
+   "a": 3,
+   "s": "composites: materials made by combining two or more distinct materials to gain the strengths of both.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a lattice with atoms at the corners and face centres of the unit cell”",
+   "o": [
+    "a body centred cubic structure",
+    "a unit cell",
+    "a face centred cubic structure",
+    "a dislocation"
+   ],
+   "a": 2,
+   "s": "a face centred cubic structure: a lattice with atoms at the corners and face centres of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means materials built from long chain molecules, including plastics and rubbers?",
+   "o": [
+    "materials science",
+    "semiconductors",
+    "polymers",
+    "composites"
+   ],
+   "a": 2,
+   "s": "polymers: materials built from long chain molecules, including plastics and rubbers.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ratio of stress to strain in the region where a material returns to shape” describes which of the following?",
+   "o": [
+    "yield strength",
+    "the elastic modulus",
+    "strain",
+    "ultimate tensile strength"
+   ],
+   "a": 1,
+   "s": "the elastic modulus: the ratio of stress to strain in the region where a material returns to shape.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a substance with properties that make it useful in making things” describes which of the following?",
+   "o": [
+    "a material",
+    "performance of a material",
+    "metals",
+    "materials science"
+   ],
+   "a": 0,
+   "s": "a material: a substance with properties that make it useful in making things.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability of a material to stretch into wire without breaking”",
+   "o": [
+    "yield strength",
+    "stress",
+    "ductility",
+    "strain"
+   ],
+   "a": 2,
+   "s": "ductility: the ability of a material to stretch into wire without breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“the study of the structure, properties, processing and performance of materials” is the definition of",
+   "o": [
+    "the structure property relationship",
+    "materials science",
+    "materials engineering",
+    "a material"
+   ],
+   "a": 1,
+   "s": "materials science: the study of the structure, properties, processing and performance of materials.",
+   "t": "Meaning and scope of materials science",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the outermost electrons that take part in bonding”",
+   "o": [
+    "an electron shell",
+    "metallic bonding",
+    "an atom",
+    "valence electrons"
+   ],
+   "a": 3,
+   "s": "valence electrons: the outermost electrons that take part in bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the change in dimension of a material divided by its original dimension?",
+   "o": [
+    "strain",
+    "brittleness",
+    "stress",
+    "ultimate tensile strength"
+   ],
+   "a": 0,
+   "s": "strain: the change in dimension of a material divided by its original dimension.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“the outermost electrons that take part in bonding” is the definition of",
+   "o": [
+    "covalent bonding",
+    "metallic bonding",
+    "an atom",
+    "valence electrons"
+   ],
+   "a": 3,
+   "s": "valence electrons: the outermost electrons that take part in bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "“a material that changes its properties in response to an outside stimulus” is the definition of",
+   "o": [
+    "a smart material",
+    "graphene",
+    "a carbon nanotube",
+    "a shape memory alloy"
+   ],
+   "a": 0,
+   "s": "a smart material: a material that changes its properties in response to an outside stimulus.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the resistance of a material to indentation or scratching” describes which of the following?",
+   "o": [
+    "the elastic modulus",
+    "hardness",
+    "yield strength",
+    "ultimate tensile strength"
+   ],
+   "a": 1,
+   "s": "hardness: the resistance of a material to indentation or scratching.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a material that changes its properties in response to an outside stimulus.",
+   "o": [
+    "a carbon nanotube",
+    "a biomaterial",
+    "a shape memory alloy",
+    "a smart material"
+   ],
+   "a": 3,
+   "s": "a smart material: a material that changes its properties in response to an outside stimulus.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "difficult"
+  },
+  {
+   "q": "“materials of metallic elements that conduct heat and electricity and are strong and ductile” is the definition of",
+   "o": [
+    "an alloy",
+    "semiconductors",
+    "metals",
+    "composites"
+   ],
+   "a": 2,
+   "s": "metals: materials of metallic elements that conduct heat and electricity and are strong and ductile.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ratio of stress to strain in the region where a material returns to shape.",
+   "o": [
+    "the elastic modulus",
+    "ductility",
+    "yield strength",
+    "brittleness"
+   ],
+   "a": 0,
+   "s": "the elastic modulus: the ratio of stress to strain in the region where a material returns to shape.",
+   "t": "Mechanical properties of materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a metal made by melting two or more elements together to improve properties.",
+   "o": [
+    "ceramics",
+    "metals",
+    "an alloy",
+    "semiconductors"
+   ],
+   "a": 2,
+   "s": "an alloy: a metal made by melting two or more elements together to improve properties.",
+   "t": "Classification of engineering materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the regular repeating arrangement of atoms in a solid” describes which of the following?",
+   "o": [
+    "a grain boundary",
+    "a unit cell",
+    "a crystal lattice",
+    "a point defect"
+   ],
+   "a": 2,
+   "s": "a crystal lattice: the regular repeating arrangement of atoms in a solid.",
+   "t": "Crystal structure and defects",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the attraction between oppositely charged ions formed by transfer of electrons”",
+   "o": [
+    "ionic bonding",
+    "an atom",
+    "metallic bonding",
+    "covalent bonding"
+   ],
+   "a": 0,
+   "s": "ionic bonding: the attraction between oppositely charged ions formed by transfer of electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "difficult"
+  },
+  {
+   "q": "“the stress at which a material begins to deform permanently” is the definition of",
+   "o": [
+    "ductility",
+    "ultimate tensile strength",
+    "stress",
+    "yield strength"
+   ],
+   "a": 3,
+   "s": "yield strength: the stress at which a material begins to deform permanently.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the steps by which a raw material is turned into a finished component?",
+   "o": [
+    "materials engineering",
+    "processing",
+    "materials science",
+    "a material"
+   ],
+   "a": 1,
+   "s": "processing: the steps by which a raw material is turned into a finished component.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a material with at least one dimension on the scale of one to a hundred nanometres” describes which of the following?",
+   "o": [
+    "a biomaterial",
+    "a nanomaterial",
+    "a carbon nanotube",
+    "graphene"
+   ],
+   "a": 1,
+   "s": "a nanomaterial: a material with at least one dimension on the scale of one to a hundred nanometres.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the smallest repeating block that builds the whole crystal?",
+   "o": [
+    "a unit cell",
+    "a dislocation",
+    "a grain boundary",
+    "a point defect"
+   ],
+   "a": 0,
+   "s": "a unit cell: the smallest repeating block that builds the whole crystal.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the internal force per unit area within a material” describes which of the following?",
+   "o": [
+    "yield strength",
+    "the elastic modulus",
+    "stress",
+    "ultimate tensile strength"
+   ],
+   "a": 2,
+   "s": "stress: the internal force per unit area within a material.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a material that produces an electric charge when stressed?",
+   "o": [
+    "a shape memory alloy",
+    "a piezoelectric material",
+    "graphene",
+    "a smart material"
+   ],
+   "a": 1,
+   "s": "a piezoelectric material: a material that produces an electric charge when stressed.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of the structure, properties, processing and performance of materials”",
+   "o": [
+    "processing",
+    "a material",
+    "materials engineering",
+    "materials science"
+   ],
+   "a": 3,
+   "s": "materials science: the study of the structure, properties, processing and performance of materials.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as materials whose ability to conduct electricity lies between metals and insulators.",
+   "o": [
+    "semiconductors",
+    "an alloy",
+    "materials science",
+    "ceramics"
+   ],
+   "a": 0,
+   "s": "semiconductors: materials whose ability to conduct electricity lies between metals and insulators.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the tendency of a material to break with little deformation” describes which of the following?",
+   "o": [
+    "the elastic modulus",
+    "brittleness",
+    "ultimate tensile strength",
+    "strain"
+   ],
+   "a": 1,
+   "s": "brittleness: the tendency of a material to break with little deformation.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the surface where crystals of different orientation meet in a metal?",
+   "o": [
+    "a dislocation",
+    "a grain boundary",
+    "a face centred cubic structure",
+    "a crystal lattice"
+   ],
+   "a": 1,
+   "s": "a grain boundary: the surface where crystals of different orientation meet in a metal.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the regular repeating arrangement of atoms in a solid”",
+   "o": [
+    "a dislocation",
+    "a crystal lattice",
+    "a body centred cubic structure",
+    "a face centred cubic structure"
+   ],
+   "a": 1,
+   "s": "a crystal lattice: the regular repeating arrangement of atoms in a solid.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a material with at least one dimension on the scale of one to a hundred nanometres?",
+   "o": [
+    "a smart material",
+    "a nanomaterial",
+    "graphene",
+    "a carbon nanotube"
+   ],
+   "a": 1,
+   "s": "a nanomaterial: a material with at least one dimension on the scale of one to a hundred nanometres.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the change in dimension of a material divided by its original dimension.",
+   "o": [
+    "brittleness",
+    "strain",
+    "the elastic modulus",
+    "ultimate tensile strength"
+   ],
+   "a": 1,
+   "s": "strain: the change in dimension of a material divided by its original dimension.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as materials of metallic elements that conduct heat and electricity and are strong and ductile.",
+   "o": [
+    "materials science",
+    "ceramics",
+    "composites",
+    "metals"
+   ],
+   "a": 3,
+   "s": "metals: materials of metallic elements that conduct heat and electricity and are strong and ductile.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an alloy that returns to a set shape when heated” is the definition of",
+   "o": [
+    "graphene",
+    "a biomaterial",
+    "a shape memory alloy",
+    "a smart material"
+   ],
+   "a": 2,
+   "s": "a shape memory alloy: an alloy that returns to a set shape when heated.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the link between a material's internal arrangement and the behaviour it shows” describes which of the following?",
+   "o": [
+    "materials engineering",
+    "processing",
+    "the structure property relationship",
+    "performance of a material"
+   ],
+   "a": 2,
+   "s": "the structure property relationship: the link between a material's internal arrangement and the behaviour it shows.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a metal made by melting two or more elements together to improve properties” describes which of the following?",
+   "o": [
+    "an alloy",
+    "metals",
+    "polymers",
+    "composites"
+   ],
+   "a": 0,
+   "s": "an alloy: a metal made by melting two or more elements together to improve properties.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the attraction between positive metal ions and a sea of delocalised electrons” describes which of the following?",
+   "o": [
+    "ionic bonding",
+    "covalent bonding",
+    "metallic bonding",
+    "valence electrons"
+   ],
+   "a": 2,
+   "s": "metallic bonding: the attraction between positive metal ions and a sea of delocalised electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as how well a material carries out its intended function in service.",
+   "o": [
+    "materials science",
+    "metals",
+    "performance of a material",
+    "processing"
+   ],
+   "a": 2,
+   "s": "performance of a material: how well a material carries out its intended function in service.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the ratio of stress to strain in the region where a material returns to shape” is the definition of",
+   "o": [
+    "yield strength",
+    "the elastic modulus",
+    "ultimate tensile strength",
+    "brittleness"
+   ],
+   "a": 1,
+   "s": "the elastic modulus: the ratio of stress to strain in the region where a material returns to shape.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the tendency of a material to break with little deformation.",
+   "o": [
+    "ductility",
+    "brittleness",
+    "ultimate tensile strength",
+    "strain"
+   ],
+   "a": 1,
+   "s": "brittleness: the tendency of a material to break with little deformation.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the attraction between oppositely charged ions formed by transfer of electrons?",
+   "o": [
+    "covalent bonding",
+    "ionic bonding",
+    "an atom",
+    "an electron shell"
+   ],
+   "a": 1,
+   "s": "ionic bonding: the attraction between oppositely charged ions formed by transfer of electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the smallest repeating block that builds the whole crystal”",
+   "o": [
+    "a point defect",
+    "a unit cell",
+    "a dislocation",
+    "a body centred cubic structure"
+   ],
+   "a": 1,
+   "s": "a unit cell: the smallest repeating block that builds the whole crystal.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the design and selection of materials for useful applications” describes which of the following?",
+   "o": [
+    "materials engineering",
+    "metals",
+    "performance of a material",
+    "a material"
+   ],
+   "a": 0,
+   "s": "materials engineering: the design and selection of materials for useful applications.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the tendency of a material to break with little deformation?",
+   "o": [
+    "yield strength",
+    "the elastic modulus",
+    "stress",
+    "brittleness"
+   ],
+   "a": 3,
+   "s": "brittleness: the tendency of a material to break with little deformation.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a rolled sheet of carbon atoms with exceptional strength and electrical behaviour”",
+   "o": [
+    "graphene",
+    "a smart material",
+    "a biomaterial",
+    "a carbon nanotube"
+   ],
+   "a": 3,
+   "s": "a carbon nanotube: a rolled sheet of carbon atoms with exceptional strength and electrical behaviour.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the attraction between oppositely charged ions formed by transfer of electrons” is the definition of",
+   "o": [
+    "ionic bonding",
+    "an atom",
+    "valence electrons",
+    "an electron shell"
+   ],
+   "a": 0,
+   "s": "ionic bonding: the attraction between oppositely charged ions formed by transfer of electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the internal force per unit area within a material”",
+   "o": [
+    "the elastic modulus",
+    "ultimate tensile strength",
+    "yield strength",
+    "stress"
+   ],
+   "a": 3,
+   "s": "stress: the internal force per unit area within a material.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a lattice with atoms at the corners and face centres of the unit cell” is the definition of",
+   "o": [
+    "a body centred cubic structure",
+    "a unit cell",
+    "a face centred cubic structure",
+    "a dislocation"
+   ],
+   "a": 2,
+   "s": "a face centred cubic structure: a lattice with atoms at the corners and face centres of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a metal made by melting two or more elements together to improve properties” is the definition of",
+   "o": [
+    "an alloy",
+    "semiconductors",
+    "polymers",
+    "materials science"
+   ],
+   "a": 0,
+   "s": "an alloy: a metal made by melting two or more elements together to improve properties.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“failure of a material after repeated cycles of stress below its strength” is the definition of",
+   "o": [
+    "yield strength",
+    "the elastic modulus",
+    "ductility",
+    "fatigue"
+   ],
+   "a": 3,
+   "s": "fatigue: failure of a material after repeated cycles of stress below its strength.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the steps by which a raw material is turned into a finished component” describes which of the following?",
+   "o": [
+    "the structure property relationship",
+    "processing",
+    "a material",
+    "metals"
+   ],
+   "a": 1,
+   "s": "processing: the steps by which a raw material is turned into a finished component.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “materials of metallic elements that conduct heat and electricity and are strong and ductile”",
+   "o": [
+    "materials science",
+    "ceramics",
+    "metals",
+    "semiconductors"
+   ],
+   "a": 2,
+   "s": "metals: materials of metallic elements that conduct heat and electricity and are strong and ductile.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the stress at which a material begins to deform permanently.",
+   "o": [
+    "yield strength",
+    "ultimate tensile strength",
+    "strain",
+    "the elastic modulus"
+   ],
+   "a": 0,
+   "s": "yield strength: the stress at which a material begins to deform permanently.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a solid without long range order in its atomic arrangement, such as glass.",
+   "o": [
+    "a dislocation",
+    "an amorphous solid",
+    "a body centred cubic structure",
+    "a face centred cubic structure"
+   ],
+   "a": 1,
+   "s": "an amorphous solid: a solid without long range order in its atomic arrangement, such as glass.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “failure of a material after repeated cycles of stress below its strength” describes which of the following?",
+   "o": [
+    "ultimate tensile strength",
+    "stress",
+    "the elastic modulus",
+    "fatigue"
+   ],
+   "a": 3,
+   "s": "fatigue: failure of a material after repeated cycles of stress below its strength.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a material with at least one dimension on the scale of one to a hundred nanometres”",
+   "o": [
+    "a carbon nanotube",
+    "a nanomaterial",
+    "a smart material",
+    "a shape memory alloy"
+   ],
+   "a": 1,
+   "s": "a nanomaterial: a material with at least one dimension on the scale of one to a hundred nanometres.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a lattice with atoms at the corners and one in the centre of the unit cell” is the definition of",
+   "o": [
+    "a point defect",
+    "a face centred cubic structure",
+    "a body centred cubic structure",
+    "a unit cell"
+   ],
+   "a": 2,
+   "s": "a body centred cubic structure: a lattice with atoms at the corners and one in the centre of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a lattice with atoms at the corners and one in the centre of the unit cell” describes which of the following?",
+   "o": [
+    "a point defect",
+    "a unit cell",
+    "a crystal lattice",
+    "a body centred cubic structure"
+   ],
+   "a": 3,
+   "s": "a body centred cubic structure: a lattice with atoms at the corners and one in the centre of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means materials of metallic elements that conduct heat and electricity and are strong and ductile?",
+   "o": [
+    "metals",
+    "an alloy",
+    "materials science",
+    "ceramics"
+   ],
+   "a": 0,
+   "s": "metals: materials of metallic elements that conduct heat and electricity and are strong and ductile.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the change in dimension of a material divided by its original dimension” describes which of the following?",
+   "o": [
+    "ductility",
+    "strain",
+    "yield strength",
+    "stress"
+   ],
+   "a": 1,
+   "s": "strain: the change in dimension of a material divided by its original dimension.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an alloy that returns to a set shape when heated.",
+   "o": [
+    "a nanomaterial",
+    "graphene",
+    "a carbon nanotube",
+    "a shape memory alloy"
+   ],
+   "a": 3,
+   "s": "a shape memory alloy: an alloy that returns to a set shape when heated.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the greatest stress a material can carry before breaking”",
+   "o": [
+    "ultimate tensile strength",
+    "yield strength",
+    "the elastic modulus",
+    "brittleness"
+   ],
+   "a": 0,
+   "s": "ultimate tensile strength: the greatest stress a material can carry before breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the steps by which a raw material is turned into a finished component”",
+   "o": [
+    "the structure property relationship",
+    "processing",
+    "metals",
+    "a material"
+   ],
+   "a": 1,
+   "s": "processing: the steps by which a raw material is turned into a finished component.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an alloy that returns to a set shape when heated”",
+   "o": [
+    "a piezoelectric material",
+    "graphene",
+    "a nanomaterial",
+    "a shape memory alloy"
+   ],
+   "a": 3,
+   "s": "a shape memory alloy: an alloy that returns to a set shape when heated.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a material designed to work in contact with living tissue” describes which of the following?",
+   "o": [
+    "a smart material",
+    "a biomaterial",
+    "a nanomaterial",
+    "a shape memory alloy"
+   ],
+   "a": 1,
+   "s": "a biomaterial: a material designed to work in contact with living tissue.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a lattice with atoms at the corners and face centres of the unit cell?",
+   "o": [
+    "a grain boundary",
+    "a crystal lattice",
+    "a face centred cubic structure",
+    "a body centred cubic structure"
+   ],
+   "a": 2,
+   "s": "a face centred cubic structure: a lattice with atoms at the corners and face centres of the unit cell.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the smallest unit of an element that keeps its chemical properties?",
+   "o": [
+    "an atom",
+    "metallic bonding",
+    "ionic bonding",
+    "covalent bonding"
+   ],
+   "a": 0,
+   "s": "an atom: the smallest unit of an element that keeps its chemical properties.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the greatest stress a material can carry before breaking” describes which of the following?",
+   "o": [
+    "ultimate tensile strength",
+    "stress",
+    "strain",
+    "yield strength"
+   ],
+   "a": 0,
+   "s": "ultimate tensile strength: the greatest stress a material can carry before breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the outermost electrons that take part in bonding” describes which of the following?",
+   "o": [
+    "secondary bonding",
+    "an electron shell",
+    "valence electrons",
+    "ionic bonding"
+   ],
+   "a": 2,
+   "s": "valence electrons: the outermost electrons that take part in bonding.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a missing or displaced atom at a single lattice position”",
+   "o": [
+    "a unit cell",
+    "a crystal lattice",
+    "a point defect",
+    "a grain boundary"
+   ],
+   "a": 2,
+   "s": "a point defect: a missing or displaced atom at a single lattice position.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a substance with properties that make it useful in making things?",
+   "o": [
+    "performance of a material",
+    "metals",
+    "a material",
+    "materials science"
+   ],
+   "a": 2,
+   "s": "a material: a substance with properties that make it useful in making things.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a line defect in the lattice that allows crystals to deform without breaking.",
+   "o": [
+    "a point defect",
+    "a unit cell",
+    "a grain boundary",
+    "a dislocation"
+   ],
+   "a": 3,
+   "s": "a dislocation: a line defect in the lattice that allows crystals to deform without breaking.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the resistance of a material to indentation or scratching.",
+   "o": [
+    "yield strength",
+    "stress",
+    "hardness",
+    "strain"
+   ],
+   "a": 2,
+   "s": "hardness: the resistance of a material to indentation or scratching.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the study of the structure, properties, processing and performance of materials” describes which of the following?",
+   "o": [
+    "the structure property relationship",
+    "materials science",
+    "metals",
+    "processing"
+   ],
+   "a": 1,
+   "s": "materials science: the study of the structure, properties, processing and performance of materials.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a rolled sheet of carbon atoms with exceptional strength and electrical behaviour” describes which of the following?",
+   "o": [
+    "graphene",
+    "a piezoelectric material",
+    "a carbon nanotube",
+    "a smart material"
+   ],
+   "a": 2,
+   "s": "a carbon nanotube: a rolled sheet of carbon atoms with exceptional strength and electrical behaviour.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means materials whose ability to conduct electricity lies between metals and insulators?",
+   "o": [
+    "metals",
+    "polymers",
+    "semiconductors",
+    "an alloy"
+   ],
+   "a": 2,
+   "s": "semiconductors: materials whose ability to conduct electricity lies between metals and insulators.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the surface where crystals of different orientation meet in a metal.",
+   "o": [
+    "a face centred cubic structure",
+    "a grain boundary",
+    "a dislocation",
+    "a point defect"
+   ],
+   "a": 1,
+   "s": "a grain boundary: the surface where crystals of different orientation meet in a metal.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the region around a nucleus occupied by electrons of similar energy” describes which of the following?",
+   "o": [
+    "an atom",
+    "metallic bonding",
+    "secondary bonding",
+    "an electron shell"
+   ],
+   "a": 3,
+   "s": "an electron shell: the region around a nucleus occupied by electrons of similar energy.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “materials built from long chain molecules, including plastics and rubbers”",
+   "o": [
+    "ceramics",
+    "semiconductors",
+    "polymers",
+    "composites"
+   ],
+   "a": 2,
+   "s": "polymers: materials built from long chain molecules, including plastics and rubbers.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the attraction between positive metal ions and a sea of delocalised electrons.",
+   "o": [
+    "ionic bonding",
+    "secondary bonding",
+    "metallic bonding",
+    "valence electrons"
+   ],
+   "a": 2,
+   "s": "metallic bonding: the attraction between positive metal ions and a sea of delocalised electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stress at which a material begins to deform permanently”",
+   "o": [
+    "ductility",
+    "yield strength",
+    "the elastic modulus",
+    "brittleness"
+   ],
+   "a": 1,
+   "s": "yield strength: the stress at which a material begins to deform permanently.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the sharing of electrons between atoms.",
+   "o": [
+    "an atom",
+    "ionic bonding",
+    "metallic bonding",
+    "covalent bonding"
+   ],
+   "a": 3,
+   "s": "covalent bonding: the sharing of electrons between atoms.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a missing or displaced atom at a single lattice position?",
+   "o": [
+    "a point defect",
+    "a body centred cubic structure",
+    "a grain boundary",
+    "a dislocation"
+   ],
+   "a": 0,
+   "s": "a point defect: a missing or displaced atom at a single lattice position.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a substance with properties that make it useful in making things” is the definition of",
+   "o": [
+    "a material",
+    "materials engineering",
+    "the structure property relationship",
+    "performance of a material"
+   ],
+   "a": 0,
+   "s": "a material: a substance with properties that make it useful in making things.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “materials built from long chain molecules, including plastics and rubbers” describes which of the following?",
+   "o": [
+    "materials science",
+    "ceramics",
+    "polymers",
+    "composites"
+   ],
+   "a": 2,
+   "s": "polymers: materials built from long chain molecules, including plastics and rubbers.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a single layer of carbon atoms arranged in a honeycomb lattice” describes which of the following?",
+   "o": [
+    "a nanomaterial",
+    "a smart material",
+    "graphene",
+    "a shape memory alloy"
+   ],
+   "a": 2,
+   "s": "graphene: a single layer of carbon atoms arranged in a honeycomb lattice.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the stress at which a material begins to deform permanently?",
+   "o": [
+    "ultimate tensile strength",
+    "yield strength",
+    "brittleness",
+    "strain"
+   ],
+   "a": 1,
+   "s": "yield strength: the stress at which a material begins to deform permanently.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the greatest stress a material can carry before breaking.",
+   "o": [
+    "ultimate tensile strength",
+    "strain",
+    "the elastic modulus",
+    "yield strength"
+   ],
+   "a": 0,
+   "s": "ultimate tensile strength: the greatest stress a material can carry before breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a missing or displaced atom at a single lattice position” is the definition of",
+   "o": [
+    "a dislocation",
+    "a body centred cubic structure",
+    "a grain boundary",
+    "a point defect"
+   ],
+   "a": 3,
+   "s": "a point defect: a missing or displaced atom at a single lattice position.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as inorganic non metallic materials that are hard, brittle and heat resistant.",
+   "o": [
+    "composites",
+    "an alloy",
+    "ceramics",
+    "semiconductors"
+   ],
+   "a": 2,
+   "s": "ceramics: inorganic non metallic materials that are hard, brittle and heat resistant.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ratio of stress to strain in the region where a material returns to shape”",
+   "o": [
+    "the elastic modulus",
+    "ultimate tensile strength",
+    "strain",
+    "yield strength"
+   ],
+   "a": 0,
+   "s": "the elastic modulus: the ratio of stress to strain in the region where a material returns to shape.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the link between a material's internal arrangement and the behaviour it shows.",
+   "o": [
+    "the structure property relationship",
+    "a material",
+    "performance of a material",
+    "metals"
+   ],
+   "a": 0,
+   "s": "the structure property relationship: the link between a material's internal arrangement and the behaviour it shows.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "“how well a material carries out its intended function in service” is the definition of",
+   "o": [
+    "metals",
+    "materials science",
+    "performance of a material",
+    "materials engineering"
+   ],
+   "a": 2,
+   "s": "performance of a material: how well a material carries out its intended function in service.",
+   "t": "Meaning and scope of materials science",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ratio of stress to strain in the region where a material returns to shape?",
+   "o": [
+    "yield strength",
+    "the elastic modulus",
+    "ultimate tensile strength",
+    "ductility"
+   ],
+   "a": 1,
+   "s": "the elastic modulus: the ratio of stress to strain in the region where a material returns to shape.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the surface where crystals of different orientation meet in a metal” is the definition of",
+   "o": [
+    "a dislocation",
+    "a crystal lattice",
+    "a body centred cubic structure",
+    "a grain boundary"
+   ],
+   "a": 3,
+   "s": "a grain boundary: the surface where crystals of different orientation meet in a metal.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the change in dimension of a material divided by its original dimension” is the definition of",
+   "o": [
+    "yield strength",
+    "ductility",
+    "brittleness",
+    "strain"
+   ],
+   "a": 3,
+   "s": "strain: the change in dimension of a material divided by its original dimension.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the smallest repeating block that builds the whole crystal” describes which of the following?",
+   "o": [
+    "a unit cell",
+    "a point defect",
+    "a grain boundary",
+    "a body centred cubic structure"
+   ],
+   "a": 0,
+   "s": "a unit cell: the smallest repeating block that builds the whole crystal.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “materials whose ability to conduct electricity lies between metals and insulators”",
+   "o": [
+    "polymers",
+    "semiconductors",
+    "materials science",
+    "metals"
+   ],
+   "a": 1,
+   "s": "semiconductors: materials whose ability to conduct electricity lies between metals and insulators.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “materials made by combining two or more distinct materials to gain the strengths of both” describes which of the following?",
+   "o": [
+    "semiconductors",
+    "composites",
+    "materials science",
+    "ceramics"
+   ],
+   "a": 1,
+   "s": "composites: materials made by combining two or more distinct materials to gain the strengths of both.",
+   "t": "Classification of engineering materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ability of a material to stretch into wire without breaking” describes which of the following?",
+   "o": [
+    "brittleness",
+    "the elastic modulus",
+    "ductility",
+    "ultimate tensile strength"
+   ],
+   "a": 2,
+   "s": "ductility: the ability of a material to stretch into wire without breaking.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the resistance of a material to indentation or scratching?",
+   "o": [
+    "hardness",
+    "stress",
+    "yield strength",
+    "the elastic modulus"
+   ],
+   "a": 0,
+   "s": "hardness: the resistance of a material to indentation or scratching.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the attraction between positive metal ions and a sea of delocalised electrons?",
+   "o": [
+    "ionic bonding",
+    "metallic bonding",
+    "an atom",
+    "an electron shell"
+   ],
+   "a": 1,
+   "s": "metallic bonding: the attraction between positive metal ions and a sea of delocalised electrons.",
+   "t": "Atomic structure and bonding",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the energy a material absorbs before fracture” describes which of the following?",
+   "o": [
+    "yield strength",
+    "strain",
+    "toughness",
+    "stress"
+   ],
+   "a": 2,
+   "s": "toughness: the energy a material absorbs before fracture.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the stress at which a material begins to deform permanently” describes which of the following?",
+   "o": [
+    "stress",
+    "ductility",
+    "yield strength",
+    "ultimate tensile strength"
+   ],
+   "a": 2,
+   "s": "yield strength: the stress at which a material begins to deform permanently.",
+   "t": "Mechanical properties of materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a rolled sheet of carbon atoms with exceptional strength and electrical behaviour.",
+   "o": [
+    "a smart material",
+    "a shape memory alloy",
+    "graphene",
+    "a carbon nanotube"
+   ],
+   "a": 3,
+   "s": "a carbon nanotube: a rolled sheet of carbon atoms with exceptional strength and electrical behaviour.",
+   "t": "Frontiers: nanomaterials and smart materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the smallest repeating block that builds the whole crystal” is the definition of",
+   "o": [
+    "a crystal lattice",
+    "a unit cell",
+    "a face centred cubic structure",
+    "a dislocation"
+   ],
+   "a": 1,
+   "s": "a unit cell: the smallest repeating block that builds the whole crystal.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a solid without long range order in its atomic arrangement, such as glass?",
+   "o": [
+    "a body centred cubic structure",
+    "a point defect",
+    "an amorphous solid",
+    "a unit cell"
+   ],
+   "a": 2,
+   "s": "an amorphous solid: a solid without long range order in its atomic arrangement, such as glass.",
+   "t": "Crystal structure and defects",
+   "d": "very difficult"
+  }
+ ]
+}
