@@ -1,0 +1,4597 @@
+{
+ "code": "GEO 109",
+ "title": "Introduction to Hydrology",
+ "count": 352,
+ "tiers": {
+  "simple": 88,
+  "medium": 88,
+  "difficult": 88,
+  "very difficult": 88
+ },
+ "topics": [
+  "Meaning and scope of hydrology",
+  "The hydrological cycle",
+  "Precipitation and its measurement",
+  "Evaporation and transpiration",
+  "Infiltration and soil moisture",
+  "Runoff and streamflow"
+ ],
+ "items": [
+  {
+   "q": "In the study of The hydrological cycle, the hydrological cycle refers to",
+   "o": [
+    "the rate at which water moves from one store to another",
+    "the accounting of all water entering and leaving a basin",
+    "the average period water spends in a particular store",
+    "the continuous circulation of water between the ocean, atmosphere and land"
+   ],
+   "a": 3,
+   "s": "the hydrological cycle: the continuous circulation of water between the ocean, atmosphere and land. The other options describe the residence time of water, a flux in the water cycle, the catchment water balance.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "a stream hydrograph is best described as",
+   "o": [
+    "water moving across the ground surface towards a channel",
+    "the part of streamflow supplied by groundwater",
+    "the graph of discharge against time at a gauging point",
+    "the part of the hydrograph where discharge increases after rain"
+   ],
+   "a": 2,
+   "s": "a stream hydrograph: the graph of discharge against time at a gauging point. The other options describe the rising limb of a hydrograph, overland flow, base flow.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The hydrological cycle, condensation refers to",
+   "o": [
+    "the change of water vapour into liquid droplets",
+    "the accounting of all water entering and leaving a basin",
+    "the combined loss of water by evaporation and from plants",
+    "the continuous circulation of water between the ocean, atmosphere and land"
+   ],
+   "a": 0,
+   "s": "condensation: the change of water vapour into liquid droplets. The other options describe the hydrological cycle, evapotranspiration, the catchment water balance.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a rain gauge?",
+   "o": [
+    "water falling from the atmosphere to the ground",
+    "the depth of rain per unit of time",
+    "the instrument that collects and measures rainfall depth",
+    "a gauge that traces rainfall continuously against time"
+   ],
+   "a": 2,
+   "s": "a rain gauge: the instrument that collects and measures rainfall depth. The other options describe precipitation, rainfall intensity, a self recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "the catchment water balance is best described as",
+   "o": [
+    "the combined loss of water by evaporation and from plants",
+    "the accounting of all water entering and leaving a basin",
+    "the continuous circulation of water between the ocean, atmosphere and land",
+    "the change of water vapour into liquid droplets"
+   ],
+   "a": 1,
+   "s": "the catchment water balance: the accounting of all water entering and leaving a basin. The other options describe the hydrological cycle, evapotranspiration, condensation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "soil moisture is best described as",
+   "o": [
+    "the graph of infiltration rate falling with time during a storm",
+    "the water held in the spaces between soil particles",
+    "the maximum rate at which a soil can absorb water",
+    "the entry of water into the soil from the surface"
+   ],
+   "a": 1,
+   "s": "soil moisture: the water held in the spaces between soil particles. The other options describe an infiltration curve, infiltration, infiltration capacity.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of hydrology, the hydrological data record refers to",
+   "o": [
+    "the set of measurements over time used to plan water works",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology",
+    "the study of water in the atmosphere, on the surface, in the soil and underground"
+   ],
+   "a": 0,
+   "s": "the hydrological data record: the set of measurements over time used to plan water works. The other options describe the scope of hydrology, a drainage basin as a unit of study, hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, precipitation refers to",
+   "o": [
+    "water falling from the atmosphere to the ground",
+    "the depth of rain per unit of time",
+    "a gauge that traces rainfall continuously against time",
+    "the instrument that collects and measures rainfall depth"
+   ],
+   "a": 0,
+   "s": "precipitation: water falling from the atmosphere to the ground. The other options describe rainfall intensity, a self recording rain gauge, a rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains hydrography.",
+   "o": [
+    "the measurement and description of water bodies and their features",
+    "the point where rainfall, water level and flow are measured regularly",
+    "the set of measurements over time used to plan water works",
+    "the science that studies the occurrence, movement and distribution of water on the earth"
+   ],
+   "a": 0,
+   "s": "hydrography: the measurement and description of water bodies and their features. The other options describe a hydrological station, the hydrological data record, hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a lysimeter.",
+   "o": [
+    "the change of water to vapour from an open surface",
+    "the device that measures water loss from a block of soil and plants",
+    "the loss that would occur if water were always available",
+    "the loss of water vapour through the leaves of plants"
+   ],
+   "a": 1,
+   "s": "a lysimeter: the device that measures water loss from a block of soil and plants. The other options describe transpiration, potential evapotranspiration, evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the hydrological data record?",
+   "o": [
+    "the point where rainfall, water level and flow are measured regularly",
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the set of measurements over time used to plan water works",
+    "the use of hydrological knowledge to solve water supply, flood and irrigation problems"
+   ],
+   "a": 2,
+   "s": "the hydrological data record: the set of measurements over time used to plan water works. The other options describe applied hydrology, a hydrological station, the scope of hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "infiltration capacity is best described as",
+   "o": [
+    "the water held in the spaces between soil particles",
+    "the water a soil retains after excess has drained away",
+    "the state in which all soil pores are filled with water",
+    "the maximum rate at which a soil can absorb water"
+   ],
+   "a": 3,
+   "s": "infiltration capacity: the maximum rate at which a soil can absorb water. The other options describe soil moisture, saturation of the soil, field capacity.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Runoff and streamflow, base flow refers to",
+   "o": [
+    "the part of the hydrograph where discharge increases after rain",
+    "the graph relating water level in a channel to its discharge",
+    "the part of streamflow supplied by groundwater",
+    "water moving across the ground surface towards a channel"
+   ],
+   "a": 2,
+   "s": "base flow: the part of streamflow supplied by groundwater. The other options describe a rating curve, overland flow, the rising limb of a hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an isohyet?",
+   "o": [
+    "the average interval within which a rainfall event of given size is expected once",
+    "the depth of rain per unit of time",
+    "a line joining points of equal rainfall on a map",
+    "water falling from the atmosphere to the ground"
+   ],
+   "a": 2,
+   "s": "an isohyet: a line joining points of equal rainfall on a map. The other options describe a return period, precipitation, rainfall intensity.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Runoff and streamflow, overland flow refers to",
+   "o": [
+    "the part of streamflow supplied by groundwater",
+    "water moving across the ground surface towards a channel",
+    "the graph relating water level in a channel to its discharge",
+    "water that flows over the land surface or through the soil to a stream"
+   ],
+   "a": 1,
+   "s": "overland flow: water moving across the ground surface towards a channel. The other options describe base flow, a rating curve, runoff.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "runoff, as used in engineering drawing, means",
+   "o": [
+    "the falling part of the hydrograph after the peak",
+    "the graph relating water level in a channel to its discharge",
+    "the part of the hydrograph where discharge increases after rain",
+    "water that flows over the land surface or through the soil to a stream"
+   ],
+   "a": 3,
+   "s": "runoff: water that flows over the land surface or through the soil to a stream. The other options describe a rating curve, the rising limb of a hydrograph, the recession limb.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a flux in the water cycle?",
+   "o": [
+    "the rate at which water moves from one store to another",
+    "the average period water spends in a particular store",
+    "the accounting of all water entering and leaving a basin",
+    "the change of water vapour into liquid droplets"
+   ],
+   "a": 0,
+   "s": "a flux in the water cycle: the rate at which water moves from one store to another. The other options describe the residence time of water, condensation, the catchment water balance.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "the residence time of water, as used in engineering drawing, means",
+   "o": [
+    "the accounting of all water entering and leaving a basin",
+    "the rate at which water moves from one store to another",
+    "the combined loss of water by evaporation and from plants",
+    "the average period water spends in a particular store"
+   ],
+   "a": 3,
+   "s": "the residence time of water: the average period water spends in a particular store. The other options describe evapotranspiration, a flux in the water cycle, the catchment water balance.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the rising limb of a hydrograph.",
+   "o": [
+    "the graph of discharge against time at a gauging point",
+    "the falling part of the hydrograph after the peak",
+    "the part of streamflow supplied by groundwater",
+    "the part of the hydrograph where discharge increases after rain"
+   ],
+   "a": 3,
+   "s": "the rising limb of a hydrograph: the part of the hydrograph where discharge increases after rain. The other options describe a stream hydrograph, the recession limb, base flow.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an infiltration curve.",
+   "o": [
+    "the water a soil retains after excess has drained away",
+    "the entry of water into the soil from the surface",
+    "the graph of infiltration rate falling with time during a storm",
+    "the state in which all soil pores are filled with water"
+   ],
+   "a": 2,
+   "s": "an infiltration curve: the graph of infiltration rate falling with time during a storm. The other options describe field capacity, saturation of the soil, infiltration.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "the residence time of water is best described as",
+   "o": [
+    "the average period water spends in a particular store",
+    "the combined loss of water by evaporation and from plants",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the accounting of all water entering and leaving a basin"
+   ],
+   "a": 0,
+   "s": "the residence time of water: the average period water spends in a particular store. The other options describe a store of water in the cycle, evapotranspiration, the catchment water balance.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "a store of water in the cycle, as used in engineering drawing, means",
+   "o": [
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the combined loss of water by evaporation and from plants",
+    "the average period water spends in a particular store",
+    "the rate at which water moves from one store to another"
+   ],
+   "a": 0,
+   "s": "a store of water in the cycle: a place where water is held for a time, such as the ocean, soil or a lake. The other options describe a flux in the water cycle, evapotranspiration, the residence time of water.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "potential evapotranspiration, as used in engineering drawing, means",
+   "o": [
+    "the device that measures water loss from a block of soil and plants",
+    "the loss of water vapour through the leaves of plants",
+    "the loss that would occur if water were always available",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation"
+   ],
+   "a": 2,
+   "s": "potential evapotranspiration: the loss that would occur if water were always available. The other options describe transpiration, the pan coefficient, a lysimeter.",
+   "t": "Evaporation and transpiration",
+   "d": "simple"
+  },
+  {
+   "q": "a return period, as used in engineering drawing, means",
+   "o": [
+    "water falling from the atmosphere to the ground",
+    "a gauge that traces rainfall continuously against time",
+    "the average interval within which a rainfall event of given size is expected once",
+    "the average depth of rain over a whole basin"
+   ],
+   "a": 2,
+   "s": "a return period: the average interval within which a rainfall event of given size is expected once. The other options describe the areal rainfall of a catchment, a self recording rain gauge, precipitation.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a stream hydrograph.",
+   "o": [
+    "the part of the hydrograph where discharge increases after rain",
+    "water that flows over the land surface or through the soil to a stream",
+    "the falling part of the hydrograph after the peak",
+    "the graph of discharge against time at a gauging point"
+   ],
+   "a": 3,
+   "s": "a stream hydrograph: the graph of discharge against time at a gauging point. The other options describe runoff, the recession limb, the rising limb of a hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "condensation, as used in engineering drawing, means",
+   "o": [
+    "the change of water vapour into liquid droplets",
+    "the continuous circulation of water between the ocean, atmosphere and land",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the combined loss of water by evaporation and from plants"
+   ],
+   "a": 0,
+   "s": "condensation: the change of water vapour into liquid droplets. The other options describe evapotranspiration, the hydrological cycle, a store of water in the cycle.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "field capacity, as used in engineering drawing, means",
+   "o": [
+    "the moisture level below which plants can no longer draw water",
+    "the water a soil retains after excess has drained away",
+    "the graph of infiltration rate falling with time during a storm",
+    "the state in which all soil pores are filled with water"
+   ],
+   "a": 1,
+   "s": "field capacity: the water a soil retains after excess has drained away. The other options describe saturation of the soil, an infiltration curve, the wilting point.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines infiltration.",
+   "o": [
+    "the state in which all soil pores are filled with water",
+    "the water held in the spaces between soil particles",
+    "the entry of water into the soil from the surface",
+    "the moisture level below which plants can no longer draw water"
+   ],
+   "a": 2,
+   "s": "infiltration: the entry of water into the soil from the surface. The other options describe saturation of the soil, soil moisture, the wilting point.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "a drainage basin as a unit of study is best described as",
+   "o": [
+    "the set of measurements over time used to plan water works",
+    "the measurement and description of water bodies and their features",
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology",
+    "the use of hydrological knowledge to solve water supply, flood and irrigation problems"
+   ],
+   "a": 2,
+   "s": "a drainage basin as a unit of study: the area in which all water drains to one outlet, used as the basic unit in hydrology. The other options describe the hydrological data record, hydrography, applied hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "transpiration is best described as",
+   "o": [
+    "the device that measures water loss from a block of soil and plants",
+    "the loss that would occur if water were always available",
+    "the loss of water vapour through the leaves of plants",
+    "the open pan used to measure evaporation from a water surface"
+   ],
+   "a": 2,
+   "s": "transpiration: the loss of water vapour through the leaves of plants. The other options describe an evaporation pan, potential evapotranspiration, a lysimeter.",
+   "t": "Evaporation and transpiration",
+   "d": "simple"
+  },
+  {
+   "q": "an infiltration curve, as used in engineering drawing, means",
+   "o": [
+    "the state in which all soil pores are filled with water",
+    "the maximum rate at which a soil can absorb water",
+    "the moisture level below which plants can no longer draw water",
+    "the graph of infiltration rate falling with time during a storm"
+   ],
+   "a": 3,
+   "s": "an infiltration curve: the graph of infiltration rate falling with time during a storm. The other options describe infiltration capacity, saturation of the soil, the wilting point.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, rainfall intensity refers to",
+   "o": [
+    "the average interval within which a rainfall event of given size is expected once",
+    "the instrument that collects and measures rainfall depth",
+    "the average depth of rain over a whole basin",
+    "the depth of rain per unit of time"
+   ],
+   "a": 3,
+   "s": "rainfall intensity: the depth of rain per unit of time. The other options describe the areal rainfall of a catchment, a return period, a rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an isohyet.",
+   "o": [
+    "a line joining points of equal rainfall on a map",
+    "water falling from the atmosphere to the ground",
+    "a gauge that traces rainfall continuously against time",
+    "the instrument that collects and measures rainfall depth"
+   ],
+   "a": 0,
+   "s": "an isohyet: a line joining points of equal rainfall on a map. The other options describe precipitation, a self recording rain gauge, a rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of hydrology, hydrology refers to",
+   "o": [
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology",
+    "the point where rainfall, water level and flow are measured regularly",
+    "the science that studies the occurrence, movement and distribution of water on the earth"
+   ],
+   "a": 3,
+   "s": "hydrology: the science that studies the occurrence, movement and distribution of water on the earth. The other options describe a hydrological station, a drainage basin as a unit of study, the scope of hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the catchment water balance.",
+   "o": [
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the combined loss of water by evaporation and from plants",
+    "the accounting of all water entering and leaving a basin",
+    "the change of water vapour into liquid droplets"
+   ],
+   "a": 2,
+   "s": "the catchment water balance: the accounting of all water entering and leaving a basin. The other options describe a store of water in the cycle, evapotranspiration, condensation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a lysimeter.",
+   "o": [
+    "the device that measures water loss from a block of soil and plants",
+    "the loss that really occurs given the water actually present",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the loss of water vapour through the leaves of plants"
+   ],
+   "a": 0,
+   "s": "a lysimeter: the device that measures water loss from a block of soil and plants. The other options describe transpiration, actual evapotranspiration, the pan coefficient.",
+   "t": "Evaporation and transpiration",
+   "d": "simple"
+  },
+  {
+   "q": "hydrology, as used in engineering drawing, means",
+   "o": [
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology",
+    "the point where rainfall, water level and flow are measured regularly",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the study of water in the atmosphere, on the surface, in the soil and underground"
+   ],
+   "a": 2,
+   "s": "hydrology: the science that studies the occurrence, movement and distribution of water on the earth. The other options describe a drainage basin as a unit of study, a hydrological station, the scope of hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the rising limb of a hydrograph?",
+   "o": [
+    "water moving across the ground surface towards a channel",
+    "the graph of discharge against time at a gauging point",
+    "the falling part of the hydrograph after the peak",
+    "the part of the hydrograph where discharge increases after rain"
+   ],
+   "a": 3,
+   "s": "the rising limb of a hydrograph: the part of the hydrograph where discharge increases after rain. The other options describe the recession limb, overland flow, a stream hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "hydrography, as used in engineering drawing, means",
+   "o": [
+    "the set of measurements over time used to plan water works",
+    "the measurement and description of water bodies and their features",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the point where rainfall, water level and flow are measured regularly"
+   ],
+   "a": 1,
+   "s": "hydrography: the measurement and description of water bodies and their features. The other options describe the hydrological data record, hydrology, a hydrological station.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines soil moisture.",
+   "o": [
+    "the graph of infiltration rate falling with time during a storm",
+    "the entry of water into the soil from the surface",
+    "the water held in the spaces between soil particles",
+    "the state in which all soil pores are filled with water"
+   ],
+   "a": 2,
+   "s": "soil moisture: the water held in the spaces between soil particles. The other options describe infiltration, saturation of the soil, an infiltration curve.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "a self recording rain gauge is best described as",
+   "o": [
+    "the average interval within which a rainfall event of given size is expected once",
+    "a gauge that traces rainfall continuously against time",
+    "the depth of rain per unit of time",
+    "the average depth of rain over a whole basin"
+   ],
+   "a": 1,
+   "s": "a self recording rain gauge: a gauge that traces rainfall continuously against time. The other options describe rainfall intensity, the areal rainfall of a catchment, a return period.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "a self recording rain gauge, as used in engineering drawing, means",
+   "o": [
+    "the average depth of rain over a whole basin",
+    "a gauge that traces rainfall continuously against time",
+    "the average interval within which a rainfall event of given size is expected once",
+    "water falling from the atmosphere to the ground"
+   ],
+   "a": 1,
+   "s": "a self recording rain gauge: a gauge that traces rainfall continuously against time. The other options describe precipitation, a return period, the areal rainfall of a catchment.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "hydrography is best described as",
+   "o": [
+    "the set of measurements over time used to plan water works",
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the measurement and description of water bodies and their features",
+    "the use of hydrological knowledge to solve water supply, flood and irrigation problems"
+   ],
+   "a": 2,
+   "s": "hydrography: the measurement and description of water bodies and their features. The other options describe the scope of hydrology, applied hydrology, the hydrological data record.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes rainfall intensity?",
+   "o": [
+    "the depth of rain per unit of time",
+    "the average depth of rain over a whole basin",
+    "water falling from the atmosphere to the ground",
+    "a line joining points of equal rainfall on a map"
+   ],
+   "a": 0,
+   "s": "rainfall intensity: the depth of rain per unit of time. The other options describe the areal rainfall of a catchment, precipitation, an isohyet.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "the areal rainfall of a catchment is best described as",
+   "o": [
+    "the average interval within which a rainfall event of given size is expected once",
+    "the instrument that collects and measures rainfall depth",
+    "the average depth of rain over a whole basin",
+    "a line joining points of equal rainfall on a map"
+   ],
+   "a": 2,
+   "s": "the areal rainfall of a catchment: the average depth of rain over a whole basin. The other options describe an isohyet, a return period, a rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "condensation is best described as",
+   "o": [
+    "the change of water vapour into liquid droplets",
+    "the rate at which water moves from one store to another",
+    "the accounting of all water entering and leaving a basin",
+    "the average period water spends in a particular store"
+   ],
+   "a": 0,
+   "s": "condensation: the change of water vapour into liquid droplets. The other options describe a flux in the water cycle, the residence time of water, the catchment water balance.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, a self recording rain gauge refers to",
+   "o": [
+    "a line joining points of equal rainfall on a map",
+    "the instrument that collects and measures rainfall depth",
+    "a gauge that traces rainfall continuously against time",
+    "water falling from the atmosphere to the ground"
+   ],
+   "a": 2,
+   "s": "a self recording rain gauge: a gauge that traces rainfall continuously against time. The other options describe a rain gauge, an isohyet, precipitation.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines applied hydrology.",
+   "o": [
+    "the use of hydrological knowledge to solve water supply, flood and irrigation problems",
+    "the measurement and description of water bodies and their features",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the point where rainfall, water level and flow are measured regularly"
+   ],
+   "a": 0,
+   "s": "applied hydrology: the use of hydrological knowledge to solve water supply, flood and irrigation problems. The other options describe hydrology, hydrography, a hydrological station.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, interception loss refers to",
+   "o": [
+    "rain caught by vegetation and buildings that evaporates before reaching the soil",
+    "the instrument that collects and measures rainfall depth",
+    "water falling from the atmosphere to the ground",
+    "the depth of rain per unit of time"
+   ],
+   "a": 0,
+   "s": "interception loss: rain caught by vegetation and buildings that evaporates before reaching the soil. The other options describe a rain gauge, rainfall intensity, precipitation.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "a drainage basin as a unit of study, as used in engineering drawing, means",
+   "o": [
+    "the point where rainfall, water level and flow are measured regularly",
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology",
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the science that studies the occurrence, movement and distribution of water on the earth"
+   ],
+   "a": 1,
+   "s": "a drainage basin as a unit of study: the area in which all water drains to one outlet, used as the basic unit in hydrology. The other options describe hydrology, the scope of hydrology, a hydrological station.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "base flow, as used in engineering drawing, means",
+   "o": [
+    "water moving across the ground surface towards a channel",
+    "the part of the hydrograph where discharge increases after rain",
+    "the part of streamflow supplied by groundwater",
+    "the graph of discharge against time at a gauging point"
+   ],
+   "a": 2,
+   "s": "base flow: the part of streamflow supplied by groundwater. The other options describe overland flow, a stream hydrograph, the rising limb of a hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the scope of hydrology?",
+   "o": [
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the measurement and description of water bodies and their features",
+    "the set of measurements over time used to plan water works",
+    "the study of water in the atmosphere, on the surface, in the soil and underground"
+   ],
+   "a": 3,
+   "s": "the scope of hydrology: the study of water in the atmosphere, on the surface, in the soil and underground. The other options describe hydrography, the hydrological data record, hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains evapotranspiration.",
+   "o": [
+    "the combined loss of water by evaporation and from plants",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the continuous circulation of water between the ocean, atmosphere and land",
+    "the change of water vapour into liquid droplets"
+   ],
+   "a": 0,
+   "s": "evapotranspiration: the combined loss of water by evaporation and from plants. The other options describe the hydrological cycle, condensation, a store of water in the cycle.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the pan coefficient.",
+   "o": [
+    "the loss that really occurs given the water actually present",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the device that measures water loss from a block of soil and plants",
+    "the change of water to vapour from an open surface"
+   ],
+   "a": 1,
+   "s": "the pan coefficient: the factor used to convert pan evaporation to lake or reservoir evaporation. The other options describe actual evapotranspiration, a lysimeter, evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the scope of hydrology.",
+   "o": [
+    "the use of hydrological knowledge to solve water supply, flood and irrigation problems",
+    "the set of measurements over time used to plan water works",
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the measurement and description of water bodies and their features"
+   ],
+   "a": 2,
+   "s": "the scope of hydrology: the study of water in the atmosphere, on the surface, in the soil and underground. The other options describe applied hydrology, the hydrological data record, hydrography.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes actual evapotranspiration?",
+   "o": [
+    "the change of water to vapour from an open surface",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the loss that really occurs given the water actually present",
+    "the loss that would occur if water were always available"
+   ],
+   "a": 2,
+   "s": "actual evapotranspiration: the loss that really occurs given the water actually present. The other options describe evaporation, the pan coefficient, potential evapotranspiration.",
+   "t": "Evaporation and transpiration",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes evapotranspiration?",
+   "o": [
+    "the continuous circulation of water between the ocean, atmosphere and land",
+    "the rate at which water moves from one store to another",
+    "the accounting of all water entering and leaving a basin",
+    "the combined loss of water by evaporation and from plants"
+   ],
+   "a": 3,
+   "s": "evapotranspiration: the combined loss of water by evaporation and from plants. The other options describe the hydrological cycle, the catchment water balance, a flux in the water cycle.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Runoff and streamflow, the recession limb refers to",
+   "o": [
+    "the graph of discharge against time at a gauging point",
+    "the falling part of the hydrograph after the peak",
+    "the part of streamflow supplied by groundwater",
+    "water that flows over the land surface or through the soil to a stream"
+   ],
+   "a": 1,
+   "s": "the recession limb: the falling part of the hydrograph after the peak. The other options describe runoff, base flow, a stream hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a return period.",
+   "o": [
+    "the instrument that collects and measures rainfall depth",
+    "a line joining points of equal rainfall on a map",
+    "the average depth of rain over a whole basin",
+    "the average interval within which a rainfall event of given size is expected once"
+   ],
+   "a": 3,
+   "s": "a return period: the average interval within which a rainfall event of given size is expected once. The other options describe the areal rainfall of a catchment, a rain gauge, an isohyet.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the recession limb.",
+   "o": [
+    "water that flows over the land surface or through the soil to a stream",
+    "the falling part of the hydrograph after the peak",
+    "the part of streamflow supplied by groundwater",
+    "the graph relating water level in a channel to its discharge"
+   ],
+   "a": 1,
+   "s": "the recession limb: the falling part of the hydrograph after the peak. The other options describe runoff, a rating curve, base flow.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "a rating curve is best described as",
+   "o": [
+    "water moving across the ground surface towards a channel",
+    "the part of streamflow supplied by groundwater",
+    "the graph relating water level in a channel to its discharge",
+    "water that flows over the land surface or through the soil to a stream"
+   ],
+   "a": 2,
+   "s": "a rating curve: the graph relating water level in a channel to its discharge. The other options describe runoff, overland flow, base flow.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes saturation of the soil?",
+   "o": [
+    "the state in which all soil pores are filled with water",
+    "the moisture level below which plants can no longer draw water",
+    "the maximum rate at which a soil can absorb water",
+    "the entry of water into the soil from the surface"
+   ],
+   "a": 0,
+   "s": "saturation of the soil: the state in which all soil pores are filled with water. The other options describe the wilting point, infiltration, infiltration capacity.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Infiltration and soil moisture, infiltration refers to",
+   "o": [
+    "the water held in the spaces between soil particles",
+    "the entry of water into the soil from the surface",
+    "the maximum rate at which a soil can absorb water",
+    "the graph of infiltration rate falling with time during a storm"
+   ],
+   "a": 1,
+   "s": "infiltration: the entry of water into the soil from the surface. The other options describe soil moisture, infiltration capacity, an infiltration curve.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a drainage basin as a unit of study.",
+   "o": [
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the measurement and description of water bodies and their features"
+   ],
+   "a": 1,
+   "s": "a drainage basin as a unit of study: the area in which all water drains to one outlet, used as the basic unit in hydrology. The other options describe hydrology, hydrography, the scope of hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "the wilting point, as used in engineering drawing, means",
+   "o": [
+    "the state in which all soil pores are filled with water",
+    "the entry of water into the soil from the surface",
+    "the moisture level below which plants can no longer draw water",
+    "the graph of infiltration rate falling with time during a storm"
+   ],
+   "a": 2,
+   "s": "the wilting point: the moisture level below which plants can no longer draw water. The other options describe saturation of the soil, infiltration, an infiltration curve.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of hydrology, a hydrological station refers to",
+   "o": [
+    "the point where rainfall, water level and flow are measured regularly",
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology"
+   ],
+   "a": 0,
+   "s": "a hydrological station: the point where rainfall, water level and flow are measured regularly. The other options describe the scope of hydrology, hydrology, a drainage basin as a unit of study.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a flux in the water cycle.",
+   "o": [
+    "the average period water spends in a particular store",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the combined loss of water by evaporation and from plants",
+    "the rate at which water moves from one store to another"
+   ],
+   "a": 3,
+   "s": "a flux in the water cycle: the rate at which water moves from one store to another. The other options describe a store of water in the cycle, evapotranspiration, the residence time of water.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines interception loss.",
+   "o": [
+    "rain caught by vegetation and buildings that evaporates before reaching the soil",
+    "water falling from the atmosphere to the ground",
+    "the instrument that collects and measures rainfall depth",
+    "a line joining points of equal rainfall on a map"
+   ],
+   "a": 0,
+   "s": "interception loss: rain caught by vegetation and buildings that evaporates before reaching the soil. The other options describe an isohyet, precipitation, a rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "the hydrological cycle is best described as",
+   "o": [
+    "the combined loss of water by evaporation and from plants",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the continuous circulation of water between the ocean, atmosphere and land",
+    "the average period water spends in a particular store"
+   ],
+   "a": 2,
+   "s": "the hydrological cycle: the continuous circulation of water between the ocean, atmosphere and land. The other options describe a store of water in the cycle, evapotranspiration, the residence time of water.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the areal rainfall of a catchment.",
+   "o": [
+    "a gauge that traces rainfall continuously against time",
+    "the average interval within which a rainfall event of given size is expected once",
+    "the average depth of rain over a whole basin",
+    "water falling from the atmosphere to the ground"
+   ],
+   "a": 2,
+   "s": "the areal rainfall of a catchment: the average depth of rain over a whole basin. The other options describe precipitation, a self recording rain gauge, a return period.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes infiltration?",
+   "o": [
+    "the entry of water into the soil from the surface",
+    "the water a soil retains after excess has drained away",
+    "the maximum rate at which a soil can absorb water",
+    "the state in which all soil pores are filled with water"
+   ],
+   "a": 0,
+   "s": "infiltration: the entry of water into the soil from the surface. The other options describe saturation of the soil, field capacity, infiltration capacity.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the hydrological data record.",
+   "o": [
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology",
+    "the set of measurements over time used to plan water works",
+    "the point where rainfall, water level and flow are measured regularly"
+   ],
+   "a": 2,
+   "s": "the hydrological data record: the set of measurements over time used to plan water works. The other options describe the scope of hydrology, a drainage basin as a unit of study, a hydrological station.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a store of water in the cycle.",
+   "o": [
+    "the continuous circulation of water between the ocean, atmosphere and land",
+    "the accounting of all water entering and leaving a basin",
+    "the rate at which water moves from one store to another",
+    "a place where water is held for a time, such as the ocean, soil or a lake"
+   ],
+   "a": 3,
+   "s": "a store of water in the cycle: a place where water is held for a time, such as the ocean, soil or a lake. The other options describe the catchment water balance, a flux in the water cycle, the hydrological cycle.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the residence time of water.",
+   "o": [
+    "the rate at which water moves from one store to another",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the average period water spends in a particular store",
+    "the accounting of all water entering and leaving a basin"
+   ],
+   "a": 2,
+   "s": "the residence time of water: the average period water spends in a particular store. The other options describe the catchment water balance, a flux in the water cycle, a store of water in the cycle.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The hydrological cycle, a flux in the water cycle refers to",
+   "o": [
+    "the combined loss of water by evaporation and from plants",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the average period water spends in a particular store",
+    "the rate at which water moves from one store to another"
+   ],
+   "a": 3,
+   "s": "a flux in the water cycle: the rate at which water moves from one store to another. The other options describe evapotranspiration, the residence time of water, a store of water in the cycle.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the pan coefficient.",
+   "o": [
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the loss of water vapour through the leaves of plants",
+    "the device that measures water loss from a block of soil and plants",
+    "the loss that really occurs given the water actually present"
+   ],
+   "a": 0,
+   "s": "the pan coefficient: the factor used to convert pan evaporation to lake or reservoir evaporation. The other options describe actual evapotranspiration, transpiration, a lysimeter.",
+   "t": "Evaporation and transpiration",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Infiltration and soil moisture, field capacity refers to",
+   "o": [
+    "the graph of infiltration rate falling with time during a storm",
+    "the water a soil retains after excess has drained away",
+    "the state in which all soil pores are filled with water",
+    "the entry of water into the soil from the surface"
+   ],
+   "a": 1,
+   "s": "field capacity: the water a soil retains after excess has drained away. The other options describe infiltration, an infiltration curve, saturation of the soil.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines actual evapotranspiration.",
+   "o": [
+    "the loss that really occurs given the water actually present",
+    "the loss that would occur if water were always available",
+    "the change of water to vapour from an open surface",
+    "the loss of water vapour through the leaves of plants"
+   ],
+   "a": 0,
+   "s": "actual evapotranspiration: the loss that really occurs given the water actually present. The other options describe evaporation, transpiration, potential evapotranspiration.",
+   "t": "Evaporation and transpiration",
+   "d": "simple"
+  },
+  {
+   "q": "the catchment water balance, as used in engineering drawing, means",
+   "o": [
+    "the average period water spends in a particular store",
+    "the combined loss of water by evaporation and from plants",
+    "the accounting of all water entering and leaving a basin",
+    "the rate at which water moves from one store to another"
+   ],
+   "a": 2,
+   "s": "the catchment water balance: the accounting of all water entering and leaving a basin. The other options describe evapotranspiration, a flux in the water cycle, the residence time of water.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a hydrological station.",
+   "o": [
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the point where rainfall, water level and flow are measured regularly",
+    "the measurement and description of water bodies and their features"
+   ],
+   "a": 2,
+   "s": "a hydrological station: the point where rainfall, water level and flow are measured regularly. The other options describe hydrography, hydrology, the scope of hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines runoff.",
+   "o": [
+    "the falling part of the hydrograph after the peak",
+    "water moving across the ground surface towards a channel",
+    "the graph relating water level in a channel to its discharge",
+    "water that flows over the land surface or through the soil to a stream"
+   ],
+   "a": 3,
+   "s": "runoff: water that flows over the land surface or through the soil to a stream. The other options describe overland flow, a rating curve, the recession limb.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes overland flow?",
+   "o": [
+    "the falling part of the hydrograph after the peak",
+    "water that flows over the land surface or through the soil to a stream",
+    "the part of streamflow supplied by groundwater",
+    "water moving across the ground surface towards a channel"
+   ],
+   "a": 3,
+   "s": "overland flow: water moving across the ground surface towards a channel. The other options describe runoff, base flow, the recession limb.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a current meter.",
+   "o": [
+    "the instrument used to measure the velocity of flowing water",
+    "the graph of discharge against time at a gauging point",
+    "the part of the hydrograph where discharge increases after rain",
+    "the falling part of the hydrograph after the peak"
+   ],
+   "a": 0,
+   "s": "a current meter: the instrument used to measure the velocity of flowing water. The other options describe a stream hydrograph, the recession limb, the rising limb of a hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains infiltration capacity.",
+   "o": [
+    "the maximum rate at which a soil can absorb water",
+    "the water held in the spaces between soil particles",
+    "the graph of infiltration rate falling with time during a storm",
+    "the state in which all soil pores are filled with water"
+   ],
+   "a": 0,
+   "s": "infiltration capacity: the maximum rate at which a soil can absorb water. The other options describe saturation of the soil, soil moisture, an infiltration curve.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Infiltration and soil moisture, soil moisture refers to",
+   "o": [
+    "the water held in the spaces between soil particles",
+    "the moisture level below which plants can no longer draw water",
+    "the graph of infiltration rate falling with time during a storm",
+    "the water a soil retains after excess has drained away"
+   ],
+   "a": 0,
+   "s": "soil moisture: the water held in the spaces between soil particles. The other options describe an infiltration curve, field capacity, the wilting point.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Runoff and streamflow, runoff refers to",
+   "o": [
+    "water moving across the ground surface towards a channel",
+    "water that flows over the land surface or through the soil to a stream",
+    "the graph of discharge against time at a gauging point",
+    "the graph relating water level in a channel to its discharge"
+   ],
+   "a": 1,
+   "s": "runoff: water that flows over the land surface or through the soil to a stream. The other options describe overland flow, a rating curve, a stream hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the wilting point?",
+   "o": [
+    "the graph of infiltration rate falling with time during a storm",
+    "the entry of water into the soil from the surface",
+    "the water a soil retains after excess has drained away",
+    "the moisture level below which plants can no longer draw water"
+   ],
+   "a": 3,
+   "s": "the wilting point: the moisture level below which plants can no longer draw water. The other options describe an infiltration curve, infiltration, field capacity.",
+   "t": "Infiltration and soil moisture",
+   "d": "simple"
+  },
+  {
+   "q": "a stream hydrograph, as used in engineering drawing, means",
+   "o": [
+    "the graph relating water level in a channel to its discharge",
+    "the part of streamflow supplied by groundwater",
+    "the part of the hydrograph where discharge increases after rain",
+    "the graph of discharge against time at a gauging point"
+   ],
+   "a": 3,
+   "s": "a stream hydrograph: the graph of discharge against time at a gauging point. The other options describe base flow, a rating curve, the rising limb of a hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an evaporation pan?",
+   "o": [
+    "the loss of water vapour through the leaves of plants",
+    "the change of water to vapour from an open surface",
+    "the loss that really occurs given the water actually present",
+    "the open pan used to measure evaporation from a water surface"
+   ],
+   "a": 3,
+   "s": "an evaporation pan: the open pan used to measure evaporation from a water surface. The other options describe actual evapotranspiration, transpiration, evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Evaporation and transpiration, transpiration refers to",
+   "o": [
+    "the loss of water vapour through the leaves of plants",
+    "the change of water to vapour from an open surface",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the loss that really occurs given the water actually present"
+   ],
+   "a": 0,
+   "s": "transpiration: the loss of water vapour through the leaves of plants. The other options describe evaporation, the pan coefficient, actual evapotranspiration.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "overland flow is best described as",
+   "o": [
+    "the part of streamflow supplied by groundwater",
+    "the part of the hydrograph where discharge increases after rain",
+    "the graph relating water level in a channel to its discharge",
+    "water moving across the ground surface towards a channel"
+   ],
+   "a": 3,
+   "s": "overland flow: water moving across the ground surface towards a channel. The other options describe a rating curve, base flow, the rising limb of a hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "a current meter is best described as",
+   "o": [
+    "the falling part of the hydrograph after the peak",
+    "the instrument used to measure the velocity of flowing water",
+    "the graph of discharge against time at a gauging point",
+    "water moving across the ground surface towards a channel"
+   ],
+   "a": 1,
+   "s": "a current meter: the instrument used to measure the velocity of flowing water. The other options describe a stream hydrograph, the recession limb, overland flow.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the hydrological cycle?",
+   "o": [
+    "the average period water spends in a particular store",
+    "the combined loss of water by evaporation and from plants",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the continuous circulation of water between the ocean, atmosphere and land"
+   ],
+   "a": 3,
+   "s": "the hydrological cycle: the continuous circulation of water between the ocean, atmosphere and land. The other options describe the residence time of water, a store of water in the cycle, evapotranspiration.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a rain gauge.",
+   "o": [
+    "a line joining points of equal rainfall on a map",
+    "water falling from the atmosphere to the ground",
+    "the instrument that collects and measures rainfall depth",
+    "a gauge that traces rainfall continuously against time"
+   ],
+   "a": 2,
+   "s": "a rain gauge: the instrument that collects and measures rainfall depth. The other options describe an isohyet, precipitation, a self recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains potential evapotranspiration.",
+   "o": [
+    "the loss that would occur if water were always available",
+    "the loss that really occurs given the water actually present",
+    "the device that measures water loss from a block of soil and plants",
+    "the loss of water vapour through the leaves of plants"
+   ],
+   "a": 0,
+   "s": "potential evapotranspiration: the loss that would occur if water were always available. The other options describe actual evapotranspiration, a lysimeter, transpiration.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "the scope of hydrology, as used in engineering drawing, means",
+   "o": [
+    "the point where rainfall, water level and flow are measured regularly",
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the measurement and description of water bodies and their features",
+    "the science that studies the occurrence, movement and distribution of water on the earth"
+   ],
+   "a": 1,
+   "s": "the scope of hydrology: the study of water in the atmosphere, on the surface, in the soil and underground. The other options describe hydrology, a hydrological station, hydrography.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a current meter?",
+   "o": [
+    "the graph of discharge against time at a gauging point",
+    "the instrument used to measure the velocity of flowing water",
+    "water that flows over the land surface or through the soil to a stream",
+    "the part of the hydrograph where discharge increases after rain"
+   ],
+   "a": 1,
+   "s": "a current meter: the instrument used to measure the velocity of flowing water. The other options describe a stream hydrograph, runoff, the rising limb of a hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes evaporation?",
+   "o": [
+    "the change of water to vapour from an open surface",
+    "the loss that really occurs given the water actually present",
+    "the device that measures water loss from a block of soil and plants",
+    "the loss of water vapour through the leaves of plants"
+   ],
+   "a": 0,
+   "s": "evaporation: the change of water to vapour from an open surface. The other options describe a lysimeter, transpiration, actual evapotranspiration.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Evaporation and transpiration, the pan coefficient refers to",
+   "o": [
+    "the loss that would occur if water were always available",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the device that measures water loss from a block of soil and plants",
+    "the change of water to vapour from an open surface"
+   ],
+   "a": 1,
+   "s": "the pan coefficient: the factor used to convert pan evaporation to lake or reservoir evaporation. The other options describe a lysimeter, potential evapotranspiration, evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes potential evapotranspiration?",
+   "o": [
+    "the loss of water vapour through the leaves of plants",
+    "the loss that really occurs given the water actually present",
+    "the change of water to vapour from an open surface",
+    "the loss that would occur if water were always available"
+   ],
+   "a": 3,
+   "s": "potential evapotranspiration: the loss that would occur if water were always available. The other options describe actual evapotranspiration, transpiration, evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Infiltration and soil moisture, infiltration capacity refers to",
+   "o": [
+    "the water held in the spaces between soil particles",
+    "the maximum rate at which a soil can absorb water",
+    "the water a soil retains after excess has drained away",
+    "the entry of water into the soil from the surface"
+   ],
+   "a": 1,
+   "s": "infiltration capacity: the maximum rate at which a soil can absorb water. The other options describe soil moisture, infiltration, field capacity.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "evaporation, as used in engineering drawing, means",
+   "o": [
+    "the loss of water vapour through the leaves of plants",
+    "the device that measures water loss from a block of soil and plants",
+    "the change of water to vapour from an open surface",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation"
+   ],
+   "a": 2,
+   "s": "evaporation: the change of water to vapour from an open surface. The other options describe the pan coefficient, transpiration, a lysimeter.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of hydrology, applied hydrology refers to",
+   "o": [
+    "the use of hydrological knowledge to solve water supply, flood and irrigation problems",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the set of measurements over time used to plan water works",
+    "the study of water in the atmosphere, on the surface, in the soil and underground"
+   ],
+   "a": 0,
+   "s": "applied hydrology: the use of hydrological knowledge to solve water supply, flood and irrigation problems. The other options describe hydrology, the scope of hydrology, the hydrological data record.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a store of water in the cycle?",
+   "o": [
+    "the average period water spends in a particular store",
+    "the continuous circulation of water between the ocean, atmosphere and land",
+    "the rate at which water moves from one store to another",
+    "a place where water is held for a time, such as the ocean, soil or a lake"
+   ],
+   "a": 3,
+   "s": "a store of water in the cycle: a place where water is held for a time, such as the ocean, soil or a lake. The other options describe the hydrological cycle, a flux in the water cycle, the residence time of water.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines transpiration.",
+   "o": [
+    "the loss that would occur if water were always available",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the change of water to vapour from an open surface",
+    "the loss of water vapour through the leaves of plants"
+   ],
+   "a": 3,
+   "s": "transpiration: the loss of water vapour through the leaves of plants. The other options describe potential evapotranspiration, the pan coefficient, evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "saturation of the soil is best described as",
+   "o": [
+    "the graph of infiltration rate falling with time during a storm",
+    "the moisture level below which plants can no longer draw water",
+    "the state in which all soil pores are filled with water",
+    "the water held in the spaces between soil particles"
+   ],
+   "a": 2,
+   "s": "saturation of the soil: the state in which all soil pores are filled with water. The other options describe the wilting point, soil moisture, an infiltration curve.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an infiltration curve?",
+   "o": [
+    "the water held in the spaces between soil particles",
+    "the graph of infiltration rate falling with time during a storm",
+    "the water a soil retains after excess has drained away",
+    "the moisture level below which plants can no longer draw water"
+   ],
+   "a": 1,
+   "s": "an infiltration curve: the graph of infiltration rate falling with time during a storm. The other options describe field capacity, the wilting point, soil moisture.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a rating curve?",
+   "o": [
+    "the part of the hydrograph where discharge increases after rain",
+    "water that flows over the land surface or through the soil to a stream",
+    "the graph relating water level in a channel to its discharge",
+    "the graph of discharge against time at a gauging point"
+   ],
+   "a": 2,
+   "s": "a rating curve: the graph relating water level in a channel to its discharge. The other options describe the rising limb of a hydrograph, a stream hydrograph, runoff.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "rainfall intensity is best described as",
+   "o": [
+    "the average depth of rain over a whole basin",
+    "the depth of rain per unit of time",
+    "water falling from the atmosphere to the ground",
+    "the average interval within which a rainfall event of given size is expected once"
+   ],
+   "a": 1,
+   "s": "rainfall intensity: the depth of rain per unit of time. The other options describe the areal rainfall of a catchment, a return period, precipitation.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Evaporation and transpiration, an evaporation pan refers to",
+   "o": [
+    "the device that measures water loss from a block of soil and plants",
+    "the loss of water vapour through the leaves of plants",
+    "the open pan used to measure evaporation from a water surface",
+    "the loss that would occur if water were always available"
+   ],
+   "a": 2,
+   "s": "an evaporation pan: the open pan used to measure evaporation from a water surface. The other options describe a lysimeter, potential evapotranspiration, transpiration.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The hydrological cycle, evapotranspiration refers to",
+   "o": [
+    "the average period water spends in a particular store",
+    "a place where water is held for a time, such as the ocean, soil or a lake",
+    "the change of water vapour into liquid droplets",
+    "the combined loss of water by evaporation and from plants"
+   ],
+   "a": 3,
+   "s": "evapotranspiration: the combined loss of water by evaporation and from plants. The other options describe condensation, the residence time of water, a store of water in the cycle.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines an isohyet.",
+   "o": [
+    "the depth of rain per unit of time",
+    "a line joining points of equal rainfall on a map",
+    "water falling from the atmosphere to the ground",
+    "the instrument that collects and measures rainfall depth"
+   ],
+   "a": 1,
+   "s": "an isohyet: a line joining points of equal rainfall on a map. The other options describe a rain gauge, precipitation, rainfall intensity.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the wilting point.",
+   "o": [
+    "the maximum rate at which a soil can absorb water",
+    "the moisture level below which plants can no longer draw water",
+    "the graph of infiltration rate falling with time during a storm",
+    "the entry of water into the soil from the surface"
+   ],
+   "a": 1,
+   "s": "the wilting point: the moisture level below which plants can no longer draw water. The other options describe infiltration, infiltration capacity, an infiltration curve.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains actual evapotranspiration.",
+   "o": [
+    "the device that measures water loss from a block of soil and plants",
+    "the loss of water vapour through the leaves of plants",
+    "the loss that really occurs given the water actually present",
+    "the change of water to vapour from an open surface"
+   ],
+   "a": 2,
+   "s": "actual evapotranspiration: the loss that really occurs given the water actually present. The other options describe evaporation, transpiration, a lysimeter.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Infiltration and soil moisture, saturation of the soil refers to",
+   "o": [
+    "the state in which all soil pores are filled with water",
+    "the water a soil retains after excess has drained away",
+    "the graph of infiltration rate falling with time during a storm",
+    "the moisture level below which plants can no longer draw water"
+   ],
+   "a": 0,
+   "s": "saturation of the soil: the state in which all soil pores are filled with water. The other options describe an infiltration curve, field capacity, the wilting point.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "evaporation is best described as",
+   "o": [
+    "the loss that really occurs given the water actually present",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the change of water to vapour from an open surface",
+    "the loss of water vapour through the leaves of plants"
+   ],
+   "a": 2,
+   "s": "evaporation: the change of water to vapour from an open surface. The other options describe actual evapotranspiration, the pan coefficient, transpiration.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a return period.",
+   "o": [
+    "the depth of rain per unit of time",
+    "water falling from the atmosphere to the ground",
+    "the average interval within which a rainfall event of given size is expected once",
+    "a line joining points of equal rainfall on a map"
+   ],
+   "a": 2,
+   "s": "a return period: the average interval within which a rainfall event of given size is expected once. The other options describe precipitation, an isohyet, rainfall intensity.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, a rain gauge refers to",
+   "o": [
+    "a gauge that traces rainfall continuously against time",
+    "the instrument that collects and measures rainfall depth",
+    "the depth of rain per unit of time",
+    "a line joining points of equal rainfall on a map"
+   ],
+   "a": 1,
+   "s": "a rain gauge: the instrument that collects and measures rainfall depth. The other options describe a self recording rain gauge, an isohyet, rainfall intensity.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "precipitation, as used in engineering drawing, means",
+   "o": [
+    "the average depth of rain over a whole basin",
+    "a line joining points of equal rainfall on a map",
+    "a gauge that traces rainfall continuously against time",
+    "water falling from the atmosphere to the ground"
+   ],
+   "a": 3,
+   "s": "precipitation: water falling from the atmosphere to the ground. The other options describe an isohyet, the areal rainfall of a catchment, a self recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "hydrology is best described as",
+   "o": [
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the area in which all water drains to one outlet, used as the basic unit in hydrology",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the set of measurements over time used to plan water works"
+   ],
+   "a": 2,
+   "s": "hydrology: the science that studies the occurrence, movement and distribution of water on the earth. The other options describe the scope of hydrology, a drainage basin as a unit of study, the hydrological data record.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "an evaporation pan, as used in engineering drawing, means",
+   "o": [
+    "the device that measures water loss from a block of soil and plants",
+    "the loss that would occur if water were always available",
+    "the factor used to convert pan evaporation to lake or reservoir evaporation",
+    "the open pan used to measure evaporation from a water surface"
+   ],
+   "a": 3,
+   "s": "an evaporation pan: the open pan used to measure evaporation from a water surface. The other options describe the pan coefficient, potential evapotranspiration, a lysimeter.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "applied hydrology, as used in engineering drawing, means",
+   "o": [
+    "the use of hydrological knowledge to solve water supply, flood and irrigation problems",
+    "the science that studies the occurrence, movement and distribution of water on the earth",
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the measurement and description of water bodies and their features"
+   ],
+   "a": 0,
+   "s": "applied hydrology: the use of hydrological knowledge to solve water supply, flood and irrigation problems. The other options describe hydrography, the scope of hydrology, hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "a lysimeter is best described as",
+   "o": [
+    "the loss that would occur if water were always available",
+    "the open pan used to measure evaporation from a water surface",
+    "the device that measures water loss from a block of soil and plants",
+    "the loss of water vapour through the leaves of plants"
+   ],
+   "a": 2,
+   "s": "a lysimeter: the device that measures water loss from a block of soil and plants. The other options describe transpiration, potential evapotranspiration, an evaporation pan.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "the areal rainfall of a catchment, as used in engineering drawing, means",
+   "o": [
+    "the depth of rain per unit of time",
+    "the average depth of rain over a whole basin",
+    "a gauge that traces rainfall continuously against time",
+    "a line joining points of equal rainfall on a map"
+   ],
+   "a": 1,
+   "s": "the areal rainfall of a catchment: the average depth of rain over a whole basin. The other options describe an isohyet, rainfall intensity, a self recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes base flow?",
+   "o": [
+    "water that flows over the land surface or through the soil to a stream",
+    "the part of the hydrograph where discharge increases after rain",
+    "the part of streamflow supplied by groundwater",
+    "the graph of discharge against time at a gauging point"
+   ],
+   "a": 2,
+   "s": "base flow: the part of streamflow supplied by groundwater. The other options describe runoff, the rising limb of a hydrograph, a stream hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a rating curve.",
+   "o": [
+    "the graph relating water level in a channel to its discharge",
+    "the part of the hydrograph where discharge increases after rain",
+    "the graph of discharge against time at a gauging point",
+    "the part of streamflow supplied by groundwater"
+   ],
+   "a": 0,
+   "s": "a rating curve: the graph relating water level in a channel to its discharge. The other options describe a stream hydrograph, the rising limb of a hydrograph, base flow.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "the rising limb of a hydrograph, as used in engineering drawing, means",
+   "o": [
+    "water that flows over the land surface or through the soil to a stream",
+    "the graph relating water level in a channel to its discharge",
+    "the part of the hydrograph where discharge increases after rain",
+    "water moving across the ground surface towards a channel"
+   ],
+   "a": 2,
+   "s": "the rising limb of a hydrograph: the part of the hydrograph where discharge increases after rain. The other options describe a rating curve, overland flow, runoff.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "a hydrological station, as used in engineering drawing, means",
+   "o": [
+    "the study of water in the atmosphere, on the surface, in the soil and underground",
+    "the set of measurements over time used to plan water works",
+    "the measurement and description of water bodies and their features",
+    "the point where rainfall, water level and flow are measured regularly"
+   ],
+   "a": 3,
+   "s": "a hydrological station: the point where rainfall, water level and flow are measured regularly. The other options describe hydrography, the scope of hydrology, the hydrological data record.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "precipitation is best described as",
+   "o": [
+    "the average depth of rain over a whole basin",
+    "water falling from the atmosphere to the ground",
+    "the depth of rain per unit of time",
+    "a line joining points of equal rainfall on a map"
+   ],
+   "a": 1,
+   "s": "precipitation: water falling from the atmosphere to the ground. The other options describe an isohyet, the areal rainfall of a catchment, rainfall intensity.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "the recession limb is best described as",
+   "o": [
+    "the graph relating water level in a channel to its discharge",
+    "the falling part of the hydrograph after the peak",
+    "water moving across the ground surface towards a channel",
+    "the graph of discharge against time at a gauging point"
+   ],
+   "a": 1,
+   "s": "the recession limb: the falling part of the hydrograph after the peak. The other options describe overland flow, a rating curve, a stream hydrograph.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes interception loss?",
+   "o": [
+    "the average depth of rain over a whole basin",
+    "a line joining points of equal rainfall on a map",
+    "rain caught by vegetation and buildings that evaporates before reaching the soil",
+    "water falling from the atmosphere to the ground"
+   ],
+   "a": 2,
+   "s": "interception loss: rain caught by vegetation and buildings that evaporates before reaching the soil. The other options describe precipitation, an isohyet, the areal rainfall of a catchment.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines field capacity.",
+   "o": [
+    "the state in which all soil pores are filled with water",
+    "the moisture level below which plants can no longer draw water",
+    "the entry of water into the soil from the surface",
+    "the water a soil retains after excess has drained away"
+   ],
+   "a": 3,
+   "s": "field capacity: the water a soil retains after excess has drained away. The other options describe infiltration, the wilting point, saturation of the soil.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “water that flows over the land surface or through the soil to a stream”",
+   "o": [
+    "overland flow",
+    "base flow",
+    "runoff",
+    "a rating curve"
+   ],
+   "a": 2,
+   "s": "runoff: water that flows over the land surface or through the soil to a stream.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the average period water spends in a particular store”",
+   "o": [
+    "the residence time of water",
+    "the hydrological cycle",
+    "a store of water in the cycle",
+    "condensation"
+   ],
+   "a": 0,
+   "s": "the residence time of water: the average period water spends in a particular store.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the instrument that collects and measures rainfall depth”",
+   "o": [
+    "a rain gauge",
+    "an isohyet",
+    "precipitation",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 0,
+   "s": "a rain gauge: the instrument that collects and measures rainfall depth.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the study of water in the atmosphere, on the surface, in the soil and underground?",
+   "o": [
+    "hydrology",
+    "a hydrological station",
+    "hydrography",
+    "the scope of hydrology"
+   ],
+   "a": 3,
+   "s": "the scope of hydrology: the study of water in the atmosphere, on the surface, in the soil and underground.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the set of measurements over time used to plan water works” describes which of the following?",
+   "o": [
+    "a hydrological station",
+    "the hydrological data record",
+    "hydrology",
+    "a drainage basin as a unit of study"
+   ],
+   "a": 1,
+   "s": "the hydrological data record: the set of measurements over time used to plan water works.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the change of water to vapour from an open surface?",
+   "o": [
+    "a lysimeter",
+    "evaporation",
+    "an evaporation pan",
+    "potential evapotranspiration"
+   ],
+   "a": 1,
+   "s": "evaporation: the change of water to vapour from an open surface.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the continuous circulation of water between the ocean, atmosphere and land” describes which of the following?",
+   "o": [
+    "evapotranspiration",
+    "a store of water in the cycle",
+    "the hydrological cycle",
+    "the residence time of water"
+   ],
+   "a": 2,
+   "s": "the hydrological cycle: the continuous circulation of water between the ocean, atmosphere and land.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the open pan used to measure evaporation from a water surface” describes which of the following?",
+   "o": [
+    "evaporation",
+    "actual evapotranspiration",
+    "the pan coefficient",
+    "an evaporation pan"
+   ],
+   "a": 3,
+   "s": "an evaporation pan: the open pan used to measure evaporation from a water surface.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the average depth of rain over a whole basin?",
+   "o": [
+    "rainfall intensity",
+    "a self recording rain gauge",
+    "a rain gauge",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 3,
+   "s": "the areal rainfall of a catchment: the average depth of rain over a whole basin.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the instrument used to measure the velocity of flowing water.",
+   "o": [
+    "a current meter",
+    "the rising limb of a hydrograph",
+    "base flow",
+    "overland flow"
+   ],
+   "a": 0,
+   "s": "a current meter: the instrument used to measure the velocity of flowing water.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the change of water to vapour from an open surface.",
+   "o": [
+    "a lysimeter",
+    "the pan coefficient",
+    "evaporation",
+    "an evaporation pan"
+   ],
+   "a": 2,
+   "s": "evaporation: the change of water to vapour from an open surface.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the rate at which water moves from one store to another?",
+   "o": [
+    "a flux in the water cycle",
+    "condensation",
+    "the residence time of water",
+    "the hydrological cycle"
+   ],
+   "a": 0,
+   "s": "a flux in the water cycle: the rate at which water moves from one store to another.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "“the continuous circulation of water between the ocean, atmosphere and land” is the definition of",
+   "o": [
+    "condensation",
+    "a store of water in the cycle",
+    "the hydrological cycle",
+    "a flux in the water cycle"
+   ],
+   "a": 2,
+   "s": "the hydrological cycle: the continuous circulation of water between the ocean, atmosphere and land.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the study of water in the atmosphere, on the surface, in the soil and underground.",
+   "o": [
+    "hydrology",
+    "applied hydrology",
+    "hydrography",
+    "the scope of hydrology"
+   ],
+   "a": 3,
+   "s": "the scope of hydrology: the study of water in the atmosphere, on the surface, in the soil and underground.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the graph of discharge against time at a gauging point?",
+   "o": [
+    "the recession limb",
+    "a stream hydrograph",
+    "a rating curve",
+    "runoff"
+   ],
+   "a": 1,
+   "s": "a stream hydrograph: the graph of discharge against time at a gauging point.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the change of water vapour into liquid droplets” describes which of the following?",
+   "o": [
+    "a store of water in the cycle",
+    "the hydrological cycle",
+    "the catchment water balance",
+    "condensation"
+   ],
+   "a": 3,
+   "s": "condensation: the change of water vapour into liquid droplets.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the part of the hydrograph where discharge increases after rain”",
+   "o": [
+    "base flow",
+    "a stream hydrograph",
+    "the recession limb",
+    "the rising limb of a hydrograph"
+   ],
+   "a": 3,
+   "s": "the rising limb of a hydrograph: the part of the hydrograph where discharge increases after rain.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "“the change of water vapour into liquid droplets” is the definition of",
+   "o": [
+    "condensation",
+    "evapotranspiration",
+    "the catchment water balance",
+    "a store of water in the cycle"
+   ],
+   "a": 0,
+   "s": "condensation: the change of water vapour into liquid droplets.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the accounting of all water entering and leaving a basin” describes which of the following?",
+   "o": [
+    "the catchment water balance",
+    "the hydrological cycle",
+    "evapotranspiration",
+    "the residence time of water"
+   ],
+   "a": 0,
+   "s": "the catchment water balance: the accounting of all water entering and leaving a basin.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the loss of water vapour through the leaves of plants.",
+   "o": [
+    "evaporation",
+    "transpiration",
+    "actual evapotranspiration",
+    "the pan coefficient"
+   ],
+   "a": 1,
+   "s": "transpiration: the loss of water vapour through the leaves of plants.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "“the study of water in the atmosphere, on the surface, in the soil and underground” is the definition of",
+   "o": [
+    "the hydrological data record",
+    "the scope of hydrology",
+    "a drainage basin as a unit of study",
+    "hydrography"
+   ],
+   "a": 1,
+   "s": "the scope of hydrology: the study of water in the atmosphere, on the surface, in the soil and underground.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rate at which water moves from one store to another”",
+   "o": [
+    "the hydrological cycle",
+    "condensation",
+    "the catchment water balance",
+    "a flux in the water cycle"
+   ],
+   "a": 3,
+   "s": "a flux in the water cycle: the rate at which water moves from one store to another.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the instrument used to measure the velocity of flowing water”",
+   "o": [
+    "a current meter",
+    "base flow",
+    "the recession limb",
+    "a stream hydrograph"
+   ],
+   "a": 0,
+   "s": "a current meter: the instrument used to measure the velocity of flowing water.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "“the instrument that collects and measures rainfall depth” is the definition of",
+   "o": [
+    "a self recording rain gauge",
+    "the areal rainfall of a catchment",
+    "a rain gauge",
+    "precipitation"
+   ],
+   "a": 2,
+   "s": "a rain gauge: the instrument that collects and measures rainfall depth.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the loss that would occur if water were always available” describes which of the following?",
+   "o": [
+    "a lysimeter",
+    "evaporation",
+    "an evaporation pan",
+    "potential evapotranspiration"
+   ],
+   "a": 3,
+   "s": "potential evapotranspiration: the loss that would occur if water were always available.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "“the graph relating water level in a channel to its discharge” is the definition of",
+   "o": [
+    "a stream hydrograph",
+    "the rising limb of a hydrograph",
+    "base flow",
+    "a rating curve"
+   ],
+   "a": 3,
+   "s": "a rating curve: the graph relating water level in a channel to its discharge.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “rain caught by vegetation and buildings that evaporates before reaching the soil” describes which of the following?",
+   "o": [
+    "rainfall intensity",
+    "interception loss",
+    "precipitation",
+    "an isohyet"
+   ],
+   "a": 1,
+   "s": "interception loss: rain caught by vegetation and buildings that evaporates before reaching the soil.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the use of hydrological knowledge to solve water supply, flood and irrigation problems.",
+   "o": [
+    "applied hydrology",
+    "the hydrological data record",
+    "hydrography",
+    "the scope of hydrology"
+   ],
+   "a": 0,
+   "s": "applied hydrology: the use of hydrological knowledge to solve water supply, flood and irrigation problems.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the graph of infiltration rate falling with time during a storm?",
+   "o": [
+    "an infiltration curve",
+    "infiltration capacity",
+    "the wilting point",
+    "field capacity"
+   ],
+   "a": 0,
+   "s": "an infiltration curve: the graph of infiltration rate falling with time during a storm.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the continuous circulation of water between the ocean, atmosphere and land”",
+   "o": [
+    "a flux in the water cycle",
+    "the hydrological cycle",
+    "evapotranspiration",
+    "the residence time of water"
+   ],
+   "a": 1,
+   "s": "the hydrological cycle: the continuous circulation of water between the ocean, atmosphere and land.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the graph of discharge against time at a gauging point.",
+   "o": [
+    "overland flow",
+    "the recession limb",
+    "a stream hydrograph",
+    "runoff"
+   ],
+   "a": 2,
+   "s": "a stream hydrograph: the graph of discharge against time at a gauging point.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as rain caught by vegetation and buildings that evaporates before reaching the soil.",
+   "o": [
+    "an isohyet",
+    "interception loss",
+    "a rain gauge",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 1,
+   "s": "interception loss: rain caught by vegetation and buildings that evaporates before reaching the soil.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "“water moving across the ground surface towards a channel” is the definition of",
+   "o": [
+    "the rising limb of a hydrograph",
+    "overland flow",
+    "a rating curve",
+    "runoff"
+   ],
+   "a": 1,
+   "s": "overland flow: water moving across the ground surface towards a channel.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "“a place where water is held for a time, such as the ocean, soil or a lake” is the definition of",
+   "o": [
+    "the residence time of water",
+    "evapotranspiration",
+    "a flux in the water cycle",
+    "a store of water in the cycle"
+   ],
+   "a": 3,
+   "s": "a store of water in the cycle: a place where water is held for a time, such as the ocean, soil or a lake.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the combined loss of water by evaporation and from plants?",
+   "o": [
+    "the catchment water balance",
+    "the hydrological cycle",
+    "a flux in the water cycle",
+    "evapotranspiration"
+   ],
+   "a": 3,
+   "s": "evapotranspiration: the combined loss of water by evaporation and from plants.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the change of water to vapour from an open surface”",
+   "o": [
+    "the pan coefficient",
+    "a lysimeter",
+    "actual evapotranspiration",
+    "evaporation"
+   ],
+   "a": 3,
+   "s": "evaporation: the change of water to vapour from an open surface.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the instrument used to measure the velocity of flowing water?",
+   "o": [
+    "base flow",
+    "overland flow",
+    "a stream hydrograph",
+    "a current meter"
+   ],
+   "a": 3,
+   "s": "a current meter: the instrument used to measure the velocity of flowing water.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "“the area in which all water drains to one outlet, used as the basic unit in hydrology” is the definition of",
+   "o": [
+    "hydrology",
+    "hydrography",
+    "a hydrological station",
+    "a drainage basin as a unit of study"
+   ],
+   "a": 3,
+   "s": "a drainage basin as a unit of study: the area in which all water drains to one outlet, used as the basic unit in hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "“the part of streamflow supplied by groundwater” is the definition of",
+   "o": [
+    "the rising limb of a hydrograph",
+    "the recession limb",
+    "overland flow",
+    "base flow"
+   ],
+   "a": 3,
+   "s": "base flow: the part of streamflow supplied by groundwater.",
+   "t": "Runoff and streamflow",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the factor used to convert pan evaporation to lake or reservoir evaporation”",
+   "o": [
+    "transpiration",
+    "the pan coefficient",
+    "potential evapotranspiration",
+    "evaporation"
+   ],
+   "a": 1,
+   "s": "the pan coefficient: the factor used to convert pan evaporation to lake or reservoir evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the graph of infiltration rate falling with time during a storm.",
+   "o": [
+    "field capacity",
+    "an infiltration curve",
+    "infiltration",
+    "saturation of the soil"
+   ],
+   "a": 1,
+   "s": "an infiltration curve: the graph of infiltration rate falling with time during a storm.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the instrument that collects and measures rainfall depth?",
+   "o": [
+    "a rain gauge",
+    "an isohyet",
+    "precipitation",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 0,
+   "s": "a rain gauge: the instrument that collects and measures rainfall depth.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the state in which all soil pores are filled with water”",
+   "o": [
+    "the wilting point",
+    "an infiltration curve",
+    "saturation of the soil",
+    "field capacity"
+   ],
+   "a": 2,
+   "s": "saturation of the soil: the state in which all soil pores are filled with water.",
+   "t": "Infiltration and soil moisture",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the measurement and description of water bodies and their features”",
+   "o": [
+    "the hydrological data record",
+    "applied hydrology",
+    "hydrography",
+    "the scope of hydrology"
+   ],
+   "a": 2,
+   "s": "hydrography: the measurement and description of water bodies and their features.",
+   "t": "Meaning and scope of hydrology",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the loss that really occurs given the water actually present” describes which of the following?",
+   "o": [
+    "transpiration",
+    "the pan coefficient",
+    "evaporation",
+    "actual evapotranspiration"
+   ],
+   "a": 3,
+   "s": "actual evapotranspiration: the loss that really occurs given the water actually present.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the area in which all water drains to one outlet, used as the basic unit in hydrology?",
+   "o": [
+    "hydrography",
+    "the hydrological data record",
+    "the scope of hydrology",
+    "a drainage basin as a unit of study"
+   ],
+   "a": 3,
+   "s": "a drainage basin as a unit of study: the area in which all water drains to one outlet, used as the basic unit in hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the loss of water vapour through the leaves of plants” describes which of the following?",
+   "o": [
+    "a lysimeter",
+    "transpiration",
+    "potential evapotranspiration",
+    "evaporation"
+   ],
+   "a": 1,
+   "s": "transpiration: the loss of water vapour through the leaves of plants.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "“the state in which all soil pores are filled with water” is the definition of",
+   "o": [
+    "infiltration capacity",
+    "saturation of the soil",
+    "field capacity",
+    "the wilting point"
+   ],
+   "a": 1,
+   "s": "saturation of the soil: the state in which all soil pores are filled with water.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the accounting of all water entering and leaving a basin” is the definition of",
+   "o": [
+    "the residence time of water",
+    "the hydrological cycle",
+    "a flux in the water cycle",
+    "the catchment water balance"
+   ],
+   "a": 3,
+   "s": "the catchment water balance: the accounting of all water entering and leaving a basin.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a line joining points of equal rainfall on a map.",
+   "o": [
+    "a return period",
+    "a self recording rain gauge",
+    "a rain gauge",
+    "an isohyet"
+   ],
+   "a": 3,
+   "s": "an isohyet: a line joining points of equal rainfall on a map.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a place where water is held for a time, such as the ocean, soil or a lake.",
+   "o": [
+    "evapotranspiration",
+    "the catchment water balance",
+    "a store of water in the cycle",
+    "the hydrological cycle"
+   ],
+   "a": 2,
+   "s": "a store of water in the cycle: a place where water is held for a time, such as the ocean, soil or a lake.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the moisture level below which plants can no longer draw water”",
+   "o": [
+    "the wilting point",
+    "saturation of the soil",
+    "infiltration",
+    "an infiltration curve"
+   ],
+   "a": 0,
+   "s": "the wilting point: the moisture level below which plants can no longer draw water.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the point where rainfall, water level and flow are measured regularly”",
+   "o": [
+    "the hydrological data record",
+    "hydrology",
+    "applied hydrology",
+    "a hydrological station"
+   ],
+   "a": 3,
+   "s": "a hydrological station: the point where rainfall, water level and flow are measured regularly.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the depth of rain per unit of time.",
+   "o": [
+    "the areal rainfall of a catchment",
+    "a rain gauge",
+    "an isohyet",
+    "rainfall intensity"
+   ],
+   "a": 3,
+   "s": "rainfall intensity: the depth of rain per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the device that measures water loss from a block of soil and plants” is the definition of",
+   "o": [
+    "transpiration",
+    "a lysimeter",
+    "actual evapotranspiration",
+    "the pan coefficient"
+   ],
+   "a": 1,
+   "s": "a lysimeter: the device that measures water loss from a block of soil and plants.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the change of water vapour into liquid droplets.",
+   "o": [
+    "the hydrological cycle",
+    "a flux in the water cycle",
+    "condensation",
+    "the catchment water balance"
+   ],
+   "a": 2,
+   "s": "condensation: the change of water vapour into liquid droplets.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the combined loss of water by evaporation and from plants”",
+   "o": [
+    "a store of water in the cycle",
+    "the catchment water balance",
+    "evapotranspiration",
+    "a flux in the water cycle"
+   ],
+   "a": 2,
+   "s": "evapotranspiration: the combined loss of water by evaporation and from plants.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the change of water vapour into liquid droplets”",
+   "o": [
+    "the residence time of water",
+    "the catchment water balance",
+    "condensation",
+    "a store of water in the cycle"
+   ],
+   "a": 2,
+   "s": "condensation: the change of water vapour into liquid droplets.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as water moving across the ground surface towards a channel.",
+   "o": [
+    "base flow",
+    "overland flow",
+    "the rising limb of a hydrograph",
+    "a stream hydrograph"
+   ],
+   "a": 1,
+   "s": "overland flow: water moving across the ground surface towards a channel.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the average period water spends in a particular store?",
+   "o": [
+    "the catchment water balance",
+    "the hydrological cycle",
+    "a store of water in the cycle",
+    "the residence time of water"
+   ],
+   "a": 3,
+   "s": "the residence time of water: the average period water spends in a particular store.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "“the graph of infiltration rate falling with time during a storm” is the definition of",
+   "o": [
+    "soil moisture",
+    "an infiltration curve",
+    "the wilting point",
+    "saturation of the soil"
+   ],
+   "a": 1,
+   "s": "an infiltration curve: the graph of infiltration rate falling with time during a storm.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the falling part of the hydrograph after the peak” describes which of the following?",
+   "o": [
+    "runoff",
+    "a stream hydrograph",
+    "the recession limb",
+    "overland flow"
+   ],
+   "a": 2,
+   "s": "the recession limb: the falling part of the hydrograph after the peak.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the device that measures water loss from a block of soil and plants?",
+   "o": [
+    "actual evapotranspiration",
+    "transpiration",
+    "potential evapotranspiration",
+    "a lysimeter"
+   ],
+   "a": 3,
+   "s": "a lysimeter: the device that measures water loss from a block of soil and plants.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the average depth of rain over a whole basin” describes which of the following?",
+   "o": [
+    "a return period",
+    "a rain gauge",
+    "the areal rainfall of a catchment",
+    "a self recording rain gauge"
+   ],
+   "a": 2,
+   "s": "the areal rainfall of a catchment: the average depth of rain over a whole basin.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the graph relating water level in a channel to its discharge”",
+   "o": [
+    "runoff",
+    "a rating curve",
+    "base flow",
+    "a stream hydrograph"
+   ],
+   "a": 1,
+   "s": "a rating curve: the graph relating water level in a channel to its discharge.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the loss that would occur if water were always available”",
+   "o": [
+    "a lysimeter",
+    "potential evapotranspiration",
+    "actual evapotranspiration",
+    "transpiration"
+   ],
+   "a": 1,
+   "s": "potential evapotranspiration: the loss that would occur if water were always available.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the part of the hydrograph where discharge increases after rain” describes which of the following?",
+   "o": [
+    "a stream hydrograph",
+    "a rating curve",
+    "the rising limb of a hydrograph",
+    "runoff"
+   ],
+   "a": 2,
+   "s": "the rising limb of a hydrograph: the part of the hydrograph where discharge increases after rain.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the measurement and description of water bodies and their features?",
+   "o": [
+    "hydrography",
+    "applied hydrology",
+    "the scope of hydrology",
+    "hydrology"
+   ],
+   "a": 0,
+   "s": "hydrography: the measurement and description of water bodies and their features.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the depth of rain per unit of time?",
+   "o": [
+    "the areal rainfall of a catchment",
+    "a rain gauge",
+    "rainfall intensity",
+    "precipitation"
+   ],
+   "a": 2,
+   "s": "rainfall intensity: the depth of rain per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the graph of discharge against time at a gauging point” is the definition of",
+   "o": [
+    "runoff",
+    "the recession limb",
+    "a stream hydrograph",
+    "the rising limb of a hydrograph"
+   ],
+   "a": 2,
+   "s": "a stream hydrograph: the graph of discharge against time at a gauging point.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the science that studies the occurrence, movement and distribution of water on the earth?",
+   "o": [
+    "applied hydrology",
+    "the scope of hydrology",
+    "hydrology",
+    "a hydrological station"
+   ],
+   "a": 2,
+   "s": "hydrology: the science that studies the occurrence, movement and distribution of water on the earth.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the graph relating water level in a channel to its discharge” describes which of the following?",
+   "o": [
+    "a rating curve",
+    "the rising limb of a hydrograph",
+    "base flow",
+    "the recession limb"
+   ],
+   "a": 0,
+   "s": "a rating curve: the graph relating water level in a channel to its discharge.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the falling part of the hydrograph after the peak?",
+   "o": [
+    "runoff",
+    "a stream hydrograph",
+    "the recession limb",
+    "overland flow"
+   ],
+   "a": 2,
+   "s": "the recession limb: the falling part of the hydrograph after the peak.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a gauge that traces rainfall continuously against time”",
+   "o": [
+    "a self recording rain gauge",
+    "precipitation",
+    "a rain gauge",
+    "a return period"
+   ],
+   "a": 0,
+   "s": "a self recording rain gauge: a gauge that traces rainfall continuously against time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the water a soil retains after excess has drained away” is the definition of",
+   "o": [
+    "infiltration",
+    "saturation of the soil",
+    "the wilting point",
+    "field capacity"
+   ],
+   "a": 3,
+   "s": "field capacity: the water a soil retains after excess has drained away.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the measurement and description of water bodies and their features” describes which of the following?",
+   "o": [
+    "the scope of hydrology",
+    "a drainage basin as a unit of study",
+    "hydrography",
+    "the hydrological data record"
+   ],
+   "a": 2,
+   "s": "hydrography: the measurement and description of water bodies and their features.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the average depth of rain over a whole basin.",
+   "o": [
+    "the areal rainfall of a catchment",
+    "a return period",
+    "a self recording rain gauge",
+    "rainfall intensity"
+   ],
+   "a": 0,
+   "s": "the areal rainfall of a catchment: the average depth of rain over a whole basin.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the water held in the spaces between soil particles?",
+   "o": [
+    "field capacity",
+    "an infiltration curve",
+    "infiltration capacity",
+    "soil moisture"
+   ],
+   "a": 3,
+   "s": "soil moisture: the water held in the spaces between soil particles.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the graph of infiltration rate falling with time during a storm”",
+   "o": [
+    "soil moisture",
+    "saturation of the soil",
+    "infiltration",
+    "an infiltration curve"
+   ],
+   "a": 3,
+   "s": "an infiltration curve: the graph of infiltration rate falling with time during a storm.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the water a soil retains after excess has drained away?",
+   "o": [
+    "the wilting point",
+    "an infiltration curve",
+    "infiltration",
+    "field capacity"
+   ],
+   "a": 3,
+   "s": "field capacity: the water a soil retains after excess has drained away.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the loss that would occur if water were always available” is the definition of",
+   "o": [
+    "evaporation",
+    "transpiration",
+    "the pan coefficient",
+    "potential evapotranspiration"
+   ],
+   "a": 3,
+   "s": "potential evapotranspiration: the loss that would occur if water were always available.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the graph relating water level in a channel to its discharge.",
+   "o": [
+    "overland flow",
+    "base flow",
+    "runoff",
+    "a rating curve"
+   ],
+   "a": 3,
+   "s": "a rating curve: the graph relating water level in a channel to its discharge.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of hydrological knowledge to solve water supply, flood and irrigation problems” is the definition of",
+   "o": [
+    "applied hydrology",
+    "a hydrological station",
+    "a drainage basin as a unit of study",
+    "hydrology"
+   ],
+   "a": 0,
+   "s": "applied hydrology: the use of hydrological knowledge to solve water supply, flood and irrigation problems.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the loss that really occurs given the water actually present”",
+   "o": [
+    "an evaporation pan",
+    "actual evapotranspiration",
+    "evaporation",
+    "transpiration"
+   ],
+   "a": 1,
+   "s": "actual evapotranspiration: the loss that really occurs given the water actually present.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the instrument that collects and measures rainfall depth” describes which of the following?",
+   "o": [
+    "precipitation",
+    "rainfall intensity",
+    "a self recording rain gauge",
+    "a rain gauge"
+   ],
+   "a": 3,
+   "s": "a rain gauge: the instrument that collects and measures rainfall depth.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the instrument used to measure the velocity of flowing water” is the definition of",
+   "o": [
+    "runoff",
+    "a current meter",
+    "the rising limb of a hydrograph",
+    "overland flow"
+   ],
+   "a": 1,
+   "s": "a current meter: the instrument used to measure the velocity of flowing water.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the continuous circulation of water between the ocean, atmosphere and land?",
+   "o": [
+    "a store of water in the cycle",
+    "a flux in the water cycle",
+    "evapotranspiration",
+    "the hydrological cycle"
+   ],
+   "a": 3,
+   "s": "the hydrological cycle: the continuous circulation of water between the ocean, atmosphere and land.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “water falling from the atmosphere to the ground” describes which of the following?",
+   "o": [
+    "the areal rainfall of a catchment",
+    "precipitation",
+    "a return period",
+    "a self recording rain gauge"
+   ],
+   "a": 1,
+   "s": "precipitation: water falling from the atmosphere to the ground.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the loss that would occur if water were always available?",
+   "o": [
+    "evaporation",
+    "transpiration",
+    "potential evapotranspiration",
+    "a lysimeter"
+   ],
+   "a": 2,
+   "s": "potential evapotranspiration: the loss that would occur if water were always available.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the open pan used to measure evaporation from a water surface”",
+   "o": [
+    "an evaporation pan",
+    "potential evapotranspiration",
+    "transpiration",
+    "actual evapotranspiration"
+   ],
+   "a": 0,
+   "s": "an evaporation pan: the open pan used to measure evaporation from a water surface.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the device that measures water loss from a block of soil and plants.",
+   "o": [
+    "the pan coefficient",
+    "a lysimeter",
+    "an evaporation pan",
+    "actual evapotranspiration"
+   ],
+   "a": 1,
+   "s": "a lysimeter: the device that measures water loss from a block of soil and plants.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "“the depth of rain per unit of time” is the definition of",
+   "o": [
+    "a return period",
+    "rainfall intensity",
+    "precipitation",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 1,
+   "s": "rainfall intensity: the depth of rain per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the part of streamflow supplied by groundwater?",
+   "o": [
+    "overland flow",
+    "a rating curve",
+    "the recession limb",
+    "base flow"
+   ],
+   "a": 3,
+   "s": "base flow: the part of streamflow supplied by groundwater.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the point where rainfall, water level and flow are measured regularly.",
+   "o": [
+    "the scope of hydrology",
+    "a hydrological station",
+    "a drainage basin as a unit of study",
+    "hydrography"
+   ],
+   "a": 1,
+   "s": "a hydrological station: the point where rainfall, water level and flow are measured regularly.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as water falling from the atmosphere to the ground.",
+   "o": [
+    "a rain gauge",
+    "a self recording rain gauge",
+    "the areal rainfall of a catchment",
+    "precipitation"
+   ],
+   "a": 3,
+   "s": "precipitation: water falling from the atmosphere to the ground.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the water held in the spaces between soil particles” is the definition of",
+   "o": [
+    "soil moisture",
+    "infiltration",
+    "the wilting point",
+    "field capacity"
+   ],
+   "a": 0,
+   "s": "soil moisture: the water held in the spaces between soil particles.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the average period water spends in a particular store.",
+   "o": [
+    "the catchment water balance",
+    "evapotranspiration",
+    "the hydrological cycle",
+    "the residence time of water"
+   ],
+   "a": 3,
+   "s": "the residence time of water: the average period water spends in a particular store.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the area in which all water drains to one outlet, used as the basic unit in hydrology”",
+   "o": [
+    "the hydrological data record",
+    "the scope of hydrology",
+    "hydrology",
+    "a drainage basin as a unit of study"
+   ],
+   "a": 3,
+   "s": "a drainage basin as a unit of study: the area in which all water drains to one outlet, used as the basic unit in hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "“a gauge that traces rainfall continuously against time” is the definition of",
+   "o": [
+    "the areal rainfall of a catchment",
+    "a self recording rain gauge",
+    "an isohyet",
+    "a return period"
+   ],
+   "a": 1,
+   "s": "a self recording rain gauge: a gauge that traces rainfall continuously against time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the average depth of rain over a whole basin” is the definition of",
+   "o": [
+    "a return period",
+    "an isohyet",
+    "the areal rainfall of a catchment",
+    "a rain gauge"
+   ],
+   "a": 2,
+   "s": "the areal rainfall of a catchment: the average depth of rain over a whole basin.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the science that studies the occurrence, movement and distribution of water on the earth.",
+   "o": [
+    "hydrology",
+    "the hydrological data record",
+    "hydrography",
+    "a hydrological station"
+   ],
+   "a": 0,
+   "s": "hydrology: the science that studies the occurrence, movement and distribution of water on the earth.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the average interval within which a rainfall event of given size is expected once.",
+   "o": [
+    "a return period",
+    "a rain gauge",
+    "precipitation",
+    "rainfall intensity"
+   ],
+   "a": 0,
+   "s": "a return period: the average interval within which a rainfall event of given size is expected once.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the water a soil retains after excess has drained away.",
+   "o": [
+    "infiltration",
+    "field capacity",
+    "soil moisture",
+    "an infiltration curve"
+   ],
+   "a": 1,
+   "s": "field capacity: the water a soil retains after excess has drained away.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the part of the hydrograph where discharge increases after rain?",
+   "o": [
+    "overland flow",
+    "the recession limb",
+    "the rising limb of a hydrograph",
+    "a stream hydrograph"
+   ],
+   "a": 2,
+   "s": "the rising limb of a hydrograph: the part of the hydrograph where discharge increases after rain.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of water in the atmosphere, on the surface, in the soil and underground”",
+   "o": [
+    "applied hydrology",
+    "the scope of hydrology",
+    "the hydrological data record",
+    "hydrology"
+   ],
+   "a": 1,
+   "s": "the scope of hydrology: the study of water in the atmosphere, on the surface, in the soil and underground.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "“the average period water spends in a particular store” is the definition of",
+   "o": [
+    "the hydrological cycle",
+    "a store of water in the cycle",
+    "the residence time of water",
+    "evapotranspiration"
+   ],
+   "a": 2,
+   "s": "the residence time of water: the average period water spends in a particular store.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "“the open pan used to measure evaporation from a water surface” is the definition of",
+   "o": [
+    "an evaporation pan",
+    "actual evapotranspiration",
+    "evaporation",
+    "transpiration"
+   ],
+   "a": 0,
+   "s": "an evaporation pan: the open pan used to measure evaporation from a water surface.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the average depth of rain over a whole basin”",
+   "o": [
+    "a rain gauge",
+    "rainfall intensity",
+    "an isohyet",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 3,
+   "s": "the areal rainfall of a catchment: the average depth of rain over a whole basin.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a line joining points of equal rainfall on a map?",
+   "o": [
+    "the areal rainfall of a catchment",
+    "a rain gauge",
+    "rainfall intensity",
+    "an isohyet"
+   ],
+   "a": 3,
+   "s": "an isohyet: a line joining points of equal rainfall on a map.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means water that flows over the land surface or through the soil to a stream?",
+   "o": [
+    "base flow",
+    "the recession limb",
+    "runoff",
+    "a stream hydrograph"
+   ],
+   "a": 2,
+   "s": "runoff: water that flows over the land surface or through the soil to a stream.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as water that flows over the land surface or through the soil to a stream.",
+   "o": [
+    "overland flow",
+    "runoff",
+    "the rising limb of a hydrograph",
+    "a rating curve"
+   ],
+   "a": 1,
+   "s": "runoff: water that flows over the land surface or through the soil to a stream.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the graph of discharge against time at a gauging point”",
+   "o": [
+    "base flow",
+    "overland flow",
+    "runoff",
+    "a stream hydrograph"
+   ],
+   "a": 3,
+   "s": "a stream hydrograph: the graph of discharge against time at a gauging point.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the rate at which water moves from one store to another.",
+   "o": [
+    "condensation",
+    "the catchment water balance",
+    "the hydrological cycle",
+    "a flux in the water cycle"
+   ],
+   "a": 3,
+   "s": "a flux in the water cycle: the rate at which water moves from one store to another.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "“the moisture level below which plants can no longer draw water” is the definition of",
+   "o": [
+    "infiltration capacity",
+    "soil moisture",
+    "infiltration",
+    "the wilting point"
+   ],
+   "a": 3,
+   "s": "the wilting point: the moisture level below which plants can no longer draw water.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the rate at which water moves from one store to another” is the definition of",
+   "o": [
+    "the residence time of water",
+    "a store of water in the cycle",
+    "condensation",
+    "a flux in the water cycle"
+   ],
+   "a": 3,
+   "s": "a flux in the water cycle: the rate at which water moves from one store to another.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “rain caught by vegetation and buildings that evaporates before reaching the soil”",
+   "o": [
+    "a self recording rain gauge",
+    "a rain gauge",
+    "interception loss",
+    "an isohyet"
+   ],
+   "a": 2,
+   "s": "interception loss: rain caught by vegetation and buildings that evaporates before reaching the soil.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a place where water is held for a time, such as the ocean, soil or a lake?",
+   "o": [
+    "the residence time of water",
+    "condensation",
+    "a store of water in the cycle",
+    "evapotranspiration"
+   ],
+   "a": 2,
+   "s": "a store of water in the cycle: a place where water is held for a time, such as the ocean, soil or a lake.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the entry of water into the soil from the surface” describes which of the following?",
+   "o": [
+    "field capacity",
+    "infiltration",
+    "soil moisture",
+    "the wilting point"
+   ],
+   "a": 1,
+   "s": "infiltration: the entry of water into the soil from the surface.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the point where rainfall, water level and flow are measured regularly” describes which of the following?",
+   "o": [
+    "a hydrological station",
+    "hydrography",
+    "the hydrological data record",
+    "hydrology"
+   ],
+   "a": 0,
+   "s": "a hydrological station: the point where rainfall, water level and flow are measured regularly.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the water a soil retains after excess has drained away”",
+   "o": [
+    "the wilting point",
+    "infiltration",
+    "field capacity",
+    "infiltration capacity"
+   ],
+   "a": 2,
+   "s": "field capacity: the water a soil retains after excess has drained away.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the science that studies the occurrence, movement and distribution of water on the earth” is the definition of",
+   "o": [
+    "a drainage basin as a unit of study",
+    "hydrology",
+    "the scope of hydrology",
+    "a hydrological station"
+   ],
+   "a": 1,
+   "s": "hydrology: the science that studies the occurrence, movement and distribution of water on the earth.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a line joining points of equal rainfall on a map”",
+   "o": [
+    "a rain gauge",
+    "rainfall intensity",
+    "precipitation",
+    "an isohyet"
+   ],
+   "a": 3,
+   "s": "an isohyet: a line joining points of equal rainfall on a map.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the factor used to convert pan evaporation to lake or reservoir evaporation?",
+   "o": [
+    "the pan coefficient",
+    "a lysimeter",
+    "evaporation",
+    "actual evapotranspiration"
+   ],
+   "a": 0,
+   "s": "the pan coefficient: the factor used to convert pan evaporation to lake or reservoir evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "difficult"
+  },
+  {
+   "q": "“a line joining points of equal rainfall on a map” is the definition of",
+   "o": [
+    "the areal rainfall of a catchment",
+    "rainfall intensity",
+    "precipitation",
+    "an isohyet"
+   ],
+   "a": 3,
+   "s": "an isohyet: a line joining points of equal rainfall on a map.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the part of the hydrograph where discharge increases after rain” is the definition of",
+   "o": [
+    "the rising limb of a hydrograph",
+    "base flow",
+    "overland flow",
+    "a stream hydrograph"
+   ],
+   "a": 0,
+   "s": "the rising limb of a hydrograph: the part of the hydrograph where discharge increases after rain.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the state in which all soil pores are filled with water” describes which of the following?",
+   "o": [
+    "soil moisture",
+    "saturation of the soil",
+    "field capacity",
+    "the wilting point"
+   ],
+   "a": 1,
+   "s": "saturation of the soil: the state in which all soil pores are filled with water.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the part of the hydrograph where discharge increases after rain.",
+   "o": [
+    "overland flow",
+    "a rating curve",
+    "a stream hydrograph",
+    "the rising limb of a hydrograph"
+   ],
+   "a": 3,
+   "s": "the rising limb of a hydrograph: the part of the hydrograph where discharge increases after rain.",
+   "t": "Runoff and streamflow",
+   "d": "difficult"
+  },
+  {
+   "q": "“the set of measurements over time used to plan water works” is the definition of",
+   "o": [
+    "applied hydrology",
+    "hydrography",
+    "the hydrological data record",
+    "a drainage basin as a unit of study"
+   ],
+   "a": 2,
+   "s": "the hydrological data record: the set of measurements over time used to plan water works.",
+   "t": "Meaning and scope of hydrology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the entry of water into the soil from the surface.",
+   "o": [
+    "infiltration",
+    "saturation of the soil",
+    "field capacity",
+    "an infiltration curve"
+   ],
+   "a": 0,
+   "s": "infiltration: the entry of water into the soil from the surface.",
+   "t": "Infiltration and soil moisture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the combined loss of water by evaporation and from plants.",
+   "o": [
+    "a store of water in the cycle",
+    "the hydrological cycle",
+    "evapotranspiration",
+    "condensation"
+   ],
+   "a": 2,
+   "s": "evapotranspiration: the combined loss of water by evaporation and from plants.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the depth of rain per unit of time” describes which of the following?",
+   "o": [
+    "a return period",
+    "precipitation",
+    "rainfall intensity",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 2,
+   "s": "rainfall intensity: the depth of rain per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “water falling from the atmosphere to the ground”",
+   "o": [
+    "precipitation",
+    "a rain gauge",
+    "an isohyet",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 0,
+   "s": "precipitation: water falling from the atmosphere to the ground.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the maximum rate at which a soil can absorb water” is the definition of",
+   "o": [
+    "saturation of the soil",
+    "the wilting point",
+    "infiltration",
+    "infiltration capacity"
+   ],
+   "a": 3,
+   "s": "infiltration capacity: the maximum rate at which a soil can absorb water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of hydrological knowledge to solve water supply, flood and irrigation problems?",
+   "o": [
+    "the scope of hydrology",
+    "applied hydrology",
+    "hydrology",
+    "a hydrological station"
+   ],
+   "a": 1,
+   "s": "applied hydrology: the use of hydrological knowledge to solve water supply, flood and irrigation problems.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “water moving across the ground surface towards a channel” describes which of the following?",
+   "o": [
+    "a rating curve",
+    "overland flow",
+    "runoff",
+    "base flow"
+   ],
+   "a": 1,
+   "s": "overland flow: water moving across the ground surface towards a channel.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the average interval within which a rainfall event of given size is expected once?",
+   "o": [
+    "a return period",
+    "an isohyet",
+    "rainfall intensity",
+    "the areal rainfall of a catchment"
+   ],
+   "a": 0,
+   "s": "a return period: the average interval within which a rainfall event of given size is expected once.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the device that measures water loss from a block of soil and plants” describes which of the following?",
+   "o": [
+    "potential evapotranspiration",
+    "transpiration",
+    "a lysimeter",
+    "actual evapotranspiration"
+   ],
+   "a": 2,
+   "s": "a lysimeter: the device that measures water loss from a block of soil and plants.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the graph relating water level in a channel to its discharge?",
+   "o": [
+    "the rising limb of a hydrograph",
+    "a rating curve",
+    "base flow",
+    "a stream hydrograph"
+   ],
+   "a": 1,
+   "s": "a rating curve: the graph relating water level in a channel to its discharge.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the science that studies the occurrence, movement and distribution of water on the earth”",
+   "o": [
+    "applied hydrology",
+    "a hydrological station",
+    "the scope of hydrology",
+    "hydrology"
+   ],
+   "a": 3,
+   "s": "hydrology: the science that studies the occurrence, movement and distribution of water on the earth.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the accounting of all water entering and leaving a basin.",
+   "o": [
+    "the catchment water balance",
+    "condensation",
+    "the residence time of water",
+    "a store of water in the cycle"
+   ],
+   "a": 0,
+   "s": "the catchment water balance: the accounting of all water entering and leaving a basin.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the moisture level below which plants can no longer draw water” describes which of the following?",
+   "o": [
+    "soil moisture",
+    "the wilting point",
+    "saturation of the soil",
+    "infiltration capacity"
+   ],
+   "a": 1,
+   "s": "the wilting point: the moisture level below which plants can no longer draw water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the loss that really occurs given the water actually present?",
+   "o": [
+    "the pan coefficient",
+    "actual evapotranspiration",
+    "potential evapotranspiration",
+    "evaporation"
+   ],
+   "a": 1,
+   "s": "actual evapotranspiration: the loss that really occurs given the water actually present.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the depth of rain per unit of time”",
+   "o": [
+    "an isohyet",
+    "rainfall intensity",
+    "a self recording rain gauge",
+    "a rain gauge"
+   ],
+   "a": 1,
+   "s": "rainfall intensity: the depth of rain per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means water moving across the ground surface towards a channel?",
+   "o": [
+    "a stream hydrograph",
+    "overland flow",
+    "base flow",
+    "runoff"
+   ],
+   "a": 1,
+   "s": "overland flow: water moving across the ground surface towards a channel.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the factor used to convert pan evaporation to lake or reservoir evaporation.",
+   "o": [
+    "a lysimeter",
+    "the pan coefficient",
+    "transpiration",
+    "actual evapotranspiration"
+   ],
+   "a": 1,
+   "s": "the pan coefficient: the factor used to convert pan evaporation to lake or reservoir evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the set of measurements over time used to plan water works.",
+   "o": [
+    "a hydrological station",
+    "hydrology",
+    "a drainage basin as a unit of study",
+    "the hydrological data record"
+   ],
+   "a": 3,
+   "s": "the hydrological data record: the set of measurements over time used to plan water works.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the falling part of the hydrograph after the peak” is the definition of",
+   "o": [
+    "base flow",
+    "a rating curve",
+    "the recession limb",
+    "a stream hydrograph"
+   ],
+   "a": 2,
+   "s": "the recession limb: the falling part of the hydrograph after the peak.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the area in which all water drains to one outlet, used as the basic unit in hydrology” describes which of the following?",
+   "o": [
+    "the scope of hydrology",
+    "applied hydrology",
+    "a drainage basin as a unit of study",
+    "hydrography"
+   ],
+   "a": 2,
+   "s": "a drainage basin as a unit of study: the area in which all water drains to one outlet, used as the basic unit in hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the combined loss of water by evaporation and from plants” describes which of the following?",
+   "o": [
+    "evapotranspiration",
+    "the hydrological cycle",
+    "a flux in the water cycle",
+    "the catchment water balance"
+   ],
+   "a": 0,
+   "s": "evapotranspiration: the combined loss of water by evaporation and from plants.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a gauge that traces rainfall continuously against time” describes which of the following?",
+   "o": [
+    "the areal rainfall of a catchment",
+    "an isohyet",
+    "a self recording rain gauge",
+    "a return period"
+   ],
+   "a": 2,
+   "s": "a self recording rain gauge: a gauge that traces rainfall continuously against time.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the measurement and description of water bodies and their features.",
+   "o": [
+    "hydrology",
+    "the hydrological data record",
+    "hydrography",
+    "applied hydrology"
+   ],
+   "a": 2,
+   "s": "hydrography: the measurement and description of water bodies and their features.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the entry of water into the soil from the surface” is the definition of",
+   "o": [
+    "field capacity",
+    "infiltration",
+    "the wilting point",
+    "an infiltration curve"
+   ],
+   "a": 1,
+   "s": "infiltration: the entry of water into the soil from the surface.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the moisture level below which plants can no longer draw water.",
+   "o": [
+    "an infiltration curve",
+    "the wilting point",
+    "saturation of the soil",
+    "infiltration capacity"
+   ],
+   "a": 1,
+   "s": "the wilting point: the moisture level below which plants can no longer draw water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means water falling from the atmosphere to the ground?",
+   "o": [
+    "the areal rainfall of a catchment",
+    "precipitation",
+    "a rain gauge",
+    "a self recording rain gauge"
+   ],
+   "a": 1,
+   "s": "precipitation: water falling from the atmosphere to the ground.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the average interval within which a rainfall event of given size is expected once”",
+   "o": [
+    "the areal rainfall of a catchment",
+    "a return period",
+    "an isohyet",
+    "a self recording rain gauge"
+   ],
+   "a": 1,
+   "s": "a return period: the average interval within which a rainfall event of given size is expected once.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the study of water in the atmosphere, on the surface, in the soil and underground” describes which of the following?",
+   "o": [
+    "the scope of hydrology",
+    "the hydrological data record",
+    "hydrography",
+    "a hydrological station"
+   ],
+   "a": 0,
+   "s": "the scope of hydrology: the study of water in the atmosphere, on the surface, in the soil and underground.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the moisture level below which plants can no longer draw water?",
+   "o": [
+    "field capacity",
+    "soil moisture",
+    "infiltration",
+    "the wilting point"
+   ],
+   "a": 3,
+   "s": "the wilting point: the moisture level below which plants can no longer draw water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the part of streamflow supplied by groundwater”",
+   "o": [
+    "overland flow",
+    "a stream hydrograph",
+    "a rating curve",
+    "base flow"
+   ],
+   "a": 3,
+   "s": "base flow: the part of streamflow supplied by groundwater.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "“water falling from the atmosphere to the ground” is the definition of",
+   "o": [
+    "precipitation",
+    "a rain gauge",
+    "a return period",
+    "a self recording rain gauge"
+   ],
+   "a": 0,
+   "s": "precipitation: water falling from the atmosphere to the ground.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the device that measures water loss from a block of soil and plants”",
+   "o": [
+    "transpiration",
+    "actual evapotranspiration",
+    "potential evapotranspiration",
+    "a lysimeter"
+   ],
+   "a": 3,
+   "s": "a lysimeter: the device that measures water loss from a block of soil and plants.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "“rain caught by vegetation and buildings that evaporates before reaching the soil” is the definition of",
+   "o": [
+    "a self recording rain gauge",
+    "a rain gauge",
+    "interception loss",
+    "an isohyet"
+   ],
+   "a": 2,
+   "s": "interception loss: rain caught by vegetation and buildings that evaporates before reaching the soil.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the combined loss of water by evaporation and from plants” is the definition of",
+   "o": [
+    "evapotranspiration",
+    "condensation",
+    "a flux in the water cycle",
+    "the residence time of water"
+   ],
+   "a": 0,
+   "s": "evapotranspiration: the combined loss of water by evaporation and from plants.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "“water that flows over the land surface or through the soil to a stream” is the definition of",
+   "o": [
+    "the rising limb of a hydrograph",
+    "a stream hydrograph",
+    "a rating curve",
+    "runoff"
+   ],
+   "a": 3,
+   "s": "runoff: water that flows over the land surface or through the soil to a stream.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of hydrological knowledge to solve water supply, flood and irrigation problems” describes which of the following?",
+   "o": [
+    "a drainage basin as a unit of study",
+    "applied hydrology",
+    "a hydrological station",
+    "the hydrological data record"
+   ],
+   "a": 1,
+   "s": "applied hydrology: the use of hydrological knowledge to solve water supply, flood and irrigation problems.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the set of measurements over time used to plan water works”",
+   "o": [
+    "a hydrological station",
+    "hydrology",
+    "the hydrological data record",
+    "hydrography"
+   ],
+   "a": 2,
+   "s": "the hydrological data record: the set of measurements over time used to plan water works.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the maximum rate at which a soil can absorb water.",
+   "o": [
+    "infiltration capacity",
+    "the wilting point",
+    "soil moisture",
+    "field capacity"
+   ],
+   "a": 0,
+   "s": "infiltration capacity: the maximum rate at which a soil can absorb water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the open pan used to measure evaporation from a water surface.",
+   "o": [
+    "the pan coefficient",
+    "an evaporation pan",
+    "actual evapotranspiration",
+    "potential evapotranspiration"
+   ],
+   "a": 1,
+   "s": "an evaporation pan: the open pan used to measure evaporation from a water surface.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “water that flows over the land surface or through the soil to a stream” describes which of the following?",
+   "o": [
+    "the recession limb",
+    "overland flow",
+    "a stream hydrograph",
+    "runoff"
+   ],
+   "a": 3,
+   "s": "runoff: water that flows over the land surface or through the soil to a stream.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “water moving across the ground surface towards a channel”",
+   "o": [
+    "runoff",
+    "overland flow",
+    "a stream hydrograph",
+    "the rising limb of a hydrograph"
+   ],
+   "a": 1,
+   "s": "overland flow: water moving across the ground surface towards a channel.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the change of water to vapour from an open surface” is the definition of",
+   "o": [
+    "an evaporation pan",
+    "actual evapotranspiration",
+    "evaporation",
+    "potential evapotranspiration"
+   ],
+   "a": 2,
+   "s": "evaporation: the change of water to vapour from an open surface.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the change of water to vapour from an open surface” describes which of the following?",
+   "o": [
+    "an evaporation pan",
+    "potential evapotranspiration",
+    "transpiration",
+    "evaporation"
+   ],
+   "a": 3,
+   "s": "evaporation: the change of water to vapour from an open surface.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the set of measurements over time used to plan water works?",
+   "o": [
+    "the hydrological data record",
+    "applied hydrology",
+    "a hydrological station",
+    "hydrology"
+   ],
+   "a": 0,
+   "s": "the hydrological data record: the set of measurements over time used to plan water works.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the factor used to convert pan evaporation to lake or reservoir evaporation” describes which of the following?",
+   "o": [
+    "an evaporation pan",
+    "the pan coefficient",
+    "potential evapotranspiration",
+    "evaporation"
+   ],
+   "a": 1,
+   "s": "the pan coefficient: the factor used to convert pan evaporation to lake or reservoir evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the falling part of the hydrograph after the peak.",
+   "o": [
+    "runoff",
+    "base flow",
+    "overland flow",
+    "the recession limb"
+   ],
+   "a": 3,
+   "s": "the recession limb: the falling part of the hydrograph after the peak.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the water held in the spaces between soil particles”",
+   "o": [
+    "soil moisture",
+    "the wilting point",
+    "field capacity",
+    "an infiltration curve"
+   ],
+   "a": 0,
+   "s": "soil moisture: the water held in the spaces between soil particles.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of hydrological knowledge to solve water supply, flood and irrigation problems”",
+   "o": [
+    "a drainage basin as a unit of study",
+    "applied hydrology",
+    "the hydrological data record",
+    "a hydrological station"
+   ],
+   "a": 1,
+   "s": "applied hydrology: the use of hydrological knowledge to solve water supply, flood and irrigation problems.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the falling part of the hydrograph after the peak”",
+   "o": [
+    "the rising limb of a hydrograph",
+    "base flow",
+    "runoff",
+    "the recession limb"
+   ],
+   "a": 3,
+   "s": "the recession limb: the falling part of the hydrograph after the peak.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the instrument used to measure the velocity of flowing water” describes which of the following?",
+   "o": [
+    "a stream hydrograph",
+    "a current meter",
+    "runoff",
+    "the rising limb of a hydrograph"
+   ],
+   "a": 1,
+   "s": "a current meter: the instrument used to measure the velocity of flowing water.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means rain caught by vegetation and buildings that evaporates before reaching the soil?",
+   "o": [
+    "rainfall intensity",
+    "precipitation",
+    "interception loss",
+    "a self recording rain gauge"
+   ],
+   "a": 2,
+   "s": "interception loss: rain caught by vegetation and buildings that evaporates before reaching the soil.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the change of water vapour into liquid droplets?",
+   "o": [
+    "condensation",
+    "evapotranspiration",
+    "a store of water in the cycle",
+    "a flux in the water cycle"
+   ],
+   "a": 0,
+   "s": "condensation: the change of water vapour into liquid droplets.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the water held in the spaces between soil particles” describes which of the following?",
+   "o": [
+    "soil moisture",
+    "infiltration",
+    "infiltration capacity",
+    "the wilting point"
+   ],
+   "a": 0,
+   "s": "soil moisture: the water held in the spaces between soil particles.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a line joining points of equal rainfall on a map” describes which of the following?",
+   "o": [
+    "a return period",
+    "a rain gauge",
+    "an isohyet",
+    "a self recording rain gauge"
+   ],
+   "a": 2,
+   "s": "an isohyet: a line joining points of equal rainfall on a map.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the loss of water vapour through the leaves of plants”",
+   "o": [
+    "potential evapotranspiration",
+    "evaporation",
+    "transpiration",
+    "the pan coefficient"
+   ],
+   "a": 2,
+   "s": "transpiration: the loss of water vapour through the leaves of plants.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the point where rainfall, water level and flow are measured regularly?",
+   "o": [
+    "hydrography",
+    "the hydrological data record",
+    "a hydrological station",
+    "hydrology"
+   ],
+   "a": 2,
+   "s": "a hydrological station: the point where rainfall, water level and flow are measured regularly.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the loss that would occur if water were always available.",
+   "o": [
+    "a lysimeter",
+    "transpiration",
+    "the pan coefficient",
+    "potential evapotranspiration"
+   ],
+   "a": 3,
+   "s": "potential evapotranspiration: the loss that would occur if water were always available.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the state in which all soil pores are filled with water.",
+   "o": [
+    "field capacity",
+    "infiltration",
+    "saturation of the soil",
+    "infiltration capacity"
+   ],
+   "a": 2,
+   "s": "saturation of the soil: the state in which all soil pores are filled with water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the science that studies the occurrence, movement and distribution of water on the earth” describes which of the following?",
+   "o": [
+    "a drainage basin as a unit of study",
+    "hydrology",
+    "the hydrological data record",
+    "applied hydrology"
+   ],
+   "a": 1,
+   "s": "hydrology: the science that studies the occurrence, movement and distribution of water on the earth.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the part of streamflow supplied by groundwater” describes which of the following?",
+   "o": [
+    "overland flow",
+    "the recession limb",
+    "base flow",
+    "a stream hydrograph"
+   ],
+   "a": 2,
+   "s": "base flow: the part of streamflow supplied by groundwater.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the accounting of all water entering and leaving a basin?",
+   "o": [
+    "the hydrological cycle",
+    "a flux in the water cycle",
+    "the catchment water balance",
+    "condensation"
+   ],
+   "a": 2,
+   "s": "the catchment water balance: the accounting of all water entering and leaving a basin.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the loss that really occurs given the water actually present.",
+   "o": [
+    "potential evapotranspiration",
+    "actual evapotranspiration",
+    "the pan coefficient",
+    "a lysimeter"
+   ],
+   "a": 1,
+   "s": "actual evapotranspiration: the loss that really occurs given the water actually present.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the average period water spends in a particular store” describes which of the following?",
+   "o": [
+    "the hydrological cycle",
+    "evapotranspiration",
+    "the catchment water balance",
+    "the residence time of water"
+   ],
+   "a": 3,
+   "s": "the residence time of water: the average period water spends in a particular store.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a place where water is held for a time, such as the ocean, soil or a lake”",
+   "o": [
+    "a flux in the water cycle",
+    "condensation",
+    "a store of water in the cycle",
+    "evapotranspiration"
+   ],
+   "a": 2,
+   "s": "a store of water in the cycle: a place where water is held for a time, such as the ocean, soil or a lake.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a gauge that traces rainfall continuously against time.",
+   "o": [
+    "the areal rainfall of a catchment",
+    "rainfall intensity",
+    "a self recording rain gauge",
+    "a return period"
+   ],
+   "a": 2,
+   "s": "a self recording rain gauge: a gauge that traces rainfall continuously against time.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the maximum rate at which a soil can absorb water”",
+   "o": [
+    "saturation of the soil",
+    "infiltration capacity",
+    "field capacity",
+    "an infiltration curve"
+   ],
+   "a": 1,
+   "s": "infiltration capacity: the maximum rate at which a soil can absorb water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the instrument that collects and measures rainfall depth.",
+   "o": [
+    "precipitation",
+    "the areal rainfall of a catchment",
+    "an isohyet",
+    "a rain gauge"
+   ],
+   "a": 3,
+   "s": "a rain gauge: the instrument that collects and measures rainfall depth.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the loss of water vapour through the leaves of plants?",
+   "o": [
+    "transpiration",
+    "an evaporation pan",
+    "the pan coefficient",
+    "a lysimeter"
+   ],
+   "a": 0,
+   "s": "transpiration: the loss of water vapour through the leaves of plants.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the point where rainfall, water level and flow are measured regularly” is the definition of",
+   "o": [
+    "a hydrological station",
+    "the scope of hydrology",
+    "a drainage basin as a unit of study",
+    "hydrography"
+   ],
+   "a": 0,
+   "s": "a hydrological station: the point where rainfall, water level and flow are measured regularly.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a place where water is held for a time, such as the ocean, soil or a lake” describes which of the following?",
+   "o": [
+    "the residence time of water",
+    "a flux in the water cycle",
+    "a store of water in the cycle",
+    "evapotranspiration"
+   ],
+   "a": 2,
+   "s": "a store of water in the cycle: a place where water is held for a time, such as the ocean, soil or a lake.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the graph of discharge against time at a gauging point” describes which of the following?",
+   "o": [
+    "runoff",
+    "base flow",
+    "a stream hydrograph",
+    "the rising limb of a hydrograph"
+   ],
+   "a": 2,
+   "s": "a stream hydrograph: the graph of discharge against time at a gauging point.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the maximum rate at which a soil can absorb water?",
+   "o": [
+    "the wilting point",
+    "infiltration capacity",
+    "an infiltration curve",
+    "soil moisture"
+   ],
+   "a": 1,
+   "s": "infiltration capacity: the maximum rate at which a soil can absorb water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the water held in the spaces between soil particles.",
+   "o": [
+    "soil moisture",
+    "infiltration capacity",
+    "field capacity",
+    "the wilting point"
+   ],
+   "a": 0,
+   "s": "soil moisture: the water held in the spaces between soil particles.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the loss of water vapour through the leaves of plants” is the definition of",
+   "o": [
+    "a lysimeter",
+    "an evaporation pan",
+    "the pan coefficient",
+    "transpiration"
+   ],
+   "a": 3,
+   "s": "transpiration: the loss of water vapour through the leaves of plants.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the continuous circulation of water between the ocean, atmosphere and land.",
+   "o": [
+    "evapotranspiration",
+    "the catchment water balance",
+    "the hydrological cycle",
+    "condensation"
+   ],
+   "a": 2,
+   "s": "the hydrological cycle: the continuous circulation of water between the ocean, atmosphere and land.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the entry of water into the soil from the surface”",
+   "o": [
+    "infiltration",
+    "the wilting point",
+    "soil moisture",
+    "field capacity"
+   ],
+   "a": 0,
+   "s": "infiltration: the entry of water into the soil from the surface.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the area in which all water drains to one outlet, used as the basic unit in hydrology.",
+   "o": [
+    "a drainage basin as a unit of study",
+    "a hydrological station",
+    "hydrography",
+    "the hydrological data record"
+   ],
+   "a": 0,
+   "s": "a drainage basin as a unit of study: the area in which all water drains to one outlet, used as the basic unit in hydrology.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the measurement and description of water bodies and their features” is the definition of",
+   "o": [
+    "the hydrological data record",
+    "hydrology",
+    "hydrography",
+    "the scope of hydrology"
+   ],
+   "a": 2,
+   "s": "hydrography: the measurement and description of water bodies and their features.",
+   "t": "Meaning and scope of hydrology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the entry of water into the soil from the surface?",
+   "o": [
+    "field capacity",
+    "infiltration",
+    "the wilting point",
+    "saturation of the soil"
+   ],
+   "a": 1,
+   "s": "infiltration: the entry of water into the soil from the surface.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the loss that really occurs given the water actually present” is the definition of",
+   "o": [
+    "the pan coefficient",
+    "evaporation",
+    "an evaporation pan",
+    "actual evapotranspiration"
+   ],
+   "a": 3,
+   "s": "actual evapotranspiration: the loss that really occurs given the water actually present.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the factor used to convert pan evaporation to lake or reservoir evaporation” is the definition of",
+   "o": [
+    "potential evapotranspiration",
+    "an evaporation pan",
+    "a lysimeter",
+    "the pan coefficient"
+   ],
+   "a": 3,
+   "s": "the pan coefficient: the factor used to convert pan evaporation to lake or reservoir evaporation.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the average interval within which a rainfall event of given size is expected once” describes which of the following?",
+   "o": [
+    "a return period",
+    "the areal rainfall of a catchment",
+    "rainfall intensity",
+    "a self recording rain gauge"
+   ],
+   "a": 0,
+   "s": "a return period: the average interval within which a rainfall event of given size is expected once.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the accounting of all water entering and leaving a basin”",
+   "o": [
+    "a flux in the water cycle",
+    "the catchment water balance",
+    "the residence time of water",
+    "the hydrological cycle"
+   ],
+   "a": 1,
+   "s": "the catchment water balance: the accounting of all water entering and leaving a basin.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the rate at which water moves from one store to another” describes which of the following?",
+   "o": [
+    "condensation",
+    "a flux in the water cycle",
+    "the residence time of water",
+    "a store of water in the cycle"
+   ],
+   "a": 1,
+   "s": "a flux in the water cycle: the rate at which water moves from one store to another.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the water a soil retains after excess has drained away” describes which of the following?",
+   "o": [
+    "an infiltration curve",
+    "soil moisture",
+    "field capacity",
+    "saturation of the soil"
+   ],
+   "a": 2,
+   "s": "field capacity: the water a soil retains after excess has drained away.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the state in which all soil pores are filled with water?",
+   "o": [
+    "saturation of the soil",
+    "infiltration",
+    "field capacity",
+    "soil moisture"
+   ],
+   "a": 0,
+   "s": "saturation of the soil: the state in which all soil pores are filled with water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a gauge that traces rainfall continuously against time?",
+   "o": [
+    "the areal rainfall of a catchment",
+    "a self recording rain gauge",
+    "precipitation",
+    "a rain gauge"
+   ],
+   "a": 1,
+   "s": "a self recording rain gauge: a gauge that traces rainfall continuously against time.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the graph of infiltration rate falling with time during a storm” describes which of the following?",
+   "o": [
+    "field capacity",
+    "infiltration capacity",
+    "an infiltration curve",
+    "infiltration"
+   ],
+   "a": 2,
+   "s": "an infiltration curve: the graph of infiltration rate falling with time during a storm.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the maximum rate at which a soil can absorb water” describes which of the following?",
+   "o": [
+    "infiltration",
+    "saturation of the soil",
+    "infiltration capacity",
+    "the wilting point"
+   ],
+   "a": 2,
+   "s": "infiltration capacity: the maximum rate at which a soil can absorb water.",
+   "t": "Infiltration and soil moisture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the part of streamflow supplied by groundwater.",
+   "o": [
+    "a stream hydrograph",
+    "the rising limb of a hydrograph",
+    "overland flow",
+    "base flow"
+   ],
+   "a": 3,
+   "s": "base flow: the part of streamflow supplied by groundwater.",
+   "t": "Runoff and streamflow",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the average interval within which a rainfall event of given size is expected once” is the definition of",
+   "o": [
+    "precipitation",
+    "a return period",
+    "a rain gauge",
+    "an isohyet"
+   ],
+   "a": 1,
+   "s": "a return period: the average interval within which a rainfall event of given size is expected once.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the open pan used to measure evaporation from a water surface?",
+   "o": [
+    "actual evapotranspiration",
+    "a lysimeter",
+    "an evaporation pan",
+    "transpiration"
+   ],
+   "a": 2,
+   "s": "an evaporation pan: the open pan used to measure evaporation from a water surface.",
+   "t": "Evaporation and transpiration",
+   "d": "very difficult"
+  }
+ ]
+}
