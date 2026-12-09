@@ -1,0 +1,3973 @@
+{
+ "code": "FAD 107",
+ "title": "Textile Materials I",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Fibre types and classification",
+  "Properties of natural fibres",
+  "Properties of synthetic fibres",
+  "Yarn types and construction",
+  "Fabric structure: weave, knit and non-woven",
+  "Fabric identification and testing"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines tensile testing of fabric.",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the identification of a fibre by how it burns and smells",
+    "a fibre obtained from plants, animals or minerals",
+    "the measuring of a fabric's strength under pull"
+   ],
+   "a": 3,
+   "s": "tensile testing of fabric: the measuring of a fabric's strength under pull. The other options describe the burn test, a natural fibre, a textile fibre.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "jute, as used in engineering drawing, means",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the filament spun by the silkworm, smooth and lustrous",
+    "a coarse plant fibre used for sacks and cordage",
+    "the hair of sheep, warm, elastic and prone to felting"
+   ],
+   "a": 2,
+   "s": "jute: a coarse plant fibre used for sacks and cordage. The other options describe silk, wool, a textile fibre.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "a plied yarn is best described as",
+   "o": [
+    "a yarn made from one set of twisted fibres",
+    "the measure of a yarn's thickness",
+    "a yarn made by twisting two or more single yarns together",
+    "a continuous strand of twisted fibres used in fabric"
+   ],
+   "a": 2,
+   "s": "a plied yarn: a yarn made by twisting two or more single yarns together. The other options describe a single yarn, yarn count, a yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a staple fibre.",
+   "o": [
+    "a fibre of short length that must be spun into yarn",
+    "a fibre of continuous length, natural or made",
+    "the measures that determine how a fibre spins and feels",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 0,
+   "s": "a staple fibre: a fibre of short length that must be spun into yarn. The other options describe a filament fibre, fibre length and fineness, a textile fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "spinning, as used in engineering drawing, means",
+   "o": [
+    "a continuous strand of twisted fibres used in fabric",
+    "a yarn made by twisting two or more single yarns together",
+    "the drawing out and twisting of fibres into yarn",
+    "the direction and amount of turning given to a yarn"
+   ],
+   "a": 2,
+   "s": "spinning: the drawing out and twisting of fibres into yarn. The other options describe yarn twist, a plied yarn, a yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Yarn types and construction, yarn twist refers to",
+   "o": [
+    "the direction and amount of turning given to a yarn",
+    "a continuous strand of twisted fibres used in fabric",
+    "the measure of a yarn's thickness",
+    "a yarn made from one set of twisted fibres"
+   ],
+   "a": 0,
+   "s": "yarn twist: the direction and amount of turning given to a yarn. The other options describe a yarn, yarn count, a single yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric structure: weave, knit and non-woven, knitting refers to",
+   "o": [
+    "the simplest interlacing of warp and weft",
+    "the interlocking of loops of yarn to make a stretchy fabric",
+    "a weave producing diagonal lines on the cloth",
+    "the interlacing of warp and weft threads to make cloth"
+   ],
+   "a": 1,
+   "s": "knitting: the interlocking of loops of yarn to make a stretchy fabric. The other options describe the plain weave, weaving, a twill weave.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a non woven fabric.",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the interlacing of warp and weft threads to make cloth",
+    "a fabric made from bonded fibres without weaving or knitting",
+    "the interlocking of loops of yarn to make a stretchy fabric"
+   ],
+   "a": 2,
+   "s": "a non woven fabric: a fabric made from bonded fibres without weaving or knitting. The other options describe weaving, knitting, a textile fibre.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "a textile fibre is best described as",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre produced by chemical process from polymers",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the measures that determine how a fibre spins and feels"
+   ],
+   "a": 2,
+   "s": "a textile fibre: a fine hair-like strand from which yarn and cloth are made. The other options describe a natural fibre, a man made fibre, fibre length and fineness.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a plied yarn?",
+   "o": [
+    "a yarn made by twisting two or more single yarns together",
+    "a yarn made from one set of twisted fibres",
+    "a yarn spun from two or more different fibres",
+    "a continuous strand of twisted fibres used in fabric"
+   ],
+   "a": 0,
+   "s": "a plied yarn: a yarn made by twisting two or more single yarns together. The other options describe a blended yarn, a yarn, a single yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes linen?",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet",
+    "the hair of sheep, warm, elastic and prone to felting",
+    "the fibre from the flax plant, strong, cool and creasing easily"
+   ],
+   "a": 3,
+   "s": "linen: the fibre from the flax plant, strong, cool and creasing easily. The other options describe cotton, wool, a textile fibre.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains pilling.",
+   "o": [
+    "the forming of small balls of fibre on a fabric surface",
+    "a made fibre, strong and quick drying but low in absorbency",
+    "a made fibre that imitates wool and resists moths",
+    "a made fibre of high strength and elasticity"
+   ],
+   "a": 0,
+   "s": "pilling: the forming of small balls of fibre on a fabric surface. The other options describe polyester, acrylic, nylon.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the burn test.",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the measuring of a fabric's strength under pull",
+    "the judging of a fibre by hand and texture",
+    "the identification of a fibre by how it burns and smells"
+   ],
+   "a": 3,
+   "s": "the burn test: the identification of a fibre by how it burns and smells. The other options describe the feel test, tensile testing of fabric, a textile fibre.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Properties of natural fibres, moisture absorbency refers to",
+   "o": [
+    "the ability of a fibre to take up water",
+    "a coarse plant fibre used for sacks and cordage",
+    "the filament spun by the silkworm, smooth and lustrous",
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet"
+   ],
+   "a": 0,
+   "s": "moisture absorbency: the ability of a fibre to take up water. The other options describe cotton, silk, jute.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fibre types and classification, a filament fibre refers to",
+   "o": [
+    "a fibre of continuous length, natural or made",
+    "a fibre obtained from plants, animals or minerals",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre produced by chemical process from polymers"
+   ],
+   "a": 0,
+   "s": "a filament fibre: a fibre of continuous length, natural or made. The other options describe a natural fibre, a textile fibre, a man made fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "a yarn is best described as",
+   "o": [
+    "the direction and amount of turning given to a yarn",
+    "a continuous strand of twisted fibres used in fabric",
+    "the drawing out and twisting of fibres into yarn",
+    "the measure of a yarn's thickness"
+   ],
+   "a": 1,
+   "s": "a yarn: a continuous strand of twisted fibres used in fabric. The other options describe yarn twist, yarn count, spinning.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric structure: weave, knit and non-woven, weaving refers to",
+   "o": [
+    "a fabric made from bonded fibres without weaving or knitting",
+    "a weave producing diagonal lines on the cloth",
+    "the interlacing of warp and weft threads to make cloth",
+    "a weave producing a smooth lustrous face"
+   ],
+   "a": 2,
+   "s": "weaving: the interlacing of warp and weft threads to make cloth. The other options describe a non woven fabric, a satin weave, a twill weave.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes fibre length and fineness?",
+   "o": [
+    "a fibre of continuous length, natural or made",
+    "a fibre obtained from plants, animals or minerals",
+    "the measures that determine how a fibre spins and feels",
+    "a fibre made from natural material dissolved and reformed, such as viscose"
+   ],
+   "a": 2,
+   "s": "fibre length and fineness: the measures that determine how a fibre spins and feels. The other options describe a regenerated fibre, a filament fibre, a natural fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a yarn?",
+   "o": [
+    "a continuous strand of twisted fibres used in fabric",
+    "the direction and amount of turning given to a yarn",
+    "the drawing out and twisting of fibres into yarn",
+    "a yarn spun from two or more different fibres"
+   ],
+   "a": 0,
+   "s": "a yarn: a continuous strand of twisted fibres used in fabric. The other options describe yarn twist, spinning, a blended yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes acrylic?",
+   "o": [
+    "a made fibre, strong and quick drying but low in absorbency",
+    "the forming of small balls of fibre on a fabric surface",
+    "a made fibre that imitates wool and resists moths",
+    "a made fibre of high strength and elasticity"
+   ],
+   "a": 2,
+   "s": "acrylic: a made fibre that imitates wool and resists moths. The other options describe polyester, pilling, nylon.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains acrylic.",
+   "o": [
+    "the softening of a made fibre under heat, which affects ironing",
+    "a made fibre, strong and quick drying but low in absorbency",
+    "a made fibre that imitates wool and resists moths",
+    "a made fibre of high strength and elasticity"
+   ],
+   "a": 2,
+   "s": "acrylic: a made fibre that imitates wool and resists moths. The other options describe thermoplastic behaviour, polyester, nylon.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "a man made fibre, as used in engineering drawing, means",
+   "o": [
+    "a fibre of continuous length, natural or made",
+    "a fibre produced by chemical process from polymers",
+    "a fibre obtained from plants, animals or minerals",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 1,
+   "s": "a man made fibre: a fibre produced by chemical process from polymers. The other options describe a textile fibre, a natural fibre, a filament fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "a man made fibre is best described as",
+   "o": [
+    "the measures that determine how a fibre spins and feels",
+    "a fibre of short length that must be spun into yarn",
+    "a fibre produced by chemical process from polymers",
+    "a fibre made from natural material dissolved and reformed, such as viscose"
+   ],
+   "a": 2,
+   "s": "a man made fibre: a fibre produced by chemical process from polymers. The other options describe fibre length and fineness, a staple fibre, a regenerated fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "tensile testing of fabric, as used in engineering drawing, means",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre obtained from plants, animals or minerals",
+    "the checking that a dye does not run or fade",
+    "the measuring of a fabric's strength under pull"
+   ],
+   "a": 3,
+   "s": "tensile testing of fabric: the measuring of a fabric's strength under pull. The other options describe a natural fibre, colour fastness testing, a textile fibre.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fibre types and classification, a textile fibre refers to",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre produced by chemical process from polymers",
+    "a fibre of continuous length, natural or made",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 3,
+   "s": "a textile fibre: a fine hair-like strand from which yarn and cloth are made. The other options describe a filament fibre, a man made fibre, a natural fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the plain weave.",
+   "o": [
+    "the interlacing of warp and weft threads to make cloth",
+    "the simplest interlacing of warp and weft",
+    "a weave producing a smooth lustrous face",
+    "a weave producing diagonal lines on the cloth"
+   ],
+   "a": 1,
+   "s": "the plain weave: the simplest interlacing of warp and weft. The other options describe a twill weave, a satin weave, weaving.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "nylon, as used in engineering drawing, means",
+   "o": [
+    "a highly elastic made fibre used in stretch garments",
+    "the softening of a made fibre under heat, which affects ironing",
+    "a made fibre that imitates wool and resists moths",
+    "a made fibre of high strength and elasticity"
+   ],
+   "a": 3,
+   "s": "nylon: a made fibre of high strength and elasticity. The other options describe thermoplastic behaviour, spandex, acrylic.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a blended yarn?",
+   "o": [
+    "the drawing out and twisting of fibres into yarn",
+    "a yarn made from one set of twisted fibres",
+    "a continuous strand of twisted fibres used in fabric",
+    "a yarn spun from two or more different fibres"
+   ],
+   "a": 3,
+   "s": "a blended yarn: a yarn spun from two or more different fibres. The other options describe a single yarn, spinning, a yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "the burn test, as used in engineering drawing, means",
+   "o": [
+    "the measuring of a fabric's strength under pull",
+    "the identification of a fibre by how it burns and smells",
+    "a fibre obtained from plants, animals or minerals",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 1,
+   "s": "the burn test: the identification of a fibre by how it burns and smells. The other options describe a textile fibre, a natural fibre, tensile testing of fabric.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "shrinkage testing is best described as",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the measuring of how much a fabric shrinks in washing",
+    "the checking that a dye does not run or fade"
+   ],
+   "a": 2,
+   "s": "shrinkage testing: the measuring of how much a fabric shrinks in washing. The other options describe a textile fibre, colour fastness testing, a natural fibre.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "moisture absorbency, as used in engineering drawing, means",
+   "o": [
+    "the ability of a fibre to take up water",
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet",
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "the filament spun by the silkworm, smooth and lustrous"
+   ],
+   "a": 0,
+   "s": "moisture absorbency: the ability of a fibre to take up water. The other options describe silk, cotton, linen.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Yarn types and construction, a yarn refers to",
+   "o": [
+    "the measure of a yarn's thickness",
+    "a yarn made from one set of twisted fibres",
+    "the direction and amount of turning given to a yarn",
+    "a continuous strand of twisted fibres used in fabric"
+   ],
+   "a": 3,
+   "s": "a yarn: a continuous strand of twisted fibres used in fabric. The other options describe yarn twist, yarn count, a single yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines pilling.",
+   "o": [
+    "the softening of a made fibre under heat, which affects ironing",
+    "the forming of small balls of fibre on a fabric surface",
+    "a made fibre, strong and quick drying but low in absorbency",
+    "a made fibre of high strength and elasticity"
+   ],
+   "a": 1,
+   "s": "pilling: the forming of small balls of fibre on a fabric surface. The other options describe nylon, polyester, thermoplastic behaviour.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "the plain weave is best described as",
+   "o": [
+    "a weave producing a smooth lustrous face",
+    "a fabric made from bonded fibres without weaving or knitting",
+    "the simplest interlacing of warp and weft",
+    "a weave producing diagonal lines on the cloth"
+   ],
+   "a": 2,
+   "s": "the plain weave: the simplest interlacing of warp and weft. The other options describe a twill weave, a satin weave, a non woven fabric.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains colour fastness testing.",
+   "o": [
+    "the measuring of a fabric's strength under pull",
+    "the identification of a fibre by how it burns and smells",
+    "the checking that a dye does not run or fade",
+    "a fibre obtained from plants, animals or minerals"
+   ],
+   "a": 2,
+   "s": "colour fastness testing: the checking that a dye does not run or fade. The other options describe tensile testing of fabric, a natural fibre, the burn test.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "a plied yarn, as used in engineering drawing, means",
+   "o": [
+    "a continuous strand of twisted fibres used in fabric",
+    "a yarn spun from two or more different fibres",
+    "a yarn made by twisting two or more single yarns together",
+    "the measure of a yarn's thickness"
+   ],
+   "a": 2,
+   "s": "a plied yarn: a yarn made by twisting two or more single yarns together. The other options describe yarn count, a yarn, a blended yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "cotton is best described as",
+   "o": [
+    "the filament spun by the silkworm, smooth and lustrous",
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 2,
+   "s": "cotton: the seed hair of the cotton plant, soft, absorbent and strong when wet. The other options describe linen, silk, a textile fibre.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a twill weave.",
+   "o": [
+    "a weave producing diagonal lines on the cloth",
+    "the simplest interlacing of warp and weft",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the interlocking of loops of yarn to make a stretchy fabric"
+   ],
+   "a": 0,
+   "s": "a twill weave: a weave producing diagonal lines on the cloth. The other options describe knitting, the plain weave, a textile fibre.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "the feel test, as used in engineering drawing, means",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the identification of a fibre by how it burns and smells",
+    "the judging of a fibre by hand and texture",
+    "a fibre obtained from plants, animals or minerals"
+   ],
+   "a": 2,
+   "s": "the feel test: the judging of a fibre by hand and texture. The other options describe a textile fibre, the burn test, a natural fibre.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the feel test?",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "the identification of a fibre by how it burns and smells",
+    "the measuring of a fabric's strength under pull",
+    "the judging of a fibre by hand and texture"
+   ],
+   "a": 3,
+   "s": "the feel test: the judging of a fibre by hand and texture. The other options describe a natural fibre, the burn test, tensile testing of fabric.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains wool.",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "the filament spun by the silkworm, smooth and lustrous",
+    "the hair of sheep, warm, elastic and prone to felting"
+   ],
+   "a": 3,
+   "s": "wool: the hair of sheep, warm, elastic and prone to felting. The other options describe linen, silk, a textile fibre.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "a staple fibre is best described as",
+   "o": [
+    "the measures that determine how a fibre spins and feels",
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre of short length that must be spun into yarn",
+    "a fibre made from natural material dissolved and reformed, such as viscose"
+   ],
+   "a": 2,
+   "s": "a staple fibre: a fibre of short length that must be spun into yarn. The other options describe a natural fibre, a regenerated fibre, fibre length and fineness.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes yarn count?",
+   "o": [
+    "a continuous strand of twisted fibres used in fabric",
+    "a yarn spun from two or more different fibres",
+    "the measure of a yarn's thickness",
+    "a yarn made from one set of twisted fibres"
+   ],
+   "a": 2,
+   "s": "yarn count: the measure of a yarn's thickness. The other options describe a yarn, a blended yarn, a single yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric identification and testing, shrinkage testing refers to",
+   "o": [
+    "the measuring of how much a fabric shrinks in washing",
+    "the measuring of a fabric's strength under pull",
+    "a fibre obtained from plants, animals or minerals",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 0,
+   "s": "shrinkage testing: the measuring of how much a fabric shrinks in washing. The other options describe a natural fibre, tensile testing of fabric, a textile fibre.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a man made fibre.",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre produced by chemical process from polymers",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre of short length that must be spun into yarn"
+   ],
+   "a": 1,
+   "s": "a man made fibre: a fibre produced by chemical process from polymers. The other options describe a textile fibre, a staple fibre, a natural fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "a staple fibre, as used in engineering drawing, means",
+   "o": [
+    "the measures that determine how a fibre spins and feels",
+    "a fibre of short length that must be spun into yarn",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre of continuous length, natural or made"
+   ],
+   "a": 1,
+   "s": "a staple fibre: a fibre of short length that must be spun into yarn. The other options describe fibre length and fineness, a textile fibre, a filament fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "a non woven fabric is best described as",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fabric made from bonded fibres without weaving or knitting",
+    "the simplest interlacing of warp and weft",
+    "the interlacing of warp and weft threads to make cloth"
+   ],
+   "a": 1,
+   "s": "a non woven fabric: a fabric made from bonded fibres without weaving or knitting. The other options describe a textile fibre, weaving, the plain weave.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric structure: weave, knit and non-woven, a satin weave refers to",
+   "o": [
+    "the simplest interlacing of warp and weft",
+    "a weave producing a smooth lustrous face",
+    "the interlacing of warp and weft threads to make cloth",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 1,
+   "s": "a satin weave: a weave producing a smooth lustrous face. The other options describe the plain weave, weaving, a textile fibre.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "microfibre is best described as",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre made from natural material dissolved and reformed, such as viscose",
+    "a fibre of continuous length, natural or made",
+    "a made fibre finer than a human hair"
+   ],
+   "a": 3,
+   "s": "microfibre: a made fibre finer than a human hair. The other options describe a filament fibre, a natural fibre, a regenerated fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fibre types and classification, a regenerated fibre refers to",
+   "o": [
+    "a fibre made from natural material dissolved and reformed, such as viscose",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the measures that determine how a fibre spins and feels",
+    "a fibre obtained from plants, animals or minerals"
+   ],
+   "a": 0,
+   "s": "a regenerated fibre: a fibre made from natural material dissolved and reformed, such as viscose. The other options describe a textile fibre, a natural fibre, fibre length and fineness.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "jute is best described as",
+   "o": [
+    "the filament spun by the silkworm, smooth and lustrous",
+    "a coarse plant fibre used for sacks and cordage",
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet",
+    "the ability of a fibre to take up water"
+   ],
+   "a": 1,
+   "s": "jute: a coarse plant fibre used for sacks and cordage. The other options describe cotton, silk, moisture absorbency.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains spinning.",
+   "o": [
+    "a yarn made from one set of twisted fibres",
+    "a yarn spun from two or more different fibres",
+    "the direction and amount of turning given to a yarn",
+    "the drawing out and twisting of fibres into yarn"
+   ],
+   "a": 3,
+   "s": "spinning: the drawing out and twisting of fibres into yarn. The other options describe yarn twist, a single yarn, a blended yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "a textile fibre, as used in engineering drawing, means",
+   "o": [
+    "a fibre produced by chemical process from polymers",
+    "a fibre of continuous length, natural or made",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre obtained from plants, animals or minerals"
+   ],
+   "a": 2,
+   "s": "a textile fibre: a fine hair-like strand from which yarn and cloth are made. The other options describe a man made fibre, a filament fibre, a natural fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "polyester is best described as",
+   "o": [
+    "a made fibre, strong and quick drying but low in absorbency",
+    "the softening of a made fibre under heat, which affects ironing",
+    "a made fibre that imitates wool and resists moths",
+    "the forming of small balls of fibre on a fabric surface"
+   ],
+   "a": 0,
+   "s": "polyester: a made fibre, strong and quick drying but low in absorbency. The other options describe acrylic, thermoplastic behaviour, pilling.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "nylon is best described as",
+   "o": [
+    "a highly elastic made fibre used in stretch garments",
+    "a made fibre of high strength and elasticity",
+    "the forming of small balls of fibre on a fabric surface",
+    "the softening of a made fibre under heat, which affects ironing"
+   ],
+   "a": 1,
+   "s": "nylon: a made fibre of high strength and elasticity. The other options describe thermoplastic behaviour, spandex, pilling.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "a regenerated fibre, as used in engineering drawing, means",
+   "o": [
+    "a fibre made from natural material dissolved and reformed, such as viscose",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre of short length that must be spun into yarn"
+   ],
+   "a": 0,
+   "s": "a regenerated fibre: a fibre made from natural material dissolved and reformed, such as viscose. The other options describe a staple fibre, a natural fibre, a textile fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Fabric structure: weave, knit and non-woven, a twill weave refers to",
+   "o": [
+    "a weave producing a smooth lustrous face",
+    "a weave producing diagonal lines on the cloth",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the interlacing of warp and weft threads to make cloth"
+   ],
+   "a": 1,
+   "s": "a twill weave: a weave producing diagonal lines on the cloth. The other options describe a textile fibre, a satin weave, weaving.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes cotton?",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the filament spun by the silkworm, smooth and lustrous",
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet"
+   ],
+   "a": 3,
+   "s": "cotton: the seed hair of the cotton plant, soft, absorbent and strong when wet. The other options describe a textile fibre, linen, silk.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the feel test.",
+   "o": [
+    "the measuring of how much a fabric shrinks in washing",
+    "the judging of a fibre by hand and texture",
+    "a fibre obtained from plants, animals or minerals",
+    "the identification of a fibre by how it burns and smells"
+   ],
+   "a": 1,
+   "s": "the feel test: the judging of a fibre by hand and texture. The other options describe the burn test, shrinkage testing, a natural fibre.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes shrinkage testing?",
+   "o": [
+    "the measuring of how much a fabric shrinks in washing",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the judging of a fibre by hand and texture",
+    "the identification of a fibre by how it burns and smells"
+   ],
+   "a": 0,
+   "s": "shrinkage testing: the measuring of how much a fabric shrinks in washing. The other options describe a textile fibre, the burn test, the feel test.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes weaving?",
+   "o": [
+    "a weave producing diagonal lines on the cloth",
+    "the simplest interlacing of warp and weft",
+    "the interlocking of loops of yarn to make a stretchy fabric",
+    "the interlacing of warp and weft threads to make cloth"
+   ],
+   "a": 3,
+   "s": "weaving: the interlacing of warp and weft threads to make cloth. The other options describe knitting, a twill weave, the plain weave.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains yarn count.",
+   "o": [
+    "the direction and amount of turning given to a yarn",
+    "the drawing out and twisting of fibres into yarn",
+    "the measure of a yarn's thickness",
+    "a continuous strand of twisted fibres used in fabric"
+   ],
+   "a": 2,
+   "s": "yarn count: the measure of a yarn's thickness. The other options describe a yarn, spinning, yarn twist.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "moisture absorbency is best described as",
+   "o": [
+    "the ability of a fibre to take up water",
+    "the hair of sheep, warm, elastic and prone to felting",
+    "a coarse plant fibre used for sacks and cordage",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 0,
+   "s": "moisture absorbency: the ability of a fibre to take up water. The other options describe wool, a textile fibre, jute.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a natural fibre?",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre of short length that must be spun into yarn",
+    "the measures that determine how a fibre spins and feels",
+    "a fibre obtained from plants, animals or minerals"
+   ],
+   "a": 3,
+   "s": "a natural fibre: a fibre obtained from plants, animals or minerals. The other options describe a staple fibre, fibre length and fineness, a textile fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Properties of natural fibres, wool refers to",
+   "o": [
+    "the filament spun by the silkworm, smooth and lustrous",
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the hair of sheep, warm, elastic and prone to felting"
+   ],
+   "a": 3,
+   "s": "wool: the hair of sheep, warm, elastic and prone to felting. The other options describe silk, a textile fibre, linen.",
+   "t": "Properties of natural fibres",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Properties of synthetic fibres, nylon refers to",
+   "o": [
+    "a made fibre of high strength and elasticity",
+    "the forming of small balls of fibre on a fabric surface",
+    "a made fibre that imitates wool and resists moths",
+    "a made fibre, strong and quick drying but low in absorbency"
+   ],
+   "a": 0,
+   "s": "nylon: a made fibre of high strength and elasticity. The other options describe pilling, acrylic, polyester.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines yarn twist.",
+   "o": [
+    "the drawing out and twisting of fibres into yarn",
+    "the measure of a yarn's thickness",
+    "a continuous strand of twisted fibres used in fabric",
+    "the direction and amount of turning given to a yarn"
+   ],
+   "a": 3,
+   "s": "yarn twist: the direction and amount of turning given to a yarn. The other options describe spinning, yarn count, a yarn.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "spandex, as used in engineering drawing, means",
+   "o": [
+    "a made fibre that imitates wool and resists moths",
+    "a highly elastic made fibre used in stretch garments",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a made fibre, strong and quick drying but low in absorbency"
+   ],
+   "a": 1,
+   "s": "spandex: a highly elastic made fibre used in stretch garments. The other options describe polyester, a textile fibre, acrylic.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "a filament fibre, as used in engineering drawing, means",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "the measures that determine how a fibre spins and feels",
+    "a fibre of short length that must be spun into yarn",
+    "a fibre of continuous length, natural or made"
+   ],
+   "a": 3,
+   "s": "a filament fibre: a fibre of continuous length, natural or made. The other options describe a staple fibre, a natural fibre, fibre length and fineness.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "spandex is best described as",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a highly elastic made fibre used in stretch garments",
+    "the forming of small balls of fibre on a fabric surface",
+    "a made fibre that imitates wool and resists moths"
+   ],
+   "a": 1,
+   "s": "spandex: a highly elastic made fibre used in stretch garments. The other options describe pilling, acrylic, a textile fibre.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "colour fastness testing, as used in engineering drawing, means",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "the judging of a fibre by hand and texture",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the checking that a dye does not run or fade"
+   ],
+   "a": 3,
+   "s": "colour fastness testing: the checking that a dye does not run or fade. The other options describe the feel test, a natural fibre, a textile fibre.",
+   "t": "Fabric identification and testing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a single yarn?",
+   "o": [
+    "the direction and amount of turning given to a yarn",
+    "a yarn spun from two or more different fibres",
+    "a yarn made from one set of twisted fibres",
+    "a continuous strand of twisted fibres used in fabric"
+   ],
+   "a": 2,
+   "s": "a single yarn: a yarn made from one set of twisted fibres. The other options describe a yarn, a blended yarn, yarn twist.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a single yarn.",
+   "o": [
+    "a yarn made from one set of twisted fibres",
+    "a continuous strand of twisted fibres used in fabric",
+    "the drawing out and twisting of fibres into yarn",
+    "a yarn spun from two or more different fibres"
+   ],
+   "a": 0,
+   "s": "a single yarn: a yarn made from one set of twisted fibres. The other options describe a blended yarn, a yarn, spinning.",
+   "t": "Yarn types and construction",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines fibre length and fineness.",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre produced by chemical process from polymers",
+    "the measures that determine how a fibre spins and feels",
+    "a fibre of continuous length, natural or made"
+   ],
+   "a": 2,
+   "s": "fibre length and fineness: the measures that determine how a fibre spins and feels. The other options describe a natural fibre, a man made fibre, a filament fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains polyester.",
+   "o": [
+    "a highly elastic made fibre used in stretch garments",
+    "a made fibre that imitates wool and resists moths",
+    "a made fibre, strong and quick drying but low in absorbency",
+    "the forming of small balls of fibre on a fabric surface"
+   ],
+   "a": 2,
+   "s": "polyester: a made fibre, strong and quick drying but low in absorbency. The other options describe pilling, spandex, acrylic.",
+   "t": "Properties of synthetic fibres",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a regenerated fibre.",
+   "o": [
+    "a fibre made from natural material dissolved and reformed, such as viscose",
+    "a fibre of short length that must be spun into yarn",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre of continuous length, natural or made"
+   ],
+   "a": 0,
+   "s": "a regenerated fibre: a fibre made from natural material dissolved and reformed, such as viscose. The other options describe a textile fibre, a staple fibre, a filament fibre.",
+   "t": "Fibre types and classification",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a twill weave.",
+   "o": [
+    "the interlocking of loops of yarn to make a stretchy fabric",
+    "a weave producing diagonal lines on the cloth",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the interlacing of warp and weft threads to make cloth"
+   ],
+   "a": 1,
+   "s": "a twill weave: a weave producing diagonal lines on the cloth. The other options describe knitting, a textile fibre, weaving.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines linen.",
+   "o": [
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet",
+    "a coarse plant fibre used for sacks and cordage",
+    "the hair of sheep, warm, elastic and prone to felting",
+    "the fibre from the flax plant, strong, cool and creasing easily"
+   ],
+   "a": 3,
+   "s": "linen: the fibre from the flax plant, strong, cool and creasing easily. The other options describe jute, wool, cotton.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Properties of synthetic fibres, acrylic refers to",
+   "o": [
+    "a made fibre of high strength and elasticity",
+    "a made fibre that imitates wool and resists moths",
+    "the forming of small balls of fibre on a fabric surface",
+    "the softening of a made fibre under heat, which affects ironing"
+   ],
+   "a": 1,
+   "s": "acrylic: a made fibre that imitates wool and resists moths. The other options describe nylon, thermoplastic behaviour, pilling.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fibre types and classification, fibre length and fineness refers to",
+   "o": [
+    "the measures that determine how a fibre spins and feels",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre produced by chemical process from polymers",
+    "a fibre obtained from plants, animals or minerals"
+   ],
+   "a": 0,
+   "s": "fibre length and fineness: the measures that determine how a fibre spins and feels. The other options describe a natural fibre, a man made fibre, a textile fibre.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a satin weave?",
+   "o": [
+    "a weave producing a smooth lustrous face",
+    "a weave producing diagonal lines on the cloth",
+    "the interlacing of warp and weft threads to make cloth",
+    "a fabric made from bonded fibres without weaving or knitting"
+   ],
+   "a": 0,
+   "s": "a satin weave: a weave producing a smooth lustrous face. The other options describe a non woven fabric, a twill weave, weaving.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes pilling?",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the softening of a made fibre under heat, which affects ironing",
+    "the forming of small balls of fibre on a fabric surface",
+    "a made fibre, strong and quick drying but low in absorbency"
+   ],
+   "a": 2,
+   "s": "pilling: the forming of small balls of fibre on a fabric surface. The other options describe a textile fibre, polyester, thermoplastic behaviour.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Properties of synthetic fibres, spandex refers to",
+   "o": [
+    "the softening of a made fibre under heat, which affects ironing",
+    "a made fibre of high strength and elasticity",
+    "a highly elastic made fibre used in stretch garments",
+    "a made fibre, strong and quick drying but low in absorbency"
+   ],
+   "a": 2,
+   "s": "spandex: a highly elastic made fibre used in stretch garments. The other options describe nylon, thermoplastic behaviour, polyester.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fabric structure: weave, knit and non-woven, a non woven fabric refers to",
+   "o": [
+    "a fabric made from bonded fibres without weaving or knitting",
+    "a weave producing a smooth lustrous face",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a weave producing diagonal lines on the cloth"
+   ],
+   "a": 0,
+   "s": "a non woven fabric: a fabric made from bonded fibres without weaving or knitting. The other options describe a textile fibre, a twill weave, a satin weave.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines thermoplastic behaviour.",
+   "o": [
+    "a made fibre that imitates wool and resists moths",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the softening of a made fibre under heat, which affects ironing",
+    "a made fibre, strong and quick drying but low in absorbency"
+   ],
+   "a": 2,
+   "s": "thermoplastic behaviour: the softening of a made fibre under heat, which affects ironing. The other options describe polyester, acrylic, a textile fibre.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes microfibre?",
+   "o": [
+    "a fibre of short length that must be spun into yarn",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre obtained from plants, animals or minerals",
+    "a made fibre finer than a human hair"
+   ],
+   "a": 3,
+   "s": "microfibre: a made fibre finer than a human hair. The other options describe a textile fibre, a natural fibre, a staple fibre.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains jute.",
+   "o": [
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "the filament spun by the silkworm, smooth and lustrous",
+    "a coarse plant fibre used for sacks and cordage",
+    "the ability of a fibre to take up water"
+   ],
+   "a": 2,
+   "s": "jute: a coarse plant fibre used for sacks and cordage. The other options describe linen, silk, moisture absorbency.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "a blended yarn, as used in engineering drawing, means",
+   "o": [
+    "the direction and amount of turning given to a yarn",
+    "the drawing out and twisting of fibres into yarn",
+    "a yarn spun from two or more different fibres",
+    "the measure of a yarn's thickness"
+   ],
+   "a": 2,
+   "s": "a blended yarn: a yarn spun from two or more different fibres. The other options describe spinning, yarn count, yarn twist.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a blended yarn.",
+   "o": [
+    "a yarn spun from two or more different fibres",
+    "a yarn made from one set of twisted fibres",
+    "the direction and amount of turning given to a yarn",
+    "the drawing out and twisting of fibres into yarn"
+   ],
+   "a": 0,
+   "s": "a blended yarn: a yarn spun from two or more different fibres. The other options describe a single yarn, yarn twist, spinning.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "linen, as used in engineering drawing, means",
+   "o": [
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "the filament spun by the silkworm, smooth and lustrous",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the hair of sheep, warm, elastic and prone to felting"
+   ],
+   "a": 0,
+   "s": "linen: the fibre from the flax plant, strong, cool and creasing easily. The other options describe wool, silk, a textile fibre.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Properties of natural fibres, silk refers to",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "the ability of a fibre to take up water",
+    "the filament spun by the silkworm, smooth and lustrous"
+   ],
+   "a": 3,
+   "s": "silk: the filament spun by the silkworm, smooth and lustrous. The other options describe moisture absorbency, a textile fibre, linen.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Yarn types and construction, a single yarn refers to",
+   "o": [
+    "a yarn made from one set of twisted fibres",
+    "the drawing out and twisting of fibres into yarn",
+    "a continuous strand of twisted fibres used in fabric",
+    "the measure of a yarn's thickness"
+   ],
+   "a": 0,
+   "s": "a single yarn: a yarn made from one set of twisted fibres. The other options describe spinning, yarn count, a yarn.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fibre types and classification, microfibre refers to",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "a made fibre finer than a human hair",
+    "a fibre of continuous length, natural or made",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 1,
+   "s": "microfibre: a made fibre finer than a human hair. The other options describe a natural fibre, a filament fibre, a textile fibre.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a filament fibre.",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre of continuous length, natural or made",
+    "a fibre of short length that must be spun into yarn"
+   ],
+   "a": 2,
+   "s": "a filament fibre: a fibre of continuous length, natural or made. The other options describe a staple fibre, a textile fibre, a natural fibre.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes silk?",
+   "o": [
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet",
+    "the hair of sheep, warm, elastic and prone to felting",
+    "a coarse plant fibre used for sacks and cordage",
+    "the filament spun by the silkworm, smooth and lustrous"
+   ],
+   "a": 3,
+   "s": "silk: the filament spun by the silkworm, smooth and lustrous. The other options describe cotton, jute, wool.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a natural fibre.",
+   "o": [
+    "a fibre made from natural material dissolved and reformed, such as viscose",
+    "the measures that determine how a fibre spins and feels",
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre of short length that must be spun into yarn"
+   ],
+   "a": 2,
+   "s": "a natural fibre: a fibre obtained from plants, animals or minerals. The other options describe a regenerated fibre, fibre length and fineness, a staple fibre.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "polyester, as used in engineering drawing, means",
+   "o": [
+    "the forming of small balls of fibre on a fabric surface",
+    "a highly elastic made fibre used in stretch garments",
+    "the softening of a made fibre under heat, which affects ironing",
+    "a made fibre, strong and quick drying but low in absorbency"
+   ],
+   "a": 3,
+   "s": "polyester: a made fibre, strong and quick drying but low in absorbency. The other options describe thermoplastic behaviour, spandex, pilling.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "thermoplastic behaviour, as used in engineering drawing, means",
+   "o": [
+    "the forming of small balls of fibre on a fabric surface",
+    "the softening of a made fibre under heat, which affects ironing",
+    "a made fibre that imitates wool and resists moths",
+    "a highly elastic made fibre used in stretch garments"
+   ],
+   "a": 1,
+   "s": "thermoplastic behaviour: the softening of a made fibre under heat, which affects ironing. The other options describe spandex, pilling, acrylic.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "knitting is best described as",
+   "o": [
+    "the simplest interlacing of warp and weft",
+    "a weave producing diagonal lines on the cloth",
+    "a fabric made from bonded fibres without weaving or knitting",
+    "the interlocking of loops of yarn to make a stretchy fabric"
+   ],
+   "a": 3,
+   "s": "knitting: the interlocking of loops of yarn to make a stretchy fabric. The other options describe the plain weave, a non woven fabric, a twill weave.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "thermoplastic behaviour is best described as",
+   "o": [
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a made fibre of high strength and elasticity",
+    "the softening of a made fibre under heat, which affects ironing",
+    "a highly elastic made fibre used in stretch garments"
+   ],
+   "a": 2,
+   "s": "thermoplastic behaviour: the softening of a made fibre under heat, which affects ironing. The other options describe spandex, a textile fibre, nylon.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fabric identification and testing, the burn test refers to",
+   "o": [
+    "a fibre obtained from plants, animals or minerals",
+    "the identification of a fibre by how it burns and smells",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the judging of a fibre by hand and texture"
+   ],
+   "a": 1,
+   "s": "the burn test: the identification of a fibre by how it burns and smells. The other options describe the feel test, a natural fibre, a textile fibre.",
+   "t": "Fabric identification and testing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains knitting.",
+   "o": [
+    "the interlocking of loops of yarn to make a stretchy fabric",
+    "the simplest interlacing of warp and weft",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a fabric made from bonded fibres without weaving or knitting"
+   ],
+   "a": 0,
+   "s": "knitting: the interlocking of loops of yarn to make a stretchy fabric. The other options describe a non woven fabric, the plain weave, a textile fibre.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes wool?",
+   "o": [
+    "the hair of sheep, warm, elastic and prone to felting",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a coarse plant fibre used for sacks and cordage",
+    "the ability of a fibre to take up water"
+   ],
+   "a": 0,
+   "s": "wool: the hair of sheep, warm, elastic and prone to felting. The other options describe a textile fibre, moisture absorbency, jute.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the plain weave.",
+   "o": [
+    "the simplest interlacing of warp and weft",
+    "the interlocking of loops of yarn to make a stretchy fabric",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "a weave producing diagonal lines on the cloth"
+   ],
+   "a": 0,
+   "s": "the plain weave: the simplest interlacing of warp and weft. The other options describe a twill weave, knitting, a textile fibre.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines yarn count.",
+   "o": [
+    "the measure of a yarn's thickness",
+    "a yarn made from one set of twisted fibres",
+    "a continuous strand of twisted fibres used in fabric",
+    "the drawing out and twisting of fibres into yarn"
+   ],
+   "a": 0,
+   "s": "yarn count: the measure of a yarn's thickness. The other options describe a yarn, spinning, a single yarn.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Fabric identification and testing, tensile testing of fabric refers to",
+   "o": [
+    "the identification of a fibre by how it burns and smells",
+    "the measuring of a fabric's strength under pull",
+    "the measuring of how much a fabric shrinks in washing",
+    "a fibre obtained from plants, animals or minerals"
+   ],
+   "a": 1,
+   "s": "tensile testing of fabric: the measuring of a fabric's strength under pull. The other options describe the burn test, a natural fibre, shrinkage testing.",
+   "t": "Fabric identification and testing",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains silk.",
+   "o": [
+    "the filament spun by the silkworm, smooth and lustrous",
+    "the fibre from the flax plant, strong, cool and creasing easily",
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet",
+    "the ability of a fibre to take up water"
+   ],
+   "a": 0,
+   "s": "silk: the filament spun by the silkworm, smooth and lustrous. The other options describe cotton, moisture absorbency, linen.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Properties of natural fibres, cotton refers to",
+   "o": [
+    "the hair of sheep, warm, elastic and prone to felting",
+    "a coarse plant fibre used for sacks and cordage",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the seed hair of the cotton plant, soft, absorbent and strong when wet"
+   ],
+   "a": 3,
+   "s": "cotton: the seed hair of the cotton plant, soft, absorbent and strong when wet. The other options describe a textile fibre, wool, jute.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "a natural fibre, as used in engineering drawing, means",
+   "o": [
+    "a fibre of continuous length, natural or made",
+    "a fibre obtained from plants, animals or minerals",
+    "a fibre of short length that must be spun into yarn",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 1,
+   "s": "a natural fibre: a fibre obtained from plants, animals or minerals. The other options describe a textile fibre, a filament fibre, a staple fibre.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "yarn twist is best described as",
+   "o": [
+    "a yarn spun from two or more different fibres",
+    "the drawing out and twisting of fibres into yarn",
+    "the direction and amount of turning given to a yarn",
+    "a yarn made by twisting two or more single yarns together"
+   ],
+   "a": 2,
+   "s": "yarn twist: the direction and amount of turning given to a yarn. The other options describe a plied yarn, spinning, a blended yarn.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a satin weave.",
+   "o": [
+    "a fabric made from bonded fibres without weaving or knitting",
+    "the simplest interlacing of warp and weft",
+    "a weave producing a smooth lustrous face",
+    "the interlocking of loops of yarn to make a stretchy fabric"
+   ],
+   "a": 2,
+   "s": "a satin weave: a weave producing a smooth lustrous face. The other options describe a non woven fabric, the plain weave, knitting.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes colour fastness testing?",
+   "o": [
+    "the measuring of how much a fabric shrinks in washing",
+    "the checking that a dye does not run or fade",
+    "the measuring of a fabric's strength under pull",
+    "a fine hair-like strand from which yarn and cloth are made"
+   ],
+   "a": 1,
+   "s": "colour fastness testing: the checking that a dye does not run or fade. The other options describe tensile testing of fabric, a textile fibre, shrinkage testing.",
+   "t": "Fabric identification and testing",
+   "d": "medium"
+  },
+  {
+   "q": "weaving, as used in engineering drawing, means",
+   "o": [
+    "a fabric made from bonded fibres without weaving or knitting",
+    "a weave producing a smooth lustrous face",
+    "a fine hair-like strand from which yarn and cloth are made",
+    "the interlacing of warp and weft threads to make cloth"
+   ],
+   "a": 3,
+   "s": "weaving: the interlacing of warp and weft threads to make cloth. The other options describe a textile fibre, a satin weave, a non woven fabric.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines spinning.",
+   "o": [
+    "the measure of a yarn's thickness",
+    "a continuous strand of twisted fibres used in fabric",
+    "the drawing out and twisting of fibres into yarn",
+    "a yarn spun from two or more different fibres"
+   ],
+   "a": 2,
+   "s": "spinning: the drawing out and twisting of fibres into yarn. The other options describe a yarn, a blended yarn, yarn count.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the judging of a fibre by hand and texture?",
+   "o": [
+    "tensile testing of fabric",
+    "colour fastness testing",
+    "the burn test",
+    "the feel test"
+   ],
+   "a": 3,
+   "s": "the feel test: the judging of a fibre by hand and texture.",
+   "t": "Fabric identification and testing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the measures that determine how a fibre spins and feels.",
+   "o": [
+    "a filament fibre",
+    "a textile fibre",
+    "a man made fibre",
+    "fibre length and fineness"
+   ],
+   "a": 3,
+   "s": "fibre length and fineness: the measures that determine how a fibre spins and feels.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a made fibre finer than a human hair?",
+   "o": [
+    "a man made fibre",
+    "microfibre",
+    "a natural fibre",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "microfibre: a made fibre finer than a human hair.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "“the forming of small balls of fibre on a fabric surface” is the definition of",
+   "o": [
+    "spandex",
+    "thermoplastic behaviour",
+    "polyester",
+    "pilling"
+   ],
+   "a": 3,
+   "s": "pilling: the forming of small balls of fibre on a fabric surface.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "“a yarn made from one set of twisted fibres” is the definition of",
+   "o": [
+    "a plied yarn",
+    "spinning",
+    "a single yarn",
+    "a blended yarn"
+   ],
+   "a": 2,
+   "s": "a single yarn: a yarn made from one set of twisted fibres.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a made fibre that imitates wool and resists moths”",
+   "o": [
+    "acrylic",
+    "thermoplastic behaviour",
+    "polyester",
+    "spandex"
+   ],
+   "a": 0,
+   "s": "acrylic: a made fibre that imitates wool and resists moths.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the ability of a fibre to take up water” describes which of the following?",
+   "o": [
+    "linen",
+    "cotton",
+    "jute",
+    "moisture absorbency"
+   ],
+   "a": 3,
+   "s": "moisture absorbency: the ability of a fibre to take up water.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "“the simplest interlacing of warp and weft” is the definition of",
+   "o": [
+    "a twill weave",
+    "the plain weave",
+    "knitting",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "the plain weave: the simplest interlacing of warp and weft.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the measure of a yarn's thickness” describes which of the following?",
+   "o": [
+    "spinning",
+    "a blended yarn",
+    "a yarn",
+    "yarn count"
+   ],
+   "a": 3,
+   "s": "yarn count: the measure of a yarn's thickness.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a yarn made from one set of twisted fibres”",
+   "o": [
+    "a plied yarn",
+    "spinning",
+    "a single yarn",
+    "a blended yarn"
+   ],
+   "a": 2,
+   "s": "a single yarn: a yarn made from one set of twisted fibres.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a highly elastic made fibre used in stretch garments.",
+   "o": [
+    "acrylic",
+    "pilling",
+    "spandex",
+    "a textile fibre"
+   ],
+   "a": 2,
+   "s": "spandex: a highly elastic made fibre used in stretch garments.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "“the fibre from the flax plant, strong, cool and creasing easily” is the definition of",
+   "o": [
+    "a textile fibre",
+    "silk",
+    "wool",
+    "linen"
+   ],
+   "a": 3,
+   "s": "linen: the fibre from the flax plant, strong, cool and creasing easily.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the drawing out and twisting of fibres into yarn” describes which of the following?",
+   "o": [
+    "spinning",
+    "yarn twist",
+    "yarn count",
+    "a plied yarn"
+   ],
+   "a": 0,
+   "s": "spinning: the drawing out and twisting of fibres into yarn.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a made fibre finer than a human hair”",
+   "o": [
+    "a textile fibre",
+    "microfibre",
+    "a man made fibre",
+    "a regenerated fibre"
+   ],
+   "a": 1,
+   "s": "microfibre: a made fibre finer than a human hair.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a highly elastic made fibre used in stretch garments” describes which of the following?",
+   "o": [
+    "acrylic",
+    "thermoplastic behaviour",
+    "spandex",
+    "a textile fibre"
+   ],
+   "a": 2,
+   "s": "spandex: a highly elastic made fibre used in stretch garments.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the simplest interlacing of warp and weft” describes which of the following?",
+   "o": [
+    "a satin weave",
+    "a twill weave",
+    "the plain weave",
+    "knitting"
+   ],
+   "a": 2,
+   "s": "the plain weave: the simplest interlacing of warp and weft.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a yarn made by twisting two or more single yarns together” describes which of the following?",
+   "o": [
+    "yarn twist",
+    "spinning",
+    "a yarn",
+    "a plied yarn"
+   ],
+   "a": 3,
+   "s": "a plied yarn: a yarn made by twisting two or more single yarns together.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the hair of sheep, warm, elastic and prone to felting”",
+   "o": [
+    "cotton",
+    "moisture absorbency",
+    "jute",
+    "wool"
+   ],
+   "a": 3,
+   "s": "wool: the hair of sheep, warm, elastic and prone to felting.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "“a coarse plant fibre used for sacks and cordage” is the definition of",
+   "o": [
+    "a textile fibre",
+    "cotton",
+    "wool",
+    "jute"
+   ],
+   "a": 3,
+   "s": "jute: a coarse plant fibre used for sacks and cordage.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the seed hair of the cotton plant, soft, absorbent and strong when wet” describes which of the following?",
+   "o": [
+    "silk",
+    "linen",
+    "cotton",
+    "a textile fibre"
+   ],
+   "a": 2,
+   "s": "cotton: the seed hair of the cotton plant, soft, absorbent and strong when wet.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a made fibre, strong and quick drying but low in absorbency.",
+   "o": [
+    "pilling",
+    "thermoplastic behaviour",
+    "nylon",
+    "polyester"
+   ],
+   "a": 3,
+   "s": "polyester: a made fibre, strong and quick drying but low in absorbency.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a yarn made from one set of twisted fibres.",
+   "o": [
+    "a blended yarn",
+    "a single yarn",
+    "spinning",
+    "yarn twist"
+   ],
+   "a": 1,
+   "s": "a single yarn: a yarn made from one set of twisted fibres.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the filament spun by the silkworm, smooth and lustrous”",
+   "o": [
+    "linen",
+    "jute",
+    "silk",
+    "wool"
+   ],
+   "a": 2,
+   "s": "silk: the filament spun by the silkworm, smooth and lustrous.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the forming of small balls of fibre on a fabric surface?",
+   "o": [
+    "spandex",
+    "nylon",
+    "thermoplastic behaviour",
+    "pilling"
+   ],
+   "a": 3,
+   "s": "pilling: the forming of small balls of fibre on a fabric surface.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a made fibre of high strength and elasticity?",
+   "o": [
+    "spandex",
+    "nylon",
+    "polyester",
+    "acrylic"
+   ],
+   "a": 1,
+   "s": "nylon: a made fibre of high strength and elasticity.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the identification of a fibre by how it burns and smells?",
+   "o": [
+    "tensile testing of fabric",
+    "a natural fibre",
+    "the feel test",
+    "the burn test"
+   ],
+   "a": 3,
+   "s": "the burn test: the identification of a fibre by how it burns and smells.",
+   "t": "Fabric identification and testing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a fabric made from bonded fibres without weaving or knitting.",
+   "o": [
+    "a non woven fabric",
+    "the plain weave",
+    "a twill weave",
+    "a satin weave"
+   ],
+   "a": 0,
+   "s": "a non woven fabric: a fabric made from bonded fibres without weaving or knitting.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a fibre obtained from plants, animals or minerals.",
+   "o": [
+    "a textile fibre",
+    "a regenerated fibre",
+    "a staple fibre",
+    "a natural fibre"
+   ],
+   "a": 3,
+   "s": "a natural fibre: a fibre obtained from plants, animals or minerals.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a made fibre of high strength and elasticity”",
+   "o": [
+    "nylon",
+    "polyester",
+    "thermoplastic behaviour",
+    "spandex"
+   ],
+   "a": 0,
+   "s": "nylon: a made fibre of high strength and elasticity.",
+   "t": "Properties of synthetic fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a yarn made from one set of twisted fibres?",
+   "o": [
+    "yarn count",
+    "a yarn",
+    "a single yarn",
+    "a plied yarn"
+   ],
+   "a": 2,
+   "s": "a single yarn: a yarn made from one set of twisted fibres.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a coarse plant fibre used for sacks and cordage”",
+   "o": [
+    "wool",
+    "jute",
+    "a textile fibre",
+    "cotton"
+   ],
+   "a": 1,
+   "s": "jute: a coarse plant fibre used for sacks and cordage.",
+   "t": "Properties of natural fibres",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a fibre of continuous length, natural or made.",
+   "o": [
+    "a natural fibre",
+    "a filament fibre",
+    "a man made fibre",
+    "a staple fibre"
+   ],
+   "a": 1,
+   "s": "a filament fibre: a fibre of continuous length, natural or made.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a weave producing a smooth lustrous face”",
+   "o": [
+    "a satin weave",
+    "knitting",
+    "the plain weave",
+    "a twill weave"
+   ],
+   "a": 0,
+   "s": "a satin weave: a weave producing a smooth lustrous face.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fibre produced by chemical process from polymers”",
+   "o": [
+    "fibre length and fineness",
+    "a natural fibre",
+    "a textile fibre",
+    "a man made fibre"
+   ],
+   "a": 3,
+   "s": "a man made fibre: a fibre produced by chemical process from polymers.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a fine hair-like strand from which yarn and cloth are made?",
+   "o": [
+    "a regenerated fibre",
+    "a natural fibre",
+    "a textile fibre",
+    "a filament fibre"
+   ],
+   "a": 2,
+   "s": "a textile fibre: a fine hair-like strand from which yarn and cloth are made.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a fibre produced by chemical process from polymers.",
+   "o": [
+    "a man made fibre",
+    "a filament fibre",
+    "a staple fibre",
+    "fibre length and fineness"
+   ],
+   "a": 0,
+   "s": "a man made fibre: a fibre produced by chemical process from polymers.",
+   "t": "Fibre types and classification",
+   "d": "medium"
+  },
+  {
+   "q": "“the interlacing of warp and weft threads to make cloth” is the definition of",
+   "o": [
+    "weaving",
+    "knitting",
+    "the plain weave",
+    "a twill weave"
+   ],
+   "a": 0,
+   "s": "weaving: the interlacing of warp and weft threads to make cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a yarn made by twisting two or more single yarns together.",
+   "o": [
+    "a blended yarn",
+    "yarn count",
+    "a plied yarn",
+    "yarn twist"
+   ],
+   "a": 2,
+   "s": "a plied yarn: a yarn made by twisting two or more single yarns together.",
+   "t": "Yarn types and construction",
+   "d": "medium"
+  },
+  {
+   "q": "“a fibre of continuous length, natural or made” is the definition of",
+   "o": [
+    "a filament fibre",
+    "a natural fibre",
+    "a man made fibre",
+    "a staple fibre"
+   ],
+   "a": 0,
+   "s": "a filament fibre: a fibre of continuous length, natural or made.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a made fibre, strong and quick drying but low in absorbency?",
+   "o": [
+    "pilling",
+    "nylon",
+    "acrylic",
+    "polyester"
+   ],
+   "a": 3,
+   "s": "polyester: a made fibre, strong and quick drying but low in absorbency.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a fibre of short length that must be spun into yarn.",
+   "o": [
+    "a textile fibre",
+    "fibre length and fineness",
+    "a staple fibre",
+    "a regenerated fibre"
+   ],
+   "a": 2,
+   "s": "a staple fibre: a fibre of short length that must be spun into yarn.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“a weave producing a smooth lustrous face” is the definition of",
+   "o": [
+    "a twill weave",
+    "a satin weave",
+    "knitting",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "a satin weave: a weave producing a smooth lustrous face.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the simplest interlacing of warp and weft?",
+   "o": [
+    "knitting",
+    "a twill weave",
+    "a satin weave",
+    "the plain weave"
+   ],
+   "a": 3,
+   "s": "the plain weave: the simplest interlacing of warp and weft.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a yarn spun from two or more different fibres?",
+   "o": [
+    "a yarn",
+    "spinning",
+    "a blended yarn",
+    "yarn twist"
+   ],
+   "a": 2,
+   "s": "a blended yarn: a yarn spun from two or more different fibres.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "“a continuous strand of twisted fibres used in fabric” is the definition of",
+   "o": [
+    "yarn count",
+    "a yarn",
+    "spinning",
+    "yarn twist"
+   ],
+   "a": 1,
+   "s": "a yarn: a continuous strand of twisted fibres used in fabric.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "“a fibre of short length that must be spun into yarn” is the definition of",
+   "o": [
+    "fibre length and fineness",
+    "a textile fibre",
+    "a staple fibre",
+    "a natural fibre"
+   ],
+   "a": 2,
+   "s": "a staple fibre: a fibre of short length that must be spun into yarn.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the measuring of how much a fabric shrinks in washing” describes which of the following?",
+   "o": [
+    "colour fastness testing",
+    "shrinkage testing",
+    "tensile testing of fabric",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "shrinkage testing: the measuring of how much a fabric shrinks in washing.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a yarn made from one set of twisted fibres” describes which of the following?",
+   "o": [
+    "yarn count",
+    "a single yarn",
+    "a yarn",
+    "a blended yarn"
+   ],
+   "a": 1,
+   "s": "a single yarn: a yarn made from one set of twisted fibres.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a made fibre, strong and quick drying but low in absorbency”",
+   "o": [
+    "polyester",
+    "nylon",
+    "acrylic",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "polyester: a made fibre, strong and quick drying but low in absorbency.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "“the checking that a dye does not run or fade” is the definition of",
+   "o": [
+    "shrinkage testing",
+    "colour fastness testing",
+    "a textile fibre",
+    "a natural fibre"
+   ],
+   "a": 1,
+   "s": "colour fastness testing: the checking that a dye does not run or fade.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a coarse plant fibre used for sacks and cordage” describes which of the following?",
+   "o": [
+    "jute",
+    "cotton",
+    "silk",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "jute: a coarse plant fibre used for sacks and cordage.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the hair of sheep, warm, elastic and prone to felting.",
+   "o": [
+    "moisture absorbency",
+    "jute",
+    "cotton",
+    "wool"
+   ],
+   "a": 3,
+   "s": "wool: the hair of sheep, warm, elastic and prone to felting.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the fibre from the flax plant, strong, cool and creasing easily”",
+   "o": [
+    "wool",
+    "moisture absorbency",
+    "linen",
+    "silk"
+   ],
+   "a": 2,
+   "s": "linen: the fibre from the flax plant, strong, cool and creasing easily.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ability of a fibre to take up water.",
+   "o": [
+    "cotton",
+    "wool",
+    "moisture absorbency",
+    "jute"
+   ],
+   "a": 2,
+   "s": "moisture absorbency: the ability of a fibre to take up water.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "“a fibre obtained from plants, animals or minerals” is the definition of",
+   "o": [
+    "fibre length and fineness",
+    "a natural fibre",
+    "a man made fibre",
+    "a staple fibre"
+   ],
+   "a": 1,
+   "s": "a natural fibre: a fibre obtained from plants, animals or minerals.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“the interlocking of loops of yarn to make a stretchy fabric” is the definition of",
+   "o": [
+    "a non woven fabric",
+    "a satin weave",
+    "weaving",
+    "knitting"
+   ],
+   "a": 3,
+   "s": "knitting: the interlocking of loops of yarn to make a stretchy fabric.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a weave producing a smooth lustrous face?",
+   "o": [
+    "a twill weave",
+    "a satin weave",
+    "knitting",
+    "a non woven fabric"
+   ],
+   "a": 1,
+   "s": "a satin weave: a weave producing a smooth lustrous face.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fibre of short length that must be spun into yarn”",
+   "o": [
+    "fibre length and fineness",
+    "a regenerated fibre",
+    "a staple fibre",
+    "a natural fibre"
+   ],
+   "a": 2,
+   "s": "a staple fibre: a fibre of short length that must be spun into yarn.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the seed hair of the cotton plant, soft, absorbent and strong when wet.",
+   "o": [
+    "silk",
+    "jute",
+    "cotton",
+    "moisture absorbency"
+   ],
+   "a": 2,
+   "s": "cotton: the seed hair of the cotton plant, soft, absorbent and strong when wet.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "“a fibre made from natural material dissolved and reformed, such as viscose” is the definition of",
+   "o": [
+    "a regenerated fibre",
+    "a filament fibre",
+    "a man made fibre",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "a regenerated fibre: a fibre made from natural material dissolved and reformed, such as viscose.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a yarn spun from two or more different fibres” describes which of the following?",
+   "o": [
+    "yarn twist",
+    "a yarn",
+    "a plied yarn",
+    "a blended yarn"
+   ],
+   "a": 3,
+   "s": "a blended yarn: a yarn spun from two or more different fibres.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "“the identification of a fibre by how it burns and smells” is the definition of",
+   "o": [
+    "the feel test",
+    "a textile fibre",
+    "tensile testing of fabric",
+    "the burn test"
+   ],
+   "a": 3,
+   "s": "the burn test: the identification of a fibre by how it burns and smells.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the filament spun by the silkworm, smooth and lustrous?",
+   "o": [
+    "jute",
+    "cotton",
+    "wool",
+    "silk"
+   ],
+   "a": 3,
+   "s": "silk: the filament spun by the silkworm, smooth and lustrous.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the measuring of a fabric's strength under pull.",
+   "o": [
+    "the burn test",
+    "tensile testing of fabric",
+    "colour fastness testing",
+    "a natural fibre"
+   ],
+   "a": 1,
+   "s": "tensile testing of fabric: the measuring of a fabric's strength under pull.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the measure of a yarn's thickness?",
+   "o": [
+    "a blended yarn",
+    "yarn count",
+    "a single yarn",
+    "a yarn"
+   ],
+   "a": 1,
+   "s": "yarn count: the measure of a yarn's thickness.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "“the measures that determine how a fibre spins and feels” is the definition of",
+   "o": [
+    "a regenerated fibre",
+    "a staple fibre",
+    "fibre length and fineness",
+    "a man made fibre"
+   ],
+   "a": 2,
+   "s": "fibre length and fineness: the measures that determine how a fibre spins and feels.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the measuring of a fabric's strength under pull” describes which of the following?",
+   "o": [
+    "a textile fibre",
+    "the burn test",
+    "shrinkage testing",
+    "tensile testing of fabric"
+   ],
+   "a": 3,
+   "s": "tensile testing of fabric: the measuring of a fabric's strength under pull.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the softening of a made fibre under heat, which affects ironing” is the definition of",
+   "o": [
+    "a textile fibre",
+    "spandex",
+    "thermoplastic behaviour",
+    "nylon"
+   ],
+   "a": 2,
+   "s": "thermoplastic behaviour: the softening of a made fibre under heat, which affects ironing.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the interlacing of warp and weft threads to make cloth”",
+   "o": [
+    "weaving",
+    "a satin weave",
+    "a twill weave",
+    "knitting"
+   ],
+   "a": 0,
+   "s": "weaving: the interlacing of warp and weft threads to make cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the checking that a dye does not run or fade” describes which of the following?",
+   "o": [
+    "tensile testing of fabric",
+    "the feel test",
+    "colour fastness testing",
+    "the burn test"
+   ],
+   "a": 2,
+   "s": "colour fastness testing: the checking that a dye does not run or fade.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the measure of a yarn's thickness”",
+   "o": [
+    "a plied yarn",
+    "yarn count",
+    "a yarn",
+    "spinning"
+   ],
+   "a": 1,
+   "s": "yarn count: the measure of a yarn's thickness.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "“a made fibre, strong and quick drying but low in absorbency” is the definition of",
+   "o": [
+    "nylon",
+    "acrylic",
+    "polyester",
+    "thermoplastic behaviour"
+   ],
+   "a": 2,
+   "s": "polyester: a made fibre, strong and quick drying but low in absorbency.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the forming of small balls of fibre on a fabric surface.",
+   "o": [
+    "a textile fibre",
+    "acrylic",
+    "nylon",
+    "pilling"
+   ],
+   "a": 3,
+   "s": "pilling: the forming of small balls of fibre on a fabric surface.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a weave producing diagonal lines on the cloth” describes which of the following?",
+   "o": [
+    "a non woven fabric",
+    "a twill weave",
+    "a satin weave",
+    "weaving"
+   ],
+   "a": 1,
+   "s": "a twill weave: a weave producing diagonal lines on the cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the hair of sheep, warm, elastic and prone to felting” describes which of the following?",
+   "o": [
+    "moisture absorbency",
+    "wool",
+    "a textile fibre",
+    "linen"
+   ],
+   "a": 1,
+   "s": "wool: the hair of sheep, warm, elastic and prone to felting.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a highly elastic made fibre used in stretch garments?",
+   "o": [
+    "acrylic",
+    "spandex",
+    "polyester",
+    "nylon"
+   ],
+   "a": 1,
+   "s": "spandex: a highly elastic made fibre used in stretch garments.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the measuring of how much a fabric shrinks in washing.",
+   "o": [
+    "tensile testing of fabric",
+    "the burn test",
+    "shrinkage testing",
+    "the feel test"
+   ],
+   "a": 2,
+   "s": "shrinkage testing: the measuring of how much a fabric shrinks in washing.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "“a yarn spun from two or more different fibres” is the definition of",
+   "o": [
+    "a yarn",
+    "spinning",
+    "yarn count",
+    "a blended yarn"
+   ],
+   "a": 3,
+   "s": "a blended yarn: a yarn spun from two or more different fibres.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the interlacing of warp and weft threads to make cloth” describes which of the following?",
+   "o": [
+    "the plain weave",
+    "knitting",
+    "a textile fibre",
+    "weaving"
+   ],
+   "a": 3,
+   "s": "weaving: the interlacing of warp and weft threads to make cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a made fibre that imitates wool and resists moths?",
+   "o": [
+    "acrylic",
+    "thermoplastic behaviour",
+    "polyester",
+    "spandex"
+   ],
+   "a": 0,
+   "s": "acrylic: a made fibre that imitates wool and resists moths.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a continuous strand of twisted fibres used in fabric” describes which of the following?",
+   "o": [
+    "yarn count",
+    "spinning",
+    "a yarn",
+    "yarn twist"
+   ],
+   "a": 2,
+   "s": "a yarn: a continuous strand of twisted fibres used in fabric.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "“a fabric made from bonded fibres without weaving or knitting” is the definition of",
+   "o": [
+    "a non woven fabric",
+    "weaving",
+    "a satin weave",
+    "a twill weave"
+   ],
+   "a": 0,
+   "s": "a non woven fabric: a fabric made from bonded fibres without weaving or knitting.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the softening of a made fibre under heat, which affects ironing” describes which of the following?",
+   "o": [
+    "a textile fibre",
+    "nylon",
+    "thermoplastic behaviour",
+    "acrylic"
+   ],
+   "a": 2,
+   "s": "thermoplastic behaviour: the softening of a made fibre under heat, which affects ironing.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "“a highly elastic made fibre used in stretch garments” is the definition of",
+   "o": [
+    "acrylic",
+    "spandex",
+    "thermoplastic behaviour",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "spandex: a highly elastic made fibre used in stretch garments.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "“the seed hair of the cotton plant, soft, absorbent and strong when wet” is the definition of",
+   "o": [
+    "moisture absorbency",
+    "linen",
+    "cotton",
+    "wool"
+   ],
+   "a": 2,
+   "s": "cotton: the seed hair of the cotton plant, soft, absorbent and strong when wet.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a fabric made from bonded fibres without weaving or knitting” describes which of the following?",
+   "o": [
+    "a non woven fabric",
+    "weaving",
+    "the plain weave",
+    "a satin weave"
+   ],
+   "a": 0,
+   "s": "a non woven fabric: a fabric made from bonded fibres without weaving or knitting.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a fibre produced by chemical process from polymers” describes which of the following?",
+   "o": [
+    "a natural fibre",
+    "a regenerated fibre",
+    "a man made fibre",
+    "a staple fibre"
+   ],
+   "a": 2,
+   "s": "a man made fibre: a fibre produced by chemical process from polymers.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a continuous strand of twisted fibres used in fabric”",
+   "o": [
+    "a blended yarn",
+    "a yarn",
+    "a plied yarn",
+    "a single yarn"
+   ],
+   "a": 1,
+   "s": "a yarn: a continuous strand of twisted fibres used in fabric.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a fibre obtained from plants, animals or minerals?",
+   "o": [
+    "a textile fibre",
+    "a filament fibre",
+    "a staple fibre",
+    "a natural fibre"
+   ],
+   "a": 3,
+   "s": "a natural fibre: a fibre obtained from plants, animals or minerals.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the measuring of how much a fabric shrinks in washing?",
+   "o": [
+    "shrinkage testing",
+    "the burn test",
+    "tensile testing of fabric",
+    "colour fastness testing"
+   ],
+   "a": 0,
+   "s": "shrinkage testing: the measuring of how much a fabric shrinks in washing.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the measuring of a fabric's strength under pull” is the definition of",
+   "o": [
+    "colour fastness testing",
+    "shrinkage testing",
+    "a natural fibre",
+    "tensile testing of fabric"
+   ],
+   "a": 3,
+   "s": "tensile testing of fabric: the measuring of a fabric's strength under pull.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the direction and amount of turning given to a yarn” describes which of the following?",
+   "o": [
+    "a blended yarn",
+    "yarn twist",
+    "spinning",
+    "a yarn"
+   ],
+   "a": 1,
+   "s": "yarn twist: the direction and amount of turning given to a yarn.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a fibre made from natural material dissolved and reformed, such as viscose” describes which of the following?",
+   "o": [
+    "a man made fibre",
+    "a regenerated fibre",
+    "a filament fibre",
+    "fibre length and fineness"
+   ],
+   "a": 1,
+   "s": "a regenerated fibre: a fibre made from natural material dissolved and reformed, such as viscose.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a made fibre, strong and quick drying but low in absorbency” describes which of the following?",
+   "o": [
+    "nylon",
+    "thermoplastic behaviour",
+    "pilling",
+    "polyester"
+   ],
+   "a": 3,
+   "s": "polyester: a made fibre, strong and quick drying but low in absorbency.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a made fibre finer than a human hair.",
+   "o": [
+    "a natural fibre",
+    "microfibre",
+    "a regenerated fibre",
+    "a man made fibre"
+   ],
+   "a": 1,
+   "s": "microfibre: a made fibre finer than a human hair.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a yarn spun from two or more different fibres”",
+   "o": [
+    "yarn twist",
+    "a blended yarn",
+    "a single yarn",
+    "spinning"
+   ],
+   "a": 1,
+   "s": "a blended yarn: a yarn spun from two or more different fibres.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "“a made fibre that imitates wool and resists moths” is the definition of",
+   "o": [
+    "nylon",
+    "spandex",
+    "acrylic",
+    "polyester"
+   ],
+   "a": 2,
+   "s": "acrylic: a made fibre that imitates wool and resists moths.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "“a made fibre finer than a human hair” is the definition of",
+   "o": [
+    "a regenerated fibre",
+    "microfibre",
+    "a filament fibre",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "microfibre: a made fibre finer than a human hair.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the measure of a yarn's thickness.",
+   "o": [
+    "a single yarn",
+    "yarn count",
+    "a blended yarn",
+    "yarn twist"
+   ],
+   "a": 1,
+   "s": "yarn count: the measure of a yarn's thickness.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "“a fine hair-like strand from which yarn and cloth are made” is the definition of",
+   "o": [
+    "a man made fibre",
+    "a textile fibre",
+    "a natural fibre",
+    "a filament fibre"
+   ],
+   "a": 1,
+   "s": "a textile fibre: a fine hair-like strand from which yarn and cloth are made.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a fibre made from natural material dissolved and reformed, such as viscose?",
+   "o": [
+    "a natural fibre",
+    "a regenerated fibre",
+    "a textile fibre",
+    "a filament fibre"
+   ],
+   "a": 1,
+   "s": "a regenerated fibre: a fibre made from natural material dissolved and reformed, such as viscose.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the direction and amount of turning given to a yarn?",
+   "o": [
+    "yarn twist",
+    "a plied yarn",
+    "yarn count",
+    "a blended yarn"
+   ],
+   "a": 0,
+   "s": "yarn twist: the direction and amount of turning given to a yarn.",
+   "t": "Yarn types and construction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fine hair-like strand from which yarn and cloth are made”",
+   "o": [
+    "a regenerated fibre",
+    "a filament fibre",
+    "a natural fibre",
+    "a textile fibre"
+   ],
+   "a": 3,
+   "s": "a textile fibre: a fine hair-like strand from which yarn and cloth are made.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the measures that determine how a fibre spins and feels”",
+   "o": [
+    "a filament fibre",
+    "a textile fibre",
+    "fibre length and fineness",
+    "a staple fibre"
+   ],
+   "a": 2,
+   "s": "fibre length and fineness: the measures that determine how a fibre spins and feels.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a weave producing diagonal lines on the cloth.",
+   "o": [
+    "a textile fibre",
+    "a twill weave",
+    "the plain weave",
+    "knitting"
+   ],
+   "a": 1,
+   "s": "a twill weave: a weave producing diagonal lines on the cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a fibre of short length that must be spun into yarn” describes which of the following?",
+   "o": [
+    "a natural fibre",
+    "a man made fibre",
+    "a staple fibre",
+    "fibre length and fineness"
+   ],
+   "a": 2,
+   "s": "a staple fibre: a fibre of short length that must be spun into yarn.",
+   "t": "Fibre types and classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the measuring of a fabric's strength under pull?",
+   "o": [
+    "the feel test",
+    "a textile fibre",
+    "tensile testing of fabric",
+    "shrinkage testing"
+   ],
+   "a": 2,
+   "s": "tensile testing of fabric: the measuring of a fabric's strength under pull.",
+   "t": "Fabric identification and testing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a made fibre of high strength and elasticity” describes which of the following?",
+   "o": [
+    "spandex",
+    "nylon",
+    "a textile fibre",
+    "acrylic"
+   ],
+   "a": 1,
+   "s": "nylon: a made fibre of high strength and elasticity.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a fabric made from bonded fibres without weaving or knitting?",
+   "o": [
+    "a twill weave",
+    "a textile fibre",
+    "the plain weave",
+    "a non woven fabric"
+   ],
+   "a": 3,
+   "s": "a non woven fabric: a fabric made from bonded fibres without weaving or knitting.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the simplest interlacing of warp and weft”",
+   "o": [
+    "a twill weave",
+    "knitting",
+    "a satin weave",
+    "the plain weave"
+   ],
+   "a": 3,
+   "s": "the plain weave: the simplest interlacing of warp and weft.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the softening of a made fibre under heat, which affects ironing?",
+   "o": [
+    "pilling",
+    "acrylic",
+    "nylon",
+    "thermoplastic behaviour"
+   ],
+   "a": 3,
+   "s": "thermoplastic behaviour: the softening of a made fibre under heat, which affects ironing.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the fibre from the flax plant, strong, cool and creasing easily” describes which of the following?",
+   "o": [
+    "a textile fibre",
+    "wool",
+    "linen",
+    "silk"
+   ],
+   "a": 2,
+   "s": "linen: the fibre from the flax plant, strong, cool and creasing easily.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the softening of a made fibre under heat, which affects ironing”",
+   "o": [
+    "nylon",
+    "pilling",
+    "spandex",
+    "thermoplastic behaviour"
+   ],
+   "a": 3,
+   "s": "thermoplastic behaviour: the softening of a made fibre under heat, which affects ironing.",
+   "t": "Properties of synthetic fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "“the filament spun by the silkworm, smooth and lustrous” is the definition of",
+   "o": [
+    "silk",
+    "moisture absorbency",
+    "wool",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "silk: the filament spun by the silkworm, smooth and lustrous.",
+   "t": "Properties of natural fibres",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the direction and amount of turning given to a yarn”",
+   "o": [
+    "spinning",
+    "a yarn",
+    "yarn twist",
+    "yarn count"
+   ],
+   "a": 2,
+   "s": "yarn twist: the direction and amount of turning given to a yarn.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the judging of a fibre by hand and texture” describes which of the following?",
+   "o": [
+    "colour fastness testing",
+    "the feel test",
+    "a textile fibre",
+    "shrinkage testing"
+   ],
+   "a": 1,
+   "s": "the feel test: the judging of a fibre by hand and texture.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the simplest interlacing of warp and weft.",
+   "o": [
+    "a textile fibre",
+    "the plain weave",
+    "a non woven fabric",
+    "knitting"
+   ],
+   "a": 1,
+   "s": "the plain weave: the simplest interlacing of warp and weft.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a weave producing a smooth lustrous face.",
+   "o": [
+    "a satin weave",
+    "a non woven fabric",
+    "a twill weave",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "a satin weave: a weave producing a smooth lustrous face.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a coarse plant fibre used for sacks and cordage.",
+   "o": [
+    "jute",
+    "moisture absorbency",
+    "a textile fibre",
+    "linen"
+   ],
+   "a": 0,
+   "s": "jute: a coarse plant fibre used for sacks and cordage.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the measuring of a fabric's strength under pull”",
+   "o": [
+    "the burn test",
+    "the feel test",
+    "tensile testing of fabric",
+    "a natural fibre"
+   ],
+   "a": 2,
+   "s": "tensile testing of fabric: the measuring of a fabric's strength under pull.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the drawing out and twisting of fibres into yarn?",
+   "o": [
+    "spinning",
+    "a blended yarn",
+    "yarn count",
+    "yarn twist"
+   ],
+   "a": 0,
+   "s": "spinning: the drawing out and twisting of fibres into yarn.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the identification of a fibre by how it burns and smells”",
+   "o": [
+    "tensile testing of fabric",
+    "the feel test",
+    "the burn test",
+    "shrinkage testing"
+   ],
+   "a": 2,
+   "s": "the burn test: the identification of a fibre by how it burns and smells.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the interlocking of loops of yarn to make a stretchy fabric.",
+   "o": [
+    "knitting",
+    "a satin weave",
+    "the plain weave",
+    "a twill weave"
+   ],
+   "a": 0,
+   "s": "knitting: the interlocking of loops of yarn to make a stretchy fabric.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a fine hair-like strand from which yarn and cloth are made.",
+   "o": [
+    "a textile fibre",
+    "fibre length and fineness",
+    "a staple fibre",
+    "a filament fibre"
+   ],
+   "a": 0,
+   "s": "a textile fibre: a fine hair-like strand from which yarn and cloth are made.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the interlocking of loops of yarn to make a stretchy fabric” describes which of the following?",
+   "o": [
+    "weaving",
+    "a non woven fabric",
+    "knitting",
+    "a satin weave"
+   ],
+   "a": 2,
+   "s": "knitting: the interlocking of loops of yarn to make a stretchy fabric.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a made fibre that imitates wool and resists moths.",
+   "o": [
+    "polyester",
+    "spandex",
+    "thermoplastic behaviour",
+    "acrylic"
+   ],
+   "a": 3,
+   "s": "acrylic: a made fibre that imitates wool and resists moths.",
+   "t": "Properties of synthetic fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the seed hair of the cotton plant, soft, absorbent and strong when wet?",
+   "o": [
+    "linen",
+    "wool",
+    "silk",
+    "cotton"
+   ],
+   "a": 3,
+   "s": "cotton: the seed hair of the cotton plant, soft, absorbent and strong when wet.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the judging of a fibre by hand and texture” is the definition of",
+   "o": [
+    "shrinkage testing",
+    "colour fastness testing",
+    "the burn test",
+    "the feel test"
+   ],
+   "a": 3,
+   "s": "the feel test: the judging of a fibre by hand and texture.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the forming of small balls of fibre on a fabric surface” describes which of the following?",
+   "o": [
+    "a textile fibre",
+    "nylon",
+    "pilling",
+    "acrylic"
+   ],
+   "a": 2,
+   "s": "pilling: the forming of small balls of fibre on a fabric surface.",
+   "t": "Properties of synthetic fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a weave producing a smooth lustrous face” describes which of the following?",
+   "o": [
+    "a twill weave",
+    "a satin weave",
+    "the plain weave",
+    "knitting"
+   ],
+   "a": 1,
+   "s": "a satin weave: a weave producing a smooth lustrous face.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a continuous strand of twisted fibres used in fabric.",
+   "o": [
+    "yarn twist",
+    "a single yarn",
+    "a blended yarn",
+    "a yarn"
+   ],
+   "a": 3,
+   "s": "a yarn: a continuous strand of twisted fibres used in fabric.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a made fibre finer than a human hair” describes which of the following?",
+   "o": [
+    "a filament fibre",
+    "microfibre",
+    "a textile fibre",
+    "a natural fibre"
+   ],
+   "a": 1,
+   "s": "microfibre: a made fibre finer than a human hair.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the measures that determine how a fibre spins and feels?",
+   "o": [
+    "fibre length and fineness",
+    "a regenerated fibre",
+    "a filament fibre",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "fibre length and fineness: the measures that determine how a fibre spins and feels.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the identification of a fibre by how it burns and smells.",
+   "o": [
+    "the feel test",
+    "the burn test",
+    "colour fastness testing",
+    "a natural fibre"
+   ],
+   "a": 1,
+   "s": "the burn test: the identification of a fibre by how it burns and smells.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a yarn spun from two or more different fibres.",
+   "o": [
+    "yarn twist",
+    "spinning",
+    "yarn count",
+    "a blended yarn"
+   ],
+   "a": 3,
+   "s": "a blended yarn: a yarn spun from two or more different fibres.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the fibre from the flax plant, strong, cool and creasing easily.",
+   "o": [
+    "silk",
+    "jute",
+    "linen",
+    "cotton"
+   ],
+   "a": 2,
+   "s": "linen: the fibre from the flax plant, strong, cool and creasing easily.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a fibre of continuous length, natural or made?",
+   "o": [
+    "a staple fibre",
+    "fibre length and fineness",
+    "a filament fibre",
+    "a textile fibre"
+   ],
+   "a": 2,
+   "s": "a filament fibre: a fibre of continuous length, natural or made.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability of a fibre to take up water”",
+   "o": [
+    "a textile fibre",
+    "jute",
+    "moisture absorbency",
+    "linen"
+   ],
+   "a": 2,
+   "s": "moisture absorbency: the ability of a fibre to take up water.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the judging of a fibre by hand and texture”",
+   "o": [
+    "the feel test",
+    "a textile fibre",
+    "the burn test",
+    "a natural fibre"
+   ],
+   "a": 0,
+   "s": "the feel test: the judging of a fibre by hand and texture.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a fibre obtained from plants, animals or minerals” describes which of the following?",
+   "o": [
+    "a natural fibre",
+    "fibre length and fineness",
+    "a staple fibre",
+    "a filament fibre"
+   ],
+   "a": 0,
+   "s": "a natural fibre: a fibre obtained from plants, animals or minerals.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fibre of continuous length, natural or made”",
+   "o": [
+    "fibre length and fineness",
+    "a textile fibre",
+    "a regenerated fibre",
+    "a filament fibre"
+   ],
+   "a": 3,
+   "s": "a filament fibre: a fibre of continuous length, natural or made.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a made fibre of high strength and elasticity” is the definition of",
+   "o": [
+    "nylon",
+    "polyester",
+    "a textile fibre",
+    "acrylic"
+   ],
+   "a": 0,
+   "s": "nylon: a made fibre of high strength and elasticity.",
+   "t": "Properties of synthetic fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a weave producing diagonal lines on the cloth?",
+   "o": [
+    "a twill weave",
+    "a textile fibre",
+    "weaving",
+    "knitting"
+   ],
+   "a": 0,
+   "s": "a twill weave: a weave producing diagonal lines on the cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a fine hair-like strand from which yarn and cloth are made” describes which of the following?",
+   "o": [
+    "a man made fibre",
+    "a textile fibre",
+    "fibre length and fineness",
+    "a regenerated fibre"
+   ],
+   "a": 1,
+   "s": "a textile fibre: a fine hair-like strand from which yarn and cloth are made.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fibre made from natural material dissolved and reformed, such as viscose”",
+   "o": [
+    "a man made fibre",
+    "a regenerated fibre",
+    "fibre length and fineness",
+    "a filament fibre"
+   ],
+   "a": 1,
+   "s": "a regenerated fibre: a fibre made from natural material dissolved and reformed, such as viscose.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the measuring of how much a fabric shrinks in washing” is the definition of",
+   "o": [
+    "the feel test",
+    "shrinkage testing",
+    "tensile testing of fabric",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "shrinkage testing: the measuring of how much a fabric shrinks in washing.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a coarse plant fibre used for sacks and cordage?",
+   "o": [
+    "cotton",
+    "wool",
+    "jute",
+    "moisture absorbency"
+   ],
+   "a": 2,
+   "s": "jute: a coarse plant fibre used for sacks and cordage.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the measure of a yarn's thickness” is the definition of",
+   "o": [
+    "a blended yarn",
+    "a yarn",
+    "a plied yarn",
+    "yarn count"
+   ],
+   "a": 3,
+   "s": "yarn count: the measure of a yarn's thickness.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the measuring of how much a fabric shrinks in washing”",
+   "o": [
+    "a textile fibre",
+    "a natural fibre",
+    "shrinkage testing",
+    "tensile testing of fabric"
+   ],
+   "a": 2,
+   "s": "shrinkage testing: the measuring of how much a fabric shrinks in washing.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a fibre produced by chemical process from polymers” is the definition of",
+   "o": [
+    "a textile fibre",
+    "a staple fibre",
+    "a filament fibre",
+    "a man made fibre"
+   ],
+   "a": 3,
+   "s": "a man made fibre: a fibre produced by chemical process from polymers.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a weave producing diagonal lines on the cloth”",
+   "o": [
+    "the plain weave",
+    "a twill weave",
+    "a satin weave",
+    "weaving"
+   ],
+   "a": 1,
+   "s": "a twill weave: a weave producing diagonal lines on the cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the measures that determine how a fibre spins and feels” describes which of the following?",
+   "o": [
+    "a filament fibre",
+    "fibre length and fineness",
+    "a textile fibre",
+    "a man made fibre"
+   ],
+   "a": 1,
+   "s": "fibre length and fineness: the measures that determine how a fibre spins and feels.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a fibre of short length that must be spun into yarn?",
+   "o": [
+    "a staple fibre",
+    "a regenerated fibre",
+    "a natural fibre",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "a staple fibre: a fibre of short length that must be spun into yarn.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the identification of a fibre by how it burns and smells” describes which of the following?",
+   "o": [
+    "a natural fibre",
+    "colour fastness testing",
+    "the burn test",
+    "a textile fibre"
+   ],
+   "a": 2,
+   "s": "the burn test: the identification of a fibre by how it burns and smells.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the drawing out and twisting of fibres into yarn” is the definition of",
+   "o": [
+    "a yarn",
+    "spinning",
+    "a single yarn",
+    "a blended yarn"
+   ],
+   "a": 1,
+   "s": "spinning: the drawing out and twisting of fibres into yarn.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the filament spun by the silkworm, smooth and lustrous” describes which of the following?",
+   "o": [
+    "silk",
+    "cotton",
+    "wool",
+    "jute"
+   ],
+   "a": 0,
+   "s": "silk: the filament spun by the silkworm, smooth and lustrous.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the forming of small balls of fibre on a fabric surface”",
+   "o": [
+    "nylon",
+    "thermoplastic behaviour",
+    "polyester",
+    "pilling"
+   ],
+   "a": 3,
+   "s": "pilling: the forming of small balls of fibre on a fabric surface.",
+   "t": "Properties of synthetic fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a made fibre of high strength and elasticity.",
+   "o": [
+    "polyester",
+    "acrylic",
+    "spandex",
+    "nylon"
+   ],
+   "a": 3,
+   "s": "nylon: a made fibre of high strength and elasticity.",
+   "t": "Properties of synthetic fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the direction and amount of turning given to a yarn.",
+   "o": [
+    "a yarn",
+    "yarn twist",
+    "a single yarn",
+    "yarn count"
+   ],
+   "a": 1,
+   "s": "yarn twist: the direction and amount of turning given to a yarn.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a fibre of continuous length, natural or made” describes which of the following?",
+   "o": [
+    "a filament fibre",
+    "a staple fibre",
+    "fibre length and fineness",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "a filament fibre: a fibre of continuous length, natural or made.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the checking that a dye does not run or fade”",
+   "o": [
+    "shrinkage testing",
+    "a natural fibre",
+    "the burn test",
+    "colour fastness testing"
+   ],
+   "a": 3,
+   "s": "colour fastness testing: the checking that a dye does not run or fade.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the filament spun by the silkworm, smooth and lustrous.",
+   "o": [
+    "linen",
+    "cotton",
+    "silk",
+    "moisture absorbency"
+   ],
+   "a": 2,
+   "s": "silk: the filament spun by the silkworm, smooth and lustrous.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a yarn made by twisting two or more single yarns together” is the definition of",
+   "o": [
+    "yarn twist",
+    "a single yarn",
+    "a plied yarn",
+    "spinning"
+   ],
+   "a": 2,
+   "s": "a plied yarn: a yarn made by twisting two or more single yarns together.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the direction and amount of turning given to a yarn” is the definition of",
+   "o": [
+    "a blended yarn",
+    "a plied yarn",
+    "yarn count",
+    "yarn twist"
+   ],
+   "a": 3,
+   "s": "yarn twist: the direction and amount of turning given to a yarn.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the drawing out and twisting of fibres into yarn.",
+   "o": [
+    "spinning",
+    "a single yarn",
+    "a yarn",
+    "yarn count"
+   ],
+   "a": 0,
+   "s": "spinning: the drawing out and twisting of fibres into yarn.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a yarn made by twisting two or more single yarns together?",
+   "o": [
+    "a blended yarn",
+    "a plied yarn",
+    "yarn twist",
+    "spinning"
+   ],
+   "a": 1,
+   "s": "a plied yarn: a yarn made by twisting two or more single yarns together.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the interlocking of loops of yarn to make a stretchy fabric?",
+   "o": [
+    "a satin weave",
+    "knitting",
+    "a textile fibre",
+    "the plain weave"
+   ],
+   "a": 1,
+   "s": "knitting: the interlocking of loops of yarn to make a stretchy fabric.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the interlacing of warp and weft threads to make cloth.",
+   "o": [
+    "a textile fibre",
+    "weaving",
+    "knitting",
+    "a satin weave"
+   ],
+   "a": 1,
+   "s": "weaving: the interlacing of warp and weft threads to make cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the ability of a fibre to take up water” is the definition of",
+   "o": [
+    "moisture absorbency",
+    "silk",
+    "jute",
+    "linen"
+   ],
+   "a": 0,
+   "s": "moisture absorbency: the ability of a fibre to take up water.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the hair of sheep, warm, elastic and prone to felting” is the definition of",
+   "o": [
+    "a textile fibre",
+    "linen",
+    "moisture absorbency",
+    "wool"
+   ],
+   "a": 3,
+   "s": "wool: the hair of sheep, warm, elastic and prone to felting.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a fibre made from natural material dissolved and reformed, such as viscose.",
+   "o": [
+    "a regenerated fibre",
+    "fibre length and fineness",
+    "a staple fibre",
+    "a natural fibre"
+   ],
+   "a": 0,
+   "s": "a regenerated fibre: a fibre made from natural material dissolved and reformed, such as viscose.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the seed hair of the cotton plant, soft, absorbent and strong when wet”",
+   "o": [
+    "wool",
+    "cotton",
+    "silk",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "cotton: the seed hair of the cotton plant, soft, absorbent and strong when wet.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a made fibre that imitates wool and resists moths” describes which of the following?",
+   "o": [
+    "polyester",
+    "pilling",
+    "nylon",
+    "acrylic"
+   ],
+   "a": 3,
+   "s": "acrylic: a made fibre that imitates wool and resists moths.",
+   "t": "Properties of synthetic fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the interlacing of warp and weft threads to make cloth?",
+   "o": [
+    "knitting",
+    "a non woven fabric",
+    "weaving",
+    "a twill weave"
+   ],
+   "a": 2,
+   "s": "weaving: the interlacing of warp and weft threads to make cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability of a fibre to take up water?",
+   "o": [
+    "moisture absorbency",
+    "silk",
+    "linen",
+    "wool"
+   ],
+   "a": 0,
+   "s": "moisture absorbency: the ability of a fibre to take up water.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the checking that a dye does not run or fade?",
+   "o": [
+    "colour fastness testing",
+    "the feel test",
+    "a textile fibre",
+    "tensile testing of fabric"
+   ],
+   "a": 0,
+   "s": "colour fastness testing: the checking that a dye does not run or fade.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a yarn made by twisting two or more single yarns together”",
+   "o": [
+    "yarn count",
+    "a blended yarn",
+    "a single yarn",
+    "a plied yarn"
+   ],
+   "a": 3,
+   "s": "a plied yarn: a yarn made by twisting two or more single yarns together.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the hair of sheep, warm, elastic and prone to felting?",
+   "o": [
+    "wool",
+    "moisture absorbency",
+    "a textile fibre",
+    "cotton"
+   ],
+   "a": 0,
+   "s": "wool: the hair of sheep, warm, elastic and prone to felting.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a highly elastic made fibre used in stretch garments”",
+   "o": [
+    "spandex",
+    "polyester",
+    "nylon",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "spandex: a highly elastic made fibre used in stretch garments.",
+   "t": "Properties of synthetic fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fibre obtained from plants, animals or minerals”",
+   "o": [
+    "a regenerated fibre",
+    "a natural fibre",
+    "fibre length and fineness",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "a natural fibre: a fibre obtained from plants, animals or minerals.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the checking that a dye does not run or fade.",
+   "o": [
+    "tensile testing of fabric",
+    "colour fastness testing",
+    "the burn test",
+    "a natural fibre"
+   ],
+   "a": 1,
+   "s": "colour fastness testing: the checking that a dye does not run or fade.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the drawing out and twisting of fibres into yarn”",
+   "o": [
+    "yarn twist",
+    "spinning",
+    "a blended yarn",
+    "a plied yarn"
+   ],
+   "a": 1,
+   "s": "spinning: the drawing out and twisting of fibres into yarn.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a fibre produced by chemical process from polymers?",
+   "o": [
+    "a staple fibre",
+    "fibre length and fineness",
+    "a natural fibre",
+    "a man made fibre"
+   ],
+   "a": 3,
+   "s": "a man made fibre: a fibre produced by chemical process from polymers.",
+   "t": "Fibre types and classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the fibre from the flax plant, strong, cool and creasing easily?",
+   "o": [
+    "a textile fibre",
+    "moisture absorbency",
+    "linen",
+    "silk"
+   ],
+   "a": 2,
+   "s": "linen: the fibre from the flax plant, strong, cool and creasing easily.",
+   "t": "Properties of natural fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the softening of a made fibre under heat, which affects ironing.",
+   "o": [
+    "thermoplastic behaviour",
+    "a textile fibre",
+    "acrylic",
+    "pilling"
+   ],
+   "a": 0,
+   "s": "thermoplastic behaviour: the softening of a made fibre under heat, which affects ironing.",
+   "t": "Properties of synthetic fibres",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a weave producing diagonal lines on the cloth” is the definition of",
+   "o": [
+    "a satin weave",
+    "a non woven fabric",
+    "a textile fibre",
+    "a twill weave"
+   ],
+   "a": 3,
+   "s": "a twill weave: a weave producing diagonal lines on the cloth.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the judging of a fibre by hand and texture.",
+   "o": [
+    "a natural fibre",
+    "the feel test",
+    "a textile fibre",
+    "shrinkage testing"
+   ],
+   "a": 1,
+   "s": "the feel test: the judging of a fibre by hand and texture.",
+   "t": "Fabric identification and testing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a fabric made from bonded fibres without weaving or knitting”",
+   "o": [
+    "a non woven fabric",
+    "a satin weave",
+    "a twill weave",
+    "a textile fibre"
+   ],
+   "a": 0,
+   "s": "a non woven fabric: a fabric made from bonded fibres without weaving or knitting.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the interlocking of loops of yarn to make a stretchy fabric”",
+   "o": [
+    "a non woven fabric",
+    "knitting",
+    "a twill weave",
+    "a textile fibre"
+   ],
+   "a": 1,
+   "s": "knitting: the interlocking of loops of yarn to make a stretchy fabric.",
+   "t": "Fabric structure: weave, knit and non-woven",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a continuous strand of twisted fibres used in fabric?",
+   "o": [
+    "yarn twist",
+    "a single yarn",
+    "a yarn",
+    "spinning"
+   ],
+   "a": 2,
+   "s": "a yarn: a continuous strand of twisted fibres used in fabric.",
+   "t": "Yarn types and construction",
+   "d": "very difficult"
+  }
+ ]
+}
