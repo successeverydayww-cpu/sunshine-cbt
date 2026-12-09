@@ -1,0 +1,5013 @@
+{
+ "code": "PHL 104",
+ "title": "Arguments and Critical Thinking",
+ "count": 384,
+ "tiers": {
+  "simple": 96,
+  "medium": 96,
+  "difficult": 96,
+  "very difficult": 96
+ },
+ "topics": [
+  "Arguments, premises and conclusions",
+  "Deductive and inductive reasoning",
+  "Validity and soundness",
+  "Common fallacies of reasoning",
+  "Analysing and evaluating arguments",
+  "Critical thinking in everyday life"
+ ],
+ "items": [
+  {
+   "q": "Select the statement that correctly explains appeal to popularity.",
+   "o": [
+    "arguing that a claim is true because many people believe it",
+    "attacking the person rather than answering the argument",
+    "assuming in the premises what the argument is meant to prove",
+    "accepting a claim only because someone important said it"
+   ],
+   "a": 0,
+   "s": "appeal to popularity: arguing that a claim is true because many people believe it. The other options describe appeal to authority, ad hominem, begging the question.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "propaganda, as used in engineering drawing, means",
+   "o": [
+    "the disciplined habit of judging claims by evidence and sound reasoning",
+    "drawing a broad conclusion from too few cases",
+    "information spread to influence feeling and action rather than to inform",
+    "judging the reliability and motive of whoever provides information"
+   ],
+   "a": 2,
+   "s": "propaganda: information spread to influence feeling and action rather than to inform. The other options describe source evaluation, critical thinking, a hasty generalisation.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the straw man fallacy?",
+   "o": [
+    "attacking the person rather than answering the argument",
+    "an error in reasoning that makes an argument appear better than it is",
+    "arguing that a claim is true because many people believe it",
+    "misrepresenting an opponent's position in order to defeat it easily"
+   ],
+   "a": 3,
+   "s": "the straw man fallacy: misrepresenting an opponent's position in order to defeat it easily. The other options describe appeal to popularity, ad hominem, a fallacy.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains confirmation bias.",
+   "o": [
+    "the disciplined habit of judging claims by evidence and sound reasoning",
+    "the tendency to notice only evidence that supports what one already believes",
+    "judging the reliability and motive of whoever provides information",
+    "questioning claims until evidence is given, without doubting everything"
+   ],
+   "a": 1,
+   "s": "confirmation bias: the tendency to notice only evidence that supports what one already believes. The other options describe critical thinking, reflective scepticism, source evaluation.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines deductive reasoning.",
+   "o": [
+    "reasoning that makes the conclusion probable rather than certain",
+    "reasoning from the similarity of two cases to a further similarity",
+    "a deductive argument with two premises and a conclusion",
+    "reasoning that aims to guarantee the conclusion from the premises"
+   ],
+   "a": 3,
+   "s": "deductive reasoning: reasoning that aims to guarantee the conclusion from the premises. The other options describe an analogy argument, a syllogism, inductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an invalid argument.",
+   "o": [
+    "the difference between the truth of a statement and the logical form of an argument",
+    "an argument in which the premises could be true while the conclusion is false",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the property of a valid argument whose premises are actually true"
+   ],
+   "a": 1,
+   "s": "an invalid argument: an argument in which the premises could be true while the conclusion is false. The other options describe soundness, validity, truth and validity.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a fallacy?",
+   "o": [
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "accepting a claim only because someone important said it",
+    "attacking the person rather than answering the argument",
+    "an error in reasoning that makes an argument appear better than it is"
+   ],
+   "a": 3,
+   "s": "a fallacy: an error in reasoning that makes an argument appear better than it is. The other options describe appeal to authority, the straw man fallacy, ad hominem.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "modus tollens is best described as",
+   "o": [
+    "the property of a strong inductive argument with true premises",
+    "the property of a valid argument whose premises are actually true",
+    "the valid form that denies the consequent to deny the antecedent",
+    "the degree to which the premises make the conclusion probable"
+   ],
+   "a": 2,
+   "s": "modus tollens: the valid form that denies the consequent to deny the antecedent. The other options describe strength in an inductive argument, soundness, cogency.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains appeal to authority.",
+   "o": [
+    "accepting a claim only because someone important said it",
+    "arguing that a claim is true because many people believe it",
+    "assuming in the premises what the argument is meant to prove",
+    "attacking the person rather than answering the argument"
+   ],
+   "a": 0,
+   "s": "appeal to authority: accepting a claim only because someone important said it. The other options describe ad hominem, appeal to popularity, begging the question.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "inference to the best explanation, as used in engineering drawing, means",
+   "o": [
+    "reasoning from the similarity of two cases to a further similarity",
+    "a deductive argument with two premises and a conclusion",
+    "the move from observed cases to a claim about a whole group",
+    "accepting the hypothesis that would best account for the evidence"
+   ],
+   "a": 3,
+   "s": "inference to the best explanation: accepting the hypothesis that would best account for the evidence. The other options describe generalisation in induction, a syllogism, an analogy argument.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Analysing and evaluating arguments, the burden of proof refers to",
+   "o": [
+    "the diagramming of reasons and conclusions to show their structure",
+    "the duty of the person making a claim to support it",
+    "reading an argument in its strongest reasonable form before judging it",
+    "the work of setting out an argument's premises and conclusion clearly"
+   ],
+   "a": 1,
+   "s": "the burden of proof: the duty of the person making a claim to support it. The other options describe argument mapping, charitable interpretation, argument analysis.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "a conclusion indicator, as used in engineering drawing, means",
+   "o": [
+    "a statement of the form if P then Q",
+    "a word such as therefore or so that signals the claim being supported",
+    "a set of statements in which some are offered as reasons for another",
+    "a statement of why something happened, which is not the same as proving that it did"
+   ],
+   "a": 1,
+   "s": "a conclusion indicator: a word such as therefore or so that signals the claim being supported. The other options describe a conditional statement, an argument, an explanation.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "soundness, as used in engineering drawing, means",
+   "o": [
+    "the difference between the truth of a statement and the logical form of an argument",
+    "the property of a valid argument whose premises are actually true",
+    "the degree to which the premises make the conclusion probable",
+    "the property of a strong inductive argument with true premises"
+   ],
+   "a": 1,
+   "s": "soundness: the property of a valid argument whose premises are actually true. The other options describe cogency, truth and validity, strength in an inductive argument.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an implicit premise?",
+   "o": [
+    "a statement of why something happened, which is not the same as proving that it did",
+    "the statement that the premises are meant to support",
+    "a set of statements in which some are offered as reasons for another",
+    "a reason left unstated but needed to make the argument work"
+   ],
+   "a": 3,
+   "s": "an implicit premise: a reason left unstated but needed to make the argument work. The other options describe an explanation, an argument, a conclusion.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes counterexample?",
+   "o": [
+    "reasoning that aims to guarantee the conclusion from the premises",
+    "reasoning from the similarity of two cases to a further similarity",
+    "a case that shows a general claim to be false",
+    "reasoning that makes the conclusion probable rather than certain"
+   ],
+   "a": 2,
+   "s": "counterexample: a case that shows a general claim to be false. The other options describe deductive reasoning, an analogy argument, inductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "a hidden assumption, as used in engineering drawing, means",
+   "o": [
+    "the diagramming of reasons and conclusions to show their structure",
+    "judging whether the information offered is relevant, sufficient and reliable",
+    "a belief the argument depends on that has not been stated",
+    "an argument whose premises are themselves supported by further reasons"
+   ],
+   "a": 2,
+   "s": "a hidden assumption: a belief the argument depends on that has not been stated. The other options describe argument mapping, an extended argument, evaluating evidence.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "a statistical syllogism is best described as",
+   "o": [
+    "a deductive argument with two premises and a conclusion",
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "reasoning from the similarity of two cases to a further similarity",
+    "the move from observed cases to a claim about a whole group"
+   ],
+   "a": 1,
+   "s": "a statistical syllogism: reasoning from a proportion in a population to a conclusion about a case. The other options describe generalisation in induction, a syllogism, an analogy argument.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "an extended argument, as used in engineering drawing, means",
+   "o": [
+    "reading an argument in its strongest reasonable form before judging it",
+    "the diagramming of reasons and conclusions to show their structure",
+    "a belief the argument depends on that has not been stated",
+    "an argument whose premises are themselves supported by further reasons"
+   ],
+   "a": 3,
+   "s": "an extended argument: an argument whose premises are themselves supported by further reasons. The other options describe argument mapping, charitable interpretation, a hidden assumption.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a hidden assumption?",
+   "o": [
+    "the work of setting out an argument's premises and conclusion clearly",
+    "judging whether the information offered is relevant, sufficient and reliable",
+    "a belief the argument depends on that has not been stated",
+    "an argument whose premises are themselves supported by further reasons"
+   ],
+   "a": 2,
+   "s": "a hidden assumption: a belief the argument depends on that has not been stated. The other options describe argument analysis, evaluating evidence, an extended argument.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "inference to the best explanation is best described as",
+   "o": [
+    "accepting the hypothesis that would best account for the evidence",
+    "the move from observed cases to a claim about a whole group",
+    "reasoning that makes the conclusion probable rather than certain",
+    "reasoning from the similarity of two cases to a further similarity"
+   ],
+   "a": 0,
+   "s": "inference to the best explanation: accepting the hypothesis that would best account for the evidence. The other options describe inductive reasoning, generalisation in induction, an analogy argument.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes ad hominem?",
+   "o": [
+    "an error in reasoning that makes an argument appear better than it is",
+    "assuming in the premises what the argument is meant to prove",
+    "attacking the person rather than answering the argument",
+    "accepting a claim only because someone important said it"
+   ],
+   "a": 2,
+   "s": "ad hominem: attacking the person rather than answering the argument. The other options describe a fallacy, begging the question, appeal to authority.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes truth and validity?",
+   "o": [
+    "the degree to which the premises make the conclusion probable",
+    "the property of a strong inductive argument with true premises",
+    "the difference between the truth of a statement and the logical form of an argument",
+    "the property of a deductive argument whose conclusion must follow if the premises are true"
+   ],
+   "a": 2,
+   "s": "truth and validity: the difference between the truth of a statement and the logical form of an argument. The other options describe validity, cogency, strength in an inductive argument.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Common fallacies of reasoning, false dilemma refers to",
+   "o": [
+    "attacking the person rather than answering the argument",
+    "presenting two options as the only ones when others exist",
+    "an error in reasoning that makes an argument appear better than it is",
+    "assuming in the premises what the argument is meant to prove"
+   ],
+   "a": 1,
+   "s": "false dilemma: presenting two options as the only ones when others exist. The other options describe ad hominem, a fallacy, begging the question.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "an analogy argument, as used in engineering drawing, means",
+   "o": [
+    "reasoning from the similarity of two cases to a further similarity",
+    "reasoning that aims to guarantee the conclusion from the premises",
+    "reasoning that makes the conclusion probable rather than certain",
+    "the move from observed cases to a claim about a whole group"
+   ],
+   "a": 0,
+   "s": "an analogy argument: reasoning from the similarity of two cases to a further similarity. The other options describe generalisation in induction, deductive reasoning, inductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Deductive and inductive reasoning, an analogy argument refers to",
+   "o": [
+    "reasoning from the similarity of two cases to a further similarity",
+    "accepting the hypothesis that would best account for the evidence",
+    "the move from observed cases to a claim about a whole group",
+    "reasoning that aims to guarantee the conclusion from the premises"
+   ],
+   "a": 0,
+   "s": "an analogy argument: reasoning from the similarity of two cases to a further similarity. The other options describe deductive reasoning, generalisation in induction, inference to the best explanation.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a premise.",
+   "o": [
+    "a word such as because or since that signals a reason is being given",
+    "a statement of the form if P then Q",
+    "a statement given as a reason in an argument",
+    "a word such as therefore or so that signals the claim being supported"
+   ],
+   "a": 2,
+   "s": "a premise: a statement given as a reason in an argument. The other options describe a premise indicator, a conditional statement, a conclusion indicator.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "argument analysis, as used in engineering drawing, means",
+   "o": [
+    "a belief the argument depends on that has not been stated",
+    "the diagramming of reasons and conclusions to show their structure",
+    "the work of setting out an argument's premises and conclusion clearly",
+    "reading an argument in its strongest reasonable form before judging it"
+   ],
+   "a": 2,
+   "s": "argument analysis: the work of setting out an argument's premises and conclusion clearly. The other options describe a hidden assumption, argument mapping, charitable interpretation.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "validity, as used in engineering drawing, means",
+   "o": [
+    "the degree to which the premises make the conclusion probable",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "the property of a valid argument whose premises are actually true"
+   ],
+   "a": 1,
+   "s": "validity: the property of a deductive argument whose conclusion must follow if the premises are true. The other options describe soundness, modus ponens, strength in an inductive argument.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "a fallacy, as used in engineering drawing, means",
+   "o": [
+    "presenting two options as the only ones when others exist",
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "an error in reasoning that makes an argument appear better than it is",
+    "assuming in the premises what the argument is meant to prove"
+   ],
+   "a": 2,
+   "s": "a fallacy: an error in reasoning that makes an argument appear better than it is. The other options describe the straw man fallacy, begging the question, false dilemma.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines argument analysis.",
+   "o": [
+    "an argument whose premises are themselves supported by further reasons",
+    "the work of setting out an argument's premises and conclusion clearly",
+    "reading an argument in its strongest reasonable form before judging it",
+    "the diagramming of reasons and conclusions to show their structure"
+   ],
+   "a": 1,
+   "s": "argument analysis: the work of setting out an argument's premises and conclusion clearly. The other options describe argument mapping, an extended argument, charitable interpretation.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Analysing and evaluating arguments, argument mapping refers to",
+   "o": [
+    "the diagramming of reasons and conclusions to show their structure",
+    "the duty of the person making a claim to support it",
+    "reading an argument in its strongest reasonable form before judging it",
+    "a belief the argument depends on that has not been stated"
+   ],
+   "a": 0,
+   "s": "argument mapping: the diagramming of reasons and conclusions to show their structure. The other options describe charitable interpretation, the burden of proof, a hidden assumption.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains ad hominem.",
+   "o": [
+    "presenting two options as the only ones when others exist",
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "attacking the person rather than answering the argument",
+    "an error in reasoning that makes an argument appear better than it is"
+   ],
+   "a": 2,
+   "s": "ad hominem: attacking the person rather than answering the argument. The other options describe a fallacy, the straw man fallacy, false dilemma.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a conditional statement?",
+   "o": [
+    "a statement of why something happened, which is not the same as proving that it did",
+    "a statement given as a reason in an argument",
+    "a statement of the form if P then Q",
+    "a word such as because or since that signals a reason is being given"
+   ],
+   "a": 2,
+   "s": "a conditional statement: a statement of the form if P then Q. The other options describe a premise indicator, an explanation, a premise.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes critical thinking?",
+   "o": [
+    "a judgement about what is good or right that is used without being admitted",
+    "information spread to influence feeling and action rather than to inform",
+    "drawing a broad conclusion from too few cases",
+    "the disciplined habit of judging claims by evidence and sound reasoning"
+   ],
+   "a": 3,
+   "s": "critical thinking: the disciplined habit of judging claims by evidence and sound reasoning. The other options describe a hasty generalisation, an unstated value judgement, propaganda.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines modus tollens.",
+   "o": [
+    "the property of a valid argument whose premises are actually true",
+    "the difference between the truth of a statement and the logical form of an argument",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the valid form that denies the consequent to deny the antecedent"
+   ],
+   "a": 3,
+   "s": "modus tollens: the valid form that denies the consequent to deny the antecedent. The other options describe soundness, truth and validity, validity.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines soundness.",
+   "o": [
+    "the degree to which the premises make the conclusion probable",
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "the property of a valid argument whose premises are actually true",
+    "the property of a deductive argument whose conclusion must follow if the premises are true"
+   ],
+   "a": 2,
+   "s": "soundness: the property of a valid argument whose premises are actually true. The other options describe validity, strength in an inductive argument, modus ponens.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "modus ponens is best described as",
+   "o": [
+    "an argument in which the premises could be true while the conclusion is false",
+    "the difference between the truth of a statement and the logical form of an argument",
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "the property of a deductive argument whose conclusion must follow if the premises are true"
+   ],
+   "a": 2,
+   "s": "modus ponens: the valid form that affirms the antecedent to affirm the consequent. The other options describe an invalid argument, truth and validity, validity.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Critical thinking in everyday life, confirmation bias refers to",
+   "o": [
+    "information spread to influence feeling and action rather than to inform",
+    "the tendency to notice only evidence that supports what one already believes",
+    "judging the reliability and motive of whoever provides information",
+    "the disciplined habit of judging claims by evidence and sound reasoning"
+   ],
+   "a": 1,
+   "s": "confirmation bias: the tendency to notice only evidence that supports what one already believes. The other options describe critical thinking, source evaluation, propaganda.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "decision making under uncertainty is best described as",
+   "o": [
+    "choosing well when the available information is incomplete",
+    "information spread to influence feeling and action rather than to inform",
+    "a judgement about what is good or right that is used without being admitted",
+    "the tendency to notice only evidence that supports what one already believes"
+   ],
+   "a": 0,
+   "s": "decision making under uncertainty: choosing well when the available information is incomplete. The other options describe confirmation bias, an unstated value judgement, propaganda.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "begging the question is best described as",
+   "o": [
+    "attacking the person rather than answering the argument",
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "arguing that a claim is true because many people believe it",
+    "assuming in the premises what the argument is meant to prove"
+   ],
+   "a": 3,
+   "s": "begging the question: assuming in the premises what the argument is meant to prove. The other options describe ad hominem, appeal to popularity, the straw man fallacy.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a syllogism?",
+   "o": [
+    "reasoning that aims to guarantee the conclusion from the premises",
+    "the move from observed cases to a claim about a whole group",
+    "reasoning from the similarity of two cases to a further similarity",
+    "a deductive argument with two premises and a conclusion"
+   ],
+   "a": 3,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion. The other options describe deductive reasoning, an analogy argument, generalisation in induction.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "charitable interpretation, as used in engineering drawing, means",
+   "o": [
+    "a belief the argument depends on that has not been stated",
+    "an argument whose premises are themselves supported by further reasons",
+    "judging whether the information offered is relevant, sufficient and reliable",
+    "reading an argument in its strongest reasonable form before judging it"
+   ],
+   "a": 3,
+   "s": "charitable interpretation: reading an argument in its strongest reasonable form before judging it. The other options describe an extended argument, a hidden assumption, evaluating evidence.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "a conclusion is best described as",
+   "o": [
+    "a statement of the form if P then Q",
+    "a word such as therefore or so that signals the claim being supported",
+    "the statement that the premises are meant to support",
+    "a word such as because or since that signals a reason is being given"
+   ],
+   "a": 2,
+   "s": "a conclusion: the statement that the premises are meant to support. The other options describe a conditional statement, a conclusion indicator, a premise indicator.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "slippery slope, as used in engineering drawing, means",
+   "o": [
+    "accepting a claim only because someone important said it",
+    "claiming that one step must lead to an extreme consequence without evidence",
+    "presenting two options as the only ones when others exist",
+    "arguing that a claim is true because many people believe it"
+   ],
+   "a": 1,
+   "s": "slippery slope: claiming that one step must lead to an extreme consequence without evidence. The other options describe appeal to popularity, false dilemma, appeal to authority.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains reflective scepticism.",
+   "o": [
+    "judging the reliability and motive of whoever provides information",
+    "questioning claims until evidence is given, without doubting everything",
+    "the disciplined habit of judging claims by evidence and sound reasoning",
+    "the tendency to notice only evidence that supports what one already believes"
+   ],
+   "a": 1,
+   "s": "reflective scepticism: questioning claims until evidence is given, without doubting everything. The other options describe source evaluation, critical thinking, confirmation bias.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a premise indicator.",
+   "o": [
+    "a word such as because or since that signals a reason is being given",
+    "a word such as therefore or so that signals the claim being supported",
+    "a set of statements in which some are offered as reasons for another",
+    "a statement of why something happened, which is not the same as proving that it did"
+   ],
+   "a": 0,
+   "s": "a premise indicator: a word such as because or since that signals a reason is being given. The other options describe an argument, a conclusion indicator, an explanation.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "charitable interpretation is best described as",
+   "o": [
+    "the diagramming of reasons and conclusions to show their structure",
+    "an argument whose premises are themselves supported by further reasons",
+    "reading an argument in its strongest reasonable form before judging it",
+    "judging whether the information offered is relevant, sufficient and reliable"
+   ],
+   "a": 2,
+   "s": "charitable interpretation: reading an argument in its strongest reasonable form before judging it. The other options describe evaluating evidence, argument mapping, an extended argument.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines truth and validity.",
+   "o": [
+    "the difference between the truth of a statement and the logical form of an argument",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the property of a valid argument whose premises are actually true",
+    "the property of a strong inductive argument with true premises"
+   ],
+   "a": 0,
+   "s": "truth and validity: the difference between the truth of a statement and the logical form of an argument. The other options describe cogency, validity, soundness.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Common fallacies of reasoning, the straw man fallacy refers to",
+   "o": [
+    "presenting two options as the only ones when others exist",
+    "attacking the person rather than answering the argument",
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "accepting a claim only because someone important said it"
+   ],
+   "a": 2,
+   "s": "the straw man fallacy: misrepresenting an opponent's position in order to defeat it easily. The other options describe false dilemma, appeal to authority, ad hominem.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the burden of proof?",
+   "o": [
+    "a belief the argument depends on that has not been stated",
+    "the work of setting out an argument's premises and conclusion clearly",
+    "the diagramming of reasons and conclusions to show their structure",
+    "the duty of the person making a claim to support it"
+   ],
+   "a": 3,
+   "s": "the burden of proof: the duty of the person making a claim to support it. The other options describe argument analysis, argument mapping, a hidden assumption.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "modus ponens, as used in engineering drawing, means",
+   "o": [
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the property of a strong inductive argument with true premises",
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "the difference between the truth of a statement and the logical form of an argument"
+   ],
+   "a": 2,
+   "s": "modus ponens: the valid form that affirms the antecedent to affirm the consequent. The other options describe truth and validity, validity, cogency.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "a conclusion indicator is best described as",
+   "o": [
+    "a statement of the form if P then Q",
+    "a statement given as a reason in an argument",
+    "a word such as therefore or so that signals the claim being supported",
+    "a word such as because or since that signals a reason is being given"
+   ],
+   "a": 2,
+   "s": "a conclusion indicator: a word such as therefore or so that signals the claim being supported. The other options describe a premise, a premise indicator, a conditional statement.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Arguments, premises and conclusions, an explanation refers to",
+   "o": [
+    "a statement of why something happened, which is not the same as proving that it did",
+    "a statement given as a reason in an argument",
+    "a set of statements in which some are offered as reasons for another",
+    "the statement that the premises are meant to support"
+   ],
+   "a": 0,
+   "s": "an explanation: a statement of why something happened, which is not the same as proving that it did. The other options describe a premise, an argument, a conclusion.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Validity and soundness, validity refers to",
+   "o": [
+    "the property of a strong inductive argument with true premises",
+    "an argument in which the premises could be true while the conclusion is false",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the property of a valid argument whose premises are actually true"
+   ],
+   "a": 2,
+   "s": "validity: the property of a deductive argument whose conclusion must follow if the premises are true. The other options describe an invalid argument, cogency, soundness.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a fallacy.",
+   "o": [
+    "an error in reasoning that makes an argument appear better than it is",
+    "accepting a claim only because someone important said it",
+    "presenting two options as the only ones when others exist",
+    "misrepresenting an opponent's position in order to defeat it easily"
+   ],
+   "a": 0,
+   "s": "a fallacy: an error in reasoning that makes an argument appear better than it is. The other options describe appeal to authority, false dilemma, the straw man fallacy.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Deductive and inductive reasoning, counterexample refers to",
+   "o": [
+    "reasoning that makes the conclusion probable rather than certain",
+    "a case that shows a general claim to be false",
+    "reasoning from the similarity of two cases to a further similarity",
+    "the move from observed cases to a claim about a whole group"
+   ],
+   "a": 1,
+   "s": "counterexample: a case that shows a general claim to be false. The other options describe inductive reasoning, generalisation in induction, an analogy argument.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an explanation.",
+   "o": [
+    "a set of statements in which some are offered as reasons for another",
+    "a statement given as a reason in an argument",
+    "a statement of why something happened, which is not the same as proving that it did",
+    "a word such as therefore or so that signals the claim being supported"
+   ],
+   "a": 2,
+   "s": "an explanation: a statement of why something happened, which is not the same as proving that it did. The other options describe a conclusion indicator, an argument, a premise.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "an unstated value judgement is best described as",
+   "o": [
+    "the tendency to notice only evidence that supports what one already believes",
+    "judging the reliability and motive of whoever provides information",
+    "a judgement about what is good or right that is used without being admitted",
+    "the disciplined habit of judging claims by evidence and sound reasoning"
+   ],
+   "a": 2,
+   "s": "an unstated value judgement: a judgement about what is good or right that is used without being admitted. The other options describe critical thinking, confirmation bias, source evaluation.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "propaganda is best described as",
+   "o": [
+    "a judgement about what is good or right that is used without being admitted",
+    "judging the reliability and motive of whoever provides information",
+    "questioning claims until evidence is given, without doubting everything",
+    "information spread to influence feeling and action rather than to inform"
+   ],
+   "a": 3,
+   "s": "propaganda: information spread to influence feeling and action rather than to inform. The other options describe source evaluation, reflective scepticism, an unstated value judgement.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "argument mapping is best described as",
+   "o": [
+    "reading an argument in its strongest reasonable form before judging it",
+    "a belief the argument depends on that has not been stated",
+    "the diagramming of reasons and conclusions to show their structure",
+    "judging whether the information offered is relevant, sufficient and reliable"
+   ],
+   "a": 2,
+   "s": "argument mapping: the diagramming of reasons and conclusions to show their structure. The other options describe a hidden assumption, evaluating evidence, charitable interpretation.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Analysing and evaluating arguments, a hidden assumption refers to",
+   "o": [
+    "judging whether the information offered is relevant, sufficient and reliable",
+    "reading an argument in its strongest reasonable form before judging it",
+    "a belief the argument depends on that has not been stated",
+    "the diagramming of reasons and conclusions to show their structure"
+   ],
+   "a": 2,
+   "s": "a hidden assumption: a belief the argument depends on that has not been stated. The other options describe charitable interpretation, argument mapping, evaluating evidence.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Analysing and evaluating arguments, evaluating evidence refers to",
+   "o": [
+    "the work of setting out an argument's premises and conclusion clearly",
+    "judging whether the information offered is relevant, sufficient and reliable",
+    "an argument whose premises are themselves supported by further reasons",
+    "reading an argument in its strongest reasonable form before judging it"
+   ],
+   "a": 1,
+   "s": "evaluating evidence: judging whether the information offered is relevant, sufficient and reliable. The other options describe argument analysis, charitable interpretation, an extended argument.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a conclusion.",
+   "o": [
+    "a statement given as a reason in an argument",
+    "the statement that the premises are meant to support",
+    "a set of statements in which some are offered as reasons for another",
+    "a word such as therefore or so that signals the claim being supported"
+   ],
+   "a": 1,
+   "s": "a conclusion: the statement that the premises are meant to support. The other options describe an argument, a conclusion indicator, a premise.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an invalid argument.",
+   "o": [
+    "an argument in which the premises could be true while the conclusion is false",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the degree to which the premises make the conclusion probable",
+    "the property of a valid argument whose premises are actually true"
+   ],
+   "a": 0,
+   "s": "an invalid argument: an argument in which the premises could be true while the conclusion is false. The other options describe validity, strength in an inductive argument, soundness.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes strength in an inductive argument?",
+   "o": [
+    "the degree to which the premises make the conclusion probable",
+    "the property of a strong inductive argument with true premises",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the difference between the truth of a statement and the logical form of an argument"
+   ],
+   "a": 0,
+   "s": "strength in an inductive argument: the degree to which the premises make the conclusion probable. The other options describe cogency, validity, truth and validity.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a syllogism.",
+   "o": [
+    "a deductive argument with two premises and a conclusion",
+    "reasoning that makes the conclusion probable rather than certain",
+    "reasoning that aims to guarantee the conclusion from the premises",
+    "accepting the hypothesis that would best account for the evidence"
+   ],
+   "a": 0,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion. The other options describe deductive reasoning, inference to the best explanation, inductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "critical thinking, as used in engineering drawing, means",
+   "o": [
+    "the tendency to notice only evidence that supports what one already believes",
+    "questioning claims until evidence is given, without doubting everything",
+    "the disciplined habit of judging claims by evidence and sound reasoning",
+    "a judgement about what is good or right that is used without being admitted"
+   ],
+   "a": 2,
+   "s": "critical thinking: the disciplined habit of judging claims by evidence and sound reasoning. The other options describe reflective scepticism, an unstated value judgement, confirmation bias.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "evaluating evidence, as used in engineering drawing, means",
+   "o": [
+    "a belief the argument depends on that has not been stated",
+    "reading an argument in its strongest reasonable form before judging it",
+    "the duty of the person making a claim to support it",
+    "judging whether the information offered is relevant, sufficient and reliable"
+   ],
+   "a": 3,
+   "s": "evaluating evidence: judging whether the information offered is relevant, sufficient and reliable. The other options describe charitable interpretation, the burden of proof, a hidden assumption.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Critical thinking in everyday life, reflective scepticism refers to",
+   "o": [
+    "questioning claims until evidence is given, without doubting everything",
+    "judging the reliability and motive of whoever provides information",
+    "a judgement about what is good or right that is used without being admitted",
+    "the disciplined habit of judging claims by evidence and sound reasoning"
+   ],
+   "a": 0,
+   "s": "reflective scepticism: questioning claims until evidence is given, without doubting everything. The other options describe an unstated value judgement, critical thinking, source evaluation.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains critical thinking.",
+   "o": [
+    "information spread to influence feeling and action rather than to inform",
+    "drawing a broad conclusion from too few cases",
+    "judging the reliability and motive of whoever provides information",
+    "the disciplined habit of judging claims by evidence and sound reasoning"
+   ],
+   "a": 3,
+   "s": "critical thinking: the disciplined habit of judging claims by evidence and sound reasoning. The other options describe propaganda, a hasty generalisation, source evaluation.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Common fallacies of reasoning, post hoc fallacy refers to",
+   "o": [
+    "concluding that one event caused another only because it came first",
+    "accepting a claim only because someone important said it",
+    "presenting two options as the only ones when others exist",
+    "misrepresenting an opponent's position in order to defeat it easily"
+   ],
+   "a": 0,
+   "s": "post hoc fallacy: concluding that one event caused another only because it came first. The other options describe false dilemma, the straw man fallacy, appeal to authority.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes false dilemma?",
+   "o": [
+    "presenting two options as the only ones when others exist",
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "an error in reasoning that makes an argument appear better than it is",
+    "arguing that a claim is true because many people believe it"
+   ],
+   "a": 0,
+   "s": "false dilemma: presenting two options as the only ones when others exist. The other options describe appeal to popularity, the straw man fallacy, a fallacy.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes argument mapping?",
+   "o": [
+    "the diagramming of reasons and conclusions to show their structure",
+    "a belief the argument depends on that has not been stated",
+    "an argument whose premises are themselves supported by further reasons",
+    "the work of setting out an argument's premises and conclusion clearly"
+   ],
+   "a": 0,
+   "s": "argument mapping: the diagramming of reasons and conclusions to show their structure. The other options describe a hidden assumption, argument analysis, an extended argument.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines slippery slope.",
+   "o": [
+    "arguing that a claim is true because many people believe it",
+    "accepting a claim only because someone important said it",
+    "an error in reasoning that makes an argument appear better than it is",
+    "claiming that one step must lead to an extreme consequence without evidence"
+   ],
+   "a": 3,
+   "s": "slippery slope: claiming that one step must lead to an extreme consequence without evidence. The other options describe a fallacy, appeal to authority, appeal to popularity.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a conditional statement.",
+   "o": [
+    "a statement given as a reason in an argument",
+    "the statement that the premises are meant to support",
+    "a statement of the form if P then Q",
+    "a statement of why something happened, which is not the same as proving that it did"
+   ],
+   "a": 2,
+   "s": "a conditional statement: a statement of the form if P then Q. The other options describe a premise, a conclusion, an explanation.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains begging the question.",
+   "o": [
+    "assuming in the premises what the argument is meant to prove",
+    "attacking the person rather than answering the argument",
+    "presenting two options as the only ones when others exist",
+    "arguing that a claim is true because many people believe it"
+   ],
+   "a": 0,
+   "s": "begging the question: assuming in the premises what the argument is meant to prove. The other options describe appeal to popularity, ad hominem, false dilemma.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "a hasty generalisation, as used in engineering drawing, means",
+   "o": [
+    "information spread to influence feeling and action rather than to inform",
+    "the tendency to notice only evidence that supports what one already believes",
+    "judging the reliability and motive of whoever provides information",
+    "drawing a broad conclusion from too few cases"
+   ],
+   "a": 3,
+   "s": "a hasty generalisation: drawing a broad conclusion from too few cases. The other options describe propaganda, confirmation bias, source evaluation.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "confirmation bias is best described as",
+   "o": [
+    "questioning claims until evidence is given, without doubting everything",
+    "the tendency to notice only evidence that supports what one already believes",
+    "a judgement about what is good or right that is used without being admitted",
+    "information spread to influence feeling and action rather than to inform"
+   ],
+   "a": 1,
+   "s": "confirmation bias: the tendency to notice only evidence that supports what one already believes. The other options describe an unstated value judgement, reflective scepticism, propaganda.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "an explanation, as used in engineering drawing, means",
+   "o": [
+    "a statement given as a reason in an argument",
+    "a statement of the form if P then Q",
+    "a word such as therefore or so that signals the claim being supported",
+    "a statement of why something happened, which is not the same as proving that it did"
+   ],
+   "a": 3,
+   "s": "an explanation: a statement of why something happened, which is not the same as proving that it did. The other options describe a conclusion indicator, a premise, a conditional statement.",
+   "t": "Arguments, premises and conclusions",
+   "d": "simple"
+  },
+  {
+   "q": "the straw man fallacy, as used in engineering drawing, means",
+   "o": [
+    "presenting two options as the only ones when others exist",
+    "accepting a claim only because someone important said it",
+    "assuming in the premises what the argument is meant to prove",
+    "misrepresenting an opponent's position in order to defeat it easily"
+   ],
+   "a": 3,
+   "s": "the straw man fallacy: misrepresenting an opponent's position in order to defeat it easily. The other options describe begging the question, appeal to authority, false dilemma.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains cogency.",
+   "o": [
+    "the property of a valid argument whose premises are actually true",
+    "the difference between the truth of a statement and the logical form of an argument",
+    "the degree to which the premises make the conclusion probable",
+    "the property of a strong inductive argument with true premises"
+   ],
+   "a": 3,
+   "s": "cogency: the property of a strong inductive argument with true premises. The other options describe strength in an inductive argument, soundness, truth and validity.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains inductive reasoning.",
+   "o": [
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "a deductive argument with two premises and a conclusion",
+    "the move from observed cases to a claim about a whole group",
+    "reasoning that makes the conclusion probable rather than certain"
+   ],
+   "a": 3,
+   "s": "inductive reasoning: reasoning that makes the conclusion probable rather than certain. The other options describe a syllogism, generalisation in induction, a statistical syllogism.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes modus ponens?",
+   "o": [
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "an argument in which the premises could be true while the conclusion is false",
+    "the property of a strong inductive argument with true premises",
+    "the property of a deductive argument whose conclusion must follow if the premises are true"
+   ],
+   "a": 0,
+   "s": "modus ponens: the valid form that affirms the antecedent to affirm the consequent. The other options describe cogency, validity, an invalid argument.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "the burden of proof is best described as",
+   "o": [
+    "the diagramming of reasons and conclusions to show their structure",
+    "judging whether the information offered is relevant, sufficient and reliable",
+    "reading an argument in its strongest reasonable form before judging it",
+    "the duty of the person making a claim to support it"
+   ],
+   "a": 3,
+   "s": "the burden of proof: the duty of the person making a claim to support it. The other options describe charitable interpretation, argument mapping, evaluating evidence.",
+   "t": "Analysing and evaluating arguments",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a hasty generalisation.",
+   "o": [
+    "a judgement about what is good or right that is used without being admitted",
+    "the disciplined habit of judging claims by evidence and sound reasoning",
+    "judging the reliability and motive of whoever provides information",
+    "drawing a broad conclusion from too few cases"
+   ],
+   "a": 3,
+   "s": "a hasty generalisation: drawing a broad conclusion from too few cases. The other options describe an unstated value judgement, source evaluation, critical thinking.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines false dilemma.",
+   "o": [
+    "arguing that a claim is true because many people believe it",
+    "attacking the person rather than answering the argument",
+    "presenting two options as the only ones when others exist",
+    "accepting a claim only because someone important said it"
+   ],
+   "a": 2,
+   "s": "false dilemma: presenting two options as the only ones when others exist. The other options describe appeal to popularity, ad hominem, appeal to authority.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains counterexample.",
+   "o": [
+    "the move from observed cases to a claim about a whole group",
+    "reasoning that aims to guarantee the conclusion from the premises",
+    "a case that shows a general claim to be false",
+    "reasoning that makes the conclusion probable rather than certain"
+   ],
+   "a": 2,
+   "s": "counterexample: a case that shows a general claim to be false. The other options describe generalisation in induction, deductive reasoning, inductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "post hoc fallacy is best described as",
+   "o": [
+    "presenting two options as the only ones when others exist",
+    "concluding that one event caused another only because it came first",
+    "attacking the person rather than answering the argument",
+    "an error in reasoning that makes an argument appear better than it is"
+   ],
+   "a": 1,
+   "s": "post hoc fallacy: concluding that one event caused another only because it came first. The other options describe false dilemma, a fallacy, ad hominem.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains inference to the best explanation.",
+   "o": [
+    "a deductive argument with two premises and a conclusion",
+    "reasoning that makes the conclusion probable rather than certain",
+    "accepting the hypothesis that would best account for the evidence",
+    "reasoning from the similarity of two cases to a further similarity"
+   ],
+   "a": 2,
+   "s": "inference to the best explanation: accepting the hypothesis that would best account for the evidence. The other options describe an analogy argument, a syllogism, inductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines ad hominem.",
+   "o": [
+    "attacking the person rather than answering the argument",
+    "accepting a claim only because someone important said it",
+    "an error in reasoning that makes an argument appear better than it is",
+    "misrepresenting an opponent's position in order to defeat it easily"
+   ],
+   "a": 0,
+   "s": "ad hominem: attacking the person rather than answering the argument. The other options describe a fallacy, the straw man fallacy, appeal to authority.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Deductive and inductive reasoning, a statistical syllogism refers to",
+   "o": [
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "reasoning from the similarity of two cases to a further similarity",
+    "reasoning that makes the conclusion probable rather than certain",
+    "reasoning that aims to guarantee the conclusion from the premises"
+   ],
+   "a": 0,
+   "s": "a statistical syllogism: reasoning from a proportion in a population to a conclusion about a case. The other options describe an analogy argument, inductive reasoning, deductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a hasty generalisation?",
+   "o": [
+    "the tendency to notice only evidence that supports what one already believes",
+    "drawing a broad conclusion from too few cases",
+    "judging the reliability and motive of whoever provides information",
+    "questioning claims until evidence is given, without doubting everything"
+   ],
+   "a": 1,
+   "s": "a hasty generalisation: drawing a broad conclusion from too few cases. The other options describe confirmation bias, reflective scepticism, source evaluation.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "strength in an inductive argument is best described as",
+   "o": [
+    "the property of a strong inductive argument with true premises",
+    "the degree to which the premises make the conclusion probable",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the valid form that affirms the antecedent to affirm the consequent"
+   ],
+   "a": 1,
+   "s": "strength in an inductive argument: the degree to which the premises make the conclusion probable. The other options describe cogency, modus ponens, validity.",
+   "t": "Validity and soundness",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Common fallacies of reasoning, begging the question refers to",
+   "o": [
+    "attacking the person rather than answering the argument",
+    "assuming in the premises what the argument is meant to prove",
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "an error in reasoning that makes an argument appear better than it is"
+   ],
+   "a": 1,
+   "s": "begging the question: assuming in the premises what the argument is meant to prove. The other options describe ad hominem, a fallacy, the straw man fallacy.",
+   "t": "Common fallacies of reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "source evaluation is best described as",
+   "o": [
+    "questioning claims until evidence is given, without doubting everything",
+    "judging the reliability and motive of whoever provides information",
+    "information spread to influence feeling and action rather than to inform",
+    "the tendency to notice only evidence that supports what one already believes"
+   ],
+   "a": 1,
+   "s": "source evaluation: judging the reliability and motive of whoever provides information. The other options describe propaganda, reflective scepticism, confirmation bias.",
+   "t": "Critical thinking in everyday life",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains generalisation in induction.",
+   "o": [
+    "reasoning that makes the conclusion probable rather than certain",
+    "reasoning from the similarity of two cases to a further similarity",
+    "the move from observed cases to a claim about a whole group",
+    "accepting the hypothesis that would best account for the evidence"
+   ],
+   "a": 2,
+   "s": "generalisation in induction: the move from observed cases to a claim about a whole group. The other options describe inductive reasoning, an analogy argument, inference to the best explanation.",
+   "t": "Deductive and inductive reasoning",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Common fallacies of reasoning, appeal to popularity refers to",
+   "o": [
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "arguing that a claim is true because many people believe it",
+    "assuming in the premises what the argument is meant to prove",
+    "an error in reasoning that makes an argument appear better than it is"
+   ],
+   "a": 1,
+   "s": "appeal to popularity: arguing that a claim is true because many people believe it. The other options describe begging the question, the straw man fallacy, a fallacy.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains an extended argument.",
+   "o": [
+    "the duty of the person making a claim to support it",
+    "the work of setting out an argument's premises and conclusion clearly",
+    "an argument whose premises are themselves supported by further reasons",
+    "reading an argument in its strongest reasonable form before judging it"
+   ],
+   "a": 2,
+   "s": "an extended argument: an argument whose premises are themselves supported by further reasons. The other options describe the burden of proof, charitable interpretation, argument analysis.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes deductive reasoning?",
+   "o": [
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "reasoning that makes the conclusion probable rather than certain",
+    "a deductive argument with two premises and a conclusion",
+    "reasoning that aims to guarantee the conclusion from the premises"
+   ],
+   "a": 3,
+   "s": "deductive reasoning: reasoning that aims to guarantee the conclusion from the premises. The other options describe inductive reasoning, a syllogism, a statistical syllogism.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Deductive and inductive reasoning, a syllogism refers to",
+   "o": [
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "reasoning that makes the conclusion probable rather than certain",
+    "accepting the hypothesis that would best account for the evidence",
+    "a deductive argument with two premises and a conclusion"
+   ],
+   "a": 3,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion. The other options describe inference to the best explanation, a statistical syllogism, inductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "validity is best described as",
+   "o": [
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the difference between the truth of a statement and the logical form of an argument",
+    "the degree to which the premises make the conclusion probable"
+   ],
+   "a": 1,
+   "s": "validity: the property of a deductive argument whose conclusion must follow if the premises are true. The other options describe truth and validity, strength in an inductive argument, modus ponens.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "a premise indicator, as used in engineering drawing, means",
+   "o": [
+    "a word such as because or since that signals a reason is being given",
+    "a set of statements in which some are offered as reasons for another",
+    "a statement given as a reason in an argument",
+    "a word such as therefore or so that signals the claim being supported"
+   ],
+   "a": 0,
+   "s": "a premise indicator: a word such as because or since that signals a reason is being given. The other options describe a conclusion indicator, a premise, an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "a statistical syllogism, as used in engineering drawing, means",
+   "o": [
+    "a deductive argument with two premises and a conclusion",
+    "the move from observed cases to a claim about a whole group",
+    "reasoning that makes the conclusion probable rather than certain",
+    "reasoning from a proportion in a population to a conclusion about a case"
+   ],
+   "a": 3,
+   "s": "a statistical syllogism: reasoning from a proportion in a population to a conclusion about a case. The other options describe generalisation in induction, a syllogism, inductive reasoning.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "an argument is best described as",
+   "o": [
+    "a statement given as a reason in an argument",
+    "the statement that the premises are meant to support",
+    "a set of statements in which some are offered as reasons for another",
+    "a statement of the form if P then Q"
+   ],
+   "a": 2,
+   "s": "an argument: a set of statements in which some are offered as reasons for another. The other options describe a premise, a conclusion, a conditional statement.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines cogency.",
+   "o": [
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the property of a strong inductive argument with true premises",
+    "the difference between the truth of a statement and the logical form of an argument"
+   ],
+   "a": 2,
+   "s": "cogency: the property of a strong inductive argument with true premises. The other options describe validity, truth and validity, modus ponens.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Arguments, premises and conclusions, an argument refers to",
+   "o": [
+    "a statement given as a reason in an argument",
+    "the statement that the premises are meant to support",
+    "a statement of why something happened, which is not the same as proving that it did",
+    "a set of statements in which some are offered as reasons for another"
+   ],
+   "a": 3,
+   "s": "an argument: a set of statements in which some are offered as reasons for another. The other options describe an explanation, a conclusion, a premise.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "appeal to authority is best described as",
+   "o": [
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "presenting two options as the only ones when others exist",
+    "accepting a claim only because someone important said it",
+    "attacking the person rather than answering the argument"
+   ],
+   "a": 2,
+   "s": "appeal to authority: accepting a claim only because someone important said it. The other options describe ad hominem, the straw man fallacy, false dilemma.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes decision making under uncertainty?",
+   "o": [
+    "information spread to influence feeling and action rather than to inform",
+    "choosing well when the available information is incomplete",
+    "a judgement about what is good or right that is used without being admitted",
+    "the tendency to notice only evidence that supports what one already believes"
+   ],
+   "a": 1,
+   "s": "decision making under uncertainty: choosing well when the available information is incomplete. The other options describe an unstated value judgement, propaganda, confirmation bias.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains charitable interpretation.",
+   "o": [
+    "judging whether the information offered is relevant, sufficient and reliable",
+    "the work of setting out an argument's premises and conclusion clearly",
+    "the duty of the person making a claim to support it",
+    "reading an argument in its strongest reasonable form before judging it"
+   ],
+   "a": 3,
+   "s": "charitable interpretation: reading an argument in its strongest reasonable form before judging it. The other options describe argument analysis, the burden of proof, evaluating evidence.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "cogency, as used in engineering drawing, means",
+   "o": [
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "an argument in which the premises could be true while the conclusion is false",
+    "the property of a strong inductive argument with true premises",
+    "the degree to which the premises make the conclusion probable"
+   ],
+   "a": 2,
+   "s": "cogency: the property of a strong inductive argument with true premises. The other options describe strength in an inductive argument, an invalid argument, validity.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Deductive and inductive reasoning, inductive reasoning refers to",
+   "o": [
+    "the move from observed cases to a claim about a whole group",
+    "a deductive argument with two premises and a conclusion",
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "reasoning that makes the conclusion probable rather than certain"
+   ],
+   "a": 3,
+   "s": "inductive reasoning: reasoning that makes the conclusion probable rather than certain. The other options describe generalisation in induction, a statistical syllogism, a syllogism.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes argument analysis?",
+   "o": [
+    "reading an argument in its strongest reasonable form before judging it",
+    "the diagramming of reasons and conclusions to show their structure",
+    "the duty of the person making a claim to support it",
+    "the work of setting out an argument's premises and conclusion clearly"
+   ],
+   "a": 3,
+   "s": "argument analysis: the work of setting out an argument's premises and conclusion clearly. The other options describe charitable interpretation, argument mapping, the burden of proof.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a premise?",
+   "o": [
+    "a set of statements in which some are offered as reasons for another",
+    "a word such as therefore or so that signals the claim being supported",
+    "a statement of the form if P then Q",
+    "a statement given as a reason in an argument"
+   ],
+   "a": 3,
+   "s": "a premise: a statement given as a reason in an argument. The other options describe a conclusion indicator, a conditional statement, an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "an implicit premise is best described as",
+   "o": [
+    "the statement that the premises are meant to support",
+    "a set of statements in which some are offered as reasons for another",
+    "a reason left unstated but needed to make the argument work",
+    "a statement of why something happened, which is not the same as proving that it did"
+   ],
+   "a": 2,
+   "s": "an implicit premise: a reason left unstated but needed to make the argument work. The other options describe an argument, a conclusion, an explanation.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "an argument, as used in engineering drawing, means",
+   "o": [
+    "the statement that the premises are meant to support",
+    "a statement of why something happened, which is not the same as proving that it did",
+    "a set of statements in which some are offered as reasons for another",
+    "a statement given as a reason in an argument"
+   ],
+   "a": 2,
+   "s": "an argument: a set of statements in which some are offered as reasons for another. The other options describe a conclusion, an explanation, a premise.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "generalisation in induction, as used in engineering drawing, means",
+   "o": [
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "reasoning from the similarity of two cases to a further similarity",
+    "the move from observed cases to a claim about a whole group",
+    "a deductive argument with two premises and a conclusion"
+   ],
+   "a": 2,
+   "s": "generalisation in induction: the move from observed cases to a claim about a whole group. The other options describe an analogy argument, a syllogism, a statistical syllogism.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "an analogy argument is best described as",
+   "o": [
+    "reasoning from the similarity of two cases to a further similarity",
+    "a deductive argument with two premises and a conclusion",
+    "accepting the hypothesis that would best account for the evidence",
+    "reasoning from a proportion in a population to a conclusion about a case"
+   ],
+   "a": 0,
+   "s": "an analogy argument: reasoning from the similarity of two cases to a further similarity. The other options describe a syllogism, a statistical syllogism, inference to the best explanation.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an unstated value judgement?",
+   "o": [
+    "drawing a broad conclusion from too few cases",
+    "the disciplined habit of judging claims by evidence and sound reasoning",
+    "a judgement about what is good or right that is used without being admitted",
+    "information spread to influence feeling and action rather than to inform"
+   ],
+   "a": 2,
+   "s": "an unstated value judgement: a judgement about what is good or right that is used without being admitted. The other options describe a hasty generalisation, propaganda, critical thinking.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Arguments, premises and conclusions, a premise indicator refers to",
+   "o": [
+    "a word such as because or since that signals a reason is being given",
+    "a set of statements in which some are offered as reasons for another",
+    "a statement of the form if P then Q",
+    "a statement given as a reason in an argument"
+   ],
+   "a": 0,
+   "s": "a premise indicator: a word such as because or since that signals a reason is being given. The other options describe an argument, a premise, a conditional statement.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an extended argument?",
+   "o": [
+    "judging whether the information offered is relevant, sufficient and reliable",
+    "an argument whose premises are themselves supported by further reasons",
+    "the duty of the person making a claim to support it",
+    "a belief the argument depends on that has not been stated"
+   ],
+   "a": 1,
+   "s": "an extended argument: an argument whose premises are themselves supported by further reasons. The other options describe the burden of proof, a hidden assumption, evaluating evidence.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines appeal to popularity.",
+   "o": [
+    "accepting a claim only because someone important said it",
+    "arguing that a claim is true because many people believe it",
+    "assuming in the premises what the argument is meant to prove",
+    "an error in reasoning that makes an argument appear better than it is"
+   ],
+   "a": 1,
+   "s": "appeal to popularity: arguing that a claim is true because many people believe it. The other options describe appeal to authority, begging the question, a fallacy.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "a premise, as used in engineering drawing, means",
+   "o": [
+    "a statement of why something happened, which is not the same as proving that it did",
+    "a statement given as a reason in an argument",
+    "a word such as therefore or so that signals the claim being supported",
+    "a set of statements in which some are offered as reasons for another"
+   ],
+   "a": 1,
+   "s": "a premise: a statement given as a reason in an argument. The other options describe an argument, an explanation, a conclusion indicator.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "decision making under uncertainty, as used in engineering drawing, means",
+   "o": [
+    "information spread to influence feeling and action rather than to inform",
+    "the tendency to notice only evidence that supports what one already believes",
+    "choosing well when the available information is incomplete",
+    "a judgement about what is good or right that is used without being admitted"
+   ],
+   "a": 2,
+   "s": "decision making under uncertainty: choosing well when the available information is incomplete. The other options describe an unstated value judgement, confirmation bias, propaganda.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains source evaluation.",
+   "o": [
+    "judging the reliability and motive of whoever provides information",
+    "information spread to influence feeling and action rather than to inform",
+    "drawing a broad conclusion from too few cases",
+    "questioning claims until evidence is given, without doubting everything"
+   ],
+   "a": 0,
+   "s": "source evaluation: judging the reliability and motive of whoever provides information. The other options describe propaganda, reflective scepticism, a hasty generalisation.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Validity and soundness, modus tollens refers to",
+   "o": [
+    "the valid form that denies the consequent to deny the antecedent",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the difference between the truth of a statement and the logical form of an argument",
+    "an argument in which the premises could be true while the conclusion is false"
+   ],
+   "a": 0,
+   "s": "modus tollens: the valid form that denies the consequent to deny the antecedent. The other options describe validity, truth and validity, an invalid argument.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "a conclusion, as used in engineering drawing, means",
+   "o": [
+    "a statement of why something happened, which is not the same as proving that it did",
+    "the statement that the premises are meant to support",
+    "a statement given as a reason in an argument",
+    "a set of statements in which some are offered as reasons for another"
+   ],
+   "a": 1,
+   "s": "a conclusion: the statement that the premises are meant to support. The other options describe an argument, a premise, an explanation.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "generalisation in induction is best described as",
+   "o": [
+    "reasoning from the similarity of two cases to a further similarity",
+    "the move from observed cases to a claim about a whole group",
+    "reasoning that aims to guarantee the conclusion from the premises",
+    "accepting the hypothesis that would best account for the evidence"
+   ],
+   "a": 1,
+   "s": "generalisation in induction: the move from observed cases to a claim about a whole group. The other options describe deductive reasoning, an analogy argument, inference to the best explanation.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines post hoc fallacy.",
+   "o": [
+    "presenting two options as the only ones when others exist",
+    "an error in reasoning that makes an argument appear better than it is",
+    "concluding that one event caused another only because it came first",
+    "arguing that a claim is true because many people believe it"
+   ],
+   "a": 2,
+   "s": "post hoc fallacy: concluding that one event caused another only because it came first. The other options describe a fallacy, appeal to popularity, false dilemma.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes source evaluation?",
+   "o": [
+    "information spread to influence feeling and action rather than to inform",
+    "judging the reliability and motive of whoever provides information",
+    "the disciplined habit of judging claims by evidence and sound reasoning",
+    "drawing a broad conclusion from too few cases"
+   ],
+   "a": 1,
+   "s": "source evaluation: judging the reliability and motive of whoever provides information. The other options describe propaganda, critical thinking, a hasty generalisation.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines appeal to authority.",
+   "o": [
+    "an error in reasoning that makes an argument appear better than it is",
+    "accepting a claim only because someone important said it",
+    "misrepresenting an opponent's position in order to defeat it easily",
+    "attacking the person rather than answering the argument"
+   ],
+   "a": 1,
+   "s": "appeal to authority: accepting a claim only because someone important said it. The other options describe ad hominem, the straw man fallacy, a fallacy.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a conclusion indicator.",
+   "o": [
+    "a word such as therefore or so that signals the claim being supported",
+    "a statement of why something happened, which is not the same as proving that it did",
+    "a statement of the form if P then Q",
+    "a set of statements in which some are offered as reasons for another"
+   ],
+   "a": 0,
+   "s": "a conclusion indicator: a word such as therefore or so that signals the claim being supported. The other options describe an explanation, a conditional statement, an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Arguments, premises and conclusions, an implicit premise refers to",
+   "o": [
+    "a statement given as a reason in an argument",
+    "a word such as because or since that signals a reason is being given",
+    "a statement of why something happened, which is not the same as proving that it did",
+    "a reason left unstated but needed to make the argument work"
+   ],
+   "a": 3,
+   "s": "an implicit premise: a reason left unstated but needed to make the argument work. The other options describe an explanation, a premise, a premise indicator.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Arguments, premises and conclusions, a conditional statement refers to",
+   "o": [
+    "a statement of the form if P then Q",
+    "a set of statements in which some are offered as reasons for another",
+    "the statement that the premises are meant to support",
+    "a statement given as a reason in an argument"
+   ],
+   "a": 0,
+   "s": "a conditional statement: a statement of the form if P then Q. The other options describe a premise, a conclusion, an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Common fallacies of reasoning, slippery slope refers to",
+   "o": [
+    "presenting two options as the only ones when others exist",
+    "claiming that one step must lead to an extreme consequence without evidence",
+    "arguing that a claim is true because many people believe it",
+    "an error in reasoning that makes an argument appear better than it is"
+   ],
+   "a": 1,
+   "s": "slippery slope: claiming that one step must lead to an extreme consequence without evidence. The other options describe a fallacy, false dilemma, appeal to popularity.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Validity and soundness, strength in an inductive argument refers to",
+   "o": [
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "the property of a valid argument whose premises are actually true",
+    "the property of a strong inductive argument with true premises",
+    "the degree to which the premises make the conclusion probable"
+   ],
+   "a": 3,
+   "s": "strength in an inductive argument: the degree to which the premises make the conclusion probable. The other options describe cogency, modus ponens, soundness.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines reflective scepticism.",
+   "o": [
+    "the disciplined habit of judging claims by evidence and sound reasoning",
+    "questioning claims until evidence is given, without doubting everything",
+    "drawing a broad conclusion from too few cases",
+    "the tendency to notice only evidence that supports what one already believes"
+   ],
+   "a": 1,
+   "s": "reflective scepticism: questioning claims until evidence is given, without doubting everything. The other options describe confirmation bias, a hasty generalisation, critical thinking.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines evaluating evidence.",
+   "o": [
+    "a belief the argument depends on that has not been stated",
+    "the work of setting out an argument's premises and conclusion clearly",
+    "reading an argument in its strongest reasonable form before judging it",
+    "judging whether the information offered is relevant, sufficient and reliable"
+   ],
+   "a": 3,
+   "s": "evaluating evidence: judging whether the information offered is relevant, sufficient and reliable. The other options describe argument analysis, charitable interpretation, a hidden assumption.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Validity and soundness, truth and validity refers to",
+   "o": [
+    "the difference between the truth of a statement and the logical form of an argument",
+    "the property of a valid argument whose premises are actually true",
+    "the property of a deductive argument whose conclusion must follow if the premises are true",
+    "the valid form that affirms the antecedent to affirm the consequent"
+   ],
+   "a": 0,
+   "s": "truth and validity: the difference between the truth of a statement and the logical form of an argument. The other options describe soundness, modus ponens, validity.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "soundness is best described as",
+   "o": [
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "an argument in which the premises could be true while the conclusion is false",
+    "the property of a valid argument whose premises are actually true",
+    "the property of a strong inductive argument with true premises"
+   ],
+   "a": 2,
+   "s": "soundness: the property of a valid argument whose premises are actually true. The other options describe cogency, modus ponens, an invalid argument.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "deductive reasoning, as used in engineering drawing, means",
+   "o": [
+    "reasoning that aims to guarantee the conclusion from the premises",
+    "the move from observed cases to a claim about a whole group",
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "a deductive argument with two premises and a conclusion"
+   ],
+   "a": 0,
+   "s": "deductive reasoning: reasoning that aims to guarantee the conclusion from the premises. The other options describe a syllogism, generalisation in induction, a statistical syllogism.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an invalid argument?",
+   "o": [
+    "the valid form that affirms the antecedent to affirm the consequent",
+    "the difference between the truth of a statement and the logical form of an argument",
+    "an argument in which the premises could be true while the conclusion is false",
+    "the property of a deductive argument whose conclusion must follow if the premises are true"
+   ],
+   "a": 2,
+   "s": "an invalid argument: an argument in which the premises could be true while the conclusion is false. The other options describe modus ponens, validity, truth and validity.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains an unstated value judgement.",
+   "o": [
+    "a judgement about what is good or right that is used without being admitted",
+    "drawing a broad conclusion from too few cases",
+    "information spread to influence feeling and action rather than to inform",
+    "judging the reliability and motive of whoever provides information"
+   ],
+   "a": 0,
+   "s": "an unstated value judgement: a judgement about what is good or right that is used without being admitted. The other options describe propaganda, a hasty generalisation, source evaluation.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes propaganda?",
+   "o": [
+    "drawing a broad conclusion from too few cases",
+    "judging the reliability and motive of whoever provides information",
+    "information spread to influence feeling and action rather than to inform",
+    "a judgement about what is good or right that is used without being admitted"
+   ],
+   "a": 2,
+   "s": "propaganda: information spread to influence feeling and action rather than to inform. The other options describe an unstated value judgement, a hasty generalisation, source evaluation.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes inductive reasoning?",
+   "o": [
+    "reasoning that makes the conclusion probable rather than certain",
+    "reasoning from a proportion in a population to a conclusion about a case",
+    "reasoning from the similarity of two cases to a further similarity",
+    "accepting the hypothesis that would best account for the evidence"
+   ],
+   "a": 0,
+   "s": "inductive reasoning: reasoning that makes the conclusion probable rather than certain. The other options describe a statistical syllogism, inference to the best explanation, an analogy argument.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means accepting the hypothesis that would best account for the evidence?",
+   "o": [
+    "an analogy argument",
+    "deductive reasoning",
+    "inductive reasoning",
+    "inference to the best explanation"
+   ],
+   "a": 3,
+   "s": "inference to the best explanation: accepting the hypothesis that would best account for the evidence.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means accepting a claim only because someone important said it?",
+   "o": [
+    "appeal to popularity",
+    "ad hominem",
+    "the straw man fallacy",
+    "appeal to authority"
+   ],
+   "a": 3,
+   "s": "appeal to authority: accepting a claim only because someone important said it.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "“reading an argument in its strongest reasonable form before judging it” is the definition of",
+   "o": [
+    "argument analysis",
+    "the burden of proof",
+    "charitable interpretation",
+    "evaluating evidence"
+   ],
+   "a": 2,
+   "s": "charitable interpretation: reading an argument in its strongest reasonable form before judging it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the property of a deductive argument whose conclusion must follow if the premises are true.",
+   "o": [
+    "strength in an inductive argument",
+    "truth and validity",
+    "validity",
+    "modus ponens"
+   ],
+   "a": 2,
+   "s": "validity: the property of a deductive argument whose conclusion must follow if the premises are true.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "“the tendency to notice only evidence that supports what one already believes” is the definition of",
+   "o": [
+    "source evaluation",
+    "reflective scepticism",
+    "confirmation bias",
+    "propaganda"
+   ],
+   "a": 2,
+   "s": "confirmation bias: the tendency to notice only evidence that supports what one already believes.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a word such as because or since that signals a reason is being given” describes which of the following?",
+   "o": [
+    "a conclusion",
+    "a premise indicator",
+    "an explanation",
+    "a conditional statement"
+   ],
+   "a": 1,
+   "s": "a premise indicator: a word such as because or since that signals a reason is being given.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the property of a strong inductive argument with true premises?",
+   "o": [
+    "cogency",
+    "truth and validity",
+    "modus ponens",
+    "strength in an inductive argument"
+   ],
+   "a": 0,
+   "s": "cogency: the property of a strong inductive argument with true premises.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "“information spread to influence feeling and action rather than to inform” is the definition of",
+   "o": [
+    "propaganda",
+    "a hasty generalisation",
+    "critical thinking",
+    "confirmation bias"
+   ],
+   "a": 0,
+   "s": "propaganda: information spread to influence feeling and action rather than to inform.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the duty of the person making a claim to support it” describes which of the following?",
+   "o": [
+    "charitable interpretation",
+    "the burden of proof",
+    "argument analysis",
+    "argument mapping"
+   ],
+   "a": 1,
+   "s": "the burden of proof: the duty of the person making a claim to support it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the property of a deductive argument whose conclusion must follow if the premises are true” describes which of the following?",
+   "o": [
+    "strength in an inductive argument",
+    "cogency",
+    "validity",
+    "modus ponens"
+   ],
+   "a": 2,
+   "s": "validity: the property of a deductive argument whose conclusion must follow if the premises are true.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the duty of the person making a claim to support it”",
+   "o": [
+    "argument analysis",
+    "the burden of proof",
+    "an extended argument",
+    "evaluating evidence"
+   ],
+   "a": 1,
+   "s": "the burden of proof: the duty of the person making a claim to support it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “misrepresenting an opponent's position in order to defeat it easily”",
+   "o": [
+    "the straw man fallacy",
+    "appeal to authority",
+    "ad hominem",
+    "appeal to popularity"
+   ],
+   "a": 0,
+   "s": "the straw man fallacy: misrepresenting an opponent's position in order to defeat it easily.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a set of statements in which some are offered as reasons for another.",
+   "o": [
+    "an argument",
+    "a conditional statement",
+    "a conclusion indicator",
+    "an explanation"
+   ],
+   "a": 0,
+   "s": "an argument: a set of statements in which some are offered as reasons for another.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means misrepresenting an opponent's position in order to defeat it easily?",
+   "o": [
+    "appeal to popularity",
+    "false dilemma",
+    "the straw man fallacy",
+    "ad hominem"
+   ],
+   "a": 2,
+   "s": "the straw man fallacy: misrepresenting an opponent's position in order to defeat it easily.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a judgement about what is good or right that is used without being admitted.",
+   "o": [
+    "confirmation bias",
+    "source evaluation",
+    "critical thinking",
+    "an unstated value judgement"
+   ],
+   "a": 3,
+   "s": "an unstated value judgement: a judgement about what is good or right that is used without being admitted.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as information spread to influence feeling and action rather than to inform.",
+   "o": [
+    "source evaluation",
+    "confirmation bias",
+    "propaganda",
+    "a hasty generalisation"
+   ],
+   "a": 2,
+   "s": "propaganda: information spread to influence feeling and action rather than to inform.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the property of a strong inductive argument with true premises” describes which of the following?",
+   "o": [
+    "cogency",
+    "strength in an inductive argument",
+    "modus ponens",
+    "an invalid argument"
+   ],
+   "a": 0,
+   "s": "cogency: the property of a strong inductive argument with true premises.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "“presenting two options as the only ones when others exist” is the definition of",
+   "o": [
+    "the straw man fallacy",
+    "false dilemma",
+    "appeal to authority",
+    "begging the question"
+   ],
+   "a": 1,
+   "s": "false dilemma: presenting two options as the only ones when others exist.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "“a belief the argument depends on that has not been stated” is the definition of",
+   "o": [
+    "evaluating evidence",
+    "the burden of proof",
+    "argument mapping",
+    "a hidden assumption"
+   ],
+   "a": 3,
+   "s": "a hidden assumption: a belief the argument depends on that has not been stated.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a statement given as a reason in an argument” describes which of the following?",
+   "o": [
+    "a premise",
+    "a conditional statement",
+    "a conclusion indicator",
+    "an explanation"
+   ],
+   "a": 0,
+   "s": "a premise: a statement given as a reason in an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the degree to which the premises make the conclusion probable” describes which of the following?",
+   "o": [
+    "modus ponens",
+    "validity",
+    "strength in an inductive argument",
+    "cogency"
+   ],
+   "a": 2,
+   "s": "strength in an inductive argument: the degree to which the premises make the conclusion probable.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "“the difference between the truth of a statement and the logical form of an argument” is the definition of",
+   "o": [
+    "an invalid argument",
+    "soundness",
+    "truth and validity",
+    "cogency"
+   ],
+   "a": 2,
+   "s": "truth and validity: the difference between the truth of a statement and the logical form of an argument.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the valid form that denies the consequent to deny the antecedent” describes which of the following?",
+   "o": [
+    "cogency",
+    "modus tollens",
+    "soundness",
+    "validity"
+   ],
+   "a": 1,
+   "s": "modus tollens: the valid form that denies the consequent to deny the antecedent.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a belief the argument depends on that has not been stated?",
+   "o": [
+    "argument mapping",
+    "charitable interpretation",
+    "the burden of proof",
+    "a hidden assumption"
+   ],
+   "a": 3,
+   "s": "a hidden assumption: a belief the argument depends on that has not been stated.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "“questioning claims until evidence is given, without doubting everything” is the definition of",
+   "o": [
+    "source evaluation",
+    "critical thinking",
+    "reflective scepticism",
+    "an unstated value judgement"
+   ],
+   "a": 2,
+   "s": "reflective scepticism: questioning claims until evidence is given, without doubting everything.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means reasoning from a proportion in a population to a conclusion about a case?",
+   "o": [
+    "a syllogism",
+    "a statistical syllogism",
+    "deductive reasoning",
+    "inductive reasoning"
+   ],
+   "a": 1,
+   "s": "a statistical syllogism: reasoning from a proportion in a population to a conclusion about a case.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the valid form that affirms the antecedent to affirm the consequent?",
+   "o": [
+    "cogency",
+    "modus ponens",
+    "strength in an inductive argument",
+    "soundness"
+   ],
+   "a": 1,
+   "s": "modus ponens: the valid form that affirms the antecedent to affirm the consequent.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as assuming in the premises what the argument is meant to prove.",
+   "o": [
+    "begging the question",
+    "appeal to authority",
+    "ad hominem",
+    "the straw man fallacy"
+   ],
+   "a": 0,
+   "s": "begging the question: assuming in the premises what the argument is meant to prove.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "“an error in reasoning that makes an argument appear better than it is” is the definition of",
+   "o": [
+    "ad hominem",
+    "the straw man fallacy",
+    "begging the question",
+    "a fallacy"
+   ],
+   "a": 3,
+   "s": "a fallacy: an error in reasoning that makes an argument appear better than it is.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "“misrepresenting an opponent's position in order to defeat it easily” is the definition of",
+   "o": [
+    "the straw man fallacy",
+    "appeal to popularity",
+    "a fallacy",
+    "ad hominem"
+   ],
+   "a": 0,
+   "s": "the straw man fallacy: misrepresenting an opponent's position in order to defeat it easily.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "“concluding that one event caused another only because it came first” is the definition of",
+   "o": [
+    "post hoc fallacy",
+    "a fallacy",
+    "appeal to authority",
+    "the straw man fallacy"
+   ],
+   "a": 0,
+   "s": "post hoc fallacy: concluding that one event caused another only because it came first.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a judgement about what is good or right that is used without being admitted”",
+   "o": [
+    "critical thinking",
+    "an unstated value judgement",
+    "source evaluation",
+    "propaganda"
+   ],
+   "a": 1,
+   "s": "an unstated value judgement: a judgement about what is good or right that is used without being admitted.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a case that shows a general claim to be false” describes which of the following?",
+   "o": [
+    "deductive reasoning",
+    "an analogy argument",
+    "inductive reasoning",
+    "counterexample"
+   ],
+   "a": 3,
+   "s": "counterexample: a case that shows a general claim to be false.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a statement of why something happened, which is not the same as proving that it did?",
+   "o": [
+    "a conclusion indicator",
+    "a conditional statement",
+    "an explanation",
+    "an argument"
+   ],
+   "a": 2,
+   "s": "an explanation: a statement of why something happened, which is not the same as proving that it did.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the property of a valid argument whose premises are actually true”",
+   "o": [
+    "an invalid argument",
+    "truth and validity",
+    "cogency",
+    "soundness"
+   ],
+   "a": 3,
+   "s": "soundness: the property of a valid argument whose premises are actually true.",
+   "t": "Validity and soundness",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “reasoning from the similarity of two cases to a further similarity”",
+   "o": [
+    "a statistical syllogism",
+    "inference to the best explanation",
+    "an analogy argument",
+    "inductive reasoning"
+   ],
+   "a": 2,
+   "s": "an analogy argument: reasoning from the similarity of two cases to a further similarity.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "“accepting a claim only because someone important said it” is the definition of",
+   "o": [
+    "ad hominem",
+    "appeal to authority",
+    "appeal to popularity",
+    "begging the question"
+   ],
+   "a": 1,
+   "s": "appeal to authority: accepting a claim only because someone important said it.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the statement that the premises are meant to support”",
+   "o": [
+    "a conditional statement",
+    "a premise",
+    "an argument",
+    "a conclusion"
+   ],
+   "a": 3,
+   "s": "a conclusion: the statement that the premises are meant to support.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the work of setting out an argument's premises and conclusion clearly?",
+   "o": [
+    "the burden of proof",
+    "evaluating evidence",
+    "argument mapping",
+    "argument analysis"
+   ],
+   "a": 3,
+   "s": "argument analysis: the work of setting out an argument's premises and conclusion clearly.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a set of statements in which some are offered as reasons for another?",
+   "o": [
+    "a premise indicator",
+    "a premise",
+    "an argument",
+    "an explanation"
+   ],
+   "a": 2,
+   "s": "an argument: a set of statements in which some are offered as reasons for another.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the move from observed cases to a claim about a whole group”",
+   "o": [
+    "a syllogism",
+    "generalisation in induction",
+    "a statistical syllogism",
+    "deductive reasoning"
+   ],
+   "a": 1,
+   "s": "generalisation in induction: the move from observed cases to a claim about a whole group.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “judging whether the information offered is relevant, sufficient and reliable”",
+   "o": [
+    "argument analysis",
+    "argument mapping",
+    "evaluating evidence",
+    "charitable interpretation"
+   ],
+   "a": 2,
+   "s": "evaluating evidence: judging whether the information offered is relevant, sufficient and reliable.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a belief the argument depends on that has not been stated” describes which of the following?",
+   "o": [
+    "argument mapping",
+    "the burden of proof",
+    "a hidden assumption",
+    "an extended argument"
+   ],
+   "a": 2,
+   "s": "a hidden assumption: a belief the argument depends on that has not been stated.",
+   "t": "Analysing and evaluating arguments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a deductive argument with two premises and a conclusion”",
+   "o": [
+    "inductive reasoning",
+    "an analogy argument",
+    "a syllogism",
+    "generalisation in induction"
+   ],
+   "a": 2,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means questioning claims until evidence is given, without doubting everything?",
+   "o": [
+    "source evaluation",
+    "reflective scepticism",
+    "an unstated value judgement",
+    "critical thinking"
+   ],
+   "a": 1,
+   "s": "reflective scepticism: questioning claims until evidence is given, without doubting everything.",
+   "t": "Critical thinking in everyday life",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “attacking the person rather than answering the argument”",
+   "o": [
+    "appeal to popularity",
+    "ad hominem",
+    "a fallacy",
+    "the straw man fallacy"
+   ],
+   "a": 1,
+   "s": "ad hominem: attacking the person rather than answering the argument.",
+   "t": "Common fallacies of reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a word such as therefore or so that signals the claim being supported” describes which of the following?",
+   "o": [
+    "a premise",
+    "a conclusion",
+    "a conclusion indicator",
+    "a conditional statement"
+   ],
+   "a": 2,
+   "s": "a conclusion indicator: a word such as therefore or so that signals the claim being supported.",
+   "t": "Arguments, premises and conclusions",
+   "d": "medium"
+  },
+  {
+   "q": "“reasoning that makes the conclusion probable rather than certain” is the definition of",
+   "o": [
+    "a statistical syllogism",
+    "a syllogism",
+    "inference to the best explanation",
+    "inductive reasoning"
+   ],
+   "a": 3,
+   "s": "inductive reasoning: reasoning that makes the conclusion probable rather than certain.",
+   "t": "Deductive and inductive reasoning",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “concluding that one event caused another only because it came first” describes which of the following?",
+   "o": [
+    "post hoc fallacy",
+    "a fallacy",
+    "ad hominem",
+    "appeal to authority"
+   ],
+   "a": 0,
+   "s": "post hoc fallacy: concluding that one event caused another only because it came first.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as claiming that one step must lead to an extreme consequence without evidence.",
+   "o": [
+    "a fallacy",
+    "slippery slope",
+    "the straw man fallacy",
+    "false dilemma"
+   ],
+   "a": 1,
+   "s": "slippery slope: claiming that one step must lead to an extreme consequence without evidence.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “drawing a broad conclusion from too few cases” describes which of the following?",
+   "o": [
+    "a hasty generalisation",
+    "critical thinking",
+    "an unstated value judgement",
+    "propaganda"
+   ],
+   "a": 0,
+   "s": "a hasty generalisation: drawing a broad conclusion from too few cases.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the valid form that affirms the antecedent to affirm the consequent”",
+   "o": [
+    "truth and validity",
+    "cogency",
+    "an invalid argument",
+    "modus ponens"
+   ],
+   "a": 3,
+   "s": "modus ponens: the valid form that affirms the antecedent to affirm the consequent.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "“a set of statements in which some are offered as reasons for another” is the definition of",
+   "o": [
+    "a conclusion",
+    "an argument",
+    "a premise",
+    "an explanation"
+   ],
+   "a": 1,
+   "s": "an argument: a set of statements in which some are offered as reasons for another.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means reasoning from the similarity of two cases to a further similarity?",
+   "o": [
+    "an analogy argument",
+    "generalisation in induction",
+    "inductive reasoning",
+    "a syllogism"
+   ],
+   "a": 0,
+   "s": "an analogy argument: reasoning from the similarity of two cases to a further similarity.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “claiming that one step must lead to an extreme consequence without evidence”",
+   "o": [
+    "appeal to authority",
+    "a fallacy",
+    "slippery slope",
+    "ad hominem"
+   ],
+   "a": 2,
+   "s": "slippery slope: claiming that one step must lead to an extreme consequence without evidence.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “reasoning from a proportion in a population to a conclusion about a case” describes which of the following?",
+   "o": [
+    "a syllogism",
+    "a statistical syllogism",
+    "inference to the best explanation",
+    "inductive reasoning"
+   ],
+   "a": 1,
+   "s": "a statistical syllogism: reasoning from a proportion in a population to a conclusion about a case.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the tendency to notice only evidence that supports what one already believes?",
+   "o": [
+    "critical thinking",
+    "propaganda",
+    "confirmation bias",
+    "an unstated value judgement"
+   ],
+   "a": 2,
+   "s": "confirmation bias: the tendency to notice only evidence that supports what one already believes.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “judging the reliability and motive of whoever provides information” describes which of the following?",
+   "o": [
+    "propaganda",
+    "source evaluation",
+    "critical thinking",
+    "a hasty generalisation"
+   ],
+   "a": 1,
+   "s": "source evaluation: judging the reliability and motive of whoever provides information.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as reading an argument in its strongest reasonable form before judging it.",
+   "o": [
+    "argument mapping",
+    "the burden of proof",
+    "charitable interpretation",
+    "argument analysis"
+   ],
+   "a": 2,
+   "s": "charitable interpretation: reading an argument in its strongest reasonable form before judging it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "difficult"
+  },
+  {
+   "q": "“a judgement about what is good or right that is used without being admitted” is the definition of",
+   "o": [
+    "propaganda",
+    "a hasty generalisation",
+    "source evaluation",
+    "an unstated value judgement"
+   ],
+   "a": 3,
+   "s": "an unstated value judgement: a judgement about what is good or right that is used without being admitted.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “reasoning from the similarity of two cases to a further similarity” describes which of the following?",
+   "o": [
+    "inductive reasoning",
+    "deductive reasoning",
+    "inference to the best explanation",
+    "an analogy argument"
+   ],
+   "a": 3,
+   "s": "an analogy argument: reasoning from the similarity of two cases to a further similarity.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “claiming that one step must lead to an extreme consequence without evidence” describes which of the following?",
+   "o": [
+    "false dilemma",
+    "the straw man fallacy",
+    "slippery slope",
+    "appeal to popularity"
+   ],
+   "a": 2,
+   "s": "slippery slope: claiming that one step must lead to an extreme consequence without evidence.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an argument in which the premises could be true while the conclusion is false?",
+   "o": [
+    "cogency",
+    "soundness",
+    "truth and validity",
+    "an invalid argument"
+   ],
+   "a": 3,
+   "s": "an invalid argument: an argument in which the premises could be true while the conclusion is false.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means judging the reliability and motive of whoever provides information?",
+   "o": [
+    "an unstated value judgement",
+    "confirmation bias",
+    "propaganda",
+    "source evaluation"
+   ],
+   "a": 3,
+   "s": "source evaluation: judging the reliability and motive of whoever provides information.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a word such as therefore or so that signals the claim being supported.",
+   "o": [
+    "an argument",
+    "a conditional statement",
+    "a conclusion indicator",
+    "a premise indicator"
+   ],
+   "a": 2,
+   "s": "a conclusion indicator: a word such as therefore or so that signals the claim being supported.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the degree to which the premises make the conclusion probable?",
+   "o": [
+    "cogency",
+    "soundness",
+    "strength in an inductive argument",
+    "validity"
+   ],
+   "a": 2,
+   "s": "strength in an inductive argument: the degree to which the premises make the conclusion probable.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a statement given as a reason in an argument”",
+   "o": [
+    "a premise indicator",
+    "a premise",
+    "a conditional statement",
+    "an argument"
+   ],
+   "a": 1,
+   "s": "a premise: a statement given as a reason in an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the property of a valid argument whose premises are actually true” describes which of the following?",
+   "o": [
+    "modus ponens",
+    "an invalid argument",
+    "soundness",
+    "strength in an inductive argument"
+   ],
+   "a": 2,
+   "s": "soundness: the property of a valid argument whose premises are actually true.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a word such as therefore or so that signals the claim being supported”",
+   "o": [
+    "a conditional statement",
+    "a premise indicator",
+    "a conclusion indicator",
+    "a premise"
+   ],
+   "a": 2,
+   "s": "a conclusion indicator: a word such as therefore or so that signals the claim being supported.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the property of a deductive argument whose conclusion must follow if the premises are true” is the definition of",
+   "o": [
+    "strength in an inductive argument",
+    "validity",
+    "cogency",
+    "modus ponens"
+   ],
+   "a": 1,
+   "s": "validity: the property of a deductive argument whose conclusion must follow if the premises are true.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as questioning claims until evidence is given, without doubting everything.",
+   "o": [
+    "propaganda",
+    "reflective scepticism",
+    "critical thinking",
+    "confirmation bias"
+   ],
+   "a": 1,
+   "s": "reflective scepticism: questioning claims until evidence is given, without doubting everything.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means choosing well when the available information is incomplete?",
+   "o": [
+    "propaganda",
+    "decision making under uncertainty",
+    "an unstated value judgement",
+    "confirmation bias"
+   ],
+   "a": 1,
+   "s": "decision making under uncertainty: choosing well when the available information is incomplete.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “reasoning that aims to guarantee the conclusion from the premises”",
+   "o": [
+    "a syllogism",
+    "inference to the best explanation",
+    "deductive reasoning",
+    "generalisation in induction"
+   ],
+   "a": 2,
+   "s": "deductive reasoning: reasoning that aims to guarantee the conclusion from the premises.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "“the degree to which the premises make the conclusion probable” is the definition of",
+   "o": [
+    "modus ponens",
+    "strength in an inductive argument",
+    "validity",
+    "cogency"
+   ],
+   "a": 1,
+   "s": "strength in an inductive argument: the degree to which the premises make the conclusion probable.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an argument in which the premises could be true while the conclusion is false” describes which of the following?",
+   "o": [
+    "modus ponens",
+    "soundness",
+    "an invalid argument",
+    "strength in an inductive argument"
+   ],
+   "a": 2,
+   "s": "an invalid argument: an argument in which the premises could be true while the conclusion is false.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "“choosing well when the available information is incomplete” is the definition of",
+   "o": [
+    "decision making under uncertainty",
+    "confirmation bias",
+    "propaganda",
+    "critical thinking"
+   ],
+   "a": 0,
+   "s": "decision making under uncertainty: choosing well when the available information is incomplete.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means reasoning that aims to guarantee the conclusion from the premises?",
+   "o": [
+    "a statistical syllogism",
+    "inference to the best explanation",
+    "deductive reasoning",
+    "generalisation in induction"
+   ],
+   "a": 2,
+   "s": "deductive reasoning: reasoning that aims to guarantee the conclusion from the premises.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as reasoning from the similarity of two cases to a further similarity.",
+   "o": [
+    "deductive reasoning",
+    "a syllogism",
+    "an analogy argument",
+    "inference to the best explanation"
+   ],
+   "a": 2,
+   "s": "an analogy argument: reasoning from the similarity of two cases to a further similarity.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “reasoning that makes the conclusion probable rather than certain”",
+   "o": [
+    "deductive reasoning",
+    "inference to the best explanation",
+    "an analogy argument",
+    "inductive reasoning"
+   ],
+   "a": 3,
+   "s": "inductive reasoning: reasoning that makes the conclusion probable rather than certain.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "“the disciplined habit of judging claims by evidence and sound reasoning” is the definition of",
+   "o": [
+    "critical thinking",
+    "source evaluation",
+    "an unstated value judgement",
+    "propaganda"
+   ],
+   "a": 0,
+   "s": "critical thinking: the disciplined habit of judging claims by evidence and sound reasoning.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the tendency to notice only evidence that supports what one already believes.",
+   "o": [
+    "critical thinking",
+    "source evaluation",
+    "an unstated value judgement",
+    "confirmation bias"
+   ],
+   "a": 3,
+   "s": "confirmation bias: the tendency to notice only evidence that supports what one already believes.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the disciplined habit of judging claims by evidence and sound reasoning”",
+   "o": [
+    "source evaluation",
+    "propaganda",
+    "a hasty generalisation",
+    "critical thinking"
+   ],
+   "a": 3,
+   "s": "critical thinking: the disciplined habit of judging claims by evidence and sound reasoning.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the valid form that affirms the antecedent to affirm the consequent” describes which of the following?",
+   "o": [
+    "strength in an inductive argument",
+    "soundness",
+    "validity",
+    "modus ponens"
+   ],
+   "a": 3,
+   "s": "modus ponens: the valid form that affirms the antecedent to affirm the consequent.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the disciplined habit of judging claims by evidence and sound reasoning?",
+   "o": [
+    "an unstated value judgement",
+    "a hasty generalisation",
+    "critical thinking",
+    "propaganda"
+   ],
+   "a": 2,
+   "s": "critical thinking: the disciplined habit of judging claims by evidence and sound reasoning.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the degree to which the premises make the conclusion probable”",
+   "o": [
+    "truth and validity",
+    "strength in an inductive argument",
+    "an invalid argument",
+    "soundness"
+   ],
+   "a": 1,
+   "s": "strength in an inductive argument: the degree to which the premises make the conclusion probable.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “assuming in the premises what the argument is meant to prove”",
+   "o": [
+    "appeal to popularity",
+    "begging the question",
+    "the straw man fallacy",
+    "false dilemma"
+   ],
+   "a": 1,
+   "s": "begging the question: assuming in the premises what the argument is meant to prove.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as accepting a claim only because someone important said it.",
+   "o": [
+    "begging the question",
+    "appeal to authority",
+    "false dilemma",
+    "appeal to popularity"
+   ],
+   "a": 1,
+   "s": "appeal to authority: accepting a claim only because someone important said it.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the property of a strong inductive argument with true premises.",
+   "o": [
+    "cogency",
+    "soundness",
+    "validity",
+    "modus ponens"
+   ],
+   "a": 0,
+   "s": "cogency: the property of a strong inductive argument with true premises.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "“a statement given as a reason in an argument” is the definition of",
+   "o": [
+    "a conditional statement",
+    "a premise",
+    "a conclusion",
+    "a conclusion indicator"
+   ],
+   "a": 1,
+   "s": "a premise: a statement given as a reason in an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “presenting two options as the only ones when others exist” describes which of the following?",
+   "o": [
+    "the straw man fallacy",
+    "false dilemma",
+    "ad hominem",
+    "appeal to authority"
+   ],
+   "a": 1,
+   "s": "false dilemma: presenting two options as the only ones when others exist.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means attacking the person rather than answering the argument?",
+   "o": [
+    "begging the question",
+    "ad hominem",
+    "appeal to authority",
+    "a fallacy"
+   ],
+   "a": 1,
+   "s": "ad hominem: attacking the person rather than answering the argument.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the valid form that denies the consequent to deny the antecedent”",
+   "o": [
+    "soundness",
+    "validity",
+    "modus tollens",
+    "truth and validity"
+   ],
+   "a": 2,
+   "s": "modus tollens: the valid form that denies the consequent to deny the antecedent.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "“the duty of the person making a claim to support it” is the definition of",
+   "o": [
+    "evaluating evidence",
+    "the burden of proof",
+    "charitable interpretation",
+    "argument analysis"
+   ],
+   "a": 1,
+   "s": "the burden of proof: the duty of the person making a claim to support it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as reasoning that aims to guarantee the conclusion from the premises.",
+   "o": [
+    "generalisation in induction",
+    "an analogy argument",
+    "deductive reasoning",
+    "inductive reasoning"
+   ],
+   "a": 2,
+   "s": "deductive reasoning: reasoning that aims to guarantee the conclusion from the premises.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means assuming in the premises what the argument is meant to prove?",
+   "o": [
+    "appeal to authority",
+    "begging the question",
+    "false dilemma",
+    "ad hominem"
+   ],
+   "a": 1,
+   "s": "begging the question: assuming in the premises what the argument is meant to prove.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "“arguing that a claim is true because many people believe it” is the definition of",
+   "o": [
+    "the straw man fallacy",
+    "false dilemma",
+    "begging the question",
+    "appeal to popularity"
+   ],
+   "a": 3,
+   "s": "appeal to popularity: arguing that a claim is true because many people believe it.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means claiming that one step must lead to an extreme consequence without evidence?",
+   "o": [
+    "appeal to authority",
+    "false dilemma",
+    "a fallacy",
+    "slippery slope"
+   ],
+   "a": 3,
+   "s": "slippery slope: claiming that one step must lead to an extreme consequence without evidence.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as reasoning that makes the conclusion probable rather than certain.",
+   "o": [
+    "inference to the best explanation",
+    "an analogy argument",
+    "deductive reasoning",
+    "inductive reasoning"
+   ],
+   "a": 3,
+   "s": "inductive reasoning: reasoning that makes the conclusion probable rather than certain.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the property of a valid argument whose premises are actually true.",
+   "o": [
+    "soundness",
+    "modus ponens",
+    "strength in an inductive argument",
+    "truth and validity"
+   ],
+   "a": 0,
+   "s": "soundness: the property of a valid argument whose premises are actually true.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as drawing a broad conclusion from too few cases.",
+   "o": [
+    "reflective scepticism",
+    "confirmation bias",
+    "an unstated value judgement",
+    "a hasty generalisation"
+   ],
+   "a": 3,
+   "s": "a hasty generalisation: drawing a broad conclusion from too few cases.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a word such as because or since that signals a reason is being given.",
+   "o": [
+    "a premise indicator",
+    "a conditional statement",
+    "a conclusion indicator",
+    "a premise"
+   ],
+   "a": 0,
+   "s": "a premise indicator: a word such as because or since that signals a reason is being given.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “choosing well when the available information is incomplete”",
+   "o": [
+    "confirmation bias",
+    "decision making under uncertainty",
+    "source evaluation",
+    "propaganda"
+   ],
+   "a": 1,
+   "s": "decision making under uncertainty: choosing well when the available information is incomplete.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “arguing that a claim is true because many people believe it” describes which of the following?",
+   "o": [
+    "false dilemma",
+    "appeal to popularity",
+    "the straw man fallacy",
+    "a fallacy"
+   ],
+   "a": 1,
+   "s": "appeal to popularity: arguing that a claim is true because many people believe it.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "“judging whether the information offered is relevant, sufficient and reliable” is the definition of",
+   "o": [
+    "the burden of proof",
+    "an extended argument",
+    "charitable interpretation",
+    "evaluating evidence"
+   ],
+   "a": 3,
+   "s": "evaluating evidence: judging whether the information offered is relevant, sufficient and reliable.",
+   "t": "Analysing and evaluating arguments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “attacking the person rather than answering the argument” describes which of the following?",
+   "o": [
+    "the straw man fallacy",
+    "begging the question",
+    "a fallacy",
+    "ad hominem"
+   ],
+   "a": 3,
+   "s": "ad hominem: attacking the person rather than answering the argument.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "“accepting the hypothesis that would best account for the evidence” is the definition of",
+   "o": [
+    "deductive reasoning",
+    "inductive reasoning",
+    "inference to the best explanation",
+    "generalisation in induction"
+   ],
+   "a": 2,
+   "s": "inference to the best explanation: accepting the hypothesis that would best account for the evidence.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “choosing well when the available information is incomplete” describes which of the following?",
+   "o": [
+    "confirmation bias",
+    "critical thinking",
+    "decision making under uncertainty",
+    "propaganda"
+   ],
+   "a": 2,
+   "s": "decision making under uncertainty: choosing well when the available information is incomplete.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “information spread to influence feeling and action rather than to inform”",
+   "o": [
+    "a hasty generalisation",
+    "confirmation bias",
+    "propaganda",
+    "an unstated value judgement"
+   ],
+   "a": 2,
+   "s": "propaganda: information spread to influence feeling and action rather than to inform.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an argument in which the premises could be true while the conclusion is false.",
+   "o": [
+    "modus ponens",
+    "strength in an inductive argument",
+    "soundness",
+    "an invalid argument"
+   ],
+   "a": 3,
+   "s": "an invalid argument: an argument in which the premises could be true while the conclusion is false.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “accepting the hypothesis that would best account for the evidence” describes which of the following?",
+   "o": [
+    "deductive reasoning",
+    "generalisation in induction",
+    "an analogy argument",
+    "inference to the best explanation"
+   ],
+   "a": 3,
+   "s": "inference to the best explanation: accepting the hypothesis that would best account for the evidence.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the property of a deductive argument whose conclusion must follow if the premises are true”",
+   "o": [
+    "validity",
+    "soundness",
+    "an invalid argument",
+    "modus ponens"
+   ],
+   "a": 0,
+   "s": "validity: the property of a deductive argument whose conclusion must follow if the premises are true.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “information spread to influence feeling and action rather than to inform” describes which of the following?",
+   "o": [
+    "source evaluation",
+    "propaganda",
+    "a hasty generalisation",
+    "reflective scepticism"
+   ],
+   "a": 1,
+   "s": "propaganda: information spread to influence feeling and action rather than to inform.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a judgement about what is good or right that is used without being admitted” describes which of the following?",
+   "o": [
+    "an unstated value judgement",
+    "a hasty generalisation",
+    "source evaluation",
+    "reflective scepticism"
+   ],
+   "a": 0,
+   "s": "an unstated value judgement: a judgement about what is good or right that is used without being admitted.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the disciplined habit of judging claims by evidence and sound reasoning.",
+   "o": [
+    "an unstated value judgement",
+    "reflective scepticism",
+    "propaganda",
+    "critical thinking"
+   ],
+   "a": 3,
+   "s": "critical thinking: the disciplined habit of judging claims by evidence and sound reasoning.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the move from observed cases to a claim about a whole group?",
+   "o": [
+    "deductive reasoning",
+    "a syllogism",
+    "generalisation in induction",
+    "inference to the best explanation"
+   ],
+   "a": 2,
+   "s": "generalisation in induction: the move from observed cases to a claim about a whole group.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "“a statement of the form if P then Q” is the definition of",
+   "o": [
+    "a premise indicator",
+    "a conclusion indicator",
+    "a conditional statement",
+    "a conclusion"
+   ],
+   "a": 2,
+   "s": "a conditional statement: a statement of the form if P then Q.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "“an argument whose premises are themselves supported by further reasons” is the definition of",
+   "o": [
+    "evaluating evidence",
+    "an extended argument",
+    "a hidden assumption",
+    "charitable interpretation"
+   ],
+   "a": 1,
+   "s": "an extended argument: an argument whose premises are themselves supported by further reasons.",
+   "t": "Analysing and evaluating arguments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an argument whose premises are themselves supported by further reasons” describes which of the following?",
+   "o": [
+    "the burden of proof",
+    "argument mapping",
+    "an extended argument",
+    "argument analysis"
+   ],
+   "a": 2,
+   "s": "an extended argument: an argument whose premises are themselves supported by further reasons.",
+   "t": "Analysing and evaluating arguments",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a deductive argument with two premises and a conclusion.",
+   "o": [
+    "inductive reasoning",
+    "deductive reasoning",
+    "a syllogism",
+    "inference to the best explanation"
+   ],
+   "a": 2,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as misrepresenting an opponent's position in order to defeat it easily.",
+   "o": [
+    "begging the question",
+    "the straw man fallacy",
+    "appeal to popularity",
+    "appeal to authority"
+   ],
+   "a": 1,
+   "s": "the straw man fallacy: misrepresenting an opponent's position in order to defeat it easily.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as arguing that a claim is true because many people believe it.",
+   "o": [
+    "begging the question",
+    "appeal to popularity",
+    "ad hominem",
+    "appeal to authority"
+   ],
+   "a": 1,
+   "s": "appeal to popularity: arguing that a claim is true because many people believe it.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a statement of the form if P then Q.",
+   "o": [
+    "an explanation",
+    "an argument",
+    "a conclusion",
+    "a conditional statement"
+   ],
+   "a": 3,
+   "s": "a conditional statement: a statement of the form if P then Q.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the difference between the truth of a statement and the logical form of an argument”",
+   "o": [
+    "an invalid argument",
+    "soundness",
+    "truth and validity",
+    "cogency"
+   ],
+   "a": 2,
+   "s": "truth and validity: the difference between the truth of a statement and the logical form of an argument.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means reasoning that makes the conclusion probable rather than certain?",
+   "o": [
+    "inductive reasoning",
+    "inference to the best explanation",
+    "a statistical syllogism",
+    "deductive reasoning"
+   ],
+   "a": 0,
+   "s": "inductive reasoning: reasoning that makes the conclusion probable rather than certain.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “questioning claims until evidence is given, without doubting everything”",
+   "o": [
+    "source evaluation",
+    "an unstated value judgement",
+    "reflective scepticism",
+    "a hasty generalisation"
+   ],
+   "a": 2,
+   "s": "reflective scepticism: questioning claims until evidence is given, without doubting everything.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means arguing that a claim is true because many people believe it?",
+   "o": [
+    "appeal to popularity",
+    "begging the question",
+    "a fallacy",
+    "appeal to authority"
+   ],
+   "a": 0,
+   "s": "appeal to popularity: arguing that a claim is true because many people believe it.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means judging whether the information offered is relevant, sufficient and reliable?",
+   "o": [
+    "argument mapping",
+    "a hidden assumption",
+    "evaluating evidence",
+    "an extended argument"
+   ],
+   "a": 2,
+   "s": "evaluating evidence: judging whether the information offered is relevant, sufficient and reliable.",
+   "t": "Analysing and evaluating arguments",
+   "d": "difficult"
+  },
+  {
+   "q": "“a statement of why something happened, which is not the same as proving that it did” is the definition of",
+   "o": [
+    "an explanation",
+    "a premise",
+    "a conclusion",
+    "a conclusion indicator"
+   ],
+   "a": 0,
+   "s": "an explanation: a statement of why something happened, which is not the same as proving that it did.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the property of a valid argument whose premises are actually true?",
+   "o": [
+    "truth and validity",
+    "strength in an inductive argument",
+    "an invalid argument",
+    "soundness"
+   ],
+   "a": 3,
+   "s": "soundness: the property of a valid argument whose premises are actually true.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the move from observed cases to a claim about a whole group.",
+   "o": [
+    "generalisation in induction",
+    "inference to the best explanation",
+    "a statistical syllogism",
+    "inductive reasoning"
+   ],
+   "a": 0,
+   "s": "generalisation in induction: the move from observed cases to a claim about a whole group.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the diagramming of reasons and conclusions to show their structure” describes which of the following?",
+   "o": [
+    "evaluating evidence",
+    "argument mapping",
+    "the burden of proof",
+    "a hidden assumption"
+   ],
+   "a": 1,
+   "s": "argument mapping: the diagramming of reasons and conclusions to show their structure.",
+   "t": "Analysing and evaluating arguments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “arguing that a claim is true because many people believe it”",
+   "o": [
+    "ad hominem",
+    "appeal to popularity",
+    "the straw man fallacy",
+    "a fallacy"
+   ],
+   "a": 1,
+   "s": "appeal to popularity: arguing that a claim is true because many people believe it.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "“the property of a valid argument whose premises are actually true” is the definition of",
+   "o": [
+    "modus ponens",
+    "cogency",
+    "soundness",
+    "an invalid argument"
+   ],
+   "a": 2,
+   "s": "soundness: the property of a valid argument whose premises are actually true.",
+   "t": "Validity and soundness",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a statement of the form if P then Q” describes which of the following?",
+   "o": [
+    "an explanation",
+    "a conditional statement",
+    "an argument",
+    "a conclusion"
+   ],
+   "a": 1,
+   "s": "a conditional statement: a statement of the form if P then Q.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “concluding that one event caused another only because it came first”",
+   "o": [
+    "post hoc fallacy",
+    "appeal to authority",
+    "the straw man fallacy",
+    "false dilemma"
+   ],
+   "a": 0,
+   "s": "post hoc fallacy: concluding that one event caused another only because it came first.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a reason left unstated but needed to make the argument work” describes which of the following?",
+   "o": [
+    "a conclusion",
+    "an argument",
+    "an implicit premise",
+    "an explanation"
+   ],
+   "a": 2,
+   "s": "an implicit premise: a reason left unstated but needed to make the argument work.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as reasoning from a proportion in a population to a conclusion about a case.",
+   "o": [
+    "deductive reasoning",
+    "inductive reasoning",
+    "a syllogism",
+    "a statistical syllogism"
+   ],
+   "a": 3,
+   "s": "a statistical syllogism: reasoning from a proportion in a population to a conclusion about a case.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “judging the reliability and motive of whoever provides information”",
+   "o": [
+    "source evaluation",
+    "an unstated value judgement",
+    "reflective scepticism",
+    "propaganda"
+   ],
+   "a": 0,
+   "s": "source evaluation: judging the reliability and motive of whoever provides information.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an error in reasoning that makes an argument appear better than it is.",
+   "o": [
+    "false dilemma",
+    "the straw man fallacy",
+    "begging the question",
+    "a fallacy"
+   ],
+   "a": 3,
+   "s": "a fallacy: an error in reasoning that makes an argument appear better than it is.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a word such as therefore or so that signals the claim being supported?",
+   "o": [
+    "a conclusion indicator",
+    "a premise indicator",
+    "a premise",
+    "an argument"
+   ],
+   "a": 0,
+   "s": "a conclusion indicator: a word such as therefore or so that signals the claim being supported.",
+   "t": "Arguments, premises and conclusions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “presenting two options as the only ones when others exist”",
+   "o": [
+    "false dilemma",
+    "appeal to authority",
+    "ad hominem",
+    "the straw man fallacy"
+   ],
+   "a": 0,
+   "s": "false dilemma: presenting two options as the only ones when others exist.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “questioning claims until evidence is given, without doubting everything” describes which of the following?",
+   "o": [
+    "propaganda",
+    "reflective scepticism",
+    "source evaluation",
+    "an unstated value judgement"
+   ],
+   "a": 1,
+   "s": "reflective scepticism: questioning claims until evidence is given, without doubting everything.",
+   "t": "Critical thinking in everyday life",
+   "d": "difficult"
+  },
+  {
+   "q": "“a deductive argument with two premises and a conclusion” is the definition of",
+   "o": [
+    "a syllogism",
+    "inference to the best explanation",
+    "generalisation in induction",
+    "a statistical syllogism"
+   ],
+   "a": 0,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion.",
+   "t": "Deductive and inductive reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an error in reasoning that makes an argument appear better than it is?",
+   "o": [
+    "ad hominem",
+    "the straw man fallacy",
+    "a fallacy",
+    "false dilemma"
+   ],
+   "a": 2,
+   "s": "a fallacy: an error in reasoning that makes an argument appear better than it is.",
+   "t": "Common fallacies of reasoning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an argument whose premises are themselves supported by further reasons?",
+   "o": [
+    "an extended argument",
+    "argument mapping",
+    "a hidden assumption",
+    "the burden of proof"
+   ],
+   "a": 0,
+   "s": "an extended argument: an argument whose premises are themselves supported by further reasons.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the statement that the premises are meant to support” describes which of the following?",
+   "o": [
+    "a premise",
+    "a premise indicator",
+    "a conclusion",
+    "a conclusion indicator"
+   ],
+   "a": 2,
+   "s": "a conclusion: the statement that the premises are meant to support.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the statement that the premises are meant to support.",
+   "o": [
+    "a conclusion",
+    "an explanation",
+    "a conclusion indicator",
+    "a conditional statement"
+   ],
+   "a": 0,
+   "s": "a conclusion: the statement that the premises are meant to support.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a statement of why something happened, which is not the same as proving that it did.",
+   "o": [
+    "a premise",
+    "an explanation",
+    "a conclusion",
+    "a conclusion indicator"
+   ],
+   "a": 1,
+   "s": "an explanation: a statement of why something happened, which is not the same as proving that it did.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the valid form that affirms the antecedent to affirm the consequent.",
+   "o": [
+    "cogency",
+    "truth and validity",
+    "modus ponens",
+    "strength in an inductive argument"
+   ],
+   "a": 2,
+   "s": "modus ponens: the valid form that affirms the antecedent to affirm the consequent.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the work of setting out an argument's premises and conclusion clearly” is the definition of",
+   "o": [
+    "an extended argument",
+    "evaluating evidence",
+    "argument mapping",
+    "argument analysis"
+   ],
+   "a": 3,
+   "s": "argument analysis: the work of setting out an argument's premises and conclusion clearly.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the property of a strong inductive argument with true premises”",
+   "o": [
+    "strength in an inductive argument",
+    "cogency",
+    "truth and validity",
+    "an invalid argument"
+   ],
+   "a": 1,
+   "s": "cogency: the property of a strong inductive argument with true premises.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a reason left unstated but needed to make the argument work.",
+   "o": [
+    "a conclusion",
+    "a premise indicator",
+    "an implicit premise",
+    "a conclusion indicator"
+   ],
+   "a": 2,
+   "s": "an implicit premise: a reason left unstated but needed to make the argument work.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“assuming in the premises what the argument is meant to prove” is the definition of",
+   "o": [
+    "appeal to popularity",
+    "appeal to authority",
+    "a fallacy",
+    "begging the question"
+   ],
+   "a": 3,
+   "s": "begging the question: assuming in the premises what the argument is meant to prove.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a statement of the form if P then Q”",
+   "o": [
+    "an explanation",
+    "an argument",
+    "a conditional statement",
+    "a conclusion indicator"
+   ],
+   "a": 2,
+   "s": "a conditional statement: a statement of the form if P then Q.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the work of setting out an argument's premises and conclusion clearly”",
+   "o": [
+    "argument analysis",
+    "a hidden assumption",
+    "argument mapping",
+    "charitable interpretation"
+   ],
+   "a": 0,
+   "s": "argument analysis: the work of setting out an argument's premises and conclusion clearly.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a deductive argument with two premises and a conclusion?",
+   "o": [
+    "an analogy argument",
+    "deductive reasoning",
+    "generalisation in induction",
+    "a syllogism"
+   ],
+   "a": 3,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a case that shows a general claim to be false?",
+   "o": [
+    "counterexample",
+    "generalisation in induction",
+    "deductive reasoning",
+    "a syllogism"
+   ],
+   "a": 0,
+   "s": "counterexample: a case that shows a general claim to be false.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a word such as therefore or so that signals the claim being supported” is the definition of",
+   "o": [
+    "a conditional statement",
+    "an argument",
+    "a conclusion indicator",
+    "a premise"
+   ],
+   "a": 2,
+   "s": "a conclusion indicator: a word such as therefore or so that signals the claim being supported.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the difference between the truth of a statement and the logical form of an argument?",
+   "o": [
+    "modus ponens",
+    "validity",
+    "truth and validity",
+    "an invalid argument"
+   ],
+   "a": 2,
+   "s": "truth and validity: the difference between the truth of a statement and the logical form of an argument.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as judging whether the information offered is relevant, sufficient and reliable.",
+   "o": [
+    "argument analysis",
+    "evaluating evidence",
+    "the burden of proof",
+    "charitable interpretation"
+   ],
+   "a": 1,
+   "s": "evaluating evidence: judging whether the information offered is relevant, sufficient and reliable.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “accepting the hypothesis that would best account for the evidence”",
+   "o": [
+    "inference to the best explanation",
+    "deductive reasoning",
+    "inductive reasoning",
+    "a statistical syllogism"
+   ],
+   "a": 0,
+   "s": "inference to the best explanation: accepting the hypothesis that would best account for the evidence.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as concluding that one event caused another only because it came first.",
+   "o": [
+    "post hoc fallacy",
+    "ad hominem",
+    "the straw man fallacy",
+    "appeal to authority"
+   ],
+   "a": 0,
+   "s": "post hoc fallacy: concluding that one event caused another only because it came first.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “drawing a broad conclusion from too few cases”",
+   "o": [
+    "an unstated value judgement",
+    "a hasty generalisation",
+    "reflective scepticism",
+    "critical thinking"
+   ],
+   "a": 1,
+   "s": "a hasty generalisation: drawing a broad conclusion from too few cases.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the tendency to notice only evidence that supports what one already believes” describes which of the following?",
+   "o": [
+    "critical thinking",
+    "propaganda",
+    "confirmation bias",
+    "an unstated value judgement"
+   ],
+   "a": 2,
+   "s": "confirmation bias: the tendency to notice only evidence that supports what one already believes.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a reason left unstated but needed to make the argument work” is the definition of",
+   "o": [
+    "a conclusion indicator",
+    "an argument",
+    "an implicit premise",
+    "a premise"
+   ],
+   "a": 2,
+   "s": "an implicit premise: a reason left unstated but needed to make the argument work.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the diagramming of reasons and conclusions to show their structure” is the definition of",
+   "o": [
+    "an extended argument",
+    "argument mapping",
+    "the burden of proof",
+    "a hidden assumption"
+   ],
+   "a": 1,
+   "s": "argument mapping: the diagramming of reasons and conclusions to show their structure.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“reasoning from a proportion in a population to a conclusion about a case” is the definition of",
+   "o": [
+    "a statistical syllogism",
+    "deductive reasoning",
+    "inference to the best explanation",
+    "inductive reasoning"
+   ],
+   "a": 0,
+   "s": "a statistical syllogism: reasoning from a proportion in a population to a conclusion about a case.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the duty of the person making a claim to support it.",
+   "o": [
+    "argument mapping",
+    "the burden of proof",
+    "evaluating evidence",
+    "an extended argument"
+   ],
+   "a": 1,
+   "s": "the burden of proof: the duty of the person making a claim to support it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a word such as because or since that signals a reason is being given”",
+   "o": [
+    "a conclusion",
+    "a premise indicator",
+    "a conditional statement",
+    "an explanation"
+   ],
+   "a": 1,
+   "s": "a premise indicator: a word such as because or since that signals a reason is being given.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as accepting the hypothesis that would best account for the evidence.",
+   "o": [
+    "an analogy argument",
+    "generalisation in induction",
+    "deductive reasoning",
+    "inference to the best explanation"
+   ],
+   "a": 3,
+   "s": "inference to the best explanation: accepting the hypothesis that would best account for the evidence.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “reasoning from a proportion in a population to a conclusion about a case”",
+   "o": [
+    "a statistical syllogism",
+    "deductive reasoning",
+    "generalisation in induction",
+    "a syllogism"
+   ],
+   "a": 0,
+   "s": "a statistical syllogism: reasoning from a proportion in a population to a conclusion about a case.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the work of setting out an argument's premises and conclusion clearly.",
+   "o": [
+    "charitable interpretation",
+    "argument analysis",
+    "a hidden assumption",
+    "an extended argument"
+   ],
+   "a": 1,
+   "s": "argument analysis: the work of setting out an argument's premises and conclusion clearly.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a statement given as a reason in an argument.",
+   "o": [
+    "an argument",
+    "a premise indicator",
+    "a conclusion indicator",
+    "a premise"
+   ],
+   "a": 3,
+   "s": "a premise: a statement given as a reason in an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the difference between the truth of a statement and the logical form of an argument” describes which of the following?",
+   "o": [
+    "modus ponens",
+    "truth and validity",
+    "validity",
+    "cogency"
+   ],
+   "a": 1,
+   "s": "truth and validity: the difference between the truth of a statement and the logical form of an argument.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means presenting two options as the only ones when others exist?",
+   "o": [
+    "the straw man fallacy",
+    "false dilemma",
+    "appeal to authority",
+    "appeal to popularity"
+   ],
+   "a": 1,
+   "s": "false dilemma: presenting two options as the only ones when others exist.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “accepting a claim only because someone important said it”",
+   "o": [
+    "ad hominem",
+    "appeal to popularity",
+    "the straw man fallacy",
+    "appeal to authority"
+   ],
+   "a": 3,
+   "s": "appeal to authority: accepting a claim only because someone important said it.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an error in reasoning that makes an argument appear better than it is” describes which of the following?",
+   "o": [
+    "false dilemma",
+    "ad hominem",
+    "appeal to popularity",
+    "a fallacy"
+   ],
+   "a": 3,
+   "s": "a fallacy: an error in reasoning that makes an argument appear better than it is.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the diagramming of reasons and conclusions to show their structure?",
+   "o": [
+    "argument mapping",
+    "argument analysis",
+    "the burden of proof",
+    "evaluating evidence"
+   ],
+   "a": 0,
+   "s": "argument mapping: the diagramming of reasons and conclusions to show their structure.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “reading an argument in its strongest reasonable form before judging it” describes which of the following?",
+   "o": [
+    "argument analysis",
+    "an extended argument",
+    "charitable interpretation",
+    "evaluating evidence"
+   ],
+   "a": 2,
+   "s": "charitable interpretation: reading an argument in its strongest reasonable form before judging it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a statement of why something happened, which is not the same as proving that it did”",
+   "o": [
+    "a conditional statement",
+    "an argument",
+    "a premise indicator",
+    "an explanation"
+   ],
+   "a": 3,
+   "s": "an explanation: a statement of why something happened, which is not the same as proving that it did.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an argument in which the premises could be true while the conclusion is false” is the definition of",
+   "o": [
+    "cogency",
+    "truth and validity",
+    "validity",
+    "an invalid argument"
+   ],
+   "a": 3,
+   "s": "an invalid argument: an argument in which the premises could be true while the conclusion is false.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means concluding that one event caused another only because it came first?",
+   "o": [
+    "the straw man fallacy",
+    "false dilemma",
+    "ad hominem",
+    "post hoc fallacy"
+   ],
+   "a": 3,
+   "s": "post hoc fallacy: concluding that one event caused another only because it came first.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an argument in which the premises could be true while the conclusion is false”",
+   "o": [
+    "soundness",
+    "truth and validity",
+    "validity",
+    "an invalid argument"
+   ],
+   "a": 3,
+   "s": "an invalid argument: an argument in which the premises could be true while the conclusion is false.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the property of a strong inductive argument with true premises” is the definition of",
+   "o": [
+    "validity",
+    "cogency",
+    "soundness",
+    "truth and validity"
+   ],
+   "a": 1,
+   "s": "cogency: the property of a strong inductive argument with true premises.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a statement of why something happened, which is not the same as proving that it did” describes which of the following?",
+   "o": [
+    "an explanation",
+    "a conclusion indicator",
+    "a conditional statement",
+    "an argument"
+   ],
+   "a": 0,
+   "s": "an explanation: a statement of why something happened, which is not the same as proving that it did.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“judging the reliability and motive of whoever provides information” is the definition of",
+   "o": [
+    "critical thinking",
+    "source evaluation",
+    "a hasty generalisation",
+    "confirmation bias"
+   ],
+   "a": 1,
+   "s": "source evaluation: judging the reliability and motive of whoever provides information.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “reasoning that aims to guarantee the conclusion from the premises” describes which of the following?",
+   "o": [
+    "a statistical syllogism",
+    "a syllogism",
+    "deductive reasoning",
+    "generalisation in induction"
+   ],
+   "a": 2,
+   "s": "deductive reasoning: reasoning that aims to guarantee the conclusion from the premises.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the degree to which the premises make the conclusion probable.",
+   "o": [
+    "cogency",
+    "soundness",
+    "truth and validity",
+    "strength in an inductive argument"
+   ],
+   "a": 3,
+   "s": "strength in an inductive argument: the degree to which the premises make the conclusion probable.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the valid form that denies the consequent to deny the antecedent?",
+   "o": [
+    "modus tollens",
+    "strength in an inductive argument",
+    "truth and validity",
+    "cogency"
+   ],
+   "a": 0,
+   "s": "modus tollens: the valid form that denies the consequent to deny the antecedent.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means reading an argument in its strongest reasonable form before judging it?",
+   "o": [
+    "the burden of proof",
+    "charitable interpretation",
+    "a hidden assumption",
+    "argument analysis"
+   ],
+   "a": 1,
+   "s": "charitable interpretation: reading an argument in its strongest reasonable form before judging it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as presenting two options as the only ones when others exist.",
+   "o": [
+    "false dilemma",
+    "appeal to popularity",
+    "the straw man fallacy",
+    "begging the question"
+   ],
+   "a": 0,
+   "s": "false dilemma: presenting two options as the only ones when others exist.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the disciplined habit of judging claims by evidence and sound reasoning” describes which of the following?",
+   "o": [
+    "propaganda",
+    "reflective scepticism",
+    "critical thinking",
+    "confirmation bias"
+   ],
+   "a": 2,
+   "s": "critical thinking: the disciplined habit of judging claims by evidence and sound reasoning.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a statement given as a reason in an argument?",
+   "o": [
+    "an argument",
+    "an explanation",
+    "a conclusion indicator",
+    "a premise"
+   ],
+   "a": 3,
+   "s": "a premise: a statement given as a reason in an argument.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the move from observed cases to a claim about a whole group” is the definition of",
+   "o": [
+    "a statistical syllogism",
+    "deductive reasoning",
+    "a syllogism",
+    "generalisation in induction"
+   ],
+   "a": 3,
+   "s": "generalisation in induction: the move from observed cases to a claim about a whole group.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “misrepresenting an opponent's position in order to defeat it easily” describes which of the following?",
+   "o": [
+    "a fallacy",
+    "appeal to popularity",
+    "begging the question",
+    "the straw man fallacy"
+   ],
+   "a": 3,
+   "s": "the straw man fallacy: misrepresenting an opponent's position in order to defeat it easily.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means information spread to influence feeling and action rather than to inform?",
+   "o": [
+    "a hasty generalisation",
+    "propaganda",
+    "confirmation bias",
+    "source evaluation"
+   ],
+   "a": 1,
+   "s": "propaganda: information spread to influence feeling and action rather than to inform.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the work of setting out an argument's premises and conclusion clearly” describes which of the following?",
+   "o": [
+    "evaluating evidence",
+    "argument analysis",
+    "a hidden assumption",
+    "an extended argument"
+   ],
+   "a": 1,
+   "s": "argument analysis: the work of setting out an argument's premises and conclusion clearly.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an argument whose premises are themselves supported by further reasons.",
+   "o": [
+    "the burden of proof",
+    "an extended argument",
+    "argument analysis",
+    "charitable interpretation"
+   ],
+   "a": 1,
+   "s": "an extended argument: an argument whose premises are themselves supported by further reasons.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a deductive argument with two premises and a conclusion” describes which of the following?",
+   "o": [
+    "a syllogism",
+    "deductive reasoning",
+    "generalisation in induction",
+    "an analogy argument"
+   ],
+   "a": 0,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a case that shows a general claim to be false.",
+   "o": [
+    "deductive reasoning",
+    "a syllogism",
+    "generalisation in induction",
+    "counterexample"
+   ],
+   "a": 3,
+   "s": "counterexample: a case that shows a general claim to be false.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “reading an argument in its strongest reasonable form before judging it”",
+   "o": [
+    "an extended argument",
+    "argument mapping",
+    "argument analysis",
+    "charitable interpretation"
+   ],
+   "a": 3,
+   "s": "charitable interpretation: reading an argument in its strongest reasonable form before judging it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“drawing a broad conclusion from too few cases” is the definition of",
+   "o": [
+    "propaganda",
+    "reflective scepticism",
+    "critical thinking",
+    "a hasty generalisation"
+   ],
+   "a": 3,
+   "s": "a hasty generalisation: drawing a broad conclusion from too few cases.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "“attacking the person rather than answering the argument” is the definition of",
+   "o": [
+    "begging the question",
+    "a fallacy",
+    "appeal to popularity",
+    "ad hominem"
+   ],
+   "a": 3,
+   "s": "ad hominem: attacking the person rather than answering the argument.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the diagramming of reasons and conclusions to show their structure”",
+   "o": [
+    "a hidden assumption",
+    "charitable interpretation",
+    "argument mapping",
+    "the burden of proof"
+   ],
+   "a": 2,
+   "s": "argument mapping: the diagramming of reasons and conclusions to show their structure.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the statement that the premises are meant to support” is the definition of",
+   "o": [
+    "an argument",
+    "a conclusion indicator",
+    "an explanation",
+    "a conclusion"
+   ],
+   "a": 3,
+   "s": "a conclusion: the statement that the premises are meant to support.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “assuming in the premises what the argument is meant to prove” describes which of the following?",
+   "o": [
+    "a fallacy",
+    "appeal to popularity",
+    "begging the question",
+    "appeal to authority"
+   ],
+   "a": 2,
+   "s": "begging the question: assuming in the premises what the argument is meant to prove.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a reason left unstated but needed to make the argument work”",
+   "o": [
+    "a premise",
+    "an implicit premise",
+    "a conclusion",
+    "an explanation"
+   ],
+   "a": 1,
+   "s": "an implicit premise: a reason left unstated but needed to make the argument work.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a set of statements in which some are offered as reasons for another”",
+   "o": [
+    "a premise indicator",
+    "an explanation",
+    "a premise",
+    "an argument"
+   ],
+   "a": 3,
+   "s": "an argument: a set of statements in which some are offered as reasons for another.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the difference between the truth of a statement and the logical form of an argument.",
+   "o": [
+    "cogency",
+    "truth and validity",
+    "soundness",
+    "strength in an inductive argument"
+   ],
+   "a": 1,
+   "s": "truth and validity: the difference between the truth of a statement and the logical form of an argument.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the property of a deductive argument whose conclusion must follow if the premises are true?",
+   "o": [
+    "strength in an inductive argument",
+    "validity",
+    "soundness",
+    "an invalid argument"
+   ],
+   "a": 1,
+   "s": "validity: the property of a deductive argument whose conclusion must follow if the premises are true.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a word such as because or since that signals a reason is being given?",
+   "o": [
+    "a premise",
+    "a premise indicator",
+    "an argument",
+    "an explanation"
+   ],
+   "a": 1,
+   "s": "a premise indicator: a word such as because or since that signals a reason is being given.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a reason left unstated but needed to make the argument work?",
+   "o": [
+    "an argument",
+    "a premise",
+    "a conclusion",
+    "an implicit premise"
+   ],
+   "a": 3,
+   "s": "an implicit premise: a reason left unstated but needed to make the argument work.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a belief the argument depends on that has not been stated”",
+   "o": [
+    "argument mapping",
+    "an extended argument",
+    "charitable interpretation",
+    "a hidden assumption"
+   ],
+   "a": 3,
+   "s": "a hidden assumption: a belief the argument depends on that has not been stated.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the diagramming of reasons and conclusions to show their structure.",
+   "o": [
+    "the burden of proof",
+    "argument analysis",
+    "argument mapping",
+    "an extended argument"
+   ],
+   "a": 2,
+   "s": "argument mapping: the diagramming of reasons and conclusions to show their structure.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the tendency to notice only evidence that supports what one already believes”",
+   "o": [
+    "a hasty generalisation",
+    "source evaluation",
+    "critical thinking",
+    "confirmation bias"
+   ],
+   "a": 3,
+   "s": "confirmation bias: the tendency to notice only evidence that supports what one already believes.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "“reasoning that aims to guarantee the conclusion from the premises” is the definition of",
+   "o": [
+    "a statistical syllogism",
+    "generalisation in induction",
+    "a syllogism",
+    "deductive reasoning"
+   ],
+   "a": 3,
+   "s": "deductive reasoning: reasoning that aims to guarantee the conclusion from the premises.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a set of statements in which some are offered as reasons for another” describes which of the following?",
+   "o": [
+    "a conclusion",
+    "an argument",
+    "a conditional statement",
+    "a premise indicator"
+   ],
+   "a": 1,
+   "s": "an argument: a set of statements in which some are offered as reasons for another.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the valid form that affirms the antecedent to affirm the consequent” is the definition of",
+   "o": [
+    "strength in an inductive argument",
+    "an invalid argument",
+    "modus ponens",
+    "soundness"
+   ],
+   "a": 2,
+   "s": "modus ponens: the valid form that affirms the antecedent to affirm the consequent.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the valid form that denies the consequent to deny the antecedent.",
+   "o": [
+    "validity",
+    "modus tollens",
+    "an invalid argument",
+    "truth and validity"
+   ],
+   "a": 1,
+   "s": "modus tollens: the valid form that denies the consequent to deny the antecedent.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a statement of the form if P then Q?",
+   "o": [
+    "a conditional statement",
+    "a premise indicator",
+    "an explanation",
+    "an argument"
+   ],
+   "a": 0,
+   "s": "a conditional statement: a statement of the form if P then Q.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a judgement about what is good or right that is used without being admitted?",
+   "o": [
+    "a hasty generalisation",
+    "an unstated value judgement",
+    "source evaluation",
+    "propaganda"
+   ],
+   "a": 1,
+   "s": "an unstated value judgement: a judgement about what is good or right that is used without being admitted.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the statement that the premises are meant to support?",
+   "o": [
+    "a conclusion indicator",
+    "a conditional statement",
+    "a premise",
+    "a conclusion"
+   ],
+   "a": 3,
+   "s": "a conclusion: the statement that the premises are meant to support.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as choosing well when the available information is incomplete.",
+   "o": [
+    "decision making under uncertainty",
+    "confirmation bias",
+    "a hasty generalisation",
+    "source evaluation"
+   ],
+   "a": 0,
+   "s": "decision making under uncertainty: choosing well when the available information is incomplete.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a case that shows a general claim to be false” is the definition of",
+   "o": [
+    "inductive reasoning",
+    "a syllogism",
+    "counterexample",
+    "deductive reasoning"
+   ],
+   "a": 2,
+   "s": "counterexample: a case that shows a general claim to be false.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an argument whose premises are themselves supported by further reasons”",
+   "o": [
+    "evaluating evidence",
+    "charitable interpretation",
+    "argument analysis",
+    "an extended argument"
+   ],
+   "a": 3,
+   "s": "an extended argument: an argument whose premises are themselves supported by further reasons.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “reasoning that makes the conclusion probable rather than certain” describes which of the following?",
+   "o": [
+    "inference to the best explanation",
+    "inductive reasoning",
+    "a statistical syllogism",
+    "a syllogism"
+   ],
+   "a": 1,
+   "s": "inductive reasoning: reasoning that makes the conclusion probable rather than certain.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the move from observed cases to a claim about a whole group” describes which of the following?",
+   "o": [
+    "generalisation in induction",
+    "deductive reasoning",
+    "an analogy argument",
+    "a statistical syllogism"
+   ],
+   "a": 0,
+   "s": "generalisation in induction: the move from observed cases to a claim about a whole group.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the duty of the person making a claim to support it?",
+   "o": [
+    "an extended argument",
+    "the burden of proof",
+    "argument mapping",
+    "argument analysis"
+   ],
+   "a": 1,
+   "s": "the burden of proof: the duty of the person making a claim to support it.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “accepting a claim only because someone important said it” describes which of the following?",
+   "o": [
+    "the straw man fallacy",
+    "ad hominem",
+    "appeal to authority",
+    "appeal to popularity"
+   ],
+   "a": 2,
+   "s": "appeal to authority: accepting a claim only because someone important said it.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“reasoning from the similarity of two cases to a further similarity” is the definition of",
+   "o": [
+    "an analogy argument",
+    "generalisation in induction",
+    "inference to the best explanation",
+    "inductive reasoning"
+   ],
+   "a": 0,
+   "s": "an analogy argument: reasoning from the similarity of two cases to a further similarity.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means drawing a broad conclusion from too few cases?",
+   "o": [
+    "a hasty generalisation",
+    "confirmation bias",
+    "propaganda",
+    "source evaluation"
+   ],
+   "a": 0,
+   "s": "a hasty generalisation: drawing a broad conclusion from too few cases.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “judging whether the information offered is relevant, sufficient and reliable” describes which of the following?",
+   "o": [
+    "a hidden assumption",
+    "argument analysis",
+    "an extended argument",
+    "evaluating evidence"
+   ],
+   "a": 3,
+   "s": "evaluating evidence: judging whether the information offered is relevant, sufficient and reliable.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“claiming that one step must lead to an extreme consequence without evidence” is the definition of",
+   "o": [
+    "a fallacy",
+    "appeal to popularity",
+    "appeal to authority",
+    "slippery slope"
+   ],
+   "a": 3,
+   "s": "slippery slope: claiming that one step must lead to an extreme consequence without evidence.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as attacking the person rather than answering the argument.",
+   "o": [
+    "appeal to authority",
+    "ad hominem",
+    "begging the question",
+    "false dilemma"
+   ],
+   "a": 1,
+   "s": "ad hominem: attacking the person rather than answering the argument.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a case that shows a general claim to be false”",
+   "o": [
+    "counterexample",
+    "generalisation in induction",
+    "deductive reasoning",
+    "a syllogism"
+   ],
+   "a": 0,
+   "s": "counterexample: a case that shows a general claim to be false.",
+   "t": "Deductive and inductive reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a belief the argument depends on that has not been stated.",
+   "o": [
+    "an extended argument",
+    "evaluating evidence",
+    "argument mapping",
+    "a hidden assumption"
+   ],
+   "a": 3,
+   "s": "a hidden assumption: a belief the argument depends on that has not been stated.",
+   "t": "Analysing and evaluating arguments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an error in reasoning that makes an argument appear better than it is”",
+   "o": [
+    "false dilemma",
+    "a fallacy",
+    "appeal to authority",
+    "the straw man fallacy"
+   ],
+   "a": 1,
+   "s": "a fallacy: an error in reasoning that makes an argument appear better than it is.",
+   "t": "Common fallacies of reasoning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as judging the reliability and motive of whoever provides information.",
+   "o": [
+    "source evaluation",
+    "a hasty generalisation",
+    "an unstated value judgement",
+    "confirmation bias"
+   ],
+   "a": 0,
+   "s": "source evaluation: judging the reliability and motive of whoever provides information.",
+   "t": "Critical thinking in everyday life",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the valid form that denies the consequent to deny the antecedent” is the definition of",
+   "o": [
+    "cogency",
+    "strength in an inductive argument",
+    "truth and validity",
+    "modus tollens"
+   ],
+   "a": 3,
+   "s": "modus tollens: the valid form that denies the consequent to deny the antecedent.",
+   "t": "Validity and soundness",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a word such as because or since that signals a reason is being given” is the definition of",
+   "o": [
+    "a premise indicator",
+    "an explanation",
+    "a conclusion",
+    "an argument"
+   ],
+   "a": 0,
+   "s": "a premise indicator: a word such as because or since that signals a reason is being given.",
+   "t": "Arguments, premises and conclusions",
+   "d": "very difficult"
+  }
+ ]
+}
