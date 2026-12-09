@@ -1,0 +1,4181 @@
+{
+ "code": "PHL 101",
+ "title": "Introduction to Philosophy",
+ "count": 320,
+ "tiers": {
+  "simple": 80,
+  "medium": 80,
+  "difficult": 80,
+  "very difficult": 80
+ },
+ "topics": [
+  "Meaning and branches of philosophy",
+  "Philosophy and other disciplines",
+  "The nature of philosophical questions",
+  "Logic as a tool of philosophy",
+  "Metaphysics and ontology",
+  "Philosophy in the African context"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines universals.",
+   "o": [
+    "a most general class under which things are grouped in thought and language",
+    "the branch of metaphysics that studies being and what exists",
+    "qualities or properties that many particular things share",
+    "the capacity to choose and act without being wholly determined by prior causes"
+   ],
+   "a": 2,
+   "s": "universals: qualities or properties that many particular things share. The other options describe ontology, free will, a category.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Logic as a tool of philosophy, an argument refers to",
+   "o": [
+    "a deductive argument with two premises and a conclusion sharing three terms",
+    "the statement that an argument seeks to establish",
+    "the property of a valid argument whose premises are in fact true",
+    "a set of statements in which some are offered as support for another"
+   ],
+   "a": 3,
+   "s": "an argument: a set of statements in which some are offered as support for another. The other options describe soundness, a syllogism, a conclusion.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The nature of philosophical questions, speculative inquiry refers to",
+   "o": [
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality",
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "a question about what ought to be rather than what is",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone"
+   ],
+   "a": 0,
+   "s": "speculative inquiry: reasoning that goes beyond what can be directly observed to propose accounts of reality. The other options describe a paradox, a normative question, a philosophical question.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "the relationship between philosophy and science is best described as",
+   "o": [
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values"
+   ],
+   "a": 2,
+   "s": "the relationship between philosophy and science: philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world. The other options describe philosophy of religion, philosophy and common sense, philosophy.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "philosophy, as used in engineering drawing, means",
+   "o": [
+    "the branch of philosophy that studies the nature, sources and limits of knowledge",
+    "the branch of philosophy that studies beauty, art and taste",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies the nature of reality and existence"
+   ],
+   "a": 2,
+   "s": "philosophy: the rational and critical inquiry into the fundamental nature of reality, knowledge and values. The other options describe epistemology, aesthetics, metaphysics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines ubuntu.",
+   "o": [
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the critical and systematic reflection of Africans on reality, knowledge and values",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the southern African idea that a person is a person through other persons"
+   ],
+   "a": 3,
+   "s": "ubuntu: the southern African idea that a person is a person through other persons. The other options describe African philosophy, oral tradition as a source of philosophy, African metaphysics.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The nature of philosophical questions, conceptual analysis refers to",
+   "o": [
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality",
+    "the clarification of the meaning of concepts by examining their use and logical relations",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone"
+   ],
+   "a": 2,
+   "s": "conceptual analysis: the clarification of the meaning of concepts by examining their use and logical relations. The other options describe speculative inquiry, scepticism, a philosophical question.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes ethnophilosophy?",
+   "o": [
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities",
+    "the critical and systematic reflection of Africans on reality, knowledge and values"
+   ],
+   "a": 0,
+   "s": "ethnophilosophy: the reconstruction of a people's world view from their myths, proverbs and traditions. The other options describe African metaphysics, African philosophy, sage philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Philosophy and other disciplines, philosophy of law refers to",
+   "o": [
+    "the study of the nature, grounds and limits of law",
+    "the study of the aims, nature and justification of education",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world"
+   ],
+   "a": 0,
+   "s": "philosophy of law: the study of the nature, grounds and limits of law. The other options describe the relationship between philosophy and science, philosophy and common sense, philosophy of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Metaphysics and ontology, ontology refers to",
+   "o": [
+    "qualities or properties that many particular things share",
+    "the relation in which one event brings about another",
+    "the branch of metaphysics that studies being and what exists",
+    "the view that every event is caused and so could not have happened otherwise"
+   ],
+   "a": 2,
+   "s": "ontology: the branch of metaphysics that studies being and what exists. The other options describe universals, determinism, causality.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "sage philosophy, as used in engineering drawing, means",
+   "o": [
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities"
+   ],
+   "a": 3,
+   "s": "sage philosophy: the philosophical thought found in the critical reflections of wise individuals in African communities. The other options describe ethnophilosophy, oral tradition as a source of philosophy, African metaphysics.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Philosophy and other disciplines, philosophy and common sense refers to",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "the study of the nature, grounds and limits of law",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life"
+   ],
+   "a": 3,
+   "s": "philosophy and common sense: the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life. The other options describe philosophy of law, philosophy, philosophy of religion.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "African philosophy, as used in engineering drawing, means",
+   "o": [
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the critical and systematic reflection of Africans on reality, knowledge and values",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought"
+   ],
+   "a": 2,
+   "s": "African philosophy: the critical and systematic reflection of Africans on reality, knowledge and values. The other options describe African metaphysics, ethnophilosophy, oral tradition as a source of philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "philosophy of education, as used in engineering drawing, means",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the study of the aims, nature and justification of education",
+    "the inquiry into the nature of art, beauty and aesthetic judgement"
+   ],
+   "a": 2,
+   "s": "philosophy of education: the study of the aims, nature and justification of education. The other options describe philosophy and common sense, philosophy of art, philosophy.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "validity, as used in engineering drawing, means",
+   "o": [
+    "a set of statements in which some are offered as support for another",
+    "an error in reasoning that makes an argument appear stronger than it is",
+    "the property of an argument whose conclusion must follow if its premises are true",
+    "a deductive argument with two premises and a conclusion sharing three terms"
+   ],
+   "a": 2,
+   "s": "validity: the property of an argument whose conclusion must follow if its premises are true. The other options describe a syllogism, an argument, a fallacy.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines ethics.",
+   "o": [
+    "the branch of philosophy that studies right and wrong conduct and the good life",
+    "the branch of philosophy that studies correct reasoning and valid inference",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies beauty, art and taste"
+   ],
+   "a": 0,
+   "s": "ethics: the branch of philosophy that studies right and wrong conduct and the good life. The other options describe philosophy, logic, aesthetics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "philosophy of education is best described as",
+   "o": [
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the study of the aims, nature and justification of education",
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world",
+    "the study of the nature, grounds and limits of law"
+   ],
+   "a": 1,
+   "s": "philosophy of education: the study of the aims, nature and justification of education. The other options describe the relationship between philosophy and science, philosophy and common sense, philosophy of law.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "scepticism, as used in engineering drawing, means",
+   "o": [
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "a question about what ought to be rather than what is",
+    "the clarification of the meaning of concepts by examining their use and logical relations"
+   ],
+   "a": 1,
+   "s": "scepticism: the position that knowledge is impossible or that every claim must be doubted. The other options describe conceptual analysis, a paradox, a normative question.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Metaphysics and ontology, determinism refers to",
+   "o": [
+    "that which exists in itself and supports properties",
+    "the view that every event is caused and so could not have happened otherwise",
+    "the branch of metaphysics that studies being and what exists",
+    "a most general class under which things are grouped in thought and language"
+   ],
+   "a": 1,
+   "s": "determinism: the view that every event is caused and so could not have happened otherwise. The other options describe a substance, ontology, a category.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes African philosophy?",
+   "o": [
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the African social outlook that places the community at the centre of human life",
+    "the critical and systematic reflection of Africans on reality, knowledge and values"
+   ],
+   "a": 3,
+   "s": "African philosophy: the critical and systematic reflection of Africans on reality, knowledge and values. The other options describe oral tradition as a source of philosophy, ethnophilosophy, communalism.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains sage philosophy.",
+   "o": [
+    "the African social outlook that places the community at the centre of human life",
+    "the critical and systematic reflection of Africans on reality, knowledge and values",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought"
+   ],
+   "a": 2,
+   "s": "sage philosophy: the philosophical thought found in the critical reflections of wise individuals in African communities. The other options describe communalism, oral tradition as a source of philosophy, African philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "validity is best described as",
+   "o": [
+    "the statement that an argument seeks to establish",
+    "a deductive argument with two premises and a conclusion sharing three terms",
+    "the property of an argument whose conclusion must follow if its premises are true",
+    "a set of statements in which some are offered as support for another"
+   ],
+   "a": 2,
+   "s": "validity: the property of an argument whose conclusion must follow if its premises are true. The other options describe a conclusion, a syllogism, an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes African metaphysics?",
+   "o": [
+    "the critical and systematic reflection of Africans on reality, knowledge and values",
+    "the southern African idea that a person is a person through other persons",
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities"
+   ],
+   "a": 2,
+   "s": "African metaphysics: the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked. The other options describe African philosophy, ubuntu, sage philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "oral tradition as a source of philosophy is best described as",
+   "o": [
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the southern African idea that a person is a person through other persons"
+   ],
+   "a": 2,
+   "s": "oral tradition as a source of philosophy: the use of proverbs, folktales and songs as evidence of a people's reflective thought. The other options describe ubuntu, ethnophilosophy, sage philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes axiology?",
+   "o": [
+    "the branch of philosophy that studies beauty, art and taste",
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies right and wrong conduct and the good life"
+   ],
+   "a": 2,
+   "s": "axiology: the branch of philosophy that studies values in general. The other options describe ethics, aesthetics, metaphysics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and branches of philosophy, philosophy refers to",
+   "o": [
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies the nature, sources and limits of knowledge",
+    "the branch of philosophy that studies beauty, art and taste",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values"
+   ],
+   "a": 3,
+   "s": "philosophy: the rational and critical inquiry into the fundamental nature of reality, knowledge and values. The other options describe aesthetics, epistemology, metaphysics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "a category, as used in engineering drawing, means",
+   "o": [
+    "the view that every event is caused and so could not have happened otherwise",
+    "a most general class under which things are grouped in thought and language",
+    "qualities or properties that many particular things share",
+    "the capacity to choose and act without being wholly determined by prior causes"
+   ],
+   "a": 1,
+   "s": "a category: a most general class under which things are grouped in thought and language. The other options describe free will, universals, determinism.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes sage philosophy?",
+   "o": [
+    "the southern African idea that a person is a person through other persons",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities",
+    "the African social outlook that places the community at the centre of human life",
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked"
+   ],
+   "a": 1,
+   "s": "sage philosophy: the philosophical thought found in the critical reflections of wise individuals in African communities. The other options describe communalism, African metaphysics, ubuntu.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines epistemology.",
+   "o": [
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies the nature, sources and limits of knowledge",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies correct reasoning and valid inference"
+   ],
+   "a": 1,
+   "s": "epistemology: the branch of philosophy that studies the nature, sources and limits of knowledge. The other options describe philosophy, logic, metaphysics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a normative question.",
+   "o": [
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone",
+    "a question about what ought to be rather than what is",
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality"
+   ],
+   "a": 2,
+   "s": "a normative question: a question about what ought to be rather than what is. The other options describe scepticism, a philosophical question, speculative inquiry.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The nature of philosophical questions, a normative question refers to",
+   "o": [
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality",
+    "a question about what ought to be rather than what is",
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "the position that knowledge is impossible or that every claim must be doubted"
+   ],
+   "a": 1,
+   "s": "a normative question: a question about what ought to be rather than what is. The other options describe speculative inquiry, scepticism, a paradox.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes validity?",
+   "o": [
+    "the property of an argument whose conclusion must follow if its premises are true",
+    "the statement that an argument seeks to establish",
+    "an error in reasoning that makes an argument appear stronger than it is",
+    "a set of statements in which some are offered as support for another"
+   ],
+   "a": 0,
+   "s": "validity: the property of an argument whose conclusion must follow if its premises are true. The other options describe a fallacy, an argument, a conclusion.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes philosophy and common sense?",
+   "o": [
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world",
+    "the inquiry into the nature of art, beauty and aesthetic judgement",
+    "the study of the aims, nature and justification of education",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life"
+   ],
+   "a": 3,
+   "s": "philosophy and common sense: the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life. The other options describe the relationship between philosophy and science, philosophy of education, philosophy of art.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Metaphysics and ontology, universals refers to",
+   "o": [
+    "qualities or properties that many particular things share",
+    "the view that every event is caused and so could not have happened otherwise",
+    "a most general class under which things are grouped in thought and language",
+    "the relation in which one event brings about another"
+   ],
+   "a": 0,
+   "s": "universals: qualities or properties that many particular things share. The other options describe a category, causality, determinism.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "communalism is best described as",
+   "o": [
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the southern African idea that a person is a person through other persons",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the African social outlook that places the community at the centre of human life"
+   ],
+   "a": 3,
+   "s": "communalism: the African social outlook that places the community at the centre of human life. The other options describe oral tradition as a source of philosophy, ethnophilosophy, ubuntu.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines scepticism.",
+   "o": [
+    "a question about what ought to be rather than what is",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone"
+   ],
+   "a": 2,
+   "s": "scepticism: the position that knowledge is impossible or that every claim must be doubted. The other options describe a philosophical question, a normative question, philosophy.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "scepticism is best described as",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality",
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "the clarification of the meaning of concepts by examining their use and logical relations"
+   ],
+   "a": 2,
+   "s": "scepticism: the position that knowledge is impossible or that every claim must be doubted. The other options describe conceptual analysis, philosophy, speculative inquiry.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains free will.",
+   "o": [
+    "the capacity to choose and act without being wholly determined by prior causes",
+    "that which exists in itself and supports properties",
+    "a most general class under which things are grouped in thought and language",
+    "qualities or properties that many particular things share"
+   ],
+   "a": 0,
+   "s": "free will: the capacity to choose and act without being wholly determined by prior causes. The other options describe universals, a substance, a category.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a syllogism.",
+   "o": [
+    "a deductive argument with two premises and a conclusion sharing three terms",
+    "the statement that an argument seeks to establish",
+    "a set of statements in which some are offered as support for another",
+    "a statement offered as evidence or reason in an argument"
+   ],
+   "a": 0,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion sharing three terms. The other options describe an argument, a premise, a conclusion.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes ontology?",
+   "o": [
+    "the relation in which one event brings about another",
+    "that which exists in itself and supports properties",
+    "the capacity to choose and act without being wholly determined by prior causes",
+    "the branch of metaphysics that studies being and what exists"
+   ],
+   "a": 3,
+   "s": "ontology: the branch of metaphysics that studies being and what exists. The other options describe free will, causality, a substance.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "speculative inquiry, as used in engineering drawing, means",
+   "o": [
+    "the clarification of the meaning of concepts by examining their use and logical relations",
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "a question about what ought to be rather than what is",
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality"
+   ],
+   "a": 3,
+   "s": "speculative inquiry: reasoning that goes beyond what can be directly observed to propose accounts of reality. The other options describe scepticism, conceptual analysis, a normative question.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Logic as a tool of philosophy, a conclusion refers to",
+   "o": [
+    "the statement that an argument seeks to establish",
+    "a statement offered as evidence or reason in an argument",
+    "a set of statements in which some are offered as support for another",
+    "a deductive argument with two premises and a conclusion sharing three terms"
+   ],
+   "a": 0,
+   "s": "a conclusion: the statement that an argument seeks to establish. The other options describe a premise, a syllogism, an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "conceptual analysis, as used in engineering drawing, means",
+   "o": [
+    "a question about what ought to be rather than what is",
+    "the clarification of the meaning of concepts by examining their use and logical relations",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone"
+   ],
+   "a": 1,
+   "s": "conceptual analysis: the clarification of the meaning of concepts by examining their use and logical relations. The other options describe a philosophical question, philosophy, a normative question.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a syllogism?",
+   "o": [
+    "a set of statements in which some are offered as support for another",
+    "an error in reasoning that makes an argument appear stronger than it is",
+    "a deductive argument with two premises and a conclusion sharing three terms",
+    "the statement that an argument seeks to establish"
+   ],
+   "a": 2,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion sharing three terms. The other options describe an argument, a fallacy, a conclusion.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a conclusion?",
+   "o": [
+    "the property of a valid argument whose premises are in fact true",
+    "an error in reasoning that makes an argument appear stronger than it is",
+    "the statement that an argument seeks to establish",
+    "a set of statements in which some are offered as support for another"
+   ],
+   "a": 2,
+   "s": "a conclusion: the statement that an argument seeks to establish. The other options describe an argument, a fallacy, soundness.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "logic, as used in engineering drawing, means",
+   "o": [
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies correct reasoning and valid inference",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies beauty, art and taste"
+   ],
+   "a": 1,
+   "s": "logic: the branch of philosophy that studies correct reasoning and valid inference. The other options describe axiology, philosophy, aesthetics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "ontology, as used in engineering drawing, means",
+   "o": [
+    "qualities or properties that many particular things share",
+    "the view that every event is caused and so could not have happened otherwise",
+    "a most general class under which things are grouped in thought and language",
+    "the branch of metaphysics that studies being and what exists"
+   ],
+   "a": 3,
+   "s": "ontology: the branch of metaphysics that studies being and what exists. The other options describe a category, determinism, universals.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines determinism.",
+   "o": [
+    "qualities or properties that many particular things share",
+    "that which exists in itself and supports properties",
+    "the view that every event is caused and so could not have happened otherwise",
+    "the capacity to choose and act without being wholly determined by prior causes"
+   ],
+   "a": 2,
+   "s": "determinism: the view that every event is caused and so could not have happened otherwise. The other options describe universals, a substance, free will.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Philosophy and other disciplines, the relationship between philosophy and science refers to",
+   "o": [
+    "the inquiry into the nature of art, beauty and aesthetic judgement",
+    "the study of the aims, nature and justification of education",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world"
+   ],
+   "a": 3,
+   "s": "the relationship between philosophy and science: philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world. The other options describe philosophy, philosophy of art, philosophy of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and branches of philosophy, aesthetics refers to",
+   "o": [
+    "the branch of philosophy that studies beauty, art and taste",
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies the nature, sources and limits of knowledge"
+   ],
+   "a": 0,
+   "s": "aesthetics: the branch of philosophy that studies beauty, art and taste. The other options describe metaphysics, philosophy, epistemology.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "conceptual analysis is best described as",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the clarification of the meaning of concepts by examining their use and logical relations",
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "a question about what ought to be rather than what is"
+   ],
+   "a": 1,
+   "s": "conceptual analysis: the clarification of the meaning of concepts by examining their use and logical relations. The other options describe a paradox, a normative question, philosophy.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "a substance is best described as",
+   "o": [
+    "the view that every event is caused and so could not have happened otherwise",
+    "qualities or properties that many particular things share",
+    "that which exists in itself and supports properties",
+    "the relation in which one event brings about another"
+   ],
+   "a": 2,
+   "s": "a substance: that which exists in itself and supports properties. The other options describe causality, determinism, universals.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "a philosophical question, as used in engineering drawing, means",
+   "o": [
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "the clarification of the meaning of concepts by examining their use and logical relations",
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone"
+   ],
+   "a": 3,
+   "s": "a philosophical question: a question about meaning, justification or fundamental nature that cannot be settled by observation alone. The other options describe scepticism, conceptual analysis, a paradox.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains oral tradition as a source of philosophy.",
+   "o": [
+    "the southern African idea that a person is a person through other persons",
+    "the critical and systematic reflection of Africans on reality, knowledge and values",
+    "the African social outlook that places the community at the centre of human life",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought"
+   ],
+   "a": 3,
+   "s": "oral tradition as a source of philosophy: the use of proverbs, folktales and songs as evidence of a people's reflective thought. The other options describe African philosophy, communalism, ubuntu.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "epistemology is best described as",
+   "o": [
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies correct reasoning and valid inference",
+    "the branch of philosophy that studies the nature, sources and limits of knowledge",
+    "the branch of philosophy that studies right and wrong conduct and the good life"
+   ],
+   "a": 2,
+   "s": "epistemology: the branch of philosophy that studies the nature, sources and limits of knowledge. The other options describe axiology, logic, ethics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Philosophy in the African context, African metaphysics refers to",
+   "o": [
+    "the southern African idea that a person is a person through other persons",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the reconstruction of a people's world view from their myths, proverbs and traditions"
+   ],
+   "a": 2,
+   "s": "African metaphysics: the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked. The other options describe oral tradition as a source of philosophy, ethnophilosophy, ubuntu.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "a fallacy, as used in engineering drawing, means",
+   "o": [
+    "the property of a valid argument whose premises are in fact true",
+    "a statement offered as evidence or reason in an argument",
+    "an error in reasoning that makes an argument appear stronger than it is",
+    "a deductive argument with two premises and a conclusion sharing three terms"
+   ],
+   "a": 2,
+   "s": "a fallacy: an error in reasoning that makes an argument appear stronger than it is. The other options describe a premise, a syllogism, soundness.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a category.",
+   "o": [
+    "the capacity to choose and act without being wholly determined by prior causes",
+    "the view that every event is caused and so could not have happened otherwise",
+    "the branch of metaphysics that studies being and what exists",
+    "a most general class under which things are grouped in thought and language"
+   ],
+   "a": 3,
+   "s": "a category: a most general class under which things are grouped in thought and language. The other options describe ontology, determinism, free will.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "epistemology, as used in engineering drawing, means",
+   "o": [
+    "the branch of philosophy that studies beauty, art and taste",
+    "the branch of philosophy that studies the nature, sources and limits of knowledge",
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values"
+   ],
+   "a": 1,
+   "s": "epistemology: the branch of philosophy that studies the nature, sources and limits of knowledge. The other options describe philosophy, metaphysics, aesthetics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the relationship between philosophy and science?",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world"
+   ],
+   "a": 3,
+   "s": "the relationship between philosophy and science: philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world. The other options describe philosophy, philosophy of religion, philosophy and common sense.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Metaphysics and ontology, causality refers to",
+   "o": [
+    "the view that every event is caused and so could not have happened otherwise",
+    "the relation in which one event brings about another",
+    "a most general class under which things are grouped in thought and language",
+    "the branch of metaphysics that studies being and what exists"
+   ],
+   "a": 1,
+   "s": "causality: the relation in which one event brings about another. The other options describe a category, determinism, ontology.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes metaphysics?",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies correct reasoning and valid inference",
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies the nature of reality and existence"
+   ],
+   "a": 3,
+   "s": "metaphysics: the branch of philosophy that studies the nature of reality and existence. The other options describe logic, axiology, philosophy.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains logic.",
+   "o": [
+    "the branch of philosophy that studies correct reasoning and valid inference",
+    "the branch of philosophy that studies beauty, art and taste",
+    "the branch of philosophy that studies values in general",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values"
+   ],
+   "a": 0,
+   "s": "logic: the branch of philosophy that studies correct reasoning and valid inference. The other options describe aesthetics, axiology, philosophy.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains philosophy of education.",
+   "o": [
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the study of the aims, nature and justification of education",
+    "the study of the nature, grounds and limits of law"
+   ],
+   "a": 2,
+   "s": "philosophy of education: the study of the aims, nature and justification of education. The other options describe philosophy of religion, philosophy and common sense, philosophy of law.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Philosophy and other disciplines, philosophy of art refers to",
+   "o": [
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the inquiry into the nature of art, beauty and aesthetic judgement"
+   ],
+   "a": 3,
+   "s": "philosophy of art: the inquiry into the nature of art, beauty and aesthetic judgement. The other options describe philosophy and common sense, philosophy, philosophy of religion.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "philosophy of law, as used in engineering drawing, means",
+   "o": [
+    "the study of the nature, grounds and limits of law",
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world",
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life"
+   ],
+   "a": 0,
+   "s": "philosophy of law: the study of the nature, grounds and limits of law. The other options describe philosophy and common sense, the relationship between philosophy and science, philosophy of religion.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a philosophical question.",
+   "o": [
+    "the clarification of the meaning of concepts by examining their use and logical relations",
+    "a question about what ought to be rather than what is",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone",
+    "a set of apparently acceptable statements that together produce a contradiction"
+   ],
+   "a": 2,
+   "s": "a philosophical question: a question about meaning, justification or fundamental nature that cannot be settled by observation alone. The other options describe a paradox, conceptual analysis, a normative question.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Metaphysics and ontology, a category refers to",
+   "o": [
+    "qualities or properties that many particular things share",
+    "a most general class under which things are grouped in thought and language",
+    "the capacity to choose and act without being wholly determined by prior causes",
+    "the branch of metaphysics that studies being and what exists"
+   ],
+   "a": 1,
+   "s": "a category: a most general class under which things are grouped in thought and language. The other options describe ontology, universals, free will.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a conclusion.",
+   "o": [
+    "the statement that an argument seeks to establish",
+    "a set of statements in which some are offered as support for another",
+    "a statement offered as evidence or reason in an argument",
+    "an error in reasoning that makes an argument appear stronger than it is"
+   ],
+   "a": 0,
+   "s": "a conclusion: the statement that an argument seeks to establish. The other options describe a fallacy, an argument, a premise.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a fallacy?",
+   "o": [
+    "a statement offered as evidence or reason in an argument",
+    "the statement that an argument seeks to establish",
+    "a set of statements in which some are offered as support for another",
+    "an error in reasoning that makes an argument appear stronger than it is"
+   ],
+   "a": 3,
+   "s": "a fallacy: an error in reasoning that makes an argument appear stronger than it is. The other options describe a conclusion, a premise, an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and branches of philosophy, ethics refers to",
+   "o": [
+    "the branch of philosophy that studies right and wrong conduct and the good life",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies the nature of reality and existence"
+   ],
+   "a": 0,
+   "s": "ethics: the branch of philosophy that studies right and wrong conduct and the good life. The other options describe philosophy, metaphysics, axiology.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "metaphysics, as used in engineering drawing, means",
+   "o": [
+    "the branch of philosophy that studies beauty, art and taste",
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies correct reasoning and valid inference",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values"
+   ],
+   "a": 1,
+   "s": "metaphysics: the branch of philosophy that studies the nature of reality and existence. The other options describe philosophy, aesthetics, logic.",
+   "t": "Meaning and branches of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Philosophy in the African context, ubuntu refers to",
+   "o": [
+    "the critical and systematic reflection of Africans on reality, knowledge and values",
+    "the southern African idea that a person is a person through other persons",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought"
+   ],
+   "a": 1,
+   "s": "ubuntu: the southern African idea that a person is a person through other persons. The other options describe African philosophy, oral tradition as a source of philosophy, sage philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "speculative inquiry is best described as",
+   "o": [
+    "the clarification of the meaning of concepts by examining their use and logical relations",
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality",
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "the position that knowledge is impossible or that every claim must be doubted"
+   ],
+   "a": 1,
+   "s": "speculative inquiry: reasoning that goes beyond what can be directly observed to propose accounts of reality. The other options describe scepticism, conceptual analysis, a paradox.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Metaphysics and ontology, free will refers to",
+   "o": [
+    "that which exists in itself and supports properties",
+    "the capacity to choose and act without being wholly determined by prior causes",
+    "the relation in which one event brings about another",
+    "the branch of metaphysics that studies being and what exists"
+   ],
+   "a": 1,
+   "s": "free will: the capacity to choose and act without being wholly determined by prior causes. The other options describe a substance, ontology, causality.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a premise.",
+   "o": [
+    "a deductive argument with two premises and a conclusion sharing three terms",
+    "a set of statements in which some are offered as support for another",
+    "a statement offered as evidence or reason in an argument",
+    "an error in reasoning that makes an argument appear stronger than it is"
+   ],
+   "a": 2,
+   "s": "a premise: a statement offered as evidence or reason in an argument. The other options describe an argument, a fallacy, a syllogism.",
+   "t": "Logic as a tool of philosophy",
+   "d": "simple"
+  },
+  {
+   "q": "a philosophical question is best described as",
+   "o": [
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone",
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "a question about what ought to be rather than what is",
+    "a set of apparently acceptable statements that together produce a contradiction"
+   ],
+   "a": 0,
+   "s": "a philosophical question: a question about meaning, justification or fundamental nature that cannot be settled by observation alone. The other options describe a normative question, scepticism, a paradox.",
+   "t": "The nature of philosophical questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Philosophy in the African context, ethnophilosophy refers to",
+   "o": [
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the African social outlook that places the community at the centre of human life",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked"
+   ],
+   "a": 0,
+   "s": "ethnophilosophy: the reconstruction of a people's world view from their myths, proverbs and traditions. The other options describe oral tradition as a source of philosophy, communalism, African metaphysics.",
+   "t": "Philosophy in the African context",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains philosophy of art.",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the inquiry into the nature of art, beauty and aesthetic judgement"
+   ],
+   "a": 3,
+   "s": "philosophy of art: the inquiry into the nature of art, beauty and aesthetic judgement. The other options describe philosophy of religion, philosophy and common sense, philosophy.",
+   "t": "Philosophy and other disciplines",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a substance.",
+   "o": [
+    "the branch of metaphysics that studies being and what exists",
+    "that which exists in itself and supports properties",
+    "the view that every event is caused and so could not have happened otherwise",
+    "the relation in which one event brings about another"
+   ],
+   "a": 1,
+   "s": "a substance: that which exists in itself and supports properties. The other options describe causality, determinism, ontology.",
+   "t": "Metaphysics and ontology",
+   "d": "simple"
+  },
+  {
+   "q": "free will is best described as",
+   "o": [
+    "that which exists in itself and supports properties",
+    "the relation in which one event brings about another",
+    "qualities or properties that many particular things share",
+    "the capacity to choose and act without being wholly determined by prior causes"
+   ],
+   "a": 3,
+   "s": "free will: the capacity to choose and act without being wholly determined by prior causes. The other options describe a substance, universals, causality.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains philosophy and common sense.",
+   "o": [
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world",
+    "the study of the nature, grounds and limits of law"
+   ],
+   "a": 0,
+   "s": "philosophy and common sense: the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life. The other options describe the relationship between philosophy and science, philosophy of law, philosophy of religion.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a syllogism.",
+   "o": [
+    "the property of a valid argument whose premises are in fact true",
+    "a statement offered as evidence or reason in an argument",
+    "a deductive argument with two premises and a conclusion sharing three terms",
+    "a set of statements in which some are offered as support for another"
+   ],
+   "a": 2,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion sharing three terms. The other options describe an argument, a premise, soundness.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "universals is best described as",
+   "o": [
+    "a most general class under which things are grouped in thought and language",
+    "qualities or properties that many particular things share",
+    "that which exists in itself and supports properties",
+    "the branch of metaphysics that studies being and what exists"
+   ],
+   "a": 1,
+   "s": "universals: qualities or properties that many particular things share. The other options describe a category, ontology, a substance.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains metaphysics.",
+   "o": [
+    "the branch of philosophy that studies right and wrong conduct and the good life",
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies correct reasoning and valid inference"
+   ],
+   "a": 2,
+   "s": "metaphysics: the branch of philosophy that studies the nature of reality and existence. The other options describe ethics, axiology, logic.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a paradox.",
+   "o": [
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone",
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality"
+   ],
+   "a": 1,
+   "s": "a paradox: a set of apparently acceptable statements that together produce a contradiction. The other options describe speculative inquiry, a philosophical question, scepticism.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a paradox.",
+   "o": [
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone",
+    "a question about what ought to be rather than what is",
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality"
+   ],
+   "a": 0,
+   "s": "a paradox: a set of apparently acceptable statements that together produce a contradiction. The other options describe a philosophical question, a normative question, speculative inquiry.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "ethics, as used in engineering drawing, means",
+   "o": [
+    "the branch of philosophy that studies right and wrong conduct and the good life",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies correct reasoning and valid inference"
+   ],
+   "a": 0,
+   "s": "ethics: the branch of philosophy that studies right and wrong conduct and the good life. The other options describe logic, metaphysics, philosophy.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines African philosophy.",
+   "o": [
+    "the philosophical thought found in the critical reflections of wise individuals in African communities",
+    "the critical and systematic reflection of Africans on reality, knowledge and values",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the reconstruction of a people's world view from their myths, proverbs and traditions"
+   ],
+   "a": 1,
+   "s": "African philosophy: the critical and systematic reflection of Africans on reality, knowledge and values. The other options describe ethnophilosophy, sage philosophy, oral tradition as a source of philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a paradox?",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the position that knowledge is impossible or that every claim must be doubted",
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone"
+   ],
+   "a": 2,
+   "s": "a paradox: a set of apparently acceptable statements that together produce a contradiction. The other options describe philosophy, a philosophical question, scepticism.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an argument?",
+   "o": [
+    "a set of statements in which some are offered as support for another",
+    "the property of a valid argument whose premises are in fact true",
+    "a statement offered as evidence or reason in an argument",
+    "an error in reasoning that makes an argument appear stronger than it is"
+   ],
+   "a": 0,
+   "s": "an argument: a set of statements in which some are offered as support for another. The other options describe soundness, a premise, a fallacy.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a premise.",
+   "o": [
+    "the statement that an argument seeks to establish",
+    "an error in reasoning that makes an argument appear stronger than it is",
+    "the property of a valid argument whose premises are in fact true",
+    "a statement offered as evidence or reason in an argument"
+   ],
+   "a": 3,
+   "s": "a premise: a statement offered as evidence or reason in an argument. The other options describe soundness, a conclusion, a fallacy.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "oral tradition as a source of philosophy, as used in engineering drawing, means",
+   "o": [
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities",
+    "the southern African idea that a person is a person through other persons",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought"
+   ],
+   "a": 3,
+   "s": "oral tradition as a source of philosophy: the use of proverbs, folktales and songs as evidence of a people's reflective thought. The other options describe sage philosophy, African metaphysics, ubuntu.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains aesthetics.",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies beauty, art and taste",
+    "the branch of philosophy that studies correct reasoning and valid inference"
+   ],
+   "a": 2,
+   "s": "aesthetics: the branch of philosophy that studies beauty, art and taste. The other options describe logic, philosophy, metaphysics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "ethnophilosophy is best described as",
+   "o": [
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the southern African idea that a person is a person through other persons"
+   ],
+   "a": 2,
+   "s": "ethnophilosophy: the reconstruction of a people's world view from their myths, proverbs and traditions. The other options describe African metaphysics, ubuntu, oral tradition as a source of philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "philosophy of religion, as used in engineering drawing, means",
+   "o": [
+    "the rational examination of religious beliefs such as the existence and nature of God",
+    "the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the inquiry into the nature of art, beauty and aesthetic judgement"
+   ],
+   "a": 0,
+   "s": "philosophy of religion: the rational examination of religious beliefs such as the existence and nature of God. The other options describe philosophy of art, philosophy and common sense, philosophy.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "philosophy is best described as",
+   "o": [
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies the nature, sources and limits of knowledge",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies values in general"
+   ],
+   "a": 2,
+   "s": "philosophy: the rational and critical inquiry into the fundamental nature of reality, knowledge and values. The other options describe metaphysics, epistemology, axiology.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines causality.",
+   "o": [
+    "the capacity to choose and act without being wholly determined by prior causes",
+    "the relation in which one event brings about another",
+    "a most general class under which things are grouped in thought and language",
+    "the branch of metaphysics that studies being and what exists"
+   ],
+   "a": 1,
+   "s": "causality: the relation in which one event brings about another. The other options describe free will, a category, ontology.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines soundness.",
+   "o": [
+    "a statement offered as evidence or reason in an argument",
+    "a deductive argument with two premises and a conclusion sharing three terms",
+    "a set of statements in which some are offered as support for another",
+    "the property of a valid argument whose premises are in fact true"
+   ],
+   "a": 3,
+   "s": "soundness: the property of a valid argument whose premises are in fact true. The other options describe a premise, a syllogism, an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "logic is best described as",
+   "o": [
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies correct reasoning and valid inference",
+    "the branch of philosophy that studies right and wrong conduct and the good life"
+   ],
+   "a": 2,
+   "s": "logic: the branch of philosophy that studies correct reasoning and valid inference. The other options describe metaphysics, ethics, axiology.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "philosophy of law is best described as",
+   "o": [
+    "the study of the nature, grounds and limits of law",
+    "the inquiry into the nature of art, beauty and aesthetic judgement",
+    "the study of the aims, nature and justification of education",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values"
+   ],
+   "a": 0,
+   "s": "philosophy of law: the study of the nature, grounds and limits of law. The other options describe philosophy of art, philosophy, philosophy of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Logic as a tool of philosophy, soundness refers to",
+   "o": [
+    "the property of a valid argument whose premises are in fact true",
+    "a set of statements in which some are offered as support for another",
+    "a deductive argument with two premises and a conclusion sharing three terms",
+    "the statement that an argument seeks to establish"
+   ],
+   "a": 0,
+   "s": "soundness: the property of a valid argument whose premises are in fact true. The other options describe an argument, a syllogism, a conclusion.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes communalism?",
+   "o": [
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the critical and systematic reflection of Africans on reality, knowledge and values",
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the African social outlook that places the community at the centre of human life"
+   ],
+   "a": 3,
+   "s": "communalism: the African social outlook that places the community at the centre of human life. The other options describe African philosophy, ethnophilosophy, African metaphysics.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "an argument is best described as",
+   "o": [
+    "the property of a valid argument whose premises are in fact true",
+    "a set of statements in which some are offered as support for another",
+    "a statement offered as evidence or reason in an argument",
+    "a deductive argument with two premises and a conclusion sharing three terms"
+   ],
+   "a": 1,
+   "s": "an argument: a set of statements in which some are offered as support for another. The other options describe soundness, a syllogism, a premise.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "a premise, as used in engineering drawing, means",
+   "o": [
+    "a set of statements in which some are offered as support for another",
+    "the property of an argument whose conclusion must follow if its premises are true",
+    "a statement offered as evidence or reason in an argument",
+    "the property of a valid argument whose premises are in fact true"
+   ],
+   "a": 2,
+   "s": "a premise: a statement offered as evidence or reason in an argument. The other options describe soundness, validity, an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes philosophy of religion?",
+   "o": [
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world",
+    "the inquiry into the nature of art, beauty and aesthetic judgement",
+    "the rational examination of religious beliefs such as the existence and nature of God"
+   ],
+   "a": 3,
+   "s": "philosophy of religion: the rational examination of religious beliefs such as the existence and nature of God. The other options describe the relationship between philosophy and science, philosophy of art, philosophy.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines philosophy of religion.",
+   "o": [
+    "philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world",
+    "the study of the aims, nature and justification of education",
+    "the inquiry into the nature of art, beauty and aesthetic judgement",
+    "the rational examination of religious beliefs such as the existence and nature of God"
+   ],
+   "a": 3,
+   "s": "philosophy of religion: the rational examination of religious beliefs such as the existence and nature of God. The other options describe philosophy of education, philosophy of art, the relationship between philosophy and science.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes determinism?",
+   "o": [
+    "the view that every event is caused and so could not have happened otherwise",
+    "the relation in which one event brings about another",
+    "the branch of metaphysics that studies being and what exists",
+    "qualities or properties that many particular things share"
+   ],
+   "a": 0,
+   "s": "determinism: the view that every event is caused and so could not have happened otherwise. The other options describe universals, causality, ontology.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "ubuntu, as used in engineering drawing, means",
+   "o": [
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the African social outlook that places the community at the centre of human life",
+    "the southern African idea that a person is a person through other persons"
+   ],
+   "a": 3,
+   "s": "ubuntu: the southern African idea that a person is a person through other persons. The other options describe oral tradition as a source of philosophy, communalism, African metaphysics.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a fallacy.",
+   "o": [
+    "an error in reasoning that makes an argument appear stronger than it is",
+    "the statement that an argument seeks to establish",
+    "the property of a valid argument whose premises are in fact true",
+    "a statement offered as evidence or reason in an argument"
+   ],
+   "a": 0,
+   "s": "a fallacy: an error in reasoning that makes an argument appear stronger than it is. The other options describe a conclusion, soundness, a premise.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes philosophy of art?",
+   "o": [
+    "the inquiry into the nature of art, beauty and aesthetic judgement",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the study of the aims, nature and justification of education",
+    "the study of the nature, grounds and limits of law"
+   ],
+   "a": 0,
+   "s": "philosophy of art: the inquiry into the nature of art, beauty and aesthetic judgement. The other options describe philosophy, philosophy of law, philosophy of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Philosophy in the African context, communalism refers to",
+   "o": [
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the African social outlook that places the community at the centre of human life",
+    "the use of proverbs, folktales and songs as evidence of a people's reflective thought",
+    "the critical and systematic reflection of Africans on reality, knowledge and values"
+   ],
+   "a": 1,
+   "s": "communalism: the African social outlook that places the community at the centre of human life. The other options describe ethnophilosophy, oral tradition as a source of philosophy, African philosophy.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines axiology.",
+   "o": [
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies the nature, sources and limits of knowledge",
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies beauty, art and taste"
+   ],
+   "a": 2,
+   "s": "axiology: the branch of philosophy that studies values in general. The other options describe metaphysics, epistemology, aesthetics.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "African metaphysics, as used in engineering drawing, means",
+   "o": [
+    "the reconstruction of a people's world view from their myths, proverbs and traditions",
+    "the southern African idea that a person is a person through other persons",
+    "the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked",
+    "the philosophical thought found in the critical reflections of wise individuals in African communities"
+   ],
+   "a": 2,
+   "s": "African metaphysics: the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked. The other options describe ethnophilosophy, sage philosophy, ubuntu.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and branches of philosophy, axiology refers to",
+   "o": [
+    "the branch of philosophy that studies values in general",
+    "the rational and critical inquiry into the fundamental nature of reality, knowledge and values",
+    "the branch of philosophy that studies the nature, sources and limits of knowledge",
+    "the branch of philosophy that studies the nature of reality and existence"
+   ],
+   "a": 0,
+   "s": "axiology: the branch of philosophy that studies values in general. The other options describe metaphysics, epistemology, philosophy.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "soundness is best described as",
+   "o": [
+    "an error in reasoning that makes an argument appear stronger than it is",
+    "a statement offered as evidence or reason in an argument",
+    "the property of a valid argument whose premises are in fact true",
+    "the property of an argument whose conclusion must follow if its premises are true"
+   ],
+   "a": 2,
+   "s": "soundness: the property of a valid argument whose premises are in fact true. The other options describe validity, a premise, a fallacy.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains causality.",
+   "o": [
+    "the relation in which one event brings about another",
+    "that which exists in itself and supports properties",
+    "a most general class under which things are grouped in thought and language",
+    "the capacity to choose and act without being wholly determined by prior causes"
+   ],
+   "a": 0,
+   "s": "causality: the relation in which one event brings about another. The other options describe free will, a substance, a category.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "aesthetics, as used in engineering drawing, means",
+   "o": [
+    "the branch of philosophy that studies the nature of reality and existence",
+    "the branch of philosophy that studies values in general",
+    "the branch of philosophy that studies correct reasoning and valid inference",
+    "the branch of philosophy that studies beauty, art and taste"
+   ],
+   "a": 3,
+   "s": "aesthetics: the branch of philosophy that studies beauty, art and taste. The other options describe logic, metaphysics, axiology.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a normative question?",
+   "o": [
+    "a question about meaning, justification or fundamental nature that cannot be settled by observation alone",
+    "a set of apparently acceptable statements that together produce a contradiction",
+    "a question about what ought to be rather than what is",
+    "reasoning that goes beyond what can be directly observed to propose accounts of reality"
+   ],
+   "a": 2,
+   "s": "a normative question: a question about what ought to be rather than what is. The other options describe a philosophical question, a paradox, speculative inquiry.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a substance.",
+   "o": [
+    "that which exists in itself and supports properties",
+    "the capacity to choose and act without being wholly determined by prior causes",
+    "a most general class under which things are grouped in thought and language",
+    "the relation in which one event brings about another"
+   ],
+   "a": 0,
+   "s": "a substance: that which exists in itself and supports properties. The other options describe causality, free will, a category.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "“the property of a valid argument whose premises are in fact true” is the definition of",
+   "o": [
+    "a fallacy",
+    "validity",
+    "a syllogism",
+    "soundness"
+   ],
+   "a": 3,
+   "s": "soundness: the property of a valid argument whose premises are in fact true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "“the reconstruction of a people's world view from their myths, proverbs and traditions” is the definition of",
+   "o": [
+    "sage philosophy",
+    "ethnophilosophy",
+    "communalism",
+    "African metaphysics"
+   ],
+   "a": 1,
+   "s": "ethnophilosophy: the reconstruction of a people's world view from their myths, proverbs and traditions.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the rational and critical inquiry into the fundamental nature of reality, knowledge and values.",
+   "o": [
+    "philosophy",
+    "axiology",
+    "logic",
+    "aesthetics"
+   ],
+   "a": 0,
+   "s": "philosophy: the rational and critical inquiry into the fundamental nature of reality, knowledge and values.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rational examination of religious beliefs such as the existence and nature of God”",
+   "o": [
+    "philosophy of art",
+    "philosophy of law",
+    "philosophy of religion",
+    "philosophy and common sense"
+   ],
+   "a": 2,
+   "s": "philosophy of religion: the rational examination of religious beliefs such as the existence and nature of God.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "“the capacity to choose and act without being wholly determined by prior causes” is the definition of",
+   "o": [
+    "universals",
+    "determinism",
+    "ontology",
+    "free will"
+   ],
+   "a": 3,
+   "s": "free will: the capacity to choose and act without being wholly determined by prior causes.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "“the southern African idea that a person is a person through other persons” is the definition of",
+   "o": [
+    "communalism",
+    "sage philosophy",
+    "oral tradition as a source of philosophy",
+    "ubuntu"
+   ],
+   "a": 3,
+   "s": "ubuntu: the southern African idea that a person is a person through other persons.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the branch of philosophy that studies the nature of reality and existence?",
+   "o": [
+    "philosophy",
+    "aesthetics",
+    "logic",
+    "metaphysics"
+   ],
+   "a": 3,
+   "s": "metaphysics: the branch of philosophy that studies the nature of reality and existence.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the property of a valid argument whose premises are in fact true”",
+   "o": [
+    "a premise",
+    "an argument",
+    "soundness",
+    "a syllogism"
+   ],
+   "a": 2,
+   "s": "soundness: the property of a valid argument whose premises are in fact true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "“the branch of philosophy that studies beauty, art and taste” is the definition of",
+   "o": [
+    "aesthetics",
+    "metaphysics",
+    "epistemology",
+    "logic"
+   ],
+   "a": 0,
+   "s": "aesthetics: the branch of philosophy that studies beauty, art and taste.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a question about what ought to be rather than what is” describes which of the following?",
+   "o": [
+    "a philosophical question",
+    "a paradox",
+    "speculative inquiry",
+    "a normative question"
+   ],
+   "a": 3,
+   "s": "a normative question: a question about what ought to be rather than what is.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the branch of philosophy that studies values in general” describes which of the following?",
+   "o": [
+    "aesthetics",
+    "axiology",
+    "philosophy",
+    "epistemology"
+   ],
+   "a": 1,
+   "s": "axiology: the branch of philosophy that studies values in general.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the property of an argument whose conclusion must follow if its premises are true”",
+   "o": [
+    "a syllogism",
+    "a fallacy",
+    "a conclusion",
+    "validity"
+   ],
+   "a": 3,
+   "s": "validity: the property of an argument whose conclusion must follow if its premises are true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "“the rational and critical inquiry into the fundamental nature of reality, knowledge and values” is the definition of",
+   "o": [
+    "epistemology",
+    "philosophy",
+    "metaphysics",
+    "aesthetics"
+   ],
+   "a": 1,
+   "s": "philosophy: the rational and critical inquiry into the fundamental nature of reality, knowledge and values.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "“the critical and systematic reflection of Africans on reality, knowledge and values” is the definition of",
+   "o": [
+    "sage philosophy",
+    "ubuntu",
+    "ethnophilosophy",
+    "African philosophy"
+   ],
+   "a": 3,
+   "s": "African philosophy: the critical and systematic reflection of Africans on reality, knowledge and values.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the branch of philosophy that studies the nature of reality and existence.",
+   "o": [
+    "philosophy",
+    "ethics",
+    "logic",
+    "metaphysics"
+   ],
+   "a": 3,
+   "s": "metaphysics: the branch of philosophy that studies the nature of reality and existence.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the critical and systematic reflection of Africans on reality, knowledge and values” describes which of the following?",
+   "o": [
+    "ubuntu",
+    "African philosophy",
+    "African metaphysics",
+    "sage philosophy"
+   ],
+   "a": 1,
+   "s": "African philosophy: the critical and systematic reflection of Africans on reality, knowledge and values.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the clarification of the meaning of concepts by examining their use and logical relations”",
+   "o": [
+    "conceptual analysis",
+    "a philosophical question",
+    "speculative inquiry",
+    "philosophy"
+   ],
+   "a": 0,
+   "s": "conceptual analysis: the clarification of the meaning of concepts by examining their use and logical relations.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the relation in which one event brings about another”",
+   "o": [
+    "a substance",
+    "causality",
+    "determinism",
+    "ontology"
+   ],
+   "a": 1,
+   "s": "causality: the relation in which one event brings about another.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the branch of philosophy that studies the nature, sources and limits of knowledge” describes which of the following?",
+   "o": [
+    "metaphysics",
+    "ethics",
+    "epistemology",
+    "logic"
+   ],
+   "a": 2,
+   "s": "epistemology: the branch of philosophy that studies the nature, sources and limits of knowledge.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "“the branch of philosophy that studies the nature of reality and existence” is the definition of",
+   "o": [
+    "axiology",
+    "metaphysics",
+    "epistemology",
+    "logic"
+   ],
+   "a": 1,
+   "s": "metaphysics: the branch of philosophy that studies the nature of reality and existence.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a set of apparently acceptable statements that together produce a contradiction?",
+   "o": [
+    "conceptual analysis",
+    "speculative inquiry",
+    "scepticism",
+    "a paradox"
+   ],
+   "a": 3,
+   "s": "a paradox: a set of apparently acceptable statements that together produce a contradiction.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the study of the aims, nature and justification of education?",
+   "o": [
+    "the relationship between philosophy and science",
+    "philosophy of art",
+    "philosophy of education",
+    "philosophy of law"
+   ],
+   "a": 2,
+   "s": "philosophy of education: the study of the aims, nature and justification of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "“the branch of philosophy that studies the nature, sources and limits of knowledge” is the definition of",
+   "o": [
+    "philosophy",
+    "logic",
+    "aesthetics",
+    "epistemology"
+   ],
+   "a": 3,
+   "s": "epistemology: the branch of philosophy that studies the nature, sources and limits of knowledge.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world.",
+   "o": [
+    "philosophy and common sense",
+    "philosophy of education",
+    "the relationship between philosophy and science",
+    "philosophy of law"
+   ],
+   "a": 2,
+   "s": "the relationship between philosophy and science: philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a question about what ought to be rather than what is?",
+   "o": [
+    "a normative question",
+    "scepticism",
+    "a philosophical question",
+    "conceptual analysis"
+   ],
+   "a": 0,
+   "s": "a normative question: a question about what ought to be rather than what is.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the branch of philosophy that studies right and wrong conduct and the good life?",
+   "o": [
+    "metaphysics",
+    "ethics",
+    "philosophy",
+    "aesthetics"
+   ],
+   "a": 1,
+   "s": "ethics: the branch of philosophy that studies right and wrong conduct and the good life.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the critical and systematic reflection of Africans on reality, knowledge and values?",
+   "o": [
+    "communalism",
+    "ubuntu",
+    "ethnophilosophy",
+    "African philosophy"
+   ],
+   "a": 3,
+   "s": "African philosophy: the critical and systematic reflection of Africans on reality, knowledge and values.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “that which exists in itself and supports properties”",
+   "o": [
+    "causality",
+    "free will",
+    "determinism",
+    "a substance"
+   ],
+   "a": 3,
+   "s": "a substance: that which exists in itself and supports properties.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of proverbs, folktales and songs as evidence of a people's reflective thought”",
+   "o": [
+    "sage philosophy",
+    "ethnophilosophy",
+    "African philosophy",
+    "oral tradition as a source of philosophy"
+   ],
+   "a": 3,
+   "s": "oral tradition as a source of philosophy: the use of proverbs, folktales and songs as evidence of a people's reflective thought.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the view that every event is caused and so could not have happened otherwise?",
+   "o": [
+    "causality",
+    "determinism",
+    "free will",
+    "universals"
+   ],
+   "a": 1,
+   "s": "determinism: the view that every event is caused and so could not have happened otherwise.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the use of proverbs, folktales and songs as evidence of a people's reflective thought” describes which of the following?",
+   "o": [
+    "African philosophy",
+    "sage philosophy",
+    "oral tradition as a source of philosophy",
+    "ubuntu"
+   ],
+   "a": 2,
+   "s": "oral tradition as a source of philosophy: the use of proverbs, folktales and songs as evidence of a people's reflective thought.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the view that every event is caused and so could not have happened otherwise.",
+   "o": [
+    "determinism",
+    "universals",
+    "causality",
+    "a category"
+   ],
+   "a": 0,
+   "s": "determinism: the view that every event is caused and so could not have happened otherwise.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rational and critical inquiry into the fundamental nature of reality, knowledge and values”",
+   "o": [
+    "ethics",
+    "aesthetics",
+    "metaphysics",
+    "philosophy"
+   ],
+   "a": 3,
+   "s": "philosophy: the rational and critical inquiry into the fundamental nature of reality, knowledge and values.",
+   "t": "Meaning and branches of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “qualities or properties that many particular things share”",
+   "o": [
+    "universals",
+    "determinism",
+    "causality",
+    "a category"
+   ],
+   "a": 0,
+   "s": "universals: qualities or properties that many particular things share.",
+   "t": "Metaphysics and ontology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of the nature, grounds and limits of law”",
+   "o": [
+    "philosophy",
+    "philosophy of education",
+    "philosophy of law",
+    "philosophy of religion"
+   ],
+   "a": 2,
+   "s": "philosophy of law: the study of the nature, grounds and limits of law.",
+   "t": "Philosophy and other disciplines",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the property of a valid argument whose premises are in fact true” describes which of the following?",
+   "o": [
+    "a fallacy",
+    "soundness",
+    "a premise",
+    "an argument"
+   ],
+   "a": 1,
+   "s": "soundness: the property of a valid argument whose premises are in fact true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked.",
+   "o": [
+    "sage philosophy",
+    "ubuntu",
+    "ethnophilosophy",
+    "African metaphysics"
+   ],
+   "a": 3,
+   "s": "African metaphysics: the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked.",
+   "t": "Philosophy in the African context",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a question about meaning, justification or fundamental nature that cannot be settled by observation alone.",
+   "o": [
+    "a paradox",
+    "scepticism",
+    "speculative inquiry",
+    "a philosophical question"
+   ],
+   "a": 3,
+   "s": "a philosophical question: a question about meaning, justification or fundamental nature that cannot be settled by observation alone.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the clarification of the meaning of concepts by examining their use and logical relations” describes which of the following?",
+   "o": [
+    "a normative question",
+    "scepticism",
+    "conceptual analysis",
+    "philosophy"
+   ],
+   "a": 2,
+   "s": "conceptual analysis: the clarification of the meaning of concepts by examining their use and logical relations.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “reasoning that goes beyond what can be directly observed to propose accounts of reality”",
+   "o": [
+    "speculative inquiry",
+    "a philosophical question",
+    "scepticism",
+    "conceptual analysis"
+   ],
+   "a": 0,
+   "s": "speculative inquiry: reasoning that goes beyond what can be directly observed to propose accounts of reality.",
+   "t": "The nature of philosophical questions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the branch of philosophy that studies correct reasoning and valid inference” describes which of the following?",
+   "o": [
+    "metaphysics",
+    "epistemology",
+    "logic",
+    "axiology"
+   ],
+   "a": 2,
+   "s": "logic: the branch of philosophy that studies correct reasoning and valid inference.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "“a question about meaning, justification or fundamental nature that cannot be settled by observation alone” is the definition of",
+   "o": [
+    "speculative inquiry",
+    "a normative question",
+    "a philosophical question",
+    "scepticism"
+   ],
+   "a": 2,
+   "s": "a philosophical question: a question about meaning, justification or fundamental nature that cannot be settled by observation alone.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the study of the aims, nature and justification of education.",
+   "o": [
+    "philosophy of education",
+    "philosophy of law",
+    "philosophy",
+    "philosophy of religion"
+   ],
+   "a": 0,
+   "s": "philosophy of education: the study of the aims, nature and justification of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the southern African idea that a person is a person through other persons”",
+   "o": [
+    "African philosophy",
+    "ethnophilosophy",
+    "ubuntu",
+    "oral tradition as a source of philosophy"
+   ],
+   "a": 2,
+   "s": "ubuntu: the southern African idea that a person is a person through other persons.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "“the inquiry into the nature of art, beauty and aesthetic judgement” is the definition of",
+   "o": [
+    "philosophy",
+    "philosophy of religion",
+    "philosophy of law",
+    "philosophy of art"
+   ],
+   "a": 3,
+   "s": "philosophy of art: the inquiry into the nature of art, beauty and aesthetic judgement.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the rational examination of religious beliefs such as the existence and nature of God?",
+   "o": [
+    "philosophy",
+    "philosophy of law",
+    "philosophy of religion",
+    "philosophy and common sense"
+   ],
+   "a": 2,
+   "s": "philosophy of religion: the rational examination of religious beliefs such as the existence and nature of God.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life?",
+   "o": [
+    "philosophy of education",
+    "the relationship between philosophy and science",
+    "philosophy of art",
+    "philosophy and common sense"
+   ],
+   "a": 3,
+   "s": "philosophy and common sense: the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the rational examination of religious beliefs such as the existence and nature of God.",
+   "o": [
+    "philosophy and common sense",
+    "philosophy of education",
+    "philosophy of religion",
+    "the relationship between philosophy and science"
+   ],
+   "a": 2,
+   "s": "philosophy of religion: the rational examination of religious beliefs such as the existence and nature of God.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the inquiry into the nature of art, beauty and aesthetic judgement.",
+   "o": [
+    "philosophy of law",
+    "philosophy of education",
+    "the relationship between philosophy and science",
+    "philosophy of art"
+   ],
+   "a": 3,
+   "s": "philosophy of art: the inquiry into the nature of art, beauty and aesthetic judgement.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "“the study of the aims, nature and justification of education” is the definition of",
+   "o": [
+    "philosophy",
+    "the relationship between philosophy and science",
+    "philosophy of art",
+    "philosophy of education"
+   ],
+   "a": 3,
+   "s": "philosophy of education: the study of the aims, nature and justification of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the view that every event is caused and so could not have happened otherwise” describes which of the following?",
+   "o": [
+    "causality",
+    "determinism",
+    "a substance",
+    "free will"
+   ],
+   "a": 1,
+   "s": "determinism: the view that every event is caused and so could not have happened otherwise.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the use of proverbs, folktales and songs as evidence of a people's reflective thought.",
+   "o": [
+    "ethnophilosophy",
+    "communalism",
+    "oral tradition as a source of philosophy",
+    "African philosophy"
+   ],
+   "a": 2,
+   "s": "oral tradition as a source of philosophy: the use of proverbs, folktales and songs as evidence of a people's reflective thought.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a statement offered as evidence or reason in an argument.",
+   "o": [
+    "a premise",
+    "a conclusion",
+    "an argument",
+    "a syllogism"
+   ],
+   "a": 0,
+   "s": "a premise: a statement offered as evidence or reason in an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of the aims, nature and justification of education”",
+   "o": [
+    "philosophy of art",
+    "philosophy of education",
+    "philosophy",
+    "the relationship between philosophy and science"
+   ],
+   "a": 1,
+   "s": "philosophy of education: the study of the aims, nature and justification of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the African social outlook that places the community at the centre of human life” describes which of the following?",
+   "o": [
+    "oral tradition as a source of philosophy",
+    "communalism",
+    "African philosophy",
+    "ethnophilosophy"
+   ],
+   "a": 1,
+   "s": "communalism: the African social outlook that places the community at the centre of human life.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “qualities or properties that many particular things share” describes which of the following?",
+   "o": [
+    "universals",
+    "ontology",
+    "a substance",
+    "determinism"
+   ],
+   "a": 0,
+   "s": "universals: qualities or properties that many particular things share.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked” describes which of the following?",
+   "o": [
+    "ethnophilosophy",
+    "communalism",
+    "African metaphysics",
+    "sage philosophy"
+   ],
+   "a": 2,
+   "s": "African metaphysics: the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a question about meaning, justification or fundamental nature that cannot be settled by observation alone” describes which of the following?",
+   "o": [
+    "speculative inquiry",
+    "scepticism",
+    "a paradox",
+    "a philosophical question"
+   ],
+   "a": 3,
+   "s": "a philosophical question: a question about meaning, justification or fundamental nature that cannot be settled by observation alone.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as that which exists in itself and supports properties.",
+   "o": [
+    "a category",
+    "a substance",
+    "universals",
+    "free will"
+   ],
+   "a": 1,
+   "s": "a substance: that which exists in itself and supports properties.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the statement that an argument seeks to establish”",
+   "o": [
+    "validity",
+    "a premise",
+    "a conclusion",
+    "a fallacy"
+   ],
+   "a": 2,
+   "s": "a conclusion: the statement that an argument seeks to establish.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the reconstruction of a people's world view from their myths, proverbs and traditions.",
+   "o": [
+    "communalism",
+    "African philosophy",
+    "ethnophilosophy",
+    "sage philosophy"
+   ],
+   "a": 2,
+   "s": "ethnophilosophy: the reconstruction of a people's world view from their myths, proverbs and traditions.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "“the property of an argument whose conclusion must follow if its premises are true” is the definition of",
+   "o": [
+    "soundness",
+    "a conclusion",
+    "validity",
+    "a premise"
+   ],
+   "a": 2,
+   "s": "validity: the property of an argument whose conclusion must follow if its premises are true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "“the branch of philosophy that studies correct reasoning and valid inference” is the definition of",
+   "o": [
+    "axiology",
+    "philosophy",
+    "logic",
+    "metaphysics"
+   ],
+   "a": 2,
+   "s": "logic: the branch of philosophy that studies correct reasoning and valid inference.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of philosophy that studies correct reasoning and valid inference?",
+   "o": [
+    "logic",
+    "ethics",
+    "metaphysics",
+    "philosophy"
+   ],
+   "a": 0,
+   "s": "logic: the branch of philosophy that studies correct reasoning and valid inference.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means that which exists in itself and supports properties?",
+   "o": [
+    "free will",
+    "causality",
+    "determinism",
+    "a substance"
+   ],
+   "a": 3,
+   "s": "a substance: that which exists in itself and supports properties.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the philosophical thought found in the critical reflections of wise individuals in African communities.",
+   "o": [
+    "communalism",
+    "sage philosophy",
+    "African philosophy",
+    "oral tradition as a source of philosophy"
+   ],
+   "a": 1,
+   "s": "sage philosophy: the philosophical thought found in the critical reflections of wise individuals in African communities.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a deductive argument with two premises and a conclusion sharing three terms.",
+   "o": [
+    "a conclusion",
+    "a syllogism",
+    "a fallacy",
+    "soundness"
+   ],
+   "a": 1,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion sharing three terms.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "“reasoning that goes beyond what can be directly observed to propose accounts of reality” is the definition of",
+   "o": [
+    "speculative inquiry",
+    "a philosophical question",
+    "philosophy",
+    "a normative question"
+   ],
+   "a": 0,
+   "s": "speculative inquiry: reasoning that goes beyond what can be directly observed to propose accounts of reality.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reconstruction of a people's world view from their myths, proverbs and traditions”",
+   "o": [
+    "African metaphysics",
+    "oral tradition as a source of philosophy",
+    "ethnophilosophy",
+    "communalism"
+   ],
+   "a": 2,
+   "s": "ethnophilosophy: the reconstruction of a people's world view from their myths, proverbs and traditions.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of proverbs, folktales and songs as evidence of a people's reflective thought?",
+   "o": [
+    "communalism",
+    "oral tradition as a source of philosophy",
+    "African metaphysics",
+    "African philosophy"
+   ],
+   "a": 1,
+   "s": "oral tradition as a source of philosophy: the use of proverbs, folktales and songs as evidence of a people's reflective thought.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of philosophy that studies values in general?",
+   "o": [
+    "axiology",
+    "ethics",
+    "aesthetics",
+    "philosophy"
+   ],
+   "a": 0,
+   "s": "axiology: the branch of philosophy that studies values in general.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a statement offered as evidence or reason in an argument”",
+   "o": [
+    "soundness",
+    "a premise",
+    "a fallacy",
+    "validity"
+   ],
+   "a": 1,
+   "s": "a premise: a statement offered as evidence or reason in an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the philosophical thought found in the critical reflections of wise individuals in African communities?",
+   "o": [
+    "sage philosophy",
+    "ethnophilosophy",
+    "African metaphysics",
+    "communalism"
+   ],
+   "a": 0,
+   "s": "sage philosophy: the philosophical thought found in the critical reflections of wise individuals in African communities.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of philosophy that studies right and wrong conduct and the good life.",
+   "o": [
+    "ethics",
+    "axiology",
+    "logic",
+    "metaphysics"
+   ],
+   "a": 0,
+   "s": "ethics: the branch of philosophy that studies right and wrong conduct and the good life.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked”",
+   "o": [
+    "ethnophilosophy",
+    "sage philosophy",
+    "oral tradition as a source of philosophy",
+    "African metaphysics"
+   ],
+   "a": 3,
+   "s": "African metaphysics: the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of philosophy that studies the nature, sources and limits of knowledge.",
+   "o": [
+    "epistemology",
+    "aesthetics",
+    "logic",
+    "axiology"
+   ],
+   "a": 0,
+   "s": "epistemology: the branch of philosophy that studies the nature, sources and limits of knowledge.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the study of the aims, nature and justification of education” describes which of the following?",
+   "o": [
+    "philosophy of education",
+    "the relationship between philosophy and science",
+    "philosophy and common sense",
+    "philosophy"
+   ],
+   "a": 0,
+   "s": "philosophy of education: the study of the aims, nature and justification of education.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "“a most general class under which things are grouped in thought and language” is the definition of",
+   "o": [
+    "ontology",
+    "free will",
+    "determinism",
+    "a category"
+   ],
+   "a": 3,
+   "s": "a category: a most general class under which things are grouped in thought and language.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the capacity to choose and act without being wholly determined by prior causes.",
+   "o": [
+    "free will",
+    "determinism",
+    "a substance",
+    "causality"
+   ],
+   "a": 0,
+   "s": "free will: the capacity to choose and act without being wholly determined by prior causes.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a set of statements in which some are offered as support for another?",
+   "o": [
+    "soundness",
+    "a conclusion",
+    "an argument",
+    "a premise"
+   ],
+   "a": 2,
+   "s": "an argument: a set of statements in which some are offered as support for another.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "“the branch of philosophy that studies right and wrong conduct and the good life” is the definition of",
+   "o": [
+    "ethics",
+    "aesthetics",
+    "epistemology",
+    "philosophy"
+   ],
+   "a": 0,
+   "s": "ethics: the branch of philosophy that studies right and wrong conduct and the good life.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "“the branch of philosophy that studies values in general” is the definition of",
+   "o": [
+    "ethics",
+    "logic",
+    "axiology",
+    "epistemology"
+   ],
+   "a": 2,
+   "s": "axiology: the branch of philosophy that studies values in general.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the property of a valid argument whose premises are in fact true?",
+   "o": [
+    "soundness",
+    "validity",
+    "a syllogism",
+    "a fallacy"
+   ],
+   "a": 0,
+   "s": "soundness: the property of a valid argument whose premises are in fact true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the inquiry into the nature of art, beauty and aesthetic judgement”",
+   "o": [
+    "the relationship between philosophy and science",
+    "philosophy of law",
+    "philosophy of education",
+    "philosophy of art"
+   ],
+   "a": 3,
+   "s": "philosophy of art: the inquiry into the nature of art, beauty and aesthetic judgement.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the southern African idea that a person is a person through other persons?",
+   "o": [
+    "ethnophilosophy",
+    "African metaphysics",
+    "ubuntu",
+    "sage philosophy"
+   ],
+   "a": 2,
+   "s": "ubuntu: the southern African idea that a person is a person through other persons.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a question about what ought to be rather than what is.",
+   "o": [
+    "a philosophical question",
+    "conceptual analysis",
+    "scepticism",
+    "a normative question"
+   ],
+   "a": 3,
+   "s": "a normative question: a question about what ought to be rather than what is.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the statement that an argument seeks to establish” describes which of the following?",
+   "o": [
+    "a syllogism",
+    "a conclusion",
+    "an argument",
+    "a fallacy"
+   ],
+   "a": 1,
+   "s": "a conclusion: the statement that an argument seeks to establish.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the philosophical thought found in the critical reflections of wise individuals in African communities”",
+   "o": [
+    "ubuntu",
+    "oral tradition as a source of philosophy",
+    "African philosophy",
+    "sage philosophy"
+   ],
+   "a": 3,
+   "s": "sage philosophy: the philosophical thought found in the critical reflections of wise individuals in African communities.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a statement offered as evidence or reason in an argument” describes which of the following?",
+   "o": [
+    "a premise",
+    "soundness",
+    "a syllogism",
+    "validity"
+   ],
+   "a": 0,
+   "s": "a premise: a statement offered as evidence or reason in an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "“a statement offered as evidence or reason in an argument” is the definition of",
+   "o": [
+    "an argument",
+    "a premise",
+    "a conclusion",
+    "a fallacy"
+   ],
+   "a": 1,
+   "s": "a premise: a statement offered as evidence or reason in an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life”",
+   "o": [
+    "philosophy of religion",
+    "philosophy of education",
+    "philosophy and common sense",
+    "philosophy of art"
+   ],
+   "a": 2,
+   "s": "philosophy and common sense: the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a question about meaning, justification or fundamental nature that cannot be settled by observation alone”",
+   "o": [
+    "a philosophical question",
+    "speculative inquiry",
+    "a normative question",
+    "philosophy"
+   ],
+   "a": 0,
+   "s": "a philosophical question: a question about meaning, justification or fundamental nature that cannot be settled by observation alone.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a set of apparently acceptable statements that together produce a contradiction.",
+   "o": [
+    "philosophy",
+    "a normative question",
+    "speculative inquiry",
+    "a paradox"
+   ],
+   "a": 3,
+   "s": "a paradox: a set of apparently acceptable statements that together produce a contradiction.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of metaphysics that studies being and what exists”",
+   "o": [
+    "ontology",
+    "determinism",
+    "causality",
+    "free will"
+   ],
+   "a": 0,
+   "s": "ontology: the branch of metaphysics that studies being and what exists.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “reasoning that goes beyond what can be directly observed to propose accounts of reality” describes which of the following?",
+   "o": [
+    "conceptual analysis",
+    "speculative inquiry",
+    "philosophy",
+    "a normative question"
+   ],
+   "a": 1,
+   "s": "speculative inquiry: reasoning that goes beyond what can be directly observed to propose accounts of reality.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "“a set of statements in which some are offered as support for another” is the definition of",
+   "o": [
+    "a syllogism",
+    "an argument",
+    "a premise",
+    "soundness"
+   ],
+   "a": 1,
+   "s": "an argument: a set of statements in which some are offered as support for another.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "“the statement that an argument seeks to establish” is the definition of",
+   "o": [
+    "validity",
+    "a premise",
+    "a conclusion",
+    "a fallacy"
+   ],
+   "a": 2,
+   "s": "a conclusion: the statement that an argument seeks to establish.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "“the view that every event is caused and so could not have happened otherwise” is the definition of",
+   "o": [
+    "causality",
+    "determinism",
+    "free will",
+    "a category"
+   ],
+   "a": 1,
+   "s": "determinism: the view that every event is caused and so could not have happened otherwise.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the view that every event is caused and so could not have happened otherwise”",
+   "o": [
+    "determinism",
+    "free will",
+    "a substance",
+    "causality"
+   ],
+   "a": 0,
+   "s": "determinism: the view that every event is caused and so could not have happened otherwise.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a question about meaning, justification or fundamental nature that cannot be settled by observation alone?",
+   "o": [
+    "a paradox",
+    "speculative inquiry",
+    "a normative question",
+    "a philosophical question"
+   ],
+   "a": 3,
+   "s": "a philosophical question: a question about meaning, justification or fundamental nature that cannot be settled by observation alone.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life.",
+   "o": [
+    "philosophy of religion",
+    "the relationship between philosophy and science",
+    "philosophy and common sense",
+    "philosophy of law"
+   ],
+   "a": 2,
+   "s": "philosophy and common sense: the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "“an error in reasoning that makes an argument appear stronger than it is” is the definition of",
+   "o": [
+    "an argument",
+    "a premise",
+    "a syllogism",
+    "a fallacy"
+   ],
+   "a": 3,
+   "s": "a fallacy: an error in reasoning that makes an argument appear stronger than it is.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of philosophy that studies beauty, art and taste.",
+   "o": [
+    "metaphysics",
+    "aesthetics",
+    "epistemology",
+    "logic"
+   ],
+   "a": 1,
+   "s": "aesthetics: the branch of philosophy that studies beauty, art and taste.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an error in reasoning that makes an argument appear stronger than it is?",
+   "o": [
+    "an argument",
+    "a premise",
+    "a fallacy",
+    "soundness"
+   ],
+   "a": 2,
+   "s": "a fallacy: an error in reasoning that makes an argument appear stronger than it is.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the position that knowledge is impossible or that every claim must be doubted?",
+   "o": [
+    "a paradox",
+    "a normative question",
+    "speculative inquiry",
+    "scepticism"
+   ],
+   "a": 3,
+   "s": "scepticism: the position that knowledge is impossible or that every claim must be doubted.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the inquiry into the nature of art, beauty and aesthetic judgement?",
+   "o": [
+    "philosophy of art",
+    "philosophy of law",
+    "philosophy",
+    "the relationship between philosophy and science"
+   ],
+   "a": 0,
+   "s": "philosophy of art: the inquiry into the nature of art, beauty and aesthetic judgement.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the critical and systematic reflection of Africans on reality, knowledge and values”",
+   "o": [
+    "African philosophy",
+    "African metaphysics",
+    "ethnophilosophy",
+    "oral tradition as a source of philosophy"
+   ],
+   "a": 0,
+   "s": "African philosophy: the critical and systematic reflection of Africans on reality, knowledge and values.",
+   "t": "Philosophy in the African context",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a deductive argument with two premises and a conclusion sharing three terms”",
+   "o": [
+    "validity",
+    "a syllogism",
+    "an argument",
+    "a premise"
+   ],
+   "a": 1,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion sharing three terms.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “that which exists in itself and supports properties” describes which of the following?",
+   "o": [
+    "determinism",
+    "causality",
+    "a substance",
+    "free will"
+   ],
+   "a": 2,
+   "s": "a substance: that which exists in itself and supports properties.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of philosophy that studies values in general”",
+   "o": [
+    "aesthetics",
+    "philosophy",
+    "axiology",
+    "logic"
+   ],
+   "a": 2,
+   "s": "axiology: the branch of philosophy that studies values in general.",
+   "t": "Meaning and branches of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a most general class under which things are grouped in thought and language?",
+   "o": [
+    "determinism",
+    "universals",
+    "ontology",
+    "a category"
+   ],
+   "a": 3,
+   "s": "a category: a most general class under which things are grouped in thought and language.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an error in reasoning that makes an argument appear stronger than it is”",
+   "o": [
+    "soundness",
+    "a fallacy",
+    "a conclusion",
+    "a premise"
+   ],
+   "a": 1,
+   "s": "a fallacy: an error in reasoning that makes an argument appear stronger than it is.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as reasoning that goes beyond what can be directly observed to propose accounts of reality.",
+   "o": [
+    "a philosophical question",
+    "a normative question",
+    "conceptual analysis",
+    "speculative inquiry"
+   ],
+   "a": 3,
+   "s": "speculative inquiry: reasoning that goes beyond what can be directly observed to propose accounts of reality.",
+   "t": "The nature of philosophical questions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the branch of metaphysics that studies being and what exists” describes which of the following?",
+   "o": [
+    "a substance",
+    "free will",
+    "a category",
+    "ontology"
+   ],
+   "a": 3,
+   "s": "ontology: the branch of metaphysics that studies being and what exists.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the study of the nature, grounds and limits of law” describes which of the following?",
+   "o": [
+    "philosophy of religion",
+    "the relationship between philosophy and science",
+    "philosophy of education",
+    "philosophy of law"
+   ],
+   "a": 3,
+   "s": "philosophy of law: the study of the nature, grounds and limits of law.",
+   "t": "Philosophy and other disciplines",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a set of statements in which some are offered as support for another” describes which of the following?",
+   "o": [
+    "a syllogism",
+    "a premise",
+    "an argument",
+    "soundness"
+   ],
+   "a": 2,
+   "s": "an argument: a set of statements in which some are offered as support for another.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of metaphysics that studies being and what exists.",
+   "o": [
+    "a category",
+    "ontology",
+    "free will",
+    "determinism"
+   ],
+   "a": 1,
+   "s": "ontology: the branch of metaphysics that studies being and what exists.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a most general class under which things are grouped in thought and language.",
+   "o": [
+    "ontology",
+    "a category",
+    "causality",
+    "universals"
+   ],
+   "a": 1,
+   "s": "a category: a most general class under which things are grouped in thought and language.",
+   "t": "Metaphysics and ontology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the property of an argument whose conclusion must follow if its premises are true.",
+   "o": [
+    "a fallacy",
+    "a syllogism",
+    "validity",
+    "soundness"
+   ],
+   "a": 2,
+   "s": "validity: the property of an argument whose conclusion must follow if its premises are true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the property of an argument whose conclusion must follow if its premises are true” describes which of the following?",
+   "o": [
+    "soundness",
+    "a premise",
+    "an argument",
+    "validity"
+   ],
+   "a": 3,
+   "s": "validity: the property of an argument whose conclusion must follow if its premises are true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the philosophical thought found in the critical reflections of wise individuals in African communities” describes which of the following?",
+   "o": [
+    "communalism",
+    "ethnophilosophy",
+    "sage philosophy",
+    "African philosophy"
+   ],
+   "a": 2,
+   "s": "sage philosophy: the philosophical thought found in the critical reflections of wise individuals in African communities.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a set of statements in which some are offered as support for another.",
+   "o": [
+    "soundness",
+    "a conclusion",
+    "a fallacy",
+    "an argument"
+   ],
+   "a": 3,
+   "s": "an argument: a set of statements in which some are offered as support for another.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as qualities or properties that many particular things share.",
+   "o": [
+    "universals",
+    "a substance",
+    "causality",
+    "determinism"
+   ],
+   "a": 0,
+   "s": "universals: qualities or properties that many particular things share.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of philosophy that studies the nature, sources and limits of knowledge?",
+   "o": [
+    "logic",
+    "axiology",
+    "metaphysics",
+    "epistemology"
+   ],
+   "a": 3,
+   "s": "epistemology: the branch of philosophy that studies the nature, sources and limits of knowledge.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life” describes which of the following?",
+   "o": [
+    "philosophy and common sense",
+    "the relationship between philosophy and science",
+    "philosophy of art",
+    "philosophy of education"
+   ],
+   "a": 0,
+   "s": "philosophy and common sense: the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a deductive argument with two premises and a conclusion sharing three terms?",
+   "o": [
+    "a fallacy",
+    "a syllogism",
+    "a conclusion",
+    "an argument"
+   ],
+   "a": 1,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion sharing three terms.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the rational and critical inquiry into the fundamental nature of reality, knowledge and values” describes which of the following?",
+   "o": [
+    "epistemology",
+    "philosophy",
+    "axiology",
+    "ethics"
+   ],
+   "a": 1,
+   "s": "philosophy: the rational and critical inquiry into the fundamental nature of reality, knowledge and values.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the African social outlook that places the community at the centre of human life.",
+   "o": [
+    "ethnophilosophy",
+    "communalism",
+    "ubuntu",
+    "sage philosophy"
+   ],
+   "a": 1,
+   "s": "communalism: the African social outlook that places the community at the centre of human life.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of the nature, grounds and limits of law?",
+   "o": [
+    "philosophy of law",
+    "philosophy and common sense",
+    "philosophy of religion",
+    "philosophy of art"
+   ],
+   "a": 0,
+   "s": "philosophy of law: the study of the nature, grounds and limits of law.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the position that knowledge is impossible or that every claim must be doubted.",
+   "o": [
+    "scepticism",
+    "philosophy",
+    "a normative question",
+    "a paradox"
+   ],
+   "a": 0,
+   "s": "scepticism: the position that knowledge is impossible or that every claim must be doubted.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the southern African idea that a person is a person through other persons” describes which of the following?",
+   "o": [
+    "African metaphysics",
+    "African philosophy",
+    "sage philosophy",
+    "ubuntu"
+   ],
+   "a": 3,
+   "s": "ubuntu: the southern African idea that a person is a person through other persons.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of philosophy that studies values in general.",
+   "o": [
+    "aesthetics",
+    "philosophy",
+    "epistemology",
+    "axiology"
+   ],
+   "a": 3,
+   "s": "axiology: the branch of philosophy that studies values in general.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world” is the definition of",
+   "o": [
+    "philosophy of law",
+    "philosophy of religion",
+    "the relationship between philosophy and science",
+    "philosophy of art"
+   ],
+   "a": 2,
+   "s": "the relationship between philosophy and science: philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the capacity to choose and act without being wholly determined by prior causes”",
+   "o": [
+    "universals",
+    "free will",
+    "causality",
+    "a category"
+   ],
+   "a": 1,
+   "s": "free will: the capacity to choose and act without being wholly determined by prior causes.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the rational examination of religious beliefs such as the existence and nature of God” describes which of the following?",
+   "o": [
+    "philosophy",
+    "philosophy of art",
+    "philosophy of religion",
+    "philosophy and common sense"
+   ],
+   "a": 2,
+   "s": "philosophy of religion: the rational examination of religious beliefs such as the existence and nature of God.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a most general class under which things are grouped in thought and language”",
+   "o": [
+    "determinism",
+    "ontology",
+    "a category",
+    "a substance"
+   ],
+   "a": 2,
+   "s": "a category: a most general class under which things are grouped in thought and language.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the study of the nature, grounds and limits of law” is the definition of",
+   "o": [
+    "philosophy of law",
+    "philosophy and common sense",
+    "philosophy of education",
+    "philosophy of religion"
+   ],
+   "a": 0,
+   "s": "philosophy of law: the study of the nature, grounds and limits of law.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "“qualities or properties that many particular things share” is the definition of",
+   "o": [
+    "universals",
+    "ontology",
+    "determinism",
+    "causality"
+   ],
+   "a": 0,
+   "s": "universals: qualities or properties that many particular things share.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the position that knowledge is impossible or that every claim must be doubted”",
+   "o": [
+    "speculative inquiry",
+    "a paradox",
+    "conceptual analysis",
+    "scepticism"
+   ],
+   "a": 3,
+   "s": "scepticism: the position that knowledge is impossible or that every claim must be doubted.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a deductive argument with two premises and a conclusion sharing three terms” describes which of the following?",
+   "o": [
+    "a premise",
+    "a fallacy",
+    "an argument",
+    "a syllogism"
+   ],
+   "a": 3,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion sharing three terms.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the rational examination of religious beliefs such as the existence and nature of God” is the definition of",
+   "o": [
+    "philosophy",
+    "philosophy and common sense",
+    "philosophy of art",
+    "philosophy of religion"
+   ],
+   "a": 3,
+   "s": "philosophy of religion: the rational examination of religious beliefs such as the existence and nature of God.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the relation in which one event brings about another?",
+   "o": [
+    "causality",
+    "a category",
+    "ontology",
+    "free will"
+   ],
+   "a": 0,
+   "s": "causality: the relation in which one event brings about another.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the rational and critical inquiry into the fundamental nature of reality, knowledge and values?",
+   "o": [
+    "ethics",
+    "metaphysics",
+    "philosophy",
+    "aesthetics"
+   ],
+   "a": 2,
+   "s": "philosophy: the rational and critical inquiry into the fundamental nature of reality, knowledge and values.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a set of apparently acceptable statements that together produce a contradiction” describes which of the following?",
+   "o": [
+    "philosophy",
+    "speculative inquiry",
+    "a paradox",
+    "a normative question"
+   ],
+   "a": 2,
+   "s": "a paradox: a set of apparently acceptable statements that together produce a contradiction.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the study of the nature, grounds and limits of law.",
+   "o": [
+    "the relationship between philosophy and science",
+    "philosophy of art",
+    "philosophy of law",
+    "philosophy of education"
+   ],
+   "a": 2,
+   "s": "philosophy of law: the study of the nature, grounds and limits of law.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the reconstruction of a people's world view from their myths, proverbs and traditions” describes which of the following?",
+   "o": [
+    "ubuntu",
+    "ethnophilosophy",
+    "communalism",
+    "African metaphysics"
+   ],
+   "a": 1,
+   "s": "ethnophilosophy: the reconstruction of a people's world view from their myths, proverbs and traditions.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of philosophy that studies the nature of reality and existence”",
+   "o": [
+    "ethics",
+    "metaphysics",
+    "axiology",
+    "philosophy"
+   ],
+   "a": 1,
+   "s": "metaphysics: the branch of philosophy that studies the nature of reality and existence.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked” is the definition of",
+   "o": [
+    "ubuntu",
+    "communalism",
+    "ethnophilosophy",
+    "African metaphysics"
+   ],
+   "a": 3,
+   "s": "African metaphysics: the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a statement offered as evidence or reason in an argument?",
+   "o": [
+    "a premise",
+    "a fallacy",
+    "a syllogism",
+    "soundness"
+   ],
+   "a": 0,
+   "s": "a premise: a statement offered as evidence or reason in an argument.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the clarification of the meaning of concepts by examining their use and logical relations.",
+   "o": [
+    "a normative question",
+    "a paradox",
+    "conceptual analysis",
+    "philosophy"
+   ],
+   "a": 2,
+   "s": "conceptual analysis: the clarification of the meaning of concepts by examining their use and logical relations.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the clarification of the meaning of concepts by examining their use and logical relations” is the definition of",
+   "o": [
+    "a normative question",
+    "conceptual analysis",
+    "scepticism",
+    "philosophy"
+   ],
+   "a": 1,
+   "s": "conceptual analysis: the clarification of the meaning of concepts by examining their use and logical relations.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the reconstruction of a people's world view from their myths, proverbs and traditions?",
+   "o": [
+    "ethnophilosophy",
+    "African philosophy",
+    "communalism",
+    "ubuntu"
+   ],
+   "a": 0,
+   "s": "ethnophilosophy: the reconstruction of a people's world view from their myths, proverbs and traditions.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a question about what ought to be rather than what is” is the definition of",
+   "o": [
+    "speculative inquiry",
+    "conceptual analysis",
+    "a normative question",
+    "a philosophical question"
+   ],
+   "a": 2,
+   "s": "a normative question: a question about what ought to be rather than what is.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an error in reasoning that makes an argument appear stronger than it is” describes which of the following?",
+   "o": [
+    "soundness",
+    "an argument",
+    "validity",
+    "a fallacy"
+   ],
+   "a": 3,
+   "s": "a fallacy: an error in reasoning that makes an argument appear stronger than it is.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world”",
+   "o": [
+    "philosophy of art",
+    "the relationship between philosophy and science",
+    "philosophy and common sense",
+    "philosophy"
+   ],
+   "a": 1,
+   "s": "the relationship between philosophy and science: philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of philosophy that studies correct reasoning and valid inference.",
+   "o": [
+    "philosophy",
+    "axiology",
+    "logic",
+    "ethics"
+   ],
+   "a": 2,
+   "s": "logic: the branch of philosophy that studies correct reasoning and valid inference.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a set of apparently acceptable statements that together produce a contradiction”",
+   "o": [
+    "speculative inquiry",
+    "scepticism",
+    "a philosophical question",
+    "a paradox"
+   ],
+   "a": 3,
+   "s": "a paradox: a set of apparently acceptable statements that together produce a contradiction.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the statement that an argument seeks to establish.",
+   "o": [
+    "a fallacy",
+    "a conclusion",
+    "a premise",
+    "soundness"
+   ],
+   "a": 1,
+   "s": "a conclusion: the statement that an argument seeks to establish.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the capacity to choose and act without being wholly determined by prior causes” describes which of the following?",
+   "o": [
+    "ontology",
+    "universals",
+    "free will",
+    "determinism"
+   ],
+   "a": 2,
+   "s": "free will: the capacity to choose and act without being wholly determined by prior causes.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of philosophy that studies beauty, art and taste?",
+   "o": [
+    "logic",
+    "axiology",
+    "aesthetics",
+    "philosophy"
+   ],
+   "a": 2,
+   "s": "aesthetics: the branch of philosophy that studies beauty, art and taste.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“that which exists in itself and supports properties” is the definition of",
+   "o": [
+    "causality",
+    "a substance",
+    "free will",
+    "a category"
+   ],
+   "a": 1,
+   "s": "a substance: that which exists in itself and supports properties.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the African social outlook that places the community at the centre of human life”",
+   "o": [
+    "African philosophy",
+    "communalism",
+    "sage philosophy",
+    "ubuntu"
+   ],
+   "a": 1,
+   "s": "communalism: the African social outlook that places the community at the centre of human life.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the relation in which one event brings about another.",
+   "o": [
+    "a category",
+    "causality",
+    "a substance",
+    "free will"
+   ],
+   "a": 1,
+   "s": "causality: the relation in which one event brings about another.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the position that knowledge is impossible or that every claim must be doubted” describes which of the following?",
+   "o": [
+    "philosophy",
+    "speculative inquiry",
+    "scepticism",
+    "a normative question"
+   ],
+   "a": 2,
+   "s": "scepticism: the position that knowledge is impossible or that every claim must be doubted.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the critical and systematic reflection of Africans on reality, knowledge and values.",
+   "o": [
+    "oral tradition as a source of philosophy",
+    "African philosophy",
+    "African metaphysics",
+    "sage philosophy"
+   ],
+   "a": 1,
+   "s": "African philosophy: the critical and systematic reflection of Africans on reality, knowledge and values.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the branch of philosophy that studies right and wrong conduct and the good life” describes which of the following?",
+   "o": [
+    "epistemology",
+    "ethics",
+    "aesthetics",
+    "axiology"
+   ],
+   "a": 1,
+   "s": "ethics: the branch of philosophy that studies right and wrong conduct and the good life.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means qualities or properties that many particular things share?",
+   "o": [
+    "causality",
+    "a category",
+    "a substance",
+    "universals"
+   ],
+   "a": 3,
+   "s": "universals: qualities or properties that many particular things share.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of philosophy that studies beauty, art and taste”",
+   "o": [
+    "axiology",
+    "philosophy",
+    "ethics",
+    "aesthetics"
+   ],
+   "a": 3,
+   "s": "aesthetics: the branch of philosophy that studies beauty, art and taste.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the statement that an argument seeks to establish?",
+   "o": [
+    "a syllogism",
+    "an argument",
+    "a conclusion",
+    "validity"
+   ],
+   "a": 2,
+   "s": "a conclusion: the statement that an argument seeks to establish.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the position that knowledge is impossible or that every claim must be doubted” is the definition of",
+   "o": [
+    "philosophy",
+    "conceptual analysis",
+    "scepticism",
+    "speculative inquiry"
+   ],
+   "a": 2,
+   "s": "scepticism: the position that knowledge is impossible or that every claim must be doubted.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of philosophy that studies the nature, sources and limits of knowledge”",
+   "o": [
+    "axiology",
+    "metaphysics",
+    "philosophy",
+    "epistemology"
+   ],
+   "a": 3,
+   "s": "epistemology: the branch of philosophy that studies the nature, sources and limits of knowledge.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means reasoning that goes beyond what can be directly observed to propose accounts of reality?",
+   "o": [
+    "conceptual analysis",
+    "speculative inquiry",
+    "a philosophical question",
+    "a normative question"
+   ],
+   "a": 1,
+   "s": "speculative inquiry: reasoning that goes beyond what can be directly observed to propose accounts of reality.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the branch of philosophy that studies the nature of reality and existence” describes which of the following?",
+   "o": [
+    "metaphysics",
+    "axiology",
+    "logic",
+    "aesthetics"
+   ],
+   "a": 0,
+   "s": "metaphysics: the branch of philosophy that studies the nature of reality and existence.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a question about what ought to be rather than what is”",
+   "o": [
+    "a normative question",
+    "scepticism",
+    "a philosophical question",
+    "conceptual analysis"
+   ],
+   "a": 0,
+   "s": "a normative question: a question about what ought to be rather than what is.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked?",
+   "o": [
+    "ethnophilosophy",
+    "oral tradition as a source of philosophy",
+    "communalism",
+    "African metaphysics"
+   ],
+   "a": 3,
+   "s": "African metaphysics: the African account of reality as a hierarchy of forces in which God, spirits, ancestors and humans are linked.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the branch of metaphysics that studies being and what exists” is the definition of",
+   "o": [
+    "ontology",
+    "free will",
+    "a substance",
+    "causality"
+   ],
+   "a": 0,
+   "s": "ontology: the branch of metaphysics that studies being and what exists.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the relation in which one event brings about another” describes which of the following?",
+   "o": [
+    "universals",
+    "causality",
+    "determinism",
+    "ontology"
+   ],
+   "a": 1,
+   "s": "causality: the relation in which one event brings about another.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the African social outlook that places the community at the centre of human life” is the definition of",
+   "o": [
+    "ubuntu",
+    "communalism",
+    "oral tradition as a source of philosophy",
+    "African philosophy"
+   ],
+   "a": 1,
+   "s": "communalism: the African social outlook that places the community at the centre of human life.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the philosophical thought found in the critical reflections of wise individuals in African communities” is the definition of",
+   "o": [
+    "ubuntu",
+    "sage philosophy",
+    "African metaphysics",
+    "oral tradition as a source of philosophy"
+   ],
+   "a": 1,
+   "s": "sage philosophy: the philosophical thought found in the critical reflections of wise individuals in African communities.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the property of a valid argument whose premises are in fact true.",
+   "o": [
+    "an argument",
+    "soundness",
+    "a conclusion",
+    "a syllogism"
+   ],
+   "a": 1,
+   "s": "soundness: the property of a valid argument whose premises are in fact true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the branch of philosophy that studies beauty, art and taste” describes which of the following?",
+   "o": [
+    "aesthetics",
+    "logic",
+    "axiology",
+    "philosophy"
+   ],
+   "a": 0,
+   "s": "aesthetics: the branch of philosophy that studies beauty, art and taste.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a set of apparently acceptable statements that together produce a contradiction” is the definition of",
+   "o": [
+    "conceptual analysis",
+    "scepticism",
+    "a philosophical question",
+    "a paradox"
+   ],
+   "a": 3,
+   "s": "a paradox: a set of apparently acceptable statements that together produce a contradiction.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the property of an argument whose conclusion must follow if its premises are true?",
+   "o": [
+    "a fallacy",
+    "validity",
+    "soundness",
+    "a premise"
+   ],
+   "a": 1,
+   "s": "validity: the property of an argument whose conclusion must follow if its premises are true.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world” describes which of the following?",
+   "o": [
+    "philosophy and common sense",
+    "philosophy of religion",
+    "the relationship between philosophy and science",
+    "philosophy"
+   ],
+   "a": 2,
+   "s": "the relationship between philosophy and science: philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of philosophy that studies right and wrong conduct and the good life”",
+   "o": [
+    "epistemology",
+    "ethics",
+    "axiology",
+    "aesthetics"
+   ],
+   "a": 1,
+   "s": "ethics: the branch of philosophy that studies right and wrong conduct and the good life.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of philosophy that studies correct reasoning and valid inference”",
+   "o": [
+    "axiology",
+    "ethics",
+    "logic",
+    "metaphysics"
+   ],
+   "a": 2,
+   "s": "logic: the branch of philosophy that studies correct reasoning and valid inference.",
+   "t": "Meaning and branches of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a deductive argument with two premises and a conclusion sharing three terms” is the definition of",
+   "o": [
+    "a fallacy",
+    "an argument",
+    "validity",
+    "a syllogism"
+   ],
+   "a": 3,
+   "s": "a syllogism: a deductive argument with two premises and a conclusion sharing three terms.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the inquiry into the nature of art, beauty and aesthetic judgement” describes which of the following?",
+   "o": [
+    "philosophy of law",
+    "philosophy of art",
+    "philosophy",
+    "philosophy of religion"
+   ],
+   "a": 1,
+   "s": "philosophy of art: the inquiry into the nature of art, beauty and aesthetic judgement.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life” is the definition of",
+   "o": [
+    "philosophy and common sense",
+    "philosophy of law",
+    "philosophy of art",
+    "philosophy"
+   ],
+   "a": 0,
+   "s": "philosophy and common sense: the relation in which philosophy examines and often corrects the unexamined beliefs of everyday life.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the clarification of the meaning of concepts by examining their use and logical relations?",
+   "o": [
+    "a normative question",
+    "conceptual analysis",
+    "a philosophical question",
+    "speculative inquiry"
+   ],
+   "a": 1,
+   "s": "conceptual analysis: the clarification of the meaning of concepts by examining their use and logical relations.",
+   "t": "The nature of philosophical questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the southern African idea that a person is a person through other persons.",
+   "o": [
+    "African philosophy",
+    "ubuntu",
+    "communalism",
+    "oral tradition as a source of philosophy"
+   ],
+   "a": 1,
+   "s": "ubuntu: the southern African idea that a person is a person through other persons.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the African social outlook that places the community at the centre of human life?",
+   "o": [
+    "sage philosophy",
+    "communalism",
+    "ethnophilosophy",
+    "African philosophy"
+   ],
+   "a": 1,
+   "s": "communalism: the African social outlook that places the community at the centre of human life.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a set of statements in which some are offered as support for another”",
+   "o": [
+    "a fallacy",
+    "an argument",
+    "validity",
+    "a conclusion"
+   ],
+   "a": 1,
+   "s": "an argument: a set of statements in which some are offered as support for another.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of metaphysics that studies being and what exists?",
+   "o": [
+    "free will",
+    "universals",
+    "ontology",
+    "causality"
+   ],
+   "a": 2,
+   "s": "ontology: the branch of metaphysics that studies being and what exists.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world?",
+   "o": [
+    "philosophy of religion",
+    "philosophy of art",
+    "philosophy and common sense",
+    "the relationship between philosophy and science"
+   ],
+   "a": 3,
+   "s": "the relationship between philosophy and science: philosophy supplies the assumptions and methods science takes for granted, while science tests claims about the world.",
+   "t": "Philosophy and other disciplines",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of proverbs, folktales and songs as evidence of a people's reflective thought” is the definition of",
+   "o": [
+    "African philosophy",
+    "communalism",
+    "oral tradition as a source of philosophy",
+    "ubuntu"
+   ],
+   "a": 2,
+   "s": "oral tradition as a source of philosophy: the use of proverbs, folktales and songs as evidence of a people's reflective thought.",
+   "t": "Philosophy in the African context",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the relation in which one event brings about another” is the definition of",
+   "o": [
+    "determinism",
+    "universals",
+    "a category",
+    "causality"
+   ],
+   "a": 3,
+   "s": "causality: the relation in which one event brings about another.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the capacity to choose and act without being wholly determined by prior causes?",
+   "o": [
+    "determinism",
+    "free will",
+    "a category",
+    "a substance"
+   ],
+   "a": 1,
+   "s": "free will: the capacity to choose and act without being wholly determined by prior causes.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a most general class under which things are grouped in thought and language” describes which of the following?",
+   "o": [
+    "universals",
+    "causality",
+    "a category",
+    "free will"
+   ],
+   "a": 2,
+   "s": "a category: a most general class under which things are grouped in thought and language.",
+   "t": "Metaphysics and ontology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an error in reasoning that makes an argument appear stronger than it is.",
+   "o": [
+    "soundness",
+    "a premise",
+    "a syllogism",
+    "a fallacy"
+   ],
+   "a": 3,
+   "s": "a fallacy: an error in reasoning that makes an argument appear stronger than it is.",
+   "t": "Logic as a tool of philosophy",
+   "d": "very difficult"
+  }
+ ]
+}
