@@ -1,0 +1,3973 @@
+{
+ "code": "EDT 101",
+ "title": "Introduction to Educational Technology",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Meaning and scope of educational technology",
+  "Historical development of educational technology",
+  "Instructional media and their classification",
+  "Communication process in instruction",
+  "Selection and use of instructional materials",
+  "Educational technology in Nigerian classrooms"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines overcrowded classrooms.",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the shortage of funds, equipment and materials that limits the use of educational technology",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "classes too large for media and individual attention to be used effectively"
+   ],
+   "a": 3,
+   "s": "overcrowded classrooms: classes too large for media and individual attention to be used effectively. The other options describe the resource constraint in Nigerian schools, instructional technology, educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "the audiovisual movement, as used in engineering drawing, means",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the teaching method in which content is arranged in small steps with immediate feedback"
+   ],
+   "a": 2,
+   "s": "the audiovisual movement: the period when radio, film and television were adopted as classroom teaching aids. The other options describe computer-assisted instruction, programmed instruction, educational technology.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "encoding is best described as",
+   "o": [
+    "the medium through which a message travels from sender to receiver",
+    "anything that interferes with the clear transmission or reception of a message",
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the transmission of a message from a source to a receiver through a channel with feedback"
+   ],
+   "a": 2,
+   "s": "encoding: the process of converting ideas into symbols or signals that can be transmitted. The other options describe the channel, noise, the communication process.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains educational media.",
+   "o": [
+    "the channels and materials used to carry instructional messages to learners",
+    "teaching that uses both sound and pictures to make learning concrete",
+    "the systematic planning of instruction from objectives through evaluation",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 0,
+   "s": "educational media: the channels and materials used to carry instructional messages to learners. The other options describe audiovisual instruction, instructional design, educational technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "the communication process, as used in engineering drawing, means",
+   "o": [
+    "the person who originates and encodes the instructional message",
+    "the medium through which a message travels from sender to receiver",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "the process by which a receiver interprets the symbols of a message"
+   ],
+   "a": 2,
+   "s": "the communication process: the transmission of a message from a source to a receiver through a channel with feedback. The other options describe decoding, the channel, the sender.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Communication process in instruction, the channel refers to",
+   "o": [
+    "the medium through which a message travels from sender to receiver",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "anything that interferes with the clear transmission or reception of a message",
+    "the process of converting ideas into symbols or signals that can be transmitted"
+   ],
+   "a": 0,
+   "s": "the channel: the medium through which a message travels from sender to receiver. The other options describe the communication process, noise, encoding.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Selection and use of instructional materials, integration of media refers to",
+   "o": [
+    "the age, ability, background and needs of learners that guide media choice",
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the statements of what learners should be able to do after instruction",
+    "the standards used to judge whether a material suits the learners, objectives and available resources"
+   ],
+   "a": 1,
+   "s": "integration of media: the planned fitting of a material into the lesson rather than its casual display. The other options describe learner characteristics, selection criteria for instructional media, instructional objectives.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines evaluation of instructional materials.",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the standards used to judge whether a material suits the learners, objectives and available resources",
+    "the judgement of a material's worth before, during and after use",
+    "the making of teaching materials from locally available resources when standard ones are absent"
+   ],
+   "a": 2,
+   "s": "evaluation of instructional materials: the judgement of a material's worth before, during and after use. The other options describe selection criteria for instructional media, improvisation of instructional materials, educational technology.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "educational technology is best described as",
+   "o": [
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the use of devices, tools and systems to support educational activities",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the systematic planning of instruction from objectives through evaluation"
+   ],
+   "a": 2,
+   "s": "educational technology: the systematic application of knowledge about learning and communication to improve instruction. The other options describe instructional technology, technology in education, instructional design.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes encoding?",
+   "o": [
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the medium through which a message travels from sender to receiver",
+    "the receiver's response which tells the sender whether the message was understood",
+    "the transmission of a message from a source to a receiver through a channel with feedback"
+   ],
+   "a": 0,
+   "s": "encoding: the process of converting ideas into symbols or signals that can be transmitted. The other options describe feedback, the communication process, the channel.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the visual instruction movement?",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the early collection of real objects used to support teaching before modern media",
+    "the teaching method in which content is arranged in small steps with immediate feedback",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching"
+   ],
+   "a": 3,
+   "s": "the visual instruction movement: the early twentieth century movement that promoted pictures, slides and films in teaching. The other options describe the school museum, programmed instruction, educational technology.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains realia.",
+   "o": [
+    "real objects brought into the classroom to give learners direct experience",
+    "instructional materials that require a projector to display images on a screen",
+    "materials that carry instructional messages through sound only",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards"
+   ],
+   "a": 0,
+   "s": "realia: real objects brought into the classroom to give learners direct experience. The other options describe projected media, audio media, non-projected media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines improvisation of instructional materials.",
+   "o": [
+    "the judgement of a material's worth before, during and after use",
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the standards used to judge whether a material suits the learners, objectives and available resources",
+    "the making of teaching materials from locally available resources when standard ones are absent"
+   ],
+   "a": 3,
+   "s": "improvisation of instructional materials: the making of teaching materials from locally available resources when standard ones are absent. The other options describe selection criteria for instructional media, integration of media, evaluation of instructional materials.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Historical development of educational technology, the ICT era in education refers to",
+   "o": [
+    "the present stage in which digital networks, devices and online resources shape teaching and learning",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the early collection of real objects used to support teaching before modern media"
+   ],
+   "a": 0,
+   "s": "the ICT era in education: the present stage in which digital networks, devices and online resources shape teaching and learning. The other options describe the school museum, computer-assisted instruction, the audiovisual movement.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of educational technology, audiovisual instruction refers to",
+   "o": [
+    "teaching that uses both sound and pictures to make learning concrete",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the use of devices, tools and systems to support educational activities"
+   ],
+   "a": 0,
+   "s": "audiovisual instruction: teaching that uses both sound and pictures to make learning concrete. The other options describe instructional technology, educational technology, technology in education.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "a model is best described as",
+   "o": [
+    "materials that carry instructional messages through pictures or print without sound",
+    "a three dimensional representation of an object used when the real object cannot be brought to class",
+    "instructional materials that require a projector to display images on a screen",
+    "real objects brought into the classroom to give learners direct experience"
+   ],
+   "a": 1,
+   "s": "a model: a three dimensional representation of an object used when the real object cannot be brought to class. The other options describe visual media, realia, projected media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Communication process in instruction, noise refers to",
+   "o": [
+    "the process by which a receiver interprets the symbols of a message",
+    "the person who originates and encodes the instructional message",
+    "anything that interferes with the clear transmission or reception of a message",
+    "the process of converting ideas into symbols or signals that can be transmitted"
+   ],
+   "a": 2,
+   "s": "noise: anything that interferes with the clear transmission or reception of a message. The other options describe decoding, encoding, the sender.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes instructional design?",
+   "o": [
+    "teaching that uses both sound and pictures to make learning concrete",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the systematic planning of instruction from objectives through evaluation",
+    "the treatment of instruction as an organised whole of related parts working towards stated objectives"
+   ],
+   "a": 2,
+   "s": "instructional design: the systematic planning of instruction from objectives through evaluation. The other options describe the systems approach, audiovisual instruction, instructional technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a model?",
+   "o": [
+    "a three dimensional representation of an object used when the real object cannot be brought to class",
+    "materials that carry instructional messages through pictures or print without sound",
+    "instructional materials that require a projector to display images on a screen",
+    "materials that combine sound and picture to carry an instructional message"
+   ],
+   "a": 0,
+   "s": "a model: a three dimensional representation of an object used when the real object cannot be brought to class. The other options describe visual media, projected media, audiovisual media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes audio media?",
+   "o": [
+    "instructional materials that require a projector to display images on a screen",
+    "real objects brought into the classroom to give learners direct experience",
+    "materials that carry instructional messages through sound only",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards"
+   ],
+   "a": 2,
+   "s": "audio media: materials that carry instructional messages through sound only. The other options describe projected media, realia, non-projected media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains audio media.",
+   "o": [
+    "materials that combine sound and picture to carry an instructional message",
+    "instructional materials that require a projector to display images on a screen",
+    "materials that carry instructional messages through sound only",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards"
+   ],
+   "a": 2,
+   "s": "audio media: materials that carry instructional messages through sound only. The other options describe audiovisual media, projected media, non-projected media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "technology in education, as used in engineering drawing, means",
+   "o": [
+    "teaching that uses both sound and pictures to make learning concrete",
+    "the use of devices, tools and systems to support educational activities",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 1,
+   "s": "technology in education: the use of devices, tools and systems to support educational activities. The other options describe educational technology, instructional technology, audiovisual instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "technology in education is best described as",
+   "o": [
+    "the systematic planning of instruction from objectives through evaluation",
+    "the channels and materials used to carry instructional messages to learners",
+    "the use of devices, tools and systems to support educational activities",
+    "the treatment of instruction as an organised whole of related parts working towards stated objectives"
+   ],
+   "a": 2,
+   "s": "technology in education: the use of devices, tools and systems to support educational activities. The other options describe instructional design, educational media, the systems approach.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "overcrowded classrooms, as used in engineering drawing, means",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the official framework guiding the integration of information and communication technology into Nigerian schools",
+    "classes too large for media and individual attention to be used effectively"
+   ],
+   "a": 3,
+   "s": "overcrowded classrooms: classes too large for media and individual attention to be used effectively. The other options describe instructional technology, the national ICT policy in education, educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of educational technology, educational technology refers to",
+   "o": [
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the use of devices, tools and systems to support educational activities",
+    "teaching that uses both sound and pictures to make learning concrete",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 3,
+   "s": "educational technology: the systematic application of knowledge about learning and communication to improve instruction. The other options describe audiovisual instruction, technology in education, instructional technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines selection criteria for instructional media.",
+   "o": [
+    "the age, ability, background and needs of learners that guide media choice",
+    "the standards used to judge whether a material suits the learners, objectives and available resources",
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the statements of what learners should be able to do after instruction"
+   ],
+   "a": 1,
+   "s": "selection criteria for instructional media: the standards used to judge whether a material suits the learners, objectives and available resources. The other options describe instructional objectives, integration of media, learner characteristics.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "non-projected media, as used in engineering drawing, means",
+   "o": [
+    "materials that carry instructional messages through pictures or print without sound",
+    "materials that combine sound and picture to carry an instructional message",
+    "materials that carry instructional messages through sound only",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards"
+   ],
+   "a": 3,
+   "s": "non-projected media: instructional materials that are shown without a projector, such as charts, pictures and chalkboards. The other options describe audiovisual media, visual media, audio media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes decoding?",
+   "o": [
+    "the person who originates and encodes the instructional message",
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "the process by which a receiver interprets the symbols of a message"
+   ],
+   "a": 3,
+   "s": "decoding: the process by which a receiver interprets the symbols of a message. The other options describe encoding, the sender, the communication process.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "improvisation of instructional materials, as used in engineering drawing, means",
+   "o": [
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the making of teaching materials from locally available resources when standard ones are absent",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the judgement of a material's worth before, during and after use"
+   ],
+   "a": 1,
+   "s": "improvisation of instructional materials: the making of teaching materials from locally available resources when standard ones are absent. The other options describe evaluation of instructional materials, educational technology, integration of media.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "power supply as a barrier is best described as",
+   "o": [
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "classes too large for media and individual attention to be used effectively"
+   ],
+   "a": 2,
+   "s": "power supply as a barrier: the unreliable electricity that prevents the regular use of electrical instructional media. The other options describe educational technology, overcrowded classrooms, instructional technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "the ICT era in education, as used in engineering drawing, means",
+   "o": [
+    "the present stage in which digital networks, devices and online resources shape teaching and learning",
+    "the early collection of real objects used to support teaching before modern media",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the use of a computer program to present lessons and give learners immediate responses"
+   ],
+   "a": 0,
+   "s": "the ICT era in education: the present stage in which digital networks, devices and online resources shape teaching and learning. The other options describe computer-assisted instruction, the school museum, the visual instruction movement.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Instructional media and their classification, a model refers to",
+   "o": [
+    "real objects brought into the classroom to give learners direct experience",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards",
+    "materials that carry instructional messages through pictures or print without sound",
+    "a three dimensional representation of an object used when the real object cannot be brought to class"
+   ],
+   "a": 3,
+   "s": "a model: a three dimensional representation of an object used when the real object cannot be brought to class. The other options describe visual media, realia, non-projected media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines realia.",
+   "o": [
+    "materials that combine sound and picture to carry an instructional message",
+    "real objects brought into the classroom to give learners direct experience",
+    "instructional materials that require a projector to display images on a screen",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards"
+   ],
+   "a": 1,
+   "s": "realia: real objects brought into the classroom to give learners direct experience. The other options describe non-projected media, projected media, audiovisual media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "selection criteria for instructional media is best described as",
+   "o": [
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the making of teaching materials from locally available resources when standard ones are absent",
+    "the standards used to judge whether a material suits the learners, objectives and available resources",
+    "the statements of what learners should be able to do after instruction"
+   ],
+   "a": 2,
+   "s": "selection criteria for instructional media: the standards used to judge whether a material suits the learners, objectives and available resources. The other options describe instructional objectives, integration of media, improvisation of instructional materials.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains teacher training in educational technology.",
+   "o": [
+    "the official framework guiding the integration of information and communication technology into Nigerian schools",
+    "the shortage of funds, equipment and materials that limits the use of educational technology",
+    "the preparation of teachers to select, use and maintain instructional media",
+    "the design and use of instructional systems and media to solve teaching and learning problems"
+   ],
+   "a": 2,
+   "s": "teacher training in educational technology: the preparation of teachers to select, use and maintain instructional media. The other options describe the national ICT policy in education, instructional technology, the resource constraint in Nigerian schools.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "encoding, as used in engineering drawing, means",
+   "o": [
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "the receiver's response which tells the sender whether the message was understood",
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "anything that interferes with the clear transmission or reception of a message"
+   ],
+   "a": 2,
+   "s": "encoding: the process of converting ideas into symbols or signals that can be transmitted. The other options describe noise, the communication process, feedback.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "the school museum is best described as",
+   "o": [
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the early collection of real objects used to support teaching before modern media",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 2,
+   "s": "the school museum: the early collection of real objects used to support teaching before modern media. The other options describe the visual instruction movement, computer-assisted instruction, educational technology.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains learner characteristics.",
+   "o": [
+    "the age, ability, background and needs of learners that guide media choice",
+    "the statements of what learners should be able to do after instruction",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the judgement of a material's worth before, during and after use"
+   ],
+   "a": 0,
+   "s": "learner characteristics: the age, ability, background and needs of learners that guide media choice. The other options describe evaluation of instructional materials, instructional objectives, educational technology.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "the resource constraint in Nigerian schools, as used in engineering drawing, means",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "the shortage of funds, equipment and materials that limits the use of educational technology",
+    "the design and use of instructional systems and media to solve teaching and learning problems"
+   ],
+   "a": 2,
+   "s": "the resource constraint in Nigerian schools: the shortage of funds, equipment and materials that limits the use of educational technology. The other options describe educational technology, power supply as a barrier, instructional technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the resource constraint in Nigerian schools?",
+   "o": [
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "the official framework guiding the integration of information and communication technology into Nigerian schools",
+    "the shortage of funds, equipment and materials that limits the use of educational technology"
+   ],
+   "a": 3,
+   "s": "the resource constraint in Nigerian schools: the shortage of funds, equipment and materials that limits the use of educational technology. The other options describe instructional technology, power supply as a barrier, the national ICT policy in education.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains programmed instruction.",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the teaching method in which content is arranged in small steps with immediate feedback"
+   ],
+   "a": 3,
+   "s": "programmed instruction: the teaching method in which content is arranged in small steps with immediate feedback. The other options describe the visual instruction movement, computer-assisted instruction, educational technology.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "educational media is best described as",
+   "o": [
+    "the systematic planning of instruction from objectives through evaluation",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the channels and materials used to carry instructional messages to learners",
+    "the treatment of instruction as an organised whole of related parts working towards stated objectives"
+   ],
+   "a": 2,
+   "s": "educational media: the channels and materials used to carry instructional messages to learners. The other options describe instructional technology, the systems approach, instructional design.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes feedback?",
+   "o": [
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "anything that interferes with the clear transmission or reception of a message",
+    "the receiver's response which tells the sender whether the message was understood",
+    "the process of converting ideas into symbols or signals that can be transmitted"
+   ],
+   "a": 2,
+   "s": "feedback: the receiver's response which tells the sender whether the message was understood. The other options describe the communication process, noise, encoding.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Educational technology in Nigerian classrooms, power supply as a barrier refers to",
+   "o": [
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "the official framework guiding the integration of information and communication technology into Nigerian schools",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 0,
+   "s": "power supply as a barrier: the unreliable electricity that prevents the regular use of electrical instructional media. The other options describe instructional technology, the national ICT policy in education, educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines technology in education.",
+   "o": [
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the use of devices, tools and systems to support educational activities",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the channels and materials used to carry instructional messages to learners"
+   ],
+   "a": 1,
+   "s": "technology in education: the use of devices, tools and systems to support educational activities. The other options describe educational technology, educational media, instructional technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "educational media, as used in engineering drawing, means",
+   "o": [
+    "the systematic planning of instruction from objectives through evaluation",
+    "the channels and materials used to carry instructional messages to learners",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "teaching that uses both sound and pictures to make learning concrete"
+   ],
+   "a": 1,
+   "s": "educational media: the channels and materials used to carry instructional messages to learners. The other options describe instructional design, educational technology, audiovisual instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "evaluation of instructional materials is best described as",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the judgement of a material's worth before, during and after use",
+    "the age, ability, background and needs of learners that guide media choice",
+    "the standards used to judge whether a material suits the learners, objectives and available resources"
+   ],
+   "a": 1,
+   "s": "evaluation of instructional materials: the judgement of a material's worth before, during and after use. The other options describe educational technology, selection criteria for instructional media, learner characteristics.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Selection and use of instructional materials, instructional objectives refers to",
+   "o": [
+    "the age, ability, background and needs of learners that guide media choice",
+    "the statements of what learners should be able to do after instruction",
+    "the standards used to judge whether a material suits the learners, objectives and available resources",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 1,
+   "s": "instructional objectives: the statements of what learners should be able to do after instruction. The other options describe learner characteristics, selection criteria for instructional media, educational technology.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "the national ICT policy in education is best described as",
+   "o": [
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "classes too large for media and individual attention to be used effectively",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the official framework guiding the integration of information and communication technology into Nigerian schools"
+   ],
+   "a": 3,
+   "s": "the national ICT policy in education: the official framework guiding the integration of information and communication technology into Nigerian schools. The other options describe instructional technology, power supply as a barrier, overcrowded classrooms.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of educational technology, the systems approach refers to",
+   "o": [
+    "the treatment of instruction as an organised whole of related parts working towards stated objectives",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the systematic planning of instruction from objectives through evaluation",
+    "the design and use of instructional systems and media to solve teaching and learning problems"
+   ],
+   "a": 0,
+   "s": "the systems approach: the treatment of instruction as an organised whole of related parts working towards stated objectives. The other options describe educational technology, instructional technology, instructional design.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "the audiovisual movement is best described as",
+   "o": [
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the early collection of real objects used to support teaching before modern media",
+    "the present stage in which digital networks, devices and online resources shape teaching and learning"
+   ],
+   "a": 1,
+   "s": "the audiovisual movement: the period when radio, film and television were adopted as classroom teaching aids. The other options describe the school museum, computer-assisted instruction, the ICT era in education.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the communication process.",
+   "o": [
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the receiver's response which tells the sender whether the message was understood",
+    "the process by which a receiver interprets the symbols of a message",
+    "the transmission of a message from a source to a receiver through a channel with feedback"
+   ],
+   "a": 3,
+   "s": "the communication process: the transmission of a message from a source to a receiver through a channel with feedback. The other options describe decoding, encoding, feedback.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "educational technology, as used in engineering drawing, means",
+   "o": [
+    "the use of devices, tools and systems to support educational activities",
+    "teaching that uses both sound and pictures to make learning concrete",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the design and use of instructional systems and media to solve teaching and learning problems"
+   ],
+   "a": 2,
+   "s": "educational technology: the systematic application of knowledge about learning and communication to improve instruction. The other options describe technology in education, audiovisual instruction, instructional technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "projected media is best described as",
+   "o": [
+    "instructional materials that require a projector to display images on a screen",
+    "materials that combine sound and picture to carry an instructional message",
+    "materials that carry instructional messages through sound only",
+    "real objects brought into the classroom to give learners direct experience"
+   ],
+   "a": 0,
+   "s": "projected media: instructional materials that require a projector to display images on a screen. The other options describe audio media, audiovisual media, realia.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "non-projected media is best described as",
+   "o": [
+    "materials that carry instructional messages through pictures or print without sound",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards",
+    "real objects brought into the classroom to give learners direct experience",
+    "materials that combine sound and picture to carry an instructional message"
+   ],
+   "a": 1,
+   "s": "non-projected media: instructional materials that are shown without a projector, such as charts, pictures and chalkboards. The other options describe audiovisual media, visual media, realia.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "the systems approach, as used in engineering drawing, means",
+   "o": [
+    "the treatment of instruction as an organised whole of related parts working towards stated objectives",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the channels and materials used to carry instructional messages to learners"
+   ],
+   "a": 0,
+   "s": "the systems approach: the treatment of instruction as an organised whole of related parts working towards stated objectives. The other options describe educational media, instructional technology, educational technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Selection and use of instructional materials, learner characteristics refers to",
+   "o": [
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the age, ability, background and needs of learners that guide media choice",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the standards used to judge whether a material suits the learners, objectives and available resources"
+   ],
+   "a": 1,
+   "s": "learner characteristics: the age, ability, background and needs of learners that guide media choice. The other options describe educational technology, integration of media, selection criteria for instructional media.",
+   "t": "Selection and use of instructional materials",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the school museum?",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the early collection of real objects used to support teaching before modern media"
+   ],
+   "a": 3,
+   "s": "the school museum: the early collection of real objects used to support teaching before modern media. The other options describe educational technology, the visual instruction movement, computer-assisted instruction.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the resource constraint in Nigerian schools.",
+   "o": [
+    "the preparation of teachers to select, use and maintain instructional media",
+    "the shortage of funds, equipment and materials that limits the use of educational technology",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the unreliable electricity that prevents the regular use of electrical instructional media"
+   ],
+   "a": 1,
+   "s": "the resource constraint in Nigerian schools: the shortage of funds, equipment and materials that limits the use of educational technology. The other options describe power supply as a barrier, teacher training in educational technology, instructional technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes power supply as a barrier?",
+   "o": [
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the preparation of teachers to select, use and maintain instructional media",
+    "the shortage of funds, equipment and materials that limits the use of educational technology"
+   ],
+   "a": 0,
+   "s": "power supply as a barrier: the unreliable electricity that prevents the regular use of electrical instructional media. The other options describe educational technology, the resource constraint in Nigerian schools, teacher training in educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes noise?",
+   "o": [
+    "the person who originates and encodes the instructional message",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "the medium through which a message travels from sender to receiver",
+    "anything that interferes with the clear transmission or reception of a message"
+   ],
+   "a": 3,
+   "s": "noise: anything that interferes with the clear transmission or reception of a message. The other options describe the channel, the sender, the communication process.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains feedback.",
+   "o": [
+    "the process by which a receiver interprets the symbols of a message",
+    "the person who originates and encodes the instructional message",
+    "the receiver's response which tells the sender whether the message was understood",
+    "the transmission of a message from a source to a receiver through a channel with feedback"
+   ],
+   "a": 2,
+   "s": "feedback: the receiver's response which tells the sender whether the message was understood. The other options describe the communication process, the sender, decoding.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "the ICT era in education is best described as",
+   "o": [
+    "the present stage in which digital networks, devices and online resources shape teaching and learning",
+    "the teaching method in which content is arranged in small steps with immediate feedback",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 0,
+   "s": "the ICT era in education: the present stage in which digital networks, devices and online resources shape teaching and learning. The other options describe programmed instruction, educational technology, the audiovisual movement.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes instructional technology?",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the channels and materials used to carry instructional messages to learners",
+    "the systematic planning of instruction from objectives through evaluation",
+    "the design and use of instructional systems and media to solve teaching and learning problems"
+   ],
+   "a": 3,
+   "s": "instructional technology: the design and use of instructional systems and media to solve teaching and learning problems. The other options describe educational media, instructional design, educational technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Historical development of educational technology, programmed instruction refers to",
+   "o": [
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the teaching method in which content is arranged in small steps with immediate feedback"
+   ],
+   "a": 3,
+   "s": "programmed instruction: the teaching method in which content is arranged in small steps with immediate feedback. The other options describe computer-assisted instruction, educational technology, the visual instruction movement.",
+   "t": "Historical development of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Instructional media and their classification, non-projected media refers to",
+   "o": [
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards",
+    "real objects brought into the classroom to give learners direct experience",
+    "materials that carry instructional messages through sound only",
+    "instructional materials that require a projector to display images on a screen"
+   ],
+   "a": 0,
+   "s": "non-projected media: instructional materials that are shown without a projector, such as charts, pictures and chalkboards. The other options describe realia, audio media, projected media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the channel.",
+   "o": [
+    "the person who originates and encodes the instructional message",
+    "anything that interferes with the clear transmission or reception of a message",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "the medium through which a message travels from sender to receiver"
+   ],
+   "a": 3,
+   "s": "the channel: the medium through which a message travels from sender to receiver. The other options describe the sender, noise, the communication process.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "visual media, as used in engineering drawing, means",
+   "o": [
+    "materials that carry instructional messages through sound only",
+    "materials that carry instructional messages through pictures or print without sound",
+    "a three dimensional representation of an object used when the real object cannot be brought to class",
+    "instructional materials that require a projector to display images on a screen"
+   ],
+   "a": 1,
+   "s": "visual media: materials that carry instructional messages through pictures or print without sound. The other options describe projected media, a model, audio media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "audiovisual instruction, as used in engineering drawing, means",
+   "o": [
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the systematic planning of instruction from objectives through evaluation",
+    "the channels and materials used to carry instructional messages to learners",
+    "teaching that uses both sound and pictures to make learning concrete"
+   ],
+   "a": 3,
+   "s": "audiovisual instruction: teaching that uses both sound and pictures to make learning concrete. The other options describe educational media, instructional technology, instructional design.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "visual media is best described as",
+   "o": [
+    "a three dimensional representation of an object used when the real object cannot be brought to class",
+    "materials that carry instructional messages through pictures or print without sound",
+    "real objects brought into the classroom to give learners direct experience",
+    "materials that carry instructional messages through sound only"
+   ],
+   "a": 1,
+   "s": "visual media: materials that carry instructional messages through pictures or print without sound. The other options describe realia, audio media, a model.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "teacher training in educational technology, as used in engineering drawing, means",
+   "o": [
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the preparation of teachers to select, use and maintain instructional media"
+   ],
+   "a": 3,
+   "s": "teacher training in educational technology: the preparation of teachers to select, use and maintain instructional media. The other options describe power supply as a barrier, instructional technology, educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the sender?",
+   "o": [
+    "the process by which a receiver interprets the symbols of a message",
+    "the receiver's response which tells the sender whether the message was understood",
+    "the person who originates and encodes the instructional message",
+    "the transmission of a message from a source to a receiver through a channel with feedback"
+   ],
+   "a": 2,
+   "s": "the sender: the person who originates and encodes the instructional message. The other options describe the communication process, feedback, decoding.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the sender.",
+   "o": [
+    "the person who originates and encodes the instructional message",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the receiver's response which tells the sender whether the message was understood"
+   ],
+   "a": 0,
+   "s": "the sender: the person who originates and encodes the instructional message. The other options describe feedback, the communication process, encoding.",
+   "t": "Communication process in instruction",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines instructional design.",
+   "o": [
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the use of devices, tools and systems to support educational activities",
+    "the systematic planning of instruction from objectives through evaluation",
+    "teaching that uses both sound and pictures to make learning concrete"
+   ],
+   "a": 2,
+   "s": "instructional design: the systematic planning of instruction from objectives through evaluation. The other options describe instructional technology, technology in education, audiovisual instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains projected media.",
+   "o": [
+    "materials that carry instructional messages through pictures or print without sound",
+    "materials that carry instructional messages through sound only",
+    "instructional materials that require a projector to display images on a screen",
+    "real objects brought into the classroom to give learners direct experience"
+   ],
+   "a": 2,
+   "s": "projected media: instructional materials that require a projector to display images on a screen. The other options describe realia, visual media, audio media.",
+   "t": "Instructional media and their classification",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the systems approach.",
+   "o": [
+    "the treatment of instruction as an organised whole of related parts working towards stated objectives",
+    "the channels and materials used to carry instructional messages to learners",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "teaching that uses both sound and pictures to make learning concrete"
+   ],
+   "a": 0,
+   "s": "the systems approach: the treatment of instruction as an organised whole of related parts working towards stated objectives. The other options describe educational technology, educational media, audiovisual instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines learner characteristics.",
+   "o": [
+    "the judgement of a material's worth before, during and after use",
+    "the age, ability, background and needs of learners that guide media choice",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the standards used to judge whether a material suits the learners, objectives and available resources"
+   ],
+   "a": 1,
+   "s": "learner characteristics: the age, ability, background and needs of learners that guide media choice. The other options describe evaluation of instructional materials, educational technology, selection criteria for instructional media.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the visual instruction movement.",
+   "o": [
+    "the early collection of real objects used to support teaching before modern media",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the teaching method in which content is arranged in small steps with immediate feedback",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching"
+   ],
+   "a": 3,
+   "s": "the visual instruction movement: the early twentieth century movement that promoted pictures, slides and films in teaching. The other options describe the audiovisual movement, programmed instruction, the school museum.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Instructional media and their classification, audio media refers to",
+   "o": [
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards",
+    "materials that carry instructional messages through sound only",
+    "real objects brought into the classroom to give learners direct experience",
+    "materials that combine sound and picture to carry an instructional message"
+   ],
+   "a": 1,
+   "s": "audio media: materials that carry instructional messages through sound only. The other options describe non-projected media, audiovisual media, realia.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of educational technology, instructional design refers to",
+   "o": [
+    "the systematic planning of instruction from objectives through evaluation",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the use of devices, tools and systems to support educational activities",
+    "the design and use of instructional systems and media to solve teaching and learning problems"
+   ],
+   "a": 0,
+   "s": "instructional design: the systematic planning of instruction from objectives through evaluation. The other options describe instructional technology, technology in education, educational technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes instructional objectives?",
+   "o": [
+    "the statements of what learners should be able to do after instruction",
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the standards used to judge whether a material suits the learners, objectives and available resources",
+    "the making of teaching materials from locally available resources when standard ones are absent"
+   ],
+   "a": 0,
+   "s": "instructional objectives: the statements of what learners should be able to do after instruction. The other options describe improvisation of instructional materials, integration of media, selection criteria for instructional media.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes realia?",
+   "o": [
+    "a three dimensional representation of an object used when the real object cannot be brought to class",
+    "materials that combine sound and picture to carry an instructional message",
+    "real objects brought into the classroom to give learners direct experience",
+    "instructional materials that require a projector to display images on a screen"
+   ],
+   "a": 2,
+   "s": "realia: real objects brought into the classroom to give learners direct experience. The other options describe a model, projected media, audiovisual media.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Instructional media and their classification, visual media refers to",
+   "o": [
+    "materials that combine sound and picture to carry an instructional message",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards",
+    "materials that carry instructional messages through pictures or print without sound",
+    "instructional materials that require a projector to display images on a screen"
+   ],
+   "a": 2,
+   "s": "visual media: materials that carry instructional messages through pictures or print without sound. The other options describe non-projected media, audiovisual media, projected media.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Selection and use of instructional materials, evaluation of instructional materials refers to",
+   "o": [
+    "the judgement of a material's worth before, during and after use",
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the statements of what learners should be able to do after instruction"
+   ],
+   "a": 0,
+   "s": "evaluation of instructional materials: the judgement of a material's worth before, during and after use. The other options describe educational technology, instructional objectives, integration of media.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines audiovisual media.",
+   "o": [
+    "materials that carry instructional messages through sound only",
+    "a three dimensional representation of an object used when the real object cannot be brought to class",
+    "materials that combine sound and picture to carry an instructional message",
+    "instructional materials that require a projector to display images on a screen"
+   ],
+   "a": 2,
+   "s": "audiovisual media: materials that combine sound and picture to carry an instructional message. The other options describe projected media, audio media, a model.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the national ICT policy in education?",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the shortage of funds, equipment and materials that limits the use of educational technology",
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "the official framework guiding the integration of information and communication technology into Nigerian schools"
+   ],
+   "a": 3,
+   "s": "the national ICT policy in education: the official framework guiding the integration of information and communication technology into Nigerian schools. The other options describe the resource constraint in Nigerian schools, power supply as a barrier, educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the audiovisual movement.",
+   "o": [
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the present stage in which digital networks, devices and online resources shape teaching and learning"
+   ],
+   "a": 2,
+   "s": "the audiovisual movement: the period when radio, film and television were adopted as classroom teaching aids. The other options describe the visual instruction movement, computer-assisted instruction, the ICT era in education.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "decoding, as used in engineering drawing, means",
+   "o": [
+    "the receiver's response which tells the sender whether the message was understood",
+    "the person who originates and encodes the instructional message",
+    "the process by which a receiver interprets the symbols of a message",
+    "anything that interferes with the clear transmission or reception of a message"
+   ],
+   "a": 2,
+   "s": "decoding: the process by which a receiver interprets the symbols of a message. The other options describe the sender, noise, feedback.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains decoding.",
+   "o": [
+    "the process by which a receiver interprets the symbols of a message",
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the receiver's response which tells the sender whether the message was understood",
+    "the person who originates and encodes the instructional message"
+   ],
+   "a": 0,
+   "s": "decoding: the process by which a receiver interprets the symbols of a message. The other options describe encoding, feedback, the sender.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "the visual instruction movement, as used in engineering drawing, means",
+   "o": [
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the teaching method in which content is arranged in small steps with immediate feedback"
+   ],
+   "a": 0,
+   "s": "the visual instruction movement: the early twentieth century movement that promoted pictures, slides and films in teaching. The other options describe programmed instruction, computer-assisted instruction, educational technology.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Historical development of educational technology, computer-assisted instruction refers to",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the present stage in which digital networks, devices and online resources shape teaching and learning",
+    "the use of a computer program to present lessons and give learners immediate responses"
+   ],
+   "a": 3,
+   "s": "computer-assisted instruction: the use of a computer program to present lessons and give learners immediate responses. The other options describe the ICT era in education, educational technology, the visual instruction movement.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Communication process in instruction, the sender refers to",
+   "o": [
+    "the person who originates and encodes the instructional message",
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "anything that interferes with the clear transmission or reception of a message"
+   ],
+   "a": 0,
+   "s": "the sender: the person who originates and encodes the instructional message. The other options describe encoding, noise, the communication process.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Educational technology in Nigerian classrooms, the national ICT policy in education refers to",
+   "o": [
+    "the unreliable electricity that prevents the regular use of electrical instructional media",
+    "the official framework guiding the integration of information and communication technology into Nigerian schools",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the shortage of funds, equipment and materials that limits the use of educational technology"
+   ],
+   "a": 1,
+   "s": "the national ICT policy in education: the official framework guiding the integration of information and communication technology into Nigerian schools. The other options describe power supply as a barrier, instructional technology, the resource constraint in Nigerian schools.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains audiovisual instruction.",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "teaching that uses both sound and pictures to make learning concrete",
+    "the channels and materials used to carry instructional messages to learners"
+   ],
+   "a": 2,
+   "s": "audiovisual instruction: teaching that uses both sound and pictures to make learning concrete. The other options describe educational media, educational technology, instructional technology.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes computer-assisted instruction?",
+   "o": [
+    "the early collection of real objects used to support teaching before modern media",
+    "the teaching method in which content is arranged in small steps with immediate feedback",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the use of a computer program to present lessons and give learners immediate responses"
+   ],
+   "a": 3,
+   "s": "computer-assisted instruction: the use of a computer program to present lessons and give learners immediate responses. The other options describe the school museum, the audiovisual movement, programmed instruction.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains instructional technology.",
+   "o": [
+    "the treatment of instruction as an organised whole of related parts working towards stated objectives",
+    "the systematic planning of instruction from objectives through evaluation",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the channels and materials used to carry instructional messages to learners"
+   ],
+   "a": 2,
+   "s": "instructional technology: the design and use of instructional systems and media to solve teaching and learning problems. The other options describe the systems approach, instructional design, educational media.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "projected media, as used in engineering drawing, means",
+   "o": [
+    "real objects brought into the classroom to give learners direct experience",
+    "materials that carry instructional messages through pictures or print without sound",
+    "materials that combine sound and picture to carry an instructional message",
+    "instructional materials that require a projector to display images on a screen"
+   ],
+   "a": 3,
+   "s": "projected media: instructional materials that require a projector to display images on a screen. The other options describe audiovisual media, visual media, realia.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "audiovisual media, as used in engineering drawing, means",
+   "o": [
+    "real objects brought into the classroom to give learners direct experience",
+    "materials that combine sound and picture to carry an instructional message",
+    "materials that carry instructional messages through sound only",
+    "materials that carry instructional messages through pictures or print without sound"
+   ],
+   "a": 1,
+   "s": "audiovisual media: materials that combine sound and picture to carry an instructional message. The other options describe visual media, realia, audio media.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "integration of media is best described as",
+   "o": [
+    "the age, ability, background and needs of learners that guide media choice",
+    "the statements of what learners should be able to do after instruction",
+    "the making of teaching materials from locally available resources when standard ones are absent",
+    "the planned fitting of a material into the lesson rather than its casual display"
+   ],
+   "a": 3,
+   "s": "integration of media: the planned fitting of a material into the lesson rather than its casual display. The other options describe learner characteristics, improvisation of instructional materials, instructional objectives.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "audiovisual media is best described as",
+   "o": [
+    "a three dimensional representation of an object used when the real object cannot be brought to class",
+    "instructional materials that are shown without a projector, such as charts, pictures and chalkboards",
+    "materials that combine sound and picture to carry an instructional message",
+    "materials that carry instructional messages through pictures or print without sound"
+   ],
+   "a": 2,
+   "s": "audiovisual media: materials that combine sound and picture to carry an instructional message. The other options describe visual media, a model, non-projected media.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Selection and use of instructional materials, improvisation of instructional materials refers to",
+   "o": [
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the making of teaching materials from locally available resources when standard ones are absent",
+    "the judgement of a material's worth before, during and after use",
+    "the standards used to judge whether a material suits the learners, objectives and available resources"
+   ],
+   "a": 1,
+   "s": "improvisation of instructional materials: the making of teaching materials from locally available resources when standard ones are absent. The other options describe selection criteria for instructional media, educational technology, evaluation of instructional materials.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains integration of media.",
+   "o": [
+    "the planned fitting of a material into the lesson rather than its casual display",
+    "the age, ability, background and needs of learners that guide media choice",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the making of teaching materials from locally available resources when standard ones are absent"
+   ],
+   "a": 0,
+   "s": "integration of media: the planned fitting of a material into the lesson rather than its casual display. The other options describe improvisation of instructional materials, learner characteristics, educational technology.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes programmed instruction?",
+   "o": [
+    "the teaching method in which content is arranged in small steps with immediate feedback",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the present stage in which digital networks, devices and online resources shape teaching and learning"
+   ],
+   "a": 0,
+   "s": "programmed instruction: the teaching method in which content is arranged in small steps with immediate feedback. The other options describe educational technology, the ICT era in education, the audiovisual movement.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains selection criteria for instructional media.",
+   "o": [
+    "the standards used to judge whether a material suits the learners, objectives and available resources",
+    "the judgement of a material's worth before, during and after use",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the statements of what learners should be able to do after instruction"
+   ],
+   "a": 0,
+   "s": "selection criteria for instructional media: the standards used to judge whether a material suits the learners, objectives and available resources. The other options describe instructional objectives, evaluation of instructional materials, educational technology.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines feedback.",
+   "o": [
+    "the receiver's response which tells the sender whether the message was understood",
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "the person who originates and encodes the instructional message"
+   ],
+   "a": 0,
+   "s": "feedback: the receiver's response which tells the sender whether the message was understood. The other options describe the communication process, the sender, encoding.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Educational technology in Nigerian classrooms, overcrowded classrooms refers to",
+   "o": [
+    "the shortage of funds, equipment and materials that limits the use of educational technology",
+    "classes too large for media and individual attention to be used effectively",
+    "the preparation of teachers to select, use and maintain instructional media",
+    "the design and use of instructional systems and media to solve teaching and learning problems"
+   ],
+   "a": 1,
+   "s": "overcrowded classrooms: classes too large for media and individual attention to be used effectively. The other options describe the resource constraint in Nigerian schools, instructional technology, teacher training in educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains computer-assisted instruction.",
+   "o": [
+    "the use of a computer program to present lessons and give learners immediate responses",
+    "the early twentieth century movement that promoted pictures, slides and films in teaching",
+    "the early collection of real objects used to support teaching before modern media",
+    "the present stage in which digital networks, devices and online resources shape teaching and learning"
+   ],
+   "a": 0,
+   "s": "computer-assisted instruction: the use of a computer program to present lessons and give learners immediate responses. The other options describe the school museum, the ICT era in education, the visual instruction movement.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Historical development of educational technology, the school museum refers to",
+   "o": [
+    "the teaching method in which content is arranged in small steps with immediate feedback",
+    "the period when radio, film and television were adopted as classroom teaching aids",
+    "the systematic application of knowledge about learning and communication to improve instruction",
+    "the early collection of real objects used to support teaching before modern media"
+   ],
+   "a": 3,
+   "s": "the school museum: the early collection of real objects used to support teaching before modern media. The other options describe educational technology, programmed instruction, the audiovisual movement.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "instructional technology, as used in engineering drawing, means",
+   "o": [
+    "teaching that uses both sound and pictures to make learning concrete",
+    "the design and use of instructional systems and media to solve teaching and learning problems",
+    "the channels and materials used to carry instructional messages to learners",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 1,
+   "s": "instructional technology: the design and use of instructional systems and media to solve teaching and learning problems. The other options describe educational technology, audiovisual instruction, educational media.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "the channel is best described as",
+   "o": [
+    "the receiver's response which tells the sender whether the message was understood",
+    "the person who originates and encodes the instructional message",
+    "the medium through which a message travels from sender to receiver",
+    "the process by which a receiver interprets the symbols of a message"
+   ],
+   "a": 2,
+   "s": "the channel: the medium through which a message travels from sender to receiver. The other options describe decoding, the sender, feedback.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines instructional objectives.",
+   "o": [
+    "the making of teaching materials from locally available resources when standard ones are absent",
+    "the age, ability, background and needs of learners that guide media choice",
+    "the statements of what learners should be able to do after instruction",
+    "the judgement of a material's worth before, during and after use"
+   ],
+   "a": 2,
+   "s": "instructional objectives: the statements of what learners should be able to do after instruction. The other options describe improvisation of instructional materials, learner characteristics, evaluation of instructional materials.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes teacher training in educational technology?",
+   "o": [
+    "classes too large for media and individual attention to be used effectively",
+    "the preparation of teachers to select, use and maintain instructional media",
+    "the official framework guiding the integration of information and communication technology into Nigerian schools",
+    "the systematic application of knowledge about learning and communication to improve instruction"
+   ],
+   "a": 1,
+   "s": "teacher training in educational technology: the preparation of teachers to select, use and maintain instructional media. The other options describe the national ICT policy in education, educational technology, overcrowded classrooms.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "medium"
+  },
+  {
+   "q": "noise, as used in engineering drawing, means",
+   "o": [
+    "the process by which a receiver interprets the symbols of a message",
+    "the process of converting ideas into symbols or signals that can be transmitted",
+    "the receiver's response which tells the sender whether the message was understood",
+    "anything that interferes with the clear transmission or reception of a message"
+   ],
+   "a": 3,
+   "s": "noise: anything that interferes with the clear transmission or reception of a message. The other options describe feedback, encoding, decoding.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the communication process.",
+   "o": [
+    "anything that interferes with the clear transmission or reception of a message",
+    "the person who originates and encodes the instructional message",
+    "the transmission of a message from a source to a receiver through a channel with feedback",
+    "the receiver's response which tells the sender whether the message was understood"
+   ],
+   "a": 2,
+   "s": "the communication process: the transmission of a message from a source to a receiver through a channel with feedback. The other options describe the sender, feedback, noise.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the shortage of funds, equipment and materials that limits the use of educational technology?",
+   "o": [
+    "the national ICT policy in education",
+    "overcrowded classrooms",
+    "power supply as a barrier",
+    "the resource constraint in Nigerian schools"
+   ],
+   "a": 3,
+   "s": "the resource constraint in Nigerian schools: the shortage of funds, equipment and materials that limits the use of educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the systematic planning of instruction from objectives through evaluation.",
+   "o": [
+    "audiovisual instruction",
+    "educational technology",
+    "technology in education",
+    "instructional design"
+   ],
+   "a": 3,
+   "s": "instructional design: the systematic planning of instruction from objectives through evaluation.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the official framework guiding the integration of information and communication technology into Nigerian schools?",
+   "o": [
+    "teacher training in educational technology",
+    "the national ICT policy in education",
+    "power supply as a barrier",
+    "the resource constraint in Nigerian schools"
+   ],
+   "a": 1,
+   "s": "the national ICT policy in education: the official framework guiding the integration of information and communication technology into Nigerian schools.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "medium"
+  },
+  {
+   "q": "“real objects brought into the classroom to give learners direct experience” is the definition of",
+   "o": [
+    "visual media",
+    "audiovisual media",
+    "projected media",
+    "realia"
+   ],
+   "a": 3,
+   "s": "realia: real objects brought into the classroom to give learners direct experience.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "“the person who originates and encodes the instructional message” is the definition of",
+   "o": [
+    "the channel",
+    "encoding",
+    "the sender",
+    "feedback"
+   ],
+   "a": 2,
+   "s": "the sender: the person who originates and encodes the instructional message.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “materials that carry instructional messages through sound only”",
+   "o": [
+    "audio media",
+    "audiovisual media",
+    "projected media",
+    "visual media"
+   ],
+   "a": 0,
+   "s": "audio media: materials that carry instructional messages through sound only.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the present stage in which digital networks, devices and online resources shape teaching and learning” describes which of the following?",
+   "o": [
+    "the visual instruction movement",
+    "the school museum",
+    "the audiovisual movement",
+    "the ICT era in education"
+   ],
+   "a": 3,
+   "s": "the ICT era in education: the present stage in which digital networks, devices and online resources shape teaching and learning.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "“the standards used to judge whether a material suits the learners, objectives and available resources” is the definition of",
+   "o": [
+    "instructional objectives",
+    "selection criteria for instructional media",
+    "evaluation of instructional materials",
+    "educational technology"
+   ],
+   "a": 1,
+   "s": "selection criteria for instructional media: the standards used to judge whether a material suits the learners, objectives and available resources.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the receiver's response which tells the sender whether the message was understood” describes which of the following?",
+   "o": [
+    "the sender",
+    "noise",
+    "the communication process",
+    "feedback"
+   ],
+   "a": 3,
+   "s": "feedback: the receiver's response which tells the sender whether the message was understood.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the person who originates and encodes the instructional message”",
+   "o": [
+    "the channel",
+    "encoding",
+    "the sender",
+    "feedback"
+   ],
+   "a": 2,
+   "s": "the sender: the person who originates and encodes the instructional message.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as materials that carry instructional messages through pictures or print without sound.",
+   "o": [
+    "audio media",
+    "realia",
+    "visual media",
+    "a model"
+   ],
+   "a": 2,
+   "s": "visual media: materials that carry instructional messages through pictures or print without sound.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "“the early twentieth century movement that promoted pictures, slides and films in teaching” is the definition of",
+   "o": [
+    "educational technology",
+    "computer-assisted instruction",
+    "programmed instruction",
+    "the visual instruction movement"
+   ],
+   "a": 3,
+   "s": "the visual instruction movement: the early twentieth century movement that promoted pictures, slides and films in teaching.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the transmission of a message from a source to a receiver through a channel with feedback” describes which of the following?",
+   "o": [
+    "the communication process",
+    "decoding",
+    "noise",
+    "the channel"
+   ],
+   "a": 0,
+   "s": "the communication process: the transmission of a message from a source to a receiver through a channel with feedback.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the official framework guiding the integration of information and communication technology into Nigerian schools”",
+   "o": [
+    "the resource constraint in Nigerian schools",
+    "the national ICT policy in education",
+    "teacher training in educational technology",
+    "overcrowded classrooms"
+   ],
+   "a": 1,
+   "s": "the national ICT policy in education: the official framework guiding the integration of information and communication technology into Nigerian schools.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “materials that carry instructional messages through pictures or print without sound” describes which of the following?",
+   "o": [
+    "audio media",
+    "audiovisual media",
+    "visual media",
+    "a model"
+   ],
+   "a": 2,
+   "s": "visual media: materials that carry instructional messages through pictures or print without sound.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the standards used to judge whether a material suits the learners, objectives and available resources” describes which of the following?",
+   "o": [
+    "integration of media",
+    "instructional objectives",
+    "selection criteria for instructional media",
+    "evaluation of instructional materials"
+   ],
+   "a": 2,
+   "s": "selection criteria for instructional media: the standards used to judge whether a material suits the learners, objectives and available resources.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the process of converting ideas into symbols or signals that can be transmitted” describes which of the following?",
+   "o": [
+    "decoding",
+    "the sender",
+    "the communication process",
+    "encoding"
+   ],
+   "a": 3,
+   "s": "encoding: the process of converting ideas into symbols or signals that can be transmitted.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the teaching method in which content is arranged in small steps with immediate feedback”",
+   "o": [
+    "the school museum",
+    "the ICT era in education",
+    "the audiovisual movement",
+    "programmed instruction"
+   ],
+   "a": 3,
+   "s": "programmed instruction: the teaching method in which content is arranged in small steps with immediate feedback.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "“the period when radio, film and television were adopted as classroom teaching aids” is the definition of",
+   "o": [
+    "educational technology",
+    "the school museum",
+    "programmed instruction",
+    "the audiovisual movement"
+   ],
+   "a": 3,
+   "s": "the audiovisual movement: the period when radio, film and television were adopted as classroom teaching aids.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the early collection of real objects used to support teaching before modern media” describes which of the following?",
+   "o": [
+    "computer-assisted instruction",
+    "the visual instruction movement",
+    "the school museum",
+    "educational technology"
+   ],
+   "a": 2,
+   "s": "the school museum: the early collection of real objects used to support teaching before modern media.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as instructional materials that require a projector to display images on a screen.",
+   "o": [
+    "realia",
+    "audiovisual media",
+    "non-projected media",
+    "projected media"
+   ],
+   "a": 3,
+   "s": "projected media: instructional materials that require a projector to display images on a screen.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the person who originates and encodes the instructional message.",
+   "o": [
+    "feedback",
+    "the sender",
+    "encoding",
+    "decoding"
+   ],
+   "a": 1,
+   "s": "the sender: the person who originates and encodes the instructional message.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of a computer program to present lessons and give learners immediate responses”",
+   "o": [
+    "the visual instruction movement",
+    "the audiovisual movement",
+    "computer-assisted instruction",
+    "programmed instruction"
+   ],
+   "a": 2,
+   "s": "computer-assisted instruction: the use of a computer program to present lessons and give learners immediate responses.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means real objects brought into the classroom to give learners direct experience?",
+   "o": [
+    "visual media",
+    "non-projected media",
+    "audiovisual media",
+    "realia"
+   ],
+   "a": 3,
+   "s": "realia: real objects brought into the classroom to give learners direct experience.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means instructional materials that are shown without a projector, such as charts, pictures and chalkboards?",
+   "o": [
+    "visual media",
+    "non-projected media",
+    "projected media",
+    "audio media"
+   ],
+   "a": 1,
+   "s": "non-projected media: instructional materials that are shown without a projector, such as charts, pictures and chalkboards.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the making of teaching materials from locally available resources when standard ones are absent?",
+   "o": [
+    "integration of media",
+    "educational technology",
+    "selection criteria for instructional media",
+    "improvisation of instructional materials"
+   ],
+   "a": 3,
+   "s": "improvisation of instructional materials: the making of teaching materials from locally available resources when standard ones are absent.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the judgement of a material's worth before, during and after use.",
+   "o": [
+    "evaluation of instructional materials",
+    "learner characteristics",
+    "instructional objectives",
+    "integration of media"
+   ],
+   "a": 0,
+   "s": "evaluation of instructional materials: the judgement of a material's worth before, during and after use.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the design and use of instructional systems and media to solve teaching and learning problems.",
+   "o": [
+    "educational technology",
+    "the systems approach",
+    "educational media",
+    "instructional technology"
+   ],
+   "a": 3,
+   "s": "instructional technology: the design and use of instructional systems and media to solve teaching and learning problems.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “instructional materials that are shown without a projector, such as charts, pictures and chalkboards”",
+   "o": [
+    "non-projected media",
+    "projected media",
+    "audiovisual media",
+    "visual media"
+   ],
+   "a": 0,
+   "s": "non-projected media: instructional materials that are shown without a projector, such as charts, pictures and chalkboards.",
+   "t": "Instructional media and their classification",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the person who originates and encodes the instructional message?",
+   "o": [
+    "noise",
+    "the communication process",
+    "the sender",
+    "the channel"
+   ],
+   "a": 2,
+   "s": "the sender: the person who originates and encodes the instructional message.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the period when radio, film and television were adopted as classroom teaching aids”",
+   "o": [
+    "programmed instruction",
+    "the audiovisual movement",
+    "educational technology",
+    "the school museum"
+   ],
+   "a": 1,
+   "s": "the audiovisual movement: the period when radio, film and television were adopted as classroom teaching aids.",
+   "t": "Historical development of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as teaching that uses both sound and pictures to make learning concrete.",
+   "o": [
+    "instructional technology",
+    "audiovisual instruction",
+    "technology in education",
+    "educational media"
+   ],
+   "a": 1,
+   "s": "audiovisual instruction: teaching that uses both sound and pictures to make learning concrete.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the statements of what learners should be able to do after instruction”",
+   "o": [
+    "instructional objectives",
+    "evaluation of instructional materials",
+    "learner characteristics",
+    "integration of media"
+   ],
+   "a": 0,
+   "s": "instructional objectives: the statements of what learners should be able to do after instruction.",
+   "t": "Selection and use of instructional materials",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of devices, tools and systems to support educational activities”",
+   "o": [
+    "instructional design",
+    "instructional technology",
+    "educational technology",
+    "technology in education"
+   ],
+   "a": 3,
+   "s": "technology in education: the use of devices, tools and systems to support educational activities.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the systematic application of knowledge about learning and communication to improve instruction?",
+   "o": [
+    "the systems approach",
+    "instructional technology",
+    "educational technology",
+    "audiovisual instruction"
+   ],
+   "a": 2,
+   "s": "educational technology: the systematic application of knowledge about learning and communication to improve instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the use of devices, tools and systems to support educational activities.",
+   "o": [
+    "technology in education",
+    "audiovisual instruction",
+    "educational media",
+    "instructional design"
+   ],
+   "a": 0,
+   "s": "technology in education: the use of devices, tools and systems to support educational activities.",
+   "t": "Meaning and scope of educational technology",
+   "d": "medium"
+  },
+  {
+   "q": "“anything that interferes with the clear transmission or reception of a message” is the definition of",
+   "o": [
+    "noise",
+    "the channel",
+    "the communication process",
+    "the sender"
+   ],
+   "a": 0,
+   "s": "noise: anything that interferes with the clear transmission or reception of a message.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the process of converting ideas into symbols or signals that can be transmitted.",
+   "o": [
+    "feedback",
+    "noise",
+    "encoding",
+    "decoding"
+   ],
+   "a": 2,
+   "s": "encoding: the process of converting ideas into symbols or signals that can be transmitted.",
+   "t": "Communication process in instruction",
+   "d": "medium"
+  },
+  {
+   "q": "“teaching that uses both sound and pictures to make learning concrete” is the definition of",
+   "o": [
+    "audiovisual instruction",
+    "instructional technology",
+    "technology in education",
+    "educational media"
+   ],
+   "a": 0,
+   "s": "audiovisual instruction: teaching that uses both sound and pictures to make learning concrete.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means instructional materials that require a projector to display images on a screen?",
+   "o": [
+    "realia",
+    "non-projected media",
+    "audio media",
+    "projected media"
+   ],
+   "a": 3,
+   "s": "projected media: instructional materials that require a projector to display images on a screen.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the channels and materials used to carry instructional messages to learners.",
+   "o": [
+    "educational technology",
+    "instructional design",
+    "educational media",
+    "the systems approach"
+   ],
+   "a": 2,
+   "s": "educational media: the channels and materials used to carry instructional messages to learners.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "“the statements of what learners should be able to do after instruction” is the definition of",
+   "o": [
+    "integration of media",
+    "instructional objectives",
+    "evaluation of instructional materials",
+    "educational technology"
+   ],
+   "a": 1,
+   "s": "instructional objectives: the statements of what learners should be able to do after instruction.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the standards used to judge whether a material suits the learners, objectives and available resources?",
+   "o": [
+    "evaluation of instructional materials",
+    "instructional objectives",
+    "integration of media",
+    "selection criteria for instructional media"
+   ],
+   "a": 3,
+   "s": "selection criteria for instructional media: the standards used to judge whether a material suits the learners, objectives and available resources.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process by which a receiver interprets the symbols of a message?",
+   "o": [
+    "the communication process",
+    "the sender",
+    "decoding",
+    "feedback"
+   ],
+   "a": 2,
+   "s": "decoding: the process by which a receiver interprets the symbols of a message.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "“a three dimensional representation of an object used when the real object cannot be brought to class” is the definition of",
+   "o": [
+    "realia",
+    "a model",
+    "projected media",
+    "visual media"
+   ],
+   "a": 1,
+   "s": "a model: a three dimensional representation of an object used when the real object cannot be brought to class.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“the channels and materials used to carry instructional messages to learners” is the definition of",
+   "o": [
+    "instructional design",
+    "educational technology",
+    "educational media",
+    "instructional technology"
+   ],
+   "a": 2,
+   "s": "educational media: the channels and materials used to carry instructional messages to learners.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the unreliable electricity that prevents the regular use of electrical instructional media” describes which of the following?",
+   "o": [
+    "overcrowded classrooms",
+    "power supply as a barrier",
+    "the national ICT policy in education",
+    "educational technology"
+   ],
+   "a": 1,
+   "s": "power supply as a barrier: the unreliable electricity that prevents the regular use of electrical instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the person who originates and encodes the instructional message” describes which of the following?",
+   "o": [
+    "noise",
+    "the sender",
+    "the communication process",
+    "feedback"
+   ],
+   "a": 1,
+   "s": "the sender: the person who originates and encodes the instructional message.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “instructional materials that require a projector to display images on a screen”",
+   "o": [
+    "projected media",
+    "non-projected media",
+    "audio media",
+    "a model"
+   ],
+   "a": 0,
+   "s": "projected media: instructional materials that require a projector to display images on a screen.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“the preparation of teachers to select, use and maintain instructional media” is the definition of",
+   "o": [
+    "overcrowded classrooms",
+    "teacher training in educational technology",
+    "educational technology",
+    "instructional technology"
+   ],
+   "a": 1,
+   "s": "teacher training in educational technology: the preparation of teachers to select, use and maintain instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the period when radio, film and television were adopted as classroom teaching aids” describes which of the following?",
+   "o": [
+    "the audiovisual movement",
+    "the school museum",
+    "computer-assisted instruction",
+    "educational technology"
+   ],
+   "a": 0,
+   "s": "the audiovisual movement: the period when radio, film and television were adopted as classroom teaching aids.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the teaching method in which content is arranged in small steps with immediate feedback.",
+   "o": [
+    "the ICT era in education",
+    "the audiovisual movement",
+    "the school museum",
+    "programmed instruction"
+   ],
+   "a": 3,
+   "s": "programmed instruction: the teaching method in which content is arranged in small steps with immediate feedback.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the early twentieth century movement that promoted pictures, slides and films in teaching”",
+   "o": [
+    "programmed instruction",
+    "the ICT era in education",
+    "the visual instruction movement",
+    "computer-assisted instruction"
+   ],
+   "a": 2,
+   "s": "the visual instruction movement: the early twentieth century movement that promoted pictures, slides and films in teaching.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the present stage in which digital networks, devices and online resources shape teaching and learning.",
+   "o": [
+    "the school museum",
+    "programmed instruction",
+    "the ICT era in education",
+    "the audiovisual movement"
+   ],
+   "a": 2,
+   "s": "the ICT era in education: the present stage in which digital networks, devices and online resources shape teaching and learning.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "“the design and use of instructional systems and media to solve teaching and learning problems” is the definition of",
+   "o": [
+    "instructional design",
+    "instructional technology",
+    "technology in education",
+    "educational media"
+   ],
+   "a": 1,
+   "s": "instructional technology: the design and use of instructional systems and media to solve teaching and learning problems.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "“the planned fitting of a material into the lesson rather than its casual display” is the definition of",
+   "o": [
+    "improvisation of instructional materials",
+    "evaluation of instructional materials",
+    "selection criteria for instructional media",
+    "integration of media"
+   ],
+   "a": 3,
+   "s": "integration of media: the planned fitting of a material into the lesson rather than its casual display.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the statements of what learners should be able to do after instruction?",
+   "o": [
+    "integration of media",
+    "instructional objectives",
+    "evaluation of instructional materials",
+    "improvisation of instructional materials"
+   ],
+   "a": 1,
+   "s": "instructional objectives: the statements of what learners should be able to do after instruction.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the channels and materials used to carry instructional messages to learners”",
+   "o": [
+    "instructional design",
+    "the systems approach",
+    "educational media",
+    "instructional technology"
+   ],
+   "a": 2,
+   "s": "educational media: the channels and materials used to carry instructional messages to learners.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the early collection of real objects used to support teaching before modern media.",
+   "o": [
+    "computer-assisted instruction",
+    "the audiovisual movement",
+    "the school museum",
+    "the ICT era in education"
+   ],
+   "a": 2,
+   "s": "the school museum: the early collection of real objects used to support teaching before modern media.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "“the treatment of instruction as an organised whole of related parts working towards stated objectives” is the definition of",
+   "o": [
+    "the systems approach",
+    "audiovisual instruction",
+    "technology in education",
+    "educational technology"
+   ],
+   "a": 0,
+   "s": "the systems approach: the treatment of instruction as an organised whole of related parts working towards stated objectives.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process by which a receiver interprets the symbols of a message” describes which of the following?",
+   "o": [
+    "feedback",
+    "the communication process",
+    "the channel",
+    "decoding"
+   ],
+   "a": 3,
+   "s": "decoding: the process by which a receiver interprets the symbols of a message.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "“the making of teaching materials from locally available resources when standard ones are absent” is the definition of",
+   "o": [
+    "selection criteria for instructional media",
+    "evaluation of instructional materials",
+    "integration of media",
+    "improvisation of instructional materials"
+   ],
+   "a": 3,
+   "s": "improvisation of instructional materials: the making of teaching materials from locally available resources when standard ones are absent.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of a computer program to present lessons and give learners immediate responses?",
+   "o": [
+    "the audiovisual movement",
+    "the school museum",
+    "programmed instruction",
+    "computer-assisted instruction"
+   ],
+   "a": 3,
+   "s": "computer-assisted instruction: the use of a computer program to present lessons and give learners immediate responses.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as classes too large for media and individual attention to be used effectively.",
+   "o": [
+    "the resource constraint in Nigerian schools",
+    "overcrowded classrooms",
+    "the national ICT policy in education",
+    "instructional technology"
+   ],
+   "a": 1,
+   "s": "overcrowded classrooms: classes too large for media and individual attention to be used effectively.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the receiver's response which tells the sender whether the message was understood?",
+   "o": [
+    "noise",
+    "feedback",
+    "encoding",
+    "the communication process"
+   ],
+   "a": 1,
+   "s": "feedback: the receiver's response which tells the sender whether the message was understood.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "“the systematic planning of instruction from objectives through evaluation” is the definition of",
+   "o": [
+    "the systems approach",
+    "educational media",
+    "instructional design",
+    "technology in education"
+   ],
+   "a": 2,
+   "s": "instructional design: the systematic planning of instruction from objectives through evaluation.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “classes too large for media and individual attention to be used effectively” describes which of the following?",
+   "o": [
+    "educational technology",
+    "the resource constraint in Nigerian schools",
+    "teacher training in educational technology",
+    "overcrowded classrooms"
+   ],
+   "a": 3,
+   "s": "overcrowded classrooms: classes too large for media and individual attention to be used effectively.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "“materials that combine sound and picture to carry an instructional message” is the definition of",
+   "o": [
+    "a model",
+    "visual media",
+    "audiovisual media",
+    "non-projected media"
+   ],
+   "a": 2,
+   "s": "audiovisual media: materials that combine sound and picture to carry an instructional message.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “anything that interferes with the clear transmission or reception of a message”",
+   "o": [
+    "noise",
+    "encoding",
+    "the sender",
+    "the channel"
+   ],
+   "a": 0,
+   "s": "noise: anything that interferes with the clear transmission or reception of a message.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the preparation of teachers to select, use and maintain instructional media” describes which of the following?",
+   "o": [
+    "the national ICT policy in education",
+    "power supply as a barrier",
+    "teacher training in educational technology",
+    "the resource constraint in Nigerian schools"
+   ],
+   "a": 2,
+   "s": "teacher training in educational technology: the preparation of teachers to select, use and maintain instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the receiver's response which tells the sender whether the message was understood”",
+   "o": [
+    "the channel",
+    "feedback",
+    "the communication process",
+    "the sender"
+   ],
+   "a": 1,
+   "s": "feedback: the receiver's response which tells the sender whether the message was understood.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "“instructional materials that require a projector to display images on a screen” is the definition of",
+   "o": [
+    "non-projected media",
+    "audio media",
+    "projected media",
+    "audiovisual media"
+   ],
+   "a": 2,
+   "s": "projected media: instructional materials that require a projector to display images on a screen.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as real objects brought into the classroom to give learners direct experience.",
+   "o": [
+    "a model",
+    "audio media",
+    "non-projected media",
+    "realia"
+   ],
+   "a": 3,
+   "s": "realia: real objects brought into the classroom to give learners direct experience.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the age, ability, background and needs of learners that guide media choice” describes which of the following?",
+   "o": [
+    "improvisation of instructional materials",
+    "learner characteristics",
+    "integration of media",
+    "selection criteria for instructional media"
+   ],
+   "a": 1,
+   "s": "learner characteristics: the age, ability, background and needs of learners that guide media choice.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the teaching method in which content is arranged in small steps with immediate feedback” describes which of the following?",
+   "o": [
+    "the ICT era in education",
+    "programmed instruction",
+    "educational technology",
+    "the visual instruction movement"
+   ],
+   "a": 1,
+   "s": "programmed instruction: the teaching method in which content is arranged in small steps with immediate feedback.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means materials that carry instructional messages through pictures or print without sound?",
+   "o": [
+    "audio media",
+    "visual media",
+    "projected media",
+    "non-projected media"
+   ],
+   "a": 1,
+   "s": "visual media: materials that carry instructional messages through pictures or print without sound.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the unreliable electricity that prevents the regular use of electrical instructional media.",
+   "o": [
+    "the national ICT policy in education",
+    "the resource constraint in Nigerian schools",
+    "power supply as a barrier",
+    "teacher training in educational technology"
+   ],
+   "a": 2,
+   "s": "power supply as a barrier: the unreliable electricity that prevents the regular use of electrical instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process by which a receiver interprets the symbols of a message” is the definition of",
+   "o": [
+    "the communication process",
+    "the sender",
+    "noise",
+    "decoding"
+   ],
+   "a": 3,
+   "s": "decoding: the process by which a receiver interprets the symbols of a message.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “anything that interferes with the clear transmission or reception of a message” describes which of the following?",
+   "o": [
+    "the communication process",
+    "the channel",
+    "feedback",
+    "noise"
+   ],
+   "a": 3,
+   "s": "noise: anything that interferes with the clear transmission or reception of a message.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means materials that carry instructional messages through sound only?",
+   "o": [
+    "audio media",
+    "audiovisual media",
+    "projected media",
+    "visual media"
+   ],
+   "a": 0,
+   "s": "audio media: materials that carry instructional messages through sound only.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a three dimensional representation of an object used when the real object cannot be brought to class” describes which of the following?",
+   "o": [
+    "realia",
+    "projected media",
+    "a model",
+    "visual media"
+   ],
+   "a": 2,
+   "s": "a model: a three dimensional representation of an object used when the real object cannot be brought to class.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“the judgement of a material's worth before, during and after use” is the definition of",
+   "o": [
+    "evaluation of instructional materials",
+    "selection criteria for instructional media",
+    "integration of media",
+    "instructional objectives"
+   ],
+   "a": 0,
+   "s": "evaluation of instructional materials: the judgement of a material's worth before, during and after use.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “materials that combine sound and picture to carry an instructional message” describes which of the following?",
+   "o": [
+    "a model",
+    "non-projected media",
+    "audiovisual media",
+    "audio media"
+   ],
+   "a": 2,
+   "s": "audiovisual media: materials that combine sound and picture to carry an instructional message.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“materials that carry instructional messages through pictures or print without sound” is the definition of",
+   "o": [
+    "audio media",
+    "visual media",
+    "audiovisual media",
+    "a model"
+   ],
+   "a": 1,
+   "s": "visual media: materials that carry instructional messages through pictures or print without sound.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“the early collection of real objects used to support teaching before modern media” is the definition of",
+   "o": [
+    "the ICT era in education",
+    "the visual instruction movement",
+    "the school museum",
+    "programmed instruction"
+   ],
+   "a": 2,
+   "s": "the school museum: the early collection of real objects used to support teaching before modern media.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the judgement of a material's worth before, during and after use” describes which of the following?",
+   "o": [
+    "evaluation of instructional materials",
+    "selection criteria for instructional media",
+    "learner characteristics",
+    "integration of media"
+   ],
+   "a": 0,
+   "s": "evaluation of instructional materials: the judgement of a material's worth before, during and after use.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the use of devices, tools and systems to support educational activities” describes which of the following?",
+   "o": [
+    "instructional technology",
+    "the systems approach",
+    "technology in education",
+    "educational media"
+   ],
+   "a": 2,
+   "s": "technology in education: the use of devices, tools and systems to support educational activities.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a three dimensional representation of an object used when the real object cannot be brought to class”",
+   "o": [
+    "audiovisual media",
+    "a model",
+    "audio media",
+    "non-projected media"
+   ],
+   "a": 1,
+   "s": "a model: a three dimensional representation of an object used when the real object cannot be brought to class.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the design and use of instructional systems and media to solve teaching and learning problems?",
+   "o": [
+    "educational technology",
+    "audiovisual instruction",
+    "educational media",
+    "instructional technology"
+   ],
+   "a": 3,
+   "s": "instructional technology: the design and use of instructional systems and media to solve teaching and learning problems.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the unreliable electricity that prevents the regular use of electrical instructional media?",
+   "o": [
+    "power supply as a barrier",
+    "the resource constraint in Nigerian schools",
+    "the national ICT policy in education",
+    "overcrowded classrooms"
+   ],
+   "a": 0,
+   "s": "power supply as a barrier: the unreliable electricity that prevents the regular use of electrical instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "“classes too large for media and individual attention to be used effectively” is the definition of",
+   "o": [
+    "the national ICT policy in education",
+    "teacher training in educational technology",
+    "instructional technology",
+    "overcrowded classrooms"
+   ],
+   "a": 3,
+   "s": "overcrowded classrooms: classes too large for media and individual attention to be used effectively.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the medium through which a message travels from sender to receiver” describes which of the following?",
+   "o": [
+    "feedback",
+    "the channel",
+    "the sender",
+    "the communication process"
+   ],
+   "a": 1,
+   "s": "the channel: the medium through which a message travels from sender to receiver.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the treatment of instruction as an organised whole of related parts working towards stated objectives” describes which of the following?",
+   "o": [
+    "technology in education",
+    "the systems approach",
+    "audiovisual instruction",
+    "instructional design"
+   ],
+   "a": 1,
+   "s": "the systems approach: the treatment of instruction as an organised whole of related parts working towards stated objectives.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “instructional materials that require a projector to display images on a screen” describes which of the following?",
+   "o": [
+    "non-projected media",
+    "audiovisual media",
+    "realia",
+    "projected media"
+   ],
+   "a": 3,
+   "s": "projected media: instructional materials that require a projector to display images on a screen.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the official framework guiding the integration of information and communication technology into Nigerian schools.",
+   "o": [
+    "power supply as a barrier",
+    "the national ICT policy in education",
+    "overcrowded classrooms",
+    "teacher training in educational technology"
+   ],
+   "a": 1,
+   "s": "the national ICT policy in education: the official framework guiding the integration of information and communication technology into Nigerian schools.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process by which a receiver interprets the symbols of a message”",
+   "o": [
+    "feedback",
+    "decoding",
+    "encoding",
+    "the sender"
+   ],
+   "a": 1,
+   "s": "decoding: the process by which a receiver interprets the symbols of a message.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "“materials that carry instructional messages through sound only” is the definition of",
+   "o": [
+    "non-projected media",
+    "visual media",
+    "audio media",
+    "projected media"
+   ],
+   "a": 2,
+   "s": "audio media: materials that carry instructional messages through sound only.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“the official framework guiding the integration of information and communication technology into Nigerian schools” is the definition of",
+   "o": [
+    "overcrowded classrooms",
+    "the national ICT policy in education",
+    "instructional technology",
+    "the resource constraint in Nigerian schools"
+   ],
+   "a": 1,
+   "s": "the national ICT policy in education: the official framework guiding the integration of information and communication technology into Nigerian schools.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the receiver's response which tells the sender whether the message was understood.",
+   "o": [
+    "encoding",
+    "feedback",
+    "noise",
+    "decoding"
+   ],
+   "a": 1,
+   "s": "feedback: the receiver's response which tells the sender whether the message was understood.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "“the systematic application of knowledge about learning and communication to improve instruction” is the definition of",
+   "o": [
+    "technology in education",
+    "educational technology",
+    "instructional technology",
+    "audiovisual instruction"
+   ],
+   "a": 1,
+   "s": "educational technology: the systematic application of knowledge about learning and communication to improve instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the treatment of instruction as an organised whole of related parts working towards stated objectives?",
+   "o": [
+    "instructional technology",
+    "the systems approach",
+    "educational technology",
+    "audiovisual instruction"
+   ],
+   "a": 1,
+   "s": "the systems approach: the treatment of instruction as an organised whole of related parts working towards stated objectives.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the medium through which a message travels from sender to receiver?",
+   "o": [
+    "the channel",
+    "decoding",
+    "noise",
+    "feedback"
+   ],
+   "a": 0,
+   "s": "the channel: the medium through which a message travels from sender to receiver.",
+   "t": "Communication process in instruction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the systematic application of knowledge about learning and communication to improve instruction”",
+   "o": [
+    "the systems approach",
+    "audiovisual instruction",
+    "instructional technology",
+    "educational technology"
+   ],
+   "a": 3,
+   "s": "educational technology: the systematic application of knowledge about learning and communication to improve instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the systematic planning of instruction from objectives through evaluation”",
+   "o": [
+    "audiovisual instruction",
+    "educational technology",
+    "instructional design",
+    "educational media"
+   ],
+   "a": 2,
+   "s": "instructional design: the systematic planning of instruction from objectives through evaluation.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the age, ability, background and needs of learners that guide media choice.",
+   "o": [
+    "educational technology",
+    "learner characteristics",
+    "instructional objectives",
+    "evaluation of instructional materials"
+   ],
+   "a": 1,
+   "s": "learner characteristics: the age, ability, background and needs of learners that guide media choice.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the channels and materials used to carry instructional messages to learners” describes which of the following?",
+   "o": [
+    "instructional technology",
+    "technology in education",
+    "educational media",
+    "instructional design"
+   ],
+   "a": 2,
+   "s": "educational media: the channels and materials used to carry instructional messages to learners.",
+   "t": "Meaning and scope of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means classes too large for media and individual attention to be used effectively?",
+   "o": [
+    "power supply as a barrier",
+    "educational technology",
+    "overcrowded classrooms",
+    "teacher training in educational technology"
+   ],
+   "a": 2,
+   "s": "overcrowded classrooms: classes too large for media and individual attention to be used effectively.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “instructional materials that are shown without a projector, such as charts, pictures and chalkboards” describes which of the following?",
+   "o": [
+    "visual media",
+    "non-projected media",
+    "a model",
+    "audio media"
+   ],
+   "a": 1,
+   "s": "non-projected media: instructional materials that are shown without a projector, such as charts, pictures and chalkboards.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the judgement of a material's worth before, during and after use?",
+   "o": [
+    "instructional objectives",
+    "educational technology",
+    "learner characteristics",
+    "evaluation of instructional materials"
+   ],
+   "a": 3,
+   "s": "evaluation of instructional materials: the judgement of a material's worth before, during and after use.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the standards used to judge whether a material suits the learners, objectives and available resources”",
+   "o": [
+    "instructional objectives",
+    "evaluation of instructional materials",
+    "integration of media",
+    "selection criteria for instructional media"
+   ],
+   "a": 3,
+   "s": "selection criteria for instructional media: the standards used to judge whether a material suits the learners, objectives and available resources.",
+   "t": "Selection and use of instructional materials",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means materials that combine sound and picture to carry an instructional message?",
+   "o": [
+    "realia",
+    "audio media",
+    "non-projected media",
+    "audiovisual media"
+   ],
+   "a": 3,
+   "s": "audiovisual media: materials that combine sound and picture to carry an instructional message.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the early twentieth century movement that promoted pictures, slides and films in teaching” describes which of the following?",
+   "o": [
+    "educational technology",
+    "programmed instruction",
+    "the visual instruction movement",
+    "computer-assisted instruction"
+   ],
+   "a": 2,
+   "s": "the visual instruction movement: the early twentieth century movement that promoted pictures, slides and films in teaching.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “materials that combine sound and picture to carry an instructional message”",
+   "o": [
+    "non-projected media",
+    "realia",
+    "visual media",
+    "audiovisual media"
+   ],
+   "a": 3,
+   "s": "audiovisual media: materials that combine sound and picture to carry an instructional message.",
+   "t": "Instructional media and their classification",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of a computer program to present lessons and give learners immediate responses” is the definition of",
+   "o": [
+    "computer-assisted instruction",
+    "the ICT era in education",
+    "programmed instruction",
+    "educational technology"
+   ],
+   "a": 0,
+   "s": "computer-assisted instruction: the use of a computer program to present lessons and give learners immediate responses.",
+   "t": "Historical development of educational technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the medium through which a message travels from sender to receiver”",
+   "o": [
+    "the sender",
+    "the communication process",
+    "the channel",
+    "noise"
+   ],
+   "a": 2,
+   "s": "the channel: the medium through which a message travels from sender to receiver.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the shortage of funds, equipment and materials that limits the use of educational technology” describes which of the following?",
+   "o": [
+    "overcrowded classrooms",
+    "the resource constraint in Nigerian schools",
+    "educational technology",
+    "teacher training in educational technology"
+   ],
+   "a": 1,
+   "s": "the resource constraint in Nigerian schools: the shortage of funds, equipment and materials that limits the use of educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the standards used to judge whether a material suits the learners, objectives and available resources.",
+   "o": [
+    "educational technology",
+    "selection criteria for instructional media",
+    "improvisation of instructional materials",
+    "evaluation of instructional materials"
+   ],
+   "a": 1,
+   "s": "selection criteria for instructional media: the standards used to judge whether a material suits the learners, objectives and available resources.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the statements of what learners should be able to do after instruction.",
+   "o": [
+    "instructional objectives",
+    "improvisation of instructional materials",
+    "integration of media",
+    "educational technology"
+   ],
+   "a": 0,
+   "s": "instructional objectives: the statements of what learners should be able to do after instruction.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the period when radio, film and television were adopted as classroom teaching aids.",
+   "o": [
+    "the audiovisual movement",
+    "the ICT era in education",
+    "educational technology",
+    "the visual instruction movement"
+   ],
+   "a": 0,
+   "s": "the audiovisual movement: the period when radio, film and television were adopted as classroom teaching aids.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “classes too large for media and individual attention to be used effectively”",
+   "o": [
+    "the resource constraint in Nigerian schools",
+    "power supply as a barrier",
+    "overcrowded classrooms",
+    "instructional technology"
+   ],
+   "a": 2,
+   "s": "overcrowded classrooms: classes too large for media and individual attention to be used effectively.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the transmission of a message from a source to a receiver through a channel with feedback?",
+   "o": [
+    "the communication process",
+    "feedback",
+    "noise",
+    "decoding"
+   ],
+   "a": 0,
+   "s": "the communication process: the transmission of a message from a source to a receiver through a channel with feedback.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the making of teaching materials from locally available resources when standard ones are absent”",
+   "o": [
+    "integration of media",
+    "selection criteria for instructional media",
+    "improvisation of instructional materials",
+    "learner characteristics"
+   ],
+   "a": 2,
+   "s": "improvisation of instructional materials: the making of teaching materials from locally available resources when standard ones are absent.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the planned fitting of a material into the lesson rather than its casual display.",
+   "o": [
+    "integration of media",
+    "evaluation of instructional materials",
+    "learner characteristics",
+    "instructional objectives"
+   ],
+   "a": 0,
+   "s": "integration of media: the planned fitting of a material into the lesson rather than its casual display.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the systematic application of knowledge about learning and communication to improve instruction.",
+   "o": [
+    "educational technology",
+    "instructional design",
+    "educational media",
+    "audiovisual instruction"
+   ],
+   "a": 0,
+   "s": "educational technology: the systematic application of knowledge about learning and communication to improve instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the planned fitting of a material into the lesson rather than its casual display” describes which of the following?",
+   "o": [
+    "selection criteria for instructional media",
+    "improvisation of instructional materials",
+    "integration of media",
+    "evaluation of instructional materials"
+   ],
+   "a": 2,
+   "s": "integration of media: the planned fitting of a material into the lesson rather than its casual display.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as materials that carry instructional messages through sound only.",
+   "o": [
+    "projected media",
+    "visual media",
+    "audiovisual media",
+    "audio media"
+   ],
+   "a": 3,
+   "s": "audio media: materials that carry instructional messages through sound only.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the early collection of real objects used to support teaching before modern media?",
+   "o": [
+    "the visual instruction movement",
+    "programmed instruction",
+    "computer-assisted instruction",
+    "the school museum"
+   ],
+   "a": 3,
+   "s": "the school museum: the early collection of real objects used to support teaching before modern media.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the shortage of funds, equipment and materials that limits the use of educational technology” is the definition of",
+   "o": [
+    "teacher training in educational technology",
+    "overcrowded classrooms",
+    "power supply as a barrier",
+    "the resource constraint in Nigerian schools"
+   ],
+   "a": 3,
+   "s": "the resource constraint in Nigerian schools: the shortage of funds, equipment and materials that limits the use of educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “real objects brought into the classroom to give learners direct experience” describes which of the following?",
+   "o": [
+    "a model",
+    "non-projected media",
+    "realia",
+    "audio media"
+   ],
+   "a": 2,
+   "s": "realia: real objects brought into the classroom to give learners direct experience.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the statements of what learners should be able to do after instruction” describes which of the following?",
+   "o": [
+    "integration of media",
+    "instructional objectives",
+    "learner characteristics",
+    "evaluation of instructional materials"
+   ],
+   "a": 1,
+   "s": "instructional objectives: the statements of what learners should be able to do after instruction.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a three dimensional representation of an object used when the real object cannot be brought to class.",
+   "o": [
+    "visual media",
+    "non-projected media",
+    "audiovisual media",
+    "a model"
+   ],
+   "a": 3,
+   "s": "a model: a three dimensional representation of an object used when the real object cannot be brought to class.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the official framework guiding the integration of information and communication technology into Nigerian schools” describes which of the following?",
+   "o": [
+    "instructional technology",
+    "the national ICT policy in education",
+    "the resource constraint in Nigerian schools",
+    "power supply as a barrier"
+   ],
+   "a": 1,
+   "s": "the national ICT policy in education: the official framework guiding the integration of information and communication technology into Nigerian schools.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the systematic planning of instruction from objectives through evaluation?",
+   "o": [
+    "instructional design",
+    "the systems approach",
+    "audiovisual instruction",
+    "educational technology"
+   ],
+   "a": 0,
+   "s": "instructional design: the systematic planning of instruction from objectives through evaluation.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the making of teaching materials from locally available resources when standard ones are absent.",
+   "o": [
+    "selection criteria for instructional media",
+    "improvisation of instructional materials",
+    "instructional objectives",
+    "educational technology"
+   ],
+   "a": 1,
+   "s": "improvisation of instructional materials: the making of teaching materials from locally available resources when standard ones are absent.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the process by which a receiver interprets the symbols of a message.",
+   "o": [
+    "feedback",
+    "the sender",
+    "noise",
+    "decoding"
+   ],
+   "a": 3,
+   "s": "decoding: the process by which a receiver interprets the symbols of a message.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the early twentieth century movement that promoted pictures, slides and films in teaching.",
+   "o": [
+    "computer-assisted instruction",
+    "the audiovisual movement",
+    "the visual instruction movement",
+    "the school museum"
+   ],
+   "a": 2,
+   "s": "the visual instruction movement: the early twentieth century movement that promoted pictures, slides and films in teaching.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means teaching that uses both sound and pictures to make learning concrete?",
+   "o": [
+    "educational media",
+    "instructional design",
+    "audiovisual instruction",
+    "educational technology"
+   ],
+   "a": 2,
+   "s": "audiovisual instruction: teaching that uses both sound and pictures to make learning concrete.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the present stage in which digital networks, devices and online resources shape teaching and learning”",
+   "o": [
+    "educational technology",
+    "the audiovisual movement",
+    "the ICT era in education",
+    "the visual instruction movement"
+   ],
+   "a": 2,
+   "s": "the ICT era in education: the present stage in which digital networks, devices and online resources shape teaching and learning.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the shortage of funds, equipment and materials that limits the use of educational technology”",
+   "o": [
+    "the resource constraint in Nigerian schools",
+    "educational technology",
+    "power supply as a barrier",
+    "instructional technology"
+   ],
+   "a": 0,
+   "s": "the resource constraint in Nigerian schools: the shortage of funds, equipment and materials that limits the use of educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the design and use of instructional systems and media to solve teaching and learning problems” describes which of the following?",
+   "o": [
+    "instructional technology",
+    "instructional design",
+    "educational media",
+    "audiovisual instruction"
+   ],
+   "a": 0,
+   "s": "instructional technology: the design and use of instructional systems and media to solve teaching and learning problems.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “teaching that uses both sound and pictures to make learning concrete”",
+   "o": [
+    "instructional design",
+    "educational technology",
+    "the systems approach",
+    "audiovisual instruction"
+   ],
+   "a": 3,
+   "s": "audiovisual instruction: teaching that uses both sound and pictures to make learning concrete.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“instructional materials that are shown without a projector, such as charts, pictures and chalkboards” is the definition of",
+   "o": [
+    "non-projected media",
+    "projected media",
+    "a model",
+    "audio media"
+   ],
+   "a": 0,
+   "s": "non-projected media: instructional materials that are shown without a projector, such as charts, pictures and chalkboards.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the age, ability, background and needs of learners that guide media choice?",
+   "o": [
+    "learner characteristics",
+    "educational technology",
+    "selection criteria for instructional media",
+    "evaluation of instructional materials"
+   ],
+   "a": 0,
+   "s": "learner characteristics: the age, ability, background and needs of learners that guide media choice.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the systematic application of knowledge about learning and communication to improve instruction” describes which of the following?",
+   "o": [
+    "technology in education",
+    "educational technology",
+    "instructional design",
+    "the systems approach"
+   ],
+   "a": 1,
+   "s": "educational technology: the systematic application of knowledge about learning and communication to improve instruction.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the treatment of instruction as an organised whole of related parts working towards stated objectives”",
+   "o": [
+    "technology in education",
+    "the systems approach",
+    "instructional design",
+    "audiovisual instruction"
+   ],
+   "a": 1,
+   "s": "the systems approach: the treatment of instruction as an organised whole of related parts working towards stated objectives.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the unreliable electricity that prevents the regular use of electrical instructional media” is the definition of",
+   "o": [
+    "teacher training in educational technology",
+    "power supply as a barrier",
+    "the national ICT policy in education",
+    "educational technology"
+   ],
+   "a": 1,
+   "s": "power supply as a barrier: the unreliable electricity that prevents the regular use of electrical instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the period when radio, film and television were adopted as classroom teaching aids?",
+   "o": [
+    "the school museum",
+    "programmed instruction",
+    "the audiovisual movement",
+    "the ICT era in education"
+   ],
+   "a": 2,
+   "s": "the audiovisual movement: the period when radio, film and television were adopted as classroom teaching aids.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the receiver's response which tells the sender whether the message was understood” is the definition of",
+   "o": [
+    "noise",
+    "the communication process",
+    "the channel",
+    "feedback"
+   ],
+   "a": 3,
+   "s": "feedback: the receiver's response which tells the sender whether the message was understood.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unreliable electricity that prevents the regular use of electrical instructional media”",
+   "o": [
+    "educational technology",
+    "instructional technology",
+    "power supply as a barrier",
+    "the national ICT policy in education"
+   ],
+   "a": 2,
+   "s": "power supply as a barrier: the unreliable electricity that prevents the regular use of electrical instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of devices, tools and systems to support educational activities” is the definition of",
+   "o": [
+    "educational technology",
+    "educational media",
+    "audiovisual instruction",
+    "technology in education"
+   ],
+   "a": 3,
+   "s": "technology in education: the use of devices, tools and systems to support educational activities.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the age, ability, background and needs of learners that guide media choice”",
+   "o": [
+    "instructional objectives",
+    "learner characteristics",
+    "integration of media",
+    "selection criteria for instructional media"
+   ],
+   "a": 1,
+   "s": "learner characteristics: the age, ability, background and needs of learners that guide media choice.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the systematic planning of instruction from objectives through evaluation” describes which of the following?",
+   "o": [
+    "audiovisual instruction",
+    "instructional design",
+    "educational technology",
+    "technology in education"
+   ],
+   "a": 1,
+   "s": "instructional design: the systematic planning of instruction from objectives through evaluation.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the channels and materials used to carry instructional messages to learners?",
+   "o": [
+    "educational media",
+    "the systems approach",
+    "instructional technology",
+    "educational technology"
+   ],
+   "a": 0,
+   "s": "educational media: the channels and materials used to carry instructional messages to learners.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the making of teaching materials from locally available resources when standard ones are absent” describes which of the following?",
+   "o": [
+    "educational technology",
+    "instructional objectives",
+    "improvisation of instructional materials",
+    "evaluation of instructional materials"
+   ],
+   "a": 2,
+   "s": "improvisation of instructional materials: the making of teaching materials from locally available resources when standard ones are absent.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the transmission of a message from a source to a receiver through a channel with feedback” is the definition of",
+   "o": [
+    "the sender",
+    "the communication process",
+    "encoding",
+    "feedback"
+   ],
+   "a": 1,
+   "s": "the communication process: the transmission of a message from a source to a receiver through a channel with feedback.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of a computer program to present lessons and give learners immediate responses” describes which of the following?",
+   "o": [
+    "computer-assisted instruction",
+    "the school museum",
+    "programmed instruction",
+    "the audiovisual movement"
+   ],
+   "a": 0,
+   "s": "computer-assisted instruction: the use of a computer program to present lessons and give learners immediate responses.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “real objects brought into the classroom to give learners direct experience”",
+   "o": [
+    "non-projected media",
+    "audiovisual media",
+    "projected media",
+    "realia"
+   ],
+   "a": 3,
+   "s": "realia: real objects brought into the classroom to give learners direct experience.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as instructional materials that are shown without a projector, such as charts, pictures and chalkboards.",
+   "o": [
+    "projected media",
+    "audio media",
+    "visual media",
+    "non-projected media"
+   ],
+   "a": 3,
+   "s": "non-projected media: instructional materials that are shown without a projector, such as charts, pictures and chalkboards.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the medium through which a message travels from sender to receiver.",
+   "o": [
+    "the communication process",
+    "the channel",
+    "encoding",
+    "noise"
+   ],
+   "a": 1,
+   "s": "the channel: the medium through which a message travels from sender to receiver.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “teaching that uses both sound and pictures to make learning concrete” describes which of the following?",
+   "o": [
+    "audiovisual instruction",
+    "educational media",
+    "instructional design",
+    "educational technology"
+   ],
+   "a": 0,
+   "s": "audiovisual instruction: teaching that uses both sound and pictures to make learning concrete.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the preparation of teachers to select, use and maintain instructional media”",
+   "o": [
+    "overcrowded classrooms",
+    "instructional technology",
+    "the resource constraint in Nigerian schools",
+    "teacher training in educational technology"
+   ],
+   "a": 3,
+   "s": "teacher training in educational technology: the preparation of teachers to select, use and maintain instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the use of a computer program to present lessons and give learners immediate responses.",
+   "o": [
+    "the visual instruction movement",
+    "the school museum",
+    "computer-assisted instruction",
+    "the ICT era in education"
+   ],
+   "a": 2,
+   "s": "computer-assisted instruction: the use of a computer program to present lessons and give learners immediate responses.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the process of converting ideas into symbols or signals that can be transmitted” is the definition of",
+   "o": [
+    "decoding",
+    "the channel",
+    "encoding",
+    "the sender"
+   ],
+   "a": 2,
+   "s": "encoding: the process of converting ideas into symbols or signals that can be transmitted.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the medium through which a message travels from sender to receiver” is the definition of",
+   "o": [
+    "feedback",
+    "decoding",
+    "noise",
+    "the channel"
+   ],
+   "a": 3,
+   "s": "the channel: the medium through which a message travels from sender to receiver.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the transmission of a message from a source to a receiver through a channel with feedback.",
+   "o": [
+    "the communication process",
+    "encoding",
+    "the sender",
+    "noise"
+   ],
+   "a": 0,
+   "s": "the communication process: the transmission of a message from a source to a receiver through a channel with feedback.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of converting ideas into symbols or signals that can be transmitted?",
+   "o": [
+    "feedback",
+    "encoding",
+    "decoding",
+    "the sender"
+   ],
+   "a": 1,
+   "s": "encoding: the process of converting ideas into symbols or signals that can be transmitted.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the planned fitting of a material into the lesson rather than its casual display?",
+   "o": [
+    "evaluation of instructional materials",
+    "integration of media",
+    "educational technology",
+    "learner characteristics"
+   ],
+   "a": 1,
+   "s": "integration of media: the planned fitting of a material into the lesson rather than its casual display.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as anything that interferes with the clear transmission or reception of a message.",
+   "o": [
+    "feedback",
+    "noise",
+    "the channel",
+    "encoding"
+   ],
+   "a": 1,
+   "s": "noise: anything that interferes with the clear transmission or reception of a message.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the present stage in which digital networks, devices and online resources shape teaching and learning” is the definition of",
+   "o": [
+    "the ICT era in education",
+    "computer-assisted instruction",
+    "the audiovisual movement",
+    "the visual instruction movement"
+   ],
+   "a": 0,
+   "s": "the ICT era in education: the present stage in which digital networks, devices and online resources shape teaching and learning.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the teaching method in which content is arranged in small steps with immediate feedback” is the definition of",
+   "o": [
+    "educational technology",
+    "the visual instruction movement",
+    "the ICT era in education",
+    "programmed instruction"
+   ],
+   "a": 3,
+   "s": "programmed instruction: the teaching method in which content is arranged in small steps with immediate feedback.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the treatment of instruction as an organised whole of related parts working towards stated objectives.",
+   "o": [
+    "the systems approach",
+    "instructional design",
+    "educational media",
+    "instructional technology"
+   ],
+   "a": 0,
+   "s": "the systems approach: the treatment of instruction as an organised whole of related parts working towards stated objectives.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the early collection of real objects used to support teaching before modern media”",
+   "o": [
+    "programmed instruction",
+    "the school museum",
+    "computer-assisted instruction",
+    "educational technology"
+   ],
+   "a": 1,
+   "s": "the school museum: the early collection of real objects used to support teaching before modern media.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “materials that carry instructional messages through sound only” describes which of the following?",
+   "o": [
+    "projected media",
+    "realia",
+    "non-projected media",
+    "audio media"
+   ],
+   "a": 3,
+   "s": "audio media: materials that carry instructional messages through sound only.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means anything that interferes with the clear transmission or reception of a message?",
+   "o": [
+    "the channel",
+    "decoding",
+    "noise",
+    "the sender"
+   ],
+   "a": 2,
+   "s": "noise: anything that interferes with the clear transmission or reception of a message.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the present stage in which digital networks, devices and online resources shape teaching and learning?",
+   "o": [
+    "the ICT era in education",
+    "computer-assisted instruction",
+    "the visual instruction movement",
+    "programmed instruction"
+   ],
+   "a": 0,
+   "s": "the ICT era in education: the present stage in which digital networks, devices and online resources shape teaching and learning.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the preparation of teachers to select, use and maintain instructional media?",
+   "o": [
+    "teacher training in educational technology",
+    "power supply as a barrier",
+    "educational technology",
+    "the national ICT policy in education"
+   ],
+   "a": 0,
+   "s": "teacher training in educational technology: the preparation of teachers to select, use and maintain instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of converting ideas into symbols or signals that can be transmitted”",
+   "o": [
+    "noise",
+    "feedback",
+    "the channel",
+    "encoding"
+   ],
+   "a": 3,
+   "s": "encoding: the process of converting ideas into symbols or signals that can be transmitted.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the teaching method in which content is arranged in small steps with immediate feedback?",
+   "o": [
+    "programmed instruction",
+    "the ICT era in education",
+    "educational technology",
+    "the school museum"
+   ],
+   "a": 0,
+   "s": "programmed instruction: the teaching method in which content is arranged in small steps with immediate feedback.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “materials that carry instructional messages through pictures or print without sound”",
+   "o": [
+    "visual media",
+    "projected media",
+    "non-projected media",
+    "a model"
+   ],
+   "a": 0,
+   "s": "visual media: materials that carry instructional messages through pictures or print without sound.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the design and use of instructional systems and media to solve teaching and learning problems”",
+   "o": [
+    "the systems approach",
+    "instructional technology",
+    "instructional design",
+    "educational technology"
+   ],
+   "a": 1,
+   "s": "instructional technology: the design and use of instructional systems and media to solve teaching and learning problems.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the preparation of teachers to select, use and maintain instructional media.",
+   "o": [
+    "the national ICT policy in education",
+    "teacher training in educational technology",
+    "the resource constraint in Nigerian schools",
+    "instructional technology"
+   ],
+   "a": 1,
+   "s": "teacher training in educational technology: the preparation of teachers to select, use and maintain instructional media.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the transmission of a message from a source to a receiver through a channel with feedback”",
+   "o": [
+    "decoding",
+    "the communication process",
+    "feedback",
+    "the channel"
+   ],
+   "a": 1,
+   "s": "the communication process: the transmission of a message from a source to a receiver through a channel with feedback.",
+   "t": "Communication process in instruction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of devices, tools and systems to support educational activities?",
+   "o": [
+    "educational media",
+    "instructional design",
+    "instructional technology",
+    "technology in education"
+   ],
+   "a": 3,
+   "s": "technology in education: the use of devices, tools and systems to support educational activities.",
+   "t": "Meaning and scope of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the early twentieth century movement that promoted pictures, slides and films in teaching?",
+   "o": [
+    "educational technology",
+    "the ICT era in education",
+    "the visual instruction movement",
+    "computer-assisted instruction"
+   ],
+   "a": 2,
+   "s": "the visual instruction movement: the early twentieth century movement that promoted pictures, slides and films in teaching.",
+   "t": "Historical development of educational technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as materials that combine sound and picture to carry an instructional message.",
+   "o": [
+    "audiovisual media",
+    "a model",
+    "audio media",
+    "realia"
+   ],
+   "a": 0,
+   "s": "audiovisual media: materials that combine sound and picture to carry an instructional message.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the age, ability, background and needs of learners that guide media choice” is the definition of",
+   "o": [
+    "integration of media",
+    "improvisation of instructional materials",
+    "educational technology",
+    "learner characteristics"
+   ],
+   "a": 3,
+   "s": "learner characteristics: the age, ability, background and needs of learners that guide media choice.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the shortage of funds, equipment and materials that limits the use of educational technology.",
+   "o": [
+    "instructional technology",
+    "the resource constraint in Nigerian schools",
+    "educational technology",
+    "teacher training in educational technology"
+   ],
+   "a": 1,
+   "s": "the resource constraint in Nigerian schools: the shortage of funds, equipment and materials that limits the use of educational technology.",
+   "t": "Educational technology in Nigerian classrooms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the judgement of a material's worth before, during and after use”",
+   "o": [
+    "evaluation of instructional materials",
+    "integration of media",
+    "instructional objectives",
+    "educational technology"
+   ],
+   "a": 0,
+   "s": "evaluation of instructional materials: the judgement of a material's worth before, during and after use.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the planned fitting of a material into the lesson rather than its casual display”",
+   "o": [
+    "improvisation of instructional materials",
+    "integration of media",
+    "instructional objectives",
+    "educational technology"
+   ],
+   "a": 1,
+   "s": "integration of media: the planned fitting of a material into the lesson rather than its casual display.",
+   "t": "Selection and use of instructional materials",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a three dimensional representation of an object used when the real object cannot be brought to class?",
+   "o": [
+    "visual media",
+    "non-projected media",
+    "a model",
+    "projected media"
+   ],
+   "a": 2,
+   "s": "a model: a three dimensional representation of an object used when the real object cannot be brought to class.",
+   "t": "Instructional media and their classification",
+   "d": "very difficult"
+  }
+ ]
+}
