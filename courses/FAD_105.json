@@ -1,0 +1,4285 @@
+{
+ "code": "FAD 105",
+ "title": "Pattern Drafting and Cutting Room Practice I",
+ "count": 328,
+ "tiers": {
+  "simple": 82,
+  "medium": 82,
+  "difficult": 82,
+  "very difficult": 82
+ },
+ "topics": [
+  "Body measurement and sizing",
+  "Drafting basic blocks and slopers",
+  "Drafting the bodice and skirt",
+  "Drafting sleeves and collars",
+  "Cutting room tools and practice",
+  "Cutting and marking fabric"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines a flat collar.",
+   "o": [
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "a sleeve joined to a separate armhole seam",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "the curved top of a sleeve that is set into the armhole"
+   ],
+   "a": 0,
+   "s": "a flat collar: a collar that lies flat on the shoulders, such as a Peter Pan collar. The other options describe a sleeve block, the sleeve head, a set in sleeve.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the grain line on a pattern.",
+   "o": [
+    "the basic pattern for the lower body from waist to hem",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the line showing how the pattern must lie on the fabric",
+    "the person skilled in drafting and adapting patterns"
+   ],
+   "a": 2,
+   "s": "the grain line on a pattern: the line showing how the pattern must lie on the fabric. The other options describe a pattern master, a skirt block, a bodice block.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a bodice block.",
+   "o": [
+    "the basic pattern from which all other patterns for a garment shape are developed",
+    "the person skilled in drafting and adapting patterns",
+    "the basic pattern for the lower body from waist to hem",
+    "the basic pattern for the upper body from shoulder to waist"
+   ],
+   "a": 3,
+   "s": "a bodice block: the basic pattern for the upper body from shoulder to waist. The other options describe a pattern master, a skirt block, a block or sloper.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the bust measurement.",
+   "o": [
+    "the circumference taken around the fullest part of the seat",
+    "the extra room added beyond body measurement for comfort and movement",
+    "the circumference taken around the fullest part of the chest",
+    "the length from the back of the neck to the waistline"
+   ],
+   "a": 2,
+   "s": "the bust measurement: the circumference taken around the fullest part of the chest. The other options describe the hip measurement, ease in a pattern, the nape to waist measurement.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "a tracing wheel is best described as",
+   "o": [
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the L-shaped rule used for right angles and short straight lines",
+    "the long flat surface on which fabric is laid and cut",
+    "the toothed wheel used to transfer pattern lines through carbon paper"
+   ],
+   "a": 3,
+   "s": "a tracing wheel: the toothed wheel used to transfer pattern lines through carbon paper. The other options describe a French curve, a cutting table, a tailor's square.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes drafting paper?",
+   "o": [
+    "the basic pattern from which all other patterns for a garment shape are developed",
+    "the basic pattern for the lower body from waist to hem",
+    "the person skilled in drafting and adapting patterns",
+    "the large sheet on which a pattern is drawn to scale"
+   ],
+   "a": 3,
+   "s": "drafting paper: the large sheet on which a pattern is drawn to scale. The other options describe a block or sloper, a pattern master, a skirt block.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Cutting room tools and practice, a French curve refers to",
+   "o": [
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the practices that prevent injury and damage from shears and machines",
+    "the scissors kept only for cutting paper patterns"
+   ],
+   "a": 1,
+   "s": "a French curve: the curved ruler used to draw smooth armhole and neckline curves. The other options describe cutting room safety, a tracing wheel, pattern shears.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Body measurement and sizing, ease in a pattern refers to",
+   "o": [
+    "the extra room added beyond body measurement for comfort and movement",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the circumference taken at the natural waistline",
+    "the circumference taken around the fullest part of the chest"
+   ],
+   "a": 0,
+   "s": "ease in a pattern: the extra room added beyond body measurement for comfort and movement. The other options describe the bust measurement, the waist measurement, body measurement.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Cutting and marking fabric, tailor's chalk refers to",
+   "o": [
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "the marker used to transfer pattern lines onto fabric",
+    "the extra width left beyond the stitching line for joining",
+    "the cloth left unused after cutting, which good layout keeps low"
+   ],
+   "a": 1,
+   "s": "tailor's chalk: the marker used to transfer pattern lines onto fabric. The other options describe fabric layout, fabric wastage, a seam allowance.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a sleeve block.",
+   "o": [
+    "a sleeve joined to a separate armhole seam",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "the part of a collar that stands up around the neck",
+    "the basic pattern for a sleeve, drafted from the armhole shape"
+   ],
+   "a": 3,
+   "s": "a sleeve block: the basic pattern for a sleeve, drafted from the armhole shape. The other options describe a collar stand, a set in sleeve, a flat collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Cutting room tools and practice, a tailor's square refers to",
+   "o": [
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the L-shaped rule used for right angles and short straight lines",
+    "the scissors kept only for cutting paper patterns",
+    "the practices that prevent injury and damage from shears and machines"
+   ],
+   "a": 1,
+   "s": "a tailor's square: the L-shaped rule used for right angles and short straight lines. The other options describe a French curve, pattern shears, cutting room safety.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "fabric layout is best described as",
+   "o": [
+    "the cloth left unused after cutting, which good layout keeps low",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape",
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "the extra width left beyond the stitching line for joining"
+   ],
+   "a": 2,
+   "s": "fabric layout: the arrangement of pattern pieces on the cloth to use it economically. The other options describe cutting on the fold, a seam allowance, fabric wastage.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "the nape to waist measurement, as used in engineering drawing, means",
+   "o": [
+    "the extra room added beyond body measurement for comfort and movement",
+    "the length from the back of the neck to the waistline",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the table of standard body measurements used to grade patterns"
+   ],
+   "a": 1,
+   "s": "the nape to waist measurement: the length from the back of the neck to the waistline. The other options describe ease in a pattern, body measurement, the sizing chart.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "pattern shears is best described as",
+   "o": [
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the long flat surface on which fabric is laid and cut",
+    "the scissors kept only for cutting paper patterns",
+    "the L-shaped rule used for right angles and short straight lines"
+   ],
+   "a": 2,
+   "s": "pattern shears: the scissors kept only for cutting paper patterns. The other options describe a tailor's square, a tracing wheel, a cutting table.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the sizing chart.",
+   "o": [
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the circumference taken around the fullest part of the chest",
+    "the table of standard body measurements used to grade patterns",
+    "the length from the back of the neck to the waistline"
+   ],
+   "a": 2,
+   "s": "the sizing chart: the table of standard body measurements used to grade patterns. The other options describe the nape to waist measurement, body measurement, the bust measurement.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "an A-line skirt pattern is best described as",
+   "o": [
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "a skirt pattern that widens from waist to hem",
+    "the strip that finishes the top edge of a skirt or trouser",
+    "a skirt whose fabric is drawn into folds at the waist"
+   ],
+   "a": 1,
+   "s": "an A-line skirt pattern: a skirt pattern that widens from waist to hem. The other options describe a waistband, a gathered skirt, body measurement.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "the sizing chart, as used in engineering drawing, means",
+   "o": [
+    "the circumference taken around the fullest part of the chest",
+    "the extra room added beyond body measurement for comfort and movement",
+    "the length from the back of the neck to the waistline",
+    "the table of standard body measurements used to grade patterns"
+   ],
+   "a": 3,
+   "s": "the sizing chart: the table of standard body measurements used to grade patterns. The other options describe the nape to waist measurement, the bust measurement, ease in a pattern.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a pattern master.",
+   "o": [
+    "the basic pattern for the upper body from shoulder to waist",
+    "the large sheet on which a pattern is drawn to scale",
+    "the person skilled in drafting and adapting patterns",
+    "the changing of a basic block to create a new design"
+   ],
+   "a": 2,
+   "s": "a pattern master: the person skilled in drafting and adapting patterns. The other options describe a bodice block, drafting paper, pattern adaptation.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines tailor's chalk.",
+   "o": [
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape",
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "the cloth left unused after cutting, which good layout keeps low",
+    "the marker used to transfer pattern lines onto fabric"
+   ],
+   "a": 3,
+   "s": "tailor's chalk: the marker used to transfer pattern lines onto fabric. The other options describe fabric layout, fabric wastage, cutting on the fold.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "a raglan sleeve is best described as",
+   "o": [
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "the curved top of a sleeve that is set into the armhole",
+    "a sleeve cut in one with the shoulder so the seam runs to the neck",
+    "the part of a collar that stands up around the neck"
+   ],
+   "a": 2,
+   "s": "a raglan sleeve: a sleeve cut in one with the shoulder so the seam runs to the neck. The other options describe a collar stand, the sleeve head, a flat collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines pattern shears.",
+   "o": [
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the scissors kept only for cutting paper patterns",
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the L-shaped rule used for right angles and short straight lines"
+   ],
+   "a": 1,
+   "s": "pattern shears: the scissors kept only for cutting paper patterns. The other options describe a tailor's square, a tracing wheel, a French curve.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a seam allowance?",
+   "o": [
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape",
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "the direction in which a pile or pattern runs, which affects layout",
+    "the extra width left beyond the stitching line for joining"
+   ],
+   "a": 3,
+   "s": "a seam allowance: the extra width left beyond the stitching line for joining. The other options describe fabric layout, the nap of a fabric, cutting on the fold.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a tailor's square?",
+   "o": [
+    "the L-shaped rule used for right angles and short straight lines",
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the scissors kept only for cutting paper patterns",
+    "the long flat surface on which fabric is laid and cut"
+   ],
+   "a": 0,
+   "s": "a tailor's square: the L-shaped rule used for right angles and short straight lines. The other options describe a cutting table, a tracing wheel, pattern shears.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drafting the bodice and skirt, an A-line skirt pattern refers to",
+   "o": [
+    "the fitted upper section of a skirt from which the lower part hangs",
+    "the dart that shapes the bodice over the bust",
+    "a skirt pattern that widens from waist to hem",
+    "the front piece of the upper body pattern including the bust shaping"
+   ],
+   "a": 2,
+   "s": "an A-line skirt pattern: a skirt pattern that widens from waist to hem. The other options describe a bust dart, a yoke in a skirt, a bodice front pattern.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "the nap of a fabric, as used in engineering drawing, means",
+   "o": [
+    "the cloth left unused after cutting, which good layout keeps low",
+    "the marker used to transfer pattern lines onto fabric",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape",
+    "the direction in which a pile or pattern runs, which affects layout"
+   ],
+   "a": 3,
+   "s": "the nap of a fabric: the direction in which a pile or pattern runs, which affects layout. The other options describe tailor's chalk, fabric wastage, cutting on the fold.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "a notch mark, as used in engineering drawing, means",
+   "o": [
+    "the direction in which a pile or pattern runs, which affects layout",
+    "the extra width left beyond the stitching line for joining",
+    "the small cut at the edge used to match pieces when sewing",
+    "the marker used to transfer pattern lines onto fabric"
+   ],
+   "a": 2,
+   "s": "a notch mark: the small cut at the edge used to match pieces when sewing. The other options describe the nap of a fabric, tailor's chalk, a seam allowance.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "a cutting table, as used in engineering drawing, means",
+   "o": [
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the long flat surface on which fabric is laid and cut",
+    "the practices that prevent injury and damage from shears and machines",
+    "the tool that cuts small marks at the edge of a pattern"
+   ],
+   "a": 1,
+   "s": "a cutting table: the long flat surface on which fabric is laid and cut. The other options describe a notcher, cutting room safety, a tracing wheel.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines cutting room safety.",
+   "o": [
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the practices that prevent injury and damage from shears and machines",
+    "the long flat surface on which fabric is laid and cut",
+    "the scissors kept only for cutting paper patterns"
+   ],
+   "a": 1,
+   "s": "cutting room safety: the practices that prevent injury and damage from shears and machines. The other options describe pattern shears, a French curve, a cutting table.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the nap of a fabric?",
+   "o": [
+    "the extra width left beyond the stitching line for joining",
+    "the direction in which a pile or pattern runs, which affects layout",
+    "the small cut at the edge used to match pieces when sewing",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape"
+   ],
+   "a": 1,
+   "s": "the nap of a fabric: the direction in which a pile or pattern runs, which affects layout. The other options describe a notch mark, cutting on the fold, a seam allowance.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "cutting on the fold, as used in engineering drawing, means",
+   "o": [
+    "the cloth left unused after cutting, which good layout keeps low",
+    "the marker used to transfer pattern lines onto fabric",
+    "the extra width left beyond the stitching line for joining",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape"
+   ],
+   "a": 3,
+   "s": "cutting on the fold: placing a pattern piece on folded cloth to produce a full symmetrical shape. The other options describe tailor's chalk, fabric wastage, a seam allowance.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "body measurement, as used in engineering drawing, means",
+   "o": [
+    "the circumference taken at the natural waistline",
+    "the table of standard body measurements used to grade patterns",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the circumference taken around the fullest part of the chest"
+   ],
+   "a": 2,
+   "s": "body measurement: the taking of body dimensions needed to draft a pattern that fits. The other options describe the waist measurement, the sizing chart, the bust measurement.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "a two piece collar, as used in engineering drawing, means",
+   "o": [
+    "the part of a collar that stands up around the neck",
+    "a sleeve joined to a separate armhole seam",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "a shirt collar made with a separate stand and fall"
+   ],
+   "a": 3,
+   "s": "a two piece collar: a shirt collar made with a separate stand and fall. The other options describe a flat collar, a set in sleeve, a collar stand.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a tailor's square.",
+   "o": [
+    "the long flat surface on which fabric is laid and cut",
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the L-shaped rule used for right angles and short straight lines",
+    "the tool that cuts small marks at the edge of a pattern"
+   ],
+   "a": 2,
+   "s": "a tailor's square: the L-shaped rule used for right angles and short straight lines. The other options describe a cutting table, a French curve, a notcher.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes fabric wastage?",
+   "o": [
+    "the direction in which a pile or pattern runs, which affects layout",
+    "the extra width left beyond the stitching line for joining",
+    "the small cut at the edge used to match pieces when sewing",
+    "the cloth left unused after cutting, which good layout keeps low"
+   ],
+   "a": 3,
+   "s": "fabric wastage: the cloth left unused after cutting, which good layout keeps low. The other options describe a notch mark, the nap of a fabric, a seam allowance.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drafting basic blocks and slopers, a skirt block refers to",
+   "o": [
+    "the large sheet on which a pattern is drawn to scale",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the line showing how the pattern must lie on the fabric",
+    "the basic pattern for the lower body from waist to hem"
+   ],
+   "a": 3,
+   "s": "a skirt block: the basic pattern for the lower body from waist to hem. The other options describe drafting paper, the grain line on a pattern, a bodice block.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a skirt block.",
+   "o": [
+    "the line showing how the pattern must lie on the fabric",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the large sheet on which a pattern is drawn to scale",
+    "the basic pattern for the lower body from waist to hem"
+   ],
+   "a": 3,
+   "s": "a skirt block: the basic pattern for the lower body from waist to hem. The other options describe a bodice block, drafting paper, the grain line on a pattern.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "an A-line skirt pattern, as used in engineering drawing, means",
+   "o": [
+    "a skirt whose fabric is drawn into folds at the waist",
+    "a skirt pattern that widens from waist to hem",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the front piece of the upper body pattern including the bust shaping"
+   ],
+   "a": 1,
+   "s": "an A-line skirt pattern: a skirt pattern that widens from waist to hem. The other options describe a bodice front pattern, body measurement, a gathered skirt.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "the nape to waist measurement is best described as",
+   "o": [
+    "the extra room added beyond body measurement for comfort and movement",
+    "the circumference taken around the fullest part of the chest",
+    "the length from the back of the neck to the waistline",
+    "the circumference taken around the fullest part of the seat"
+   ],
+   "a": 2,
+   "s": "the nape to waist measurement: the length from the back of the neck to the waistline. The other options describe the bust measurement, the hip measurement, ease in a pattern.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a flat collar.",
+   "o": [
+    "the part of a collar that stands up around the neck",
+    "the curved top of a sleeve that is set into the armhole",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "the basic pattern for a sleeve, drafted from the armhole shape"
+   ],
+   "a": 2,
+   "s": "a flat collar: a collar that lies flat on the shoulders, such as a Peter Pan collar. The other options describe a sleeve block, the sleeve head, a collar stand.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a notcher.",
+   "o": [
+    "the practices that prevent injury and damage from shears and machines",
+    "the scissors kept only for cutting paper patterns",
+    "the tool that cuts small marks at the edge of a pattern",
+    "the long flat surface on which fabric is laid and cut"
+   ],
+   "a": 2,
+   "s": "a notcher: the tool that cuts small marks at the edge of a pattern. The other options describe pattern shears, a cutting table, cutting room safety.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "a pattern master is best described as",
+   "o": [
+    "the large sheet on which a pattern is drawn to scale",
+    "the person skilled in drafting and adapting patterns",
+    "the basic pattern from which all other patterns for a garment shape are developed",
+    "the changing of a basic block to create a new design"
+   ],
+   "a": 1,
+   "s": "a pattern master: the person skilled in drafting and adapting patterns. The other options describe a block or sloper, drafting paper, pattern adaptation.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the nap of a fabric.",
+   "o": [
+    "the small cut at the edge used to match pieces when sewing",
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "the direction in which a pile or pattern runs, which affects layout",
+    "the cloth left unused after cutting, which good layout keeps low"
+   ],
+   "a": 2,
+   "s": "the nap of a fabric: the direction in which a pile or pattern runs, which affects layout. The other options describe a notch mark, fabric wastage, fabric layout.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "a pattern master, as used in engineering drawing, means",
+   "o": [
+    "the line showing how the pattern must lie on the fabric",
+    "the large sheet on which a pattern is drawn to scale",
+    "the person skilled in drafting and adapting patterns",
+    "the basic pattern for the lower body from waist to hem"
+   ],
+   "a": 2,
+   "s": "a pattern master: the person skilled in drafting and adapting patterns. The other options describe drafting paper, a skirt block, the grain line on a pattern.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "a seam allowance is best described as",
+   "o": [
+    "the direction in which a pile or pattern runs, which affects layout",
+    "the small cut at the edge used to match pieces when sewing",
+    "the cloth left unused after cutting, which good layout keeps low",
+    "the extra width left beyond the stitching line for joining"
+   ],
+   "a": 3,
+   "s": "a seam allowance: the extra width left beyond the stitching line for joining. The other options describe fabric wastage, the nap of a fabric, a notch mark.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a collar stand.",
+   "o": [
+    "the part of a collar that stands up around the neck",
+    "a sleeve joined to a separate armhole seam",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "the curved top of a sleeve that is set into the armhole"
+   ],
+   "a": 0,
+   "s": "a collar stand: the part of a collar that stands up around the neck. The other options describe a set in sleeve, a flat collar, the sleeve head.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a waistband?",
+   "o": [
+    "the strip that finishes the top edge of a skirt or trouser",
+    "a skirt whose fabric is drawn into folds at the waist",
+    "the front piece of the upper body pattern including the bust shaping",
+    "the fitted upper section of a skirt from which the lower part hangs"
+   ],
+   "a": 0,
+   "s": "a waistband: the strip that finishes the top edge of a skirt or trouser. The other options describe a gathered skirt, a bodice front pattern, a yoke in a skirt.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains cutting on the fold.",
+   "o": [
+    "the extra width left beyond the stitching line for joining",
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "the small cut at the edge used to match pieces when sewing",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape"
+   ],
+   "a": 3,
+   "s": "cutting on the fold: placing a pattern piece on folded cloth to produce a full symmetrical shape. The other options describe fabric layout, a notch mark, a seam allowance.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "a sleeve block, as used in engineering drawing, means",
+   "o": [
+    "the curved top of a sleeve that is set into the armhole",
+    "a sleeve cut in one with the shoulder so the seam runs to the neck",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "the part of a collar that stands up around the neck"
+   ],
+   "a": 2,
+   "s": "a sleeve block: the basic pattern for a sleeve, drafted from the armhole shape. The other options describe a collar stand, a raglan sleeve, the sleeve head.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "a bodice block, as used in engineering drawing, means",
+   "o": [
+    "the basic pattern for the upper body from shoulder to waist",
+    "the large sheet on which a pattern is drawn to scale",
+    "the line showing how the pattern must lie on the fabric",
+    "the basic pattern for the lower body from waist to hem"
+   ],
+   "a": 0,
+   "s": "a bodice block: the basic pattern for the upper body from shoulder to waist. The other options describe a skirt block, drafting paper, the grain line on a pattern.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drafting the bodice and skirt, a bust dart refers to",
+   "o": [
+    "a skirt pattern that widens from waist to hem",
+    "the dart that shapes the bodice over the bust",
+    "the strip that finishes the top edge of a skirt or trouser",
+    "the fitted upper section of a skirt from which the lower part hangs"
+   ],
+   "a": 1,
+   "s": "a bust dart: the dart that shapes the bodice over the bust. The other options describe an A-line skirt pattern, a yoke in a skirt, a waistband.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains fabric wastage.",
+   "o": [
+    "the extra width left beyond the stitching line for joining",
+    "the small cut at the edge used to match pieces when sewing",
+    "the marker used to transfer pattern lines onto fabric",
+    "the cloth left unused after cutting, which good layout keeps low"
+   ],
+   "a": 3,
+   "s": "fabric wastage: the cloth left unused after cutting, which good layout keeps low. The other options describe a seam allowance, a notch mark, tailor's chalk.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains drafting paper.",
+   "o": [
+    "the large sheet on which a pattern is drawn to scale",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the basic pattern from which all other patterns for a garment shape are developed",
+    "the changing of a basic block to create a new design"
+   ],
+   "a": 0,
+   "s": "drafting paper: the large sheet on which a pattern is drawn to scale. The other options describe a block or sloper, pattern adaptation, a bodice block.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drafting the bodice and skirt, a waistband refers to",
+   "o": [
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the dart that shapes the bodice over the bust",
+    "a skirt whose fabric is drawn into folds at the waist",
+    "the strip that finishes the top edge of a skirt or trouser"
+   ],
+   "a": 3,
+   "s": "a waistband: the strip that finishes the top edge of a skirt or trouser. The other options describe a gathered skirt, body measurement, a bust dart.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a bust dart.",
+   "o": [
+    "the fitted upper section of a skirt from which the lower part hangs",
+    "the front piece of the upper body pattern including the bust shaping",
+    "the dart that shapes the bodice over the bust",
+    "a skirt pattern that widens from waist to hem"
+   ],
+   "a": 2,
+   "s": "a bust dart: the dart that shapes the bodice over the bust. The other options describe a yoke in a skirt, a bodice front pattern, an A-line skirt pattern.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a sleeve block.",
+   "o": [
+    "a shirt collar made with a separate stand and fall",
+    "the curved top of a sleeve that is set into the armhole",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar"
+   ],
+   "a": 2,
+   "s": "a sleeve block: the basic pattern for a sleeve, drafted from the armhole shape. The other options describe the sleeve head, a flat collar, a two piece collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a raglan sleeve.",
+   "o": [
+    "the curved top of a sleeve that is set into the armhole",
+    "a shirt collar made with a separate stand and fall",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "a sleeve cut in one with the shoulder so the seam runs to the neck"
+   ],
+   "a": 3,
+   "s": "a raglan sleeve: a sleeve cut in one with the shoulder so the seam runs to the neck. The other options describe the sleeve head, a two piece collar, a sleeve block.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "the bust measurement, as used in engineering drawing, means",
+   "o": [
+    "the table of standard body measurements used to grade patterns",
+    "the circumference taken around the fullest part of the chest",
+    "the length from the back of the neck to the waistline",
+    "the taking of body dimensions needed to draft a pattern that fits"
+   ],
+   "a": 1,
+   "s": "the bust measurement: the circumference taken around the fullest part of the chest. The other options describe body measurement, the sizing chart, the nape to waist measurement.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drafting basic blocks and slopers, drafting paper refers to",
+   "o": [
+    "the line showing how the pattern must lie on the fabric",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the changing of a basic block to create a new design",
+    "the large sheet on which a pattern is drawn to scale"
+   ],
+   "a": 3,
+   "s": "drafting paper: the large sheet on which a pattern is drawn to scale. The other options describe pattern adaptation, the grain line on a pattern, a bodice block.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the sleeve head?",
+   "o": [
+    "the part of a collar that stands up around the neck",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "the curved top of a sleeve that is set into the armhole",
+    "the basic pattern for a sleeve, drafted from the armhole shape"
+   ],
+   "a": 2,
+   "s": "the sleeve head: the curved top of a sleeve that is set into the armhole. The other options describe a sleeve block, a flat collar, a collar stand.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a notch mark?",
+   "o": [
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "the extra width left beyond the stitching line for joining",
+    "the small cut at the edge used to match pieces when sewing",
+    "the marker used to transfer pattern lines onto fabric"
+   ],
+   "a": 2,
+   "s": "a notch mark: the small cut at the edge used to match pieces when sewing. The other options describe fabric layout, a seam allowance, tailor's chalk.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drafting basic blocks and slopers, a block or sloper refers to",
+   "o": [
+    "the basic pattern for the lower body from waist to hem",
+    "the person skilled in drafting and adapting patterns",
+    "the line showing how the pattern must lie on the fabric",
+    "the basic pattern from which all other patterns for a garment shape are developed"
+   ],
+   "a": 3,
+   "s": "a block or sloper: the basic pattern from which all other patterns for a garment shape are developed. The other options describe the grain line on a pattern, a skirt block, a pattern master.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "cutting room safety, as used in engineering drawing, means",
+   "o": [
+    "the tool that cuts small marks at the edge of a pattern",
+    "the scissors kept only for cutting paper patterns",
+    "the practices that prevent injury and damage from shears and machines",
+    "the long flat surface on which fabric is laid and cut"
+   ],
+   "a": 2,
+   "s": "cutting room safety: the practices that prevent injury and damage from shears and machines. The other options describe a notcher, pattern shears, a cutting table.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a cutting table.",
+   "o": [
+    "the tool that cuts small marks at the edge of a pattern",
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the scissors kept only for cutting paper patterns",
+    "the long flat surface on which fabric is laid and cut"
+   ],
+   "a": 3,
+   "s": "a cutting table: the long flat surface on which fabric is laid and cut. The other options describe pattern shears, a tracing wheel, a notcher.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a yoke in a skirt.",
+   "o": [
+    "the fitted upper section of a skirt from which the lower part hangs",
+    "the front piece of the upper body pattern including the bust shaping",
+    "a skirt pattern that widens from waist to hem",
+    "the dart that shapes the bodice over the bust"
+   ],
+   "a": 0,
+   "s": "a yoke in a skirt: the fitted upper section of a skirt from which the lower part hangs. The other options describe a bodice front pattern, an A-line skirt pattern, a bust dart.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drafting sleeves and collars, a two piece collar refers to",
+   "o": [
+    "the part of a collar that stands up around the neck",
+    "the curved top of a sleeve that is set into the armhole",
+    "a shirt collar made with a separate stand and fall",
+    "a sleeve joined to a separate armhole seam"
+   ],
+   "a": 2,
+   "s": "a two piece collar: a shirt collar made with a separate stand and fall. The other options describe a collar stand, a set in sleeve, the sleeve head.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the bust measurement?",
+   "o": [
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the length from the back of the neck to the waistline",
+    "the extra room added beyond body measurement for comfort and movement",
+    "the circumference taken around the fullest part of the chest"
+   ],
+   "a": 3,
+   "s": "the bust measurement: the circumference taken around the fullest part of the chest. The other options describe the nape to waist measurement, ease in a pattern, body measurement.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Cutting and marking fabric, a notch mark refers to",
+   "o": [
+    "the extra width left beyond the stitching line for joining",
+    "the cloth left unused after cutting, which good layout keeps low",
+    "the small cut at the edge used to match pieces when sewing",
+    "the direction in which a pile or pattern runs, which affects layout"
+   ],
+   "a": 2,
+   "s": "a notch mark: the small cut at the edge used to match pieces when sewing. The other options describe fabric wastage, the nap of a fabric, a seam allowance.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "a set in sleeve, as used in engineering drawing, means",
+   "o": [
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "a sleeve joined to a separate armhole seam",
+    "a shirt collar made with a separate stand and fall"
+   ],
+   "a": 2,
+   "s": "a set in sleeve: a sleeve joined to a separate armhole seam. The other options describe a two piece collar, a sleeve block, a flat collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes fabric layout?",
+   "o": [
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape",
+    "the marker used to transfer pattern lines onto fabric",
+    "the direction in which a pile or pattern runs, which affects layout"
+   ],
+   "a": 0,
+   "s": "fabric layout: the arrangement of pattern pieces on the cloth to use it economically. The other options describe cutting on the fold, the nap of a fabric, tailor's chalk.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Body measurement and sizing, the sizing chart refers to",
+   "o": [
+    "the table of standard body measurements used to grade patterns",
+    "the circumference taken around the fullest part of the chest",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the circumference taken at the natural waistline"
+   ],
+   "a": 0,
+   "s": "the sizing chart: the table of standard body measurements used to grade patterns. The other options describe the bust measurement, body measurement, the waist measurement.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the hip measurement.",
+   "o": [
+    "the circumference taken around the fullest part of the seat",
+    "the length from the back of the neck to the waistline",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the table of standard body measurements used to grade patterns"
+   ],
+   "a": 0,
+   "s": "the hip measurement: the circumference taken around the fullest part of the seat. The other options describe body measurement, the nape to waist measurement, the sizing chart.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines ease in a pattern.",
+   "o": [
+    "the circumference taken around the fullest part of the chest",
+    "the circumference taken at the natural waistline",
+    "the extra room added beyond body measurement for comfort and movement",
+    "the table of standard body measurements used to grade patterns"
+   ],
+   "a": 2,
+   "s": "ease in a pattern: the extra room added beyond body measurement for comfort and movement. The other options describe the bust measurement, the waist measurement, the sizing chart.",
+   "t": "Body measurement and sizing",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a block or sloper?",
+   "o": [
+    "the line showing how the pattern must lie on the fabric",
+    "the large sheet on which a pattern is drawn to scale",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the basic pattern from which all other patterns for a garment shape are developed"
+   ],
+   "a": 3,
+   "s": "a block or sloper: the basic pattern from which all other patterns for a garment shape are developed. The other options describe the grain line on a pattern, a bodice block, drafting paper.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a two piece collar?",
+   "o": [
+    "the curved top of a sleeve that is set into the armhole",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "a sleeve cut in one with the shoulder so the seam runs to the neck",
+    "a shirt collar made with a separate stand and fall"
+   ],
+   "a": 3,
+   "s": "a two piece collar: a shirt collar made with a separate stand and fall. The other options describe a raglan sleeve, the sleeve head, a sleeve block.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a bust dart?",
+   "o": [
+    "the front piece of the upper body pattern including the bust shaping",
+    "the strip that finishes the top edge of a skirt or trouser",
+    "the dart that shapes the bodice over the bust",
+    "a skirt pattern that widens from waist to hem"
+   ],
+   "a": 2,
+   "s": "a bust dart: the dart that shapes the bodice over the bust. The other options describe a bodice front pattern, a waistband, an A-line skirt pattern.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Cutting and marking fabric, fabric layout refers to",
+   "o": [
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "the small cut at the edge used to match pieces when sewing",
+    "the cloth left unused after cutting, which good layout keeps low",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape"
+   ],
+   "a": 0,
+   "s": "fabric layout: the arrangement of pattern pieces on the cloth to use it economically. The other options describe fabric wastage, a notch mark, cutting on the fold.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a yoke in a skirt.",
+   "o": [
+    "the strip that finishes the top edge of a skirt or trouser",
+    "the fitted upper section of a skirt from which the lower part hangs",
+    "the front piece of the upper body pattern including the bust shaping",
+    "the dart that shapes the bodice over the bust"
+   ],
+   "a": 1,
+   "s": "a yoke in a skirt: the fitted upper section of a skirt from which the lower part hangs. The other options describe a bust dart, a bodice front pattern, a waistband.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a tracing wheel.",
+   "o": [
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the practices that prevent injury and damage from shears and machines",
+    "the long flat surface on which fabric is laid and cut"
+   ],
+   "a": 0,
+   "s": "a tracing wheel: the toothed wheel used to transfer pattern lines through carbon paper. The other options describe a cutting table, a French curve, cutting room safety.",
+   "t": "Cutting room tools and practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a bodice block?",
+   "o": [
+    "the line showing how the pattern must lie on the fabric",
+    "the basic pattern from which all other patterns for a garment shape are developed",
+    "the basic pattern for the lower body from waist to hem",
+    "the basic pattern for the upper body from shoulder to waist"
+   ],
+   "a": 3,
+   "s": "a bodice block: the basic pattern for the upper body from shoulder to waist. The other options describe a block or sloper, a skirt block, the grain line on a pattern.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "simple"
+  },
+  {
+   "q": "a collar stand, as used in engineering drawing, means",
+   "o": [
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "the curved top of a sleeve that is set into the armhole",
+    "the part of a collar that stands up around the neck",
+    "a shirt collar made with a separate stand and fall"
+   ],
+   "a": 2,
+   "s": "a collar stand: the part of a collar that stands up around the neck. The other options describe the sleeve head, a two piece collar, a flat collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drafting the bodice and skirt, a bodice front pattern refers to",
+   "o": [
+    "the front piece of the upper body pattern including the bust shaping",
+    "the strip that finishes the top edge of a skirt or trouser",
+    "a skirt pattern that widens from waist to hem",
+    "the dart that shapes the bodice over the bust"
+   ],
+   "a": 0,
+   "s": "a bodice front pattern: the front piece of the upper body pattern including the bust shaping. The other options describe a waistband, an A-line skirt pattern, a bust dart.",
+   "t": "Drafting the bodice and skirt",
+   "d": "simple"
+  },
+  {
+   "q": "cutting on the fold is best described as",
+   "o": [
+    "the direction in which a pile or pattern runs, which affects layout",
+    "the marker used to transfer pattern lines onto fabric",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape",
+    "the extra width left beyond the stitching line for joining"
+   ],
+   "a": 2,
+   "s": "cutting on the fold: placing a pattern piece on folded cloth to produce a full symmetrical shape. The other options describe a seam allowance, the nap of a fabric, tailor's chalk.",
+   "t": "Cutting and marking fabric",
+   "d": "simple"
+  },
+  {
+   "q": "a block or sloper is best described as",
+   "o": [
+    "the large sheet on which a pattern is drawn to scale",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the basic pattern from which all other patterns for a garment shape are developed",
+    "the line showing how the pattern must lie on the fabric"
+   ],
+   "a": 2,
+   "s": "a block or sloper: the basic pattern from which all other patterns for a garment shape are developed. The other options describe a bodice block, drafting paper, the grain line on a pattern.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a French curve.",
+   "o": [
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the L-shaped rule used for right angles and short straight lines",
+    "the practices that prevent injury and damage from shears and machines",
+    "the tool that cuts small marks at the edge of a pattern"
+   ],
+   "a": 0,
+   "s": "a French curve: the curved ruler used to draw smooth armhole and neckline curves. The other options describe a notcher, a tailor's square, cutting room safety.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "the hip measurement, as used in engineering drawing, means",
+   "o": [
+    "the circumference taken around the fullest part of the seat",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the circumference taken around the fullest part of the chest",
+    "the length from the back of the neck to the waistline"
+   ],
+   "a": 0,
+   "s": "the hip measurement: the circumference taken around the fullest part of the seat. The other options describe the nape to waist measurement, the bust measurement, body measurement.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the sleeve head.",
+   "o": [
+    "the curved top of a sleeve that is set into the armhole",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "a sleeve joined to a separate armhole seam",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar"
+   ],
+   "a": 0,
+   "s": "the sleeve head: the curved top of a sleeve that is set into the armhole. The other options describe a flat collar, a sleeve block, a set in sleeve.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a collar stand?",
+   "o": [
+    "the curved top of a sleeve that is set into the armhole",
+    "a sleeve joined to a separate armhole seam",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "the part of a collar that stands up around the neck"
+   ],
+   "a": 3,
+   "s": "a collar stand: the part of a collar that stands up around the neck. The other options describe a set in sleeve, the sleeve head, a sleeve block.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the nape to waist measurement.",
+   "o": [
+    "the length from the back of the neck to the waistline",
+    "the table of standard body measurements used to grade patterns",
+    "the extra room added beyond body measurement for comfort and movement",
+    "the taking of body dimensions needed to draft a pattern that fits"
+   ],
+   "a": 0,
+   "s": "the nape to waist measurement: the length from the back of the neck to the waistline. The other options describe the sizing chart, ease in a pattern, body measurement.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "a waistband is best described as",
+   "o": [
+    "a skirt whose fabric is drawn into folds at the waist",
+    "the strip that finishes the top edge of a skirt or trouser",
+    "the front piece of the upper body pattern including the bust shaping",
+    "the taking of body dimensions needed to draft a pattern that fits"
+   ],
+   "a": 1,
+   "s": "a waistband: the strip that finishes the top edge of a skirt or trouser. The other options describe a gathered skirt, body measurement, a bodice front pattern.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a flat collar?",
+   "o": [
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "a shirt collar made with a separate stand and fall",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "a sleeve joined to a separate armhole seam"
+   ],
+   "a": 2,
+   "s": "a flat collar: a collar that lies flat on the shoulders, such as a Peter Pan collar. The other options describe a sleeve block, a two piece collar, a set in sleeve.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "tailor's chalk, as used in engineering drawing, means",
+   "o": [
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape",
+    "the cloth left unused after cutting, which good layout keeps low",
+    "the small cut at the edge used to match pieces when sewing",
+    "the marker used to transfer pattern lines onto fabric"
+   ],
+   "a": 3,
+   "s": "tailor's chalk: the marker used to transfer pattern lines onto fabric. The other options describe fabric wastage, a notch mark, cutting on the fold.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drafting basic blocks and slopers, pattern adaptation refers to",
+   "o": [
+    "the changing of a basic block to create a new design",
+    "the person skilled in drafting and adapting patterns",
+    "the large sheet on which a pattern is drawn to scale",
+    "the basic pattern from which all other patterns for a garment shape are developed"
+   ],
+   "a": 0,
+   "s": "pattern adaptation: the changing of a basic block to create a new design. The other options describe a block or sloper, drafting paper, a pattern master.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "pattern adaptation, as used in engineering drawing, means",
+   "o": [
+    "the changing of a basic block to create a new design",
+    "the basic pattern from which all other patterns for a garment shape are developed",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the large sheet on which a pattern is drawn to scale"
+   ],
+   "a": 0,
+   "s": "pattern adaptation: the changing of a basic block to create a new design. The other options describe drafting paper, a block or sloper, a bodice block.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains pattern shears.",
+   "o": [
+    "the scissors kept only for cutting paper patterns",
+    "the tool that cuts small marks at the edge of a pattern",
+    "the practices that prevent injury and damage from shears and machines",
+    "the L-shaped rule used for right angles and short straight lines"
+   ],
+   "a": 0,
+   "s": "pattern shears: the scissors kept only for cutting paper patterns. The other options describe a tailor's square, a notcher, cutting room safety.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "pattern adaptation is best described as",
+   "o": [
+    "the changing of a basic block to create a new design",
+    "the basic pattern for the lower body from waist to hem",
+    "the person skilled in drafting and adapting patterns",
+    "the line showing how the pattern must lie on the fabric"
+   ],
+   "a": 0,
+   "s": "pattern adaptation: the changing of a basic block to create a new design. The other options describe a skirt block, the grain line on a pattern, a pattern master.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "the grain line on a pattern is best described as",
+   "o": [
+    "the line showing how the pattern must lie on the fabric",
+    "the large sheet on which a pattern is drawn to scale",
+    "the basic pattern for the upper body from shoulder to waist",
+    "the person skilled in drafting and adapting patterns"
+   ],
+   "a": 0,
+   "s": "the grain line on a pattern: the line showing how the pattern must lie on the fabric. The other options describe a bodice block, drafting paper, a pattern master.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "fabric wastage, as used in engineering drawing, means",
+   "o": [
+    "the arrangement of pattern pieces on the cloth to use it economically",
+    "placing a pattern piece on folded cloth to produce a full symmetrical shape",
+    "the cloth left unused after cutting, which good layout keeps low",
+    "the direction in which a pile or pattern runs, which affects layout"
+   ],
+   "a": 2,
+   "s": "fabric wastage: the cloth left unused after cutting, which good layout keeps low. The other options describe cutting on the fold, the nap of a fabric, fabric layout.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "a bodice front pattern, as used in engineering drawing, means",
+   "o": [
+    "a skirt whose fabric is drawn into folds at the waist",
+    "the fitted upper section of a skirt from which the lower part hangs",
+    "a skirt pattern that widens from waist to hem",
+    "the front piece of the upper body pattern including the bust shaping"
+   ],
+   "a": 3,
+   "s": "a bodice front pattern: the front piece of the upper body pattern including the bust shaping. The other options describe a yoke in a skirt, a gathered skirt, an A-line skirt pattern.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes cutting room safety?",
+   "o": [
+    "the long flat surface on which fabric is laid and cut",
+    "the scissors kept only for cutting paper patterns",
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the practices that prevent injury and damage from shears and machines"
+   ],
+   "a": 3,
+   "s": "cutting room safety: the practices that prevent injury and damage from shears and machines. The other options describe a cutting table, pattern shears, a tracing wheel.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Cutting and marking fabric, a seam allowance refers to",
+   "o": [
+    "the direction in which a pile or pattern runs, which affects layout",
+    "the extra width left beyond the stitching line for joining",
+    "the cloth left unused after cutting, which good layout keeps low",
+    "the arrangement of pattern pieces on the cloth to use it economically"
+   ],
+   "a": 1,
+   "s": "a seam allowance: the extra width left beyond the stitching line for joining. The other options describe the nap of a fabric, fabric wastage, fabric layout.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a French curve.",
+   "o": [
+    "the tool that cuts small marks at the edge of a pattern",
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the practices that prevent injury and damage from shears and machines",
+    "the scissors kept only for cutting paper patterns"
+   ],
+   "a": 1,
+   "s": "a French curve: the curved ruler used to draw smooth armhole and neckline curves. The other options describe a notcher, cutting room safety, pattern shears.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "the waist measurement is best described as",
+   "o": [
+    "the extra room added beyond body measurement for comfort and movement",
+    "the length from the back of the neck to the waistline",
+    "the circumference taken at the natural waistline",
+    "the circumference taken around the fullest part of the seat"
+   ],
+   "a": 2,
+   "s": "the waist measurement: the circumference taken at the natural waistline. The other options describe ease in a pattern, the nape to waist measurement, the hip measurement.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a set in sleeve?",
+   "o": [
+    "a sleeve joined to a separate armhole seam",
+    "a sleeve cut in one with the shoulder so the seam runs to the neck",
+    "a collar that lies flat on the shoulders, such as a Peter Pan collar",
+    "the basic pattern for a sleeve, drafted from the armhole shape"
+   ],
+   "a": 0,
+   "s": "a set in sleeve: a sleeve joined to a separate armhole seam. The other options describe a flat collar, a sleeve block, a raglan sleeve.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a gathered skirt.",
+   "o": [
+    "a skirt pattern that widens from waist to hem",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "a skirt whose fabric is drawn into folds at the waist",
+    "the front piece of the upper body pattern including the bust shaping"
+   ],
+   "a": 2,
+   "s": "a gathered skirt: a skirt whose fabric is drawn into folds at the waist. The other options describe a bodice front pattern, an A-line skirt pattern, body measurement.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes ease in a pattern?",
+   "o": [
+    "the table of standard body measurements used to grade patterns",
+    "the circumference taken around the fullest part of the chest",
+    "the extra room added beyond body measurement for comfort and movement",
+    "the circumference taken around the fullest part of the seat"
+   ],
+   "a": 2,
+   "s": "ease in a pattern: the extra room added beyond body measurement for comfort and movement. The other options describe the hip measurement, the sizing chart, the bust measurement.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "a gathered skirt, as used in engineering drawing, means",
+   "o": [
+    "the strip that finishes the top edge of a skirt or trouser",
+    "a skirt whose fabric is drawn into folds at the waist",
+    "a skirt pattern that widens from waist to hem",
+    "the fitted upper section of a skirt from which the lower part hangs"
+   ],
+   "a": 1,
+   "s": "a gathered skirt: a skirt whose fabric is drawn into folds at the waist. The other options describe a yoke in a skirt, a waistband, an A-line skirt pattern.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "a notcher is best described as",
+   "o": [
+    "the practices that prevent injury and damage from shears and machines",
+    "the tool that cuts small marks at the edge of a pattern",
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the scissors kept only for cutting paper patterns"
+   ],
+   "a": 1,
+   "s": "a notcher: the tool that cuts small marks at the edge of a pattern. The other options describe cutting room safety, pattern shears, a French curve.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "the grain line on a pattern, as used in engineering drawing, means",
+   "o": [
+    "the person skilled in drafting and adapting patterns",
+    "the basic pattern for the lower body from waist to hem",
+    "the large sheet on which a pattern is drawn to scale",
+    "the line showing how the pattern must lie on the fabric"
+   ],
+   "a": 3,
+   "s": "the grain line on a pattern: the line showing how the pattern must lie on the fabric. The other options describe drafting paper, a skirt block, a pattern master.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "a bodice front pattern is best described as",
+   "o": [
+    "a skirt whose fabric is drawn into folds at the waist",
+    "the front piece of the upper body pattern including the bust shaping",
+    "the strip that finishes the top edge of a skirt or trouser",
+    "the fitted upper section of a skirt from which the lower part hangs"
+   ],
+   "a": 1,
+   "s": "a bodice front pattern: the front piece of the upper body pattern including the bust shaping. The other options describe a yoke in a skirt, a gathered skirt, a waistband.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "the waist measurement, as used in engineering drawing, means",
+   "o": [
+    "the table of standard body measurements used to grade patterns",
+    "the circumference taken at the natural waistline",
+    "the circumference taken around the fullest part of the chest",
+    "the taking of body dimensions needed to draft a pattern that fits"
+   ],
+   "a": 1,
+   "s": "the waist measurement: the circumference taken at the natural waistline. The other options describe body measurement, the bust measurement, the sizing chart.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the waist measurement.",
+   "o": [
+    "the circumference taken around the fullest part of the chest",
+    "the circumference taken at the natural waistline",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the length from the back of the neck to the waistline"
+   ],
+   "a": 1,
+   "s": "the waist measurement: the circumference taken at the natural waistline. The other options describe body measurement, the nape to waist measurement, the bust measurement.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drafting sleeves and collars, a raglan sleeve refers to",
+   "o": [
+    "a sleeve cut in one with the shoulder so the seam runs to the neck",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "a shirt collar made with a separate stand and fall",
+    "a sleeve joined to a separate armhole seam"
+   ],
+   "a": 0,
+   "s": "a raglan sleeve: a sleeve cut in one with the shoulder so the seam runs to the neck. The other options describe a sleeve block, a two piece collar, a set in sleeve.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Cutting room tools and practice, a tracing wheel refers to",
+   "o": [
+    "the curved ruler used to draw smooth armhole and neckline curves",
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the L-shaped rule used for right angles and short straight lines",
+    "the scissors kept only for cutting paper patterns"
+   ],
+   "a": 1,
+   "s": "a tracing wheel: the toothed wheel used to transfer pattern lines through carbon paper. The other options describe a French curve, pattern shears, a tailor's square.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a yoke in a skirt?",
+   "o": [
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the strip that finishes the top edge of a skirt or trouser",
+    "the fitted upper section of a skirt from which the lower part hangs",
+    "the front piece of the upper body pattern including the bust shaping"
+   ],
+   "a": 2,
+   "s": "a yoke in a skirt: the fitted upper section of a skirt from which the lower part hangs. The other options describe body measurement, a bodice front pattern, a waistband.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Body measurement and sizing, the hip measurement refers to",
+   "o": [
+    "the circumference taken around the fullest part of the seat",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the extra room added beyond body measurement for comfort and movement",
+    "the circumference taken around the fullest part of the chest"
+   ],
+   "a": 0,
+   "s": "the hip measurement: the circumference taken around the fullest part of the seat. The other options describe body measurement, the bust measurement, ease in a pattern.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Cutting room tools and practice, a notcher refers to",
+   "o": [
+    "the tool that cuts small marks at the edge of a pattern",
+    "the toothed wheel used to transfer pattern lines through carbon paper",
+    "the practices that prevent injury and damage from shears and machines",
+    "the L-shaped rule used for right angles and short straight lines"
+   ],
+   "a": 0,
+   "s": "a notcher: the tool that cuts small marks at the edge of a pattern. The other options describe cutting room safety, a tailor's square, a tracing wheel.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "body measurement is best described as",
+   "o": [
+    "the circumference taken around the fullest part of the chest",
+    "the circumference taken at the natural waistline",
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the extra room added beyond body measurement for comfort and movement"
+   ],
+   "a": 2,
+   "s": "body measurement: the taking of body dimensions needed to draft a pattern that fits. The other options describe the bust measurement, the waist measurement, ease in a pattern.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Cutting room tools and practice, a cutting table refers to",
+   "o": [
+    "the practices that prevent injury and damage from shears and machines",
+    "the long flat surface on which fabric is laid and cut",
+    "the tool that cuts small marks at the edge of a pattern",
+    "the scissors kept only for cutting paper patterns"
+   ],
+   "a": 1,
+   "s": "a cutting table: the long flat surface on which fabric is laid and cut. The other options describe pattern shears, cutting room safety, a notcher.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Body measurement and sizing, body measurement refers to",
+   "o": [
+    "the circumference taken around the fullest part of the chest",
+    "the circumference taken at the natural waistline",
+    "the table of standard body measurements used to grade patterns",
+    "the taking of body dimensions needed to draft a pattern that fits"
+   ],
+   "a": 3,
+   "s": "body measurement: the taking of body dimensions needed to draft a pattern that fits. The other options describe the sizing chart, the waist measurement, the bust measurement.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "a gathered skirt is best described as",
+   "o": [
+    "the taking of body dimensions needed to draft a pattern that fits",
+    "the dart that shapes the bodice over the bust",
+    "a skirt whose fabric is drawn into folds at the waist",
+    "the fitted upper section of a skirt from which the lower part hangs"
+   ],
+   "a": 2,
+   "s": "a gathered skirt: a skirt whose fabric is drawn into folds at the waist. The other options describe a yoke in a skirt, body measurement, a bust dart.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "a set in sleeve is best described as",
+   "o": [
+    "a sleeve cut in one with the shoulder so the seam runs to the neck",
+    "a shirt collar made with a separate stand and fall",
+    "a sleeve joined to a separate armhole seam",
+    "the basic pattern for a sleeve, drafted from the armhole shape"
+   ],
+   "a": 2,
+   "s": "a set in sleeve: a sleeve joined to a separate armhole seam. The other options describe a raglan sleeve, a two piece collar, a sleeve block.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a skirt block?",
+   "o": [
+    "the basic pattern for the lower body from waist to hem",
+    "the line showing how the pattern must lie on the fabric",
+    "the person skilled in drafting and adapting patterns",
+    "the changing of a basic block to create a new design"
+   ],
+   "a": 0,
+   "s": "a skirt block: the basic pattern for the lower body from waist to hem. The other options describe the grain line on a pattern, pattern adaptation, a pattern master.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drafting sleeves and collars, the sleeve head refers to",
+   "o": [
+    "the curved top of a sleeve that is set into the armhole",
+    "a sleeve joined to a separate armhole seam",
+    "the basic pattern for a sleeve, drafted from the armhole shape",
+    "a shirt collar made with a separate stand and fall"
+   ],
+   "a": 0,
+   "s": "the sleeve head: the curved top of a sleeve that is set into the armhole. The other options describe a set in sleeve, a two piece collar, a sleeve block.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a skirt whose fabric is drawn into folds at the waist” describes which of the following?",
+   "o": [
+    "body measurement",
+    "a bust dart",
+    "a gathered skirt",
+    "an A-line skirt pattern"
+   ],
+   "a": 2,
+   "s": "a gathered skirt: a skirt whose fabric is drawn into folds at the waist.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the curved ruler used to draw smooth armhole and neckline curves”",
+   "o": [
+    "a tailor's square",
+    "a French curve",
+    "a tracing wheel",
+    "pattern shears"
+   ],
+   "a": 1,
+   "s": "a French curve: the curved ruler used to draw smooth armhole and neckline curves.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the circumference taken at the natural waistline” describes which of the following?",
+   "o": [
+    "the bust measurement",
+    "the hip measurement",
+    "the waist measurement",
+    "the nape to waist measurement"
+   ],
+   "a": 2,
+   "s": "the waist measurement: the circumference taken at the natural waistline.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the direction in which a pile or pattern runs, which affects layout.",
+   "o": [
+    "a notch mark",
+    "the nap of a fabric",
+    "fabric layout",
+    "fabric wastage"
+   ],
+   "a": 1,
+   "s": "the nap of a fabric: the direction in which a pile or pattern runs, which affects layout.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the part of a collar that stands up around the neck.",
+   "o": [
+    "a flat collar",
+    "the sleeve head",
+    "a two piece collar",
+    "a collar stand"
+   ],
+   "a": 3,
+   "s": "a collar stand: the part of a collar that stands up around the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the toothed wheel used to transfer pattern lines through carbon paper” describes which of the following?",
+   "o": [
+    "pattern shears",
+    "a cutting table",
+    "a tracing wheel",
+    "a notcher"
+   ],
+   "a": 2,
+   "s": "a tracing wheel: the toothed wheel used to transfer pattern lines through carbon paper.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a skirt whose fabric is drawn into folds at the waist?",
+   "o": [
+    "a waistband",
+    "an A-line skirt pattern",
+    "a bust dart",
+    "a gathered skirt"
+   ],
+   "a": 3,
+   "s": "a gathered skirt: a skirt whose fabric is drawn into folds at the waist.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the arrangement of pattern pieces on the cloth to use it economically.",
+   "o": [
+    "a notch mark",
+    "the nap of a fabric",
+    "fabric layout",
+    "tailor's chalk"
+   ],
+   "a": 2,
+   "s": "fabric layout: the arrangement of pattern pieces on the cloth to use it economically.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the basic pattern for the lower body from waist to hem”",
+   "o": [
+    "a block or sloper",
+    "pattern adaptation",
+    "a pattern master",
+    "a skirt block"
+   ],
+   "a": 3,
+   "s": "a skirt block: the basic pattern for the lower body from waist to hem.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the taking of body dimensions needed to draft a pattern that fits” describes which of the following?",
+   "o": [
+    "the waist measurement",
+    "body measurement",
+    "ease in a pattern",
+    "the hip measurement"
+   ],
+   "a": 1,
+   "s": "body measurement: the taking of body dimensions needed to draft a pattern that fits.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the cloth left unused after cutting, which good layout keeps low”",
+   "o": [
+    "tailor's chalk",
+    "a seam allowance",
+    "a notch mark",
+    "fabric wastage"
+   ],
+   "a": 3,
+   "s": "fabric wastage: the cloth left unused after cutting, which good layout keeps low.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a skirt pattern that widens from waist to hem” describes which of the following?",
+   "o": [
+    "a gathered skirt",
+    "a yoke in a skirt",
+    "an A-line skirt pattern",
+    "body measurement"
+   ],
+   "a": 2,
+   "s": "an A-line skirt pattern: a skirt pattern that widens from waist to hem.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the scissors kept only for cutting paper patterns” describes which of the following?",
+   "o": [
+    "a tracing wheel",
+    "a tailor's square",
+    "pattern shears",
+    "a notcher"
+   ],
+   "a": 2,
+   "s": "pattern shears: the scissors kept only for cutting paper patterns.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the scissors kept only for cutting paper patterns?",
+   "o": [
+    "a notcher",
+    "a tailor's square",
+    "a tracing wheel",
+    "pattern shears"
+   ],
+   "a": 3,
+   "s": "pattern shears: the scissors kept only for cutting paper patterns.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "“the large sheet on which a pattern is drawn to scale” is the definition of",
+   "o": [
+    "drafting paper",
+    "pattern adaptation",
+    "a skirt block",
+    "the grain line on a pattern"
+   ],
+   "a": 0,
+   "s": "drafting paper: the large sheet on which a pattern is drawn to scale.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a sleeve joined to a separate armhole seam.",
+   "o": [
+    "a flat collar",
+    "a two piece collar",
+    "a set in sleeve",
+    "a collar stand"
+   ],
+   "a": 2,
+   "s": "a set in sleeve: a sleeve joined to a separate armhole seam.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “placing a pattern piece on folded cloth to produce a full symmetrical shape” describes which of the following?",
+   "o": [
+    "fabric layout",
+    "tailor's chalk",
+    "cutting on the fold",
+    "a seam allowance"
+   ],
+   "a": 2,
+   "s": "cutting on the fold: placing a pattern piece on folded cloth to produce a full symmetrical shape.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the arrangement of pattern pieces on the cloth to use it economically” describes which of the following?",
+   "o": [
+    "a seam allowance",
+    "fabric layout",
+    "a notch mark",
+    "cutting on the fold"
+   ],
+   "a": 1,
+   "s": "fabric layout: the arrangement of pattern pieces on the cloth to use it economically.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the changing of a basic block to create a new design.",
+   "o": [
+    "a block or sloper",
+    "a skirt block",
+    "pattern adaptation",
+    "a pattern master"
+   ],
+   "a": 2,
+   "s": "pattern adaptation: the changing of a basic block to create a new design.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the marker used to transfer pattern lines onto fabric” describes which of the following?",
+   "o": [
+    "cutting on the fold",
+    "fabric layout",
+    "a seam allowance",
+    "tailor's chalk"
+   ],
+   "a": 3,
+   "s": "tailor's chalk: the marker used to transfer pattern lines onto fabric.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the small cut at the edge used to match pieces when sewing”",
+   "o": [
+    "the nap of a fabric",
+    "tailor's chalk",
+    "fabric wastage",
+    "a notch mark"
+   ],
+   "a": 3,
+   "s": "a notch mark: the small cut at the edge used to match pieces when sewing.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the table of standard body measurements used to grade patterns” describes which of the following?",
+   "o": [
+    "the sizing chart",
+    "the nape to waist measurement",
+    "ease in a pattern",
+    "body measurement"
+   ],
+   "a": 0,
+   "s": "the sizing chart: the table of standard body measurements used to grade patterns.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the circumference taken around the fullest part of the chest.",
+   "o": [
+    "body measurement",
+    "the hip measurement",
+    "the nape to waist measurement",
+    "the bust measurement"
+   ],
+   "a": 3,
+   "s": "the bust measurement: the circumference taken around the fullest part of the chest.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the basic pattern for the lower body from waist to hem?",
+   "o": [
+    "a skirt block",
+    "pattern adaptation",
+    "the grain line on a pattern",
+    "a block or sloper"
+   ],
+   "a": 0,
+   "s": "a skirt block: the basic pattern for the lower body from waist to hem.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "“the scissors kept only for cutting paper patterns” is the definition of",
+   "o": [
+    "a tailor's square",
+    "pattern shears",
+    "a notcher",
+    "cutting room safety"
+   ],
+   "a": 1,
+   "s": "pattern shears: the scissors kept only for cutting paper patterns.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "“the curved top of a sleeve that is set into the armhole” is the definition of",
+   "o": [
+    "a raglan sleeve",
+    "a set in sleeve",
+    "the sleeve head",
+    "a flat collar"
+   ],
+   "a": 2,
+   "s": "the sleeve head: the curved top of a sleeve that is set into the armhole.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the practices that prevent injury and damage from shears and machines” describes which of the following?",
+   "o": [
+    "a tailor's square",
+    "cutting room safety",
+    "a notcher",
+    "a French curve"
+   ],
+   "a": 1,
+   "s": "cutting room safety: the practices that prevent injury and damage from shears and machines.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sleeve cut in one with the shoulder so the seam runs to the neck”",
+   "o": [
+    "the sleeve head",
+    "a sleeve block",
+    "a raglan sleeve",
+    "a two piece collar"
+   ],
+   "a": 2,
+   "s": "a raglan sleeve: a sleeve cut in one with the shoulder so the seam runs to the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the practices that prevent injury and damage from shears and machines?",
+   "o": [
+    "a tracing wheel",
+    "a tailor's square",
+    "pattern shears",
+    "cutting room safety"
+   ],
+   "a": 3,
+   "s": "cutting room safety: the practices that prevent injury and damage from shears and machines.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "“a sleeve cut in one with the shoulder so the seam runs to the neck” is the definition of",
+   "o": [
+    "a flat collar",
+    "a collar stand",
+    "a two piece collar",
+    "a raglan sleeve"
+   ],
+   "a": 3,
+   "s": "a raglan sleeve: a sleeve cut in one with the shoulder so the seam runs to the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a collar that lies flat on the shoulders, such as a Peter Pan collar”",
+   "o": [
+    "a raglan sleeve",
+    "a flat collar",
+    "a sleeve block",
+    "the sleeve head"
+   ],
+   "a": 1,
+   "s": "a flat collar: a collar that lies flat on the shoulders, such as a Peter Pan collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the extra room added beyond body measurement for comfort and movement”",
+   "o": [
+    "the sizing chart",
+    "body measurement",
+    "ease in a pattern",
+    "the nape to waist measurement"
+   ],
+   "a": 2,
+   "s": "ease in a pattern: the extra room added beyond body measurement for comfort and movement.",
+   "t": "Body measurement and sizing",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a skirt whose fabric is drawn into folds at the waist”",
+   "o": [
+    "a bust dart",
+    "a waistband",
+    "a yoke in a skirt",
+    "a gathered skirt"
+   ],
+   "a": 3,
+   "s": "a gathered skirt: a skirt whose fabric is drawn into folds at the waist.",
+   "t": "Drafting the bodice and skirt",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the extra width left beyond the stitching line for joining.",
+   "o": [
+    "the nap of a fabric",
+    "a seam allowance",
+    "a notch mark",
+    "tailor's chalk"
+   ],
+   "a": 1,
+   "s": "a seam allowance: the extra width left beyond the stitching line for joining.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “placing a pattern piece on folded cloth to produce a full symmetrical shape”",
+   "o": [
+    "tailor's chalk",
+    "the nap of a fabric",
+    "fabric layout",
+    "cutting on the fold"
+   ],
+   "a": 3,
+   "s": "cutting on the fold: placing a pattern piece on folded cloth to produce a full symmetrical shape.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the long flat surface on which fabric is laid and cut” describes which of the following?",
+   "o": [
+    "cutting room safety",
+    "a tailor's square",
+    "a cutting table",
+    "a notcher"
+   ],
+   "a": 2,
+   "s": "a cutting table: the long flat surface on which fabric is laid and cut.",
+   "t": "Cutting room tools and practice",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the basic pattern from which all other patterns for a garment shape are developed” describes which of the following?",
+   "o": [
+    "drafting paper",
+    "a bodice block",
+    "a block or sloper",
+    "the grain line on a pattern"
+   ],
+   "a": 2,
+   "s": "a block or sloper: the basic pattern from which all other patterns for a garment shape are developed.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the large sheet on which a pattern is drawn to scale.",
+   "o": [
+    "a bodice block",
+    "a block or sloper",
+    "drafting paper",
+    "pattern adaptation"
+   ],
+   "a": 2,
+   "s": "drafting paper: the large sheet on which a pattern is drawn to scale.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the direction in which a pile or pattern runs, which affects layout” describes which of the following?",
+   "o": [
+    "a notch mark",
+    "tailor's chalk",
+    "the nap of a fabric",
+    "fabric layout"
+   ],
+   "a": 2,
+   "s": "the nap of a fabric: the direction in which a pile or pattern runs, which affects layout.",
+   "t": "Cutting and marking fabric",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the basic pattern for the upper body from shoulder to waist?",
+   "o": [
+    "the grain line on a pattern",
+    "pattern adaptation",
+    "a bodice block",
+    "drafting paper"
+   ],
+   "a": 2,
+   "s": "a bodice block: the basic pattern for the upper body from shoulder to waist.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the basic pattern from which all other patterns for a garment shape are developed”",
+   "o": [
+    "a skirt block",
+    "a block or sloper",
+    "drafting paper",
+    "the grain line on a pattern"
+   ],
+   "a": 1,
+   "s": "a block or sloper: the basic pattern from which all other patterns for a garment shape are developed.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the table of standard body measurements used to grade patterns.",
+   "o": [
+    "the bust measurement",
+    "the sizing chart",
+    "the waist measurement",
+    "the nape to waist measurement"
+   ],
+   "a": 1,
+   "s": "the sizing chart: the table of standard body measurements used to grade patterns.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the toothed wheel used to transfer pattern lines through carbon paper.",
+   "o": [
+    "a tracing wheel",
+    "a notcher",
+    "a French curve",
+    "a tailor's square"
+   ],
+   "a": 0,
+   "s": "a tracing wheel: the toothed wheel used to transfer pattern lines through carbon paper.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the circumference taken around the fullest part of the seat?",
+   "o": [
+    "the bust measurement",
+    "the hip measurement",
+    "body measurement",
+    "the sizing chart"
+   ],
+   "a": 1,
+   "s": "the hip measurement: the circumference taken around the fullest part of the seat.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the small cut at the edge used to match pieces when sewing.",
+   "o": [
+    "tailor's chalk",
+    "a seam allowance",
+    "the nap of a fabric",
+    "a notch mark"
+   ],
+   "a": 3,
+   "s": "a notch mark: the small cut at the edge used to match pieces when sewing.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "“the circumference taken at the natural waistline” is the definition of",
+   "o": [
+    "body measurement",
+    "the nape to waist measurement",
+    "the sizing chart",
+    "the waist measurement"
+   ],
+   "a": 3,
+   "s": "the waist measurement: the circumference taken at the natural waistline.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the length from the back of the neck to the waistline” describes which of the following?",
+   "o": [
+    "the bust measurement",
+    "the waist measurement",
+    "the nape to waist measurement",
+    "ease in a pattern"
+   ],
+   "a": 2,
+   "s": "the nape to waist measurement: the length from the back of the neck to the waistline.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the marker used to transfer pattern lines onto fabric.",
+   "o": [
+    "fabric layout",
+    "tailor's chalk",
+    "a notch mark",
+    "fabric wastage"
+   ],
+   "a": 1,
+   "s": "tailor's chalk: the marker used to transfer pattern lines onto fabric.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the circumference taken at the natural waistline”",
+   "o": [
+    "ease in a pattern",
+    "the bust measurement",
+    "body measurement",
+    "the waist measurement"
+   ],
+   "a": 3,
+   "s": "the waist measurement: the circumference taken at the natural waistline.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the direction in which a pile or pattern runs, which affects layout” is the definition of",
+   "o": [
+    "a seam allowance",
+    "the nap of a fabric",
+    "cutting on the fold",
+    "fabric wastage"
+   ],
+   "a": 1,
+   "s": "the nap of a fabric: the direction in which a pile or pattern runs, which affects layout.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "“the circumference taken around the fullest part of the seat” is the definition of",
+   "o": [
+    "the hip measurement",
+    "the sizing chart",
+    "the waist measurement",
+    "body measurement"
+   ],
+   "a": 0,
+   "s": "the hip measurement: the circumference taken around the fullest part of the seat.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "“the table of standard body measurements used to grade patterns” is the definition of",
+   "o": [
+    "the sizing chart",
+    "the bust measurement",
+    "the waist measurement",
+    "the nape to waist measurement"
+   ],
+   "a": 0,
+   "s": "the sizing chart: the table of standard body measurements used to grade patterns.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a sleeve cut in one with the shoulder so the seam runs to the neck” describes which of the following?",
+   "o": [
+    "a flat collar",
+    "a raglan sleeve",
+    "the sleeve head",
+    "a sleeve block"
+   ],
+   "a": 1,
+   "s": "a raglan sleeve: a sleeve cut in one with the shoulder so the seam runs to the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the practices that prevent injury and damage from shears and machines.",
+   "o": [
+    "a cutting table",
+    "cutting room safety",
+    "a notcher",
+    "a French curve"
+   ],
+   "a": 1,
+   "s": "cutting room safety: the practices that prevent injury and damage from shears and machines.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the front piece of the upper body pattern including the bust shaping” describes which of the following?",
+   "o": [
+    "a gathered skirt",
+    "a bodice front pattern",
+    "body measurement",
+    "an A-line skirt pattern"
+   ],
+   "a": 1,
+   "s": "a bodice front pattern: the front piece of the upper body pattern including the bust shaping.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the table of standard body measurements used to grade patterns?",
+   "o": [
+    "the nape to waist measurement",
+    "ease in a pattern",
+    "the sizing chart",
+    "body measurement"
+   ],
+   "a": 2,
+   "s": "the sizing chart: the table of standard body measurements used to grade patterns.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the tool that cuts small marks at the edge of a pattern.",
+   "o": [
+    "a notcher",
+    "a French curve",
+    "a tailor's square",
+    "a tracing wheel"
+   ],
+   "a": 0,
+   "s": "a notcher: the tool that cuts small marks at the edge of a pattern.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a collar that lies flat on the shoulders, such as a Peter Pan collar?",
+   "o": [
+    "a two piece collar",
+    "a flat collar",
+    "a set in sleeve",
+    "a sleeve block"
+   ],
+   "a": 1,
+   "s": "a flat collar: a collar that lies flat on the shoulders, such as a Peter Pan collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the long flat surface on which fabric is laid and cut.",
+   "o": [
+    "pattern shears",
+    "a cutting table",
+    "a tailor's square",
+    "cutting room safety"
+   ],
+   "a": 1,
+   "s": "a cutting table: the long flat surface on which fabric is laid and cut.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the basic pattern from which all other patterns for a garment shape are developed?",
+   "o": [
+    "a bodice block",
+    "a skirt block",
+    "drafting paper",
+    "a block or sloper"
+   ],
+   "a": 3,
+   "s": "a block or sloper: the basic pattern from which all other patterns for a garment shape are developed.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the cloth left unused after cutting, which good layout keeps low” describes which of the following?",
+   "o": [
+    "a seam allowance",
+    "cutting on the fold",
+    "fabric wastage",
+    "fabric layout"
+   ],
+   "a": 2,
+   "s": "fabric wastage: the cloth left unused after cutting, which good layout keeps low.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the curved top of a sleeve that is set into the armhole” describes which of the following?",
+   "o": [
+    "a two piece collar",
+    "the sleeve head",
+    "a sleeve block",
+    "a flat collar"
+   ],
+   "a": 1,
+   "s": "the sleeve head: the curved top of a sleeve that is set into the armhole.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "“the dart that shapes the bodice over the bust” is the definition of",
+   "o": [
+    "an A-line skirt pattern",
+    "a gathered skirt",
+    "a bust dart",
+    "a bodice front pattern"
+   ],
+   "a": 2,
+   "s": "a bust dart: the dart that shapes the bodice over the bust.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the curved ruler used to draw smooth armhole and neckline curves?",
+   "o": [
+    "a French curve",
+    "cutting room safety",
+    "pattern shears",
+    "a notcher"
+   ],
+   "a": 0,
+   "s": "a French curve: the curved ruler used to draw smooth armhole and neckline curves.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“a skirt pattern that widens from waist to hem” is the definition of",
+   "o": [
+    "a gathered skirt",
+    "an A-line skirt pattern",
+    "a yoke in a skirt",
+    "body measurement"
+   ],
+   "a": 1,
+   "s": "an A-line skirt pattern: a skirt pattern that widens from waist to hem.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the direction in which a pile or pattern runs, which affects layout?",
+   "o": [
+    "the nap of a fabric",
+    "tailor's chalk",
+    "cutting on the fold",
+    "a notch mark"
+   ],
+   "a": 0,
+   "s": "the nap of a fabric: the direction in which a pile or pattern runs, which affects layout.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the curved top of a sleeve that is set into the armhole”",
+   "o": [
+    "a raglan sleeve",
+    "a set in sleeve",
+    "the sleeve head",
+    "a flat collar"
+   ],
+   "a": 2,
+   "s": "the sleeve head: the curved top of a sleeve that is set into the armhole.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "“the L-shaped rule used for right angles and short straight lines” is the definition of",
+   "o": [
+    "a tracing wheel",
+    "a tailor's square",
+    "a notcher",
+    "cutting room safety"
+   ],
+   "a": 1,
+   "s": "a tailor's square: the L-shaped rule used for right angles and short straight lines.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“the strip that finishes the top edge of a skirt or trouser” is the definition of",
+   "o": [
+    "body measurement",
+    "a waistband",
+    "a bodice front pattern",
+    "a gathered skirt"
+   ],
+   "a": 1,
+   "s": "a waistband: the strip that finishes the top edge of a skirt or trouser.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the basic pattern for the upper body from shoulder to waist”",
+   "o": [
+    "a skirt block",
+    "pattern adaptation",
+    "a bodice block",
+    "drafting paper"
+   ],
+   "a": 2,
+   "s": "a bodice block: the basic pattern for the upper body from shoulder to waist.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "“the curved ruler used to draw smooth armhole and neckline curves” is the definition of",
+   "o": [
+    "a tracing wheel",
+    "a cutting table",
+    "cutting room safety",
+    "a French curve"
+   ],
+   "a": 3,
+   "s": "a French curve: the curved ruler used to draw smooth armhole and neckline curves.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“the practices that prevent injury and damage from shears and machines” is the definition of",
+   "o": [
+    "a French curve",
+    "a tailor's square",
+    "pattern shears",
+    "cutting room safety"
+   ],
+   "a": 3,
+   "s": "cutting room safety: the practices that prevent injury and damage from shears and machines.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the taking of body dimensions needed to draft a pattern that fits”",
+   "o": [
+    "the hip measurement",
+    "the sizing chart",
+    "the bust measurement",
+    "body measurement"
+   ],
+   "a": 3,
+   "s": "body measurement: the taking of body dimensions needed to draft a pattern that fits.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the extra width left beyond the stitching line for joining”",
+   "o": [
+    "fabric layout",
+    "a seam allowance",
+    "tailor's chalk",
+    "a notch mark"
+   ],
+   "a": 1,
+   "s": "a seam allowance: the extra width left beyond the stitching line for joining.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "“the front piece of the upper body pattern including the bust shaping” is the definition of",
+   "o": [
+    "a bodice front pattern",
+    "a bust dart",
+    "body measurement",
+    "an A-line skirt pattern"
+   ],
+   "a": 0,
+   "s": "a bodice front pattern: the front piece of the upper body pattern including the bust shaping.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "“the arrangement of pattern pieces on the cloth to use it economically” is the definition of",
+   "o": [
+    "tailor's chalk",
+    "fabric layout",
+    "a notch mark",
+    "cutting on the fold"
+   ],
+   "a": 1,
+   "s": "fabric layout: the arrangement of pattern pieces on the cloth to use it economically.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the L-shaped rule used for right angles and short straight lines?",
+   "o": [
+    "a tracing wheel",
+    "a tailor's square",
+    "a notcher",
+    "a cutting table"
+   ],
+   "a": 1,
+   "s": "a tailor's square: the L-shaped rule used for right angles and short straight lines.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the long flat surface on which fabric is laid and cut”",
+   "o": [
+    "a tracing wheel",
+    "pattern shears",
+    "a cutting table",
+    "a French curve"
+   ],
+   "a": 2,
+   "s": "a cutting table: the long flat surface on which fabric is laid and cut.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“the cloth left unused after cutting, which good layout keeps low” is the definition of",
+   "o": [
+    "fabric wastage",
+    "tailor's chalk",
+    "the nap of a fabric",
+    "a seam allowance"
+   ],
+   "a": 0,
+   "s": "fabric wastage: the cloth left unused after cutting, which good layout keeps low.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of pattern pieces on the cloth to use it economically?",
+   "o": [
+    "fabric layout",
+    "the nap of a fabric",
+    "a notch mark",
+    "a seam allowance"
+   ],
+   "a": 0,
+   "s": "fabric layout: the arrangement of pattern pieces on the cloth to use it economically.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the table of standard body measurements used to grade patterns”",
+   "o": [
+    "ease in a pattern",
+    "body measurement",
+    "the hip measurement",
+    "the sizing chart"
+   ],
+   "a": 3,
+   "s": "the sizing chart: the table of standard body measurements used to grade patterns.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a shirt collar made with a separate stand and fall”",
+   "o": [
+    "a two piece collar",
+    "a set in sleeve",
+    "the sleeve head",
+    "a raglan sleeve"
+   ],
+   "a": 0,
+   "s": "a two piece collar: a shirt collar made with a separate stand and fall.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the part of a collar that stands up around the neck?",
+   "o": [
+    "a sleeve block",
+    "the sleeve head",
+    "a collar stand",
+    "a flat collar"
+   ],
+   "a": 2,
+   "s": "a collar stand: the part of a collar that stands up around the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the line showing how the pattern must lie on the fabric?",
+   "o": [
+    "a pattern master",
+    "a block or sloper",
+    "a bodice block",
+    "the grain line on a pattern"
+   ],
+   "a": 3,
+   "s": "the grain line on a pattern: the line showing how the pattern must lie on the fabric.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "“the taking of body dimensions needed to draft a pattern that fits” is the definition of",
+   "o": [
+    "the waist measurement",
+    "body measurement",
+    "the bust measurement",
+    "the sizing chart"
+   ],
+   "a": 1,
+   "s": "body measurement: the taking of body dimensions needed to draft a pattern that fits.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a skirt whose fabric is drawn into folds at the waist.",
+   "o": [
+    "a gathered skirt",
+    "body measurement",
+    "an A-line skirt pattern",
+    "a waistband"
+   ],
+   "a": 0,
+   "s": "a gathered skirt: a skirt whose fabric is drawn into folds at the waist.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the circumference taken around the fullest part of the seat”",
+   "o": [
+    "the waist measurement",
+    "the hip measurement",
+    "ease in a pattern",
+    "the sizing chart"
+   ],
+   "a": 1,
+   "s": "the hip measurement: the circumference taken around the fullest part of the seat.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the toothed wheel used to transfer pattern lines through carbon paper”",
+   "o": [
+    "a cutting table",
+    "a tracing wheel",
+    "a tailor's square",
+    "cutting room safety"
+   ],
+   "a": 1,
+   "s": "a tracing wheel: the toothed wheel used to transfer pattern lines through carbon paper.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the basic pattern for the lower body from waist to hem.",
+   "o": [
+    "pattern adaptation",
+    "a pattern master",
+    "a block or sloper",
+    "a skirt block"
+   ],
+   "a": 3,
+   "s": "a skirt block: the basic pattern for the lower body from waist to hem.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the marker used to transfer pattern lines onto fabric”",
+   "o": [
+    "fabric layout",
+    "the nap of a fabric",
+    "tailor's chalk",
+    "fabric wastage"
+   ],
+   "a": 2,
+   "s": "tailor's chalk: the marker used to transfer pattern lines onto fabric.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the dart that shapes the bodice over the bust.",
+   "o": [
+    "a bodice front pattern",
+    "a gathered skirt",
+    "a yoke in a skirt",
+    "a bust dart"
+   ],
+   "a": 3,
+   "s": "a bust dart: the dart that shapes the bodice over the bust.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the L-shaped rule used for right angles and short straight lines.",
+   "o": [
+    "a tailor's square",
+    "a cutting table",
+    "a tracing wheel",
+    "cutting room safety"
+   ],
+   "a": 0,
+   "s": "a tailor's square: the L-shaped rule used for right angles and short straight lines.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the front piece of the upper body pattern including the bust shaping?",
+   "o": [
+    "a gathered skirt",
+    "a bodice front pattern",
+    "a bust dart",
+    "an A-line skirt pattern"
+   ],
+   "a": 1,
+   "s": "a bodice front pattern: the front piece of the upper body pattern including the bust shaping.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the front piece of the upper body pattern including the bust shaping”",
+   "o": [
+    "a bodice front pattern",
+    "a bust dart",
+    "a yoke in a skirt",
+    "a gathered skirt"
+   ],
+   "a": 0,
+   "s": "a bodice front pattern: the front piece of the upper body pattern including the bust shaping.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "“the length from the back of the neck to the waistline” is the definition of",
+   "o": [
+    "ease in a pattern",
+    "body measurement",
+    "the nape to waist measurement",
+    "the bust measurement"
+   ],
+   "a": 2,
+   "s": "the nape to waist measurement: the length from the back of the neck to the waistline.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the basic pattern from which all other patterns for a garment shape are developed.",
+   "o": [
+    "drafting paper",
+    "a pattern master",
+    "a block or sloper",
+    "pattern adaptation"
+   ],
+   "a": 2,
+   "s": "a block or sloper: the basic pattern from which all other patterns for a garment shape are developed.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the changing of a basic block to create a new design?",
+   "o": [
+    "pattern adaptation",
+    "drafting paper",
+    "a bodice block",
+    "a skirt block"
+   ],
+   "a": 0,
+   "s": "pattern adaptation: the changing of a basic block to create a new design.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the basic pattern for a sleeve, drafted from the armhole shape.",
+   "o": [
+    "a sleeve block",
+    "a set in sleeve",
+    "the sleeve head",
+    "a two piece collar"
+   ],
+   "a": 0,
+   "s": "a sleeve block: the basic pattern for a sleeve, drafted from the armhole shape.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the basic pattern for the upper body from shoulder to waist.",
+   "o": [
+    "drafting paper",
+    "a pattern master",
+    "a bodice block",
+    "a block or sloper"
+   ],
+   "a": 2,
+   "s": "a bodice block: the basic pattern for the upper body from shoulder to waist.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the line showing how the pattern must lie on the fabric” describes which of the following?",
+   "o": [
+    "a block or sloper",
+    "drafting paper",
+    "a pattern master",
+    "the grain line on a pattern"
+   ],
+   "a": 3,
+   "s": "the grain line on a pattern: the line showing how the pattern must lie on the fabric.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the dart that shapes the bodice over the bust”",
+   "o": [
+    "a bust dart",
+    "a yoke in a skirt",
+    "a bodice front pattern",
+    "a gathered skirt"
+   ],
+   "a": 0,
+   "s": "a bust dart: the dart that shapes the bodice over the bust.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a sleeve cut in one with the shoulder so the seam runs to the neck.",
+   "o": [
+    "a sleeve block",
+    "a raglan sleeve",
+    "a set in sleeve",
+    "a two piece collar"
+   ],
+   "a": 1,
+   "s": "a raglan sleeve: a sleeve cut in one with the shoulder so the seam runs to the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a sleeve cut in one with the shoulder so the seam runs to the neck?",
+   "o": [
+    "a raglan sleeve",
+    "a collar stand",
+    "a two piece collar",
+    "a flat collar"
+   ],
+   "a": 0,
+   "s": "a raglan sleeve: a sleeve cut in one with the shoulder so the seam runs to the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "“the basic pattern from which all other patterns for a garment shape are developed” is the definition of",
+   "o": [
+    "pattern adaptation",
+    "a bodice block",
+    "a block or sloper",
+    "a skirt block"
+   ],
+   "a": 2,
+   "s": "a block or sloper: the basic pattern from which all other patterns for a garment shape are developed.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "“placing a pattern piece on folded cloth to produce a full symmetrical shape” is the definition of",
+   "o": [
+    "fabric layout",
+    "a notch mark",
+    "cutting on the fold",
+    "a seam allowance"
+   ],
+   "a": 2,
+   "s": "cutting on the fold: placing a pattern piece on folded cloth to produce a full symmetrical shape.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the length from the back of the neck to the waistline?",
+   "o": [
+    "the nape to waist measurement",
+    "the hip measurement",
+    "the bust measurement",
+    "body measurement"
+   ],
+   "a": 0,
+   "s": "the nape to waist measurement: the length from the back of the neck to the waistline.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the fitted upper section of a skirt from which the lower part hangs?",
+   "o": [
+    "a gathered skirt",
+    "a bust dart",
+    "a waistband",
+    "a yoke in a skirt"
+   ],
+   "a": 3,
+   "s": "a yoke in a skirt: the fitted upper section of a skirt from which the lower part hangs.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "“the fitted upper section of a skirt from which the lower part hangs” is the definition of",
+   "o": [
+    "a gathered skirt",
+    "a waistband",
+    "a bodice front pattern",
+    "a yoke in a skirt"
+   ],
+   "a": 3,
+   "s": "a yoke in a skirt: the fitted upper section of a skirt from which the lower part hangs.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the person skilled in drafting and adapting patterns.",
+   "o": [
+    "a pattern master",
+    "pattern adaptation",
+    "the grain line on a pattern",
+    "a bodice block"
+   ],
+   "a": 0,
+   "s": "a pattern master: the person skilled in drafting and adapting patterns.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the circumference taken around the fullest part of the seat” describes which of the following?",
+   "o": [
+    "the waist measurement",
+    "the hip measurement",
+    "the sizing chart",
+    "ease in a pattern"
+   ],
+   "a": 1,
+   "s": "the hip measurement: the circumference taken around the fullest part of the seat.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the scissors kept only for cutting paper patterns”",
+   "o": [
+    "a tailor's square",
+    "a notcher",
+    "a tracing wheel",
+    "pattern shears"
+   ],
+   "a": 3,
+   "s": "pattern shears: the scissors kept only for cutting paper patterns.",
+   "t": "Cutting room tools and practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the strip that finishes the top edge of a skirt or trouser?",
+   "o": [
+    "a gathered skirt",
+    "a bust dart",
+    "a waistband",
+    "a bodice front pattern"
+   ],
+   "a": 2,
+   "s": "a waistband: the strip that finishes the top edge of a skirt or trouser.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the curved top of a sleeve that is set into the armhole.",
+   "o": [
+    "a flat collar",
+    "the sleeve head",
+    "a set in sleeve",
+    "a collar stand"
+   ],
+   "a": 1,
+   "s": "the sleeve head: the curved top of a sleeve that is set into the armhole.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the taking of body dimensions needed to draft a pattern that fits.",
+   "o": [
+    "body measurement",
+    "ease in a pattern",
+    "the nape to waist measurement",
+    "the sizing chart"
+   ],
+   "a": 0,
+   "s": "body measurement: the taking of body dimensions needed to draft a pattern that fits.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a shirt collar made with a separate stand and fall.",
+   "o": [
+    "a flat collar",
+    "a two piece collar",
+    "a raglan sleeve",
+    "a set in sleeve"
+   ],
+   "a": 1,
+   "s": "a two piece collar: a shirt collar made with a separate stand and fall.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the fitted upper section of a skirt from which the lower part hangs”",
+   "o": [
+    "a bust dart",
+    "a waistband",
+    "a bodice front pattern",
+    "a yoke in a skirt"
+   ],
+   "a": 3,
+   "s": "a yoke in a skirt: the fitted upper section of a skirt from which the lower part hangs.",
+   "t": "Drafting the bodice and skirt",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as placing a pattern piece on folded cloth to produce a full symmetrical shape.",
+   "o": [
+    "the nap of a fabric",
+    "a notch mark",
+    "cutting on the fold",
+    "fabric layout"
+   ],
+   "a": 2,
+   "s": "cutting on the fold: placing a pattern piece on folded cloth to produce a full symmetrical shape.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "“the basic pattern for the upper body from shoulder to waist” is the definition of",
+   "o": [
+    "the grain line on a pattern",
+    "drafting paper",
+    "a skirt block",
+    "a bodice block"
+   ],
+   "a": 3,
+   "s": "a bodice block: the basic pattern for the upper body from shoulder to waist.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the basic pattern for a sleeve, drafted from the armhole shape”",
+   "o": [
+    "a collar stand",
+    "a sleeve block",
+    "a flat collar",
+    "a raglan sleeve"
+   ],
+   "a": 1,
+   "s": "a sleeve block: the basic pattern for a sleeve, drafted from the armhole shape.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the cloth left unused after cutting, which good layout keeps low.",
+   "o": [
+    "the nap of a fabric",
+    "cutting on the fold",
+    "a seam allowance",
+    "fabric wastage"
+   ],
+   "a": 3,
+   "s": "fabric wastage: the cloth left unused after cutting, which good layout keeps low.",
+   "t": "Cutting and marking fabric",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the extra room added beyond body measurement for comfort and movement.",
+   "o": [
+    "the sizing chart",
+    "body measurement",
+    "the waist measurement",
+    "ease in a pattern"
+   ],
+   "a": 3,
+   "s": "ease in a pattern: the extra room added beyond body measurement for comfort and movement.",
+   "t": "Body measurement and sizing",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the line showing how the pattern must lie on the fabric.",
+   "o": [
+    "a pattern master",
+    "drafting paper",
+    "a block or sloper",
+    "the grain line on a pattern"
+   ],
+   "a": 3,
+   "s": "the grain line on a pattern: the line showing how the pattern must lie on the fabric.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the basic pattern for a sleeve, drafted from the armhole shape” describes which of the following?",
+   "o": [
+    "a sleeve block",
+    "a collar stand",
+    "a two piece collar",
+    "a raglan sleeve"
+   ],
+   "a": 0,
+   "s": "a sleeve block: the basic pattern for a sleeve, drafted from the armhole shape.",
+   "t": "Drafting sleeves and collars",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a shirt collar made with a separate stand and fall?",
+   "o": [
+    "a raglan sleeve",
+    "a collar stand",
+    "a two piece collar",
+    "the sleeve head"
+   ],
+   "a": 2,
+   "s": "a two piece collar: a shirt collar made with a separate stand and fall.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a skirt pattern that widens from waist to hem.",
+   "o": [
+    "a gathered skirt",
+    "a waistband",
+    "an A-line skirt pattern",
+    "body measurement"
+   ],
+   "a": 2,
+   "s": "an A-line skirt pattern: a skirt pattern that widens from waist to hem.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a skirt pattern that widens from waist to hem”",
+   "o": [
+    "an A-line skirt pattern",
+    "a bodice front pattern",
+    "a bust dart",
+    "body measurement"
+   ],
+   "a": 0,
+   "s": "an A-line skirt pattern: a skirt pattern that widens from waist to hem.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the L-shaped rule used for right angles and short straight lines”",
+   "o": [
+    "a tailor's square",
+    "a notcher",
+    "a French curve",
+    "a tracing wheel"
+   ],
+   "a": 0,
+   "s": "a tailor's square: the L-shaped rule used for right angles and short straight lines.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the line showing how the pattern must lie on the fabric”",
+   "o": [
+    "the grain line on a pattern",
+    "a block or sloper",
+    "a bodice block",
+    "pattern adaptation"
+   ],
+   "a": 0,
+   "s": "the grain line on a pattern: the line showing how the pattern must lie on the fabric.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a collar that lies flat on the shoulders, such as a Peter Pan collar” is the definition of",
+   "o": [
+    "a two piece collar",
+    "a sleeve block",
+    "a raglan sleeve",
+    "a flat collar"
+   ],
+   "a": 3,
+   "s": "a flat collar: a collar that lies flat on the shoulders, such as a Peter Pan collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the small cut at the edge used to match pieces when sewing?",
+   "o": [
+    "the nap of a fabric",
+    "fabric wastage",
+    "cutting on the fold",
+    "a notch mark"
+   ],
+   "a": 3,
+   "s": "a notch mark: the small cut at the edge used to match pieces when sewing.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the length from the back of the neck to the waistline”",
+   "o": [
+    "ease in a pattern",
+    "the hip measurement",
+    "the nape to waist measurement",
+    "the bust measurement"
+   ],
+   "a": 2,
+   "s": "the nape to waist measurement: the length from the back of the neck to the waistline.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the strip that finishes the top edge of a skirt or trouser.",
+   "o": [
+    "a gathered skirt",
+    "a bust dart",
+    "a yoke in a skirt",
+    "a waistband"
+   ],
+   "a": 3,
+   "s": "a waistband: the strip that finishes the top edge of a skirt or trouser.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the tool that cuts small marks at the edge of a pattern” is the definition of",
+   "o": [
+    "a notcher",
+    "pattern shears",
+    "a tracing wheel",
+    "a tailor's square"
+   ],
+   "a": 0,
+   "s": "a notcher: the tool that cuts small marks at the edge of a pattern.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the extra room added beyond body measurement for comfort and movement” is the definition of",
+   "o": [
+    "the hip measurement",
+    "the nape to waist measurement",
+    "ease in a pattern",
+    "the waist measurement"
+   ],
+   "a": 2,
+   "s": "ease in a pattern: the extra room added beyond body measurement for comfort and movement.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the person skilled in drafting and adapting patterns”",
+   "o": [
+    "a skirt block",
+    "a pattern master",
+    "the grain line on a pattern",
+    "a block or sloper"
+   ],
+   "a": 1,
+   "s": "a pattern master: the person skilled in drafting and adapting patterns.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the toothed wheel used to transfer pattern lines through carbon paper” is the definition of",
+   "o": [
+    "a cutting table",
+    "a notcher",
+    "pattern shears",
+    "a tracing wheel"
+   ],
+   "a": 3,
+   "s": "a tracing wheel: the toothed wheel used to transfer pattern lines through carbon paper.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the taking of body dimensions needed to draft a pattern that fits?",
+   "o": [
+    "the hip measurement",
+    "the bust measurement",
+    "body measurement",
+    "the sizing chart"
+   ],
+   "a": 2,
+   "s": "body measurement: the taking of body dimensions needed to draft a pattern that fits.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the circumference taken around the fullest part of the chest” is the definition of",
+   "o": [
+    "ease in a pattern",
+    "the bust measurement",
+    "the waist measurement",
+    "the nape to waist measurement"
+   ],
+   "a": 1,
+   "s": "the bust measurement: the circumference taken around the fullest part of the chest.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the part of a collar that stands up around the neck”",
+   "o": [
+    "a flat collar",
+    "a collar stand",
+    "a set in sleeve",
+    "the sleeve head"
+   ],
+   "a": 1,
+   "s": "a collar stand: the part of a collar that stands up around the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the circumference taken at the natural waistline.",
+   "o": [
+    "the waist measurement",
+    "the sizing chart",
+    "the nape to waist measurement",
+    "ease in a pattern"
+   ],
+   "a": 0,
+   "s": "the waist measurement: the circumference taken at the natural waistline.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a shirt collar made with a separate stand and fall” describes which of the following?",
+   "o": [
+    "a sleeve block",
+    "a raglan sleeve",
+    "a flat collar",
+    "a two piece collar"
+   ],
+   "a": 3,
+   "s": "a two piece collar: a shirt collar made with a separate stand and fall.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the extra room added beyond body measurement for comfort and movement?",
+   "o": [
+    "ease in a pattern",
+    "the hip measurement",
+    "the sizing chart",
+    "body measurement"
+   ],
+   "a": 0,
+   "s": "ease in a pattern: the extra room added beyond body measurement for comfort and movement.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the cloth left unused after cutting, which good layout keeps low?",
+   "o": [
+    "the nap of a fabric",
+    "a notch mark",
+    "fabric wastage",
+    "a seam allowance"
+   ],
+   "a": 2,
+   "s": "fabric wastage: the cloth left unused after cutting, which good layout keeps low.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the direction in which a pile or pattern runs, which affects layout”",
+   "o": [
+    "a seam allowance",
+    "fabric wastage",
+    "fabric layout",
+    "the nap of a fabric"
+   ],
+   "a": 3,
+   "s": "the nap of a fabric: the direction in which a pile or pattern runs, which affects layout.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a collar that lies flat on the shoulders, such as a Peter Pan collar” describes which of the following?",
+   "o": [
+    "the sleeve head",
+    "a two piece collar",
+    "a sleeve block",
+    "a flat collar"
+   ],
+   "a": 3,
+   "s": "a flat collar: a collar that lies flat on the shoulders, such as a Peter Pan collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the person skilled in drafting and adapting patterns?",
+   "o": [
+    "a block or sloper",
+    "a skirt block",
+    "a pattern master",
+    "pattern adaptation"
+   ],
+   "a": 2,
+   "s": "a pattern master: the person skilled in drafting and adapting patterns.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the strip that finishes the top edge of a skirt or trouser” describes which of the following?",
+   "o": [
+    "body measurement",
+    "a bodice front pattern",
+    "a waistband",
+    "a gathered skirt"
+   ],
+   "a": 2,
+   "s": "a waistband: the strip that finishes the top edge of a skirt or trouser.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the circumference taken at the natural waistline?",
+   "o": [
+    "the nape to waist measurement",
+    "ease in a pattern",
+    "the bust measurement",
+    "the waist measurement"
+   ],
+   "a": 3,
+   "s": "the waist measurement: the circumference taken at the natural waistline.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sleeve joined to a separate armhole seam”",
+   "o": [
+    "a two piece collar",
+    "a flat collar",
+    "a raglan sleeve",
+    "a set in sleeve"
+   ],
+   "a": 3,
+   "s": "a set in sleeve: a sleeve joined to a separate armhole seam.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the small cut at the edge used to match pieces when sewing” is the definition of",
+   "o": [
+    "a seam allowance",
+    "cutting on the fold",
+    "the nap of a fabric",
+    "a notch mark"
+   ],
+   "a": 3,
+   "s": "a notch mark: the small cut at the edge used to match pieces when sewing.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the changing of a basic block to create a new design” is the definition of",
+   "o": [
+    "pattern adaptation",
+    "drafting paper",
+    "a pattern master",
+    "a bodice block"
+   ],
+   "a": 0,
+   "s": "pattern adaptation: the changing of a basic block to create a new design.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the extra room added beyond body measurement for comfort and movement” describes which of the following?",
+   "o": [
+    "the sizing chart",
+    "ease in a pattern",
+    "body measurement",
+    "the waist measurement"
+   ],
+   "a": 1,
+   "s": "ease in a pattern: the extra room added beyond body measurement for comfort and movement.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the curved ruler used to draw smooth armhole and neckline curves.",
+   "o": [
+    "cutting room safety",
+    "a French curve",
+    "a tailor's square",
+    "a notcher"
+   ],
+   "a": 1,
+   "s": "a French curve: the curved ruler used to draw smooth armhole and neckline curves.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the long flat surface on which fabric is laid and cut?",
+   "o": [
+    "a tracing wheel",
+    "cutting room safety",
+    "pattern shears",
+    "a cutting table"
+   ],
+   "a": 3,
+   "s": "a cutting table: the long flat surface on which fabric is laid and cut.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the extra width left beyond the stitching line for joining” is the definition of",
+   "o": [
+    "a notch mark",
+    "a seam allowance",
+    "fabric wastage",
+    "fabric layout"
+   ],
+   "a": 1,
+   "s": "a seam allowance: the extra width left beyond the stitching line for joining.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the front piece of the upper body pattern including the bust shaping.",
+   "o": [
+    "a bust dart",
+    "an A-line skirt pattern",
+    "a gathered skirt",
+    "a bodice front pattern"
+   ],
+   "a": 3,
+   "s": "a bodice front pattern: the front piece of the upper body pattern including the bust shaping.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the large sheet on which a pattern is drawn to scale” describes which of the following?",
+   "o": [
+    "drafting paper",
+    "a block or sloper",
+    "a skirt block",
+    "a pattern master"
+   ],
+   "a": 0,
+   "s": "drafting paper: the large sheet on which a pattern is drawn to scale.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the large sheet on which a pattern is drawn to scale”",
+   "o": [
+    "a bodice block",
+    "a pattern master",
+    "drafting paper",
+    "a skirt block"
+   ],
+   "a": 2,
+   "s": "drafting paper: the large sheet on which a pattern is drawn to scale.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the curved ruler used to draw smooth armhole and neckline curves” describes which of the following?",
+   "o": [
+    "a cutting table",
+    "a French curve",
+    "a tracing wheel",
+    "pattern shears"
+   ],
+   "a": 1,
+   "s": "a French curve: the curved ruler used to draw smooth armhole and neckline curves.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the basic pattern for the lower body from waist to hem” is the definition of",
+   "o": [
+    "the grain line on a pattern",
+    "a bodice block",
+    "pattern adaptation",
+    "a skirt block"
+   ],
+   "a": 3,
+   "s": "a skirt block: the basic pattern for the lower body from waist to hem.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the fitted upper section of a skirt from which the lower part hangs.",
+   "o": [
+    "body measurement",
+    "an A-line skirt pattern",
+    "a bust dart",
+    "a yoke in a skirt"
+   ],
+   "a": 3,
+   "s": "a yoke in a skirt: the fitted upper section of a skirt from which the lower part hangs.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the circumference taken around the fullest part of the chest”",
+   "o": [
+    "the hip measurement",
+    "the bust measurement",
+    "ease in a pattern",
+    "body measurement"
+   ],
+   "a": 1,
+   "s": "the bust measurement: the circumference taken around the fullest part of the chest.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the changing of a basic block to create a new design” describes which of the following?",
+   "o": [
+    "a bodice block",
+    "a block or sloper",
+    "a pattern master",
+    "pattern adaptation"
+   ],
+   "a": 3,
+   "s": "pattern adaptation: the changing of a basic block to create a new design.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the dart that shapes the bodice over the bust?",
+   "o": [
+    "a bust dart",
+    "a yoke in a skirt",
+    "a bodice front pattern",
+    "a gathered skirt"
+   ],
+   "a": 0,
+   "s": "a bust dart: the dart that shapes the bodice over the bust.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the part of a collar that stands up around the neck” is the definition of",
+   "o": [
+    "a sleeve block",
+    "the sleeve head",
+    "a two piece collar",
+    "a collar stand"
+   ],
+   "a": 3,
+   "s": "a collar stand: the part of a collar that stands up around the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the curved top of a sleeve that is set into the armhole?",
+   "o": [
+    "a two piece collar",
+    "a sleeve block",
+    "the sleeve head",
+    "a raglan sleeve"
+   ],
+   "a": 2,
+   "s": "the sleeve head: the curved top of a sleeve that is set into the armhole.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the tool that cuts small marks at the edge of a pattern?",
+   "o": [
+    "a tailor's square",
+    "cutting room safety",
+    "a French curve",
+    "a notcher"
+   ],
+   "a": 3,
+   "s": "a notcher: the tool that cuts small marks at the edge of a pattern.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a sleeve joined to a separate armhole seam?",
+   "o": [
+    "a flat collar",
+    "a set in sleeve",
+    "a collar stand",
+    "the sleeve head"
+   ],
+   "a": 1,
+   "s": "a set in sleeve: a sleeve joined to a separate armhole seam.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the person skilled in drafting and adapting patterns” is the definition of",
+   "o": [
+    "the grain line on a pattern",
+    "a block or sloper",
+    "a skirt block",
+    "a pattern master"
+   ],
+   "a": 3,
+   "s": "a pattern master: the person skilled in drafting and adapting patterns.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the scissors kept only for cutting paper patterns.",
+   "o": [
+    "cutting room safety",
+    "pattern shears",
+    "a cutting table",
+    "a notcher"
+   ],
+   "a": 1,
+   "s": "pattern shears: the scissors kept only for cutting paper patterns.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of pattern pieces on the cloth to use it economically”",
+   "o": [
+    "cutting on the fold",
+    "fabric wastage",
+    "fabric layout",
+    "a notch mark"
+   ],
+   "a": 2,
+   "s": "fabric layout: the arrangement of pattern pieces on the cloth to use it economically.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the marker used to transfer pattern lines onto fabric?",
+   "o": [
+    "the nap of a fabric",
+    "cutting on the fold",
+    "tailor's chalk",
+    "a seam allowance"
+   ],
+   "a": 2,
+   "s": "tailor's chalk: the marker used to transfer pattern lines onto fabric.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the marker used to transfer pattern lines onto fabric” is the definition of",
+   "o": [
+    "a notch mark",
+    "a seam allowance",
+    "fabric wastage",
+    "tailor's chalk"
+   ],
+   "a": 3,
+   "s": "tailor's chalk: the marker used to transfer pattern lines onto fabric.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a collar that lies flat on the shoulders, such as a Peter Pan collar.",
+   "o": [
+    "a set in sleeve",
+    "a flat collar",
+    "a two piece collar",
+    "a collar stand"
+   ],
+   "a": 1,
+   "s": "a flat collar: a collar that lies flat on the shoulders, such as a Peter Pan collar.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the dart that shapes the bodice over the bust” describes which of the following?",
+   "o": [
+    "a bodice front pattern",
+    "a waistband",
+    "an A-line skirt pattern",
+    "a bust dart"
+   ],
+   "a": 3,
+   "s": "a bust dart: the dart that shapes the bodice over the bust.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the person skilled in drafting and adapting patterns” describes which of the following?",
+   "o": [
+    "a pattern master",
+    "a block or sloper",
+    "drafting paper",
+    "the grain line on a pattern"
+   ],
+   "a": 0,
+   "s": "a pattern master: the person skilled in drafting and adapting patterns.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the basic pattern for the upper body from shoulder to waist” describes which of the following?",
+   "o": [
+    "the grain line on a pattern",
+    "a skirt block",
+    "a bodice block",
+    "drafting paper"
+   ],
+   "a": 2,
+   "s": "a bodice block: the basic pattern for the upper body from shoulder to waist.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the basic pattern for the lower body from waist to hem” describes which of the following?",
+   "o": [
+    "pattern adaptation",
+    "a skirt block",
+    "the grain line on a pattern",
+    "a bodice block"
+   ],
+   "a": 1,
+   "s": "a skirt block: the basic pattern for the lower body from waist to hem.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means placing a pattern piece on folded cloth to produce a full symmetrical shape?",
+   "o": [
+    "a notch mark",
+    "cutting on the fold",
+    "fabric wastage",
+    "fabric layout"
+   ],
+   "a": 1,
+   "s": "cutting on the fold: placing a pattern piece on folded cloth to produce a full symmetrical shape.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the long flat surface on which fabric is laid and cut” is the definition of",
+   "o": [
+    "pattern shears",
+    "a notcher",
+    "a tracing wheel",
+    "a cutting table"
+   ],
+   "a": 3,
+   "s": "a cutting table: the long flat surface on which fabric is laid and cut.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the basic pattern for a sleeve, drafted from the armhole shape” is the definition of",
+   "o": [
+    "the sleeve head",
+    "a sleeve block",
+    "a set in sleeve",
+    "a flat collar"
+   ],
+   "a": 1,
+   "s": "a sleeve block: the basic pattern for a sleeve, drafted from the armhole shape.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a sleeve joined to a separate armhole seam” describes which of the following?",
+   "o": [
+    "a collar stand",
+    "the sleeve head",
+    "a sleeve block",
+    "a set in sleeve"
+   ],
+   "a": 3,
+   "s": "a set in sleeve: a sleeve joined to a separate armhole seam.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the tool that cuts small marks at the edge of a pattern” describes which of the following?",
+   "o": [
+    "a notcher",
+    "pattern shears",
+    "a French curve",
+    "a tracing wheel"
+   ],
+   "a": 0,
+   "s": "a notcher: the tool that cuts small marks at the edge of a pattern.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the small cut at the edge used to match pieces when sewing” describes which of the following?",
+   "o": [
+    "the nap of a fabric",
+    "cutting on the fold",
+    "a notch mark",
+    "tailor's chalk"
+   ],
+   "a": 2,
+   "s": "a notch mark: the small cut at the edge used to match pieces when sewing.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the L-shaped rule used for right angles and short straight lines” describes which of the following?",
+   "o": [
+    "a tracing wheel",
+    "a tailor's square",
+    "a French curve",
+    "a notcher"
+   ],
+   "a": 1,
+   "s": "a tailor's square: the L-shaped rule used for right angles and short straight lines.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a skirt whose fabric is drawn into folds at the waist” is the definition of",
+   "o": [
+    "body measurement",
+    "a yoke in a skirt",
+    "a gathered skirt",
+    "a bust dart"
+   ],
+   "a": 2,
+   "s": "a gathered skirt: a skirt whose fabric is drawn into folds at the waist.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the changing of a basic block to create a new design”",
+   "o": [
+    "the grain line on a pattern",
+    "a pattern master",
+    "pattern adaptation",
+    "a bodice block"
+   ],
+   "a": 2,
+   "s": "pattern adaptation: the changing of a basic block to create a new design.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a skirt pattern that widens from waist to hem?",
+   "o": [
+    "a gathered skirt",
+    "an A-line skirt pattern",
+    "a bodice front pattern",
+    "a bust dart"
+   ],
+   "a": 1,
+   "s": "an A-line skirt pattern: a skirt pattern that widens from waist to hem.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the circumference taken around the fullest part of the chest?",
+   "o": [
+    "body measurement",
+    "the sizing chart",
+    "the nape to waist measurement",
+    "the bust measurement"
+   ],
+   "a": 3,
+   "s": "the bust measurement: the circumference taken around the fullest part of the chest.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the strip that finishes the top edge of a skirt or trouser”",
+   "o": [
+    "a yoke in a skirt",
+    "a waistband",
+    "an A-line skirt pattern",
+    "a bust dart"
+   ],
+   "a": 1,
+   "s": "a waistband: the strip that finishes the top edge of a skirt or trouser.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the circumference taken around the fullest part of the seat.",
+   "o": [
+    "the hip measurement",
+    "ease in a pattern",
+    "the nape to waist measurement",
+    "the bust measurement"
+   ],
+   "a": 0,
+   "s": "the hip measurement: the circumference taken around the fullest part of the seat.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the extra width left beyond the stitching line for joining?",
+   "o": [
+    "tailor's chalk",
+    "a seam allowance",
+    "the nap of a fabric",
+    "fabric layout"
+   ],
+   "a": 1,
+   "s": "a seam allowance: the extra width left beyond the stitching line for joining.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the length from the back of the neck to the waistline.",
+   "o": [
+    "body measurement",
+    "ease in a pattern",
+    "the nape to waist measurement",
+    "the hip measurement"
+   ],
+   "a": 2,
+   "s": "the nape to waist measurement: the length from the back of the neck to the waistline.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the extra width left beyond the stitching line for joining” describes which of the following?",
+   "o": [
+    "fabric wastage",
+    "a seam allowance",
+    "fabric layout",
+    "the nap of a fabric"
+   ],
+   "a": 1,
+   "s": "a seam allowance: the extra width left beyond the stitching line for joining.",
+   "t": "Cutting and marking fabric",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the large sheet on which a pattern is drawn to scale?",
+   "o": [
+    "a pattern master",
+    "a block or sloper",
+    "a skirt block",
+    "drafting paper"
+   ],
+   "a": 3,
+   "s": "drafting paper: the large sheet on which a pattern is drawn to scale.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the toothed wheel used to transfer pattern lines through carbon paper?",
+   "o": [
+    "a notcher",
+    "a tracing wheel",
+    "cutting room safety",
+    "a French curve"
+   ],
+   "a": 1,
+   "s": "a tracing wheel: the toothed wheel used to transfer pattern lines through carbon paper.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the tool that cuts small marks at the edge of a pattern”",
+   "o": [
+    "a notcher",
+    "a tracing wheel",
+    "a tailor's square",
+    "cutting room safety"
+   ],
+   "a": 0,
+   "s": "a notcher: the tool that cuts small marks at the edge of a pattern.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the line showing how the pattern must lie on the fabric” is the definition of",
+   "o": [
+    "a block or sloper",
+    "a bodice block",
+    "the grain line on a pattern",
+    "drafting paper"
+   ],
+   "a": 2,
+   "s": "the grain line on a pattern: the line showing how the pattern must lie on the fabric.",
+   "t": "Drafting basic blocks and slopers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the basic pattern for a sleeve, drafted from the armhole shape?",
+   "o": [
+    "a sleeve block",
+    "a flat collar",
+    "a two piece collar",
+    "a collar stand"
+   ],
+   "a": 0,
+   "s": "a sleeve block: the basic pattern for a sleeve, drafted from the armhole shape.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the circumference taken around the fullest part of the chest” describes which of the following?",
+   "o": [
+    "the bust measurement",
+    "ease in a pattern",
+    "the nape to waist measurement",
+    "the sizing chart"
+   ],
+   "a": 0,
+   "s": "the bust measurement: the circumference taken around the fullest part of the chest.",
+   "t": "Body measurement and sizing",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the practices that prevent injury and damage from shears and machines”",
+   "o": [
+    "cutting room safety",
+    "a notcher",
+    "pattern shears",
+    "a cutting table"
+   ],
+   "a": 0,
+   "s": "cutting room safety: the practices that prevent injury and damage from shears and machines.",
+   "t": "Cutting room tools and practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a sleeve joined to a separate armhole seam” is the definition of",
+   "o": [
+    "a collar stand",
+    "a raglan sleeve",
+    "a set in sleeve",
+    "the sleeve head"
+   ],
+   "a": 2,
+   "s": "a set in sleeve: a sleeve joined to a separate armhole seam.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the part of a collar that stands up around the neck” describes which of the following?",
+   "o": [
+    "a flat collar",
+    "a sleeve block",
+    "a raglan sleeve",
+    "a collar stand"
+   ],
+   "a": 3,
+   "s": "a collar stand: the part of a collar that stands up around the neck.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a shirt collar made with a separate stand and fall” is the definition of",
+   "o": [
+    "a two piece collar",
+    "a raglan sleeve",
+    "a sleeve block",
+    "the sleeve head"
+   ],
+   "a": 0,
+   "s": "a two piece collar: a shirt collar made with a separate stand and fall.",
+   "t": "Drafting sleeves and collars",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the fitted upper section of a skirt from which the lower part hangs” describes which of the following?",
+   "o": [
+    "body measurement",
+    "a bust dart",
+    "a yoke in a skirt",
+    "an A-line skirt pattern"
+   ],
+   "a": 2,
+   "s": "a yoke in a skirt: the fitted upper section of a skirt from which the lower part hangs.",
+   "t": "Drafting the bodice and skirt",
+   "d": "very difficult"
+  }
+ ]
+}
