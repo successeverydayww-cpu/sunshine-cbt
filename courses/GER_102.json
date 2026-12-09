@@ -1,0 +1,3973 @@
+{
+ "code": "GER 102",
+ "title": "Oral and Aural Comprehension",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Listening to simple German dialogues",
+  "Greetings and introductions",
+  "Numbers, days and dates",
+  "Listening comprehension tasks",
+  "Dictation in German",
+  "Responding orally to questions"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines die Sprechpause.",
+   "o": [
+    "speaking without a prepared script",
+    "to answer a question aloud",
+    "a conversation between two speakers",
+    "the pause taken while speaking"
+   ],
+   "a": 3,
+   "s": "die Sprechpause: the pause taken while speaking. The other options describe eine Frage beantworten, ein Dialog, freies Sprechen.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "Ich heisse, as used in engineering drawing, means",
+   "o": [
+    "to introduce oneself",
+    "the German farewell meaning until we see each other again",
+    "the German phrase for my name is",
+    "the German greeting used in the evening"
+   ],
+   "a": 2,
+   "s": "Ich heisse: the German phrase for my name is. The other options describe Auf Wiedersehen, Guten Abend, sich vorstellen.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "Luckentext is best described as",
+   "o": [
+    "the writing down of spoken German",
+    "to listen attentively",
+    "a passage with gaps to be filled from what was heard",
+    "an exercise testing what was understood from listening"
+   ],
+   "a": 2,
+   "s": "Luckentext: a passage with gaps to be filled from what was heard. The other options describe das Diktat, zuhoren, eine Horverstandnisaufgabe.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains listening for the main point.",
+   "o": [
+    "hearing a dialogue to grasp its general sense",
+    "hearing a dialogue to catch particular details",
+    "the standard German greeting for the day",
+    "a conversation between two speakers"
+   ],
+   "a": 0,
+   "s": "listening for the main point: hearing a dialogue to grasp its general sense. The other options describe listening for specific information, Guten Tag, ein Dialog.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "eine Horverstandnisaufgabe, as used in engineering drawing, means",
+   "o": [
+    "the true or false task on a heard passage",
+    "the writing down of spoken German",
+    "an exercise testing what was understood from listening",
+    "the task of choosing the right answer from options"
+   ],
+   "a": 2,
+   "s": "eine Horverstandnisaufgabe: an exercise testing what was understood from listening. The other options describe multiple choice auf Deutsch, das Diktat, richtig oder falsch.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Listening comprehension tasks, das Diktat refers to",
+   "o": [
+    "the writing down of spoken German",
+    "an exercise testing what was understood from listening",
+    "to listen attentively",
+    "a passage with gaps to be filled from what was heard"
+   ],
+   "a": 0,
+   "s": "das Diktat: the writing down of spoken German. The other options describe eine Horverstandnisaufgabe, zuhoren, Luckentext.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Dictation in German, die Wortgrenze refers to",
+   "o": [
+    "the capitalisation of German nouns, essential in dictation",
+    "the boundary between words in continuous speech",
+    "the letters a, o and u with two dots, which must be written correctly",
+    "to write a passage as it is dictated"
+   ],
+   "a": 1,
+   "s": "die Wortgrenze: the boundary between words in continuous speech. The other options describe die Grossschreibung, das Diktat schreiben, die Umlaute.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines eine Frage beantworten.",
+   "o": [
+    "a conversation between two speakers",
+    "the short answer given in speech",
+    "to answer a question aloud",
+    "the pause taken while speaking"
+   ],
+   "a": 2,
+   "s": "eine Frage beantworten: to answer a question aloud. The other options describe die Kurzantwort, die Sprechpause, ein Dialog.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "ein Dialog is best described as",
+   "o": [
+    "to listen attentively",
+    "the speaker whose voice is heard",
+    "a conversation between two speakers",
+    "the standard German greeting for the day"
+   ],
+   "a": 2,
+   "s": "ein Dialog: a conversation between two speakers. The other options describe zuhoren, der Sprecher, Guten Tag.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Luckentext?",
+   "o": [
+    "a passage with gaps to be filled from what was heard",
+    "the writing down of spoken German",
+    "a conversation between two speakers",
+    "an exercise testing what was understood from listening"
+   ],
+   "a": 0,
+   "s": "Luckentext: a passage with gaps to be filled from what was heard. The other options describe ein Dialog, eine Horverstandnisaufgabe, das Diktat.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Guten Abend?",
+   "o": [
+    "to introduce oneself",
+    "the standard German greeting for the day",
+    "the German greeting used in the morning",
+    "the German greeting used in the evening"
+   ],
+   "a": 3,
+   "s": "Guten Abend: the German greeting used in the evening. The other options describe Guten Tag, Guten Morgen, sich vorstellen.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains die Uhrzeit.",
+   "o": [
+    "the time of day as told on a clock",
+    "the numbers used in counting",
+    "the German name for Monday",
+    "the days of the week"
+   ],
+   "a": 0,
+   "s": "die Uhrzeit: the time of day as told on a clock. The other options describe die Zahlen, der Montag, die Wochentage.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines die Kurzantwort.",
+   "o": [
+    "the pause taken while speaking",
+    "speaking without a prepared script",
+    "to answer a question aloud",
+    "the short answer given in speech"
+   ],
+   "a": 3,
+   "s": "die Kurzantwort: the short answer given in speech. The other options describe eine Frage beantworten, freies Sprechen, die Sprechpause.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Greetings and introductions, sich vorstellen refers to",
+   "o": [
+    "to introduce oneself",
+    "the polite German question asking a person's name",
+    "the German farewell meaning until we see each other again",
+    "the standard German greeting for the day"
+   ],
+   "a": 0,
+   "s": "sich vorstellen: to introduce oneself. The other options describe Guten Tag, Auf Wiedersehen, Wie heissen Sie?.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Listening to simple German dialogues, listening for specific information refers to",
+   "o": [
+    "hearing a dialogue to catch particular details",
+    "to listen attentively",
+    "a conversation between two speakers",
+    "the speaker whose voice is heard"
+   ],
+   "a": 0,
+   "s": "listening for specific information: hearing a dialogue to catch particular details. The other options describe zuhoren, ein Dialog, der Sprecher.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "halb acht is best described as",
+   "o": [
+    "a month of the year",
+    "the German way of saying half past seven",
+    "the numbers used in counting",
+    "the time of day as told on a clock"
+   ],
+   "a": 1,
+   "s": "halb acht: the German way of saying half past seven. The other options describe der Monat, die Uhrzeit, die Zahlen.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Dictation in German, die Grossschreibung refers to",
+   "o": [
+    "the boundary between words in continuous speech",
+    "the letters a, o and u with two dots, which must be written correctly",
+    "the capitalisation of German nouns, essential in dictation",
+    "the German letter written as a sharp s"
+   ],
+   "a": 2,
+   "s": "die Grossschreibung: the capitalisation of German nouns, essential in dictation. The other options describe die Wortgrenze, das scharfe S, die Umlaute.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Guten Tag?",
+   "o": [
+    "to introduce oneself",
+    "the German greeting used in the evening",
+    "the standard German greeting for the day",
+    "the polite German question asking a person's name"
+   ],
+   "a": 2,
+   "s": "Guten Tag: the standard German greeting for the day. The other options describe Wie heissen Sie?, sich vorstellen, Guten Abend.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes halb acht?",
+   "o": [
+    "the German way of saying half past seven",
+    "a month of the year",
+    "the numbers used in counting",
+    "the date expressed in German order of day, month and year"
+   ],
+   "a": 0,
+   "s": "halb acht: the German way of saying half past seven. The other options describe der Monat, die Zahlen, das Datum.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes der Montag?",
+   "o": [
+    "the numbers used in counting",
+    "the time of day as told on a clock",
+    "the German name for Monday",
+    "the days of the week"
+   ],
+   "a": 2,
+   "s": "der Montag: the German name for Monday. The other options describe die Zahlen, die Uhrzeit, die Wochentage.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains der Montag.",
+   "o": [
+    "the date expressed in German order of day, month and year",
+    "the numbers used in counting",
+    "the German name for Monday",
+    "the days of the week"
+   ],
+   "a": 2,
+   "s": "der Montag: the German name for Monday. The other options describe das Datum, die Zahlen, die Wochentage.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "der Sprecher, as used in engineering drawing, means",
+   "o": [
+    "hearing a dialogue to catch particular details",
+    "the speaker whose voice is heard",
+    "to listen attentively",
+    "a conversation between two speakers"
+   ],
+   "a": 1,
+   "s": "der Sprecher: the speaker whose voice is heard. The other options describe ein Dialog, zuhoren, listening for specific information.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "der Sprecher is best described as",
+   "o": [
+    "the standard German greeting for the day",
+    "hearing a dialogue to grasp its general sense",
+    "the speaker whose voice is heard",
+    "the exchange of speech between people"
+   ],
+   "a": 2,
+   "s": "der Sprecher: the speaker whose voice is heard. The other options describe Guten Tag, listening for the main point, das Gesprach.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "die Sprechpause, as used in engineering drawing, means",
+   "o": [
+    "speaking without a prepared script",
+    "a conversation between two speakers",
+    "the stress placed on a syllable or word",
+    "the pause taken while speaking"
+   ],
+   "a": 3,
+   "s": "die Sprechpause: the pause taken while speaking. The other options describe ein Dialog, die Betonung, freies Sprechen.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Listening to simple German dialogues, ein Dialog refers to",
+   "o": [
+    "to listen attentively",
+    "the speaker whose voice is heard",
+    "hearing a dialogue to catch particular details",
+    "a conversation between two speakers"
+   ],
+   "a": 3,
+   "s": "ein Dialog: a conversation between two speakers. The other options describe listening for specific information, der Sprecher, zuhoren.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines die Umlaute.",
+   "o": [
+    "to write a passage as it is dictated",
+    "the letters a, o and u with two dots, which must be written correctly",
+    "the German letter written as a sharp s",
+    "the capitalisation of German nouns, essential in dictation"
+   ],
+   "a": 1,
+   "s": "die Umlaute: the letters a, o and u with two dots, which must be written correctly. The other options describe die Grossschreibung, das scharfe S, das Diktat schreiben.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "die Wochentage, as used in engineering drawing, means",
+   "o": [
+    "a month of the year",
+    "the date expressed in German order of day, month and year",
+    "the German name for Monday",
+    "the days of the week"
+   ],
+   "a": 3,
+   "s": "die Wochentage: the days of the week. The other options describe das Datum, der Monat, der Montag.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes multiple choice auf Deutsch?",
+   "o": [
+    "the true or false task on a heard passage",
+    "a passage with gaps to be filled from what was heard",
+    "an exercise testing what was understood from listening",
+    "the task of choosing the right answer from options"
+   ],
+   "a": 3,
+   "s": "multiple choice auf Deutsch: the task of choosing the right answer from options. The other options describe Luckentext, richtig oder falsch, eine Horverstandnisaufgabe.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "die Kurzantwort, as used in engineering drawing, means",
+   "o": [
+    "speaking without a prepared script",
+    "the short answer given in speech",
+    "a conversation between two speakers",
+    "the pause taken while speaking"
+   ],
+   "a": 1,
+   "s": "die Kurzantwort: the short answer given in speech. The other options describe die Sprechpause, ein Dialog, freies Sprechen.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "die Betonung is best described as",
+   "o": [
+    "a conversation between two speakers",
+    "the pause taken while speaking",
+    "the stress placed on a syllable or word",
+    "the pronunciation of words in speech"
+   ],
+   "a": 2,
+   "s": "die Betonung: the stress placed on a syllable or word. The other options describe die Sprechpause, die Aussprache, ein Dialog.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "sich vorstellen, as used in engineering drawing, means",
+   "o": [
+    "to introduce oneself",
+    "the standard German greeting for the day",
+    "the German greeting used in the morning",
+    "the German farewell meaning until we see each other again"
+   ],
+   "a": 0,
+   "s": "sich vorstellen: to introduce oneself. The other options describe Auf Wiedersehen, Guten Tag, Guten Morgen.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Numbers, days and dates, halb acht refers to",
+   "o": [
+    "the time of day as told on a clock",
+    "the days of the week",
+    "a month of the year",
+    "the German way of saying half past seven"
+   ],
+   "a": 3,
+   "s": "halb acht: the German way of saying half past seven. The other options describe der Monat, die Uhrzeit, die Wochentage.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines die Uhrzeit.",
+   "o": [
+    "the date expressed in German order of day, month and year",
+    "the time of day as told on a clock",
+    "the numbers used in counting",
+    "the days of the week"
+   ],
+   "a": 1,
+   "s": "die Uhrzeit: the time of day as told on a clock. The other options describe die Wochentage, die Zahlen, das Datum.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "die Umlaute is best described as",
+   "o": [
+    "the German letter written as a sharp s",
+    "the boundary between words in continuous speech",
+    "the letters a, o and u with two dots, which must be written correctly",
+    "the capitalisation of German nouns, essential in dictation"
+   ],
+   "a": 2,
+   "s": "die Umlaute: the letters a, o and u with two dots, which must be written correctly. The other options describe die Grossschreibung, das scharfe S, die Wortgrenze.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains freies Sprechen.",
+   "o": [
+    "the stress placed on a syllable or word",
+    "to answer a question aloud",
+    "speaking without a prepared script",
+    "a conversation between two speakers"
+   ],
+   "a": 2,
+   "s": "freies Sprechen: speaking without a prepared script. The other options describe die Betonung, ein Dialog, eine Frage beantworten.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "Luckentext, as used in engineering drawing, means",
+   "o": [
+    "an exercise testing what was understood from listening",
+    "a conversation between two speakers",
+    "a passage with gaps to be filled from what was heard",
+    "to listen attentively"
+   ],
+   "a": 2,
+   "s": "Luckentext: a passage with gaps to be filled from what was heard. The other options describe zuhoren, eine Horverstandnisaufgabe, ein Dialog.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "Guten Morgen is best described as",
+   "o": [
+    "the German farewell meaning until we see each other again",
+    "the standard German greeting for the day",
+    "the German greeting used in the morning",
+    "to introduce oneself"
+   ],
+   "a": 2,
+   "s": "Guten Morgen: the German greeting used in the morning. The other options describe Guten Tag, Auf Wiedersehen, sich vorstellen.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains das scharfe S.",
+   "o": [
+    "the German letter written as a sharp s",
+    "the capitalisation of German nouns, essential in dictation",
+    "a conversation between two speakers",
+    "the punctuation that must be placed as the passage is dictated"
+   ],
+   "a": 0,
+   "s": "das scharfe S: the German letter written as a sharp s. The other options describe Satzzeichen beim Diktat, die Grossschreibung, ein Dialog.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "die Aussprache, as used in engineering drawing, means",
+   "o": [
+    "the pause taken while speaking",
+    "to answer a question aloud",
+    "the pronunciation of words in speech",
+    "a conversation between two speakers"
+   ],
+   "a": 2,
+   "s": "die Aussprache: the pronunciation of words in speech. The other options describe die Sprechpause, eine Frage beantworten, ein Dialog.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes die Aussprache?",
+   "o": [
+    "a conversation between two speakers",
+    "to answer a question aloud",
+    "speaking without a prepared script",
+    "the pronunciation of words in speech"
+   ],
+   "a": 3,
+   "s": "die Aussprache: the pronunciation of words in speech. The other options describe ein Dialog, eine Frage beantworten, freies Sprechen.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Auf Wiedersehen.",
+   "o": [
+    "to introduce oneself",
+    "the German greeting used in the morning",
+    "the German greeting used in the evening",
+    "the German farewell meaning until we see each other again"
+   ],
+   "a": 3,
+   "s": "Auf Wiedersehen: the German farewell meaning until we see each other again. The other options describe Guten Morgen, Guten Abend, sich vorstellen.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "listening for the main point is best described as",
+   "o": [
+    "the standard German greeting for the day",
+    "to listen attentively",
+    "hearing a dialogue to grasp its general sense",
+    "the exchange of speech between people"
+   ],
+   "a": 2,
+   "s": "listening for the main point: hearing a dialogue to grasp its general sense. The other options describe zuhoren, das Gesprach, Guten Tag.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes das Diktat schreiben?",
+   "o": [
+    "the capitalisation of German nouns, essential in dictation",
+    "a conversation between two speakers",
+    "to write a passage as it is dictated",
+    "the German letter written as a sharp s"
+   ],
+   "a": 2,
+   "s": "das Diktat schreiben: to write a passage as it is dictated. The other options describe die Grossschreibung, ein Dialog, das scharfe S.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Responding orally to questions, die Betonung refers to",
+   "o": [
+    "the stress placed on a syllable or word",
+    "speaking without a prepared script",
+    "a conversation between two speakers",
+    "the pause taken while speaking"
+   ],
+   "a": 0,
+   "s": "die Betonung: the stress placed on a syllable or word. The other options describe ein Dialog, freies Sprechen, die Sprechpause.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines der Sprecher.",
+   "o": [
+    "to listen attentively",
+    "the speaker whose voice is heard",
+    "a conversation between two speakers",
+    "hearing a dialogue to grasp its general sense"
+   ],
+   "a": 1,
+   "s": "der Sprecher: the speaker whose voice is heard. The other options describe ein Dialog, listening for the main point, zuhoren.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "listening for the main point, as used in engineering drawing, means",
+   "o": [
+    "the standard German greeting for the day",
+    "hearing a dialogue to grasp its general sense",
+    "a conversation between two speakers",
+    "hearing a dialogue to catch particular details"
+   ],
+   "a": 1,
+   "s": "listening for the main point: hearing a dialogue to grasp its general sense. The other options describe Guten Tag, ein Dialog, listening for specific information.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "eine Frage beantworten is best described as",
+   "o": [
+    "a conversation between two speakers",
+    "to answer a question aloud",
+    "the pronunciation of words in speech",
+    "the short answer given in speech"
+   ],
+   "a": 1,
+   "s": "eine Frage beantworten: to answer a question aloud. The other options describe ein Dialog, die Kurzantwort, die Aussprache.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Dictation in German, Satzzeichen beim Diktat refers to",
+   "o": [
+    "the capitalisation of German nouns, essential in dictation",
+    "the punctuation that must be placed as the passage is dictated",
+    "to write a passage as it is dictated",
+    "a conversation between two speakers"
+   ],
+   "a": 1,
+   "s": "Satzzeichen beim Diktat: the punctuation that must be placed as the passage is dictated. The other options describe die Grossschreibung, das Diktat schreiben, ein Dialog.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "die Jahreszeit is best described as",
+   "o": [
+    "the days of the week",
+    "a month of the year",
+    "the time of day as told on a clock",
+    "a season of the year"
+   ],
+   "a": 3,
+   "s": "die Jahreszeit: a season of the year. The other options describe die Uhrzeit, die Wochentage, der Monat.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Listening to simple German dialogues, das Gesprach refers to",
+   "o": [
+    "the exchange of speech between people",
+    "a conversation between two speakers",
+    "the standard German greeting for the day",
+    "to listen attentively"
+   ],
+   "a": 0,
+   "s": "das Gesprach: the exchange of speech between people. The other options describe ein Dialog, zuhoren, Guten Tag.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "Ich heisse is best described as",
+   "o": [
+    "the German farewell meaning until we see each other again",
+    "the German phrase for my name is",
+    "the standard German greeting for the day",
+    "the polite German question asking a person's name"
+   ],
+   "a": 1,
+   "s": "Ich heisse: the German phrase for my name is. The other options describe Guten Tag, Auf Wiedersehen, Wie heissen Sie?.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains eine Horverstandnisaufgabe.",
+   "o": [
+    "a passage with gaps to be filled from what was heard",
+    "a conversation between two speakers",
+    "the task of choosing the right answer from options",
+    "an exercise testing what was understood from listening"
+   ],
+   "a": 3,
+   "s": "eine Horverstandnisaufgabe: an exercise testing what was understood from listening. The other options describe multiple choice auf Deutsch, Luckentext, ein Dialog.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "ein Dialog, as used in engineering drawing, means",
+   "o": [
+    "the speaker whose voice is heard",
+    "hearing a dialogue to catch particular details",
+    "a conversation between two speakers",
+    "to listen attentively"
+   ],
+   "a": 2,
+   "s": "ein Dialog: a conversation between two speakers. The other options describe der Sprecher, listening for specific information, zuhoren.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "die Zahlen is best described as",
+   "o": [
+    "the numbers used in counting",
+    "the date expressed in German order of day, month and year",
+    "the German name for Monday",
+    "the time of day as told on a clock"
+   ],
+   "a": 0,
+   "s": "die Zahlen: the numbers used in counting. The other options describe der Montag, das Datum, die Uhrzeit.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "die Wochentage is best described as",
+   "o": [
+    "a month of the year",
+    "the days of the week",
+    "the time of day as told on a clock",
+    "the date expressed in German order of day, month and year"
+   ],
+   "a": 1,
+   "s": "die Wochentage: the days of the week. The other options describe das Datum, der Monat, die Uhrzeit.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "das Gesprach, as used in engineering drawing, means",
+   "o": [
+    "the exchange of speech between people",
+    "a conversation between two speakers",
+    "to listen attentively",
+    "hearing a dialogue to grasp its general sense"
+   ],
+   "a": 0,
+   "s": "das Gesprach: the exchange of speech between people. The other options describe listening for the main point, zuhoren, ein Dialog.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Dictation in German, das scharfe S refers to",
+   "o": [
+    "the letters a, o and u with two dots, which must be written correctly",
+    "the German letter written as a sharp s",
+    "a conversation between two speakers",
+    "to write a passage as it is dictated"
+   ],
+   "a": 1,
+   "s": "das scharfe S: the German letter written as a sharp s. The other options describe ein Dialog, die Umlaute, das Diktat schreiben.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Guten Morgen?",
+   "o": [
+    "to introduce oneself",
+    "the German farewell meaning until we see each other again",
+    "the standard German greeting for the day",
+    "the German greeting used in the morning"
+   ],
+   "a": 3,
+   "s": "Guten Morgen: the German greeting used in the morning. The other options describe sich vorstellen, Guten Tag, Auf Wiedersehen.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines die Aussprache.",
+   "o": [
+    "the short answer given in speech",
+    "the pronunciation of words in speech",
+    "a conversation between two speakers",
+    "to answer a question aloud"
+   ],
+   "a": 1,
+   "s": "die Aussprache: the pronunciation of words in speech. The other options describe eine Frage beantworten, die Kurzantwort, ein Dialog.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes die Betonung?",
+   "o": [
+    "the stress placed on a syllable or word",
+    "the pause taken while speaking",
+    "the short answer given in speech",
+    "to answer a question aloud"
+   ],
+   "a": 0,
+   "s": "die Betonung: the stress placed on a syllable or word. The other options describe die Sprechpause, eine Frage beantworten, die Kurzantwort.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes die Grossschreibung?",
+   "o": [
+    "the letters a, o and u with two dots, which must be written correctly",
+    "to write a passage as it is dictated",
+    "the punctuation that must be placed as the passage is dictated",
+    "the capitalisation of German nouns, essential in dictation"
+   ],
+   "a": 3,
+   "s": "die Grossschreibung: the capitalisation of German nouns, essential in dictation. The other options describe Satzzeichen beim Diktat, die Umlaute, das Diktat schreiben.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains das Diktat schreiben.",
+   "o": [
+    "the boundary between words in continuous speech",
+    "the letters a, o and u with two dots, which must be written correctly",
+    "to write a passage as it is dictated",
+    "the capitalisation of German nouns, essential in dictation"
+   ],
+   "a": 2,
+   "s": "das Diktat schreiben: to write a passage as it is dictated. The other options describe die Grossschreibung, die Umlaute, die Wortgrenze.",
+   "t": "Dictation in German",
+   "d": "simple"
+  },
+  {
+   "q": "sich vorstellen is best described as",
+   "o": [
+    "to introduce oneself",
+    "the German greeting used in the evening",
+    "the polite German question asking a person's name",
+    "the German phrase for my name is"
+   ],
+   "a": 0,
+   "s": "sich vorstellen: to introduce oneself. The other options describe Guten Abend, Ich heisse, Wie heissen Sie?.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes zuhoren?",
+   "o": [
+    "a conversation between two speakers",
+    "hearing a dialogue to grasp its general sense",
+    "the standard German greeting for the day",
+    "to listen attentively"
+   ],
+   "a": 3,
+   "s": "zuhoren: to listen attentively. The other options describe listening for the main point, Guten Tag, ein Dialog.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Greetings and introductions, Auf Wiedersehen refers to",
+   "o": [
+    "the German greeting used in the evening",
+    "the German greeting used in the morning",
+    "to introduce oneself",
+    "the German farewell meaning until we see each other again"
+   ],
+   "a": 3,
+   "s": "Auf Wiedersehen: the German farewell meaning until we see each other again. The other options describe Guten Abend, sich vorstellen, Guten Morgen.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Numbers, days and dates, die Wochentage refers to",
+   "o": [
+    "the days of the week",
+    "the time of day as told on a clock",
+    "the German name for Monday",
+    "the numbers used in counting"
+   ],
+   "a": 0,
+   "s": "die Wochentage: the days of the week. The other options describe die Uhrzeit, der Montag, die Zahlen.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines das Diktat.",
+   "o": [
+    "the true or false task on a heard passage",
+    "to listen attentively",
+    "an exercise testing what was understood from listening",
+    "the writing down of spoken German"
+   ],
+   "a": 3,
+   "s": "das Diktat: the writing down of spoken German. The other options describe richtig oder falsch, zuhoren, eine Horverstandnisaufgabe.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "der Monat, as used in engineering drawing, means",
+   "o": [
+    "the German name for Monday",
+    "a month of the year",
+    "the German way of saying half past seven",
+    "the numbers used in counting"
+   ],
+   "a": 1,
+   "s": "der Monat: a month of the year. The other options describe die Zahlen, halb acht, der Montag.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "listening for specific information, as used in engineering drawing, means",
+   "o": [
+    "to listen attentively",
+    "the standard German greeting for the day",
+    "hearing a dialogue to grasp its general sense",
+    "hearing a dialogue to catch particular details"
+   ],
+   "a": 3,
+   "s": "listening for specific information: hearing a dialogue to catch particular details. The other options describe listening for the main point, zuhoren, Guten Tag.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "der Monat is best described as",
+   "o": [
+    "the German way of saying half past seven",
+    "a month of the year",
+    "the time of day as told on a clock",
+    "the German name for Monday"
+   ],
+   "a": 1,
+   "s": "der Monat: a month of the year. The other options describe die Uhrzeit, der Montag, halb acht.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "freies Sprechen, as used in engineering drawing, means",
+   "o": [
+    "a conversation between two speakers",
+    "the short answer given in speech",
+    "the pause taken while speaking",
+    "speaking without a prepared script"
+   ],
+   "a": 3,
+   "s": "freies Sprechen: speaking without a prepared script. The other options describe die Kurzantwort, ein Dialog, die Sprechpause.",
+   "t": "Responding orally to questions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes richtig oder falsch?",
+   "o": [
+    "the task of choosing the right answer from options",
+    "a conversation between two speakers",
+    "the true or false task on a heard passage",
+    "an exercise testing what was understood from listening"
+   ],
+   "a": 2,
+   "s": "richtig oder falsch: the true or false task on a heard passage. The other options describe eine Horverstandnisaufgabe, ein Dialog, multiple choice auf Deutsch.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines richtig oder falsch.",
+   "o": [
+    "the true or false task on a heard passage",
+    "an exercise testing what was understood from listening",
+    "a passage with gaps to be filled from what was heard",
+    "a conversation between two speakers"
+   ],
+   "a": 0,
+   "s": "richtig oder falsch: the true or false task on a heard passage. The other options describe ein Dialog, eine Horverstandnisaufgabe, Luckentext.",
+   "t": "Listening comprehension tasks",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Guten Tag.",
+   "o": [
+    "the German greeting used in the evening",
+    "the German farewell meaning until we see each other again",
+    "the standard German greeting for the day",
+    "to introduce oneself"
+   ],
+   "a": 2,
+   "s": "Guten Tag: the standard German greeting for the day. The other options describe Guten Abend, Auf Wiedersehen, sich vorstellen.",
+   "t": "Greetings and introductions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains die Zahlen.",
+   "o": [
+    "a month of the year",
+    "the German name for Monday",
+    "the numbers used in counting",
+    "the time of day as told on a clock"
+   ],
+   "a": 2,
+   "s": "die Zahlen: the numbers used in counting. The other options describe die Uhrzeit, der Monat, der Montag.",
+   "t": "Numbers, days and dates",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines das Gesprach.",
+   "o": [
+    "the exchange of speech between people",
+    "hearing a dialogue to grasp its general sense",
+    "a conversation between two speakers",
+    "hearing a dialogue to catch particular details"
+   ],
+   "a": 0,
+   "s": "das Gesprach: the exchange of speech between people. The other options describe ein Dialog, listening for the main point, listening for specific information.",
+   "t": "Listening to simple German dialogues",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines das scharfe S.",
+   "o": [
+    "the punctuation that must be placed as the passage is dictated",
+    "the German letter written as a sharp s",
+    "a conversation between two speakers",
+    "to write a passage as it is dictated"
+   ],
+   "a": 1,
+   "s": "das scharfe S: the German letter written as a sharp s. The other options describe Satzzeichen beim Diktat, ein Dialog, das Diktat schreiben.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Guten Abend.",
+   "o": [
+    "the standard German greeting for the day",
+    "the polite German question asking a person's name",
+    "the German greeting used in the morning",
+    "the German greeting used in the evening"
+   ],
+   "a": 3,
+   "s": "Guten Abend: the German greeting used in the evening. The other options describe Wie heissen Sie?, Guten Morgen, Guten Tag.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Numbers, days and dates, der Montag refers to",
+   "o": [
+    "the days of the week",
+    "the German name for Monday",
+    "the time of day as told on a clock",
+    "the date expressed in German order of day, month and year"
+   ],
+   "a": 1,
+   "s": "der Montag: the German name for Monday. The other options describe die Wochentage, das Datum, die Uhrzeit.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Greetings and introductions, Guten Tag refers to",
+   "o": [
+    "the standard German greeting for the day",
+    "the German greeting used in the morning",
+    "the German farewell meaning until we see each other again",
+    "the German greeting used in the evening"
+   ],
+   "a": 0,
+   "s": "Guten Tag: the standard German greeting for the day. The other options describe Guten Abend, Auf Wiedersehen, Guten Morgen.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Satzzeichen beim Diktat?",
+   "o": [
+    "the punctuation that must be placed as the passage is dictated",
+    "the letters a, o and u with two dots, which must be written correctly",
+    "to write a passage as it is dictated",
+    "the boundary between words in continuous speech"
+   ],
+   "a": 0,
+   "s": "Satzzeichen beim Diktat: the punctuation that must be placed as the passage is dictated. The other options describe die Wortgrenze, die Umlaute, das Diktat schreiben.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes die Uhrzeit?",
+   "o": [
+    "the German way of saying half past seven",
+    "the date expressed in German order of day, month and year",
+    "the time of day as told on a clock",
+    "the numbers used in counting"
+   ],
+   "a": 2,
+   "s": "die Uhrzeit: the time of day as told on a clock. The other options describe halb acht, die Zahlen, das Datum.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Numbers, days and dates, der Monat refers to",
+   "o": [
+    "the date expressed in German order of day, month and year",
+    "the days of the week",
+    "a month of the year",
+    "the numbers used in counting"
+   ],
+   "a": 2,
+   "s": "der Monat: a month of the year. The other options describe die Wochentage, das Datum, die Zahlen.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Responding orally to questions, eine Frage beantworten refers to",
+   "o": [
+    "to answer a question aloud",
+    "speaking without a prepared script",
+    "a conversation between two speakers",
+    "the stress placed on a syllable or word"
+   ],
+   "a": 0,
+   "s": "eine Frage beantworten: to answer a question aloud. The other options describe ein Dialog, die Betonung, freies Sprechen.",
+   "t": "Responding orally to questions",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines das Datum.",
+   "o": [
+    "the German name for Monday",
+    "the German way of saying half past seven",
+    "the date expressed in German order of day, month and year",
+    "the numbers used in counting"
+   ],
+   "a": 2,
+   "s": "das Datum: the date expressed in German order of day, month and year. The other options describe die Zahlen, der Montag, halb acht.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes die Jahreszeit?",
+   "o": [
+    "the date expressed in German order of day, month and year",
+    "the numbers used in counting",
+    "the days of the week",
+    "a season of the year"
+   ],
+   "a": 3,
+   "s": "die Jahreszeit: a season of the year. The other options describe die Zahlen, die Wochentage, das Datum.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Ich heisse.",
+   "o": [
+    "the German greeting used in the morning",
+    "the German farewell meaning until we see each other again",
+    "the German phrase for my name is",
+    "the polite German question asking a person's name"
+   ],
+   "a": 2,
+   "s": "Ich heisse: the German phrase for my name is. The other options describe Guten Morgen, Auf Wiedersehen, Wie heissen Sie?.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "multiple choice auf Deutsch, as used in engineering drawing, means",
+   "o": [
+    "a conversation between two speakers",
+    "the true or false task on a heard passage",
+    "the task of choosing the right answer from options",
+    "to listen attentively"
+   ],
+   "a": 2,
+   "s": "multiple choice auf Deutsch: the task of choosing the right answer from options. The other options describe richtig oder falsch, zuhoren, ein Dialog.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains multiple choice auf Deutsch.",
+   "o": [
+    "the task of choosing the right answer from options",
+    "a passage with gaps to be filled from what was heard",
+    "a conversation between two speakers",
+    "the true or false task on a heard passage"
+   ],
+   "a": 0,
+   "s": "multiple choice auf Deutsch: the task of choosing the right answer from options. The other options describe Luckentext, ein Dialog, richtig oder falsch.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Guten Abend, as used in engineering drawing, means",
+   "o": [
+    "the German greeting used in the evening",
+    "the German farewell meaning until we see each other again",
+    "to introduce oneself",
+    "the German greeting used in the morning"
+   ],
+   "a": 0,
+   "s": "Guten Abend: the German greeting used in the evening. The other options describe Guten Morgen, Auf Wiedersehen, sich vorstellen.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Greetings and introductions, Wie heissen Sie? refers to",
+   "o": [
+    "to introduce oneself",
+    "the German greeting used in the morning",
+    "the German phrase for my name is",
+    "the polite German question asking a person's name"
+   ],
+   "a": 3,
+   "s": "Wie heissen Sie?: the polite German question asking a person's name. The other options describe Ich heisse, sich vorstellen, Guten Morgen.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Listening comprehension tasks, richtig oder falsch refers to",
+   "o": [
+    "the true or false task on a heard passage",
+    "a passage with gaps to be filled from what was heard",
+    "an exercise testing what was understood from listening",
+    "to listen attentively"
+   ],
+   "a": 0,
+   "s": "richtig oder falsch: the true or false task on a heard passage. The other options describe Luckentext, zuhoren, eine Horverstandnisaufgabe.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Numbers, days and dates, die Jahreszeit refers to",
+   "o": [
+    "the days of the week",
+    "a season of the year",
+    "the time of day as told on a clock",
+    "the numbers used in counting"
+   ],
+   "a": 1,
+   "s": "die Jahreszeit: a season of the year. The other options describe die Wochentage, die Uhrzeit, die Zahlen.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains listening for specific information.",
+   "o": [
+    "a conversation between two speakers",
+    "to listen attentively",
+    "hearing a dialogue to catch particular details",
+    "hearing a dialogue to grasp its general sense"
+   ],
+   "a": 2,
+   "s": "listening for specific information: hearing a dialogue to catch particular details. The other options describe listening for the main point, ein Dialog, zuhoren.",
+   "t": "Listening to simple German dialogues",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Wie heissen Sie??",
+   "o": [
+    "the standard German greeting for the day",
+    "the German greeting used in the evening",
+    "the German farewell meaning until we see each other again",
+    "the polite German question asking a person's name"
+   ],
+   "a": 3,
+   "s": "Wie heissen Sie?: the polite German question asking a person's name. The other options describe Guten Tag, Auf Wiedersehen, Guten Abend.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains zuhoren.",
+   "o": [
+    "the exchange of speech between people",
+    "the standard German greeting for the day",
+    "to listen attentively",
+    "hearing a dialogue to grasp its general sense"
+   ],
+   "a": 2,
+   "s": "zuhoren: to listen attentively. The other options describe das Gesprach, Guten Tag, listening for the main point.",
+   "t": "Listening to simple German dialogues",
+   "d": "medium"
+  },
+  {
+   "q": "die Zahlen, as used in engineering drawing, means",
+   "o": [
+    "the time of day as told on a clock",
+    "a month of the year",
+    "the date expressed in German order of day, month and year",
+    "the numbers used in counting"
+   ],
+   "a": 3,
+   "s": "die Zahlen: the numbers used in counting. The other options describe das Datum, der Monat, die Uhrzeit.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "das Datum, as used in engineering drawing, means",
+   "o": [
+    "the time of day as told on a clock",
+    "the date expressed in German order of day, month and year",
+    "the German name for Monday",
+    "a month of the year"
+   ],
+   "a": 1,
+   "s": "das Datum: the date expressed in German order of day, month and year. The other options describe der Monat, die Uhrzeit, der Montag.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "die Wortgrenze is best described as",
+   "o": [
+    "the capitalisation of German nouns, essential in dictation",
+    "the letters a, o and u with two dots, which must be written correctly",
+    "the punctuation that must be placed as the passage is dictated",
+    "the boundary between words in continuous speech"
+   ],
+   "a": 3,
+   "s": "die Wortgrenze: the boundary between words in continuous speech. The other options describe die Grossschreibung, Satzzeichen beim Diktat, die Umlaute.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "das Datum is best described as",
+   "o": [
+    "the German way of saying half past seven",
+    "the days of the week",
+    "the date expressed in German order of day, month and year",
+    "a month of the year"
+   ],
+   "a": 2,
+   "s": "das Datum: the date expressed in German order of day, month and year. The other options describe der Monat, halb acht, die Wochentage.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Responding orally to questions, die Kurzantwort refers to",
+   "o": [
+    "a conversation between two speakers",
+    "the short answer given in speech",
+    "the pause taken while speaking",
+    "to answer a question aloud"
+   ],
+   "a": 1,
+   "s": "die Kurzantwort: the short answer given in speech. The other options describe eine Frage beantworten, ein Dialog, die Sprechpause.",
+   "t": "Responding orally to questions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains die Wortgrenze.",
+   "o": [
+    "the boundary between words in continuous speech",
+    "the capitalisation of German nouns, essential in dictation",
+    "a conversation between two speakers",
+    "the punctuation that must be placed as the passage is dictated"
+   ],
+   "a": 0,
+   "s": "die Wortgrenze: the boundary between words in continuous speech. The other options describe Satzzeichen beim Diktat, die Grossschreibung, ein Dialog.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Auf Wiedersehen?",
+   "o": [
+    "the German farewell meaning until we see each other again",
+    "to introduce oneself",
+    "the polite German question asking a person's name",
+    "the German phrase for my name is"
+   ],
+   "a": 0,
+   "s": "Auf Wiedersehen: the German farewell meaning until we see each other again. The other options describe sich vorstellen, Ich heisse, Wie heissen Sie?.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains die Umlaute.",
+   "o": [
+    "the letters a, o and u with two dots, which must be written correctly",
+    "the punctuation that must be placed as the passage is dictated",
+    "a conversation between two speakers",
+    "the capitalisation of German nouns, essential in dictation"
+   ],
+   "a": 0,
+   "s": "die Umlaute: the letters a, o and u with two dots, which must be written correctly. The other options describe die Grossschreibung, Satzzeichen beim Diktat, ein Dialog.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines das Diktat schreiben.",
+   "o": [
+    "to write a passage as it is dictated",
+    "the German letter written as a sharp s",
+    "the capitalisation of German nouns, essential in dictation",
+    "the letters a, o and u with two dots, which must be written correctly"
+   ],
+   "a": 0,
+   "s": "das Diktat schreiben: to write a passage as it is dictated. The other options describe die Grossschreibung, die Umlaute, das scharfe S.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Responding orally to questions, die Sprechpause refers to",
+   "o": [
+    "to answer a question aloud",
+    "the pause taken while speaking",
+    "the pronunciation of words in speech",
+    "a conversation between two speakers"
+   ],
+   "a": 1,
+   "s": "die Sprechpause: the pause taken while speaking. The other options describe eine Frage beantworten, ein Dialog, die Aussprache.",
+   "t": "Responding orally to questions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Wie heissen Sie?.",
+   "o": [
+    "the polite German question asking a person's name",
+    "the German greeting used in the morning",
+    "the standard German greeting for the day",
+    "the German phrase for my name is"
+   ],
+   "a": 0,
+   "s": "Wie heissen Sie?: the polite German question asking a person's name. The other options describe Guten Tag, Ich heisse, Guten Morgen.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Greetings and introductions, Guten Morgen refers to",
+   "o": [
+    "the German greeting used in the evening",
+    "the polite German question asking a person's name",
+    "to introduce oneself",
+    "the German greeting used in the morning"
+   ],
+   "a": 3,
+   "s": "Guten Morgen: the German greeting used in the morning. The other options describe sich vorstellen, Guten Abend, Wie heissen Sie?.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "zuhoren, as used in engineering drawing, means",
+   "o": [
+    "hearing a dialogue to catch particular details",
+    "to listen attentively",
+    "hearing a dialogue to grasp its general sense",
+    "a conversation between two speakers"
+   ],
+   "a": 1,
+   "s": "zuhoren: to listen attentively. The other options describe ein Dialog, listening for specific information, listening for the main point.",
+   "t": "Listening to simple German dialogues",
+   "d": "medium"
+  },
+  {
+   "q": "das Diktat is best described as",
+   "o": [
+    "a conversation between two speakers",
+    "the true or false task on a heard passage",
+    "the writing down of spoken German",
+    "the task of choosing the right answer from options"
+   ],
+   "a": 2,
+   "s": "das Diktat: the writing down of spoken German. The other options describe multiple choice auf Deutsch, richtig oder falsch, ein Dialog.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines Satzzeichen beim Diktat.",
+   "o": [
+    "the boundary between words in continuous speech",
+    "the capitalisation of German nouns, essential in dictation",
+    "the punctuation that must be placed as the passage is dictated",
+    "the German letter written as a sharp s"
+   ],
+   "a": 2,
+   "s": "Satzzeichen beim Diktat: the punctuation that must be placed as the passage is dictated. The other options describe die Wortgrenze, die Grossschreibung, das scharfe S.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes freies Sprechen?",
+   "o": [
+    "the pronunciation of words in speech",
+    "speaking without a prepared script",
+    "the stress placed on a syllable or word",
+    "the pause taken while speaking"
+   ],
+   "a": 1,
+   "s": "freies Sprechen: speaking without a prepared script. The other options describe die Betonung, die Sprechpause, die Aussprache.",
+   "t": "Responding orally to questions",
+   "d": "medium"
+  },
+  {
+   "q": "die Grossschreibung, as used in engineering drawing, means",
+   "o": [
+    "the boundary between words in continuous speech",
+    "the German letter written as a sharp s",
+    "a conversation between two speakers",
+    "the capitalisation of German nouns, essential in dictation"
+   ],
+   "a": 3,
+   "s": "die Grossschreibung: the capitalisation of German nouns, essential in dictation. The other options describe ein Dialog, das scharfe S, die Wortgrenze.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines eine Horverstandnisaufgabe.",
+   "o": [
+    "to listen attentively",
+    "the true or false task on a heard passage",
+    "an exercise testing what was understood from listening",
+    "a conversation between two speakers"
+   ],
+   "a": 2,
+   "s": "eine Horverstandnisaufgabe: an exercise testing what was understood from listening. The other options describe richtig oder falsch, ein Dialog, zuhoren.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the pronunciation of words in speech?",
+   "o": [
+    "freies Sprechen",
+    "die Betonung",
+    "eine Frage beantworten",
+    "die Aussprache"
+   ],
+   "a": 3,
+   "s": "die Aussprache: the pronunciation of words in speech.",
+   "t": "Responding orally to questions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the standard German greeting for the day.",
+   "o": [
+    "sich vorstellen",
+    "Guten Morgen",
+    "Auf Wiedersehen",
+    "Guten Tag"
+   ],
+   "a": 3,
+   "s": "Guten Tag: the standard German greeting for the day.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a season of the year?",
+   "o": [
+    "der Montag",
+    "die Jahreszeit",
+    "die Wochentage",
+    "die Zahlen"
+   ],
+   "a": 1,
+   "s": "die Jahreszeit: a season of the year.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "“the time of day as told on a clock” is the definition of",
+   "o": [
+    "der Monat",
+    "das Datum",
+    "die Zahlen",
+    "die Uhrzeit"
+   ],
+   "a": 3,
+   "s": "die Uhrzeit: the time of day as told on a clock.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "“the true or false task on a heard passage” is the definition of",
+   "o": [
+    "das Diktat",
+    "Luckentext",
+    "richtig oder falsch",
+    "ein Dialog"
+   ],
+   "a": 2,
+   "s": "richtig oder falsch: the true or false task on a heard passage.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German name for Monday”",
+   "o": [
+    "der Montag",
+    "das Datum",
+    "die Zahlen",
+    "der Monat"
+   ],
+   "a": 0,
+   "s": "der Montag: the German name for Monday.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “to introduce oneself” describes which of the following?",
+   "o": [
+    "Guten Morgen",
+    "Guten Tag",
+    "Wie heissen Sie?",
+    "sich vorstellen"
+   ],
+   "a": 3,
+   "s": "sich vorstellen: to introduce oneself.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "“the letters a, o and u with two dots, which must be written correctly” is the definition of",
+   "o": [
+    "die Grossschreibung",
+    "die Umlaute",
+    "Satzzeichen beim Diktat",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "die Umlaute: the letters a, o and u with two dots, which must be written correctly.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “to write a passage as it is dictated” describes which of the following?",
+   "o": [
+    "die Umlaute",
+    "ein Dialog",
+    "die Grossschreibung",
+    "das Diktat schreiben"
+   ],
+   "a": 3,
+   "s": "das Diktat schreiben: to write a passage as it is dictated.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the true or false task on a heard passage”",
+   "o": [
+    "das Diktat",
+    "Luckentext",
+    "richtig oder falsch",
+    "ein Dialog"
+   ],
+   "a": 2,
+   "s": "richtig oder falsch: the true or false task on a heard passage.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a month of the year.",
+   "o": [
+    "der Montag",
+    "die Uhrzeit",
+    "der Monat",
+    "halb acht"
+   ],
+   "a": 2,
+   "s": "der Monat: a month of the year.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "“the German greeting used in the evening” is the definition of",
+   "o": [
+    "sich vorstellen",
+    "Auf Wiedersehen",
+    "Guten Morgen",
+    "Guten Abend"
+   ],
+   "a": 3,
+   "s": "Guten Abend: the German greeting used in the evening.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “an exercise testing what was understood from listening” describes which of the following?",
+   "o": [
+    "eine Horverstandnisaufgabe",
+    "multiple choice auf Deutsch",
+    "zuhoren",
+    "das Diktat"
+   ],
+   "a": 0,
+   "s": "eine Horverstandnisaufgabe: an exercise testing what was understood from listening.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a season of the year”",
+   "o": [
+    "die Zahlen",
+    "die Jahreszeit",
+    "der Montag",
+    "der Monat"
+   ],
+   "a": 1,
+   "s": "die Jahreszeit: a season of the year.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a month of the year” describes which of the following?",
+   "o": [
+    "der Montag",
+    "das Datum",
+    "der Monat",
+    "halb acht"
+   ],
+   "a": 2,
+   "s": "der Monat: a month of the year.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the letters a, o and u with two dots, which must be written correctly” describes which of the following?",
+   "o": [
+    "das scharfe S",
+    "die Grossschreibung",
+    "die Umlaute",
+    "Satzzeichen beim Diktat"
+   ],
+   "a": 2,
+   "s": "die Umlaute: the letters a, o and u with two dots, which must be written correctly.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a passage with gaps to be filled from what was heard” describes which of the following?",
+   "o": [
+    "multiple choice auf Deutsch",
+    "richtig oder falsch",
+    "eine Horverstandnisaufgabe",
+    "Luckentext"
+   ],
+   "a": 3,
+   "s": "Luckentext: a passage with gaps to be filled from what was heard.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German farewell meaning until we see each other again”",
+   "o": [
+    "Guten Tag",
+    "Ich heisse",
+    "Wie heissen Sie?",
+    "Auf Wiedersehen"
+   ],
+   "a": 3,
+   "s": "Auf Wiedersehen: the German farewell meaning until we see each other again.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "“the German phrase for my name is” is the definition of",
+   "o": [
+    "sich vorstellen",
+    "Guten Tag",
+    "Guten Abend",
+    "Ich heisse"
+   ],
+   "a": 3,
+   "s": "Ich heisse: the German phrase for my name is.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the German greeting used in the morning” describes which of the following?",
+   "o": [
+    "Auf Wiedersehen",
+    "Guten Tag",
+    "Guten Morgen",
+    "sich vorstellen"
+   ],
+   "a": 2,
+   "s": "Guten Morgen: the German greeting used in the morning.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the numbers used in counting.",
+   "o": [
+    "die Uhrzeit",
+    "das Datum",
+    "die Wochentage",
+    "die Zahlen"
+   ],
+   "a": 3,
+   "s": "die Zahlen: the numbers used in counting.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the true or false task on a heard passage.",
+   "o": [
+    "ein Dialog",
+    "richtig oder falsch",
+    "Luckentext",
+    "multiple choice auf Deutsch"
+   ],
+   "a": 1,
+   "s": "richtig oder falsch: the true or false task on a heard passage.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the polite German question asking a person's name”",
+   "o": [
+    "Guten Morgen",
+    "Auf Wiedersehen",
+    "Wie heissen Sie?",
+    "Guten Abend"
+   ],
+   "a": 2,
+   "s": "Wie heissen Sie?: the polite German question asking a person's name.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the time of day as told on a clock?",
+   "o": [
+    "der Monat",
+    "die Wochentage",
+    "das Datum",
+    "die Uhrzeit"
+   ],
+   "a": 3,
+   "s": "die Uhrzeit: the time of day as told on a clock.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the days of the week?",
+   "o": [
+    "der Monat",
+    "die Wochentage",
+    "die Zahlen",
+    "der Montag"
+   ],
+   "a": 1,
+   "s": "die Wochentage: the days of the week.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the short answer given in speech?",
+   "o": [
+    "freies Sprechen",
+    "ein Dialog",
+    "eine Frage beantworten",
+    "die Kurzantwort"
+   ],
+   "a": 3,
+   "s": "die Kurzantwort: the short answer given in speech.",
+   "t": "Responding orally to questions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as to answer a question aloud.",
+   "o": [
+    "eine Frage beantworten",
+    "die Aussprache",
+    "die Betonung",
+    "freies Sprechen"
+   ],
+   "a": 0,
+   "s": "eine Frage beantworten: to answer a question aloud.",
+   "t": "Responding orally to questions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as to listen attentively.",
+   "o": [
+    "ein Dialog",
+    "das Gesprach",
+    "listening for the main point",
+    "zuhoren"
+   ],
+   "a": 3,
+   "s": "zuhoren: to listen attentively.",
+   "t": "Listening to simple German dialogues",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the days of the week”",
+   "o": [
+    "die Wochentage",
+    "die Zahlen",
+    "das Datum",
+    "der Monat"
+   ],
+   "a": 0,
+   "s": "die Wochentage: the days of the week.",
+   "t": "Numbers, days and dates",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the true or false task on a heard passage?",
+   "o": [
+    "zuhoren",
+    "eine Horverstandnisaufgabe",
+    "richtig oder falsch",
+    "das Diktat"
+   ],
+   "a": 2,
+   "s": "richtig oder falsch: the true or false task on a heard passage.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German phrase for my name is”",
+   "o": [
+    "Guten Abend",
+    "Ich heisse",
+    "sich vorstellen",
+    "Guten Tag"
+   ],
+   "a": 1,
+   "s": "Ich heisse: the German phrase for my name is.",
+   "t": "Greetings and introductions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as hearing a dialogue to catch particular details.",
+   "o": [
+    "zuhoren",
+    "listening for specific information",
+    "der Sprecher",
+    "listening for the main point"
+   ],
+   "a": 1,
+   "s": "listening for specific information: hearing a dialogue to catch particular details.",
+   "t": "Listening to simple German dialogues",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the punctuation that must be placed as the passage is dictated”",
+   "o": [
+    "Satzzeichen beim Diktat",
+    "das scharfe S",
+    "die Grossschreibung",
+    "die Umlaute"
+   ],
+   "a": 0,
+   "s": "Satzzeichen beim Diktat: the punctuation that must be placed as the passage is dictated.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the speaker whose voice is heard”",
+   "o": [
+    "Guten Tag",
+    "zuhoren",
+    "ein Dialog",
+    "der Sprecher"
+   ],
+   "a": 3,
+   "s": "der Sprecher: the speaker whose voice is heard.",
+   "t": "Listening to simple German dialogues",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a conversation between two speakers?",
+   "o": [
+    "das Gesprach",
+    "zuhoren",
+    "ein Dialog",
+    "listening for specific information"
+   ],
+   "a": 2,
+   "s": "ein Dialog: a conversation between two speakers.",
+   "t": "Listening to simple German dialogues",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the speaker whose voice is heard.",
+   "o": [
+    "der Sprecher",
+    "listening for specific information",
+    "listening for the main point",
+    "Guten Tag"
+   ],
+   "a": 0,
+   "s": "der Sprecher: the speaker whose voice is heard.",
+   "t": "Listening to simple German dialogues",
+   "d": "medium"
+  },
+  {
+   "q": "“the capitalisation of German nouns, essential in dictation” is the definition of",
+   "o": [
+    "die Grossschreibung",
+    "Satzzeichen beim Diktat",
+    "das Diktat schreiben",
+    "die Umlaute"
+   ],
+   "a": 0,
+   "s": "die Grossschreibung: the capitalisation of German nouns, essential in dictation.",
+   "t": "Dictation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a passage with gaps to be filled from what was heard.",
+   "o": [
+    "ein Dialog",
+    "zuhoren",
+    "Luckentext",
+    "multiple choice auf Deutsch"
+   ],
+   "a": 2,
+   "s": "Luckentext: a passage with gaps to be filled from what was heard.",
+   "t": "Listening comprehension tasks",
+   "d": "medium"
+  },
+  {
+   "q": "“hearing a dialogue to catch particular details” is the definition of",
+   "o": [
+    "listening for specific information",
+    "zuhoren",
+    "der Sprecher",
+    "listening for the main point"
+   ],
+   "a": 0,
+   "s": "listening for specific information: hearing a dialogue to catch particular details.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the numbers used in counting?",
+   "o": [
+    "die Uhrzeit",
+    "die Wochentage",
+    "der Montag",
+    "die Zahlen"
+   ],
+   "a": 3,
+   "s": "die Zahlen: the numbers used in counting.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as hearing a dialogue to grasp its general sense.",
+   "o": [
+    "ein Dialog",
+    "Guten Tag",
+    "listening for the main point",
+    "das Gesprach"
+   ],
+   "a": 2,
+   "s": "listening for the main point: hearing a dialogue to grasp its general sense.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "“the punctuation that must be placed as the passage is dictated” is the definition of",
+   "o": [
+    "die Umlaute",
+    "Satzzeichen beim Diktat",
+    "das scharfe S",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "Satzzeichen beim Diktat: the punctuation that must be placed as the passage is dictated.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the letters a, o and u with two dots, which must be written correctly?",
+   "o": [
+    "Satzzeichen beim Diktat",
+    "die Grossschreibung",
+    "das scharfe S",
+    "die Umlaute"
+   ],
+   "a": 3,
+   "s": "die Umlaute: the letters a, o and u with two dots, which must be written correctly.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the task of choosing the right answer from options?",
+   "o": [
+    "eine Horverstandnisaufgabe",
+    "richtig oder falsch",
+    "multiple choice auf Deutsch",
+    "ein Dialog"
+   ],
+   "a": 2,
+   "s": "multiple choice auf Deutsch: the task of choosing the right answer from options.",
+   "t": "Listening comprehension tasks",
+   "d": "difficult"
+  },
+  {
+   "q": "“the German way of saying half past seven” is the definition of",
+   "o": [
+    "die Uhrzeit",
+    "halb acht",
+    "die Zahlen",
+    "der Monat"
+   ],
+   "a": 1,
+   "s": "halb acht: the German way of saying half past seven.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "“hearing a dialogue to grasp its general sense” is the definition of",
+   "o": [
+    "Guten Tag",
+    "ein Dialog",
+    "listening for the main point",
+    "zuhoren"
+   ],
+   "a": 2,
+   "s": "listening for the main point: hearing a dialogue to grasp its general sense.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the stress placed on a syllable or word” describes which of the following?",
+   "o": [
+    "die Aussprache",
+    "die Betonung",
+    "freies Sprechen",
+    "die Sprechpause"
+   ],
+   "a": 1,
+   "s": "die Betonung: the stress placed on a syllable or word.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the true or false task on a heard passage” describes which of the following?",
+   "o": [
+    "zuhoren",
+    "richtig oder falsch",
+    "eine Horverstandnisaufgabe",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "richtig oder falsch: the true or false task on a heard passage.",
+   "t": "Listening comprehension tasks",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the numbers used in counting”",
+   "o": [
+    "die Zahlen",
+    "die Wochentage",
+    "der Montag",
+    "halb acht"
+   ],
+   "a": 0,
+   "s": "die Zahlen: the numbers used in counting.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "“speaking without a prepared script” is the definition of",
+   "o": [
+    "die Aussprache",
+    "freies Sprechen",
+    "die Sprechpause",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "freies Sprechen: speaking without a prepared script.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the German phrase for my name is” describes which of the following?",
+   "o": [
+    "Ich heisse",
+    "Guten Tag",
+    "Auf Wiedersehen",
+    "sich vorstellen"
+   ],
+   "a": 0,
+   "s": "Ich heisse: the German phrase for my name is.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the German farewell meaning until we see each other again.",
+   "o": [
+    "Ich heisse",
+    "Wie heissen Sie?",
+    "Guten Tag",
+    "Auf Wiedersehen"
+   ],
+   "a": 3,
+   "s": "Auf Wiedersehen: the German farewell meaning until we see each other again.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German greeting used in the evening”",
+   "o": [
+    "Guten Morgen",
+    "Ich heisse",
+    "Guten Abend",
+    "Auf Wiedersehen"
+   ],
+   "a": 2,
+   "s": "Guten Abend: the German greeting used in the evening.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as to introduce oneself.",
+   "o": [
+    "Guten Tag",
+    "Guten Abend",
+    "sich vorstellen",
+    "Wie heissen Sie?"
+   ],
+   "a": 2,
+   "s": "sich vorstellen: to introduce oneself.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "“to listen attentively” is the definition of",
+   "o": [
+    "Guten Tag",
+    "zuhoren",
+    "der Sprecher",
+    "listening for the main point"
+   ],
+   "a": 1,
+   "s": "zuhoren: to listen attentively.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "“the boundary between words in continuous speech” is the definition of",
+   "o": [
+    "Satzzeichen beim Diktat",
+    "das scharfe S",
+    "das Diktat schreiben",
+    "die Wortgrenze"
+   ],
+   "a": 3,
+   "s": "die Wortgrenze: the boundary between words in continuous speech.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the punctuation that must be placed as the passage is dictated?",
+   "o": [
+    "die Umlaute",
+    "Satzzeichen beim Diktat",
+    "das scharfe S",
+    "die Wortgrenze"
+   ],
+   "a": 1,
+   "s": "Satzzeichen beim Diktat: the punctuation that must be placed as the passage is dictated.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “hearing a dialogue to grasp its general sense”",
+   "o": [
+    "Guten Tag",
+    "das Gesprach",
+    "listening for the main point",
+    "zuhoren"
+   ],
+   "a": 2,
+   "s": "listening for the main point: hearing a dialogue to grasp its general sense.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the German greeting used in the morning.",
+   "o": [
+    "Auf Wiedersehen",
+    "Wie heissen Sie?",
+    "Guten Morgen",
+    "Ich heisse"
+   ],
+   "a": 2,
+   "s": "Guten Morgen: the German greeting used in the morning.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the exchange of speech between people” is the definition of",
+   "o": [
+    "das Gesprach",
+    "listening for specific information",
+    "der Sprecher",
+    "ein Dialog"
+   ],
+   "a": 0,
+   "s": "das Gesprach: the exchange of speech between people.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the task of choosing the right answer from options” describes which of the following?",
+   "o": [
+    "ein Dialog",
+    "eine Horverstandnisaufgabe",
+    "das Diktat",
+    "multiple choice auf Deutsch"
+   ],
+   "a": 3,
+   "s": "multiple choice auf Deutsch: the task of choosing the right answer from options.",
+   "t": "Listening comprehension tasks",
+   "d": "difficult"
+  },
+  {
+   "q": "“the short answer given in speech” is the definition of",
+   "o": [
+    "eine Frage beantworten",
+    "die Sprechpause",
+    "freies Sprechen",
+    "die Kurzantwort"
+   ],
+   "a": 3,
+   "s": "die Kurzantwort: the short answer given in speech.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the polite German question asking a person's name?",
+   "o": [
+    "Auf Wiedersehen",
+    "Guten Tag",
+    "Guten Abend",
+    "Wie heissen Sie?"
+   ],
+   "a": 3,
+   "s": "Wie heissen Sie?: the polite German question asking a person's name.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the pause taken while speaking.",
+   "o": [
+    "eine Frage beantworten",
+    "die Sprechpause",
+    "die Betonung",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "die Sprechpause: the pause taken while speaking.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means to write a passage as it is dictated?",
+   "o": [
+    "ein Dialog",
+    "das Diktat schreiben",
+    "das scharfe S",
+    "die Grossschreibung"
+   ],
+   "a": 1,
+   "s": "das Diktat schreiben: to write a passage as it is dictated.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "“the standard German greeting for the day” is the definition of",
+   "o": [
+    "Wie heissen Sie?",
+    "Ich heisse",
+    "Guten Tag",
+    "Auf Wiedersehen"
+   ],
+   "a": 2,
+   "s": "Guten Tag: the standard German greeting for the day.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the pause taken while speaking” describes which of the following?",
+   "o": [
+    "freies Sprechen",
+    "eine Frage beantworten",
+    "die Aussprache",
+    "die Sprechpause"
+   ],
+   "a": 3,
+   "s": "die Sprechpause: the pause taken while speaking.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the date expressed in German order of day, month and year” is the definition of",
+   "o": [
+    "halb acht",
+    "der Monat",
+    "das Datum",
+    "die Wochentage"
+   ],
+   "a": 2,
+   "s": "das Datum: the date expressed in German order of day, month and year.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the capitalisation of German nouns, essential in dictation”",
+   "o": [
+    "die Grossschreibung",
+    "das scharfe S",
+    "die Umlaute",
+    "Satzzeichen beim Diktat"
+   ],
+   "a": 0,
+   "s": "die Grossschreibung: the capitalisation of German nouns, essential in dictation.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “speaking without a prepared script” describes which of the following?",
+   "o": [
+    "die Betonung",
+    "die Kurzantwort",
+    "freies Sprechen",
+    "eine Frage beantworten"
+   ],
+   "a": 2,
+   "s": "freies Sprechen: speaking without a prepared script.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to write a passage as it is dictated”",
+   "o": [
+    "Satzzeichen beim Diktat",
+    "das Diktat schreiben",
+    "die Grossschreibung",
+    "die Umlaute"
+   ],
+   "a": 1,
+   "s": "das Diktat schreiben: to write a passage as it is dictated.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "“the numbers used in counting” is the definition of",
+   "o": [
+    "die Wochentage",
+    "der Montag",
+    "die Zahlen",
+    "das Datum"
+   ],
+   "a": 2,
+   "s": "die Zahlen: the numbers used in counting.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the time of day as told on a clock.",
+   "o": [
+    "halb acht",
+    "der Montag",
+    "die Wochentage",
+    "die Uhrzeit"
+   ],
+   "a": 3,
+   "s": "die Uhrzeit: the time of day as told on a clock.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the German letter written as a sharp s” describes which of the following?",
+   "o": [
+    "die Wortgrenze",
+    "das scharfe S",
+    "die Umlaute",
+    "das Diktat schreiben"
+   ],
+   "a": 1,
+   "s": "das scharfe S: the German letter written as a sharp s.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the German farewell meaning until we see each other again” describes which of the following?",
+   "o": [
+    "Ich heisse",
+    "Auf Wiedersehen",
+    "sich vorstellen",
+    "Guten Morgen"
+   ],
+   "a": 1,
+   "s": "Auf Wiedersehen: the German farewell meaning until we see each other again.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a month of the year?",
+   "o": [
+    "der Montag",
+    "der Monat",
+    "die Zahlen",
+    "die Wochentage"
+   ],
+   "a": 1,
+   "s": "der Monat: a month of the year.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the stress placed on a syllable or word.",
+   "o": [
+    "freies Sprechen",
+    "eine Frage beantworten",
+    "die Betonung",
+    "die Kurzantwort"
+   ],
+   "a": 2,
+   "s": "die Betonung: the stress placed on a syllable or word.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the task of choosing the right answer from options” is the definition of",
+   "o": [
+    "eine Horverstandnisaufgabe",
+    "richtig oder falsch",
+    "zuhoren",
+    "multiple choice auf Deutsch"
+   ],
+   "a": 3,
+   "s": "multiple choice auf Deutsch: the task of choosing the right answer from options.",
+   "t": "Listening comprehension tasks",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the capitalisation of German nouns, essential in dictation” describes which of the following?",
+   "o": [
+    "das Diktat schreiben",
+    "Satzzeichen beim Diktat",
+    "ein Dialog",
+    "die Grossschreibung"
+   ],
+   "a": 3,
+   "s": "die Grossschreibung: the capitalisation of German nouns, essential in dictation.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the German name for Monday?",
+   "o": [
+    "der Montag",
+    "das Datum",
+    "die Zahlen",
+    "der Monat"
+   ],
+   "a": 0,
+   "s": "der Montag: the German name for Monday.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the German way of saying half past seven” describes which of the following?",
+   "o": [
+    "die Uhrzeit",
+    "die Zahlen",
+    "halb acht",
+    "der Monat"
+   ],
+   "a": 2,
+   "s": "halb acht: the German way of saying half past seven.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "“to answer a question aloud” is the definition of",
+   "o": [
+    "eine Frage beantworten",
+    "die Kurzantwort",
+    "freies Sprechen",
+    "die Betonung"
+   ],
+   "a": 0,
+   "s": "eine Frage beantworten: to answer a question aloud.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the date expressed in German order of day, month and year” describes which of the following?",
+   "o": [
+    "halb acht",
+    "die Wochentage",
+    "das Datum",
+    "der Montag"
+   ],
+   "a": 2,
+   "s": "das Datum: the date expressed in German order of day, month and year.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "“a month of the year” is the definition of",
+   "o": [
+    "der Montag",
+    "der Monat",
+    "das Datum",
+    "halb acht"
+   ],
+   "a": 1,
+   "s": "der Monat: a month of the year.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "“the German greeting used in the morning” is the definition of",
+   "o": [
+    "Ich heisse",
+    "Guten Tag",
+    "Guten Morgen",
+    "Guten Abend"
+   ],
+   "a": 2,
+   "s": "Guten Morgen: the German greeting used in the morning.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “to answer a question aloud” describes which of the following?",
+   "o": [
+    "eine Frage beantworten",
+    "die Kurzantwort",
+    "die Aussprache",
+    "freies Sprechen"
+   ],
+   "a": 0,
+   "s": "eine Frage beantworten: to answer a question aloud.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the speaker whose voice is heard” describes which of the following?",
+   "o": [
+    "zuhoren",
+    "das Gesprach",
+    "der Sprecher",
+    "listening for the main point"
+   ],
+   "a": 2,
+   "s": "der Sprecher: the speaker whose voice is heard.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German way of saying half past seven”",
+   "o": [
+    "das Datum",
+    "halb acht",
+    "der Montag",
+    "die Wochentage"
+   ],
+   "a": 1,
+   "s": "halb acht: the German way of saying half past seven.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means to listen attentively?",
+   "o": [
+    "ein Dialog",
+    "listening for specific information",
+    "listening for the main point",
+    "zuhoren"
+   ],
+   "a": 3,
+   "s": "zuhoren: to listen attentively.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the stress placed on a syllable or word?",
+   "o": [
+    "die Betonung",
+    "eine Frage beantworten",
+    "freies Sprechen",
+    "die Aussprache"
+   ],
+   "a": 0,
+   "s": "die Betonung: the stress placed on a syllable or word.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the pause taken while speaking” is the definition of",
+   "o": [
+    "die Betonung",
+    "die Aussprache",
+    "ein Dialog",
+    "die Sprechpause"
+   ],
+   "a": 3,
+   "s": "die Sprechpause: the pause taken while speaking.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the writing down of spoken German” describes which of the following?",
+   "o": [
+    "ein Dialog",
+    "das Diktat",
+    "richtig oder falsch",
+    "eine Horverstandnisaufgabe"
+   ],
+   "a": 1,
+   "s": "das Diktat: the writing down of spoken German.",
+   "t": "Listening comprehension tasks",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the exchange of speech between people” describes which of the following?",
+   "o": [
+    "der Sprecher",
+    "das Gesprach",
+    "listening for specific information",
+    "Guten Tag"
+   ],
+   "a": 1,
+   "s": "das Gesprach: the exchange of speech between people.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the numbers used in counting” describes which of the following?",
+   "o": [
+    "die Wochentage",
+    "das Datum",
+    "die Uhrzeit",
+    "die Zahlen"
+   ],
+   "a": 3,
+   "s": "die Zahlen: the numbers used in counting.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a season of the year.",
+   "o": [
+    "die Wochentage",
+    "die Jahreszeit",
+    "der Monat",
+    "der Montag"
+   ],
+   "a": 1,
+   "s": "die Jahreszeit: a season of the year.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the task of choosing the right answer from options”",
+   "o": [
+    "ein Dialog",
+    "multiple choice auf Deutsch",
+    "Luckentext",
+    "richtig oder falsch"
+   ],
+   "a": 1,
+   "s": "multiple choice auf Deutsch: the task of choosing the right answer from options.",
+   "t": "Listening comprehension tasks",
+   "d": "difficult"
+  },
+  {
+   "q": "“the German name for Monday” is the definition of",
+   "o": [
+    "die Wochentage",
+    "der Monat",
+    "der Montag",
+    "die Zahlen"
+   ],
+   "a": 2,
+   "s": "der Montag: the German name for Monday.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "“a season of the year” is the definition of",
+   "o": [
+    "der Monat",
+    "die Jahreszeit",
+    "die Uhrzeit",
+    "die Zahlen"
+   ],
+   "a": 1,
+   "s": "die Jahreszeit: a season of the year.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as to write a passage as it is dictated.",
+   "o": [
+    "das scharfe S",
+    "das Diktat schreiben",
+    "ein Dialog",
+    "die Wortgrenze"
+   ],
+   "a": 1,
+   "s": "das Diktat schreiben: to write a passage as it is dictated.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "“a conversation between two speakers” is the definition of",
+   "o": [
+    "der Sprecher",
+    "ein Dialog",
+    "zuhoren",
+    "listening for specific information"
+   ],
+   "a": 1,
+   "s": "ein Dialog: a conversation between two speakers.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the exchange of speech between people?",
+   "o": [
+    "zuhoren",
+    "das Gesprach",
+    "ein Dialog",
+    "listening for specific information"
+   ],
+   "a": 1,
+   "s": "das Gesprach: the exchange of speech between people.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the writing down of spoken German?",
+   "o": [
+    "das Diktat",
+    "multiple choice auf Deutsch",
+    "zuhoren",
+    "ein Dialog"
+   ],
+   "a": 0,
+   "s": "das Diktat: the writing down of spoken German.",
+   "t": "Listening comprehension tasks",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a conversation between two speakers”",
+   "o": [
+    "das Gesprach",
+    "listening for specific information",
+    "zuhoren",
+    "ein Dialog"
+   ],
+   "a": 3,
+   "s": "ein Dialog: a conversation between two speakers.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the standard German greeting for the day”",
+   "o": [
+    "sich vorstellen",
+    "Guten Morgen",
+    "Guten Tag",
+    "Ich heisse"
+   ],
+   "a": 2,
+   "s": "Guten Tag: the standard German greeting for the day.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the German letter written as a sharp s.",
+   "o": [
+    "ein Dialog",
+    "das scharfe S",
+    "die Grossschreibung",
+    "Satzzeichen beim Diktat"
+   ],
+   "a": 1,
+   "s": "das scharfe S: the German letter written as a sharp s.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “hearing a dialogue to grasp its general sense” describes which of the following?",
+   "o": [
+    "zuhoren",
+    "der Sprecher",
+    "listening for the main point",
+    "Guten Tag"
+   ],
+   "a": 2,
+   "s": "listening for the main point: hearing a dialogue to grasp its general sense.",
+   "t": "Listening to simple German dialogues",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the pause taken while speaking?",
+   "o": [
+    "die Kurzantwort",
+    "freies Sprechen",
+    "die Sprechpause",
+    "die Aussprache"
+   ],
+   "a": 2,
+   "s": "die Sprechpause: the pause taken while speaking.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the days of the week” describes which of the following?",
+   "o": [
+    "der Monat",
+    "die Wochentage",
+    "halb acht",
+    "der Montag"
+   ],
+   "a": 1,
+   "s": "die Wochentage: the days of the week.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means to answer a question aloud?",
+   "o": [
+    "die Betonung",
+    "ein Dialog",
+    "die Aussprache",
+    "eine Frage beantworten"
+   ],
+   "a": 3,
+   "s": "eine Frage beantworten: to answer a question aloud.",
+   "t": "Responding orally to questions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the letters a, o and u with two dots, which must be written correctly”",
+   "o": [
+    "die Grossschreibung",
+    "Satzzeichen beim Diktat",
+    "das scharfe S",
+    "die Umlaute"
+   ],
+   "a": 3,
+   "s": "die Umlaute: the letters a, o and u with two dots, which must be written correctly.",
+   "t": "Dictation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the date expressed in German order of day, month and year?",
+   "o": [
+    "die Uhrzeit",
+    "der Montag",
+    "die Wochentage",
+    "das Datum"
+   ],
+   "a": 3,
+   "s": "das Datum: the date expressed in German order of day, month and year.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the German greeting used in the evening” describes which of the following?",
+   "o": [
+    "sich vorstellen",
+    "Guten Morgen",
+    "Guten Abend",
+    "Auf Wiedersehen"
+   ],
+   "a": 2,
+   "s": "Guten Abend: the German greeting used in the evening.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the date expressed in German order of day, month and year”",
+   "o": [
+    "die Wochentage",
+    "die Uhrzeit",
+    "der Monat",
+    "das Datum"
+   ],
+   "a": 3,
+   "s": "das Datum: the date expressed in German order of day, month and year.",
+   "t": "Numbers, days and dates",
+   "d": "difficult"
+  },
+  {
+   "q": "“the polite German question asking a person's name” is the definition of",
+   "o": [
+    "Wie heissen Sie?",
+    "Ich heisse",
+    "Guten Abend",
+    "sich vorstellen"
+   ],
+   "a": 0,
+   "s": "Wie heissen Sie?: the polite German question asking a person's name.",
+   "t": "Greetings and introductions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the writing down of spoken German”",
+   "o": [
+    "richtig oder falsch",
+    "eine Horverstandnisaufgabe",
+    "das Diktat",
+    "zuhoren"
+   ],
+   "a": 2,
+   "s": "das Diktat: the writing down of spoken German.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the pronunciation of words in speech” describes which of the following?",
+   "o": [
+    "die Betonung",
+    "die Aussprache",
+    "die Sprechpause",
+    "die Kurzantwort"
+   ],
+   "a": 1,
+   "s": "die Aussprache: the pronunciation of words in speech.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the letters a, o and u with two dots, which must be written correctly.",
+   "o": [
+    "ein Dialog",
+    "die Umlaute",
+    "die Wortgrenze",
+    "Satzzeichen beim Diktat"
+   ],
+   "a": 1,
+   "s": "die Umlaute: the letters a, o and u with two dots, which must be written correctly.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the punctuation that must be placed as the passage is dictated.",
+   "o": [
+    "Satzzeichen beim Diktat",
+    "die Wortgrenze",
+    "die Umlaute",
+    "ein Dialog"
+   ],
+   "a": 0,
+   "s": "Satzzeichen beim Diktat: the punctuation that must be placed as the passage is dictated.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the German phrase for my name is.",
+   "o": [
+    "Ich heisse",
+    "Wie heissen Sie?",
+    "sich vorstellen",
+    "Guten Morgen"
+   ],
+   "a": 0,
+   "s": "Ich heisse: the German phrase for my name is.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pause taken while speaking”",
+   "o": [
+    "eine Frage beantworten",
+    "die Kurzantwort",
+    "die Sprechpause",
+    "ein Dialog"
+   ],
+   "a": 2,
+   "s": "die Sprechpause: the pause taken while speaking.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an exercise testing what was understood from listening?",
+   "o": [
+    "eine Horverstandnisaufgabe",
+    "ein Dialog",
+    "zuhoren",
+    "multiple choice auf Deutsch"
+   ],
+   "a": 0,
+   "s": "eine Horverstandnisaufgabe: an exercise testing what was understood from listening.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the short answer given in speech”",
+   "o": [
+    "freies Sprechen",
+    "eine Frage beantworten",
+    "die Kurzantwort",
+    "die Aussprache"
+   ],
+   "a": 2,
+   "s": "die Kurzantwort: the short answer given in speech.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the boundary between words in continuous speech.",
+   "o": [
+    "die Wortgrenze",
+    "das scharfe S",
+    "die Grossschreibung",
+    "die Umlaute"
+   ],
+   "a": 0,
+   "s": "die Wortgrenze: the boundary between words in continuous speech.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a conversation between two speakers.",
+   "o": [
+    "ein Dialog",
+    "Guten Tag",
+    "listening for the main point",
+    "listening for specific information"
+   ],
+   "a": 0,
+   "s": "ein Dialog: a conversation between two speakers.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the boundary between words in continuous speech” describes which of the following?",
+   "o": [
+    "das Diktat schreiben",
+    "Satzzeichen beim Diktat",
+    "die Wortgrenze",
+    "das scharfe S"
+   ],
+   "a": 2,
+   "s": "die Wortgrenze: the boundary between words in continuous speech.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the German name for Monday.",
+   "o": [
+    "die Zahlen",
+    "der Monat",
+    "das Datum",
+    "der Montag"
+   ],
+   "a": 3,
+   "s": "der Montag: the German name for Monday.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German greeting used in the morning?",
+   "o": [
+    "Guten Tag",
+    "Guten Abend",
+    "Auf Wiedersehen",
+    "Guten Morgen"
+   ],
+   "a": 3,
+   "s": "Guten Morgen: the German greeting used in the morning.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the pronunciation of words in speech” is the definition of",
+   "o": [
+    "die Kurzantwort",
+    "die Betonung",
+    "eine Frage beantworten",
+    "die Aussprache"
+   ],
+   "a": 3,
+   "s": "die Aussprache: the pronunciation of words in speech.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the time of day as told on a clock” describes which of the following?",
+   "o": [
+    "halb acht",
+    "die Wochentage",
+    "die Uhrzeit",
+    "der Montag"
+   ],
+   "a": 2,
+   "s": "die Uhrzeit: the time of day as told on a clock.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the punctuation that must be placed as the passage is dictated” describes which of the following?",
+   "o": [
+    "die Umlaute",
+    "Satzzeichen beim Diktat",
+    "die Grossschreibung",
+    "das scharfe S"
+   ],
+   "a": 1,
+   "s": "Satzzeichen beim Diktat: the punctuation that must be placed as the passage is dictated.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the German way of saying half past seven.",
+   "o": [
+    "der Monat",
+    "die Wochentage",
+    "das Datum",
+    "halb acht"
+   ],
+   "a": 3,
+   "s": "halb acht: the German way of saying half past seven.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a season of the year” describes which of the following?",
+   "o": [
+    "die Uhrzeit",
+    "die Jahreszeit",
+    "die Zahlen",
+    "die Wochentage"
+   ],
+   "a": 1,
+   "s": "die Jahreszeit: a season of the year.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the standard German greeting for the day?",
+   "o": [
+    "Guten Tag",
+    "Wie heissen Sie?",
+    "sich vorstellen",
+    "Guten Morgen"
+   ],
+   "a": 0,
+   "s": "Guten Tag: the standard German greeting for the day.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the short answer given in speech.",
+   "o": [
+    "eine Frage beantworten",
+    "die Kurzantwort",
+    "die Betonung",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "die Kurzantwort: the short answer given in speech.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the task of choosing the right answer from options.",
+   "o": [
+    "ein Dialog",
+    "richtig oder falsch",
+    "zuhoren",
+    "multiple choice auf Deutsch"
+   ],
+   "a": 3,
+   "s": "multiple choice auf Deutsch: the task of choosing the right answer from options.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the German greeting used in the evening.",
+   "o": [
+    "Auf Wiedersehen",
+    "Wie heissen Sie?",
+    "Guten Abend",
+    "Guten Tag"
+   ],
+   "a": 2,
+   "s": "Guten Abend: the German greeting used in the evening.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means hearing a dialogue to catch particular details?",
+   "o": [
+    "listening for the main point",
+    "Guten Tag",
+    "listening for specific information",
+    "ein Dialog"
+   ],
+   "a": 2,
+   "s": "listening for specific information: hearing a dialogue to catch particular details.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to introduce oneself”",
+   "o": [
+    "Ich heisse",
+    "Wie heissen Sie?",
+    "sich vorstellen",
+    "Guten Morgen"
+   ],
+   "a": 2,
+   "s": "sich vorstellen: to introduce oneself.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pronunciation of words in speech”",
+   "o": [
+    "die Aussprache",
+    "die Sprechpause",
+    "eine Frage beantworten",
+    "ein Dialog"
+   ],
+   "a": 0,
+   "s": "die Aussprache: the pronunciation of words in speech.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “to listen attentively” describes which of the following?",
+   "o": [
+    "zuhoren",
+    "Guten Tag",
+    "listening for the main point",
+    "listening for specific information"
+   ],
+   "a": 0,
+   "s": "zuhoren: to listen attentively.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “hearing a dialogue to catch particular details”",
+   "o": [
+    "Guten Tag",
+    "ein Dialog",
+    "das Gesprach",
+    "listening for specific information"
+   ],
+   "a": 3,
+   "s": "listening for specific information: hearing a dialogue to catch particular details.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the days of the week” is the definition of",
+   "o": [
+    "die Wochentage",
+    "die Zahlen",
+    "halb acht",
+    "der Montag"
+   ],
+   "a": 0,
+   "s": "die Wochentage: the days of the week.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German letter written as a sharp s?",
+   "o": [
+    "das scharfe S",
+    "ein Dialog",
+    "das Diktat schreiben",
+    "Satzzeichen beim Diktat"
+   ],
+   "a": 0,
+   "s": "das scharfe S: the German letter written as a sharp s.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a conversation between two speakers” describes which of the following?",
+   "o": [
+    "der Sprecher",
+    "ein Dialog",
+    "Guten Tag",
+    "das Gesprach"
+   ],
+   "a": 1,
+   "s": "ein Dialog: a conversation between two speakers.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the exchange of speech between people”",
+   "o": [
+    "der Sprecher",
+    "das Gesprach",
+    "Guten Tag",
+    "listening for specific information"
+   ],
+   "a": 1,
+   "s": "das Gesprach: the exchange of speech between people.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the stress placed on a syllable or word” is the definition of",
+   "o": [
+    "die Kurzantwort",
+    "die Betonung",
+    "freies Sprechen",
+    "die Sprechpause"
+   ],
+   "a": 1,
+   "s": "die Betonung: the stress placed on a syllable or word.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German phrase for my name is?",
+   "o": [
+    "Guten Tag",
+    "Guten Abend",
+    "Ich heisse",
+    "Wie heissen Sie?"
+   ],
+   "a": 2,
+   "s": "Ich heisse: the German phrase for my name is.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“to write a passage as it is dictated” is the definition of",
+   "o": [
+    "ein Dialog",
+    "die Grossschreibung",
+    "Satzzeichen beim Diktat",
+    "das Diktat schreiben"
+   ],
+   "a": 3,
+   "s": "das Diktat schreiben: to write a passage as it is dictated.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stress placed on a syllable or word”",
+   "o": [
+    "die Sprechpause",
+    "ein Dialog",
+    "die Betonung",
+    "freies Sprechen"
+   ],
+   "a": 2,
+   "s": "die Betonung: the stress placed on a syllable or word.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the speaker whose voice is heard” is the definition of",
+   "o": [
+    "ein Dialog",
+    "listening for the main point",
+    "listening for specific information",
+    "der Sprecher"
+   ],
+   "a": 3,
+   "s": "der Sprecher: the speaker whose voice is heard.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German letter written as a sharp s”",
+   "o": [
+    "die Grossschreibung",
+    "das scharfe S",
+    "die Umlaute",
+    "das Diktat schreiben"
+   ],
+   "a": 1,
+   "s": "das scharfe S: the German letter written as a sharp s.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the standard German greeting for the day” describes which of the following?",
+   "o": [
+    "sich vorstellen",
+    "Guten Tag",
+    "Guten Morgen",
+    "Auf Wiedersehen"
+   ],
+   "a": 1,
+   "s": "Guten Tag: the standard German greeting for the day.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means hearing a dialogue to grasp its general sense?",
+   "o": [
+    "listening for the main point",
+    "das Gesprach",
+    "zuhoren",
+    "ein Dialog"
+   ],
+   "a": 0,
+   "s": "listening for the main point: hearing a dialogue to grasp its general sense.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the short answer given in speech” describes which of the following?",
+   "o": [
+    "ein Dialog",
+    "die Betonung",
+    "die Kurzantwort",
+    "die Sprechpause"
+   ],
+   "a": 2,
+   "s": "die Kurzantwort: the short answer given in speech.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an exercise testing what was understood from listening” is the definition of",
+   "o": [
+    "richtig oder falsch",
+    "eine Horverstandnisaufgabe",
+    "Luckentext",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "eine Horverstandnisaufgabe: an exercise testing what was understood from listening.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the polite German question asking a person's name” describes which of the following?",
+   "o": [
+    "Wie heissen Sie?",
+    "Guten Tag",
+    "Guten Abend",
+    "Auf Wiedersehen"
+   ],
+   "a": 0,
+   "s": "Wie heissen Sie?: the polite German question asking a person's name.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the time of day as told on a clock”",
+   "o": [
+    "die Wochentage",
+    "das Datum",
+    "die Zahlen",
+    "die Uhrzeit"
+   ],
+   "a": 3,
+   "s": "die Uhrzeit: the time of day as told on a clock.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the days of the week.",
+   "o": [
+    "die Zahlen",
+    "der Montag",
+    "der Monat",
+    "die Wochentage"
+   ],
+   "a": 3,
+   "s": "die Wochentage: the days of the week.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the writing down of spoken German.",
+   "o": [
+    "eine Horverstandnisaufgabe",
+    "das Diktat",
+    "Luckentext",
+    "zuhoren"
+   ],
+   "a": 1,
+   "s": "das Diktat: the writing down of spoken German.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “hearing a dialogue to catch particular details” describes which of the following?",
+   "o": [
+    "listening for specific information",
+    "listening for the main point",
+    "Guten Tag",
+    "ein Dialog"
+   ],
+   "a": 0,
+   "s": "listening for specific information: hearing a dialogue to catch particular details.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “speaking without a prepared script”",
+   "o": [
+    "die Aussprache",
+    "ein Dialog",
+    "eine Frage beantworten",
+    "freies Sprechen"
+   ],
+   "a": 3,
+   "s": "freies Sprechen: speaking without a prepared script.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the polite German question asking a person's name.",
+   "o": [
+    "Guten Morgen",
+    "Guten Tag",
+    "Wie heissen Sie?",
+    "Ich heisse"
+   ],
+   "a": 2,
+   "s": "Wie heissen Sie?: the polite German question asking a person's name.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a passage with gaps to be filled from what was heard” is the definition of",
+   "o": [
+    "multiple choice auf Deutsch",
+    "das Diktat",
+    "Luckentext",
+    "richtig oder falsch"
+   ],
+   "a": 2,
+   "s": "Luckentext: a passage with gaps to be filled from what was heard.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the writing down of spoken German” is the definition of",
+   "o": [
+    "ein Dialog",
+    "multiple choice auf Deutsch",
+    "zuhoren",
+    "das Diktat"
+   ],
+   "a": 3,
+   "s": "das Diktat: the writing down of spoken German.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an exercise testing what was understood from listening.",
+   "o": [
+    "eine Horverstandnisaufgabe",
+    "Luckentext",
+    "richtig oder falsch",
+    "zuhoren"
+   ],
+   "a": 0,
+   "s": "eine Horverstandnisaufgabe: an exercise testing what was understood from listening.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a passage with gaps to be filled from what was heard?",
+   "o": [
+    "ein Dialog",
+    "Luckentext",
+    "multiple choice auf Deutsch",
+    "richtig oder falsch"
+   ],
+   "a": 1,
+   "s": "Luckentext: a passage with gaps to be filled from what was heard.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the boundary between words in continuous speech?",
+   "o": [
+    "das scharfe S",
+    "die Wortgrenze",
+    "ein Dialog",
+    "die Grossschreibung"
+   ],
+   "a": 1,
+   "s": "die Wortgrenze: the boundary between words in continuous speech.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the capitalisation of German nouns, essential in dictation.",
+   "o": [
+    "ein Dialog",
+    "die Grossschreibung",
+    "Satzzeichen beim Diktat",
+    "das scharfe S"
+   ],
+   "a": 1,
+   "s": "die Grossschreibung: the capitalisation of German nouns, essential in dictation.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "“to introduce oneself” is the definition of",
+   "o": [
+    "sich vorstellen",
+    "Auf Wiedersehen",
+    "Wie heissen Sie?",
+    "Guten Morgen"
+   ],
+   "a": 0,
+   "s": "sich vorstellen: to introduce oneself.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the German farewell meaning until we see each other again” is the definition of",
+   "o": [
+    "sich vorstellen",
+    "Guten Morgen",
+    "Ich heisse",
+    "Auf Wiedersehen"
+   ],
+   "a": 3,
+   "s": "Auf Wiedersehen: the German farewell meaning until we see each other again.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the exchange of speech between people.",
+   "o": [
+    "das Gesprach",
+    "Guten Tag",
+    "listening for the main point",
+    "zuhoren"
+   ],
+   "a": 0,
+   "s": "das Gesprach: the exchange of speech between people.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German greeting used in the morning”",
+   "o": [
+    "Guten Abend",
+    "Guten Morgen",
+    "Auf Wiedersehen",
+    "sich vorstellen"
+   ],
+   "a": 1,
+   "s": "Guten Morgen: the German greeting used in the morning.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the German name for Monday” describes which of the following?",
+   "o": [
+    "die Zahlen",
+    "die Uhrzeit",
+    "die Wochentage",
+    "der Montag"
+   ],
+   "a": 3,
+   "s": "der Montag: the German name for Monday.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the capitalisation of German nouns, essential in dictation?",
+   "o": [
+    "Satzzeichen beim Diktat",
+    "die Wortgrenze",
+    "die Grossschreibung",
+    "die Umlaute"
+   ],
+   "a": 2,
+   "s": "die Grossschreibung: the capitalisation of German nouns, essential in dictation.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means to introduce oneself?",
+   "o": [
+    "sich vorstellen",
+    "Auf Wiedersehen",
+    "Guten Morgen",
+    "Guten Abend"
+   ],
+   "a": 0,
+   "s": "sich vorstellen: to introduce oneself.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means speaking without a prepared script?",
+   "o": [
+    "freies Sprechen",
+    "die Kurzantwort",
+    "die Sprechpause",
+    "die Betonung"
+   ],
+   "a": 0,
+   "s": "freies Sprechen: speaking without a prepared script.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a passage with gaps to be filled from what was heard”",
+   "o": [
+    "zuhoren",
+    "ein Dialog",
+    "das Diktat",
+    "Luckentext"
+   ],
+   "a": 3,
+   "s": "Luckentext: a passage with gaps to be filled from what was heard.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German farewell meaning until we see each other again?",
+   "o": [
+    "Auf Wiedersehen",
+    "Ich heisse",
+    "sich vorstellen",
+    "Guten Tag"
+   ],
+   "a": 0,
+   "s": "Auf Wiedersehen: the German farewell meaning until we see each other again.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a month of the year”",
+   "o": [
+    "der Monat",
+    "die Zahlen",
+    "die Wochentage",
+    "halb acht"
+   ],
+   "a": 0,
+   "s": "der Monat: a month of the year.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to listen attentively”",
+   "o": [
+    "das Gesprach",
+    "zuhoren",
+    "Guten Tag",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "zuhoren: to listen attentively.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as speaking without a prepared script.",
+   "o": [
+    "die Betonung",
+    "freies Sprechen",
+    "eine Frage beantworten",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "freies Sprechen: speaking without a prepared script.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an exercise testing what was understood from listening”",
+   "o": [
+    "multiple choice auf Deutsch",
+    "eine Horverstandnisaufgabe",
+    "ein Dialog",
+    "das Diktat"
+   ],
+   "a": 1,
+   "s": "eine Horverstandnisaufgabe: an exercise testing what was understood from listening.",
+   "t": "Listening comprehension tasks",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the speaker whose voice is heard?",
+   "o": [
+    "listening for the main point",
+    "Guten Tag",
+    "zuhoren",
+    "der Sprecher"
+   ],
+   "a": 3,
+   "s": "der Sprecher: the speaker whose voice is heard.",
+   "t": "Listening to simple German dialogues",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German greeting used in the evening?",
+   "o": [
+    "sich vorstellen",
+    "Ich heisse",
+    "Guten Abend",
+    "Auf Wiedersehen"
+   ],
+   "a": 2,
+   "s": "Guten Abend: the German greeting used in the evening.",
+   "t": "Greetings and introductions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the date expressed in German order of day, month and year.",
+   "o": [
+    "das Datum",
+    "halb acht",
+    "der Montag",
+    "die Uhrzeit"
+   ],
+   "a": 0,
+   "s": "das Datum: the date expressed in German order of day, month and year.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the German letter written as a sharp s” is the definition of",
+   "o": [
+    "die Umlaute",
+    "die Wortgrenze",
+    "ein Dialog",
+    "das scharfe S"
+   ],
+   "a": 3,
+   "s": "das scharfe S: the German letter written as a sharp s.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the pronunciation of words in speech.",
+   "o": [
+    "ein Dialog",
+    "die Aussprache",
+    "die Sprechpause",
+    "die Kurzantwort"
+   ],
+   "a": 1,
+   "s": "die Aussprache: the pronunciation of words in speech.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to answer a question aloud”",
+   "o": [
+    "eine Frage beantworten",
+    "freies Sprechen",
+    "die Betonung",
+    "ein Dialog"
+   ],
+   "a": 0,
+   "s": "eine Frage beantworten: to answer a question aloud.",
+   "t": "Responding orally to questions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the boundary between words in continuous speech”",
+   "o": [
+    "Satzzeichen beim Diktat",
+    "die Wortgrenze",
+    "die Umlaute",
+    "ein Dialog"
+   ],
+   "a": 1,
+   "s": "die Wortgrenze: the boundary between words in continuous speech.",
+   "t": "Dictation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German way of saying half past seven?",
+   "o": [
+    "der Monat",
+    "die Wochentage",
+    "halb acht",
+    "die Zahlen"
+   ],
+   "a": 2,
+   "s": "halb acht: the German way of saying half past seven.",
+   "t": "Numbers, days and dates",
+   "d": "very difficult"
+  }
+ ]
+}
