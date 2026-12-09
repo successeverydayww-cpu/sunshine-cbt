@@ -1,0 +1,3973 @@
+{
+ "code": "GER 105",
+ "title": "Speech and Conversation I",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Everyday conversation in German",
+  "Shopping and market talk",
+  "Travel and transport expressions",
+  "Expressing likes and dislikes",
+  "Role play and pair work",
+  "Pronunciation and intonation practice"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines das Wechselgeld.",
+   "o": [
+    "the bill presented for payment",
+    "the German question asking the price",
+    "to pay in cash",
+    "the change given back after payment"
+   ],
+   "a": 3,
+   "s": "das Wechselgeld: the change given back after payment. The other options describe Was kostet das?, bar bezahlen, die Rechnung.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "bar bezahlen, as used in engineering drawing, means",
+   "o": [
+    "the change given back after payment",
+    "the polite German phrase for I would like",
+    "to pay in cash",
+    "the market where goods are sold"
+   ],
+   "a": 2,
+   "s": "bar bezahlen: to pay in cash. The other options describe Ich mochte, der Markt, das Wechselgeld.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "das gefallt mir is best described as",
+   "o": [
+    "the German adverb meaning gladly, used to show preference",
+    "everyday life and routine",
+    "the phrase meaning that pleases me",
+    "the German phrase for I like"
+   ],
+   "a": 2,
+   "s": "das gefallt mir: the phrase meaning that pleases me. The other options describe gern, der Alltag, Ich mag.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Entschuldigung.",
+   "o": [
+    "the German word for excuse me or apology",
+    "the German expression of many thanks",
+    "the German question asking the price",
+    "everyday life and routine"
+   ],
+   "a": 0,
+   "s": "Entschuldigung: the German word for excuse me or apology. The other options describe Vielen Dank, Was kostet das?, der Alltag.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "gern, as used in engineering drawing, means",
+   "o": [
+    "the German phrase for I like",
+    "the comparative meaning rather or preferably",
+    "the German adverb meaning gladly, used to show preference",
+    "the phrase meaning that pleases me"
+   ],
+   "a": 2,
+   "s": "gern: the German adverb meaning gladly, used to show preference. The other options describe das gefallt mir, lieber, Ich mag.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Expressing likes and dislikes, Ich interessiere mich fur refers to",
+   "o": [
+    "the phrase meaning I am interested in",
+    "the German phrase for I like",
+    "everyday life and routine",
+    "the German adverb meaning gladly, used to show preference"
+   ],
+   "a": 0,
+   "s": "Ich interessiere mich fur: the phrase meaning I am interested in. The other options describe Ich mag, der Alltag, gern.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Pronunciation and intonation practice, der Umlaut refers to",
+   "o": [
+    "the voiced s sound at the start of a German word",
+    "the vowel with two dots, whose sound must be practised",
+    "the melody of pitch across a sentence",
+    "to practise pronunciation"
+   ],
+   "a": 1,
+   "s": "der Umlaut: the vowel with two dots, whose sound must be practised. The other options describe das stimmhafte s, die Aussprache uben, die Satzmelodie.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines das stimmhafte s.",
+   "o": [
+    "the glottal catch heard before a German vowel at the start of a word",
+    "to practise pronunciation",
+    "the voiced s sound at the start of a German word",
+    "the speed of speaking"
+   ],
+   "a": 2,
+   "s": "das stimmhafte s: the voiced s sound at the start of a German word. The other options describe die Aussprache uben, das Sprechtempo, der Knacklaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "der Alltag is best described as",
+   "o": [
+    "the polite German question asking how someone is",
+    "the reply that one is well",
+    "everyday life and routine",
+    "the German question asking the price"
+   ],
+   "a": 2,
+   "s": "der Alltag: everyday life and routine. The other options describe Wie geht es Ihnen?, Es geht mir gut, Was kostet das?.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes das gefallt mir?",
+   "o": [
+    "the phrase meaning that pleases me",
+    "the German adverb meaning gladly, used to show preference",
+    "the phrase meaning I am interested in",
+    "the German phrase for I like"
+   ],
+   "a": 0,
+   "s": "das gefallt mir: the phrase meaning that pleases me. The other options describe Ich interessiere mich fur, Ich mag, gern.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes der Markt?",
+   "o": [
+    "the change given back after payment",
+    "the German question asking the price",
+    "a shop or place of business",
+    "the market where goods are sold"
+   ],
+   "a": 3,
+   "s": "der Markt: the market where goods are sold. The other options describe Was kostet das?, das Geschaft, das Wechselgeld.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Ich mag.",
+   "o": [
+    "the German phrase for I like",
+    "the German phrase for I do not like",
+    "the comparative meaning rather or preferably",
+    "the German adverb meaning gladly, used to show preference"
+   ],
+   "a": 0,
+   "s": "Ich mag: the German phrase for I like. The other options describe Ich mag nicht, lieber, gern.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines die Satzmelodie.",
+   "o": [
+    "the speed of speaking",
+    "the stress placed at the end of a phrase",
+    "to practise pronunciation",
+    "the melody of pitch across a sentence"
+   ],
+   "a": 3,
+   "s": "die Satzmelodie: the melody of pitch across a sentence. The other options describe die Aussprache uben, die Endbetonung, das Sprechtempo.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Travel and transport expressions, der Bahnhof refers to",
+   "o": [
+    "the railway station",
+    "the departure of a vehicle",
+    "to change from one vehicle to another",
+    "the ticket for a journey"
+   ],
+   "a": 0,
+   "s": "der Bahnhof: the railway station. The other options describe die Fahrkarte, umsteigen, die Abfahrt.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Everyday conversation in German, Vielen Dank refers to",
+   "o": [
+    "the German expression of many thanks",
+    "the polite German question asking how someone is",
+    "everyday life and routine",
+    "the reply that one is well"
+   ],
+   "a": 0,
+   "s": "Vielen Dank: the German expression of many thanks. The other options describe Wie geht es Ihnen?, der Alltag, Es geht mir gut.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Ich mag nicht is best described as",
+   "o": [
+    "the phrase meaning that pleases me",
+    "the German phrase for I do not like",
+    "the German phrase for I like",
+    "everyday life and routine"
+   ],
+   "a": 1,
+   "s": "Ich mag nicht: the German phrase for I do not like. The other options describe das gefallt mir, der Alltag, Ich mag.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Role play and pair work, die Situation refers to",
+   "o": [
+    "everyday life and routine",
+    "work done in pairs",
+    "the setting and circumstances given for a role play",
+    "the task set for the pair to complete"
+   ],
+   "a": 2,
+   "s": "die Situation: the setting and circumstances given for a role play. The other options describe der Alltag, die Aufgabe, die Partnerarbeit.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Was kostet das??",
+   "o": [
+    "the change given back after payment",
+    "the market where goods are sold",
+    "the German question asking the price",
+    "the bill presented for payment"
+   ],
+   "a": 2,
+   "s": "Was kostet das?: the German question asking the price. The other options describe die Rechnung, das Wechselgeld, der Markt.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Ich mag nicht?",
+   "o": [
+    "the German phrase for I do not like",
+    "the phrase meaning that pleases me",
+    "the German phrase for I like",
+    "the phrase meaning I am interested in"
+   ],
+   "a": 0,
+   "s": "Ich mag nicht: the German phrase for I do not like. The other options describe das gefallt mir, Ich mag, Ich interessiere mich fur.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes der Flughafen?",
+   "o": [
+    "the railway station",
+    "the departure of a vehicle",
+    "the airport",
+    "the ticket for a journey"
+   ],
+   "a": 2,
+   "s": "der Flughafen: the airport. The other options describe der Bahnhof, die Abfahrt, die Fahrkarte.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains der Flughafen.",
+   "o": [
+    "to change from one vehicle to another",
+    "the railway station",
+    "the airport",
+    "the ticket for a journey"
+   ],
+   "a": 2,
+   "s": "der Flughafen: the airport. The other options describe umsteigen, der Bahnhof, die Fahrkarte.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "Es geht mir gut, as used in engineering drawing, means",
+   "o": [
+    "the German expression of many thanks",
+    "the reply that one is well",
+    "the polite German question asking how someone is",
+    "everyday life and routine"
+   ],
+   "a": 1,
+   "s": "Es geht mir gut: the reply that one is well. The other options describe der Alltag, Wie geht es Ihnen?, Vielen Dank.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Es geht mir gut is best described as",
+   "o": [
+    "the German question asking the price",
+    "the German word for excuse me or apology",
+    "the reply that one is well",
+    "the language used in ordinary daily talk"
+   ],
+   "a": 2,
+   "s": "Es geht mir gut: the reply that one is well. The other options describe Was kostet das?, Entschuldigung, die Alltagssprache.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "das Wechselgeld, as used in engineering drawing, means",
+   "o": [
+    "the bill presented for payment",
+    "to pay in cash",
+    "the polite German phrase for I would like",
+    "the change given back after payment"
+   ],
+   "a": 3,
+   "s": "das Wechselgeld: the change given back after payment. The other options describe bar bezahlen, Ich mochte, die Rechnung.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Everyday conversation in German, der Alltag refers to",
+   "o": [
+    "the polite German question asking how someone is",
+    "the reply that one is well",
+    "the German expression of many thanks",
+    "everyday life and routine"
+   ],
+   "a": 3,
+   "s": "der Alltag: everyday life and routine. The other options describe Vielen Dank, Es geht mir gut, Wie geht es Ihnen?.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines die Aufgabe.",
+   "o": [
+    "the acting out of a situation in pairs or groups",
+    "the task set for the pair to complete",
+    "the setting and circumstances given for a role play",
+    "work done in pairs"
+   ],
+   "a": 1,
+   "s": "die Aufgabe: the task set for the pair to complete. The other options describe die Partnerarbeit, die Situation, das Rollenspiel.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "Wann fahrt der Zug ab?, as used in engineering drawing, means",
+   "o": [
+    "the airport",
+    "to change from one vehicle to another",
+    "the ticket for a journey",
+    "the question asking when the train departs"
+   ],
+   "a": 3,
+   "s": "Wann fahrt der Zug ab?: the question asking when the train departs. The other options describe umsteigen, der Flughafen, die Fahrkarte.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes das Rollenspiel?",
+   "o": [
+    "the setting and circumstances given for a role play",
+    "the task set for the pair to complete",
+    "work done in pairs",
+    "the acting out of a situation in pairs or groups"
+   ],
+   "a": 3,
+   "s": "das Rollenspiel: the acting out of a situation in pairs or groups. The other options describe die Aufgabe, die Situation, die Partnerarbeit.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "die Satzmelodie, as used in engineering drawing, means",
+   "o": [
+    "the stress placed at the end of a phrase",
+    "the melody of pitch across a sentence",
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the speed of speaking"
+   ],
+   "a": 1,
+   "s": "die Satzmelodie: the melody of pitch across a sentence. The other options describe das Sprechtempo, der Knacklaut, die Endbetonung.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "das Sprechtempo is best described as",
+   "o": [
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the stress placed at the end of a phrase",
+    "the speed of speaking",
+    "the voiced s sound at the start of a German word"
+   ],
+   "a": 2,
+   "s": "das Sprechtempo: the speed of speaking. The other options describe die Endbetonung, das stimmhafte s, der Knacklaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "der Bahnhof, as used in engineering drawing, means",
+   "o": [
+    "the railway station",
+    "the ticket for a journey",
+    "the question asking when the train departs",
+    "to change from one vehicle to another"
+   ],
+   "a": 0,
+   "s": "der Bahnhof: the railway station. The other options describe umsteigen, die Fahrkarte, Wann fahrt der Zug ab?.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Expressing likes and dislikes, Ich mag nicht refers to",
+   "o": [
+    "everyday life and routine",
+    "the German adverb meaning gladly, used to show preference",
+    "the phrase meaning that pleases me",
+    "the German phrase for I do not like"
+   ],
+   "a": 3,
+   "s": "Ich mag nicht: the German phrase for I do not like. The other options describe das gefallt mir, der Alltag, gern.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Ich mag.",
+   "o": [
+    "the phrase meaning I am interested in",
+    "the German phrase for I like",
+    "the German phrase for I do not like",
+    "the German adverb meaning gladly, used to show preference"
+   ],
+   "a": 1,
+   "s": "Ich mag: the German phrase for I like. The other options describe gern, Ich mag nicht, Ich interessiere mich fur.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "die Aufgabe is best described as",
+   "o": [
+    "the setting and circumstances given for a role play",
+    "everyday life and routine",
+    "the task set for the pair to complete",
+    "work done in pairs"
+   ],
+   "a": 2,
+   "s": "die Aufgabe: the task set for the pair to complete. The other options describe die Partnerarbeit, die Situation, der Alltag.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains der Knacklaut.",
+   "o": [
+    "the melody of pitch across a sentence",
+    "to practise pronunciation",
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the speed of speaking"
+   ],
+   "a": 2,
+   "s": "der Knacklaut: the glottal catch heard before a German vowel at the start of a word. The other options describe die Satzmelodie, das Sprechtempo, die Aussprache uben.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "das gefallt mir, as used in engineering drawing, means",
+   "o": [
+    "the German phrase for I like",
+    "the phrase meaning I am interested in",
+    "the phrase meaning that pleases me",
+    "everyday life and routine"
+   ],
+   "a": 2,
+   "s": "das gefallt mir: the phrase meaning that pleases me. The other options describe der Alltag, Ich mag, Ich interessiere mich fur.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "das Geschaft is best described as",
+   "o": [
+    "the polite German phrase for I would like",
+    "the German question asking the price",
+    "a shop or place of business",
+    "the change given back after payment"
+   ],
+   "a": 2,
+   "s": "das Geschaft: a shop or place of business. The other options describe Was kostet das?, Ich mochte, das Wechselgeld.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Ruckmeldung geben.",
+   "o": [
+    "to give feedback on a partner's performance",
+    "work done in pairs",
+    "the polite German question asking how someone is",
+    "the task set for the pair to complete"
+   ],
+   "a": 0,
+   "s": "Ruckmeldung geben: to give feedback on a partner's performance. The other options describe die Aufgabe, die Partnerarbeit, Wie geht es Ihnen?.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "die Endbetonung, as used in engineering drawing, means",
+   "o": [
+    "the speed of speaking",
+    "to practise pronunciation",
+    "the stress placed at the end of a phrase",
+    "the glottal catch heard before a German vowel at the start of a word"
+   ],
+   "a": 2,
+   "s": "die Endbetonung: the stress placed at the end of a phrase. The other options describe das Sprechtempo, die Aussprache uben, der Knacklaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes die Endbetonung?",
+   "o": [
+    "the glottal catch heard before a German vowel at the start of a word",
+    "to practise pronunciation",
+    "the melody of pitch across a sentence",
+    "the stress placed at the end of a phrase"
+   ],
+   "a": 3,
+   "s": "die Endbetonung: the stress placed at the end of a phrase. The other options describe der Knacklaut, die Aussprache uben, die Satzmelodie.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains Ich mochte.",
+   "o": [
+    "the change given back after payment",
+    "a shop or place of business",
+    "the market where goods are sold",
+    "the polite German phrase for I would like"
+   ],
+   "a": 3,
+   "s": "Ich mochte: the polite German phrase for I would like. The other options describe das Geschaft, der Markt, das Wechselgeld.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "Entschuldigung is best described as",
+   "o": [
+    "the German question asking the price",
+    "the polite German question asking how someone is",
+    "the German word for excuse me or apology",
+    "the language used in ordinary daily talk"
+   ],
+   "a": 2,
+   "s": "Entschuldigung: the German word for excuse me or apology. The other options describe Wie geht es Ihnen?, die Alltagssprache, Was kostet das?.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes die Partnerarbeit?",
+   "o": [
+    "the acting out of a situation in pairs or groups",
+    "the polite German question asking how someone is",
+    "work done in pairs",
+    "the task set for the pair to complete"
+   ],
+   "a": 2,
+   "s": "die Partnerarbeit: work done in pairs. The other options describe das Rollenspiel, Wie geht es Ihnen?, die Aufgabe.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Pronunciation and intonation practice, das Sprechtempo refers to",
+   "o": [
+    "the speed of speaking",
+    "the melody of pitch across a sentence",
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the stress placed at the end of a phrase"
+   ],
+   "a": 0,
+   "s": "das Sprechtempo: the speed of speaking. The other options describe der Knacklaut, die Satzmelodie, die Endbetonung.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Es geht mir gut.",
+   "o": [
+    "the polite German question asking how someone is",
+    "the reply that one is well",
+    "everyday life and routine",
+    "the German word for excuse me or apology"
+   ],
+   "a": 1,
+   "s": "Es geht mir gut: the reply that one is well. The other options describe der Alltag, Entschuldigung, Wie geht es Ihnen?.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Entschuldigung, as used in engineering drawing, means",
+   "o": [
+    "the German question asking the price",
+    "the German word for excuse me or apology",
+    "everyday life and routine",
+    "the German expression of many thanks"
+   ],
+   "a": 1,
+   "s": "Entschuldigung: the German word for excuse me or apology. The other options describe Was kostet das?, der Alltag, Vielen Dank.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "das stimmhafte s is best described as",
+   "o": [
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the voiced s sound at the start of a German word",
+    "the vowel with two dots, whose sound must be practised",
+    "to practise pronunciation"
+   ],
+   "a": 1,
+   "s": "das stimmhafte s: the voiced s sound at the start of a German word. The other options describe der Knacklaut, die Aussprache uben, der Umlaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Pronunciation and intonation practice, die Aussprache uben refers to",
+   "o": [
+    "the voiced s sound at the start of a German word",
+    "to practise pronunciation",
+    "the vowel with two dots, whose sound must be practised",
+    "the glottal catch heard before a German vowel at the start of a word"
+   ],
+   "a": 1,
+   "s": "die Aussprache uben: to practise pronunciation. The other options describe das stimmhafte s, der Umlaut, der Knacklaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "die Verspatung is best described as",
+   "o": [
+    "the ticket for a journey",
+    "the airport",
+    "the departure of a vehicle",
+    "the delay of a service"
+   ],
+   "a": 3,
+   "s": "die Verspatung: the delay of a service. The other options describe die Abfahrt, die Fahrkarte, der Flughafen.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Everyday conversation in German, die Alltagssprache refers to",
+   "o": [
+    "the language used in ordinary daily talk",
+    "everyday life and routine",
+    "the German question asking the price",
+    "the polite German question asking how someone is"
+   ],
+   "a": 0,
+   "s": "die Alltagssprache: the language used in ordinary daily talk. The other options describe der Alltag, Wie geht es Ihnen?, Was kostet das?.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "bar bezahlen is best described as",
+   "o": [
+    "the polite German phrase for I would like",
+    "to pay in cash",
+    "the German question asking the price",
+    "the bill presented for payment"
+   ],
+   "a": 1,
+   "s": "bar bezahlen: to pay in cash. The other options describe Was kostet das?, Ich mochte, die Rechnung.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains gern.",
+   "o": [
+    "the German phrase for I do not like",
+    "the phrase meaning I am interested in",
+    "the phrase meaning that pleases me",
+    "the German adverb meaning gladly, used to show preference"
+   ],
+   "a": 3,
+   "s": "gern: the German adverb meaning gladly, used to show preference. The other options describe das gefallt mir, Ich mag nicht, Ich interessiere mich fur.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "der Alltag, as used in engineering drawing, means",
+   "o": [
+    "the reply that one is well",
+    "the German expression of many thanks",
+    "everyday life and routine",
+    "the polite German question asking how someone is"
+   ],
+   "a": 2,
+   "s": "der Alltag: everyday life and routine. The other options describe Es geht mir gut, Vielen Dank, Wie geht es Ihnen?.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "die Fahrkarte is best described as",
+   "o": [
+    "the ticket for a journey",
+    "to change from one vehicle to another",
+    "the question asking when the train departs",
+    "the departure of a vehicle"
+   ],
+   "a": 0,
+   "s": "die Fahrkarte: the ticket for a journey. The other options describe Wann fahrt der Zug ab?, umsteigen, die Abfahrt.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "Wann fahrt der Zug ab? is best described as",
+   "o": [
+    "the airport",
+    "the question asking when the train departs",
+    "the departure of a vehicle",
+    "to change from one vehicle to another"
+   ],
+   "a": 1,
+   "s": "Wann fahrt der Zug ab?: the question asking when the train departs. The other options describe umsteigen, der Flughafen, die Abfahrt.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "die Alltagssprache, as used in engineering drawing, means",
+   "o": [
+    "the language used in ordinary daily talk",
+    "everyday life and routine",
+    "the polite German question asking how someone is",
+    "the German word for excuse me or apology"
+   ],
+   "a": 0,
+   "s": "die Alltagssprache: the language used in ordinary daily talk. The other options describe Entschuldigung, Wie geht es Ihnen?, der Alltag.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Role play and pair work, Ruckmeldung geben refers to",
+   "o": [
+    "the setting and circumstances given for a role play",
+    "to give feedback on a partner's performance",
+    "the polite German question asking how someone is",
+    "the acting out of a situation in pairs or groups"
+   ],
+   "a": 1,
+   "s": "Ruckmeldung geben: to give feedback on a partner's performance. The other options describe Wie geht es Ihnen?, die Situation, das Rollenspiel.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes das Geschaft?",
+   "o": [
+    "the change given back after payment",
+    "the polite German phrase for I would like",
+    "the German question asking the price",
+    "a shop or place of business"
+   ],
+   "a": 3,
+   "s": "das Geschaft: a shop or place of business. The other options describe das Wechselgeld, Was kostet das?, Ich mochte.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines die Endbetonung.",
+   "o": [
+    "the vowel with two dots, whose sound must be practised",
+    "the stress placed at the end of a phrase",
+    "the glottal catch heard before a German vowel at the start of a word",
+    "to practise pronunciation"
+   ],
+   "a": 1,
+   "s": "die Endbetonung: the stress placed at the end of a phrase. The other options describe die Aussprache uben, der Umlaut, der Knacklaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes das Sprechtempo?",
+   "o": [
+    "the speed of speaking",
+    "the stress placed at the end of a phrase",
+    "the vowel with two dots, whose sound must be practised",
+    "to practise pronunciation"
+   ],
+   "a": 0,
+   "s": "das Sprechtempo: the speed of speaking. The other options describe die Endbetonung, die Aussprache uben, der Umlaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes die Situation?",
+   "o": [
+    "work done in pairs",
+    "the acting out of a situation in pairs or groups",
+    "to give feedback on a partner's performance",
+    "the setting and circumstances given for a role play"
+   ],
+   "a": 3,
+   "s": "die Situation: the setting and circumstances given for a role play. The other options describe Ruckmeldung geben, die Partnerarbeit, das Rollenspiel.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains die Partnerarbeit.",
+   "o": [
+    "everyday life and routine",
+    "the setting and circumstances given for a role play",
+    "work done in pairs",
+    "the acting out of a situation in pairs or groups"
+   ],
+   "a": 2,
+   "s": "die Partnerarbeit: work done in pairs. The other options describe das Rollenspiel, die Situation, der Alltag.",
+   "t": "Role play and pair work",
+   "d": "simple"
+  },
+  {
+   "q": "der Bahnhof is best described as",
+   "o": [
+    "the railway station",
+    "the airport",
+    "the departure of a vehicle",
+    "the delay of a service"
+   ],
+   "a": 0,
+   "s": "der Bahnhof: the railway station. The other options describe der Flughafen, die Verspatung, die Abfahrt.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes Wie geht es Ihnen??",
+   "o": [
+    "everyday life and routine",
+    "the German word for excuse me or apology",
+    "the German question asking the price",
+    "the polite German question asking how someone is"
+   ],
+   "a": 3,
+   "s": "Wie geht es Ihnen?: the polite German question asking how someone is. The other options describe Entschuldigung, Was kostet das?, der Alltag.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Shopping and market talk, Ich mochte refers to",
+   "o": [
+    "the market where goods are sold",
+    "a shop or place of business",
+    "the change given back after payment",
+    "the polite German phrase for I would like"
+   ],
+   "a": 3,
+   "s": "Ich mochte: the polite German phrase for I would like. The other options describe der Markt, das Wechselgeld, das Geschaft.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Travel and transport expressions, Wann fahrt der Zug ab? refers to",
+   "o": [
+    "the question asking when the train departs",
+    "the departure of a vehicle",
+    "the ticket for a journey",
+    "the railway station"
+   ],
+   "a": 0,
+   "s": "Wann fahrt der Zug ab?: the question asking when the train departs. The other options describe die Abfahrt, die Fahrkarte, der Bahnhof.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Ich interessiere mich fur.",
+   "o": [
+    "the German phrase for I do not like",
+    "everyday life and routine",
+    "the German phrase for I like",
+    "the phrase meaning I am interested in"
+   ],
+   "a": 3,
+   "s": "Ich interessiere mich fur: the phrase meaning I am interested in. The other options describe Ich mag nicht, der Alltag, Ich mag.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "umsteigen, as used in engineering drawing, means",
+   "o": [
+    "the question asking when the train departs",
+    "to change from one vehicle to another",
+    "the delay of a service",
+    "the railway station"
+   ],
+   "a": 1,
+   "s": "umsteigen: to change from one vehicle to another. The other options describe der Bahnhof, die Verspatung, Wann fahrt der Zug ab?.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "Vielen Dank, as used in engineering drawing, means",
+   "o": [
+    "the polite German question asking how someone is",
+    "the German question asking the price",
+    "the German word for excuse me or apology",
+    "the German expression of many thanks"
+   ],
+   "a": 3,
+   "s": "Vielen Dank: the German expression of many thanks. The other options describe Entschuldigung, Wie geht es Ihnen?, Was kostet das?.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "umsteigen is best described as",
+   "o": [
+    "the delay of a service",
+    "to change from one vehicle to another",
+    "the departure of a vehicle",
+    "the question asking when the train departs"
+   ],
+   "a": 1,
+   "s": "umsteigen: to change from one vehicle to another. The other options describe die Abfahrt, Wann fahrt der Zug ab?, die Verspatung.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "der Knacklaut, as used in engineering drawing, means",
+   "o": [
+    "the speed of speaking",
+    "the vowel with two dots, whose sound must be practised",
+    "the stress placed at the end of a phrase",
+    "the glottal catch heard before a German vowel at the start of a word"
+   ],
+   "a": 3,
+   "s": "der Knacklaut: the glottal catch heard before a German vowel at the start of a word. The other options describe der Umlaut, das Sprechtempo, die Endbetonung.",
+   "t": "Pronunciation and intonation practice",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes lieber?",
+   "o": [
+    "the phrase meaning that pleases me",
+    "the phrase meaning I am interested in",
+    "the comparative meaning rather or preferably",
+    "the German phrase for I like"
+   ],
+   "a": 2,
+   "s": "lieber: the comparative meaning rather or preferably. The other options describe Ich mag, Ich interessiere mich fur, das gefallt mir.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines lieber.",
+   "o": [
+    "the comparative meaning rather or preferably",
+    "the German phrase for I like",
+    "the German phrase for I do not like",
+    "the phrase meaning I am interested in"
+   ],
+   "a": 0,
+   "s": "lieber: the comparative meaning rather or preferably. The other options describe Ich interessiere mich fur, Ich mag, Ich mag nicht.",
+   "t": "Expressing likes and dislikes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Was kostet das?.",
+   "o": [
+    "the market where goods are sold",
+    "the polite German phrase for I would like",
+    "the German question asking the price",
+    "the change given back after payment"
+   ],
+   "a": 2,
+   "s": "Was kostet das?: the German question asking the price. The other options describe der Markt, Ich mochte, das Wechselgeld.",
+   "t": "Shopping and market talk",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains die Fahrkarte.",
+   "o": [
+    "the airport",
+    "the question asking when the train departs",
+    "the ticket for a journey",
+    "the departure of a vehicle"
+   ],
+   "a": 2,
+   "s": "die Fahrkarte: the ticket for a journey. The other options describe die Abfahrt, der Flughafen, Wann fahrt der Zug ab?.",
+   "t": "Travel and transport expressions",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines die Alltagssprache.",
+   "o": [
+    "the language used in ordinary daily talk",
+    "the German word for excuse me or apology",
+    "everyday life and routine",
+    "the German expression of many thanks"
+   ],
+   "a": 0,
+   "s": "die Alltagssprache: the language used in ordinary daily talk. The other options describe der Alltag, Entschuldigung, Vielen Dank.",
+   "t": "Everyday conversation in German",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines Ruckmeldung geben.",
+   "o": [
+    "the task set for the pair to complete",
+    "to give feedback on a partner's performance",
+    "the polite German question asking how someone is",
+    "the acting out of a situation in pairs or groups"
+   ],
+   "a": 1,
+   "s": "Ruckmeldung geben: to give feedback on a partner's performance. The other options describe die Aufgabe, Wie geht es Ihnen?, das Rollenspiel.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines der Markt.",
+   "o": [
+    "the German question asking the price",
+    "the bill presented for payment",
+    "a shop or place of business",
+    "the market where goods are sold"
+   ],
+   "a": 3,
+   "s": "der Markt: the market where goods are sold. The other options describe die Rechnung, das Geschaft, Was kostet das?.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Travel and transport expressions, der Flughafen refers to",
+   "o": [
+    "the ticket for a journey",
+    "the airport",
+    "the departure of a vehicle",
+    "to change from one vehicle to another"
+   ],
+   "a": 1,
+   "s": "der Flughafen: the airport. The other options describe die Fahrkarte, umsteigen, die Abfahrt.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Shopping and market talk, Was kostet das? refers to",
+   "o": [
+    "the German question asking the price",
+    "a shop or place of business",
+    "the polite German phrase for I would like",
+    "the market where goods are sold"
+   ],
+   "a": 0,
+   "s": "Was kostet das?: the German question asking the price. The other options describe der Markt, Ich mochte, das Geschaft.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes die Aussprache uben?",
+   "o": [
+    "to practise pronunciation",
+    "the melody of pitch across a sentence",
+    "the vowel with two dots, whose sound must be practised",
+    "the speed of speaking"
+   ],
+   "a": 0,
+   "s": "die Aussprache uben: to practise pronunciation. The other options describe das Sprechtempo, die Satzmelodie, der Umlaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Ich mag?",
+   "o": [
+    "everyday life and routine",
+    "the phrase meaning I am interested in",
+    "the German phrase for I like",
+    "the German phrase for I do not like"
+   ],
+   "a": 2,
+   "s": "Ich mag: the German phrase for I like. The other options describe der Alltag, Ich mag nicht, Ich interessiere mich fur.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Travel and transport expressions, umsteigen refers to",
+   "o": [
+    "the airport",
+    "the ticket for a journey",
+    "to change from one vehicle to another",
+    "the railway station"
+   ],
+   "a": 2,
+   "s": "umsteigen: to change from one vehicle to another. The other options describe die Fahrkarte, der Flughafen, der Bahnhof.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Pronunciation and intonation practice, das stimmhafte s refers to",
+   "o": [
+    "the voiced s sound at the start of a German word",
+    "the stress placed at the end of a phrase",
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the melody of pitch across a sentence"
+   ],
+   "a": 0,
+   "s": "das stimmhafte s: the voiced s sound at the start of a German word. The other options describe der Knacklaut, die Satzmelodie, die Endbetonung.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines die Abfahrt.",
+   "o": [
+    "the question asking when the train departs",
+    "the delay of a service",
+    "the departure of a vehicle",
+    "the railway station"
+   ],
+   "a": 2,
+   "s": "die Abfahrt: the departure of a vehicle. The other options describe der Bahnhof, Wann fahrt der Zug ab?, die Verspatung.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes die Verspatung?",
+   "o": [
+    "to change from one vehicle to another",
+    "the railway station",
+    "the ticket for a journey",
+    "the delay of a service"
+   ],
+   "a": 3,
+   "s": "die Verspatung: the delay of a service. The other options describe der Bahnhof, die Fahrkarte, umsteigen.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains bar bezahlen.",
+   "o": [
+    "a shop or place of business",
+    "the polite German phrase for I would like",
+    "to pay in cash",
+    "the bill presented for payment"
+   ],
+   "a": 2,
+   "s": "bar bezahlen: to pay in cash. The other options describe das Geschaft, Ich mochte, die Rechnung.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "das Rollenspiel, as used in engineering drawing, means",
+   "o": [
+    "everyday life and routine",
+    "the setting and circumstances given for a role play",
+    "the acting out of a situation in pairs or groups",
+    "the polite German question asking how someone is"
+   ],
+   "a": 2,
+   "s": "das Rollenspiel: the acting out of a situation in pairs or groups. The other options describe die Situation, Wie geht es Ihnen?, der Alltag.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains das Rollenspiel.",
+   "o": [
+    "the acting out of a situation in pairs or groups",
+    "the task set for the pair to complete",
+    "everyday life and routine",
+    "the setting and circumstances given for a role play"
+   ],
+   "a": 0,
+   "s": "das Rollenspiel: the acting out of a situation in pairs or groups. The other options describe die Aufgabe, der Alltag, die Situation.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "der Markt, as used in engineering drawing, means",
+   "o": [
+    "the market where goods are sold",
+    "the polite German phrase for I would like",
+    "the change given back after payment",
+    "a shop or place of business"
+   ],
+   "a": 0,
+   "s": "der Markt: the market where goods are sold. The other options describe das Geschaft, Ich mochte, das Wechselgeld.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Shopping and market talk, die Rechnung refers to",
+   "o": [
+    "the change given back after payment",
+    "a shop or place of business",
+    "to pay in cash",
+    "the bill presented for payment"
+   ],
+   "a": 3,
+   "s": "die Rechnung: the bill presented for payment. The other options describe bar bezahlen, das Wechselgeld, das Geschaft.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Expressing likes and dislikes, lieber refers to",
+   "o": [
+    "the comparative meaning rather or preferably",
+    "the German phrase for I do not like",
+    "the German phrase for I like",
+    "everyday life and routine"
+   ],
+   "a": 0,
+   "s": "lieber: the comparative meaning rather or preferably. The other options describe Ich mag nicht, der Alltag, Ich mag.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Travel and transport expressions, die Verspatung refers to",
+   "o": [
+    "the ticket for a journey",
+    "the delay of a service",
+    "the departure of a vehicle",
+    "the railway station"
+   ],
+   "a": 1,
+   "s": "die Verspatung: the delay of a service. The other options describe die Fahrkarte, die Abfahrt, der Bahnhof.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Vielen Dank.",
+   "o": [
+    "everyday life and routine",
+    "the polite German question asking how someone is",
+    "the German expression of many thanks",
+    "the German word for excuse me or apology"
+   ],
+   "a": 2,
+   "s": "Vielen Dank: the German expression of many thanks. The other options describe Entschuldigung, der Alltag, Wie geht es Ihnen?.",
+   "t": "Everyday conversation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes die Rechnung?",
+   "o": [
+    "the German question asking the price",
+    "the market where goods are sold",
+    "the polite German phrase for I would like",
+    "the bill presented for payment"
+   ],
+   "a": 3,
+   "s": "die Rechnung: the bill presented for payment. The other options describe Was kostet das?, Ich mochte, der Markt.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains Wie geht es Ihnen?.",
+   "o": [
+    "the language used in ordinary daily talk",
+    "the German question asking the price",
+    "the polite German question asking how someone is",
+    "the German word for excuse me or apology"
+   ],
+   "a": 2,
+   "s": "Wie geht es Ihnen?: the polite German question asking how someone is. The other options describe die Alltagssprache, Was kostet das?, Entschuldigung.",
+   "t": "Everyday conversation in German",
+   "d": "medium"
+  },
+  {
+   "q": "die Fahrkarte, as used in engineering drawing, means",
+   "o": [
+    "the departure of a vehicle",
+    "the airport",
+    "to change from one vehicle to another",
+    "the ticket for a journey"
+   ],
+   "a": 3,
+   "s": "die Fahrkarte: the ticket for a journey. The other options describe umsteigen, der Flughafen, die Abfahrt.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "die Abfahrt, as used in engineering drawing, means",
+   "o": [
+    "to change from one vehicle to another",
+    "the departure of a vehicle",
+    "the question asking when the train departs",
+    "the airport"
+   ],
+   "a": 1,
+   "s": "die Abfahrt: the departure of a vehicle. The other options describe der Flughafen, umsteigen, Wann fahrt der Zug ab?.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "der Umlaut is best described as",
+   "o": [
+    "the voiced s sound at the start of a German word",
+    "the melody of pitch across a sentence",
+    "the speed of speaking",
+    "the vowel with two dots, whose sound must be practised"
+   ],
+   "a": 3,
+   "s": "der Umlaut: the vowel with two dots, whose sound must be practised. The other options describe das stimmhafte s, das Sprechtempo, die Satzmelodie.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "die Abfahrt is best described as",
+   "o": [
+    "the delay of a service",
+    "the ticket for a journey",
+    "the departure of a vehicle",
+    "the airport"
+   ],
+   "a": 2,
+   "s": "die Abfahrt: the departure of a vehicle. The other options describe der Flughafen, die Verspatung, die Fahrkarte.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Pronunciation and intonation practice, die Satzmelodie refers to",
+   "o": [
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the melody of pitch across a sentence",
+    "the speed of speaking",
+    "to practise pronunciation"
+   ],
+   "a": 1,
+   "s": "die Satzmelodie: the melody of pitch across a sentence. The other options describe die Aussprache uben, der Knacklaut, das Sprechtempo.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains der Umlaut.",
+   "o": [
+    "the vowel with two dots, whose sound must be practised",
+    "the voiced s sound at the start of a German word",
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the speed of speaking"
+   ],
+   "a": 0,
+   "s": "der Umlaut: the vowel with two dots, whose sound must be practised. The other options describe das Sprechtempo, das stimmhafte s, der Knacklaut.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes Ich mochte?",
+   "o": [
+    "the polite German phrase for I would like",
+    "the change given back after payment",
+    "the bill presented for payment",
+    "to pay in cash"
+   ],
+   "a": 0,
+   "s": "Ich mochte: the polite German phrase for I would like. The other options describe das Wechselgeld, bar bezahlen, die Rechnung.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains die Aufgabe.",
+   "o": [
+    "the task set for the pair to complete",
+    "to give feedback on a partner's performance",
+    "the polite German question asking how someone is",
+    "work done in pairs"
+   ],
+   "a": 0,
+   "s": "die Aufgabe: the task set for the pair to complete. The other options describe die Partnerarbeit, Ruckmeldung geben, Wie geht es Ihnen?.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines die Partnerarbeit.",
+   "o": [
+    "work done in pairs",
+    "the task set for the pair to complete",
+    "the acting out of a situation in pairs or groups",
+    "the setting and circumstances given for a role play"
+   ],
+   "a": 0,
+   "s": "die Partnerarbeit: work done in pairs. The other options describe das Rollenspiel, die Situation, die Aufgabe.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Shopping and market talk, das Wechselgeld refers to",
+   "o": [
+    "the German question asking the price",
+    "the change given back after payment",
+    "the market where goods are sold",
+    "to pay in cash"
+   ],
+   "a": 1,
+   "s": "das Wechselgeld: the change given back after payment. The other options describe Was kostet das?, bar bezahlen, der Markt.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains die Rechnung.",
+   "o": [
+    "the bill presented for payment",
+    "a shop or place of business",
+    "the German question asking the price",
+    "to pay in cash"
+   ],
+   "a": 0,
+   "s": "die Rechnung: the bill presented for payment. The other options describe Was kostet das?, bar bezahlen, das Geschaft.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Shopping and market talk, das Geschaft refers to",
+   "o": [
+    "the market where goods are sold",
+    "the bill presented for payment",
+    "the change given back after payment",
+    "a shop or place of business"
+   ],
+   "a": 3,
+   "s": "das Geschaft: a shop or place of business. The other options describe das Wechselgeld, der Markt, die Rechnung.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Wie geht es Ihnen?, as used in engineering drawing, means",
+   "o": [
+    "the German expression of many thanks",
+    "the polite German question asking how someone is",
+    "the German word for excuse me or apology",
+    "everyday life and routine"
+   ],
+   "a": 1,
+   "s": "Wie geht es Ihnen?: the polite German question asking how someone is. The other options describe der Alltag, Vielen Dank, Entschuldigung.",
+   "t": "Everyday conversation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Ich interessiere mich fur is best described as",
+   "o": [
+    "the phrase meaning that pleases me",
+    "the German phrase for I do not like",
+    "the phrase meaning I am interested in",
+    "the comparative meaning rather or preferably"
+   ],
+   "a": 2,
+   "s": "Ich interessiere mich fur: the phrase meaning I am interested in. The other options describe lieber, Ich mag nicht, das gefallt mir.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines die Aussprache uben.",
+   "o": [
+    "the speed of speaking",
+    "the voiced s sound at the start of a German word",
+    "to practise pronunciation",
+    "the stress placed at the end of a phrase"
+   ],
+   "a": 2,
+   "s": "die Aussprache uben: to practise pronunciation. The other options describe das Sprechtempo, das stimmhafte s, die Endbetonung.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes der Knacklaut?",
+   "o": [
+    "the voiced s sound at the start of a German word",
+    "the glottal catch heard before a German vowel at the start of a word",
+    "the melody of pitch across a sentence",
+    "the stress placed at the end of a phrase"
+   ],
+   "a": 1,
+   "s": "der Knacklaut: the glottal catch heard before a German vowel at the start of a word. The other options describe die Satzmelodie, die Endbetonung, das stimmhafte s.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "die Situation, as used in engineering drawing, means",
+   "o": [
+    "everyday life and routine",
+    "the task set for the pair to complete",
+    "the polite German question asking how someone is",
+    "the setting and circumstances given for a role play"
+   ],
+   "a": 3,
+   "s": "die Situation: the setting and circumstances given for a role play. The other options describe Wie geht es Ihnen?, die Aufgabe, der Alltag.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines gern.",
+   "o": [
+    "everyday life and routine",
+    "the German phrase for I like",
+    "the German adverb meaning gladly, used to show preference",
+    "the phrase meaning I am interested in"
+   ],
+   "a": 2,
+   "s": "gern: the German adverb meaning gladly, used to show preference. The other options describe Ich mag, Ich interessiere mich fur, der Alltag.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the stress placed at the end of a phrase?",
+   "o": [
+    "die Satzmelodie",
+    "das stimmhafte s",
+    "die Aussprache uben",
+    "die Endbetonung"
+   ],
+   "a": 3,
+   "s": "die Endbetonung: the stress placed at the end of a phrase.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the German question asking the price.",
+   "o": [
+    "das Wechselgeld",
+    "das Geschaft",
+    "Ich mochte",
+    "Was kostet das?"
+   ],
+   "a": 3,
+   "s": "Was kostet das?: the German question asking the price.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the delay of a service?",
+   "o": [
+    "Wann fahrt der Zug ab?",
+    "die Verspatung",
+    "die Fahrkarte",
+    "der Bahnhof"
+   ],
+   "a": 1,
+   "s": "die Verspatung: the delay of a service.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "“the German phrase for I like” is the definition of",
+   "o": [
+    "das gefallt mir",
+    "Ich interessiere mich fur",
+    "Ich mag nicht",
+    "Ich mag"
+   ],
+   "a": 3,
+   "s": "Ich mag: the German phrase for I like.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "“the comparative meaning rather or preferably” is the definition of",
+   "o": [
+    "gern",
+    "Ich mag nicht",
+    "lieber",
+    "Ich interessiere mich fur"
+   ],
+   "a": 2,
+   "s": "lieber: the comparative meaning rather or preferably.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the airport”",
+   "o": [
+    "der Flughafen",
+    "umsteigen",
+    "der Bahnhof",
+    "Wann fahrt der Zug ab?"
+   ],
+   "a": 0,
+   "s": "der Flughafen: the airport.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the railway station” describes which of the following?",
+   "o": [
+    "Wann fahrt der Zug ab?",
+    "die Fahrkarte",
+    "die Abfahrt",
+    "der Bahnhof"
+   ],
+   "a": 3,
+   "s": "der Bahnhof: the railway station.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "“the task set for the pair to complete” is the definition of",
+   "o": [
+    "die Partnerarbeit",
+    "die Aufgabe",
+    "Ruckmeldung geben",
+    "Wie geht es Ihnen?"
+   ],
+   "a": 1,
+   "s": "die Aufgabe: the task set for the pair to complete.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “work done in pairs” describes which of the following?",
+   "o": [
+    "die Situation",
+    "Wie geht es Ihnen?",
+    "das Rollenspiel",
+    "die Partnerarbeit"
+   ],
+   "a": 3,
+   "s": "die Partnerarbeit: work done in pairs.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the comparative meaning rather or preferably”",
+   "o": [
+    "gern",
+    "Ich mag nicht",
+    "lieber",
+    "Ich interessiere mich fur"
+   ],
+   "a": 2,
+   "s": "lieber: the comparative meaning rather or preferably.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as to change from one vehicle to another.",
+   "o": [
+    "Wann fahrt der Zug ab?",
+    "die Abfahrt",
+    "umsteigen",
+    "die Verspatung"
+   ],
+   "a": 2,
+   "s": "umsteigen: to change from one vehicle to another.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "“the market where goods are sold” is the definition of",
+   "o": [
+    "das Wechselgeld",
+    "Ich mochte",
+    "das Geschaft",
+    "der Markt"
+   ],
+   "a": 3,
+   "s": "der Markt: the market where goods are sold.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the German adverb meaning gladly, used to show preference” describes which of the following?",
+   "o": [
+    "gern",
+    "das gefallt mir",
+    "der Alltag",
+    "lieber"
+   ],
+   "a": 0,
+   "s": "gern: the German adverb meaning gladly, used to show preference.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the delay of a service”",
+   "o": [
+    "der Bahnhof",
+    "die Verspatung",
+    "Wann fahrt der Zug ab?",
+    "der Flughafen"
+   ],
+   "a": 1,
+   "s": "die Verspatung: the delay of a service.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “to change from one vehicle to another” describes which of the following?",
+   "o": [
+    "Wann fahrt der Zug ab?",
+    "der Flughafen",
+    "umsteigen",
+    "die Verspatung"
+   ],
+   "a": 2,
+   "s": "umsteigen: to change from one vehicle to another.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the task set for the pair to complete” describes which of the following?",
+   "o": [
+    "die Situation",
+    "die Partnerarbeit",
+    "die Aufgabe",
+    "Ruckmeldung geben"
+   ],
+   "a": 2,
+   "s": "die Aufgabe: the task set for the pair to complete.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the phrase meaning that pleases me” describes which of the following?",
+   "o": [
+    "lieber",
+    "Ich mag nicht",
+    "Ich mag",
+    "das gefallt mir"
+   ],
+   "a": 3,
+   "s": "das gefallt mir: the phrase meaning that pleases me.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the polite German phrase for I would like”",
+   "o": [
+    "Was kostet das?",
+    "bar bezahlen",
+    "die Rechnung",
+    "Ich mochte"
+   ],
+   "a": 3,
+   "s": "Ich mochte: the polite German phrase for I would like.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "“to pay in cash” is the definition of",
+   "o": [
+    "das Wechselgeld",
+    "Was kostet das?",
+    "der Markt",
+    "bar bezahlen"
+   ],
+   "a": 3,
+   "s": "bar bezahlen: to pay in cash.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a shop or place of business” describes which of the following?",
+   "o": [
+    "Ich mochte",
+    "Was kostet das?",
+    "das Geschaft",
+    "das Wechselgeld"
+   ],
+   "a": 2,
+   "s": "das Geschaft: a shop or place of business.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the ticket for a journey.",
+   "o": [
+    "die Abfahrt",
+    "umsteigen",
+    "der Bahnhof",
+    "die Fahrkarte"
+   ],
+   "a": 3,
+   "s": "die Fahrkarte: the ticket for a journey.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the comparative meaning rather or preferably.",
+   "o": [
+    "Ich interessiere mich fur",
+    "lieber",
+    "Ich mag nicht",
+    "das gefallt mir"
+   ],
+   "a": 1,
+   "s": "lieber: the comparative meaning rather or preferably.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the bill presented for payment”",
+   "o": [
+    "das Geschaft",
+    "Ich mochte",
+    "die Rechnung",
+    "der Markt"
+   ],
+   "a": 2,
+   "s": "die Rechnung: the bill presented for payment.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the German phrase for I like?",
+   "o": [
+    "das gefallt mir",
+    "gern",
+    "Ich interessiere mich fur",
+    "Ich mag"
+   ],
+   "a": 3,
+   "s": "Ich mag: the German phrase for I like.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the question asking when the train departs?",
+   "o": [
+    "der Flughafen",
+    "Wann fahrt der Zug ab?",
+    "der Bahnhof",
+    "die Fahrkarte"
+   ],
+   "a": 1,
+   "s": "Wann fahrt der Zug ab?: the question asking when the train departs.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the melody of pitch across a sentence?",
+   "o": [
+    "die Endbetonung",
+    "der Knacklaut",
+    "die Aussprache uben",
+    "die Satzmelodie"
+   ],
+   "a": 3,
+   "s": "die Satzmelodie: the melody of pitch across a sentence.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the voiced s sound at the start of a German word.",
+   "o": [
+    "das stimmhafte s",
+    "der Umlaut",
+    "die Satzmelodie",
+    "die Endbetonung"
+   ],
+   "a": 0,
+   "s": "das stimmhafte s: the voiced s sound at the start of a German word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the polite German question asking how someone is.",
+   "o": [
+    "der Alltag",
+    "die Alltagssprache",
+    "Entschuldigung",
+    "Wie geht es Ihnen?"
+   ],
+   "a": 3,
+   "s": "Wie geht es Ihnen?: the polite German question asking how someone is.",
+   "t": "Everyday conversation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the question asking when the train departs”",
+   "o": [
+    "Wann fahrt der Zug ab?",
+    "der Bahnhof",
+    "umsteigen",
+    "der Flughafen"
+   ],
+   "a": 0,
+   "s": "Wann fahrt der Zug ab?: the question asking when the train departs.",
+   "t": "Travel and transport expressions",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the comparative meaning rather or preferably?",
+   "o": [
+    "der Alltag",
+    "Ich mag",
+    "lieber",
+    "gern"
+   ],
+   "a": 2,
+   "s": "lieber: the comparative meaning rather or preferably.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to pay in cash”",
+   "o": [
+    "der Markt",
+    "bar bezahlen",
+    "das Wechselgeld",
+    "Was kostet das?"
+   ],
+   "a": 1,
+   "s": "bar bezahlen: to pay in cash.",
+   "t": "Shopping and market talk",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the German expression of many thanks.",
+   "o": [
+    "Wie geht es Ihnen?",
+    "Vielen Dank",
+    "Es geht mir gut",
+    "Entschuldigung"
+   ],
+   "a": 1,
+   "s": "Vielen Dank: the German expression of many thanks.",
+   "t": "Everyday conversation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to practise pronunciation”",
+   "o": [
+    "die Aussprache uben",
+    "die Endbetonung",
+    "das stimmhafte s",
+    "die Satzmelodie"
+   ],
+   "a": 0,
+   "s": "die Aussprache uben: to practise pronunciation.",
+   "t": "Pronunciation and intonation practice",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reply that one is well”",
+   "o": [
+    "Was kostet das?",
+    "Wie geht es Ihnen?",
+    "der Alltag",
+    "Es geht mir gut"
+   ],
+   "a": 3,
+   "s": "Es geht mir gut: the reply that one is well.",
+   "t": "Everyday conversation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means everyday life and routine?",
+   "o": [
+    "die Alltagssprache",
+    "Wie geht es Ihnen?",
+    "der Alltag",
+    "Vielen Dank"
+   ],
+   "a": 2,
+   "s": "der Alltag: everyday life and routine.",
+   "t": "Everyday conversation in German",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the reply that one is well.",
+   "o": [
+    "Es geht mir gut",
+    "Vielen Dank",
+    "Entschuldigung",
+    "Was kostet das?"
+   ],
+   "a": 0,
+   "s": "Es geht mir gut: the reply that one is well.",
+   "t": "Everyday conversation in German",
+   "d": "medium"
+  },
+  {
+   "q": "“the setting and circumstances given for a role play” is the definition of",
+   "o": [
+    "die Situation",
+    "Ruckmeldung geben",
+    "das Rollenspiel",
+    "die Partnerarbeit"
+   ],
+   "a": 0,
+   "s": "die Situation: the setting and circumstances given for a role play.",
+   "t": "Role play and pair work",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the phrase meaning that pleases me.",
+   "o": [
+    "Ich interessiere mich fur",
+    "der Alltag",
+    "das gefallt mir",
+    "lieber"
+   ],
+   "a": 2,
+   "s": "das gefallt mir: the phrase meaning that pleases me.",
+   "t": "Expressing likes and dislikes",
+   "d": "medium"
+  },
+  {
+   "q": "“the German expression of many thanks” is the definition of",
+   "o": [
+    "Vielen Dank",
+    "Wie geht es Ihnen?",
+    "Es geht mir gut",
+    "Entschuldigung"
+   ],
+   "a": 0,
+   "s": "Vielen Dank: the German expression of many thanks.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the ticket for a journey?",
+   "o": [
+    "die Abfahrt",
+    "der Bahnhof",
+    "Wann fahrt der Zug ab?",
+    "die Fahrkarte"
+   ],
+   "a": 3,
+   "s": "die Fahrkarte: the ticket for a journey.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the German word for excuse me or apology.",
+   "o": [
+    "der Alltag",
+    "Was kostet das?",
+    "Entschuldigung",
+    "die Alltagssprache"
+   ],
+   "a": 2,
+   "s": "Entschuldigung: the German word for excuse me or apology.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "“to practise pronunciation” is the definition of",
+   "o": [
+    "die Satzmelodie",
+    "die Aussprache uben",
+    "die Endbetonung",
+    "der Knacklaut"
+   ],
+   "a": 1,
+   "s": "die Aussprache uben: to practise pronunciation.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the task set for the pair to complete?",
+   "o": [
+    "Ruckmeldung geben",
+    "die Partnerarbeit",
+    "die Situation",
+    "die Aufgabe"
+   ],
+   "a": 3,
+   "s": "die Aufgabe: the task set for the pair to complete.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the acting out of a situation in pairs or groups?",
+   "o": [
+    "die Partnerarbeit",
+    "die Situation",
+    "das Rollenspiel",
+    "der Alltag"
+   ],
+   "a": 2,
+   "s": "das Rollenspiel: the acting out of a situation in pairs or groups.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "“the German phrase for I do not like” is the definition of",
+   "o": [
+    "der Alltag",
+    "Ich mag nicht",
+    "Ich mag",
+    "das gefallt mir"
+   ],
+   "a": 1,
+   "s": "Ich mag nicht: the German phrase for I do not like.",
+   "t": "Expressing likes and dislikes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the German word for excuse me or apology” is the definition of",
+   "o": [
+    "Was kostet das?",
+    "der Alltag",
+    "Entschuldigung",
+    "Wie geht es Ihnen?"
+   ],
+   "a": 2,
+   "s": "Entschuldigung: the German word for excuse me or apology.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the speed of speaking” describes which of the following?",
+   "o": [
+    "das stimmhafte s",
+    "das Sprechtempo",
+    "die Satzmelodie",
+    "die Endbetonung"
+   ],
+   "a": 1,
+   "s": "das Sprechtempo: the speed of speaking.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the comparative meaning rather or preferably” describes which of the following?",
+   "o": [
+    "der Alltag",
+    "lieber",
+    "Ich mag",
+    "Ich interessiere mich fur"
+   ],
+   "a": 1,
+   "s": "lieber: the comparative meaning rather or preferably.",
+   "t": "Expressing likes and dislikes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ticket for a journey”",
+   "o": [
+    "die Fahrkarte",
+    "der Bahnhof",
+    "Wann fahrt der Zug ab?",
+    "die Verspatung"
+   ],
+   "a": 0,
+   "s": "die Fahrkarte: the ticket for a journey.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the glottal catch heard before a German vowel at the start of a word” is the definition of",
+   "o": [
+    "das stimmhafte s",
+    "der Knacklaut",
+    "die Endbetonung",
+    "das Sprechtempo"
+   ],
+   "a": 1,
+   "s": "der Knacklaut: the glottal catch heard before a German vowel at the start of a word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “to pay in cash” describes which of the following?",
+   "o": [
+    "bar bezahlen",
+    "Was kostet das?",
+    "Ich mochte",
+    "das Wechselgeld"
+   ],
+   "a": 0,
+   "s": "bar bezahlen: to pay in cash.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the polite German phrase for I would like.",
+   "o": [
+    "bar bezahlen",
+    "die Rechnung",
+    "Was kostet das?",
+    "Ich mochte"
+   ],
+   "a": 3,
+   "s": "Ich mochte: the polite German phrase for I would like.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the market where goods are sold”",
+   "o": [
+    "das Geschaft",
+    "bar bezahlen",
+    "der Markt",
+    "Ich mochte"
+   ],
+   "a": 2,
+   "s": "der Markt: the market where goods are sold.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the railway station.",
+   "o": [
+    "die Fahrkarte",
+    "der Flughafen",
+    "der Bahnhof",
+    "die Abfahrt"
+   ],
+   "a": 2,
+   "s": "der Bahnhof: the railway station.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the polite German question asking how someone is” is the definition of",
+   "o": [
+    "Was kostet das?",
+    "Wie geht es Ihnen?",
+    "Es geht mir gut",
+    "Entschuldigung"
+   ],
+   "a": 1,
+   "s": "Wie geht es Ihnen?: the polite German question asking how someone is.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "“the vowel with two dots, whose sound must be practised” is the definition of",
+   "o": [
+    "das Sprechtempo",
+    "die Endbetonung",
+    "die Aussprache uben",
+    "der Umlaut"
+   ],
+   "a": 3,
+   "s": "der Umlaut: the vowel with two dots, whose sound must be practised.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means to practise pronunciation?",
+   "o": [
+    "die Satzmelodie",
+    "die Aussprache uben",
+    "die Endbetonung",
+    "das Sprechtempo"
+   ],
+   "a": 1,
+   "s": "die Aussprache uben: to practise pronunciation.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German word for excuse me or apology”",
+   "o": [
+    "Was kostet das?",
+    "die Alltagssprache",
+    "Entschuldigung",
+    "Wie geht es Ihnen?"
+   ],
+   "a": 2,
+   "s": "Entschuldigung: the German word for excuse me or apology.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a shop or place of business.",
+   "o": [
+    "Ich mochte",
+    "die Rechnung",
+    "das Geschaft",
+    "bar bezahlen"
+   ],
+   "a": 2,
+   "s": "das Geschaft: a shop or place of business.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "“the language used in ordinary daily talk” is the definition of",
+   "o": [
+    "die Alltagssprache",
+    "Vielen Dank",
+    "Es geht mir gut",
+    "der Alltag"
+   ],
+   "a": 0,
+   "s": "die Alltagssprache: the language used in ordinary daily talk.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the acting out of a situation in pairs or groups” describes which of the following?",
+   "o": [
+    "der Alltag",
+    "die Partnerarbeit",
+    "Ruckmeldung geben",
+    "das Rollenspiel"
+   ],
+   "a": 3,
+   "s": "das Rollenspiel: the acting out of a situation in pairs or groups.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "“the melody of pitch across a sentence” is the definition of",
+   "o": [
+    "die Aussprache uben",
+    "das Sprechtempo",
+    "die Endbetonung",
+    "die Satzmelodie"
+   ],
+   "a": 3,
+   "s": "die Satzmelodie: the melody of pitch across a sentence.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the bill presented for payment?",
+   "o": [
+    "Ich mochte",
+    "Was kostet das?",
+    "der Markt",
+    "die Rechnung"
+   ],
+   "a": 3,
+   "s": "die Rechnung: the bill presented for payment.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the change given back after payment.",
+   "o": [
+    "Was kostet das?",
+    "das Wechselgeld",
+    "Ich mochte",
+    "bar bezahlen"
+   ],
+   "a": 1,
+   "s": "das Wechselgeld: the change given back after payment.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means work done in pairs?",
+   "o": [
+    "Wie geht es Ihnen?",
+    "die Partnerarbeit",
+    "die Aufgabe",
+    "das Rollenspiel"
+   ],
+   "a": 1,
+   "s": "die Partnerarbeit: work done in pairs.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "“the German question asking the price” is the definition of",
+   "o": [
+    "die Rechnung",
+    "bar bezahlen",
+    "Was kostet das?",
+    "Ich mochte"
+   ],
+   "a": 2,
+   "s": "Was kostet das?: the German question asking the price.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the change given back after payment” describes which of the following?",
+   "o": [
+    "die Rechnung",
+    "Was kostet das?",
+    "der Markt",
+    "das Wechselgeld"
+   ],
+   "a": 3,
+   "s": "das Wechselgeld: the change given back after payment.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "“the departure of a vehicle” is the definition of",
+   "o": [
+    "die Verspatung",
+    "der Flughafen",
+    "die Abfahrt",
+    "die Fahrkarte"
+   ],
+   "a": 2,
+   "s": "die Abfahrt: the departure of a vehicle.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the setting and circumstances given for a role play”",
+   "o": [
+    "die Situation",
+    "die Aufgabe",
+    "die Partnerarbeit",
+    "Ruckmeldung geben"
+   ],
+   "a": 0,
+   "s": "die Situation: the setting and circumstances given for a role play.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the glottal catch heard before a German vowel at the start of a word” describes which of the following?",
+   "o": [
+    "die Satzmelodie",
+    "der Umlaut",
+    "der Knacklaut",
+    "die Aussprache uben"
+   ],
+   "a": 2,
+   "s": "der Knacklaut: the glottal catch heard before a German vowel at the start of a word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “work done in pairs”",
+   "o": [
+    "Ruckmeldung geben",
+    "die Partnerarbeit",
+    "das Rollenspiel",
+    "die Situation"
+   ],
+   "a": 1,
+   "s": "die Partnerarbeit: work done in pairs.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ticket for a journey” is the definition of",
+   "o": [
+    "der Bahnhof",
+    "Wann fahrt der Zug ab?",
+    "die Fahrkarte",
+    "umsteigen"
+   ],
+   "a": 2,
+   "s": "die Fahrkarte: the ticket for a journey.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the German phrase for I like.",
+   "o": [
+    "der Alltag",
+    "lieber",
+    "gern",
+    "Ich mag"
+   ],
+   "a": 3,
+   "s": "Ich mag: the German phrase for I like.",
+   "t": "Expressing likes and dislikes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “to give feedback on a partner's performance” describes which of the following?",
+   "o": [
+    "der Alltag",
+    "Ruckmeldung geben",
+    "die Situation",
+    "das Rollenspiel"
+   ],
+   "a": 1,
+   "s": "Ruckmeldung geben: to give feedback on a partner's performance.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the polite German phrase for I would like” describes which of the following?",
+   "o": [
+    "bar bezahlen",
+    "Ich mochte",
+    "das Wechselgeld",
+    "das Geschaft"
+   ],
+   "a": 1,
+   "s": "Ich mochte: the polite German phrase for I would like.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means to change from one vehicle to another?",
+   "o": [
+    "Wann fahrt der Zug ab?",
+    "umsteigen",
+    "der Bahnhof",
+    "die Fahrkarte"
+   ],
+   "a": 1,
+   "s": "umsteigen: to change from one vehicle to another.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the speed of speaking.",
+   "o": [
+    "die Satzmelodie",
+    "die Aussprache uben",
+    "das Sprechtempo",
+    "der Umlaut"
+   ],
+   "a": 2,
+   "s": "das Sprechtempo: the speed of speaking.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“the acting out of a situation in pairs or groups” is the definition of",
+   "o": [
+    "die Partnerarbeit",
+    "die Situation",
+    "Wie geht es Ihnen?",
+    "das Rollenspiel"
+   ],
+   "a": 3,
+   "s": "das Rollenspiel: the acting out of a situation in pairs or groups.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the setting and circumstances given for a role play” describes which of the following?",
+   "o": [
+    "das Rollenspiel",
+    "Ruckmeldung geben",
+    "Wie geht es Ihnen?",
+    "die Situation"
+   ],
+   "a": 3,
+   "s": "die Situation: the setting and circumstances given for a role play.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the airport?",
+   "o": [
+    "der Flughafen",
+    "umsteigen",
+    "der Bahnhof",
+    "Wann fahrt der Zug ab?"
+   ],
+   "a": 0,
+   "s": "der Flughafen: the airport.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the German phrase for I do not like” describes which of the following?",
+   "o": [
+    "der Alltag",
+    "Ich mag",
+    "Ich mag nicht",
+    "das gefallt mir"
+   ],
+   "a": 2,
+   "s": "Ich mag nicht: the German phrase for I do not like.",
+   "t": "Expressing likes and dislikes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the voiced s sound at the start of a German word” is the definition of",
+   "o": [
+    "das stimmhafte s",
+    "die Aussprache uben",
+    "die Endbetonung",
+    "die Satzmelodie"
+   ],
+   "a": 0,
+   "s": "das stimmhafte s: the voiced s sound at the start of a German word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the departure of a vehicle” describes which of the following?",
+   "o": [
+    "die Verspatung",
+    "die Fahrkarte",
+    "die Abfahrt",
+    "Wann fahrt der Zug ab?"
+   ],
+   "a": 2,
+   "s": "die Abfahrt: the departure of a vehicle.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "“to change from one vehicle to another” is the definition of",
+   "o": [
+    "Wann fahrt der Zug ab?",
+    "umsteigen",
+    "der Flughafen",
+    "die Verspatung"
+   ],
+   "a": 1,
+   "s": "umsteigen: to change from one vehicle to another.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "“a shop or place of business” is the definition of",
+   "o": [
+    "bar bezahlen",
+    "Was kostet das?",
+    "das Geschaft",
+    "der Markt"
+   ],
+   "a": 2,
+   "s": "das Geschaft: a shop or place of business.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the voiced s sound at the start of a German word” describes which of the following?",
+   "o": [
+    "das stimmhafte s",
+    "die Aussprache uben",
+    "der Umlaut",
+    "die Endbetonung"
+   ],
+   "a": 0,
+   "s": "das stimmhafte s: the voiced s sound at the start of a German word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the reply that one is well” describes which of the following?",
+   "o": [
+    "Wie geht es Ihnen?",
+    "die Alltagssprache",
+    "Es geht mir gut",
+    "Entschuldigung"
+   ],
+   "a": 2,
+   "s": "Es geht mir gut: the reply that one is well.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German phrase for I do not like”",
+   "o": [
+    "Ich interessiere mich fur",
+    "Ich mag nicht",
+    "lieber",
+    "gern"
+   ],
+   "a": 1,
+   "s": "Ich mag nicht: the German phrase for I do not like.",
+   "t": "Expressing likes and dislikes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the polite German question asking how someone is?",
+   "o": [
+    "der Alltag",
+    "Vielen Dank",
+    "Entschuldigung",
+    "Wie geht es Ihnen?"
+   ],
+   "a": 3,
+   "s": "Wie geht es Ihnen?: the polite German question asking how someone is.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the speed of speaking?",
+   "o": [
+    "das Sprechtempo",
+    "die Aussprache uben",
+    "die Satzmelodie",
+    "das stimmhafte s"
+   ],
+   "a": 0,
+   "s": "das Sprechtempo: the speed of speaking.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "“the change given back after payment” is the definition of",
+   "o": [
+    "Ich mochte",
+    "der Markt",
+    "bar bezahlen",
+    "das Wechselgeld"
+   ],
+   "a": 3,
+   "s": "das Wechselgeld: the change given back after payment.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the phrase meaning I am interested in” describes which of the following?",
+   "o": [
+    "das gefallt mir",
+    "Ich interessiere mich fur",
+    "Ich mag nicht",
+    "Ich mag"
+   ],
+   "a": 1,
+   "s": "Ich interessiere mich fur: the phrase meaning I am interested in.",
+   "t": "Expressing likes and dislikes",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the language used in ordinary daily talk” describes which of the following?",
+   "o": [
+    "Es geht mir gut",
+    "die Alltagssprache",
+    "Vielen Dank",
+    "Was kostet das?"
+   ],
+   "a": 1,
+   "s": "die Alltagssprache: the language used in ordinary daily talk.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ticket for a journey” describes which of the following?",
+   "o": [
+    "der Bahnhof",
+    "umsteigen",
+    "die Abfahrt",
+    "die Fahrkarte"
+   ],
+   "a": 3,
+   "s": "die Fahrkarte: the ticket for a journey.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the delay of a service.",
+   "o": [
+    "die Fahrkarte",
+    "die Verspatung",
+    "der Flughafen",
+    "Wann fahrt der Zug ab?"
+   ],
+   "a": 1,
+   "s": "die Verspatung: the delay of a service.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the acting out of a situation in pairs or groups”",
+   "o": [
+    "der Alltag",
+    "das Rollenspiel",
+    "die Aufgabe",
+    "die Situation"
+   ],
+   "a": 1,
+   "s": "das Rollenspiel: the acting out of a situation in pairs or groups.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "“the airport” is the definition of",
+   "o": [
+    "die Fahrkarte",
+    "Wann fahrt der Zug ab?",
+    "der Flughafen",
+    "der Bahnhof"
+   ],
+   "a": 2,
+   "s": "der Flughafen: the airport.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the delay of a service” is the definition of",
+   "o": [
+    "der Flughafen",
+    "die Verspatung",
+    "die Abfahrt",
+    "der Bahnhof"
+   ],
+   "a": 1,
+   "s": "die Verspatung: the delay of a service.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as work done in pairs.",
+   "o": [
+    "die Aufgabe",
+    "die Partnerarbeit",
+    "Wie geht es Ihnen?",
+    "der Alltag"
+   ],
+   "a": 1,
+   "s": "die Partnerarbeit: work done in pairs.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "“everyday life and routine” is the definition of",
+   "o": [
+    "Es geht mir gut",
+    "der Alltag",
+    "Wie geht es Ihnen?",
+    "Vielen Dank"
+   ],
+   "a": 1,
+   "s": "der Alltag: everyday life and routine.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the language used in ordinary daily talk?",
+   "o": [
+    "Wie geht es Ihnen?",
+    "die Alltagssprache",
+    "der Alltag",
+    "Vielen Dank"
+   ],
+   "a": 1,
+   "s": "die Alltagssprache: the language used in ordinary daily talk.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the phrase meaning I am interested in?",
+   "o": [
+    "Ich interessiere mich fur",
+    "lieber",
+    "der Alltag",
+    "das gefallt mir"
+   ],
+   "a": 0,
+   "s": "Ich interessiere mich fur: the phrase meaning I am interested in.",
+   "t": "Expressing likes and dislikes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “everyday life and routine”",
+   "o": [
+    "die Alltagssprache",
+    "Vielen Dank",
+    "Wie geht es Ihnen?",
+    "der Alltag"
+   ],
+   "a": 3,
+   "s": "der Alltag: everyday life and routine.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German question asking the price”",
+   "o": [
+    "das Wechselgeld",
+    "das Geschaft",
+    "Was kostet das?",
+    "bar bezahlen"
+   ],
+   "a": 2,
+   "s": "Was kostet das?: the German question asking the price.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as to give feedback on a partner's performance.",
+   "o": [
+    "Wie geht es Ihnen?",
+    "Ruckmeldung geben",
+    "die Partnerarbeit",
+    "die Aufgabe"
+   ],
+   "a": 1,
+   "s": "Ruckmeldung geben: to give feedback on a partner's performance.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the German word for excuse me or apology” describes which of the following?",
+   "o": [
+    "Wie geht es Ihnen?",
+    "Es geht mir gut",
+    "Entschuldigung",
+    "Was kostet das?"
+   ],
+   "a": 2,
+   "s": "Entschuldigung: the German word for excuse me or apology.",
+   "t": "Everyday conversation in German",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the change given back after payment?",
+   "o": [
+    "das Geschaft",
+    "die Rechnung",
+    "das Wechselgeld",
+    "der Markt"
+   ],
+   "a": 2,
+   "s": "das Wechselgeld: the change given back after payment.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the question asking when the train departs” describes which of the following?",
+   "o": [
+    "der Flughafen",
+    "Wann fahrt der Zug ab?",
+    "die Verspatung",
+    "die Fahrkarte"
+   ],
+   "a": 1,
+   "s": "Wann fahrt der Zug ab?: the question asking when the train departs.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the voiced s sound at the start of a German word?",
+   "o": [
+    "die Satzmelodie",
+    "der Knacklaut",
+    "der Umlaut",
+    "das stimmhafte s"
+   ],
+   "a": 3,
+   "s": "das stimmhafte s: the voiced s sound at the start of a German word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the task set for the pair to complete”",
+   "o": [
+    "die Partnerarbeit",
+    "Ruckmeldung geben",
+    "die Situation",
+    "die Aufgabe"
+   ],
+   "a": 3,
+   "s": "die Aufgabe: the task set for the pair to complete.",
+   "t": "Role play and pair work",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the departure of a vehicle?",
+   "o": [
+    "umsteigen",
+    "Wann fahrt der Zug ab?",
+    "die Fahrkarte",
+    "die Abfahrt"
+   ],
+   "a": 3,
+   "s": "die Abfahrt: the departure of a vehicle.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the market where goods are sold” describes which of the following?",
+   "o": [
+    "das Wechselgeld",
+    "das Geschaft",
+    "der Markt",
+    "Ich mochte"
+   ],
+   "a": 2,
+   "s": "der Markt: the market where goods are sold.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the departure of a vehicle”",
+   "o": [
+    "die Fahrkarte",
+    "umsteigen",
+    "der Flughafen",
+    "die Abfahrt"
+   ],
+   "a": 3,
+   "s": "die Abfahrt: the departure of a vehicle.",
+   "t": "Travel and transport expressions",
+   "d": "difficult"
+  },
+  {
+   "q": "“the bill presented for payment” is the definition of",
+   "o": [
+    "die Rechnung",
+    "bar bezahlen",
+    "der Markt",
+    "das Wechselgeld"
+   ],
+   "a": 0,
+   "s": "die Rechnung: the bill presented for payment.",
+   "t": "Shopping and market talk",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the phrase meaning I am interested in”",
+   "o": [
+    "Ich mag nicht",
+    "Ich mag",
+    "Ich interessiere mich fur",
+    "der Alltag"
+   ],
+   "a": 2,
+   "s": "Ich interessiere mich fur: the phrase meaning I am interested in.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the stress placed at the end of a phrase” describes which of the following?",
+   "o": [
+    "das stimmhafte s",
+    "die Endbetonung",
+    "das Sprechtempo",
+    "der Umlaut"
+   ],
+   "a": 1,
+   "s": "die Endbetonung: the stress placed at the end of a phrase.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the task set for the pair to complete.",
+   "o": [
+    "Wie geht es Ihnen?",
+    "die Aufgabe",
+    "der Alltag",
+    "Ruckmeldung geben"
+   ],
+   "a": 1,
+   "s": "die Aufgabe: the task set for the pair to complete.",
+   "t": "Role play and pair work",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as to practise pronunciation.",
+   "o": [
+    "die Aussprache uben",
+    "das Sprechtempo",
+    "die Satzmelodie",
+    "der Knacklaut"
+   ],
+   "a": 0,
+   "s": "die Aussprache uben: to practise pronunciation.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as to pay in cash.",
+   "o": [
+    "bar bezahlen",
+    "die Rechnung",
+    "das Wechselgeld",
+    "das Geschaft"
+   ],
+   "a": 0,
+   "s": "bar bezahlen: to pay in cash.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the change given back after payment”",
+   "o": [
+    "Was kostet das?",
+    "das Geschaft",
+    "das Wechselgeld",
+    "bar bezahlen"
+   ],
+   "a": 2,
+   "s": "das Wechselgeld: the change given back after payment.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German adverb meaning gladly, used to show preference?",
+   "o": [
+    "gern",
+    "Ich interessiere mich fur",
+    "der Alltag",
+    "das gefallt mir"
+   ],
+   "a": 0,
+   "s": "gern: the German adverb meaning gladly, used to show preference.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the melody of pitch across a sentence”",
+   "o": [
+    "die Endbetonung",
+    "die Aussprache uben",
+    "die Satzmelodie",
+    "der Umlaut"
+   ],
+   "a": 2,
+   "s": "die Satzmelodie: the melody of pitch across a sentence.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the vowel with two dots, whose sound must be practised.",
+   "o": [
+    "der Umlaut",
+    "die Endbetonung",
+    "das stimmhafte s",
+    "die Satzmelodie"
+   ],
+   "a": 0,
+   "s": "der Umlaut: the vowel with two dots, whose sound must be practised.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as everyday life and routine.",
+   "o": [
+    "der Alltag",
+    "Was kostet das?",
+    "Entschuldigung",
+    "Vielen Dank"
+   ],
+   "a": 0,
+   "s": "der Alltag: everyday life and routine.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the vowel with two dots, whose sound must be practised” describes which of the following?",
+   "o": [
+    "die Aussprache uben",
+    "das Sprechtempo",
+    "der Umlaut",
+    "die Endbetonung"
+   ],
+   "a": 2,
+   "s": "der Umlaut: the vowel with two dots, whose sound must be practised.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the airport.",
+   "o": [
+    "der Bahnhof",
+    "Wann fahrt der Zug ab?",
+    "umsteigen",
+    "der Flughafen"
+   ],
+   "a": 3,
+   "s": "der Flughafen: the airport.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a shop or place of business?",
+   "o": [
+    "Was kostet das?",
+    "der Markt",
+    "Ich mochte",
+    "das Geschaft"
+   ],
+   "a": 3,
+   "s": "das Geschaft: a shop or place of business.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the stress placed at the end of a phrase” is the definition of",
+   "o": [
+    "der Umlaut",
+    "das stimmhafte s",
+    "die Aussprache uben",
+    "die Endbetonung"
+   ],
+   "a": 3,
+   "s": "die Endbetonung: the stress placed at the end of a phrase.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the German phrase for I like” describes which of the following?",
+   "o": [
+    "der Alltag",
+    "gern",
+    "Ich mag",
+    "lieber"
+   ],
+   "a": 2,
+   "s": "Ich mag: the German phrase for I like.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “to practise pronunciation” describes which of the following?",
+   "o": [
+    "die Satzmelodie",
+    "die Aussprache uben",
+    "das stimmhafte s",
+    "die Endbetonung"
+   ],
+   "a": 1,
+   "s": "die Aussprache uben: to practise pronunciation.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the German phrase for I do not like.",
+   "o": [
+    "das gefallt mir",
+    "gern",
+    "Ich interessiere mich fur",
+    "Ich mag nicht"
+   ],
+   "a": 3,
+   "s": "Ich mag nicht: the German phrase for I do not like.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the delay of a service” describes which of the following?",
+   "o": [
+    "die Abfahrt",
+    "die Verspatung",
+    "der Bahnhof",
+    "die Fahrkarte"
+   ],
+   "a": 1,
+   "s": "die Verspatung: the delay of a service.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German question asking the price?",
+   "o": [
+    "Was kostet das?",
+    "die Rechnung",
+    "das Wechselgeld",
+    "das Geschaft"
+   ],
+   "a": 0,
+   "s": "Was kostet das?: the German question asking the price.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the melody of pitch across a sentence.",
+   "o": [
+    "die Aussprache uben",
+    "die Satzmelodie",
+    "das stimmhafte s",
+    "der Knacklaut"
+   ],
+   "a": 1,
+   "s": "die Satzmelodie: the melody of pitch across a sentence.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the acting out of a situation in pairs or groups.",
+   "o": [
+    "der Alltag",
+    "die Situation",
+    "Wie geht es Ihnen?",
+    "das Rollenspiel"
+   ],
+   "a": 3,
+   "s": "das Rollenspiel: the acting out of a situation in pairs or groups.",
+   "t": "Role play and pair work",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the market where goods are sold.",
+   "o": [
+    "Ich mochte",
+    "die Rechnung",
+    "der Markt",
+    "Was kostet das?"
+   ],
+   "a": 2,
+   "s": "der Markt: the market where goods are sold.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German expression of many thanks?",
+   "o": [
+    "Entschuldigung",
+    "Was kostet das?",
+    "Vielen Dank",
+    "der Alltag"
+   ],
+   "a": 2,
+   "s": "Vielen Dank: the German expression of many thanks.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the railway station”",
+   "o": [
+    "die Verspatung",
+    "die Abfahrt",
+    "der Bahnhof",
+    "Wann fahrt der Zug ab?"
+   ],
+   "a": 2,
+   "s": "der Bahnhof: the railway station.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the stress placed at the end of a phrase”",
+   "o": [
+    "die Endbetonung",
+    "das Sprechtempo",
+    "die Aussprache uben",
+    "der Knacklaut"
+   ],
+   "a": 0,
+   "s": "die Endbetonung: the stress placed at the end of a phrase.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the polite German question asking how someone is” describes which of the following?",
+   "o": [
+    "Wie geht es Ihnen?",
+    "Was kostet das?",
+    "Entschuldigung",
+    "Vielen Dank"
+   ],
+   "a": 0,
+   "s": "Wie geht es Ihnen?: the polite German question asking how someone is.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German expression of many thanks”",
+   "o": [
+    "Was kostet das?",
+    "der Alltag",
+    "die Alltagssprache",
+    "Vielen Dank"
+   ],
+   "a": 3,
+   "s": "Vielen Dank: the German expression of many thanks.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the question asking when the train departs” is the definition of",
+   "o": [
+    "Wann fahrt der Zug ab?",
+    "der Bahnhof",
+    "die Verspatung",
+    "die Fahrkarte"
+   ],
+   "a": 0,
+   "s": "Wann fahrt der Zug ab?: the question asking when the train departs.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means to give feedback on a partner's performance?",
+   "o": [
+    "Ruckmeldung geben",
+    "Wie geht es Ihnen?",
+    "das Rollenspiel",
+    "die Aufgabe"
+   ],
+   "a": 0,
+   "s": "Ruckmeldung geben: to give feedback on a partner's performance.",
+   "t": "Role play and pair work",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “everyday life and routine” describes which of the following?",
+   "o": [
+    "Es geht mir gut",
+    "der Alltag",
+    "Was kostet das?",
+    "die Alltagssprache"
+   ],
+   "a": 1,
+   "s": "der Alltag: everyday life and routine.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the language used in ordinary daily talk”",
+   "o": [
+    "Es geht mir gut",
+    "die Alltagssprache",
+    "Was kostet das?",
+    "Vielen Dank"
+   ],
+   "a": 1,
+   "s": "die Alltagssprache: the language used in ordinary daily talk.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the speed of speaking” is the definition of",
+   "o": [
+    "der Umlaut",
+    "das Sprechtempo",
+    "die Satzmelodie",
+    "die Endbetonung"
+   ],
+   "a": 1,
+   "s": "das Sprechtempo: the speed of speaking.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means to pay in cash?",
+   "o": [
+    "Was kostet das?",
+    "der Markt",
+    "bar bezahlen",
+    "die Rechnung"
+   ],
+   "a": 2,
+   "s": "bar bezahlen: to pay in cash.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "“work done in pairs” is the definition of",
+   "o": [
+    "Wie geht es Ihnen?",
+    "das Rollenspiel",
+    "Ruckmeldung geben",
+    "die Partnerarbeit"
+   ],
+   "a": 3,
+   "s": "die Partnerarbeit: work done in pairs.",
+   "t": "Role play and pair work",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the speed of speaking”",
+   "o": [
+    "die Endbetonung",
+    "der Knacklaut",
+    "das Sprechtempo",
+    "die Satzmelodie"
+   ],
+   "a": 2,
+   "s": "das Sprechtempo: the speed of speaking.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the reply that one is well” is the definition of",
+   "o": [
+    "der Alltag",
+    "Entschuldigung",
+    "Vielen Dank",
+    "Es geht mir gut"
+   ],
+   "a": 3,
+   "s": "Es geht mir gut: the reply that one is well.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to give feedback on a partner's performance”",
+   "o": [
+    "die Partnerarbeit",
+    "Ruckmeldung geben",
+    "die Situation",
+    "das Rollenspiel"
+   ],
+   "a": 1,
+   "s": "Ruckmeldung geben: to give feedback on a partner's performance.",
+   "t": "Role play and pair work",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the German question asking the price” describes which of the following?",
+   "o": [
+    "das Wechselgeld",
+    "Was kostet das?",
+    "das Geschaft",
+    "Ich mochte"
+   ],
+   "a": 1,
+   "s": "Was kostet das?: the German question asking the price.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German word for excuse me or apology?",
+   "o": [
+    "Entschuldigung",
+    "die Alltagssprache",
+    "Wie geht es Ihnen?",
+    "der Alltag"
+   ],
+   "a": 0,
+   "s": "Entschuldigung: the German word for excuse me or apology.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the melody of pitch across a sentence” describes which of the following?",
+   "o": [
+    "der Knacklaut",
+    "das stimmhafte s",
+    "die Satzmelodie",
+    "das Sprechtempo"
+   ],
+   "a": 2,
+   "s": "die Satzmelodie: the melody of pitch across a sentence.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the German adverb meaning gladly, used to show preference” is the definition of",
+   "o": [
+    "Ich mag",
+    "gern",
+    "Ich mag nicht",
+    "Ich interessiere mich fur"
+   ],
+   "a": 1,
+   "s": "gern: the German adverb meaning gladly, used to show preference.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the bill presented for payment” describes which of the following?",
+   "o": [
+    "die Rechnung",
+    "Was kostet das?",
+    "der Markt",
+    "Ich mochte"
+   ],
+   "a": 0,
+   "s": "die Rechnung: the bill presented for payment.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German phrase for I like”",
+   "o": [
+    "gern",
+    "Ich interessiere mich fur",
+    "Ich mag nicht",
+    "Ich mag"
+   ],
+   "a": 3,
+   "s": "Ich mag: the German phrase for I like.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the question asking when the train departs.",
+   "o": [
+    "der Bahnhof",
+    "die Fahrkarte",
+    "der Flughafen",
+    "Wann fahrt der Zug ab?"
+   ],
+   "a": 3,
+   "s": "Wann fahrt der Zug ab?: the question asking when the train departs.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the phrase meaning I am interested in.",
+   "o": [
+    "Ich mag",
+    "Ich interessiere mich fur",
+    "gern",
+    "der Alltag"
+   ],
+   "a": 1,
+   "s": "Ich interessiere mich fur: the phrase meaning I am interested in.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the German expression of many thanks” describes which of the following?",
+   "o": [
+    "Vielen Dank",
+    "Entschuldigung",
+    "Was kostet das?",
+    "der Alltag"
+   ],
+   "a": 0,
+   "s": "Vielen Dank: the German expression of many thanks.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the glottal catch heard before a German vowel at the start of a word”",
+   "o": [
+    "das stimmhafte s",
+    "das Sprechtempo",
+    "die Aussprache uben",
+    "der Knacklaut"
+   ],
+   "a": 3,
+   "s": "der Knacklaut: the glottal catch heard before a German vowel at the start of a word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the bill presented for payment.",
+   "o": [
+    "das Geschaft",
+    "Was kostet das?",
+    "die Rechnung",
+    "bar bezahlen"
+   ],
+   "a": 2,
+   "s": "die Rechnung: the bill presented for payment.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the phrase meaning that pleases me” is the definition of",
+   "o": [
+    "lieber",
+    "gern",
+    "das gefallt mir",
+    "Ich mag nicht"
+   ],
+   "a": 2,
+   "s": "das gefallt mir: the phrase meaning that pleases me.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the phrase meaning I am interested in” is the definition of",
+   "o": [
+    "das gefallt mir",
+    "lieber",
+    "der Alltag",
+    "Ich interessiere mich fur"
+   ],
+   "a": 3,
+   "s": "Ich interessiere mich fur: the phrase meaning I am interested in.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the German adverb meaning gladly, used to show preference.",
+   "o": [
+    "gern",
+    "Ich mag nicht",
+    "Ich mag",
+    "der Alltag"
+   ],
+   "a": 0,
+   "s": "gern: the German adverb meaning gladly, used to show preference.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the phrase meaning that pleases me?",
+   "o": [
+    "Ich interessiere mich fur",
+    "das gefallt mir",
+    "lieber",
+    "Ich mag nicht"
+   ],
+   "a": 1,
+   "s": "das gefallt mir: the phrase meaning that pleases me.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the vowel with two dots, whose sound must be practised?",
+   "o": [
+    "die Endbetonung",
+    "der Umlaut",
+    "der Knacklaut",
+    "das stimmhafte s"
+   ],
+   "a": 1,
+   "s": "der Umlaut: the vowel with two dots, whose sound must be practised.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the setting and circumstances given for a role play.",
+   "o": [
+    "Wie geht es Ihnen?",
+    "die Situation",
+    "Ruckmeldung geben",
+    "die Aufgabe"
+   ],
+   "a": 1,
+   "s": "die Situation: the setting and circumstances given for a role play.",
+   "t": "Role play and pair work",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the railway station” is the definition of",
+   "o": [
+    "der Bahnhof",
+    "umsteigen",
+    "die Abfahrt",
+    "Wann fahrt der Zug ab?"
+   ],
+   "a": 0,
+   "s": "der Bahnhof: the railway station.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the polite German phrase for I would like” is the definition of",
+   "o": [
+    "das Wechselgeld",
+    "das Geschaft",
+    "bar bezahlen",
+    "Ich mochte"
+   ],
+   "a": 3,
+   "s": "Ich mochte: the polite German phrase for I would like.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the language used in ordinary daily talk.",
+   "o": [
+    "die Alltagssprache",
+    "Was kostet das?",
+    "Entschuldigung",
+    "Wie geht es Ihnen?"
+   ],
+   "a": 0,
+   "s": "die Alltagssprache: the language used in ordinary daily talk.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a shop or place of business”",
+   "o": [
+    "der Markt",
+    "das Geschaft",
+    "Ich mochte",
+    "das Wechselgeld"
+   ],
+   "a": 1,
+   "s": "das Geschaft: a shop or place of business.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the airport” describes which of the following?",
+   "o": [
+    "der Bahnhof",
+    "die Abfahrt",
+    "die Fahrkarte",
+    "der Flughafen"
+   ],
+   "a": 3,
+   "s": "der Flughafen: the airport.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the setting and circumstances given for a role play?",
+   "o": [
+    "Ruckmeldung geben",
+    "der Alltag",
+    "die Situation",
+    "die Partnerarbeit"
+   ],
+   "a": 2,
+   "s": "die Situation: the setting and circumstances given for a role play.",
+   "t": "Role play and pair work",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the railway station?",
+   "o": [
+    "der Bahnhof",
+    "umsteigen",
+    "Wann fahrt der Zug ab?",
+    "der Flughafen"
+   ],
+   "a": 0,
+   "s": "der Bahnhof: the railway station.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the glottal catch heard before a German vowel at the start of a word?",
+   "o": [
+    "der Knacklaut",
+    "der Umlaut",
+    "die Endbetonung",
+    "die Satzmelodie"
+   ],
+   "a": 0,
+   "s": "der Knacklaut: the glottal catch heard before a German vowel at the start of a word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the phrase meaning that pleases me”",
+   "o": [
+    "der Alltag",
+    "Ich interessiere mich fur",
+    "gern",
+    "das gefallt mir"
+   ],
+   "a": 3,
+   "s": "das gefallt mir: the phrase meaning that pleases me.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the polite German phrase for I would like?",
+   "o": [
+    "Ich mochte",
+    "bar bezahlen",
+    "das Wechselgeld",
+    "Was kostet das?"
+   ],
+   "a": 0,
+   "s": "Ich mochte: the polite German phrase for I would like.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “to change from one vehicle to another”",
+   "o": [
+    "umsteigen",
+    "der Bahnhof",
+    "die Fahrkarte",
+    "die Verspatung"
+   ],
+   "a": 0,
+   "s": "umsteigen: to change from one vehicle to another.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the polite German question asking how someone is”",
+   "o": [
+    "die Alltagssprache",
+    "Wie geht es Ihnen?",
+    "Was kostet das?",
+    "der Alltag"
+   ],
+   "a": 1,
+   "s": "Wie geht es Ihnen?: the polite German question asking how someone is.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the glottal catch heard before a German vowel at the start of a word.",
+   "o": [
+    "die Satzmelodie",
+    "der Knacklaut",
+    "die Aussprache uben",
+    "das Sprechtempo"
+   ],
+   "a": 1,
+   "s": "der Knacklaut: the glottal catch heard before a German vowel at the start of a word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the German adverb meaning gladly, used to show preference”",
+   "o": [
+    "das gefallt mir",
+    "gern",
+    "Ich interessiere mich fur",
+    "lieber"
+   ],
+   "a": 1,
+   "s": "gern: the German adverb meaning gladly, used to show preference.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the reply that one is well?",
+   "o": [
+    "Entschuldigung",
+    "Was kostet das?",
+    "Wie geht es Ihnen?",
+    "Es geht mir gut"
+   ],
+   "a": 3,
+   "s": "Es geht mir gut: the reply that one is well.",
+   "t": "Everyday conversation in German",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the market where goods are sold?",
+   "o": [
+    "das Wechselgeld",
+    "bar bezahlen",
+    "der Markt",
+    "Ich mochte"
+   ],
+   "a": 2,
+   "s": "der Markt: the market where goods are sold.",
+   "t": "Shopping and market talk",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the departure of a vehicle.",
+   "o": [
+    "die Abfahrt",
+    "die Verspatung",
+    "Wann fahrt der Zug ab?",
+    "umsteigen"
+   ],
+   "a": 0,
+   "s": "die Abfahrt: the departure of a vehicle.",
+   "t": "Travel and transport expressions",
+   "d": "very difficult"
+  },
+  {
+   "q": "“to give feedback on a partner's performance” is the definition of",
+   "o": [
+    "die Situation",
+    "der Alltag",
+    "Wie geht es Ihnen?",
+    "Ruckmeldung geben"
+   ],
+   "a": 3,
+   "s": "Ruckmeldung geben: to give feedback on a partner's performance.",
+   "t": "Role play and pair work",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the stress placed at the end of a phrase.",
+   "o": [
+    "der Knacklaut",
+    "die Endbetonung",
+    "das Sprechtempo",
+    "der Umlaut"
+   ],
+   "a": 1,
+   "s": "die Endbetonung: the stress placed at the end of a phrase.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the voiced s sound at the start of a German word”",
+   "o": [
+    "das stimmhafte s",
+    "die Endbetonung",
+    "die Satzmelodie",
+    "der Knacklaut"
+   ],
+   "a": 0,
+   "s": "das stimmhafte s: the voiced s sound at the start of a German word.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the vowel with two dots, whose sound must be practised”",
+   "o": [
+    "das Sprechtempo",
+    "der Umlaut",
+    "die Satzmelodie",
+    "der Knacklaut"
+   ],
+   "a": 1,
+   "s": "der Umlaut: the vowel with two dots, whose sound must be practised.",
+   "t": "Pronunciation and intonation practice",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the German phrase for I do not like?",
+   "o": [
+    "das gefallt mir",
+    "gern",
+    "Ich mag nicht",
+    "Ich mag"
+   ],
+   "a": 2,
+   "s": "Ich mag nicht: the German phrase for I do not like.",
+   "t": "Expressing likes and dislikes",
+   "d": "very difficult"
+  }
+ ]
+}
