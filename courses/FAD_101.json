@@ -1,0 +1,3973 @@
+{
+ "code": "FAD 101",
+ "title": "Basic Design I",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "Elements of design in fashion",
+  "Principles of design in fashion",
+  "Colour in fashion design",
+  "Line, texture and silhouette",
+  "Sources of design inspiration",
+  "Design sketching and rendering"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines a specification sheet.",
+   "o": [
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "a quick fashion figure sketch used to try out garment ideas",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the written record of measurements, materials and construction details for a design"
+   ],
+   "a": 3,
+   "s": "a specification sheet: the written record of measurements, materials and construction details for a design. The other options describe a croquis, point in design, fashion illustration.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "harmony in design, as used in engineering drawing, means",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the use of a focal point that draws attention first in a garment",
+    "the agreement of the parts of a design so that they belong together",
+    "the pleasing relation of the parts of a garment to one another and to the body"
+   ],
+   "a": 2,
+   "s": "harmony in design: the agreement of the parts of a design so that they belong together. The other options describe emphasis in design, proportion in design, point in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "a sheath silhouette is best described as",
+   "o": [
+    "the way a fabric hangs and falls under its own weight",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a garment shape that follows the body closely from shoulder to hem",
+    "the outer outline of a garment as seen against a background"
+   ],
+   "a": 2,
+   "s": "a sheath silhouette: a garment shape that follows the body closely from shoulder to hem. The other options describe drape, point in design, silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains space in design.",
+   "o": [
+    "the area left empty around and within shapes in a design",
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull",
+    "the property of light by which the eye distinguishes hues in a design",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 0,
+   "s": "space in design: the area left empty around and within shapes in a design. The other options describe texture in design, colour as an element of design, point in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "silhouette, as used in engineering drawing, means",
+   "o": [
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "the way a fabric hangs and falls under its own weight",
+    "the outer outline of a garment as seen against a background",
+    "a line created by the construction of a garment, such as a seam, dart or pleat"
+   ],
+   "a": 2,
+   "s": "silhouette: the outer outline of a garment as seen against a background. The other options describe a structural line, drape, an A-line silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Line, texture and silhouette, drape refers to",
+   "o": [
+    "the way a fabric hangs and falls under its own weight",
+    "the outer outline of a garment as seen against a background",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a garment shape that follows the body closely from shoulder to hem"
+   ],
+   "a": 0,
+   "s": "drape: the way a fabric hangs and falls under its own weight. The other options describe silhouette, point in design, a sheath silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sources of design inspiration, trend research refers to",
+   "o": [
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the study of what the market and designers are producing in order to plan a collection",
+    "a repeated pattern borrowed from a people's traditional art and craft",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn"
+   ],
+   "a": 1,
+   "s": "trend research: the study of what the market and designers are producing in order to plan a collection. The other options describe a mood board, a source of inspiration, a cultural motif.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines nature as a design source.",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn",
+    "the use of plants, animals, shells and landscape forms as models for design",
+    "the study of what the market and designers are producing in order to plan a collection"
+   ],
+   "a": 2,
+   "s": "nature as a design source: the use of plants, animals, shells and landscape forms as models for design. The other options describe a source of inspiration, trend research, point in design.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "point in design is best described as",
+   "o": [
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "a flat enclosed area defined by lines or colour",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the property of light by which the eye distinguishes hues in a design"
+   ],
+   "a": 2,
+   "s": "point in design: the smallest visual element, used to draw attention or begin a pattern. The other options describe line as an element of design, shape in design, colour as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a sheath silhouette?",
+   "o": [
+    "a garment shape that follows the body closely from shoulder to hem",
+    "the way a fabric hangs and falls under its own weight",
+    "a line applied to a garment for ornament rather than for fit",
+    "the outer outline of a garment as seen against a background"
+   ],
+   "a": 0,
+   "s": "a sheath silhouette: a garment shape that follows the body closely from shoulder to hem. The other options describe a decorative line, silhouette, drape.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes rhythm in design?",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically",
+    "the pleasing relation of the parts of a garment to one another and to the body",
+    "the repetition or graduation of elements that leads the eye through a design"
+   ],
+   "a": 3,
+   "s": "rhythm in design: the repetition or graduation of elements that leads the eye through a design. The other options describe balance in design, proportion in design, point in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an analogous colour scheme.",
+   "o": [
+    "a scheme built from colours next to each other on the colour wheel",
+    "the circular arrangement of hues used to plan colour schemes",
+    "the lightness or darkness of a colour",
+    "the name of a colour such as red, blue or green"
+   ],
+   "a": 0,
+   "s": "an analogous colour scheme: a scheme built from colours next to each other on the colour wheel. The other options describe the colour wheel, value in colour, hue.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a croquis.",
+   "o": [
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "the written record of measurements, materials and construction details for a design",
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims",
+    "a quick fashion figure sketch used to try out garment ideas"
+   ],
+   "a": 3,
+   "s": "a croquis: a quick fashion figure sketch used to try out garment ideas. The other options describe a technical flat, a specification sheet, fashion illustration.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Principles of design in fashion, unity in design refers to",
+   "o": [
+    "the quality that makes a design read as one complete whole",
+    "the agreement of the parts of a design so that they belong together",
+    "the use of a focal point that draws attention first in a garment",
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically"
+   ],
+   "a": 0,
+   "s": "unity in design: the quality that makes a design read as one complete whole. The other options describe balance in design, emphasis in design, harmony in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Elements of design in fashion, texture in design refers to",
+   "o": [
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull",
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a flat enclosed area defined by lines or colour"
+   ],
+   "a": 0,
+   "s": "texture in design: the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull. The other options describe line as an element of design, point in design, shape in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "warm and cool colours is best described as",
+   "o": [
+    "the strength or purity of a colour",
+    "the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green",
+    "the circular arrangement of hues used to plan colour schemes",
+    "a scheme built from colours next to each other on the colour wheel"
+   ],
+   "a": 1,
+   "s": "warm and cool colours: the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green. The other options describe chroma, an analogous colour scheme, the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sources of design inspiration, a source of inspiration refers to",
+   "o": [
+    "the use of plants, animals, shells and landscape forms as models for design",
+    "a repeated pattern borrowed from a people's traditional art and craft",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn",
+    "the study of dress from earlier periods as a source of new design ideas"
+   ],
+   "a": 2,
+   "s": "a source of inspiration: the starting point, such as nature, culture or history, from which design ideas are drawn. The other options describe nature as a design source, historical costume as inspiration, a cultural motif.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes colour as an element of design?",
+   "o": [
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull",
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the property of light by which the eye distinguishes hues in a design",
+    "the three dimensional quality of a garment as it stands or drapes on the body"
+   ],
+   "a": 2,
+   "s": "colour as an element of design: the property of light by which the eye distinguishes hues in a design. The other options describe form in design, texture in design, line as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes warm and cool colours?",
+   "o": [
+    "the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green",
+    "the strength or purity of a colour",
+    "the circular arrangement of hues used to plan colour schemes",
+    "a scheme built from two colours opposite each other on the colour wheel"
+   ],
+   "a": 0,
+   "s": "warm and cool colours: the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green. The other options describe chroma, the colour wheel, a complementary colour scheme.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes value in colour?",
+   "o": [
+    "the circular arrangement of hues used to plan colour schemes",
+    "a scheme built from colours next to each other on the colour wheel",
+    "the lightness or darkness of a colour",
+    "the name of a colour such as red, blue or green"
+   ],
+   "a": 2,
+   "s": "value in colour: the lightness or darkness of a colour. The other options describe the colour wheel, an analogous colour scheme, hue.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains value in colour.",
+   "o": [
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "the circular arrangement of hues used to plan colour schemes",
+    "the lightness or darkness of a colour",
+    "the name of a colour such as red, blue or green"
+   ],
+   "a": 2,
+   "s": "value in colour: the lightness or darkness of a colour. The other options describe a complementary colour scheme, the colour wheel, hue.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "shape in design, as used in engineering drawing, means",
+   "o": [
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull",
+    "a flat enclosed area defined by lines or colour",
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 1,
+   "s": "shape in design: a flat enclosed area defined by lines or colour. The other options describe point in design, line as an element of design, texture in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "shape in design is best described as",
+   "o": [
+    "the property of light by which the eye distinguishes hues in a design",
+    "the area left empty around and within shapes in a design",
+    "a flat enclosed area defined by lines or colour",
+    "the three dimensional quality of a garment as it stands or drapes on the body"
+   ],
+   "a": 2,
+   "s": "shape in design: a flat enclosed area defined by lines or colour. The other options describe colour as an element of design, space in design, form in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "a specification sheet, as used in engineering drawing, means",
+   "o": [
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a small sample of a colour or fabric used in planning a design",
+    "the written record of measurements, materials and construction details for a design"
+   ],
+   "a": 3,
+   "s": "a specification sheet: the written record of measurements, materials and construction details for a design. The other options describe point in design, a colour swatch, fashion illustration.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Elements of design in fashion, point in design refers to",
+   "o": [
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "a flat enclosed area defined by lines or colour",
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 3,
+   "s": "point in design: the smallest visual element, used to draw attention or begin a pattern. The other options describe texture in design, shape in design, line as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a mood board.",
+   "o": [
+    "the starting point, such as nature, culture or history, from which design ideas are drawn",
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the study of dress from earlier periods as a source of new design ideas",
+    "a repeated pattern borrowed from a people's traditional art and craft"
+   ],
+   "a": 1,
+   "s": "a mood board: a collection of images, fabrics and colours assembled to express the direction of a design. The other options describe a cultural motif, historical costume as inspiration, a source of inspiration.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "hue, as used in engineering drawing, means",
+   "o": [
+    "the strength or purity of a colour",
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "the lightness or darkness of a colour",
+    "the name of a colour such as red, blue or green"
+   ],
+   "a": 3,
+   "s": "hue: the name of a colour such as red, blue or green. The other options describe a complementary colour scheme, chroma, value in colour.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a structural line?",
+   "o": [
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "a garment shape that follows the body closely from shoulder to hem",
+    "the outer outline of a garment as seen against a background",
+    "a line created by the construction of a garment, such as a seam, dart or pleat"
+   ],
+   "a": 3,
+   "s": "a structural line: a line created by the construction of a garment, such as a seam, dart or pleat. The other options describe a sheath silhouette, an A-line silhouette, silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "a croquis, as used in engineering drawing, means",
+   "o": [
+    "the written record of measurements, materials and construction details for a design",
+    "a quick fashion figure sketch used to try out garment ideas",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the drawing of garments on a stylised figure to communicate mood and design"
+   ],
+   "a": 1,
+   "s": "a croquis: a quick fashion figure sketch used to try out garment ideas. The other options describe fashion illustration, point in design, a specification sheet.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "a rendering medium is best described as",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "the material such as gouache, marker or watercolour used to colour a design sketch",
+    "a small sample of a colour or fabric used in planning a design"
+   ],
+   "a": 2,
+   "s": "a rendering medium: the material such as gouache, marker or watercolour used to colour a design sketch. The other options describe fashion illustration, a colour swatch, point in design.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "unity in design, as used in engineering drawing, means",
+   "o": [
+    "the quality that makes a design read as one complete whole",
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically",
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the use of a focal point that draws attention first in a garment"
+   ],
+   "a": 0,
+   "s": "unity in design: the quality that makes a design read as one complete whole. The other options describe emphasis in design, balance in design, rhythm in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Colour in fashion design, warm and cool colours refers to",
+   "o": [
+    "a scheme built from colours next to each other on the colour wheel",
+    "the name of a colour such as red, blue or green",
+    "the strength or purity of a colour",
+    "the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green"
+   ],
+   "a": 3,
+   "s": "warm and cool colours: the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green. The other options describe chroma, an analogous colour scheme, hue.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an analogous colour scheme.",
+   "o": [
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "a scheme built from colours next to each other on the colour wheel",
+    "the circular arrangement of hues used to plan colour schemes",
+    "the name of a colour such as red, blue or green"
+   ],
+   "a": 1,
+   "s": "an analogous colour scheme: a scheme built from colours next to each other on the colour wheel. The other options describe hue, the colour wheel, a complementary colour scheme.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "a mood board is best described as",
+   "o": [
+    "the study of dress from earlier periods as a source of new design ideas",
+    "the use of plants, animals, shells and landscape forms as models for design",
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "a repeated pattern borrowed from a people's traditional art and craft"
+   ],
+   "a": 2,
+   "s": "a mood board: a collection of images, fabrics and colours assembled to express the direction of a design. The other options describe a cultural motif, historical costume as inspiration, nature as a design source.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a colour swatch.",
+   "o": [
+    "the written record of measurements, materials and construction details for a design",
+    "a quick fashion figure sketch used to try out garment ideas",
+    "a small sample of a colour or fabric used in planning a design",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 2,
+   "s": "a colour swatch: a small sample of a colour or fabric used in planning a design. The other options describe a specification sheet, point in design, a croquis.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "a sheath silhouette, as used in engineering drawing, means",
+   "o": [
+    "the outer outline of a garment as seen against a background",
+    "a line applied to a garment for ornament rather than for fit",
+    "a garment shape that follows the body closely from shoulder to hem",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 2,
+   "s": "a sheath silhouette: a garment shape that follows the body closely from shoulder to hem. The other options describe point in design, silhouette, a decorative line.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "balance in design is best described as",
+   "o": [
+    "the use of a focal point that draws attention first in a garment",
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 2,
+   "s": "balance in design: the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically. The other options describe rhythm in design, emphasis in design, point in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a cultural motif.",
+   "o": [
+    "a repeated pattern borrowed from a people's traditional art and craft",
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the study of what the market and designers are producing in order to plan a collection"
+   ],
+   "a": 0,
+   "s": "a cultural motif: a repeated pattern borrowed from a people's traditional art and craft. The other options describe trend research, a mood board, point in design.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "a technical flat, as used in engineering drawing, means",
+   "o": [
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "a quick fashion figure sketch used to try out garment ideas",
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 2,
+   "s": "a technical flat: a precise drawing of a garment laid flat, showing seams, stitches and trims. The other options describe fashion illustration, a croquis, point in design.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a technical flat?",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a quick fashion figure sketch used to try out garment ideas",
+    "the written record of measurements, materials and construction details for a design",
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims"
+   ],
+   "a": 3,
+   "s": "a technical flat: a precise drawing of a garment laid flat, showing seams, stitches and trims. The other options describe point in design, a croquis, a specification sheet.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains proportion in design.",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the use of a focal point that draws attention first in a garment",
+    "the pleasing relation of the parts of a garment to one another and to the body"
+   ],
+   "a": 3,
+   "s": "proportion in design: the pleasing relation of the parts of a garment to one another and to the body. The other options describe rhythm in design, emphasis in design, point in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "space in design is best described as",
+   "o": [
+    "the property of light by which the eye distinguishes hues in a design",
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the area left empty around and within shapes in a design",
+    "the three dimensional quality of a garment as it stands or drapes on the body"
+   ],
+   "a": 2,
+   "s": "space in design: the area left empty around and within shapes in a design. The other options describe line as an element of design, form in design, colour as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a decorative line?",
+   "o": [
+    "the outer outline of a garment as seen against a background",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a line applied to a garment for ornament rather than for fit",
+    "a garment shape that follows the body closely from shoulder to hem"
+   ],
+   "a": 2,
+   "s": "a decorative line: a line applied to a garment for ornament rather than for fit. The other options describe silhouette, point in design, a sheath silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Design sketching and rendering, a rendering medium refers to",
+   "o": [
+    "the material such as gouache, marker or watercolour used to colour a design sketch",
+    "the written record of measurements, materials and construction details for a design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the drawing of garments on a stylised figure to communicate mood and design"
+   ],
+   "a": 0,
+   "s": "a rendering medium: the material such as gouache, marker or watercolour used to colour a design sketch. The other options describe point in design, a specification sheet, fashion illustration.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines shape in design.",
+   "o": [
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "a flat enclosed area defined by lines or colour",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the area left empty around and within shapes in a design"
+   ],
+   "a": 1,
+   "s": "shape in design: a flat enclosed area defined by lines or colour. The other options describe point in design, space in design, line as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "space in design, as used in engineering drawing, means",
+   "o": [
+    "the property of light by which the eye distinguishes hues in a design",
+    "the area left empty around and within shapes in a design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull"
+   ],
+   "a": 1,
+   "s": "space in design: the area left empty around and within shapes in a design. The other options describe colour as an element of design, point in design, texture in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "nature as a design source is best described as",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the use of plants, animals, shells and landscape forms as models for design",
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn"
+   ],
+   "a": 1,
+   "s": "nature as a design source: the use of plants, animals, shells and landscape forms as models for design. The other options describe point in design, a source of inspiration, a mood board.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sources of design inspiration, historical costume as inspiration refers to",
+   "o": [
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the study of dress from earlier periods as a source of new design ideas",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 1,
+   "s": "historical costume as inspiration: the study of dress from earlier periods as a source of new design ideas. The other options describe a mood board, a source of inspiration, point in design.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "fashion illustration is best described as",
+   "o": [
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims",
+    "a small sample of a colour or fabric used in planning a design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the drawing of garments on a stylised figure to communicate mood and design"
+   ],
+   "a": 3,
+   "s": "fashion illustration: the drawing of garments on a stylised figure to communicate mood and design. The other options describe point in design, a technical flat, a colour swatch.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Elements of design in fashion, form in design refers to",
+   "o": [
+    "the three dimensional quality of a garment as it stands or drapes on the body",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the property of light by which the eye distinguishes hues in a design",
+    "a mark that leads the eye and defines shape and direction in a garment"
+   ],
+   "a": 0,
+   "s": "form in design: the three dimensional quality of a garment as it stands or drapes on the body. The other options describe point in design, line as an element of design, colour as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "harmony in design is best described as",
+   "o": [
+    "the use of a focal point that draws attention first in a garment",
+    "the agreement of the parts of a design so that they belong together",
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically",
+    "the quality that makes a design read as one complete whole"
+   ],
+   "a": 1,
+   "s": "harmony in design: the agreement of the parts of a design so that they belong together. The other options describe balance in design, emphasis in design, unity in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains silhouette.",
+   "o": [
+    "a garment shape that follows the body closely from shoulder to hem",
+    "a line applied to a garment for ornament rather than for fit",
+    "a line created by the construction of a garment, such as a seam, dart or pleat",
+    "the outer outline of a garment as seen against a background"
+   ],
+   "a": 3,
+   "s": "silhouette: the outer outline of a garment as seen against a background. The other options describe a structural line, a sheath silhouette, a decorative line.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "point in design, as used in engineering drawing, means",
+   "o": [
+    "a flat enclosed area defined by lines or colour",
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a mark that leads the eye and defines shape and direction in a garment"
+   ],
+   "a": 2,
+   "s": "point in design: the smallest visual element, used to draw attention or begin a pattern. The other options describe shape in design, texture in design, line as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "the colour wheel is best described as",
+   "o": [
+    "the circular arrangement of hues used to plan colour schemes",
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "the lightness or darkness of a colour",
+    "a scheme built from colours next to each other on the colour wheel"
+   ],
+   "a": 0,
+   "s": "the colour wheel: the circular arrangement of hues used to plan colour schemes. The other options describe value in colour, a complementary colour scheme, an analogous colour scheme.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "hue is best described as",
+   "o": [
+    "the strength or purity of a colour",
+    "the name of a colour such as red, blue or green",
+    "a scheme built from colours next to each other on the colour wheel",
+    "a scheme built from two colours opposite each other on the colour wheel"
+   ],
+   "a": 1,
+   "s": "hue: the name of a colour such as red, blue or green. The other options describe a complementary colour scheme, chroma, an analogous colour scheme.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "form in design, as used in engineering drawing, means",
+   "o": [
+    "the three dimensional quality of a garment as it stands or drapes on the body",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the area left empty around and within shapes in a design"
+   ],
+   "a": 0,
+   "s": "form in design: the three dimensional quality of a garment as it stands or drapes on the body. The other options describe space in design, line as an element of design, point in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Sources of design inspiration, a cultural motif refers to",
+   "o": [
+    "the study of dress from earlier periods as a source of new design ideas",
+    "a repeated pattern borrowed from a people's traditional art and craft",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn"
+   ],
+   "a": 1,
+   "s": "a cultural motif: a repeated pattern borrowed from a people's traditional art and craft. The other options describe point in design, historical costume as inspiration, a source of inspiration.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes balance in design?",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the use of a focal point that draws attention first in a garment",
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically"
+   ],
+   "a": 3,
+   "s": "balance in design: the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically. The other options describe point in design, rhythm in design, emphasis in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a technical flat.",
+   "o": [
+    "the material such as gouache, marker or watercolour used to colour a design sketch",
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a quick fashion figure sketch used to try out garment ideas"
+   ],
+   "a": 1,
+   "s": "a technical flat: a precise drawing of a garment laid flat, showing seams, stitches and trims. The other options describe a croquis, a rendering medium, point in design.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a rendering medium?",
+   "o": [
+    "the material such as gouache, marker or watercolour used to colour a design sketch",
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims",
+    "a quick fashion figure sketch used to try out garment ideas"
+   ],
+   "a": 0,
+   "s": "a rendering medium: the material such as gouache, marker or watercolour used to colour a design sketch. The other options describe fashion illustration, a croquis, a technical flat.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a source of inspiration?",
+   "o": [
+    "a repeated pattern borrowed from a people's traditional art and craft",
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the study of what the market and designers are producing in order to plan a collection",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn"
+   ],
+   "a": 3,
+   "s": "a source of inspiration: the starting point, such as nature, culture or history, from which design ideas are drawn. The other options describe trend research, a cultural motif, a mood board.",
+   "t": "Sources of design inspiration",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a decorative line.",
+   "o": [
+    "a line created by the construction of a garment, such as a seam, dart or pleat",
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "a line applied to a garment for ornament rather than for fit",
+    "the outer outline of a garment as seen against a background"
+   ],
+   "a": 2,
+   "s": "a decorative line: a line applied to a garment for ornament rather than for fit. The other options describe silhouette, an A-line silhouette, a structural line.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "unity in design is best described as",
+   "o": [
+    "the quality that makes a design read as one complete whole",
+    "the pleasing relation of the parts of a garment to one another and to the body",
+    "the agreement of the parts of a design so that they belong together",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 0,
+   "s": "unity in design: the quality that makes a design read as one complete whole. The other options describe proportion in design, point in design, harmony in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes line as an element of design?",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the area left empty around and within shapes in a design",
+    "the property of light by which the eye distinguishes hues in a design",
+    "a mark that leads the eye and defines shape and direction in a garment"
+   ],
+   "a": 3,
+   "s": "line as an element of design: a mark that leads the eye and defines shape and direction in a garment. The other options describe space in design, colour as an element of design, point in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Principles of design in fashion, proportion in design refers to",
+   "o": [
+    "the use of a focal point that draws attention first in a garment",
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the pleasing relation of the parts of a garment to one another and to the body"
+   ],
+   "a": 3,
+   "s": "proportion in design: the pleasing relation of the parts of a garment to one another and to the body. The other options describe emphasis in design, point in design, rhythm in design.",
+   "t": "Principles of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Colour in fashion design, hue refers to",
+   "o": [
+    "the name of a colour such as red, blue or green",
+    "a scheme built from colours next to each other on the colour wheel",
+    "the lightness or darkness of a colour",
+    "the circular arrangement of hues used to plan colour schemes"
+   ],
+   "a": 0,
+   "s": "hue: the name of a colour such as red, blue or green. The other options describe an analogous colour scheme, value in colour, the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines drape.",
+   "o": [
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the outer outline of a garment as seen against a background",
+    "the way a fabric hangs and falls under its own weight"
+   ],
+   "a": 3,
+   "s": "drape: the way a fabric hangs and falls under its own weight. The other options describe an A-line silhouette, point in design, silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "chroma, as used in engineering drawing, means",
+   "o": [
+    "the lightness or darkness of a colour",
+    "the strength or purity of a colour",
+    "the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green",
+    "the circular arrangement of hues used to plan colour schemes"
+   ],
+   "a": 1,
+   "s": "chroma: the strength or purity of a colour. The other options describe the colour wheel, warm and cool colours, value in colour.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "texture in design, as used in engineering drawing, means",
+   "o": [
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the property of light by which the eye distinguishes hues in a design",
+    "the area left empty around and within shapes in a design",
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull"
+   ],
+   "a": 3,
+   "s": "texture in design: the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull. The other options describe space in design, line as an element of design, colour as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "chroma is best described as",
+   "o": [
+    "the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green",
+    "the strength or purity of a colour",
+    "a scheme built from colours next to each other on the colour wheel",
+    "the lightness or darkness of a colour"
+   ],
+   "a": 1,
+   "s": "chroma: the strength or purity of a colour. The other options describe an analogous colour scheme, value in colour, warm and cool colours.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "a colour swatch, as used in engineering drawing, means",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims",
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "a small sample of a colour or fabric used in planning a design"
+   ],
+   "a": 3,
+   "s": "a colour swatch: a small sample of a colour or fabric used in planning a design. The other options describe a technical flat, point in design, fashion illustration.",
+   "t": "Design sketching and rendering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an A-line silhouette?",
+   "o": [
+    "a line created by the construction of a garment, such as a seam, dart or pleat",
+    "a line applied to a garment for ornament rather than for fit",
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "the outer outline of a garment as seen against a background"
+   ],
+   "a": 2,
+   "s": "an A-line silhouette: a garment shape that is narrow at the top and widens towards the hem. The other options describe silhouette, a decorative line, a structural line.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an A-line silhouette.",
+   "o": [
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "the outer outline of a garment as seen against a background",
+    "a garment shape that follows the body closely from shoulder to hem",
+    "a line applied to a garment for ornament rather than for fit"
+   ],
+   "a": 0,
+   "s": "an A-line silhouette: a garment shape that is narrow at the top and widens towards the hem. The other options describe a decorative line, silhouette, a sheath silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines colour as an element of design.",
+   "o": [
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "a flat enclosed area defined by lines or colour",
+    "the property of light by which the eye distinguishes hues in a design",
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull"
+   ],
+   "a": 2,
+   "s": "colour as an element of design: the property of light by which the eye distinguishes hues in a design. The other options describe line as an element of design, shape in design, texture in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the colour wheel.",
+   "o": [
+    "the strength or purity of a colour",
+    "the lightness or darkness of a colour",
+    "the circular arrangement of hues used to plan colour schemes",
+    "a scheme built from colours next to each other on the colour wheel"
+   ],
+   "a": 2,
+   "s": "the colour wheel: the circular arrangement of hues used to plan colour schemes. The other options describe an analogous colour scheme, chroma, value in colour.",
+   "t": "Colour in fashion design",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines form in design.",
+   "o": [
+    "the three dimensional quality of a garment as it stands or drapes on the body",
+    "the area left empty around and within shapes in a design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull"
+   ],
+   "a": 0,
+   "s": "form in design: the three dimensional quality of a garment as it stands or drapes on the body. The other options describe point in design, space in design, texture in design.",
+   "t": "Elements of design in fashion",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a cultural motif.",
+   "o": [
+    "the study of what the market and designers are producing in order to plan a collection",
+    "a repeated pattern borrowed from a people's traditional art and craft",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn"
+   ],
+   "a": 1,
+   "s": "a cultural motif: a repeated pattern borrowed from a people's traditional art and craft. The other options describe trend research, point in design, a source of inspiration.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines rhythm in design.",
+   "o": [
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically",
+    "the agreement of the parts of a design so that they belong together",
+    "the pleasing relation of the parts of a garment to one another and to the body",
+    "the repetition or graduation of elements that leads the eye through a design"
+   ],
+   "a": 3,
+   "s": "rhythm in design: the repetition or graduation of elements that leads the eye through a design. The other options describe harmony in design, proportion in design, balance in design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Colour in fashion design, value in colour refers to",
+   "o": [
+    "the name of a colour such as red, blue or green",
+    "the lightness or darkness of a colour",
+    "a scheme built from colours next to each other on the colour wheel",
+    "a scheme built from two colours opposite each other on the colour wheel"
+   ],
+   "a": 1,
+   "s": "value in colour: the lightness or darkness of a colour. The other options describe hue, a complementary colour scheme, an analogous colour scheme.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Elements of design in fashion, colour as an element of design refers to",
+   "o": [
+    "the property of light by which the eye distinguishes hues in a design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a flat enclosed area defined by lines or colour",
+    "a mark that leads the eye and defines shape and direction in a garment"
+   ],
+   "a": 0,
+   "s": "colour as an element of design: the property of light by which the eye distinguishes hues in a design. The other options describe line as an element of design, shape in design, point in design.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes historical costume as inspiration?",
+   "o": [
+    "the study of dress from earlier periods as a source of new design ideas",
+    "a repeated pattern borrowed from a people's traditional art and craft",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn",
+    "the use of plants, animals, shells and landscape forms as models for design"
+   ],
+   "a": 0,
+   "s": "historical costume as inspiration: the study of dress from earlier periods as a source of new design ideas. The other options describe nature as a design source, a cultural motif, a source of inspiration.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an analogous colour scheme?",
+   "o": [
+    "the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green",
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "a scheme built from colours next to each other on the colour wheel",
+    "the circular arrangement of hues used to plan colour schemes"
+   ],
+   "a": 2,
+   "s": "an analogous colour scheme: a scheme built from colours next to each other on the colour wheel. The other options describe warm and cool colours, the colour wheel, a complementary colour scheme.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Colour in fashion design, chroma refers to",
+   "o": [
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "the name of a colour such as red, blue or green",
+    "the strength or purity of a colour",
+    "the circular arrangement of hues used to plan colour schemes"
+   ],
+   "a": 2,
+   "s": "chroma: the strength or purity of a colour. The other options describe hue, a complementary colour scheme, the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Sources of design inspiration, nature as a design source refers to",
+   "o": [
+    "the use of plants, animals, shells and landscape forms as models for design",
+    "the study of dress from earlier periods as a source of new design ideas",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a repeated pattern borrowed from a people's traditional art and craft"
+   ],
+   "a": 0,
+   "s": "nature as a design source: the use of plants, animals, shells and landscape forms as models for design. The other options describe point in design, a cultural motif, historical costume as inspiration.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a complementary colour scheme.",
+   "o": [
+    "the lightness or darkness of a colour",
+    "the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green",
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "the circular arrangement of hues used to plan colour schemes"
+   ],
+   "a": 2,
+   "s": "a complementary colour scheme: a scheme built from two colours opposite each other on the colour wheel. The other options describe the colour wheel, value in colour, warm and cool colours.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes fashion illustration?",
+   "o": [
+    "the written record of measurements, materials and construction details for a design",
+    "a quick fashion figure sketch used to try out garment ideas",
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims",
+    "the drawing of garments on a stylised figure to communicate mood and design"
+   ],
+   "a": 3,
+   "s": "fashion illustration: the drawing of garments on a stylised figure to communicate mood and design. The other options describe a croquis, a technical flat, a specification sheet.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains harmony in design.",
+   "o": [
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the use of a focal point that draws attention first in a garment",
+    "the agreement of the parts of a design so that they belong together",
+    "the quality that makes a design read as one complete whole"
+   ],
+   "a": 2,
+   "s": "harmony in design: the agreement of the parts of a design so that they belong together. The other options describe rhythm in design, emphasis in design, unity in design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "a structural line, as used in engineering drawing, means",
+   "o": [
+    "a line applied to a garment for ornament rather than for fit",
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "a line created by the construction of a garment, such as a seam, dart or pleat",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 2,
+   "s": "a structural line: a line created by the construction of a garment, such as a seam, dart or pleat. The other options describe an A-line silhouette, point in design, a decorative line.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a structural line.",
+   "o": [
+    "a line created by the construction of a garment, such as a seam, dart or pleat",
+    "a garment shape that follows the body closely from shoulder to hem",
+    "a line applied to a garment for ornament rather than for fit",
+    "a garment shape that is narrow at the top and widens towards the hem"
+   ],
+   "a": 0,
+   "s": "a structural line: a line created by the construction of a garment, such as a seam, dart or pleat. The other options describe a sheath silhouette, a decorative line, an A-line silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "rhythm in design, as used in engineering drawing, means",
+   "o": [
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the use of a focal point that draws attention first in a garment",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the pleasing relation of the parts of a garment to one another and to the body"
+   ],
+   "a": 0,
+   "s": "rhythm in design: the repetition or graduation of elements that leads the eye through a design. The other options describe proportion in design, emphasis in design, point in design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Principles of design in fashion, emphasis in design refers to",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the quality that makes a design read as one complete whole",
+    "the use of a focal point that draws attention first in a garment"
+   ],
+   "a": 3,
+   "s": "emphasis in design: the use of a focal point that draws attention first in a garment. The other options describe unity in design, point in design, rhythm in design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Line, texture and silhouette, an A-line silhouette refers to",
+   "o": [
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "a garment shape that follows the body closely from shoulder to hem",
+    "the outer outline of a garment as seen against a background",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 0,
+   "s": "an A-line silhouette: a garment shape that is narrow at the top and widens towards the hem. The other options describe a sheath silhouette, point in design, silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Design sketching and rendering, fashion illustration refers to",
+   "o": [
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims",
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a quick fashion figure sketch used to try out garment ideas"
+   ],
+   "a": 1,
+   "s": "fashion illustration: the drawing of garments on a stylised figure to communicate mood and design. The other options describe a technical flat, point in design, a croquis.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains texture in design.",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull",
+    "the area left empty around and within shapes in a design"
+   ],
+   "a": 2,
+   "s": "texture in design: the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull. The other options describe space in design, point in design, line as an element of design.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes emphasis in design?",
+   "o": [
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically",
+    "the pleasing relation of the parts of a garment to one another and to the body",
+    "the agreement of the parts of a design so that they belong together",
+    "the use of a focal point that draws attention first in a garment"
+   ],
+   "a": 3,
+   "s": "emphasis in design: the use of a focal point that draws attention first in a garment. The other options describe balance in design, harmony in design, proportion in design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains line as an element of design.",
+   "o": [
+    "the three dimensional quality of a garment as it stands or drapes on the body",
+    "the property of light by which the eye distinguishes hues in a design",
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the area left empty around and within shapes in a design"
+   ],
+   "a": 2,
+   "s": "line as an element of design: a mark that leads the eye and defines shape and direction in a garment. The other options describe form in design, colour as an element of design, space in design.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "the colour wheel, as used in engineering drawing, means",
+   "o": [
+    "a scheme built from colours next to each other on the colour wheel",
+    "the strength or purity of a colour",
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "the circular arrangement of hues used to plan colour schemes"
+   ],
+   "a": 3,
+   "s": "the colour wheel: the circular arrangement of hues used to plan colour schemes. The other options describe a complementary colour scheme, chroma, an analogous colour scheme.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "a complementary colour scheme, as used in engineering drawing, means",
+   "o": [
+    "a scheme built from colours next to each other on the colour wheel",
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "the lightness or darkness of a colour",
+    "the strength or purity of a colour"
+   ],
+   "a": 1,
+   "s": "a complementary colour scheme: a scheme built from two colours opposite each other on the colour wheel. The other options describe chroma, an analogous colour scheme, value in colour.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "trend research is best described as",
+   "o": [
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "a repeated pattern borrowed from a people's traditional art and craft",
+    "the use of plants, animals, shells and landscape forms as models for design",
+    "the study of what the market and designers are producing in order to plan a collection"
+   ],
+   "a": 3,
+   "s": "trend research: the study of what the market and designers are producing in order to plan a collection. The other options describe a mood board, nature as a design source, a cultural motif.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "a complementary colour scheme is best described as",
+   "o": [
+    "the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green",
+    "the name of a colour such as red, blue or green",
+    "a scheme built from two colours opposite each other on the colour wheel",
+    "the strength or purity of a colour"
+   ],
+   "a": 2,
+   "s": "a complementary colour scheme: a scheme built from two colours opposite each other on the colour wheel. The other options describe chroma, warm and cool colours, hue.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Design sketching and rendering, a croquis refers to",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a quick fashion figure sketch used to try out garment ideas",
+    "the drawing of garments on a stylised figure to communicate mood and design",
+    "a precise drawing of a garment laid flat, showing seams, stitches and trims"
+   ],
+   "a": 1,
+   "s": "a croquis: a quick fashion figure sketch used to try out garment ideas. The other options describe a technical flat, point in design, fashion illustration.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains trend research.",
+   "o": [
+    "the study of what the market and designers are producing in order to plan a collection",
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the use of plants, animals, shells and landscape forms as models for design"
+   ],
+   "a": 0,
+   "s": "trend research: the study of what the market and designers are producing in order to plan a collection. The other options describe nature as a design source, a mood board, point in design.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes proportion in design?",
+   "o": [
+    "the pleasing relation of the parts of a garment to one another and to the body",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the agreement of the parts of a design so that they belong together",
+    "the quality that makes a design read as one complete whole"
+   ],
+   "a": 0,
+   "s": "proportion in design: the pleasing relation of the parts of a garment to one another and to the body. The other options describe point in design, unity in design, harmony in design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a mood board.",
+   "o": [
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the study of what the market and designers are producing in order to plan a collection",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a repeated pattern borrowed from a people's traditional art and craft"
+   ],
+   "a": 0,
+   "s": "a mood board: a collection of images, fabrics and colours assembled to express the direction of a design. The other options describe a cultural motif, trend research, point in design.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a decorative line.",
+   "o": [
+    "a line applied to a garment for ornament rather than for fit",
+    "a garment shape that follows the body closely from shoulder to hem",
+    "the outer outline of a garment as seen against a background",
+    "a garment shape that is narrow at the top and widens towards the hem"
+   ],
+   "a": 0,
+   "s": "a decorative line: a line applied to a garment for ornament rather than for fit. The other options describe silhouette, an A-line silhouette, a sheath silhouette.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Design sketching and rendering, a specification sheet refers to",
+   "o": [
+    "a quick fashion figure sketch used to try out garment ideas",
+    "the written record of measurements, materials and construction details for a design",
+    "the material such as gouache, marker or watercolour used to colour a design sketch",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 1,
+   "s": "a specification sheet: the written record of measurements, materials and construction details for a design. The other options describe a croquis, point in design, a rendering medium.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains emphasis in design.",
+   "o": [
+    "the use of a focal point that draws attention first in a garment",
+    "the repetition or graduation of elements that leads the eye through a design",
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically",
+    "the quality that makes a design read as one complete whole"
+   ],
+   "a": 0,
+   "s": "emphasis in design: the use of a focal point that draws attention first in a garment. The other options describe balance in design, unity in design, rhythm in design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Principles of design in fashion, balance in design refers to",
+   "o": [
+    "the pleasing relation of the parts of a garment to one another and to the body",
+    "the agreement of the parts of a design so that they belong together",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically"
+   ],
+   "a": 3,
+   "s": "balance in design: the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically. The other options describe point in design, proportion in design, harmony in design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "line as an element of design, as used in engineering drawing, means",
+   "o": [
+    "the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull",
+    "a mark that leads the eye and defines shape and direction in a garment",
+    "the area left empty around and within shapes in a design",
+    "the smallest visual element, used to draw attention or begin a pattern"
+   ],
+   "a": 1,
+   "s": "line as an element of design: a mark that leads the eye and defines shape and direction in a garment. The other options describe point in design, texture in design, space in design.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "drape is best described as",
+   "o": [
+    "a line applied to a garment for ornament rather than for fit",
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "the way a fabric hangs and falls under its own weight",
+    "a line created by the construction of a garment, such as a seam, dart or pleat"
+   ],
+   "a": 2,
+   "s": "drape: the way a fabric hangs and falls under its own weight. The other options describe a structural line, an A-line silhouette, a decorative line.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines historical costume as inspiration.",
+   "o": [
+    "the use of plants, animals, shells and landscape forms as models for design",
+    "a collection of images, fabrics and colours assembled to express the direction of a design",
+    "the study of dress from earlier periods as a source of new design ideas",
+    "the study of what the market and designers are producing in order to plan a collection"
+   ],
+   "a": 2,
+   "s": "historical costume as inspiration: the study of dress from earlier periods as a source of new design ideas. The other options describe nature as a design source, a mood board, trend research.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a colour swatch?",
+   "o": [
+    "the material such as gouache, marker or watercolour used to colour a design sketch",
+    "a small sample of a colour or fabric used in planning a design",
+    "the written record of measurements, materials and construction details for a design",
+    "the drawing of garments on a stylised figure to communicate mood and design"
+   ],
+   "a": 1,
+   "s": "a colour swatch: a small sample of a colour or fabric used in planning a design. The other options describe a specification sheet, fashion illustration, a rendering medium.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "a source of inspiration, as used in engineering drawing, means",
+   "o": [
+    "the use of plants, animals, shells and landscape forms as models for design",
+    "the study of dress from earlier periods as a source of new design ideas",
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "the starting point, such as nature, culture or history, from which design ideas are drawn"
+   ],
+   "a": 3,
+   "s": "a source of inspiration: the starting point, such as nature, culture or history, from which design ideas are drawn. The other options describe point in design, historical costume as inspiration, nature as a design source.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines silhouette.",
+   "o": [
+    "the smallest visual element, used to draw attention or begin a pattern",
+    "a garment shape that is narrow at the top and widens towards the hem",
+    "the outer outline of a garment as seen against a background",
+    "a line applied to a garment for ornament rather than for fit"
+   ],
+   "a": 2,
+   "s": "silhouette: the outer outline of a garment as seen against a background. The other options describe an A-line silhouette, a decorative line, point in design.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a precise drawing of a garment laid flat, showing seams, stitches and trims?",
+   "o": [
+    "a specification sheet",
+    "a colour swatch",
+    "a croquis",
+    "a technical flat"
+   ],
+   "a": 3,
+   "s": "a technical flat: a precise drawing of a garment laid flat, showing seams, stitches and trims.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the property of light by which the eye distinguishes hues in a design.",
+   "o": [
+    "texture in design",
+    "point in design",
+    "shape in design",
+    "colour as an element of design"
+   ],
+   "a": 3,
+   "s": "colour as an element of design: the property of light by which the eye distinguishes hues in a design.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the drawing of garments on a stylised figure to communicate mood and design?",
+   "o": [
+    "a rendering medium",
+    "fashion illustration",
+    "a technical flat",
+    "a croquis"
+   ],
+   "a": 1,
+   "s": "fashion illustration: the drawing of garments on a stylised figure to communicate mood and design.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "“a scheme built from colours next to each other on the colour wheel” is the definition of",
+   "o": [
+    "chroma",
+    "a complementary colour scheme",
+    "the colour wheel",
+    "an analogous colour scheme"
+   ],
+   "a": 3,
+   "s": "an analogous colour scheme: a scheme built from colours next to each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "“a garment shape that is narrow at the top and widens towards the hem” is the definition of",
+   "o": [
+    "drape",
+    "a sheath silhouette",
+    "an A-line silhouette",
+    "a decorative line"
+   ],
+   "a": 2,
+   "s": "an A-line silhouette: a garment shape that is narrow at the top and widens towards the hem.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the lightness or darkness of a colour”",
+   "o": [
+    "value in colour",
+    "a complementary colour scheme",
+    "the colour wheel",
+    "chroma"
+   ],
+   "a": 0,
+   "s": "value in colour: the lightness or darkness of a colour.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the quality that makes a design read as one complete whole” describes which of the following?",
+   "o": [
+    "rhythm in design",
+    "balance in design",
+    "harmony in design",
+    "unity in design"
+   ],
+   "a": 3,
+   "s": "unity in design: the quality that makes a design read as one complete whole.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "“a collection of images, fabrics and colours assembled to express the direction of a design” is the definition of",
+   "o": [
+    "a cultural motif",
+    "a mood board",
+    "trend research",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "a mood board: a collection of images, fabrics and colours assembled to express the direction of a design.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a line applied to a garment for ornament rather than for fit” describes which of the following?",
+   "o": [
+    "an A-line silhouette",
+    "point in design",
+    "silhouette",
+    "a decorative line"
+   ],
+   "a": 3,
+   "s": "a decorative line: a line applied to a garment for ornament rather than for fit.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a garment shape that is narrow at the top and widens towards the hem”",
+   "o": [
+    "drape",
+    "a sheath silhouette",
+    "an A-line silhouette",
+    "a decorative line"
+   ],
+   "a": 2,
+   "s": "an A-line silhouette: a garment shape that is narrow at the top and widens towards the hem.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the strength or purity of a colour.",
+   "o": [
+    "value in colour",
+    "an analogous colour scheme",
+    "chroma",
+    "warm and cool colours"
+   ],
+   "a": 2,
+   "s": "chroma: the strength or purity of a colour.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "“the repetition or graduation of elements that leads the eye through a design” is the definition of",
+   "o": [
+    "point in design",
+    "emphasis in design",
+    "proportion in design",
+    "rhythm in design"
+   ],
+   "a": 3,
+   "s": "rhythm in design: the repetition or graduation of elements that leads the eye through a design.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the outer outline of a garment as seen against a background” describes which of the following?",
+   "o": [
+    "silhouette",
+    "a structural line",
+    "point in design",
+    "drape"
+   ],
+   "a": 0,
+   "s": "silhouette: the outer outline of a garment as seen against a background.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the drawing of garments on a stylised figure to communicate mood and design”",
+   "o": [
+    "a croquis",
+    "fashion illustration",
+    "a rendering medium",
+    "a colour swatch"
+   ],
+   "a": 1,
+   "s": "fashion illustration: the drawing of garments on a stylised figure to communicate mood and design.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the strength or purity of a colour” describes which of the following?",
+   "o": [
+    "value in colour",
+    "a complementary colour scheme",
+    "chroma",
+    "warm and cool colours"
+   ],
+   "a": 2,
+   "s": "chroma: the strength or purity of a colour.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a collection of images, fabrics and colours assembled to express the direction of a design” describes which of the following?",
+   "o": [
+    "historical costume as inspiration",
+    "a cultural motif",
+    "a mood board",
+    "trend research"
+   ],
+   "a": 2,
+   "s": "a mood board: a collection of images, fabrics and colours assembled to express the direction of a design.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a garment shape that follows the body closely from shoulder to hem” describes which of the following?",
+   "o": [
+    "a structural line",
+    "an A-line silhouette",
+    "silhouette",
+    "a sheath silhouette"
+   ],
+   "a": 3,
+   "s": "a sheath silhouette: a garment shape that follows the body closely from shoulder to hem.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pleasing relation of the parts of a garment to one another and to the body”",
+   "o": [
+    "balance in design",
+    "unity in design",
+    "harmony in design",
+    "proportion in design"
+   ],
+   "a": 3,
+   "s": "proportion in design: the pleasing relation of the parts of a garment to one another and to the body.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "“the agreement of the parts of a design so that they belong together” is the definition of",
+   "o": [
+    "point in design",
+    "balance in design",
+    "proportion in design",
+    "harmony in design"
+   ],
+   "a": 3,
+   "s": "harmony in design: the agreement of the parts of a design so that they belong together.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically” describes which of the following?",
+   "o": [
+    "emphasis in design",
+    "rhythm in design",
+    "balance in design",
+    "point in design"
+   ],
+   "a": 2,
+   "s": "balance in design: the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the circular arrangement of hues used to plan colour schemes.",
+   "o": [
+    "an analogous colour scheme",
+    "a complementary colour scheme",
+    "hue",
+    "the colour wheel"
+   ],
+   "a": 3,
+   "s": "the colour wheel: the circular arrangement of hues used to plan colour schemes.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a garment shape that is narrow at the top and widens towards the hem.",
+   "o": [
+    "a decorative line",
+    "an A-line silhouette",
+    "a sheath silhouette",
+    "a structural line"
+   ],
+   "a": 1,
+   "s": "an A-line silhouette: a garment shape that is narrow at the top and widens towards the hem.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of a focal point that draws attention first in a garment”",
+   "o": [
+    "rhythm in design",
+    "harmony in design",
+    "emphasis in design",
+    "proportion in design"
+   ],
+   "a": 2,
+   "s": "emphasis in design: the use of a focal point that draws attention first in a garment.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a scheme built from colours next to each other on the colour wheel?",
+   "o": [
+    "chroma",
+    "hue",
+    "a complementary colour scheme",
+    "an analogous colour scheme"
+   ],
+   "a": 3,
+   "s": "an analogous colour scheme: a scheme built from colours next to each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the name of a colour such as red, blue or green?",
+   "o": [
+    "chroma",
+    "hue",
+    "the colour wheel",
+    "value in colour"
+   ],
+   "a": 1,
+   "s": "hue: the name of a colour such as red, blue or green.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a quick fashion figure sketch used to try out garment ideas?",
+   "o": [
+    "a specification sheet",
+    "point in design",
+    "a technical flat",
+    "a croquis"
+   ],
+   "a": 3,
+   "s": "a croquis: a quick fashion figure sketch used to try out garment ideas.",
+   "t": "Design sketching and rendering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the use of plants, animals, shells and landscape forms as models for design.",
+   "o": [
+    "nature as a design source",
+    "a mood board",
+    "a cultural motif",
+    "historical costume as inspiration"
+   ],
+   "a": 0,
+   "s": "nature as a design source: the use of plants, animals, shells and landscape forms as models for design.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a mark that leads the eye and defines shape and direction in a garment.",
+   "o": [
+    "point in design",
+    "form in design",
+    "space in design",
+    "line as an element of design"
+   ],
+   "a": 3,
+   "s": "line as an element of design: a mark that leads the eye and defines shape and direction in a garment.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the name of a colour such as red, blue or green”",
+   "o": [
+    "hue",
+    "the colour wheel",
+    "a complementary colour scheme",
+    "chroma"
+   ],
+   "a": 0,
+   "s": "hue: the name of a colour such as red, blue or green.",
+   "t": "Colour in fashion design",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a garment shape that is narrow at the top and widens towards the hem?",
+   "o": [
+    "point in design",
+    "silhouette",
+    "an A-line silhouette",
+    "drape"
+   ],
+   "a": 2,
+   "s": "an A-line silhouette: a garment shape that is narrow at the top and widens towards the hem.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the agreement of the parts of a design so that they belong together”",
+   "o": [
+    "proportion in design",
+    "harmony in design",
+    "point in design",
+    "balance in design"
+   ],
+   "a": 1,
+   "s": "harmony in design: the agreement of the parts of a design so that they belong together.",
+   "t": "Principles of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull.",
+   "o": [
+    "line as an element of design",
+    "texture in design",
+    "shape in design",
+    "space in design"
+   ],
+   "a": 1,
+   "s": "texture in design: the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of dress from earlier periods as a source of new design ideas”",
+   "o": [
+    "historical costume as inspiration",
+    "trend research",
+    "a mood board",
+    "a cultural motif"
+   ],
+   "a": 0,
+   "s": "historical costume as inspiration: the study of dress from earlier periods as a source of new design ideas.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a flat enclosed area defined by lines or colour”",
+   "o": [
+    "colour as an element of design",
+    "line as an element of design",
+    "point in design",
+    "shape in design"
+   ],
+   "a": 3,
+   "s": "shape in design: a flat enclosed area defined by lines or colour.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the smallest visual element, used to draw attention or begin a pattern?",
+   "o": [
+    "form in design",
+    "line as an element of design",
+    "point in design",
+    "texture in design"
+   ],
+   "a": 2,
+   "s": "point in design: the smallest visual element, used to draw attention or begin a pattern.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a flat enclosed area defined by lines or colour.",
+   "o": [
+    "shape in design",
+    "texture in design",
+    "space in design",
+    "colour as an element of design"
+   ],
+   "a": 0,
+   "s": "shape in design: a flat enclosed area defined by lines or colour.",
+   "t": "Elements of design in fashion",
+   "d": "medium"
+  },
+  {
+   "q": "“the starting point, such as nature, culture or history, from which design ideas are drawn” is the definition of",
+   "o": [
+    "a source of inspiration",
+    "trend research",
+    "a mood board",
+    "a cultural motif"
+   ],
+   "a": 0,
+   "s": "a source of inspiration: the starting point, such as nature, culture or history, from which design ideas are drawn.",
+   "t": "Sources of design inspiration",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a garment shape that follows the body closely from shoulder to hem.",
+   "o": [
+    "a decorative line",
+    "point in design",
+    "a sheath silhouette",
+    "a structural line"
+   ],
+   "a": 2,
+   "s": "a sheath silhouette: a garment shape that follows the body closely from shoulder to hem.",
+   "t": "Line, texture and silhouette",
+   "d": "medium"
+  },
+  {
+   "q": "“the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull” is the definition of",
+   "o": [
+    "texture in design",
+    "line as an element of design",
+    "shape in design",
+    "space in design"
+   ],
+   "a": 0,
+   "s": "texture in design: the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the circular arrangement of hues used to plan colour schemes?",
+   "o": [
+    "an analogous colour scheme",
+    "hue",
+    "value in colour",
+    "the colour wheel"
+   ],
+   "a": 3,
+   "s": "the colour wheel: the circular arrangement of hues used to plan colour schemes.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the area left empty around and within shapes in a design.",
+   "o": [
+    "point in design",
+    "colour as an element of design",
+    "space in design",
+    "form in design"
+   ],
+   "a": 2,
+   "s": "space in design: the area left empty around and within shapes in a design.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "“the study of dress from earlier periods as a source of new design ideas” is the definition of",
+   "o": [
+    "a cultural motif",
+    "historical costume as inspiration",
+    "trend research",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "historical costume as inspiration: the study of dress from earlier periods as a source of new design ideas.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a collection of images, fabrics and colours assembled to express the direction of a design?",
+   "o": [
+    "trend research",
+    "a cultural motif",
+    "historical costume as inspiration",
+    "a mood board"
+   ],
+   "a": 3,
+   "s": "a mood board: a collection of images, fabrics and colours assembled to express the direction of a design.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a line created by the construction of a garment, such as a seam, dart or pleat?",
+   "o": [
+    "silhouette",
+    "an A-line silhouette",
+    "a structural line",
+    "a decorative line"
+   ],
+   "a": 2,
+   "s": "a structural line: a line created by the construction of a garment, such as a seam, dart or pleat.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "“the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green” is the definition of",
+   "o": [
+    "an analogous colour scheme",
+    "warm and cool colours",
+    "the colour wheel",
+    "chroma"
+   ],
+   "a": 1,
+   "s": "warm and cool colours: the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "“the area left empty around and within shapes in a design” is the definition of",
+   "o": [
+    "colour as an element of design",
+    "point in design",
+    "space in design",
+    "line as an element of design"
+   ],
+   "a": 2,
+   "s": "space in design: the area left empty around and within shapes in a design.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the material such as gouache, marker or watercolour used to colour a design sketch” describes which of the following?",
+   "o": [
+    "a colour swatch",
+    "a rendering medium",
+    "a specification sheet",
+    "fashion illustration"
+   ],
+   "a": 1,
+   "s": "a rendering medium: the material such as gouache, marker or watercolour used to colour a design sketch.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a garment shape that is narrow at the top and widens towards the hem” describes which of the following?",
+   "o": [
+    "point in design",
+    "an A-line silhouette",
+    "silhouette",
+    "a decorative line"
+   ],
+   "a": 1,
+   "s": "an A-line silhouette: a garment shape that is narrow at the top and widens towards the hem.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the circular arrangement of hues used to plan colour schemes”",
+   "o": [
+    "the colour wheel",
+    "hue",
+    "value in colour",
+    "warm and cool colours"
+   ],
+   "a": 0,
+   "s": "the colour wheel: the circular arrangement of hues used to plan colour schemes.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "“a small sample of a colour or fabric used in planning a design” is the definition of",
+   "o": [
+    "a rendering medium",
+    "a colour swatch",
+    "fashion illustration",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "a colour swatch: a small sample of a colour or fabric used in planning a design.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the agreement of the parts of a design so that they belong together” describes which of the following?",
+   "o": [
+    "harmony in design",
+    "balance in design",
+    "emphasis in design",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "harmony in design: the agreement of the parts of a design so that they belong together.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the pleasing relation of the parts of a garment to one another and to the body.",
+   "o": [
+    "unity in design",
+    "harmony in design",
+    "balance in design",
+    "proportion in design"
+   ],
+   "a": 3,
+   "s": "proportion in design: the pleasing relation of the parts of a garment to one another and to the body.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the repetition or graduation of elements that leads the eye through a design”",
+   "o": [
+    "proportion in design",
+    "unity in design",
+    "rhythm in design",
+    "emphasis in design"
+   ],
+   "a": 2,
+   "s": "rhythm in design: the repetition or graduation of elements that leads the eye through a design.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the quality that makes a design read as one complete whole.",
+   "o": [
+    "balance in design",
+    "proportion in design",
+    "unity in design",
+    "harmony in design"
+   ],
+   "a": 2,
+   "s": "unity in design: the quality that makes a design read as one complete whole.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "“a mark that leads the eye and defines shape and direction in a garment” is the definition of",
+   "o": [
+    "colour as an element of design",
+    "line as an element of design",
+    "shape in design",
+    "space in design"
+   ],
+   "a": 1,
+   "s": "line as an element of design: a mark that leads the eye and defines shape and direction in a garment.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "“the study of what the market and designers are producing in order to plan a collection” is the definition of",
+   "o": [
+    "nature as a design source",
+    "historical costume as inspiration",
+    "a source of inspiration",
+    "trend research"
+   ],
+   "a": 3,
+   "s": "trend research: the study of what the market and designers are producing in order to plan a collection.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of dress from earlier periods as a source of new design ideas?",
+   "o": [
+    "a cultural motif",
+    "historical costume as inspiration",
+    "trend research",
+    "nature as a design source"
+   ],
+   "a": 1,
+   "s": "historical costume as inspiration: the study of dress from earlier periods as a source of new design ideas.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the area left empty around and within shapes in a design”",
+   "o": [
+    "colour as an element of design",
+    "form in design",
+    "space in design",
+    "line as an element of design"
+   ],
+   "a": 2,
+   "s": "space in design: the area left empty around and within shapes in a design.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically.",
+   "o": [
+    "emphasis in design",
+    "harmony in design",
+    "balance in design",
+    "unity in design"
+   ],
+   "a": 2,
+   "s": "balance in design: the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "“the three dimensional quality of a garment as it stands or drapes on the body” is the definition of",
+   "o": [
+    "form in design",
+    "texture in design",
+    "shape in design",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "form in design: the three dimensional quality of a garment as it stands or drapes on the body.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a line created by the construction of a garment, such as a seam, dart or pleat” describes which of the following?",
+   "o": [
+    "a decorative line",
+    "silhouette",
+    "drape",
+    "a structural line"
+   ],
+   "a": 3,
+   "s": "a structural line: a line created by the construction of a garment, such as a seam, dart or pleat.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "“a quick fashion figure sketch used to try out garment ideas” is the definition of",
+   "o": [
+    "a technical flat",
+    "fashion illustration",
+    "a specification sheet",
+    "a croquis"
+   ],
+   "a": 3,
+   "s": "a croquis: a quick fashion figure sketch used to try out garment ideas.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of a focal point that draws attention first in a garment?",
+   "o": [
+    "harmony in design",
+    "balance in design",
+    "proportion in design",
+    "emphasis in design"
+   ],
+   "a": 3,
+   "s": "emphasis in design: the use of a focal point that draws attention first in a garment.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the written record of measurements, materials and construction details for a design.",
+   "o": [
+    "a croquis",
+    "a specification sheet",
+    "a colour swatch",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "a specification sheet: the written record of measurements, materials and construction details for a design.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a line applied to a garment for ornament rather than for fit?",
+   "o": [
+    "point in design",
+    "a decorative line",
+    "a sheath silhouette",
+    "silhouette"
+   ],
+   "a": 1,
+   "s": "a decorative line: a line applied to a garment for ornament rather than for fit.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "“the property of light by which the eye distinguishes hues in a design” is the definition of",
+   "o": [
+    "form in design",
+    "space in design",
+    "colour as an element of design",
+    "shape in design"
+   ],
+   "a": 2,
+   "s": "colour as an element of design: the property of light by which the eye distinguishes hues in a design.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the written record of measurements, materials and construction details for a design” describes which of the following?",
+   "o": [
+    "fashion illustration",
+    "a croquis",
+    "a rendering medium",
+    "a specification sheet"
+   ],
+   "a": 3,
+   "s": "a specification sheet: the written record of measurements, materials and construction details for a design.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "“a scheme built from two colours opposite each other on the colour wheel” is the definition of",
+   "o": [
+    "warm and cool colours",
+    "chroma",
+    "a complementary colour scheme",
+    "hue"
+   ],
+   "a": 2,
+   "s": "a complementary colour scheme: a scheme built from two colours opposite each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the starting point, such as nature, culture or history, from which design ideas are drawn”",
+   "o": [
+    "a source of inspiration",
+    "historical costume as inspiration",
+    "a cultural motif",
+    "trend research"
+   ],
+   "a": 0,
+   "s": "a source of inspiration: the starting point, such as nature, culture or history, from which design ideas are drawn.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a small sample of a colour or fabric used in planning a design” describes which of the following?",
+   "o": [
+    "a specification sheet",
+    "a technical flat",
+    "a colour swatch",
+    "a croquis"
+   ],
+   "a": 2,
+   "s": "a colour swatch: a small sample of a colour or fabric used in planning a design.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a line applied to a garment for ornament rather than for fit”",
+   "o": [
+    "drape",
+    "a decorative line",
+    "silhouette",
+    "an A-line silhouette"
+   ],
+   "a": 1,
+   "s": "a decorative line: a line applied to a garment for ornament rather than for fit.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "“the circular arrangement of hues used to plan colour schemes” is the definition of",
+   "o": [
+    "hue",
+    "value in colour",
+    "the colour wheel",
+    "a complementary colour scheme"
+   ],
+   "a": 2,
+   "s": "the colour wheel: the circular arrangement of hues used to plan colour schemes.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a scheme built from colours next to each other on the colour wheel.",
+   "o": [
+    "warm and cool colours",
+    "value in colour",
+    "hue",
+    "an analogous colour scheme"
+   ],
+   "a": 3,
+   "s": "an analogous colour scheme: a scheme built from colours next to each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a repeated pattern borrowed from a people's traditional art and craft” describes which of the following?",
+   "o": [
+    "nature as a design source",
+    "a cultural motif",
+    "historical costume as inspiration",
+    "a source of inspiration"
+   ],
+   "a": 1,
+   "s": "a cultural motif: a repeated pattern borrowed from a people's traditional art and craft.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the pleasing relation of the parts of a garment to one another and to the body” describes which of the following?",
+   "o": [
+    "unity in design",
+    "proportion in design",
+    "point in design",
+    "rhythm in design"
+   ],
+   "a": 1,
+   "s": "proportion in design: the pleasing relation of the parts of a garment to one another and to the body.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the strength or purity of a colour?",
+   "o": [
+    "value in colour",
+    "chroma",
+    "the colour wheel",
+    "hue"
+   ],
+   "a": 1,
+   "s": "chroma: the strength or purity of a colour.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the material such as gouache, marker or watercolour used to colour a design sketch.",
+   "o": [
+    "a specification sheet",
+    "a croquis",
+    "a rendering medium",
+    "a technical flat"
+   ],
+   "a": 2,
+   "s": "a rendering medium: the material such as gouache, marker or watercolour used to colour a design sketch.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "“a line created by the construction of a garment, such as a seam, dart or pleat” is the definition of",
+   "o": [
+    "silhouette",
+    "an A-line silhouette",
+    "point in design",
+    "a structural line"
+   ],
+   "a": 3,
+   "s": "a structural line: a line created by the construction of a garment, such as a seam, dart or pleat.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the starting point, such as nature, culture or history, from which design ideas are drawn” describes which of the following?",
+   "o": [
+    "a mood board",
+    "trend research",
+    "point in design",
+    "a source of inspiration"
+   ],
+   "a": 3,
+   "s": "a source of inspiration: the starting point, such as nature, culture or history, from which design ideas are drawn.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the lightness or darkness of a colour?",
+   "o": [
+    "value in colour",
+    "a complementary colour scheme",
+    "the colour wheel",
+    "chroma"
+   ],
+   "a": 0,
+   "s": "value in colour: the lightness or darkness of a colour.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green” describes which of the following?",
+   "o": [
+    "an analogous colour scheme",
+    "the colour wheel",
+    "warm and cool colours",
+    "chroma"
+   ],
+   "a": 2,
+   "s": "warm and cool colours: the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of plants, animals, shells and landscape forms as models for design” is the definition of",
+   "o": [
+    "nature as a design source",
+    "a source of inspiration",
+    "historical costume as inspiration",
+    "a cultural motif"
+   ],
+   "a": 0,
+   "s": "nature as a design source: the use of plants, animals, shells and landscape forms as models for design.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a scheme built from two colours opposite each other on the colour wheel” describes which of the following?",
+   "o": [
+    "warm and cool colours",
+    "hue",
+    "a complementary colour scheme",
+    "value in colour"
+   ],
+   "a": 2,
+   "s": "a complementary colour scheme: a scheme built from two colours opposite each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "“the strength or purity of a colour” is the definition of",
+   "o": [
+    "value in colour",
+    "chroma",
+    "a complementary colour scheme",
+    "warm and cool colours"
+   ],
+   "a": 1,
+   "s": "chroma: the strength or purity of a colour.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "“the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically” is the definition of",
+   "o": [
+    "unity in design",
+    "rhythm in design",
+    "balance in design",
+    "proportion in design"
+   ],
+   "a": 2,
+   "s": "balance in design: the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the use of plants, animals, shells and landscape forms as models for design” describes which of the following?",
+   "o": [
+    "nature as a design source",
+    "a source of inspiration",
+    "a mood board",
+    "historical costume as inspiration"
+   ],
+   "a": 0,
+   "s": "nature as a design source: the use of plants, animals, shells and landscape forms as models for design.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a flat enclosed area defined by lines or colour” describes which of the following?",
+   "o": [
+    "line as an element of design",
+    "form in design",
+    "shape in design",
+    "space in design"
+   ],
+   "a": 2,
+   "s": "shape in design: a flat enclosed area defined by lines or colour.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green”",
+   "o": [
+    "a complementary colour scheme",
+    "warm and cool colours",
+    "value in colour",
+    "hue"
+   ],
+   "a": 1,
+   "s": "warm and cool colours: the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a mark that leads the eye and defines shape and direction in a garment?",
+   "o": [
+    "point in design",
+    "texture in design",
+    "space in design",
+    "line as an element of design"
+   ],
+   "a": 3,
+   "s": "line as an element of design: a mark that leads the eye and defines shape and direction in a garment.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the material such as gouache, marker or watercolour used to colour a design sketch?",
+   "o": [
+    "a rendering medium",
+    "a croquis",
+    "a specification sheet",
+    "a colour swatch"
+   ],
+   "a": 0,
+   "s": "a rendering medium: the material such as gouache, marker or watercolour used to colour a design sketch.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "“the written record of measurements, materials and construction details for a design” is the definition of",
+   "o": [
+    "a colour swatch",
+    "a rendering medium",
+    "point in design",
+    "a specification sheet"
+   ],
+   "a": 3,
+   "s": "a specification sheet: the written record of measurements, materials and construction details for a design.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the way a fabric hangs and falls under its own weight” describes which of the following?",
+   "o": [
+    "a decorative line",
+    "drape",
+    "an A-line silhouette",
+    "silhouette"
+   ],
+   "a": 1,
+   "s": "drape: the way a fabric hangs and falls under its own weight.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the three dimensional quality of a garment as it stands or drapes on the body” describes which of the following?",
+   "o": [
+    "shape in design",
+    "form in design",
+    "texture in design",
+    "colour as an element of design"
+   ],
+   "a": 1,
+   "s": "form in design: the three dimensional quality of a garment as it stands or drapes on the body.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the circular arrangement of hues used to plan colour schemes” describes which of the following?",
+   "o": [
+    "hue",
+    "a complementary colour scheme",
+    "an analogous colour scheme",
+    "the colour wheel"
+   ],
+   "a": 3,
+   "s": "the colour wheel: the circular arrangement of hues used to plan colour schemes.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the drawing of garments on a stylised figure to communicate mood and design.",
+   "o": [
+    "a technical flat",
+    "fashion illustration",
+    "a colour swatch",
+    "a rendering medium"
+   ],
+   "a": 1,
+   "s": "fashion illustration: the drawing of garments on a stylised figure to communicate mood and design.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a line created by the construction of a garment, such as a seam, dart or pleat”",
+   "o": [
+    "a decorative line",
+    "a structural line",
+    "a sheath silhouette",
+    "an A-line silhouette"
+   ],
+   "a": 1,
+   "s": "a structural line: a line created by the construction of a garment, such as a seam, dart or pleat.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "“the lightness or darkness of a colour” is the definition of",
+   "o": [
+    "hue",
+    "chroma",
+    "value in colour",
+    "the colour wheel"
+   ],
+   "a": 2,
+   "s": "value in colour: the lightness or darkness of a colour.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "“the drawing of garments on a stylised figure to communicate mood and design” is the definition of",
+   "o": [
+    "a colour swatch",
+    "fashion illustration",
+    "point in design",
+    "a croquis"
+   ],
+   "a": 1,
+   "s": "fashion illustration: the drawing of garments on a stylised figure to communicate mood and design.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a line applied to a garment for ornament rather than for fit.",
+   "o": [
+    "a sheath silhouette",
+    "a decorative line",
+    "point in design",
+    "a structural line"
+   ],
+   "a": 1,
+   "s": "a decorative line: a line applied to a garment for ornament rather than for fit.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "“the smallest visual element, used to draw attention or begin a pattern” is the definition of",
+   "o": [
+    "shape in design",
+    "point in design",
+    "line as an element of design",
+    "texture in design"
+   ],
+   "a": 1,
+   "s": "point in design: the smallest visual element, used to draw attention or begin a pattern.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the three dimensional quality of a garment as it stands or drapes on the body?",
+   "o": [
+    "line as an element of design",
+    "form in design",
+    "point in design",
+    "texture in design"
+   ],
+   "a": 1,
+   "s": "form in design: the three dimensional quality of a garment as it stands or drapes on the body.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the way a fabric hangs and falls under its own weight?",
+   "o": [
+    "drape",
+    "a structural line",
+    "point in design",
+    "a decorative line"
+   ],
+   "a": 0,
+   "s": "drape: the way a fabric hangs and falls under its own weight.",
+   "t": "Line, texture and silhouette",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the smallest visual element, used to draw attention or begin a pattern”",
+   "o": [
+    "form in design",
+    "texture in design",
+    "line as an element of design",
+    "point in design"
+   ],
+   "a": 3,
+   "s": "point in design: the smallest visual element, used to draw attention or begin a pattern.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the property of light by which the eye distinguishes hues in a design”",
+   "o": [
+    "texture in design",
+    "point in design",
+    "colour as an element of design",
+    "space in design"
+   ],
+   "a": 2,
+   "s": "colour as an element of design: the property of light by which the eye distinguishes hues in a design.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a repeated pattern borrowed from a people's traditional art and craft.",
+   "o": [
+    "point in design",
+    "a cultural motif",
+    "a mood board",
+    "trend research"
+   ],
+   "a": 1,
+   "s": "a cultural motif: a repeated pattern borrowed from a people's traditional art and craft.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the area left empty around and within shapes in a design” describes which of the following?",
+   "o": [
+    "line as an element of design",
+    "shape in design",
+    "space in design",
+    "colour as an element of design"
+   ],
+   "a": 2,
+   "s": "space in design: the area left empty around and within shapes in a design.",
+   "t": "Elements of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the written record of measurements, materials and construction details for a design?",
+   "o": [
+    "a technical flat",
+    "fashion illustration",
+    "a specification sheet",
+    "a rendering medium"
+   ],
+   "a": 2,
+   "s": "a specification sheet: the written record of measurements, materials and construction details for a design.",
+   "t": "Design sketching and rendering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the name of a colour such as red, blue or green” describes which of the following?",
+   "o": [
+    "chroma",
+    "hue",
+    "warm and cool colours",
+    "value in colour"
+   ],
+   "a": 1,
+   "s": "hue: the name of a colour such as red, blue or green.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of plants, animals, shells and landscape forms as models for design?",
+   "o": [
+    "a cultural motif",
+    "point in design",
+    "a mood board",
+    "nature as a design source"
+   ],
+   "a": 3,
+   "s": "nature as a design source: the use of plants, animals, shells and landscape forms as models for design.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a collection of images, fabrics and colours assembled to express the direction of a design”",
+   "o": [
+    "a cultural motif",
+    "trend research",
+    "historical costume as inspiration",
+    "a mood board"
+   ],
+   "a": 3,
+   "s": "a mood board: a collection of images, fabrics and colours assembled to express the direction of a design.",
+   "t": "Sources of design inspiration",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a scheme built from two colours opposite each other on the colour wheel?",
+   "o": [
+    "an analogous colour scheme",
+    "value in colour",
+    "hue",
+    "a complementary colour scheme"
+   ],
+   "a": 3,
+   "s": "a complementary colour scheme: a scheme built from two colours opposite each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the repetition or graduation of elements that leads the eye through a design” describes which of the following?",
+   "o": [
+    "point in design",
+    "proportion in design",
+    "rhythm in design",
+    "emphasis in design"
+   ],
+   "a": 2,
+   "s": "rhythm in design: the repetition or graduation of elements that leads the eye through a design.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a scheme built from two colours opposite each other on the colour wheel”",
+   "o": [
+    "hue",
+    "an analogous colour scheme",
+    "chroma",
+    "a complementary colour scheme"
+   ],
+   "a": 3,
+   "s": "a complementary colour scheme: a scheme built from two colours opposite each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of a focal point that draws attention first in a garment” is the definition of",
+   "o": [
+    "emphasis in design",
+    "unity in design",
+    "proportion in design",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "emphasis in design: the use of a focal point that draws attention first in a garment.",
+   "t": "Principles of design in fashion",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the way a fabric hangs and falls under its own weight”",
+   "o": [
+    "an A-line silhouette",
+    "silhouette",
+    "drape",
+    "point in design"
+   ],
+   "a": 2,
+   "s": "drape: the way a fabric hangs and falls under its own weight.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a precise drawing of a garment laid flat, showing seams, stitches and trims” describes which of the following?",
+   "o": [
+    "a colour swatch",
+    "a technical flat",
+    "fashion illustration",
+    "a rendering medium"
+   ],
+   "a": 1,
+   "s": "a technical flat: a precise drawing of a garment laid flat, showing seams, stitches and trims.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a collection of images, fabrics and colours assembled to express the direction of a design.",
+   "o": [
+    "point in design",
+    "a mood board",
+    "nature as a design source",
+    "trend research"
+   ],
+   "a": 1,
+   "s": "a mood board: a collection of images, fabrics and colours assembled to express the direction of a design.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the study of dress from earlier periods as a source of new design ideas.",
+   "o": [
+    "historical costume as inspiration",
+    "nature as a design source",
+    "a cultural motif",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "historical costume as inspiration: the study of dress from earlier periods as a source of new design ideas.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the agreement of the parts of a design so that they belong together.",
+   "o": [
+    "harmony in design",
+    "unity in design",
+    "point in design",
+    "rhythm in design"
+   ],
+   "a": 0,
+   "s": "harmony in design: the agreement of the parts of a design so that they belong together.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the written record of measurements, materials and construction details for a design”",
+   "o": [
+    "a croquis",
+    "a technical flat",
+    "a specification sheet",
+    "point in design"
+   ],
+   "a": 2,
+   "s": "a specification sheet: the written record of measurements, materials and construction details for a design.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the outer outline of a garment as seen against a background?",
+   "o": [
+    "silhouette",
+    "a decorative line",
+    "point in design",
+    "a structural line"
+   ],
+   "a": 0,
+   "s": "silhouette: the outer outline of a garment as seen against a background.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a quick fashion figure sketch used to try out garment ideas”",
+   "o": [
+    "a specification sheet",
+    "a technical flat",
+    "a croquis",
+    "a rendering medium"
+   ],
+   "a": 2,
+   "s": "a croquis: a quick fashion figure sketch used to try out garment ideas.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the study of what the market and designers are producing in order to plan a collection.",
+   "o": [
+    "trend research",
+    "historical costume as inspiration",
+    "a mood board",
+    "a cultural motif"
+   ],
+   "a": 0,
+   "s": "trend research: the study of what the market and designers are producing in order to plan a collection.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the smallest visual element, used to draw attention or begin a pattern.",
+   "o": [
+    "point in design",
+    "colour as an element of design",
+    "space in design",
+    "texture in design"
+   ],
+   "a": 0,
+   "s": "point in design: the smallest visual element, used to draw attention or begin a pattern.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the study of what the market and designers are producing in order to plan a collection” describes which of the following?",
+   "o": [
+    "a source of inspiration",
+    "nature as a design source",
+    "trend research",
+    "historical costume as inspiration"
+   ],
+   "a": 2,
+   "s": "trend research: the study of what the market and designers are producing in order to plan a collection.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the lightness or darkness of a colour.",
+   "o": [
+    "the colour wheel",
+    "chroma",
+    "a complementary colour scheme",
+    "value in colour"
+   ],
+   "a": 3,
+   "s": "value in colour: the lightness or darkness of a colour.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically?",
+   "o": [
+    "rhythm in design",
+    "proportion in design",
+    "emphasis in design",
+    "balance in design"
+   ],
+   "a": 3,
+   "s": "balance in design: the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a precise drawing of a garment laid flat, showing seams, stitches and trims” is the definition of",
+   "o": [
+    "a rendering medium",
+    "a colour swatch",
+    "a croquis",
+    "a technical flat"
+   ],
+   "a": 3,
+   "s": "a technical flat: a precise drawing of a garment laid flat, showing seams, stitches and trims.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a scheme built from colours next to each other on the colour wheel” describes which of the following?",
+   "o": [
+    "warm and cool colours",
+    "hue",
+    "an analogous colour scheme",
+    "value in colour"
+   ],
+   "a": 2,
+   "s": "an analogous colour scheme: a scheme built from colours next to each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the study of dress from earlier periods as a source of new design ideas” describes which of the following?",
+   "o": [
+    "a cultural motif",
+    "historical costume as inspiration",
+    "a mood board",
+    "trend research"
+   ],
+   "a": 1,
+   "s": "historical costume as inspiration: the study of dress from earlier periods as a source of new design ideas.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green.",
+   "o": [
+    "chroma",
+    "hue",
+    "a complementary colour scheme",
+    "warm and cool colours"
+   ],
+   "a": 3,
+   "s": "warm and cool colours: the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the drawing of garments on a stylised figure to communicate mood and design” describes which of the following?",
+   "o": [
+    "point in design",
+    "fashion illustration",
+    "a croquis",
+    "a technical flat"
+   ],
+   "a": 1,
+   "s": "fashion illustration: the drawing of garments on a stylised figure to communicate mood and design.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the property of light by which the eye distinguishes hues in a design?",
+   "o": [
+    "colour as an element of design",
+    "form in design",
+    "texture in design",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "colour as an element of design: the property of light by which the eye distinguishes hues in a design.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a quick fashion figure sketch used to try out garment ideas.",
+   "o": [
+    "a technical flat",
+    "a croquis",
+    "a colour swatch",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "a croquis: a quick fashion figure sketch used to try out garment ideas.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a line created by the construction of a garment, such as a seam, dart or pleat.",
+   "o": [
+    "a decorative line",
+    "an A-line silhouette",
+    "point in design",
+    "a structural line"
+   ],
+   "a": 3,
+   "s": "a structural line: a line created by the construction of a garment, such as a seam, dart or pleat.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the repetition or graduation of elements that leads the eye through a design.",
+   "o": [
+    "emphasis in design",
+    "harmony in design",
+    "rhythm in design",
+    "balance in design"
+   ],
+   "a": 2,
+   "s": "rhythm in design: the repetition or graduation of elements that leads the eye through a design.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull?",
+   "o": [
+    "space in design",
+    "colour as an element of design",
+    "texture in design",
+    "point in design"
+   ],
+   "a": 2,
+   "s": "texture in design: the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the quality that makes a design read as one complete whole”",
+   "o": [
+    "point in design",
+    "harmony in design",
+    "unity in design",
+    "rhythm in design"
+   ],
+   "a": 2,
+   "s": "unity in design: the quality that makes a design read as one complete whole.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a precise drawing of a garment laid flat, showing seams, stitches and trims”",
+   "o": [
+    "a technical flat",
+    "fashion illustration",
+    "a croquis",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "a technical flat: a precise drawing of a garment laid flat, showing seams, stitches and trims.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a mark that leads the eye and defines shape and direction in a garment” describes which of the following?",
+   "o": [
+    "line as an element of design",
+    "colour as an element of design",
+    "space in design",
+    "texture in design"
+   ],
+   "a": 0,
+   "s": "line as an element of design: a mark that leads the eye and defines shape and direction in a garment.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull”",
+   "o": [
+    "colour as an element of design",
+    "point in design",
+    "form in design",
+    "texture in design"
+   ],
+   "a": 3,
+   "s": "texture in design: the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the name of a colour such as red, blue or green” is the definition of",
+   "o": [
+    "hue",
+    "the colour wheel",
+    "warm and cool colours",
+    "value in colour"
+   ],
+   "a": 0,
+   "s": "hue: the name of a colour such as red, blue or green.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a repeated pattern borrowed from a people's traditional art and craft?",
+   "o": [
+    "a cultural motif",
+    "point in design",
+    "a source of inspiration",
+    "trend research"
+   ],
+   "a": 0,
+   "s": "a cultural motif: a repeated pattern borrowed from a people's traditional art and craft.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the smallest visual element, used to draw attention or begin a pattern” describes which of the following?",
+   "o": [
+    "shape in design",
+    "point in design",
+    "colour as an element of design",
+    "form in design"
+   ],
+   "a": 1,
+   "s": "point in design: the smallest visual element, used to draw attention or begin a pattern.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the three dimensional quality of a garment as it stands or drapes on the body”",
+   "o": [
+    "shape in design",
+    "form in design",
+    "colour as an element of design",
+    "texture in design"
+   ],
+   "a": 1,
+   "s": "form in design: the three dimensional quality of a garment as it stands or drapes on the body.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the material such as gouache, marker or watercolour used to colour a design sketch” is the definition of",
+   "o": [
+    "a technical flat",
+    "a rendering medium",
+    "a specification sheet",
+    "fashion illustration"
+   ],
+   "a": 1,
+   "s": "a rendering medium: the material such as gouache, marker or watercolour used to colour a design sketch.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the agreement of the parts of a design so that they belong together?",
+   "o": [
+    "balance in design",
+    "proportion in design",
+    "harmony in design",
+    "unity in design"
+   ],
+   "a": 2,
+   "s": "harmony in design: the agreement of the parts of a design so that they belong together.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a line applied to a garment for ornament rather than for fit” is the definition of",
+   "o": [
+    "point in design",
+    "silhouette",
+    "drape",
+    "a decorative line"
+   ],
+   "a": 3,
+   "s": "a decorative line: a line applied to a garment for ornament rather than for fit.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the material such as gouache, marker or watercolour used to colour a design sketch”",
+   "o": [
+    "fashion illustration",
+    "point in design",
+    "a rendering medium",
+    "a specification sheet"
+   ],
+   "a": 2,
+   "s": "a rendering medium: the material such as gouache, marker or watercolour used to colour a design sketch.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a flat enclosed area defined by lines or colour” is the definition of",
+   "o": [
+    "point in design",
+    "space in design",
+    "texture in design",
+    "shape in design"
+   ],
+   "a": 3,
+   "s": "shape in design: a flat enclosed area defined by lines or colour.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a repeated pattern borrowed from a people's traditional art and craft”",
+   "o": [
+    "a mood board",
+    "a cultural motif",
+    "historical costume as inspiration",
+    "a source of inspiration"
+   ],
+   "a": 1,
+   "s": "a cultural motif: a repeated pattern borrowed from a people's traditional art and craft.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the property of light by which the eye distinguishes hues in a design” describes which of the following?",
+   "o": [
+    "texture in design",
+    "colour as an element of design",
+    "point in design",
+    "shape in design"
+   ],
+   "a": 1,
+   "s": "colour as an element of design: the property of light by which the eye distinguishes hues in a design.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the area left empty around and within shapes in a design?",
+   "o": [
+    "space in design",
+    "form in design",
+    "line as an element of design",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "space in design: the area left empty around and within shapes in a design.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a quick fashion figure sketch used to try out garment ideas” describes which of the following?",
+   "o": [
+    "point in design",
+    "a colour swatch",
+    "a croquis",
+    "fashion illustration"
+   ],
+   "a": 2,
+   "s": "a croquis: a quick fashion figure sketch used to try out garment ideas.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the outer outline of a garment as seen against a background” is the definition of",
+   "o": [
+    "an A-line silhouette",
+    "silhouette",
+    "a sheath silhouette",
+    "a decorative line"
+   ],
+   "a": 1,
+   "s": "silhouette: the outer outline of a garment as seen against a background.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of a focal point that draws attention first in a garment” describes which of the following?",
+   "o": [
+    "emphasis in design",
+    "balance in design",
+    "proportion in design",
+    "harmony in design"
+   ],
+   "a": 0,
+   "s": "emphasis in design: the use of a focal point that draws attention first in a garment.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a scheme built from colours next to each other on the colour wheel”",
+   "o": [
+    "hue",
+    "a complementary colour scheme",
+    "the colour wheel",
+    "an analogous colour scheme"
+   ],
+   "a": 3,
+   "s": "an analogous colour scheme: a scheme built from colours next to each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the name of a colour such as red, blue or green.",
+   "o": [
+    "the colour wheel",
+    "value in colour",
+    "chroma",
+    "hue"
+   ],
+   "a": 3,
+   "s": "hue: the name of a colour such as red, blue or green.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the way a fabric hangs and falls under its own weight.",
+   "o": [
+    "silhouette",
+    "drape",
+    "a sheath silhouette",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "drape: the way a fabric hangs and falls under its own weight.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull” describes which of the following?",
+   "o": [
+    "texture in design",
+    "space in design",
+    "colour as an element of design",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "texture in design: the surface feel or appearance of a fabric, whether rough, smooth, shiny or dull.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a small sample of a colour or fabric used in planning a design”",
+   "o": [
+    "a rendering medium",
+    "point in design",
+    "a croquis",
+    "a colour swatch"
+   ],
+   "a": 3,
+   "s": "a colour swatch: a small sample of a colour or fabric used in planning a design.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the use of a focal point that draws attention first in a garment.",
+   "o": [
+    "rhythm in design",
+    "balance in design",
+    "emphasis in design",
+    "unity in design"
+   ],
+   "a": 2,
+   "s": "emphasis in design: the use of a focal point that draws attention first in a garment.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a garment shape that follows the body closely from shoulder to hem” is the definition of",
+   "o": [
+    "a structural line",
+    "drape",
+    "a sheath silhouette",
+    "an A-line silhouette"
+   ],
+   "a": 2,
+   "s": "a sheath silhouette: a garment shape that follows the body closely from shoulder to hem.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the way a fabric hangs and falls under its own weight” is the definition of",
+   "o": [
+    "a decorative line",
+    "a structural line",
+    "point in design",
+    "drape"
+   ],
+   "a": 3,
+   "s": "drape: the way a fabric hangs and falls under its own weight.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the outer outline of a garment as seen against a background.",
+   "o": [
+    "silhouette",
+    "a sheath silhouette",
+    "an A-line silhouette",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "silhouette: the outer outline of a garment as seen against a background.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a garment shape that follows the body closely from shoulder to hem?",
+   "o": [
+    "a decorative line",
+    "a sheath silhouette",
+    "a structural line",
+    "an A-line silhouette"
+   ],
+   "a": 1,
+   "s": "a sheath silhouette: a garment shape that follows the body closely from shoulder to hem.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of what the market and designers are producing in order to plan a collection?",
+   "o": [
+    "historical costume as inspiration",
+    "trend research",
+    "point in design",
+    "a mood board"
+   ],
+   "a": 1,
+   "s": "trend research: the study of what the market and designers are producing in order to plan a collection.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the starting point, such as nature, culture or history, from which design ideas are drawn.",
+   "o": [
+    "point in design",
+    "a source of inspiration",
+    "trend research",
+    "historical costume as inspiration"
+   ],
+   "a": 1,
+   "s": "a source of inspiration: the starting point, such as nature, culture or history, from which design ideas are drawn.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the quality that makes a design read as one complete whole” is the definition of",
+   "o": [
+    "unity in design",
+    "emphasis in design",
+    "harmony in design",
+    "rhythm in design"
+   ],
+   "a": 0,
+   "s": "unity in design: the quality that makes a design read as one complete whole.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the pleasing relation of the parts of a garment to one another and to the body” is the definition of",
+   "o": [
+    "point in design",
+    "rhythm in design",
+    "unity in design",
+    "proportion in design"
+   ],
+   "a": 3,
+   "s": "proportion in design: the pleasing relation of the parts of a garment to one another and to the body.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the three dimensional quality of a garment as it stands or drapes on the body.",
+   "o": [
+    "form in design",
+    "colour as an element of design",
+    "space in design",
+    "line as an element of design"
+   ],
+   "a": 0,
+   "s": "form in design: the three dimensional quality of a garment as it stands or drapes on the body.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically”",
+   "o": [
+    "proportion in design",
+    "balance in design",
+    "emphasis in design",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "balance in design: the arrangement of parts so that the garment looks steady, whether symmetrically or asymmetrically.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the lightness or darkness of a colour” describes which of the following?",
+   "o": [
+    "the colour wheel",
+    "an analogous colour scheme",
+    "hue",
+    "value in colour"
+   ],
+   "a": 3,
+   "s": "value in colour: the lightness or darkness of a colour.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the starting point, such as nature, culture or history, from which design ideas are drawn?",
+   "o": [
+    "trend research",
+    "nature as a design source",
+    "a source of inspiration",
+    "a cultural motif"
+   ],
+   "a": 2,
+   "s": "a source of inspiration: the starting point, such as nature, culture or history, from which design ideas are drawn.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the quality that makes a design read as one complete whole?",
+   "o": [
+    "unity in design",
+    "emphasis in design",
+    "rhythm in design",
+    "proportion in design"
+   ],
+   "a": 0,
+   "s": "unity in design: the quality that makes a design read as one complete whole.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a small sample of a colour or fabric used in planning a design?",
+   "o": [
+    "a colour swatch",
+    "a technical flat",
+    "fashion illustration",
+    "a specification sheet"
+   ],
+   "a": 0,
+   "s": "a colour swatch: a small sample of a colour or fabric used in planning a design.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a garment shape that follows the body closely from shoulder to hem”",
+   "o": [
+    "point in design",
+    "a decorative line",
+    "drape",
+    "a sheath silhouette"
+   ],
+   "a": 3,
+   "s": "a sheath silhouette: a garment shape that follows the body closely from shoulder to hem.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the pleasing relation of the parts of a garment to one another and to the body?",
+   "o": [
+    "proportion in design",
+    "unity in design",
+    "point in design",
+    "balance in design"
+   ],
+   "a": 0,
+   "s": "proportion in design: the pleasing relation of the parts of a garment to one another and to the body.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the strength or purity of a colour”",
+   "o": [
+    "chroma",
+    "the colour wheel",
+    "hue",
+    "warm and cool colours"
+   ],
+   "a": 0,
+   "s": "chroma: the strength or purity of a colour.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a mark that leads the eye and defines shape and direction in a garment”",
+   "o": [
+    "form in design",
+    "line as an element of design",
+    "colour as an element of design",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "line as an element of design: a mark that leads the eye and defines shape and direction in a garment.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a small sample of a colour or fabric used in planning a design.",
+   "o": [
+    "a specification sheet",
+    "a colour swatch",
+    "a croquis",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "a colour swatch: a small sample of a colour or fabric used in planning a design.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the outer outline of a garment as seen against a background”",
+   "o": [
+    "a structural line",
+    "silhouette",
+    "a decorative line",
+    "drape"
+   ],
+   "a": 1,
+   "s": "silhouette: the outer outline of a garment as seen against a background.",
+   "t": "Line, texture and silhouette",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a flat enclosed area defined by lines or colour?",
+   "o": [
+    "space in design",
+    "colour as an element of design",
+    "line as an element of design",
+    "shape in design"
+   ],
+   "a": 3,
+   "s": "shape in design: a flat enclosed area defined by lines or colour.",
+   "t": "Elements of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the repetition or graduation of elements that leads the eye through a design?",
+   "o": [
+    "point in design",
+    "unity in design",
+    "rhythm in design",
+    "emphasis in design"
+   ],
+   "a": 2,
+   "s": "rhythm in design: the repetition or graduation of elements that leads the eye through a design.",
+   "t": "Principles of design in fashion",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a scheme built from two colours opposite each other on the colour wheel.",
+   "o": [
+    "a complementary colour scheme",
+    "warm and cool colours",
+    "value in colour",
+    "an analogous colour scheme"
+   ],
+   "a": 0,
+   "s": "a complementary colour scheme: a scheme built from two colours opposite each other on the colour wheel.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a repeated pattern borrowed from a people's traditional art and craft” is the definition of",
+   "o": [
+    "historical costume as inspiration",
+    "nature as a design source",
+    "point in design",
+    "a cultural motif"
+   ],
+   "a": 3,
+   "s": "a cultural motif: a repeated pattern borrowed from a people's traditional art and craft.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a precise drawing of a garment laid flat, showing seams, stitches and trims.",
+   "o": [
+    "point in design",
+    "a technical flat",
+    "fashion illustration",
+    "a rendering medium"
+   ],
+   "a": 1,
+   "s": "a technical flat: a precise drawing of a garment laid flat, showing seams, stitches and trims.",
+   "t": "Design sketching and rendering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of plants, animals, shells and landscape forms as models for design”",
+   "o": [
+    "nature as a design source",
+    "historical costume as inspiration",
+    "a cultural motif",
+    "point in design"
+   ],
+   "a": 0,
+   "s": "nature as a design source: the use of plants, animals, shells and landscape forms as models for design.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of what the market and designers are producing in order to plan a collection”",
+   "o": [
+    "nature as a design source",
+    "trend research",
+    "a cultural motif",
+    "point in design"
+   ],
+   "a": 1,
+   "s": "trend research: the study of what the market and designers are producing in order to plan a collection.",
+   "t": "Sources of design inspiration",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green?",
+   "o": [
+    "chroma",
+    "hue",
+    "warm and cool colours",
+    "the colour wheel"
+   ],
+   "a": 2,
+   "s": "warm and cool colours: the division of colours into those that seem to advance, such as red and orange, and those that seem to recede, such as blue and green.",
+   "t": "Colour in fashion design",
+   "d": "very difficult"
+  }
+ ]
+}
