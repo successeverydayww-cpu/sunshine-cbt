@@ -1,0 +1,4597 @@
+{
+ "code": "PCY 101",
+ "title": "Introduction to Pharmacy",
+ "count": 352,
+ "tiers": {
+  "simple": 88,
+  "medium": 88,
+  "difficult": 88,
+  "very difficult": 88
+ },
+ "topics": [
+  "Meaning and scope of pharmacy",
+  "History and development of pharmacy",
+  "Pharmacy education and career paths",
+  "The pharmacist and the health team",
+  "Drug sources and dosage forms",
+  "Pharmacy practice in Nigeria"
+ ],
+ "items": [
+  {
+   "q": "In the study of History and development of pharmacy, the apothecary refers to",
+   "o": [
+    "the historical body of knowledge about the substances used as medicines",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the historical keeper and compounder of medicines before modern pharmacy"
+   ],
+   "a": 3,
+   "s": "the apothecary: the historical keeper and compounder of medicines before modern pharmacy. The other options describe pharmacy, materia medica, the pharmacy guild tradition.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "the Pharmacists Council of Nigeria is best described as",
+   "o": [
+    "a licensed seller of a limited range of prepackaged medicines in Nigeria",
+    "the non medical use of medicines and substances, a major public health concern",
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria",
+    "a shop or department approved and inspected for the sale of medicines"
+   ],
+   "a": 2,
+   "s": "the Pharmacists Council of Nigeria: the body that registers pharmacists and regulates pharmacy practice in Nigeria. The other options describe a registered pharmacy premises, a patent medicine vendor, drug abuse in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of History and development of pharmacy, the development of synthetic drugs refers to",
+   "o": [
+    "the shift from plant remedies to medicines made by chemical synthesis in the modern era",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the early official list of drug standards that began the regulation of medicines",
+    "the historical keeper and compounder of medicines before modern pharmacy"
+   ],
+   "a": 0,
+   "s": "the development of synthetic drugs: the shift from plant remedies to medicines made by chemical synthesis in the modern era. The other options describe the apothecary, the first pharmacopoeia, the pharmacy guild tradition.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes internship in pharmacy?",
+   "o": [
+    "the first professional degree that leads to registration as a pharmacist",
+    "practice in the manufacture and quality control of medicines",
+    "the supervised practical training served before full registration",
+    "the advanced professional degree now required for pharmacy practice in many countries"
+   ],
+   "a": 2,
+   "s": "internship in pharmacy: the supervised practical training served before full registration. The other options describe the Bachelor of Pharmacy degree, industrial pharmacy, the Doctor of Pharmacy degree.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "the pharmacy guild tradition is best described as",
+   "o": [
+    "the early official list of drug standards that began the regulation of medicines",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the historical keeper and compounder of medicines before modern pharmacy",
+    "the shift from plant remedies to medicines made by chemical synthesis in the modern era"
+   ],
+   "a": 1,
+   "s": "the pharmacy guild tradition: the medieval organisation of apothecaries that set standards for the trade. The other options describe the apothecary, the first pharmacopoeia, the development of synthetic drugs.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "a tablet is best described as",
+   "o": [
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a solid dosage form made by compressing a drug with excipients",
+    "a natural substance chemically modified to improve its properties",
+    "a medicine obtained from plants, animals, minerals or micro organisms"
+   ],
+   "a": 1,
+   "s": "a tablet: a solid dosage form made by compressing a drug with excipients. The other options describe a syrup, a natural drug source, a semisynthetic drug.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of pharmacy, pharmacovigilance refers to",
+   "o": [
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "a drug prepared with other substances in a form suitable for use by patients",
+    "any substance used in the diagnosis, treatment or prevention of disease"
+   ],
+   "a": 0,
+   "s": "pharmacovigilance: the monitoring of medicines in use to detect and prevent adverse effects. The other options describe a drug, a medicine, pharmacy.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Pharmacy education and career paths, the Doctor of Pharmacy degree refers to",
+   "o": [
+    "the advanced professional degree now required for pharmacy practice in many countries",
+    "practice in the manufacture and quality control of medicines",
+    "the supervised practical training served before full registration",
+    "the first professional degree that leads to registration as a pharmacist"
+   ],
+   "a": 0,
+   "s": "the Doctor of Pharmacy degree: the advanced professional degree now required for pharmacy practice in many countries. The other options describe industrial pharmacy, internship in pharmacy, the Bachelor of Pharmacy degree.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the scope of pharmacy practice.",
+   "o": [
+    "the range of work from compounding and dispensing to clinical services and regulation",
+    "the official book of standards for the identity, purity and strength of medicines",
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines"
+   ],
+   "a": 0,
+   "s": "the scope of pharmacy practice: the range of work from compounding and dispensing to clinical services and regulation. The other options describe a pharmacopoeia, pharmacovigilance, pharmacy.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a natural drug source.",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a medicine made entirely by chemical synthesis"
+   ],
+   "a": 1,
+   "s": "a natural drug source: a medicine obtained from plants, animals, minerals or micro organisms. The other options describe a synthetic drug, biotechnology in drug production, a semisynthetic drug.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes pharmacovigilance?",
+   "o": [
+    "the official book of standards for the identity, purity and strength of medicines",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "the responsible provision of drug therapy to improve a patient's quality of life"
+   ],
+   "a": 2,
+   "s": "pharmacovigilance: the monitoring of medicines in use to detect and prevent adverse effects. The other options describe pharmaceutical care, a pharmacopoeia, a drug.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "biotechnology in drug production is best described as",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "a medicine made entirely by chemical synthesis",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "the use of living cells to produce medicines such as insulin and vaccines"
+   ],
+   "a": 3,
+   "s": "biotechnology in drug production: the use of living cells to produce medicines such as insulin and vaccines. The other options describe a semisynthetic drug, a capsule, a synthetic drug.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, an excipient refers to",
+   "o": [
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "an inactive substance added to a medicine to give it form, stability or flavour",
+    "a natural substance chemically modified to improve its properties"
+   ],
+   "a": 2,
+   "s": "an excipient: an inactive substance added to a medicine to give it form, stability or flavour. The other options describe a capsule, a semisynthetic drug, biotechnology in drug production.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes industrial pharmacy?",
+   "o": [
+    "teaching and research in a school of pharmacy",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "practice in the manufacture and quality control of medicines",
+    "the first professional degree that leads to registration as a pharmacist"
+   ],
+   "a": 2,
+   "s": "industrial pharmacy: practice in the manufacture and quality control of medicines. The other options describe academia in pharmacy, the Bachelor of Pharmacy degree, hospital pharmacy practice.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, an ointment refers to",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "a semi solid preparation applied to the skin",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a medicine obtained from plants, animals, minerals or micro organisms"
+   ],
+   "a": 1,
+   "s": "an ointment: a semi solid preparation applied to the skin. The other options describe a semisynthetic drug, a capsule, a natural drug source.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "a suppository, as used in engineering drawing, means",
+   "o": [
+    "a solid dosage form made by compressing a drug with excipients",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a solid dosage form inserted into the rectum or vagina where it melts or dissolves"
+   ],
+   "a": 3,
+   "s": "a suppository: a solid dosage form inserted into the rectum or vagina where it melts or dissolves. The other options describe a capsule, biotechnology in drug production, a tablet.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes materia medica?",
+   "o": [
+    "the historical body of knowledge about the substances used as medicines",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the shift from plant remedies to medicines made by chemical synthesis in the modern era"
+   ],
+   "a": 0,
+   "s": "materia medica: the historical body of knowledge about the substances used as medicines. The other options describe pharmacy, the development of synthetic drugs, the pharmacy guild tradition.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "the Bachelor of Pharmacy degree, as used in engineering drawing, means",
+   "o": [
+    "practice in the manufacture and quality control of medicines",
+    "practice in a retail pharmacy serving the public directly",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "the first professional degree that leads to registration as a pharmacist"
+   ],
+   "a": 3,
+   "s": "the Bachelor of Pharmacy degree: the first professional degree that leads to registration as a pharmacist. The other options describe hospital pharmacy practice, community pharmacy practice, industrial pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the National Agency for Food and Drug Administration and Control.",
+   "o": [
+    "a shop or department approved and inspected for the sale of medicines",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the non medical use of medicines and substances, a major public health concern",
+    "the Nigerian agency that regulates the safety of food, drugs and related products"
+   ],
+   "a": 3,
+   "s": "the National Agency for Food and Drug Administration and Control: the Nigerian agency that regulates the safety of food, drugs and related products. The other options describe a registered pharmacy premises, pharmacy, drug abuse in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an injection.",
+   "o": [
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a sterile preparation introduced into the body through the skin",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell"
+   ],
+   "a": 2,
+   "s": "an injection: a sterile preparation introduced into the body through the skin. The other options describe biotechnology in drug production, a capsule, a natural drug source.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "the Bachelor of Pharmacy degree is best described as",
+   "o": [
+    "the first professional degree that leads to registration as a pharmacist",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "the supervised practical training served before full registration",
+    "practice in the manufacture and quality control of medicines"
+   ],
+   "a": 0,
+   "s": "the Bachelor of Pharmacy degree: the first professional degree that leads to registration as a pharmacist. The other options describe internship in pharmacy, hospital pharmacy practice, industrial pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "the Ebers papyrus, as used in engineering drawing, means",
+   "o": [
+    "the ancient Egyptian record of medicinal remedies",
+    "the early official list of drug standards that began the regulation of medicines",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the historical body of knowledge about the substances used as medicines"
+   ],
+   "a": 0,
+   "s": "the Ebers papyrus: the ancient Egyptian record of medicinal remedies. The other options describe materia medica, the first pharmacopoeia, pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "rational drug use, as used in engineering drawing, means",
+   "o": [
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the prescribing and taking of medicines appropriate to the patient's clinical need",
+    "the extent to which a patient takes a medicine as prescribed"
+   ],
+   "a": 2,
+   "s": "rational drug use: the prescribing and taking of medicines appropriate to the patient's clinical need. The other options describe the health team, adherence to therapy, antimicrobial stewardship.",
+   "t": "The pharmacist and the health team",
+   "d": "simple"
+  },
+  {
+   "q": "the pharmacist, as used in engineering drawing, means",
+   "o": [
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the advice given to a patient on how to take and store a medicine correctly",
+    "the registered health professional responsible for medicines and their safe use",
+    "the prescribing and taking of medicines appropriate to the patient's clinical need"
+   ],
+   "a": 2,
+   "s": "the pharmacist: the registered health professional responsible for medicines and their safe use. The other options describe rational drug use, patient counselling, the health team.",
+   "t": "The pharmacist and the health team",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the Pharmacists Council of Nigeria.",
+   "o": [
+    "a shop or department approved and inspected for the sale of medicines",
+    "the Nigerian agency that regulates the safety of food, drugs and related products",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria"
+   ],
+   "a": 3,
+   "s": "the Pharmacists Council of Nigeria: the body that registers pharmacists and regulates pharmacy practice in Nigeria. The other options describe the National Agency for Food and Drug Administration and Control, pharmacy, a registered pharmacy premises.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "the development of synthetic drugs, as used in engineering drawing, means",
+   "o": [
+    "the shift from plant remedies to medicines made by chemical synthesis in the modern era",
+    "the historical keeper and compounder of medicines before modern pharmacy",
+    "the ancient Egyptian record of medicinal remedies",
+    "the early official list of drug standards that began the regulation of medicines"
+   ],
+   "a": 0,
+   "s": "the development of synthetic drugs: the shift from plant remedies to medicines made by chemical synthesis in the modern era. The other options describe the first pharmacopoeia, the apothecary, the Ebers papyrus.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "a capsule, as used in engineering drawing, means",
+   "o": [
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a solid dosage form made by compressing a drug with excipients"
+   ],
+   "a": 1,
+   "s": "a capsule: a dosage form in which the drug is enclosed in a gelatine or starch shell. The other options describe a tablet, a syrup, biotechnology in drug production.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a synthetic drug.",
+   "o": [
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a natural substance chemically modified to improve its properties",
+    "a medicine made entirely by chemical synthesis",
+    "a solid dosage form made by compressing a drug with excipients"
+   ],
+   "a": 2,
+   "s": "a synthetic drug: a medicine made entirely by chemical synthesis. The other options describe a capsule, a semisynthetic drug, a tablet.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "a medicine is best described as",
+   "o": [
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "the range of work from compounding and dispensing to clinical services and regulation",
+    "a drug prepared with other substances in a form suitable for use by patients",
+    "the responsible provision of drug therapy to improve a patient's quality of life"
+   ],
+   "a": 2,
+   "s": "a medicine: a drug prepared with other substances in a form suitable for use by patients. The other options describe pharmacovigilance, the scope of pharmacy practice, pharmaceutical care.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "patient counselling is best described as",
+   "o": [
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the advice given to a patient on how to take and store a medicine correctly",
+    "the prescribing and taking of medicines appropriate to the patient's clinical need"
+   ],
+   "a": 2,
+   "s": "patient counselling: the advice given to a patient on how to take and store a medicine correctly. The other options describe rational drug use, the health team, antimicrobial stewardship.",
+   "t": "The pharmacist and the health team",
+   "d": "simple"
+  },
+  {
+   "q": "an injection, as used in engineering drawing, means",
+   "o": [
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a natural substance chemically modified to improve its properties",
+    "a solid dosage form made by compressing a drug with excipients",
+    "a sterile preparation introduced into the body through the skin"
+   ],
+   "a": 3,
+   "s": "an injection: a sterile preparation introduced into the body through the skin. The other options describe a semisynthetic drug, a capsule, a tablet.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Pharmacy education and career paths, academia in pharmacy refers to",
+   "o": [
+    "practice in the manufacture and quality control of medicines",
+    "the advanced professional degree now required for pharmacy practice in many countries",
+    "practice in a retail pharmacy serving the public directly",
+    "teaching and research in a school of pharmacy"
+   ],
+   "a": 3,
+   "s": "academia in pharmacy: teaching and research in a school of pharmacy. The other options describe community pharmacy practice, industrial pharmacy, the Doctor of Pharmacy degree.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains industrial pharmacy.",
+   "o": [
+    "practice in the manufacture and quality control of medicines",
+    "the first professional degree that leads to registration as a pharmacist",
+    "the supervised practical training served before full registration",
+    "the advanced professional degree now required for pharmacy practice in many countries"
+   ],
+   "a": 0,
+   "s": "industrial pharmacy: practice in the manufacture and quality control of medicines. The other options describe the Bachelor of Pharmacy degree, internship in pharmacy, the Doctor of Pharmacy degree.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of pharmacy, pharmacy refers to",
+   "o": [
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "a drug prepared with other substances in a form suitable for use by patients",
+    "the official book of standards for the identity, purity and strength of medicines",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines"
+   ],
+   "a": 3,
+   "s": "pharmacy: the health profession concerned with the preparation, dispensing and safe use of medicines. The other options describe a pharmacopoeia, a medicine, a drug.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the pharmacy guild tradition.",
+   "o": [
+    "the ancient Egyptian record of medicinal remedies",
+    "the early official list of drug standards that began the regulation of medicines",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the shift from plant remedies to medicines made by chemical synthesis in the modern era"
+   ],
+   "a": 2,
+   "s": "the pharmacy guild tradition: the medieval organisation of apothecaries that set standards for the trade. The other options describe the Ebers papyrus, the first pharmacopoeia, the development of synthetic drugs.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a natural drug source.",
+   "o": [
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a solid dosage form made by compressing a drug with excipients",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a medicine made entirely by chemical synthesis"
+   ],
+   "a": 0,
+   "s": "a natural drug source: a medicine obtained from plants, animals, minerals or micro organisms. The other options describe a synthetic drug, a tablet, a syrup.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "pharmacy, as used in engineering drawing, means",
+   "o": [
+    "a drug prepared with other substances in a form suitable for use by patients",
+    "the official book of standards for the identity, purity and strength of medicines",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "any substance used in the diagnosis, treatment or prevention of disease"
+   ],
+   "a": 2,
+   "s": "pharmacy: the health profession concerned with the preparation, dispensing and safe use of medicines. The other options describe a medicine, a pharmacopoeia, a drug.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the National Agency for Food and Drug Administration and Control?",
+   "o": [
+    "a licensed seller of a limited range of prepackaged medicines in Nigeria",
+    "a shop or department approved and inspected for the sale of medicines",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the Nigerian agency that regulates the safety of food, drugs and related products"
+   ],
+   "a": 3,
+   "s": "the National Agency for Food and Drug Administration and Control: the Nigerian agency that regulates the safety of food, drugs and related products. The other options describe pharmacy, a patent medicine vendor, a registered pharmacy premises.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "the scope of pharmacy practice, as used in engineering drawing, means",
+   "o": [
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "the range of work from compounding and dispensing to clinical services and regulation",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the official book of standards for the identity, purity and strength of medicines"
+   ],
+   "a": 1,
+   "s": "the scope of pharmacy practice: the range of work from compounding and dispensing to clinical services and regulation. The other options describe pharmacovigilance, pharmacy, a pharmacopoeia.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a tablet.",
+   "o": [
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a solid dosage form made by compressing a drug with excipients",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell"
+   ],
+   "a": 2,
+   "s": "a tablet: a solid dosage form made by compressing a drug with excipients. The other options describe a natural drug source, a capsule, a syrup.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "community pharmacy practice is best described as",
+   "o": [
+    "teaching and research in a school of pharmacy",
+    "practice in a retail pharmacy serving the public directly",
+    "practice in the manufacture and quality control of medicines",
+    "the supervised practical training served before full registration"
+   ],
+   "a": 1,
+   "s": "community pharmacy practice: practice in a retail pharmacy serving the public directly. The other options describe industrial pharmacy, internship in pharmacy, academia in pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "community pharmacy practice, as used in engineering drawing, means",
+   "o": [
+    "the supervised practical training served before full registration",
+    "practice in a retail pharmacy serving the public directly",
+    "teaching and research in a school of pharmacy",
+    "the first professional degree that leads to registration as a pharmacist"
+   ],
+   "a": 1,
+   "s": "community pharmacy practice: practice in a retail pharmacy serving the public directly. The other options describe the Bachelor of Pharmacy degree, academia in pharmacy, internship in pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "the scope of pharmacy practice is best described as",
+   "o": [
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the range of work from compounding and dispensing to clinical services and regulation",
+    "the responsible provision of drug therapy to improve a patient's quality of life"
+   ],
+   "a": 2,
+   "s": "the scope of pharmacy practice: the range of work from compounding and dispensing to clinical services and regulation. The other options describe a drug, pharmaceutical care, pharmacovigilance.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes academia in pharmacy?",
+   "o": [
+    "teaching and research in a school of pharmacy",
+    "practice in a retail pharmacy serving the public directly",
+    "the first professional degree that leads to registration as a pharmacist",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients"
+   ],
+   "a": 0,
+   "s": "academia in pharmacy: teaching and research in a school of pharmacy. The other options describe community pharmacy practice, the Bachelor of Pharmacy degree, hospital pharmacy practice.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "hospital pharmacy practice is best described as",
+   "o": [
+    "teaching and research in a school of pharmacy",
+    "the advanced professional degree now required for pharmacy practice in many countries",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "practice in a retail pharmacy serving the public directly"
+   ],
+   "a": 2,
+   "s": "hospital pharmacy practice: practice within a hospital, supplying and monitoring medicines for inpatients and outpatients. The other options describe community pharmacy practice, academia in pharmacy, the Doctor of Pharmacy degree.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "the development of synthetic drugs is best described as",
+   "o": [
+    "the shift from plant remedies to medicines made by chemical synthesis in the modern era",
+    "the historical body of knowledge about the substances used as medicines",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines"
+   ],
+   "a": 0,
+   "s": "the development of synthetic drugs: the shift from plant remedies to medicines made by chemical synthesis in the modern era. The other options describe materia medica, pharmacy, the pharmacy guild tradition.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Pharmacy education and career paths, community pharmacy practice refers to",
+   "o": [
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "the advanced professional degree now required for pharmacy practice in many countries",
+    "practice in a retail pharmacy serving the public directly",
+    "the first professional degree that leads to registration as a pharmacist"
+   ],
+   "a": 2,
+   "s": "community pharmacy practice: practice in a retail pharmacy serving the public directly. The other options describe the Doctor of Pharmacy degree, hospital pharmacy practice, the Bachelor of Pharmacy degree.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines pharmaceutical care.",
+   "o": [
+    "the responsible provision of drug therapy to improve a patient's quality of life",
+    "the range of work from compounding and dispensing to clinical services and regulation",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the official book of standards for the identity, purity and strength of medicines"
+   ],
+   "a": 0,
+   "s": "pharmaceutical care: the responsible provision of drug therapy to improve a patient's quality of life. The other options describe pharmacy, the scope of pharmacy practice, a pharmacopoeia.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The pharmacist and the health team, the health team refers to",
+   "o": [
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the registered health professional responsible for medicines and their safe use",
+    "the extent to which a patient takes a medicine as prescribed"
+   ],
+   "a": 0,
+   "s": "the health team: the group of professionals such as doctors, nurses and pharmacists who care for patients together. The other options describe medication review, adherence to therapy, the pharmacist.",
+   "t": "The pharmacist and the health team",
+   "d": "simple"
+  },
+  {
+   "q": "a medicine, as used in engineering drawing, means",
+   "o": [
+    "the official book of standards for the identity, purity and strength of medicines",
+    "a drug prepared with other substances in a form suitable for use by patients",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines"
+   ],
+   "a": 1,
+   "s": "a medicine: a drug prepared with other substances in a form suitable for use by patients. The other options describe pharmacy, a drug, a pharmacopoeia.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "an excipient, as used in engineering drawing, means",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "an inactive substance added to a medicine to give it form, stability or flavour",
+    "a medicine made entirely by chemical synthesis"
+   ],
+   "a": 2,
+   "s": "an excipient: an inactive substance added to a medicine to give it form, stability or flavour. The other options describe a semisynthetic drug, a synthetic drug, biotechnology in drug production.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a drug?",
+   "o": [
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the range of work from compounding and dispensing to clinical services and regulation",
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "any substance used in the diagnosis, treatment or prevention of disease"
+   ],
+   "a": 3,
+   "s": "a drug: any substance used in the diagnosis, treatment or prevention of disease. The other options describe the scope of pharmacy practice, pharmacovigilance, pharmacy.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the first pharmacopoeia.",
+   "o": [
+    "the early official list of drug standards that began the regulation of medicines",
+    "the ancient Egyptian record of medicinal remedies",
+    "the historical keeper and compounder of medicines before modern pharmacy",
+    "the shift from plant remedies to medicines made by chemical synthesis in the modern era"
+   ],
+   "a": 0,
+   "s": "the first pharmacopoeia: the early official list of drug standards that began the regulation of medicines. The other options describe the apothecary, the development of synthetic drugs, the Ebers papyrus.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a semisynthetic drug.",
+   "o": [
+    "a solid dosage form made by compressing a drug with excipients",
+    "a natural substance chemically modified to improve its properties",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a medicine obtained from plants, animals, minerals or micro organisms"
+   ],
+   "a": 1,
+   "s": "a semisynthetic drug: a natural substance chemically modified to improve its properties. The other options describe a tablet, a syrup, a natural drug source.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a drug.",
+   "o": [
+    "the responsible provision of drug therapy to improve a patient's quality of life",
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the range of work from compounding and dispensing to clinical services and regulation"
+   ],
+   "a": 2,
+   "s": "a drug: any substance used in the diagnosis, treatment or prevention of disease. The other options describe pharmaceutical care, pharmacovigilance, the scope of pharmacy practice.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes antimicrobial stewardship?",
+   "o": [
+    "the registered health professional responsible for medicines and their safe use",
+    "the extent to which a patient takes a medicine as prescribed",
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence"
+   ],
+   "a": 2,
+   "s": "antimicrobial stewardship: the coordinated effort to use antibiotics wisely and slow resistance. The other options describe the pharmacist, adherence to therapy, medication review.",
+   "t": "The pharmacist and the health team",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the first pharmacopoeia?",
+   "o": [
+    "the historical keeper and compounder of medicines before modern pharmacy",
+    "the historical body of knowledge about the substances used as medicines",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the early official list of drug standards that began the regulation of medicines"
+   ],
+   "a": 3,
+   "s": "the first pharmacopoeia: the early official list of drug standards that began the regulation of medicines. The other options describe the apothecary, the pharmacy guild tradition, materia medica.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Pharmacy practice in Nigeria, a patent medicine vendor refers to",
+   "o": [
+    "a shop or department approved and inspected for the sale of medicines",
+    "a licensed seller of a limited range of prepackaged medicines in Nigeria",
+    "the non medical use of medicines and substances, a major public health concern",
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria"
+   ],
+   "a": 1,
+   "s": "a patent medicine vendor: a licensed seller of a limited range of prepackaged medicines in Nigeria. The other options describe the Pharmacists Council of Nigeria, drug abuse in Nigeria, a registered pharmacy premises.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the pharmacist.",
+   "o": [
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the prescribing and taking of medicines appropriate to the patient's clinical need",
+    "the registered health professional responsible for medicines and their safe use"
+   ],
+   "a": 3,
+   "s": "the pharmacist: the registered health professional responsible for medicines and their safe use. The other options describe rational drug use, medication review, antimicrobial stewardship.",
+   "t": "The pharmacist and the health team",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a patent medicine vendor.",
+   "o": [
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria",
+    "a licensed seller of a limited range of prepackaged medicines in Nigeria",
+    "the non medical use of medicines and substances, a major public health concern",
+    "any substance used in the diagnosis, treatment or prevention of disease"
+   ],
+   "a": 1,
+   "s": "a patent medicine vendor: a licensed seller of a limited range of prepackaged medicines in Nigeria. The other options describe the Pharmacists Council of Nigeria, a drug, drug abuse in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "drug abuse in Nigeria is best described as",
+   "o": [
+    "the Nigerian agency that regulates the safety of food, drugs and related products",
+    "a licensed seller of a limited range of prepackaged medicines in Nigeria",
+    "the non medical use of medicines and substances, a major public health concern",
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria"
+   ],
+   "a": 2,
+   "s": "drug abuse in Nigeria: the non medical use of medicines and substances, a major public health concern. The other options describe the Pharmacists Council of Nigeria, the National Agency for Food and Drug Administration and Control, a patent medicine vendor.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a suspension?",
+   "o": [
+    "a liquid form in which solid drug particles are dispersed but not dissolved",
+    "a solid dosage form made by compressing a drug with excipients",
+    "a natural substance chemically modified to improve its properties",
+    "a medicine obtained from plants, animals, minerals or micro organisms"
+   ],
+   "a": 0,
+   "s": "a suspension: a liquid form in which solid drug particles are dispersed but not dissolved. The other options describe a tablet, a natural drug source, a semisynthetic drug.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, a synthetic drug refers to",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "a medicine made entirely by chemical synthesis",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a concentrated sugar solution used to carry a drug for oral use"
+   ],
+   "a": 1,
+   "s": "a synthetic drug: a medicine made entirely by chemical synthesis. The other options describe a semisynthetic drug, a natural drug source, a syrup.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a medicine.",
+   "o": [
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "a drug prepared with other substances in a form suitable for use by patients",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the range of work from compounding and dispensing to clinical services and regulation"
+   ],
+   "a": 1,
+   "s": "a medicine: a drug prepared with other substances in a form suitable for use by patients. The other options describe pharmacy, the scope of pharmacy practice, a drug.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "a syrup, as used in engineering drawing, means",
+   "o": [
+    "a solid dosage form made by compressing a drug with excipients",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell"
+   ],
+   "a": 2,
+   "s": "a syrup: a concentrated sugar solution used to carry a drug for oral use. The other options describe a tablet, a natural drug source, a capsule.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of pharmacy, a pharmacopoeia refers to",
+   "o": [
+    "the official book of standards for the identity, purity and strength of medicines",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "a drug prepared with other substances in a form suitable for use by patients"
+   ],
+   "a": 0,
+   "s": "a pharmacopoeia: the official book of standards for the identity, purity and strength of medicines. The other options describe a drug, pharmacy, a medicine.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains materia medica.",
+   "o": [
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the ancient Egyptian record of medicinal remedies",
+    "the early official list of drug standards that began the regulation of medicines",
+    "the historical body of knowledge about the substances used as medicines"
+   ],
+   "a": 3,
+   "s": "materia medica: the historical body of knowledge about the substances used as medicines. The other options describe the Ebers papyrus, the first pharmacopoeia, pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the health team.",
+   "o": [
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the registered health professional responsible for medicines and their safe use",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the coordinated effort to use antibiotics wisely and slow resistance"
+   ],
+   "a": 0,
+   "s": "the health team: the group of professionals such as doctors, nurses and pharmacists who care for patients together. The other options describe antimicrobial stewardship, the pharmacist, medication review.",
+   "t": "The pharmacist and the health team",
+   "d": "simple"
+  },
+  {
+   "q": "the apothecary is best described as",
+   "o": [
+    "the early official list of drug standards that began the regulation of medicines",
+    "the ancient Egyptian record of medicinal remedies",
+    "the historical keeper and compounder of medicines before modern pharmacy",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines"
+   ],
+   "a": 2,
+   "s": "the apothecary: the historical keeper and compounder of medicines before modern pharmacy. The other options describe the Ebers papyrus, the first pharmacopoeia, pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines hospital pharmacy practice.",
+   "o": [
+    "the supervised practical training served before full registration",
+    "teaching and research in a school of pharmacy",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "the first professional degree that leads to registration as a pharmacist"
+   ],
+   "a": 2,
+   "s": "hospital pharmacy practice: practice within a hospital, supplying and monitoring medicines for inpatients and outpatients. The other options describe the Bachelor of Pharmacy degree, internship in pharmacy, academia in pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a synthetic drug?",
+   "o": [
+    "a medicine made entirely by chemical synthesis",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell"
+   ],
+   "a": 0,
+   "s": "a synthetic drug: a medicine made entirely by chemical synthesis. The other options describe a capsule, biotechnology in drug production, a natural drug source.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines pharmacovigilance.",
+   "o": [
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "a drug prepared with other substances in a form suitable for use by patients",
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "the official book of standards for the identity, purity and strength of medicines"
+   ],
+   "a": 2,
+   "s": "pharmacovigilance: the monitoring of medicines in use to detect and prevent adverse effects. The other options describe a drug, a medicine, a pharmacopoeia.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the Ebers papyrus.",
+   "o": [
+    "the historical keeper and compounder of medicines before modern pharmacy",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the historical body of knowledge about the substances used as medicines",
+    "the ancient Egyptian record of medicinal remedies"
+   ],
+   "a": 3,
+   "s": "the Ebers papyrus: the ancient Egyptian record of medicinal remedies. The other options describe the pharmacy guild tradition, materia medica, the apothecary.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the Bachelor of Pharmacy degree.",
+   "o": [
+    "practice in a retail pharmacy serving the public directly",
+    "the supervised practical training served before full registration",
+    "the first professional degree that leads to registration as a pharmacist",
+    "practice in the manufacture and quality control of medicines"
+   ],
+   "a": 2,
+   "s": "the Bachelor of Pharmacy degree: the first professional degree that leads to registration as a pharmacist. The other options describe industrial pharmacy, community pharmacy practice, internship in pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of History and development of pharmacy, materia medica refers to",
+   "o": [
+    "the early official list of drug standards that began the regulation of medicines",
+    "the ancient Egyptian record of medicinal remedies",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the historical body of knowledge about the substances used as medicines"
+   ],
+   "a": 3,
+   "s": "materia medica: the historical body of knowledge about the substances used as medicines. The other options describe the first pharmacopoeia, pharmacy, the Ebers papyrus.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a semisynthetic drug.",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "a medicine made entirely by chemical synthesis",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a solid dosage form made by compressing a drug with excipients"
+   ],
+   "a": 0,
+   "s": "a semisynthetic drug: a natural substance chemically modified to improve its properties. The other options describe a tablet, a synthetic drug, a syrup.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, a capsule refers to",
+   "o": [
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a solid dosage form made by compressing a drug with excipients",
+    "a medicine obtained from plants, animals, minerals or micro organisms"
+   ],
+   "a": 1,
+   "s": "a capsule: a dosage form in which the drug is enclosed in a gelatine or starch shell. The other options describe a natural drug source, a syrup, a tablet.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines antimicrobial stewardship.",
+   "o": [
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the registered health professional responsible for medicines and their safe use",
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together"
+   ],
+   "a": 0,
+   "s": "antimicrobial stewardship: the coordinated effort to use antibiotics wisely and slow resistance. The other options describe the pharmacist, the health team, medication review.",
+   "t": "The pharmacist and the health team",
+   "d": "simple"
+  },
+  {
+   "q": "the pharmacy guild tradition, as used in engineering drawing, means",
+   "o": [
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the early official list of drug standards that began the regulation of medicines",
+    "the medieval organisation of apothecaries that set standards for the trade",
+    "the historical body of knowledge about the substances used as medicines"
+   ],
+   "a": 2,
+   "s": "the pharmacy guild tradition: the medieval organisation of apothecaries that set standards for the trade. The other options describe the first pharmacopoeia, materia medica, pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a pharmacopoeia.",
+   "o": [
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the official book of standards for the identity, purity and strength of medicines",
+    "the range of work from compounding and dispensing to clinical services and regulation"
+   ],
+   "a": 2,
+   "s": "a pharmacopoeia: the official book of standards for the identity, purity and strength of medicines. The other options describe the scope of pharmacy practice, pharmacy, a drug.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a suppository.",
+   "o": [
+    "a solid dosage form made by compressing a drug with excipients",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a solid dosage form inserted into the rectum or vagina where it melts or dissolves"
+   ],
+   "a": 3,
+   "s": "a suppository: a solid dosage form inserted into the rectum or vagina where it melts or dissolves. The other options describe a natural drug source, a capsule, a tablet.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an ointment?",
+   "o": [
+    "a solid dosage form made by compressing a drug with excipients",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a natural substance chemically modified to improve its properties",
+    "a semi solid preparation applied to the skin"
+   ],
+   "a": 3,
+   "s": "an ointment: a semi solid preparation applied to the skin. The other options describe a natural drug source, a semisynthetic drug, a tablet.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a registered pharmacy premises.",
+   "o": [
+    "a shop or department approved and inspected for the sale of medicines",
+    "the non medical use of medicines and substances, a major public health concern",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "any substance used in the diagnosis, treatment or prevention of disease"
+   ],
+   "a": 0,
+   "s": "a registered pharmacy premises: a shop or department approved and inspected for the sale of medicines. The other options describe drug abuse in Nigeria, a drug, pharmacy.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains biotechnology in drug production.",
+   "o": [
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a natural substance chemically modified to improve its properties",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell"
+   ],
+   "a": 0,
+   "s": "biotechnology in drug production: the use of living cells to produce medicines such as insulin and vaccines. The other options describe a capsule, a semisynthetic drug, a syrup.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, a tablet refers to",
+   "o": [
+    "a solid dosage form made by compressing a drug with excipients",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a medicine made entirely by chemical synthesis"
+   ],
+   "a": 0,
+   "s": "a tablet: a solid dosage form made by compressing a drug with excipients. The other options describe a syrup, a synthetic drug, biotechnology in drug production.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, a suppository refers to",
+   "o": [
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a solid dosage form inserted into the rectum or vagina where it melts or dissolves",
+    "a medicine made entirely by chemical synthesis",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell"
+   ],
+   "a": 1,
+   "s": "a suppository: a solid dosage form inserted into the rectum or vagina where it melts or dissolves. The other options describe a natural drug source, a capsule, a synthetic drug.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a syrup?",
+   "o": [
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a concentrated sugar solution used to carry a drug for oral use"
+   ],
+   "a": 3,
+   "s": "a syrup: a concentrated sugar solution used to carry a drug for oral use. The other options describe a capsule, a natural drug source, biotechnology in drug production.",
+   "t": "Drug sources and dosage forms",
+   "d": "simple"
+  },
+  {
+   "q": "the Pharmacists Council of Nigeria, as used in engineering drawing, means",
+   "o": [
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the non medical use of medicines and substances, a major public health concern",
+    "a shop or department approved and inspected for the sale of medicines",
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria"
+   ],
+   "a": 3,
+   "s": "the Pharmacists Council of Nigeria: the body that registers pharmacists and regulates pharmacy practice in Nigeria. The other options describe drug abuse in Nigeria, a drug, a registered pharmacy premises.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes adherence to therapy?",
+   "o": [
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the registered health professional responsible for medicines and their safe use",
+    "the advice given to a patient on how to take and store a medicine correctly",
+    "the extent to which a patient takes a medicine as prescribed"
+   ],
+   "a": 3,
+   "s": "adherence to therapy: the extent to which a patient takes a medicine as prescribed. The other options describe patient counselling, the health team, the pharmacist.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The pharmacist and the health team, patient counselling refers to",
+   "o": [
+    "the advice given to a patient on how to take and store a medicine correctly",
+    "the registered health professional responsible for medicines and their safe use",
+    "the extent to which a patient takes a medicine as prescribed",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence"
+   ],
+   "a": 0,
+   "s": "patient counselling: the advice given to a patient on how to take and store a medicine correctly. The other options describe the pharmacist, adherence to therapy, medication review.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "an ointment is best described as",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a semi solid preparation applied to the skin"
+   ],
+   "a": 3,
+   "s": "an ointment: a semi solid preparation applied to the skin. The other options describe a capsule, a semisynthetic drug, biotechnology in drug production.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "a registered pharmacy premises is best described as",
+   "o": [
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "a shop or department approved and inspected for the sale of medicines",
+    "the non medical use of medicines and substances, a major public health concern",
+    "the Nigerian agency that regulates the safety of food, drugs and related products"
+   ],
+   "a": 1,
+   "s": "a registered pharmacy premises: a shop or department approved and inspected for the sale of medicines. The other options describe drug abuse in Nigeria, a drug, the National Agency for Food and Drug Administration and Control.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the apothecary?",
+   "o": [
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the early official list of drug standards that began the regulation of medicines",
+    "the ancient Egyptian record of medicinal remedies",
+    "the historical keeper and compounder of medicines before modern pharmacy"
+   ],
+   "a": 3,
+   "s": "the apothecary: the historical keeper and compounder of medicines before modern pharmacy. The other options describe pharmacy, the Ebers papyrus, the first pharmacopoeia.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains internship in pharmacy.",
+   "o": [
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "the first professional degree that leads to registration as a pharmacist",
+    "the supervised practical training served before full registration",
+    "the advanced professional degree now required for pharmacy practice in many countries"
+   ],
+   "a": 2,
+   "s": "internship in pharmacy: the supervised practical training served before full registration. The other options describe hospital pharmacy practice, the Bachelor of Pharmacy degree, the Doctor of Pharmacy degree.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains rational drug use.",
+   "o": [
+    "the prescribing and taking of medicines appropriate to the patient's clinical need",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together"
+   ],
+   "a": 0,
+   "s": "rational drug use: the prescribing and taking of medicines appropriate to the patient's clinical need. The other options describe medication review, antimicrobial stewardship, the health team.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "a drug, as used in engineering drawing, means",
+   "o": [
+    "the official book of standards for the identity, purity and strength of medicines",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the range of work from compounding and dispensing to clinical services and regulation",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines"
+   ],
+   "a": 1,
+   "s": "a drug: any substance used in the diagnosis, treatment or prevention of disease. The other options describe pharmacy, a pharmacopoeia, the scope of pharmacy practice.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a registered pharmacy premises?",
+   "o": [
+    "the non medical use of medicines and substances, a major public health concern",
+    "a shop or department approved and inspected for the sale of medicines",
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines"
+   ],
+   "a": 1,
+   "s": "a registered pharmacy premises: a shop or department approved and inspected for the sale of medicines. The other options describe drug abuse in Nigeria, the Pharmacists Council of Nigeria, pharmacy.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes medication review?",
+   "o": [
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the advice given to a patient on how to take and store a medicine correctly",
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the registered health professional responsible for medicines and their safe use"
+   ],
+   "a": 0,
+   "s": "medication review: the structured check of a patient's medicines for safety, effectiveness and adherence. The other options describe antimicrobial stewardship, the pharmacist, patient counselling.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, a semisynthetic drug refers to",
+   "o": [
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a natural substance chemically modified to improve its properties",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a medicine obtained from plants, animals, minerals or micro organisms"
+   ],
+   "a": 1,
+   "s": "a semisynthetic drug: a natural substance chemically modified to improve its properties. The other options describe a syrup, biotechnology in drug production, a natural drug source.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes rational drug use?",
+   "o": [
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the registered health professional responsible for medicines and their safe use",
+    "the prescribing and taking of medicines appropriate to the patient's clinical need"
+   ],
+   "a": 3,
+   "s": "rational drug use: the prescribing and taking of medicines appropriate to the patient's clinical need. The other options describe medication review, the health team, the pharmacist.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, biotechnology in drug production refers to",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a medicine made entirely by chemical synthesis",
+    "a medicine obtained from plants, animals, minerals or micro organisms"
+   ],
+   "a": 1,
+   "s": "biotechnology in drug production: the use of living cells to produce medicines such as insulin and vaccines. The other options describe a semisynthetic drug, a natural drug source, a synthetic drug.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "medication review, as used in engineering drawing, means",
+   "o": [
+    "the registered health professional responsible for medicines and their safe use",
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the extent to which a patient takes a medicine as prescribed"
+   ],
+   "a": 2,
+   "s": "medication review: the structured check of a patient's medicines for safety, effectiveness and adherence. The other options describe adherence to therapy, the pharmacist, antimicrobial stewardship.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of pharmacy, pharmaceutical care refers to",
+   "o": [
+    "the responsible provision of drug therapy to improve a patient's quality of life",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "any substance used in the diagnosis, treatment or prevention of disease"
+   ],
+   "a": 0,
+   "s": "pharmaceutical care: the responsible provision of drug therapy to improve a patient's quality of life. The other options describe pharmacy, a drug, pharmacovigilance.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the Ebers papyrus?",
+   "o": [
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the historical keeper and compounder of medicines before modern pharmacy",
+    "the historical body of knowledge about the substances used as medicines",
+    "the ancient Egyptian record of medicinal remedies"
+   ],
+   "a": 3,
+   "s": "the Ebers papyrus: the ancient Egyptian record of medicinal remedies. The other options describe the apothecary, materia medica, pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines patient counselling.",
+   "o": [
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the extent to which a patient takes a medicine as prescribed",
+    "the registered health professional responsible for medicines and their safe use",
+    "the advice given to a patient on how to take and store a medicine correctly"
+   ],
+   "a": 3,
+   "s": "patient counselling: the advice given to a patient on how to take and store a medicine correctly. The other options describe the health team, adherence to therapy, the pharmacist.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "a suspension is best described as",
+   "o": [
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a solid dosage form made by compressing a drug with excipients",
+    "a liquid form in which solid drug particles are dispersed but not dissolved",
+    "a medicine made entirely by chemical synthesis"
+   ],
+   "a": 2,
+   "s": "a suspension: a liquid form in which solid drug particles are dispersed but not dissolved. The other options describe a tablet, a synthetic drug, a capsule.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an injection?",
+   "o": [
+    "a medicine made entirely by chemical synthesis",
+    "a sterile preparation introduced into the body through the skin",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a solid dosage form made by compressing a drug with excipients"
+   ],
+   "a": 1,
+   "s": "an injection: a sterile preparation introduced into the body through the skin. The other options describe biotechnology in drug production, a tablet, a synthetic drug.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes drug abuse in Nigeria?",
+   "o": [
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria",
+    "the non medical use of medicines and substances, a major public health concern",
+    "a shop or department approved and inspected for the sale of medicines"
+   ],
+   "a": 2,
+   "s": "drug abuse in Nigeria: the non medical use of medicines and substances, a major public health concern. The other options describe pharmacy, a registered pharmacy premises, the Pharmacists Council of Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "academia in pharmacy is best described as",
+   "o": [
+    "practice in a retail pharmacy serving the public directly",
+    "teaching and research in a school of pharmacy",
+    "the first professional degree that leads to registration as a pharmacist",
+    "practice in the manufacture and quality control of medicines"
+   ],
+   "a": 1,
+   "s": "academia in pharmacy: teaching and research in a school of pharmacy. The other options describe community pharmacy practice, industrial pharmacy, the Bachelor of Pharmacy degree.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The pharmacist and the health team, adherence to therapy refers to",
+   "o": [
+    "the prescribing and taking of medicines appropriate to the patient's clinical need",
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the extent to which a patient takes a medicine as prescribed",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence"
+   ],
+   "a": 2,
+   "s": "adherence to therapy: the extent to which a patient takes a medicine as prescribed. The other options describe rational drug use, medication review, the health team.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of History and development of pharmacy, the first pharmacopoeia refers to",
+   "o": [
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the ancient Egyptian record of medicinal remedies",
+    "the shift from plant remedies to medicines made by chemical synthesis in the modern era",
+    "the early official list of drug standards that began the regulation of medicines"
+   ],
+   "a": 3,
+   "s": "the first pharmacopoeia: the early official list of drug standards that began the regulation of medicines. The other options describe the development of synthetic drugs, pharmacy, the Ebers papyrus.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines industrial pharmacy.",
+   "o": [
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "practice in the manufacture and quality control of medicines",
+    "the first professional degree that leads to registration as a pharmacist",
+    "the advanced professional degree now required for pharmacy practice in many countries"
+   ],
+   "a": 1,
+   "s": "industrial pharmacy: practice in the manufacture and quality control of medicines. The other options describe the Doctor of Pharmacy degree, the Bachelor of Pharmacy degree, hospital pharmacy practice.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a syrup.",
+   "o": [
+    "a natural substance chemically modified to improve its properties",
+    "a concentrated sugar solution used to carry a drug for oral use",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a medicine obtained from plants, animals, minerals or micro organisms"
+   ],
+   "a": 1,
+   "s": "a syrup: a concentrated sugar solution used to carry a drug for oral use. The other options describe a natural drug source, a semisynthetic drug, a capsule.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains antimicrobial stewardship.",
+   "o": [
+    "the prescribing and taking of medicines appropriate to the patient's clinical need",
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the registered health professional responsible for medicines and their safe use"
+   ],
+   "a": 2,
+   "s": "antimicrobial stewardship: the coordinated effort to use antibiotics wisely and slow resistance. The other options describe the pharmacist, the health team, rational drug use.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Drug sources and dosage forms, a suspension refers to",
+   "o": [
+    "a liquid form in which solid drug particles are dispersed but not dissolved",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a solid dosage form made by compressing a drug with excipients"
+   ],
+   "a": 0,
+   "s": "a suspension: a liquid form in which solid drug particles are dispersed but not dissolved. The other options describe a capsule, biotechnology in drug production, a tablet.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "medication review is best described as",
+   "o": [
+    "the advice given to a patient on how to take and store a medicine correctly",
+    "the extent to which a patient takes a medicine as prescribed",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the registered health professional responsible for medicines and their safe use"
+   ],
+   "a": 2,
+   "s": "medication review: the structured check of a patient's medicines for safety, effectiveness and adherence. The other options describe patient counselling, adherence to therapy, the pharmacist.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the pharmacist.",
+   "o": [
+    "the extent to which a patient takes a medicine as prescribed",
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the registered health professional responsible for medicines and their safe use",
+    "the coordinated effort to use antibiotics wisely and slow resistance"
+   ],
+   "a": 2,
+   "s": "the pharmacist: the registered health professional responsible for medicines and their safe use. The other options describe the health team, antimicrobial stewardship, adherence to therapy.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Pharmacy education and career paths, internship in pharmacy refers to",
+   "o": [
+    "the advanced professional degree now required for pharmacy practice in many countries",
+    "the supervised practical training served before full registration",
+    "practice in the manufacture and quality control of medicines",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients"
+   ],
+   "a": 1,
+   "s": "internship in pharmacy: the supervised practical training served before full registration. The other options describe the Doctor of Pharmacy degree, hospital pharmacy practice, industrial pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "the Doctor of Pharmacy degree, as used in engineering drawing, means",
+   "o": [
+    "practice in a retail pharmacy serving the public directly",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "the supervised practical training served before full registration",
+    "the advanced professional degree now required for pharmacy practice in many countries"
+   ],
+   "a": 3,
+   "s": "the Doctor of Pharmacy degree: the advanced professional degree now required for pharmacy practice in many countries. The other options describe hospital pharmacy practice, community pharmacy practice, internship in pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "pharmacy is best described as",
+   "o": [
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "a drug prepared with other substances in a form suitable for use by patients",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "the monitoring of medicines in use to detect and prevent adverse effects"
+   ],
+   "a": 2,
+   "s": "pharmacy: the health profession concerned with the preparation, dispensing and safe use of medicines. The other options describe a drug, a medicine, pharmacovigilance.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "adherence to therapy, as used in engineering drawing, means",
+   "o": [
+    "the prescribing and taking of medicines appropriate to the patient's clinical need",
+    "the structured check of a patient's medicines for safety, effectiveness and adherence",
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the extent to which a patient takes a medicine as prescribed"
+   ],
+   "a": 3,
+   "s": "adherence to therapy: the extent to which a patient takes a medicine as prescribed. The other options describe antimicrobial stewardship, medication review, rational drug use.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "pharmaceutical care, as used in engineering drawing, means",
+   "o": [
+    "the responsible provision of drug therapy to improve a patient's quality of life",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the range of work from compounding and dispensing to clinical services and regulation"
+   ],
+   "a": 0,
+   "s": "pharmaceutical care: the responsible provision of drug therapy to improve a patient's quality of life. The other options describe the scope of pharmacy practice, a drug, pharmacy.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "a natural drug source is best described as",
+   "o": [
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a medicine made entirely by chemical synthesis"
+   ],
+   "a": 2,
+   "s": "a natural drug source: a medicine obtained from plants, animals, minerals or micro organisms. The other options describe a synthetic drug, biotechnology in drug production, a capsule.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "hospital pharmacy practice, as used in engineering drawing, means",
+   "o": [
+    "practice in the manufacture and quality control of medicines",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients",
+    "the supervised practical training served before full registration",
+    "practice in a retail pharmacy serving the public directly"
+   ],
+   "a": 1,
+   "s": "hospital pharmacy practice: practice within a hospital, supplying and monitoring medicines for inpatients and outpatients. The other options describe community pharmacy practice, industrial pharmacy, internship in pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes an excipient?",
+   "o": [
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "an inactive substance added to a medicine to give it form, stability or flavour",
+    "a medicine made entirely by chemical synthesis"
+   ],
+   "a": 2,
+   "s": "an excipient: an inactive substance added to a medicine to give it form, stability or flavour. The other options describe a natural drug source, biotechnology in drug production, a synthetic drug.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains drug abuse in Nigeria.",
+   "o": [
+    "the non medical use of medicines and substances, a major public health concern",
+    "the health profession concerned with the preparation, dispensing and safe use of medicines",
+    "a shop or department approved and inspected for the sale of medicines",
+    "a licensed seller of a limited range of prepackaged medicines in Nigeria"
+   ],
+   "a": 0,
+   "s": "drug abuse in Nigeria: the non medical use of medicines and substances, a major public health concern. The other options describe a registered pharmacy premises, pharmacy, a patent medicine vendor.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "the National Agency for Food and Drug Administration and Control, as used in engineering drawing, means",
+   "o": [
+    "the body that registers pharmacists and regulates pharmacy practice in Nigeria",
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the Nigerian agency that regulates the safety of food, drugs and related products",
+    "a licensed seller of a limited range of prepackaged medicines in Nigeria"
+   ],
+   "a": 2,
+   "s": "the National Agency for Food and Drug Administration and Control: the Nigerian agency that regulates the safety of food, drugs and related products. The other options describe a drug, a patent medicine vendor, the Pharmacists Council of Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "a pharmacopoeia, as used in engineering drawing, means",
+   "o": [
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "the monitoring of medicines in use to detect and prevent adverse effects",
+    "the range of work from compounding and dispensing to clinical services and regulation",
+    "the official book of standards for the identity, purity and strength of medicines"
+   ],
+   "a": 3,
+   "s": "a pharmacopoeia: the official book of standards for the identity, purity and strength of medicines. The other options describe the scope of pharmacy practice, a drug, pharmacovigilance.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "the Doctor of Pharmacy degree is best described as",
+   "o": [
+    "practice in a retail pharmacy serving the public directly",
+    "the advanced professional degree now required for pharmacy practice in many countries",
+    "practice in the manufacture and quality control of medicines",
+    "practice within a hospital, supplying and monitoring medicines for inpatients and outpatients"
+   ],
+   "a": 1,
+   "s": "the Doctor of Pharmacy degree: the advanced professional degree now required for pharmacy practice in many countries. The other options describe hospital pharmacy practice, community pharmacy practice, industrial pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "a patent medicine vendor is best described as",
+   "o": [
+    "any substance used in the diagnosis, treatment or prevention of disease",
+    "a licensed seller of a limited range of prepackaged medicines in Nigeria",
+    "the Nigerian agency that regulates the safety of food, drugs and related products",
+    "a shop or department approved and inspected for the sale of medicines"
+   ],
+   "a": 1,
+   "s": "a patent medicine vendor: a licensed seller of a limited range of prepackaged medicines in Nigeria. The other options describe the National Agency for Food and Drug Administration and Control, a drug, a registered pharmacy premises.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the health team?",
+   "o": [
+    "the prescribing and taking of medicines appropriate to the patient's clinical need",
+    "the coordinated effort to use antibiotics wisely and slow resistance",
+    "the group of professionals such as doctors, nurses and pharmacists who care for patients together",
+    "the registered health professional responsible for medicines and their safe use"
+   ],
+   "a": 2,
+   "s": "the health team: the group of professionals such as doctors, nurses and pharmacists who care for patients together. The other options describe the pharmacist, antimicrobial stewardship, rational drug use.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a capsule.",
+   "o": [
+    "a solid dosage form made by compressing a drug with excipients",
+    "the use of living cells to produce medicines such as insulin and vaccines",
+    "a medicine obtained from plants, animals, minerals or micro organisms",
+    "a dosage form in which the drug is enclosed in a gelatine or starch shell"
+   ],
+   "a": 3,
+   "s": "a capsule: a dosage form in which the drug is enclosed in a gelatine or starch shell. The other options describe a natural drug source, biotechnology in drug production, a tablet.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a solid dosage form inserted into the rectum or vagina where it melts or dissolves”",
+   "o": [
+    "a natural drug source",
+    "a semisynthetic drug",
+    "a suppository",
+    "a capsule"
+   ],
+   "a": 2,
+   "s": "a suppository: a solid dosage form inserted into the rectum or vagina where it melts or dissolves.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the first professional degree that leads to registration as a pharmacist”",
+   "o": [
+    "the Bachelor of Pharmacy degree",
+    "the Doctor of Pharmacy degree",
+    "internship in pharmacy",
+    "academia in pharmacy"
+   ],
+   "a": 0,
+   "s": "the Bachelor of Pharmacy degree: the first professional degree that leads to registration as a pharmacist.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the supervised practical training served before full registration”",
+   "o": [
+    "internship in pharmacy",
+    "hospital pharmacy practice",
+    "the Bachelor of Pharmacy degree",
+    "community pharmacy practice"
+   ],
+   "a": 0,
+   "s": "internship in pharmacy: the supervised practical training served before full registration.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means any substance used in the diagnosis, treatment or prevention of disease?",
+   "o": [
+    "pharmacy",
+    "a pharmacopoeia",
+    "the scope of pharmacy practice",
+    "a drug"
+   ],
+   "a": 3,
+   "s": "a drug: any substance used in the diagnosis, treatment or prevention of disease.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the monitoring of medicines in use to detect and prevent adverse effects” describes which of the following?",
+   "o": [
+    "a pharmacopoeia",
+    "pharmacovigilance",
+    "pharmacy",
+    "a medicine"
+   ],
+   "a": 1,
+   "s": "pharmacovigilance: the monitoring of medicines in use to detect and prevent adverse effects.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the structured check of a patient's medicines for safety, effectiveness and adherence?",
+   "o": [
+    "antimicrobial stewardship",
+    "medication review",
+    "rational drug use",
+    "the health team"
+   ],
+   "a": 1,
+   "s": "medication review: the structured check of a patient's medicines for safety, effectiveness and adherence.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the historical keeper and compounder of medicines before modern pharmacy” describes which of the following?",
+   "o": [
+    "the first pharmacopoeia",
+    "the Ebers papyrus",
+    "the apothecary",
+    "pharmacy"
+   ],
+   "a": 2,
+   "s": "the apothecary: the historical keeper and compounder of medicines before modern pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the extent to which a patient takes a medicine as prescribed” describes which of the following?",
+   "o": [
+    "the pharmacist",
+    "patient counselling",
+    "antimicrobial stewardship",
+    "adherence to therapy"
+   ],
+   "a": 3,
+   "s": "adherence to therapy: the extent to which a patient takes a medicine as prescribed.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means practice within a hospital, supplying and monitoring medicines for inpatients and outpatients?",
+   "o": [
+    "industrial pharmacy",
+    "internship in pharmacy",
+    "the Doctor of Pharmacy degree",
+    "hospital pharmacy practice"
+   ],
+   "a": 3,
+   "s": "hospital pharmacy practice: practice within a hospital, supplying and monitoring medicines for inpatients and outpatients.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a shop or department approved and inspected for the sale of medicines.",
+   "o": [
+    "a registered pharmacy premises",
+    "pharmacy",
+    "a patent medicine vendor",
+    "the National Agency for Food and Drug Administration and Control"
+   ],
+   "a": 0,
+   "s": "a registered pharmacy premises: a shop or department approved and inspected for the sale of medicines.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the structured check of a patient's medicines for safety, effectiveness and adherence.",
+   "o": [
+    "antimicrobial stewardship",
+    "adherence to therapy",
+    "medication review",
+    "rational drug use"
+   ],
+   "a": 2,
+   "s": "medication review: the structured check of a patient's medicines for safety, effectiveness and adherence.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the historical body of knowledge about the substances used as medicines?",
+   "o": [
+    "materia medica",
+    "the development of synthetic drugs",
+    "pharmacy",
+    "the apothecary"
+   ],
+   "a": 0,
+   "s": "materia medica: the historical body of knowledge about the substances used as medicines.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "“the historical keeper and compounder of medicines before modern pharmacy” is the definition of",
+   "o": [
+    "the development of synthetic drugs",
+    "the Ebers papyrus",
+    "the apothecary",
+    "materia medica"
+   ],
+   "a": 2,
+   "s": "the apothecary: the historical keeper and compounder of medicines before modern pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as any substance used in the diagnosis, treatment or prevention of disease.",
+   "o": [
+    "pharmacy",
+    "pharmaceutical care",
+    "the scope of pharmacy practice",
+    "a drug"
+   ],
+   "a": 3,
+   "s": "a drug: any substance used in the diagnosis, treatment or prevention of disease.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the body that registers pharmacists and regulates pharmacy practice in Nigeria?",
+   "o": [
+    "pharmacy",
+    "the Pharmacists Council of Nigeria",
+    "a drug",
+    "the National Agency for Food and Drug Administration and Control"
+   ],
+   "a": 1,
+   "s": "the Pharmacists Council of Nigeria: the body that registers pharmacists and regulates pharmacy practice in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the shift from plant remedies to medicines made by chemical synthesis in the modern era” describes which of the following?",
+   "o": [
+    "the Ebers papyrus",
+    "the apothecary",
+    "the pharmacy guild tradition",
+    "the development of synthetic drugs"
+   ],
+   "a": 3,
+   "s": "the development of synthetic drugs: the shift from plant remedies to medicines made by chemical synthesis in the modern era.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the Nigerian agency that regulates the safety of food, drugs and related products”",
+   "o": [
+    "drug abuse in Nigeria",
+    "a registered pharmacy premises",
+    "pharmacy",
+    "the National Agency for Food and Drug Administration and Control"
+   ],
+   "a": 3,
+   "s": "the National Agency for Food and Drug Administration and Control: the Nigerian agency that regulates the safety of food, drugs and related products.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "“the shift from plant remedies to medicines made by chemical synthesis in the modern era” is the definition of",
+   "o": [
+    "the development of synthetic drugs",
+    "the first pharmacopoeia",
+    "the pharmacy guild tradition",
+    "the Ebers papyrus"
+   ],
+   "a": 0,
+   "s": "the development of synthetic drugs: the shift from plant remedies to medicines made by chemical synthesis in the modern era.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the medieval organisation of apothecaries that set standards for the trade” describes which of the following?",
+   "o": [
+    "the pharmacy guild tradition",
+    "the apothecary",
+    "the first pharmacopoeia",
+    "pharmacy"
+   ],
+   "a": 0,
+   "s": "the pharmacy guild tradition: the medieval organisation of apothecaries that set standards for the trade.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the advice given to a patient on how to take and store a medicine correctly.",
+   "o": [
+    "the pharmacist",
+    "patient counselling",
+    "medication review",
+    "adherence to therapy"
+   ],
+   "a": 1,
+   "s": "patient counselling: the advice given to a patient on how to take and store a medicine correctly.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "“any substance used in the diagnosis, treatment or prevention of disease” is the definition of",
+   "o": [
+    "pharmacovigilance",
+    "a drug",
+    "a medicine",
+    "the scope of pharmacy practice"
+   ],
+   "a": 1,
+   "s": "a drug: any substance used in the diagnosis, treatment or prevention of disease.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the historical body of knowledge about the substances used as medicines”",
+   "o": [
+    "the apothecary",
+    "the development of synthetic drugs",
+    "the pharmacy guild tradition",
+    "materia medica"
+   ],
+   "a": 3,
+   "s": "materia medica: the historical body of knowledge about the substances used as medicines.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a shop or department approved and inspected for the sale of medicines”",
+   "o": [
+    "a registered pharmacy premises",
+    "a patent medicine vendor",
+    "a drug",
+    "drug abuse in Nigeria"
+   ],
+   "a": 0,
+   "s": "a registered pharmacy premises: a shop or department approved and inspected for the sale of medicines.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "“the supervised practical training served before full registration” is the definition of",
+   "o": [
+    "the Doctor of Pharmacy degree",
+    "community pharmacy practice",
+    "internship in pharmacy",
+    "the Bachelor of Pharmacy degree"
+   ],
+   "a": 2,
+   "s": "internship in pharmacy: the supervised practical training served before full registration.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the prescribing and taking of medicines appropriate to the patient's clinical need” describes which of the following?",
+   "o": [
+    "antimicrobial stewardship",
+    "the pharmacist",
+    "patient counselling",
+    "rational drug use"
+   ],
+   "a": 3,
+   "s": "rational drug use: the prescribing and taking of medicines appropriate to the patient's clinical need.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "“the non medical use of medicines and substances, a major public health concern” is the definition of",
+   "o": [
+    "a registered pharmacy premises",
+    "pharmacy",
+    "a patent medicine vendor",
+    "drug abuse in Nigeria"
+   ],
+   "a": 3,
+   "s": "drug abuse in Nigeria: the non medical use of medicines and substances, a major public health concern.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the group of professionals such as doctors, nurses and pharmacists who care for patients together” describes which of the following?",
+   "o": [
+    "adherence to therapy",
+    "the health team",
+    "the pharmacist",
+    "antimicrobial stewardship"
+   ],
+   "a": 1,
+   "s": "the health team: the group of professionals such as doctors, nurses and pharmacists who care for patients together.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the responsible provision of drug therapy to improve a patient's quality of life.",
+   "o": [
+    "pharmaceutical care",
+    "pharmacovigilance",
+    "the scope of pharmacy practice",
+    "a drug"
+   ],
+   "a": 0,
+   "s": "pharmaceutical care: the responsible provision of drug therapy to improve a patient's quality of life.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a sterile preparation introduced into the body through the skin?",
+   "o": [
+    "an injection",
+    "a semisynthetic drug",
+    "a tablet",
+    "biotechnology in drug production"
+   ],
+   "a": 0,
+   "s": "an injection: a sterile preparation introduced into the body through the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the historical keeper and compounder of medicines before modern pharmacy”",
+   "o": [
+    "materia medica",
+    "the apothecary",
+    "the first pharmacopoeia",
+    "pharmacy"
+   ],
+   "a": 1,
+   "s": "the apothecary: the historical keeper and compounder of medicines before modern pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the body that registers pharmacists and regulates pharmacy practice in Nigeria.",
+   "o": [
+    "a patent medicine vendor",
+    "pharmacy",
+    "the Pharmacists Council of Nigeria",
+    "the National Agency for Food and Drug Administration and Control"
+   ],
+   "a": 2,
+   "s": "the Pharmacists Council of Nigeria: the body that registers pharmacists and regulates pharmacy practice in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the group of professionals such as doctors, nurses and pharmacists who care for patients together.",
+   "o": [
+    "antimicrobial stewardship",
+    "the health team",
+    "medication review",
+    "rational drug use"
+   ],
+   "a": 1,
+   "s": "the health team: the group of professionals such as doctors, nurses and pharmacists who care for patients together.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "“a semi solid preparation applied to the skin” is the definition of",
+   "o": [
+    "biotechnology in drug production",
+    "an ointment",
+    "a capsule",
+    "a natural drug source"
+   ],
+   "a": 1,
+   "s": "an ointment: a semi solid preparation applied to the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "“the ancient Egyptian record of medicinal remedies” is the definition of",
+   "o": [
+    "pharmacy",
+    "the first pharmacopoeia",
+    "materia medica",
+    "the Ebers papyrus"
+   ],
+   "a": 3,
+   "s": "the Ebers papyrus: the ancient Egyptian record of medicinal remedies.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the early official list of drug standards that began the regulation of medicines?",
+   "o": [
+    "the pharmacy guild tradition",
+    "the apothecary",
+    "materia medica",
+    "the first pharmacopoeia"
+   ],
+   "a": 3,
+   "s": "the first pharmacopoeia: the early official list of drug standards that began the regulation of medicines.",
+   "t": "History and development of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the structured check of a patient's medicines for safety, effectiveness and adherence”",
+   "o": [
+    "adherence to therapy",
+    "antimicrobial stewardship",
+    "patient counselling",
+    "medication review"
+   ],
+   "a": 3,
+   "s": "medication review: the structured check of a patient's medicines for safety, effectiveness and adherence.",
+   "t": "The pharmacist and the health team",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a shop or department approved and inspected for the sale of medicines?",
+   "o": [
+    "a patent medicine vendor",
+    "the National Agency for Food and Drug Administration and Control",
+    "drug abuse in Nigeria",
+    "a registered pharmacy premises"
+   ],
+   "a": 3,
+   "s": "a registered pharmacy premises: a shop or department approved and inspected for the sale of medicines.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "medium"
+  },
+  {
+   "q": "“a drug prepared with other substances in a form suitable for use by patients” is the definition of",
+   "o": [
+    "pharmacy",
+    "the scope of pharmacy practice",
+    "a pharmacopoeia",
+    "a medicine"
+   ],
+   "a": 3,
+   "s": "a medicine: a drug prepared with other substances in a form suitable for use by patients.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "“an inactive substance added to a medicine to give it form, stability or flavour” is the definition of",
+   "o": [
+    "biotechnology in drug production",
+    "a tablet",
+    "a semisynthetic drug",
+    "an excipient"
+   ],
+   "a": 3,
+   "s": "an excipient: an inactive substance added to a medicine to give it form, stability or flavour.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a natural substance chemically modified to improve its properties”",
+   "o": [
+    "a synthetic drug",
+    "a semisynthetic drug",
+    "biotechnology in drug production",
+    "a natural drug source"
+   ],
+   "a": 1,
+   "s": "a semisynthetic drug: a natural substance chemically modified to improve its properties.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a sterile preparation introduced into the body through the skin.",
+   "o": [
+    "biotechnology in drug production",
+    "an injection",
+    "a natural drug source",
+    "a capsule"
+   ],
+   "a": 1,
+   "s": "an injection: a sterile preparation introduced into the body through the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the supervised practical training served before full registration?",
+   "o": [
+    "internship in pharmacy",
+    "hospital pharmacy practice",
+    "the Bachelor of Pharmacy degree",
+    "community pharmacy practice"
+   ],
+   "a": 0,
+   "s": "internship in pharmacy: the supervised practical training served before full registration.",
+   "t": "Pharmacy education and career paths",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a liquid form in which solid drug particles are dispersed but not dissolved”",
+   "o": [
+    "a tablet",
+    "a capsule",
+    "a suspension",
+    "biotechnology in drug production"
+   ],
+   "a": 2,
+   "s": "a suspension: a liquid form in which solid drug particles are dispersed but not dissolved.",
+   "t": "Drug sources and dosage forms",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the range of work from compounding and dispensing to clinical services and regulation”",
+   "o": [
+    "pharmacovigilance",
+    "pharmaceutical care",
+    "the scope of pharmacy practice",
+    "a drug"
+   ],
+   "a": 2,
+   "s": "the scope of pharmacy practice: the range of work from compounding and dispensing to clinical services and regulation.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the coordinated effort to use antibiotics wisely and slow resistance” describes which of the following?",
+   "o": [
+    "the health team",
+    "adherence to therapy",
+    "the pharmacist",
+    "antimicrobial stewardship"
+   ],
+   "a": 3,
+   "s": "antimicrobial stewardship: the coordinated effort to use antibiotics wisely and slow resistance.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a drug prepared with other substances in a form suitable for use by patients?",
+   "o": [
+    "the scope of pharmacy practice",
+    "pharmacovigilance",
+    "a drug",
+    "a medicine"
+   ],
+   "a": 3,
+   "s": "a medicine: a drug prepared with other substances in a form suitable for use by patients.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the advice given to a patient on how to take and store a medicine correctly” describes which of the following?",
+   "o": [
+    "antimicrobial stewardship",
+    "patient counselling",
+    "the health team",
+    "the pharmacist"
+   ],
+   "a": 1,
+   "s": "patient counselling: the advice given to a patient on how to take and store a medicine correctly.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "“a liquid form in which solid drug particles are dispersed but not dissolved” is the definition of",
+   "o": [
+    "a semisynthetic drug",
+    "a suspension",
+    "biotechnology in drug production",
+    "a tablet"
+   ],
+   "a": 1,
+   "s": "a suspension: a liquid form in which solid drug particles are dispersed but not dissolved.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "“the medieval organisation of apothecaries that set standards for the trade” is the definition of",
+   "o": [
+    "pharmacy",
+    "the apothecary",
+    "materia medica",
+    "the pharmacy guild tradition"
+   ],
+   "a": 3,
+   "s": "the pharmacy guild tradition: the medieval organisation of apothecaries that set standards for the trade.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as practice in the manufacture and quality control of medicines.",
+   "o": [
+    "academia in pharmacy",
+    "internship in pharmacy",
+    "the Doctor of Pharmacy degree",
+    "industrial pharmacy"
+   ],
+   "a": 3,
+   "s": "industrial pharmacy: practice in the manufacture and quality control of medicines.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ancient Egyptian record of medicinal remedies.",
+   "o": [
+    "the first pharmacopoeia",
+    "the pharmacy guild tradition",
+    "the Ebers papyrus",
+    "the apothecary"
+   ],
+   "a": 2,
+   "s": "the Ebers papyrus: the ancient Egyptian record of medicinal remedies.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a concentrated sugar solution used to carry a drug for oral use”",
+   "o": [
+    "a syrup",
+    "a tablet",
+    "a natural drug source",
+    "a capsule"
+   ],
+   "a": 0,
+   "s": "a syrup: a concentrated sugar solution used to carry a drug for oral use.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the official book of standards for the identity, purity and strength of medicines”",
+   "o": [
+    "pharmacovigilance",
+    "pharmacy",
+    "pharmaceutical care",
+    "a pharmacopoeia"
+   ],
+   "a": 3,
+   "s": "a pharmacopoeia: the official book of standards for the identity, purity and strength of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as teaching and research in a school of pharmacy.",
+   "o": [
+    "community pharmacy practice",
+    "the Doctor of Pharmacy degree",
+    "hospital pharmacy practice",
+    "academia in pharmacy"
+   ],
+   "a": 3,
+   "s": "academia in pharmacy: teaching and research in a school of pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“a medicine obtained from plants, animals, minerals or micro organisms” is the definition of",
+   "o": [
+    "a synthetic drug",
+    "a natural drug source",
+    "a tablet",
+    "a syrup"
+   ],
+   "a": 1,
+   "s": "a natural drug source: a medicine obtained from plants, animals, minerals or micro organisms.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the shift from plant remedies to medicines made by chemical synthesis in the modern era.",
+   "o": [
+    "the apothecary",
+    "materia medica",
+    "the development of synthetic drugs",
+    "the pharmacy guild tradition"
+   ],
+   "a": 2,
+   "s": "the development of synthetic drugs: the shift from plant remedies to medicines made by chemical synthesis in the modern era.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the early official list of drug standards that began the regulation of medicines”",
+   "o": [
+    "the Ebers papyrus",
+    "the pharmacy guild tradition",
+    "the first pharmacopoeia",
+    "materia medica"
+   ],
+   "a": 2,
+   "s": "the first pharmacopoeia: the early official list of drug standards that began the regulation of medicines.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the shift from plant remedies to medicines made by chemical synthesis in the modern era”",
+   "o": [
+    "pharmacy",
+    "the pharmacy guild tradition",
+    "the development of synthetic drugs",
+    "the Ebers papyrus"
+   ],
+   "a": 2,
+   "s": "the development of synthetic drugs: the shift from plant remedies to medicines made by chemical synthesis in the modern era.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a semi solid preparation applied to the skin.",
+   "o": [
+    "a semisynthetic drug",
+    "an ointment",
+    "biotechnology in drug production",
+    "a synthetic drug"
+   ],
+   "a": 1,
+   "s": "an ointment: a semi solid preparation applied to the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the first professional degree that leads to registration as a pharmacist?",
+   "o": [
+    "industrial pharmacy",
+    "the Doctor of Pharmacy degree",
+    "internship in pharmacy",
+    "the Bachelor of Pharmacy degree"
+   ],
+   "a": 3,
+   "s": "the Bachelor of Pharmacy degree: the first professional degree that leads to registration as a pharmacist.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“a sterile preparation introduced into the body through the skin” is the definition of",
+   "o": [
+    "a synthetic drug",
+    "an injection",
+    "a tablet",
+    "a capsule"
+   ],
+   "a": 1,
+   "s": "an injection: a sterile preparation introduced into the body through the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a licensed seller of a limited range of prepackaged medicines in Nigeria” describes which of the following?",
+   "o": [
+    "the Pharmacists Council of Nigeria",
+    "a registered pharmacy premises",
+    "a patent medicine vendor",
+    "the National Agency for Food and Drug Administration and Control"
+   ],
+   "a": 2,
+   "s": "a patent medicine vendor: a licensed seller of a limited range of prepackaged medicines in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a medicine obtained from plants, animals, minerals or micro organisms?",
+   "o": [
+    "a tablet",
+    "a synthetic drug",
+    "biotechnology in drug production",
+    "a natural drug source"
+   ],
+   "a": 3,
+   "s": "a natural drug source: a medicine obtained from plants, animals, minerals or micro organisms.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “practice within a hospital, supplying and monitoring medicines for inpatients and outpatients” describes which of the following?",
+   "o": [
+    "academia in pharmacy",
+    "the Doctor of Pharmacy degree",
+    "hospital pharmacy practice",
+    "internship in pharmacy"
+   ],
+   "a": 2,
+   "s": "hospital pharmacy practice: practice within a hospital, supplying and monitoring medicines for inpatients and outpatients.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the non medical use of medicines and substances, a major public health concern”",
+   "o": [
+    "the Pharmacists Council of Nigeria",
+    "drug abuse in Nigeria",
+    "a patent medicine vendor",
+    "a registered pharmacy premises"
+   ],
+   "a": 1,
+   "s": "drug abuse in Nigeria: the non medical use of medicines and substances, a major public health concern.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the prescribing and taking of medicines appropriate to the patient's clinical need”",
+   "o": [
+    "antimicrobial stewardship",
+    "rational drug use",
+    "medication review",
+    "the health team"
+   ],
+   "a": 1,
+   "s": "rational drug use: the prescribing and taking of medicines appropriate to the patient's clinical need.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the Nigerian agency that regulates the safety of food, drugs and related products” describes which of the following?",
+   "o": [
+    "a registered pharmacy premises",
+    "a drug",
+    "the National Agency for Food and Drug Administration and Control",
+    "the Pharmacists Council of Nigeria"
+   ],
+   "a": 2,
+   "s": "the National Agency for Food and Drug Administration and Control: the Nigerian agency that regulates the safety of food, drugs and related products.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the range of work from compounding and dispensing to clinical services and regulation?",
+   "o": [
+    "the scope of pharmacy practice",
+    "pharmaceutical care",
+    "a drug",
+    "pharmacy"
+   ],
+   "a": 0,
+   "s": "the scope of pharmacy practice: the range of work from compounding and dispensing to clinical services and regulation.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means teaching and research in a school of pharmacy?",
+   "o": [
+    "community pharmacy practice",
+    "the Doctor of Pharmacy degree",
+    "academia in pharmacy",
+    "the Bachelor of Pharmacy degree"
+   ],
+   "a": 2,
+   "s": "academia in pharmacy: teaching and research in a school of pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“the body that registers pharmacists and regulates pharmacy practice in Nigeria” is the definition of",
+   "o": [
+    "the National Agency for Food and Drug Administration and Control",
+    "pharmacy",
+    "the Pharmacists Council of Nigeria",
+    "a registered pharmacy premises"
+   ],
+   "a": 2,
+   "s": "the Pharmacists Council of Nigeria: the body that registers pharmacists and regulates pharmacy practice in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the health profession concerned with the preparation, dispensing and safe use of medicines?",
+   "o": [
+    "pharmaceutical care",
+    "a drug",
+    "pharmacy",
+    "a pharmacopoeia"
+   ],
+   "a": 2,
+   "s": "pharmacy: the health profession concerned with the preparation, dispensing and safe use of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the non medical use of medicines and substances, a major public health concern” describes which of the following?",
+   "o": [
+    "drug abuse in Nigeria",
+    "pharmacy",
+    "a patent medicine vendor",
+    "a drug"
+   ],
+   "a": 0,
+   "s": "drug abuse in Nigeria: the non medical use of medicines and substances, a major public health concern.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a licensed seller of a limited range of prepackaged medicines in Nigeria?",
+   "o": [
+    "the Pharmacists Council of Nigeria",
+    "a registered pharmacy premises",
+    "a patent medicine vendor",
+    "the National Agency for Food and Drug Administration and Control"
+   ],
+   "a": 2,
+   "s": "a patent medicine vendor: a licensed seller of a limited range of prepackaged medicines in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “practice in a retail pharmacy serving the public directly”",
+   "o": [
+    "community pharmacy practice",
+    "the Bachelor of Pharmacy degree",
+    "the Doctor of Pharmacy degree",
+    "academia in pharmacy"
+   ],
+   "a": 0,
+   "s": "community pharmacy practice: practice in a retail pharmacy serving the public directly.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“a dosage form in which the drug is enclosed in a gelatine or starch shell” is the definition of",
+   "o": [
+    "a natural drug source",
+    "a tablet",
+    "biotechnology in drug production",
+    "a capsule"
+   ],
+   "a": 3,
+   "s": "a capsule: a dosage form in which the drug is enclosed in a gelatine or starch shell.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the range of work from compounding and dispensing to clinical services and regulation” describes which of the following?",
+   "o": [
+    "a drug",
+    "a medicine",
+    "the scope of pharmacy practice",
+    "pharmacovigilance"
+   ],
+   "a": 2,
+   "s": "the scope of pharmacy practice: the range of work from compounding and dispensing to clinical services and regulation.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as practice within a hospital, supplying and monitoring medicines for inpatients and outpatients.",
+   "o": [
+    "hospital pharmacy practice",
+    "academia in pharmacy",
+    "internship in pharmacy",
+    "industrial pharmacy"
+   ],
+   "a": 0,
+   "s": "hospital pharmacy practice: practice within a hospital, supplying and monitoring medicines for inpatients and outpatients.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a solid dosage form made by compressing a drug with excipients?",
+   "o": [
+    "a synthetic drug",
+    "a syrup",
+    "a semisynthetic drug",
+    "a tablet"
+   ],
+   "a": 3,
+   "s": "a tablet: a solid dosage form made by compressing a drug with excipients.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a sterile preparation introduced into the body through the skin”",
+   "o": [
+    "a synthetic drug",
+    "a capsule",
+    "a natural drug source",
+    "an injection"
+   ],
+   "a": 3,
+   "s": "an injection: a sterile preparation introduced into the body through the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a dosage form in which the drug is enclosed in a gelatine or starch shell?",
+   "o": [
+    "biotechnology in drug production",
+    "a syrup",
+    "a natural drug source",
+    "a capsule"
+   ],
+   "a": 3,
+   "s": "a capsule: a dosage form in which the drug is enclosed in a gelatine or starch shell.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "“the prescribing and taking of medicines appropriate to the patient's clinical need” is the definition of",
+   "o": [
+    "the pharmacist",
+    "the health team",
+    "adherence to therapy",
+    "rational drug use"
+   ],
+   "a": 3,
+   "s": "rational drug use: the prescribing and taking of medicines appropriate to the patient's clinical need.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the non medical use of medicines and substances, a major public health concern.",
+   "o": [
+    "the National Agency for Food and Drug Administration and Control",
+    "a patent medicine vendor",
+    "the Pharmacists Council of Nigeria",
+    "drug abuse in Nigeria"
+   ],
+   "a": 3,
+   "s": "drug abuse in Nigeria: the non medical use of medicines and substances, a major public health concern.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "“the responsible provision of drug therapy to improve a patient's quality of life” is the definition of",
+   "o": [
+    "pharmaceutical care",
+    "a pharmacopoeia",
+    "a medicine",
+    "pharmacy"
+   ],
+   "a": 0,
+   "s": "pharmaceutical care: the responsible provision of drug therapy to improve a patient's quality of life.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the coordinated effort to use antibiotics wisely and slow resistance”",
+   "o": [
+    "patient counselling",
+    "antimicrobial stewardship",
+    "the pharmacist",
+    "the health team"
+   ],
+   "a": 1,
+   "s": "antimicrobial stewardship: the coordinated effort to use antibiotics wisely and slow resistance.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the supervised practical training served before full registration” describes which of the following?",
+   "o": [
+    "the Bachelor of Pharmacy degree",
+    "industrial pharmacy",
+    "the Doctor of Pharmacy degree",
+    "internship in pharmacy"
+   ],
+   "a": 3,
+   "s": "internship in pharmacy: the supervised practical training served before full registration.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“a shop or department approved and inspected for the sale of medicines” is the definition of",
+   "o": [
+    "the Pharmacists Council of Nigeria",
+    "a registered pharmacy premises",
+    "pharmacy",
+    "the National Agency for Food and Drug Administration and Control"
+   ],
+   "a": 1,
+   "s": "a registered pharmacy premises: a shop or department approved and inspected for the sale of medicines.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the historical keeper and compounder of medicines before modern pharmacy?",
+   "o": [
+    "the Ebers papyrus",
+    "materia medica",
+    "the first pharmacopoeia",
+    "the apothecary"
+   ],
+   "a": 3,
+   "s": "the apothecary: the historical keeper and compounder of medicines before modern pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the advanced professional degree now required for pharmacy practice in many countries” describes which of the following?",
+   "o": [
+    "community pharmacy practice",
+    "the Doctor of Pharmacy degree",
+    "academia in pharmacy",
+    "internship in pharmacy"
+   ],
+   "a": 1,
+   "s": "the Doctor of Pharmacy degree: the advanced professional degree now required for pharmacy practice in many countries.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the prescribing and taking of medicines appropriate to the patient's clinical need?",
+   "o": [
+    "the pharmacist",
+    "the health team",
+    "rational drug use",
+    "antimicrobial stewardship"
+   ],
+   "a": 2,
+   "s": "rational drug use: the prescribing and taking of medicines appropriate to the patient's clinical need.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the extent to which a patient takes a medicine as prescribed”",
+   "o": [
+    "adherence to therapy",
+    "medication review",
+    "the health team",
+    "patient counselling"
+   ],
+   "a": 0,
+   "s": "adherence to therapy: the extent to which a patient takes a medicine as prescribed.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a medicine obtained from plants, animals, minerals or micro organisms.",
+   "o": [
+    "a syrup",
+    "a natural drug source",
+    "a capsule",
+    "a tablet"
+   ],
+   "a": 1,
+   "s": "a natural drug source: a medicine obtained from plants, animals, minerals or micro organisms.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "“teaching and research in a school of pharmacy” is the definition of",
+   "o": [
+    "industrial pharmacy",
+    "academia in pharmacy",
+    "the Bachelor of Pharmacy degree",
+    "community pharmacy practice"
+   ],
+   "a": 1,
+   "s": "academia in pharmacy: teaching and research in a school of pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an inactive substance added to a medicine to give it form, stability or flavour?",
+   "o": [
+    "a semisynthetic drug",
+    "a capsule",
+    "a tablet",
+    "an excipient"
+   ],
+   "a": 3,
+   "s": "an excipient: an inactive substance added to a medicine to give it form, stability or flavour.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the official book of standards for the identity, purity and strength of medicines.",
+   "o": [
+    "a drug",
+    "a pharmacopoeia",
+    "a medicine",
+    "the scope of pharmacy practice"
+   ],
+   "a": 1,
+   "s": "a pharmacopoeia: the official book of standards for the identity, purity and strength of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the advanced professional degree now required for pharmacy practice in many countries.",
+   "o": [
+    "the Bachelor of Pharmacy degree",
+    "internship in pharmacy",
+    "community pharmacy practice",
+    "the Doctor of Pharmacy degree"
+   ],
+   "a": 3,
+   "s": "the Doctor of Pharmacy degree: the advanced professional degree now required for pharmacy practice in many countries.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“a solid dosage form made by compressing a drug with excipients” is the definition of",
+   "o": [
+    "a tablet",
+    "a natural drug source",
+    "biotechnology in drug production",
+    "a synthetic drug"
+   ],
+   "a": 0,
+   "s": "a tablet: a solid dosage form made by compressing a drug with excipients.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the first professional degree that leads to registration as a pharmacist.",
+   "o": [
+    "industrial pharmacy",
+    "hospital pharmacy practice",
+    "the Doctor of Pharmacy degree",
+    "the Bachelor of Pharmacy degree"
+   ],
+   "a": 3,
+   "s": "the Bachelor of Pharmacy degree: the first professional degree that leads to registration as a pharmacist.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a drug prepared with other substances in a form suitable for use by patients”",
+   "o": [
+    "pharmacovigilance",
+    "a drug",
+    "pharmacy",
+    "a medicine"
+   ],
+   "a": 3,
+   "s": "a medicine: a drug prepared with other substances in a form suitable for use by patients.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "“practice in a retail pharmacy serving the public directly” is the definition of",
+   "o": [
+    "internship in pharmacy",
+    "community pharmacy practice",
+    "hospital pharmacy practice",
+    "academia in pharmacy"
+   ],
+   "a": 1,
+   "s": "community pharmacy practice: practice in a retail pharmacy serving the public directly.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“practice within a hospital, supplying and monitoring medicines for inpatients and outpatients” is the definition of",
+   "o": [
+    "academia in pharmacy",
+    "community pharmacy practice",
+    "hospital pharmacy practice",
+    "the Doctor of Pharmacy degree"
+   ],
+   "a": 2,
+   "s": "hospital pharmacy practice: practice within a hospital, supplying and monitoring medicines for inpatients and outpatients.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the health profession concerned with the preparation, dispensing and safe use of medicines.",
+   "o": [
+    "pharmacy",
+    "pharmacovigilance",
+    "the scope of pharmacy practice",
+    "a pharmacopoeia"
+   ],
+   "a": 0,
+   "s": "pharmacy: the health profession concerned with the preparation, dispensing and safe use of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the registered health professional responsible for medicines and their safe use.",
+   "o": [
+    "the pharmacist",
+    "medication review",
+    "the health team",
+    "adherence to therapy"
+   ],
+   "a": 0,
+   "s": "the pharmacist: the registered health professional responsible for medicines and their safe use.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a dosage form in which the drug is enclosed in a gelatine or starch shell.",
+   "o": [
+    "a natural drug source",
+    "a capsule",
+    "a synthetic drug",
+    "a syrup"
+   ],
+   "a": 1,
+   "s": "a capsule: a dosage form in which the drug is enclosed in a gelatine or starch shell.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the Nigerian agency that regulates the safety of food, drugs and related products?",
+   "o": [
+    "a patent medicine vendor",
+    "pharmacy",
+    "the National Agency for Food and Drug Administration and Control",
+    "a registered pharmacy premises"
+   ],
+   "a": 2,
+   "s": "the National Agency for Food and Drug Administration and Control: the Nigerian agency that regulates the safety of food, drugs and related products.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “any substance used in the diagnosis, treatment or prevention of disease”",
+   "o": [
+    "pharmaceutical care",
+    "a drug",
+    "pharmacovigilance",
+    "pharmacy"
+   ],
+   "a": 1,
+   "s": "a drug: any substance used in the diagnosis, treatment or prevention of disease.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "“the first professional degree that leads to registration as a pharmacist” is the definition of",
+   "o": [
+    "the Doctor of Pharmacy degree",
+    "internship in pharmacy",
+    "the Bachelor of Pharmacy degree",
+    "hospital pharmacy practice"
+   ],
+   "a": 2,
+   "s": "the Bachelor of Pharmacy degree: the first professional degree that leads to registration as a pharmacist.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“the extent to which a patient takes a medicine as prescribed” is the definition of",
+   "o": [
+    "adherence to therapy",
+    "patient counselling",
+    "the pharmacist",
+    "the health team"
+   ],
+   "a": 0,
+   "s": "adherence to therapy: the extent to which a patient takes a medicine as prescribed.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “practice within a hospital, supplying and monitoring medicines for inpatients and outpatients”",
+   "o": [
+    "the Doctor of Pharmacy degree",
+    "industrial pharmacy",
+    "community pharmacy practice",
+    "hospital pharmacy practice"
+   ],
+   "a": 3,
+   "s": "hospital pharmacy practice: practice within a hospital, supplying and monitoring medicines for inpatients and outpatients.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means practice in the manufacture and quality control of medicines?",
+   "o": [
+    "community pharmacy practice",
+    "the Doctor of Pharmacy degree",
+    "hospital pharmacy practice",
+    "industrial pharmacy"
+   ],
+   "a": 3,
+   "s": "industrial pharmacy: practice in the manufacture and quality control of medicines.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a solid dosage form inserted into the rectum or vagina where it melts or dissolves?",
+   "o": [
+    "a semisynthetic drug",
+    "a tablet",
+    "a suppository",
+    "a synthetic drug"
+   ],
+   "a": 2,
+   "s": "a suppository: a solid dosage form inserted into the rectum or vagina where it melts or dissolves.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a solid dosage form inserted into the rectum or vagina where it melts or dissolves.",
+   "o": [
+    "a natural drug source",
+    "a suppository",
+    "biotechnology in drug production",
+    "a capsule"
+   ],
+   "a": 1,
+   "s": "a suppository: a solid dosage form inserted into the rectum or vagina where it melts or dissolves.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the body that registers pharmacists and regulates pharmacy practice in Nigeria”",
+   "o": [
+    "drug abuse in Nigeria",
+    "a patent medicine vendor",
+    "the National Agency for Food and Drug Administration and Control",
+    "the Pharmacists Council of Nigeria"
+   ],
+   "a": 3,
+   "s": "the Pharmacists Council of Nigeria: the body that registers pharmacists and regulates pharmacy practice in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the historical body of knowledge about the substances used as medicines.",
+   "o": [
+    "the development of synthetic drugs",
+    "the pharmacy guild tradition",
+    "the apothecary",
+    "materia medica"
+   ],
+   "a": 3,
+   "s": "materia medica: the historical body of knowledge about the substances used as medicines.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "“a concentrated sugar solution used to carry a drug for oral use” is the definition of",
+   "o": [
+    "a semisynthetic drug",
+    "a synthetic drug",
+    "a natural drug source",
+    "a syrup"
+   ],
+   "a": 3,
+   "s": "a syrup: a concentrated sugar solution used to carry a drug for oral use.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "“the historical body of knowledge about the substances used as medicines” is the definition of",
+   "o": [
+    "pharmacy",
+    "the Ebers papyrus",
+    "the development of synthetic drugs",
+    "materia medica"
+   ],
+   "a": 3,
+   "s": "materia medica: the historical body of knowledge about the substances used as medicines.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the group of professionals such as doctors, nurses and pharmacists who care for patients together”",
+   "o": [
+    "patient counselling",
+    "medication review",
+    "the health team",
+    "antimicrobial stewardship"
+   ],
+   "a": 2,
+   "s": "the health team: the group of professionals such as doctors, nurses and pharmacists who care for patients together.",
+   "t": "The pharmacist and the health team",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the ancient Egyptian record of medicinal remedies?",
+   "o": [
+    "pharmacy",
+    "the development of synthetic drugs",
+    "the Ebers papyrus",
+    "the first pharmacopoeia"
+   ],
+   "a": 2,
+   "s": "the Ebers papyrus: the ancient Egyptian record of medicinal remedies.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a medicine made entirely by chemical synthesis” describes which of the following?",
+   "o": [
+    "biotechnology in drug production",
+    "a synthetic drug",
+    "a semisynthetic drug",
+    "a tablet"
+   ],
+   "a": 1,
+   "s": "a synthetic drug: a medicine made entirely by chemical synthesis.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the official book of standards for the identity, purity and strength of medicines” describes which of the following?",
+   "o": [
+    "a pharmacopoeia",
+    "the scope of pharmacy practice",
+    "pharmacovigilance",
+    "pharmacy"
+   ],
+   "a": 0,
+   "s": "a pharmacopoeia: the official book of standards for the identity, purity and strength of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a dosage form in which the drug is enclosed in a gelatine or starch shell”",
+   "o": [
+    "biotechnology in drug production",
+    "a natural drug source",
+    "a capsule",
+    "a semisynthetic drug"
+   ],
+   "a": 2,
+   "s": "a capsule: a dosage form in which the drug is enclosed in a gelatine or starch shell.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "“the health profession concerned with the preparation, dispensing and safe use of medicines” is the definition of",
+   "o": [
+    "a medicine",
+    "pharmacy",
+    "a drug",
+    "a pharmacopoeia"
+   ],
+   "a": 1,
+   "s": "pharmacy: the health profession concerned with the preparation, dispensing and safe use of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “practice in the manufacture and quality control of medicines”",
+   "o": [
+    "the Doctor of Pharmacy degree",
+    "hospital pharmacy practice",
+    "the Bachelor of Pharmacy degree",
+    "industrial pharmacy"
+   ],
+   "a": 3,
+   "s": "industrial pharmacy: practice in the manufacture and quality control of medicines.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a natural substance chemically modified to improve its properties?",
+   "o": [
+    "a semisynthetic drug",
+    "a syrup",
+    "a natural drug source",
+    "a tablet"
+   ],
+   "a": 0,
+   "s": "a semisynthetic drug: a natural substance chemically modified to improve its properties.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "“practice in the manufacture and quality control of medicines” is the definition of",
+   "o": [
+    "community pharmacy practice",
+    "hospital pharmacy practice",
+    "the Bachelor of Pharmacy degree",
+    "industrial pharmacy"
+   ],
+   "a": 3,
+   "s": "industrial pharmacy: practice in the manufacture and quality control of medicines.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“the Nigerian agency that regulates the safety of food, drugs and related products” is the definition of",
+   "o": [
+    "the National Agency for Food and Drug Administration and Control",
+    "drug abuse in Nigeria",
+    "a patent medicine vendor",
+    "a registered pharmacy premises"
+   ],
+   "a": 0,
+   "s": "the National Agency for Food and Drug Administration and Control: the Nigerian agency that regulates the safety of food, drugs and related products.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a liquid form in which solid drug particles are dispersed but not dissolved” describes which of the following?",
+   "o": [
+    "a synthetic drug",
+    "a suspension",
+    "biotechnology in drug production",
+    "a tablet"
+   ],
+   "a": 1,
+   "s": "a suspension: a liquid form in which solid drug particles are dispersed but not dissolved.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the Nigerian agency that regulates the safety of food, drugs and related products.",
+   "o": [
+    "a patent medicine vendor",
+    "a drug",
+    "a registered pharmacy premises",
+    "the National Agency for Food and Drug Administration and Control"
+   ],
+   "a": 3,
+   "s": "the National Agency for Food and Drug Administration and Control: the Nigerian agency that regulates the safety of food, drugs and related products.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "difficult"
+  },
+  {
+   "q": "“the monitoring of medicines in use to detect and prevent adverse effects” is the definition of",
+   "o": [
+    "pharmaceutical care",
+    "the scope of pharmacy practice",
+    "pharmacovigilance",
+    "a medicine"
+   ],
+   "a": 2,
+   "s": "pharmacovigilance: the monitoring of medicines in use to detect and prevent adverse effects.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a medicine made entirely by chemical synthesis.",
+   "o": [
+    "a synthetic drug",
+    "a capsule",
+    "biotechnology in drug production",
+    "a syrup"
+   ],
+   "a": 0,
+   "s": "a synthetic drug: a medicine made entirely by chemical synthesis.",
+   "t": "Drug sources and dosage forms",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the early official list of drug standards that began the regulation of medicines.",
+   "o": [
+    "the Ebers papyrus",
+    "the apothecary",
+    "the first pharmacopoeia",
+    "the development of synthetic drugs"
+   ],
+   "a": 2,
+   "s": "the first pharmacopoeia: the early official list of drug standards that began the regulation of medicines.",
+   "t": "History and development of pharmacy",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “teaching and research in a school of pharmacy” describes which of the following?",
+   "o": [
+    "industrial pharmacy",
+    "the Bachelor of Pharmacy degree",
+    "academia in pharmacy",
+    "community pharmacy practice"
+   ],
+   "a": 2,
+   "s": "academia in pharmacy: teaching and research in a school of pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the advanced professional degree now required for pharmacy practice in many countries”",
+   "o": [
+    "the Doctor of Pharmacy degree",
+    "the Bachelor of Pharmacy degree",
+    "hospital pharmacy practice",
+    "community pharmacy practice"
+   ],
+   "a": 0,
+   "s": "the Doctor of Pharmacy degree: the advanced professional degree now required for pharmacy practice in many countries.",
+   "t": "Pharmacy education and career paths",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of living cells to produce medicines such as insulin and vaccines” is the definition of",
+   "o": [
+    "a capsule",
+    "a tablet",
+    "a natural drug source",
+    "biotechnology in drug production"
+   ],
+   "a": 3,
+   "s": "biotechnology in drug production: the use of living cells to produce medicines such as insulin and vaccines.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the responsible provision of drug therapy to improve a patient's quality of life?",
+   "o": [
+    "a drug",
+    "pharmaceutical care",
+    "pharmacy",
+    "a pharmacopoeia"
+   ],
+   "a": 1,
+   "s": "pharmaceutical care: the responsible provision of drug therapy to improve a patient's quality of life.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a semi solid preparation applied to the skin” describes which of the following?",
+   "o": [
+    "a capsule",
+    "an ointment",
+    "a natural drug source",
+    "a semisynthetic drug"
+   ],
+   "a": 1,
+   "s": "an ointment: a semi solid preparation applied to the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the registered health professional responsible for medicines and their safe use?",
+   "o": [
+    "the pharmacist",
+    "antimicrobial stewardship",
+    "adherence to therapy",
+    "rational drug use"
+   ],
+   "a": 0,
+   "s": "the pharmacist: the registered health professional responsible for medicines and their safe use.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a medicine obtained from plants, animals, minerals or micro organisms” describes which of the following?",
+   "o": [
+    "biotechnology in drug production",
+    "a synthetic drug",
+    "a natural drug source",
+    "a tablet"
+   ],
+   "a": 2,
+   "s": "a natural drug source: a medicine obtained from plants, animals, minerals or micro organisms.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the non medical use of medicines and substances, a major public health concern?",
+   "o": [
+    "pharmacy",
+    "drug abuse in Nigeria",
+    "a patent medicine vendor",
+    "a registered pharmacy premises"
+   ],
+   "a": 1,
+   "s": "drug abuse in Nigeria: the non medical use of medicines and substances, a major public health concern.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the health profession concerned with the preparation, dispensing and safe use of medicines”",
+   "o": [
+    "pharmaceutical care",
+    "a pharmacopoeia",
+    "a drug",
+    "pharmacy"
+   ],
+   "a": 3,
+   "s": "pharmacy: the health profession concerned with the preparation, dispensing and safe use of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the medieval organisation of apothecaries that set standards for the trade.",
+   "o": [
+    "the pharmacy guild tradition",
+    "the development of synthetic drugs",
+    "pharmacy",
+    "the Ebers papyrus"
+   ],
+   "a": 0,
+   "s": "the pharmacy guild tradition: the medieval organisation of apothecaries that set standards for the trade.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a concentrated sugar solution used to carry a drug for oral use” describes which of the following?",
+   "o": [
+    "a synthetic drug",
+    "a syrup",
+    "a tablet",
+    "a semisynthetic drug"
+   ],
+   "a": 1,
+   "s": "a syrup: a concentrated sugar solution used to carry a drug for oral use.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the coordinated effort to use antibiotics wisely and slow resistance?",
+   "o": [
+    "adherence to therapy",
+    "antimicrobial stewardship",
+    "medication review",
+    "the pharmacist"
+   ],
+   "a": 1,
+   "s": "antimicrobial stewardship: the coordinated effort to use antibiotics wisely and slow resistance.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “teaching and research in a school of pharmacy”",
+   "o": [
+    "hospital pharmacy practice",
+    "academia in pharmacy",
+    "internship in pharmacy",
+    "the Doctor of Pharmacy degree"
+   ],
+   "a": 1,
+   "s": "academia in pharmacy: teaching and research in a school of pharmacy.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a semi solid preparation applied to the skin?",
+   "o": [
+    "a synthetic drug",
+    "an ointment",
+    "a semisynthetic drug",
+    "a natural drug source"
+   ],
+   "a": 1,
+   "s": "an ointment: a semi solid preparation applied to the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a natural substance chemically modified to improve its properties.",
+   "o": [
+    "a syrup",
+    "a semisynthetic drug",
+    "a synthetic drug",
+    "a tablet"
+   ],
+   "a": 1,
+   "s": "a semisynthetic drug: a natural substance chemically modified to improve its properties.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the monitoring of medicines in use to detect and prevent adverse effects.",
+   "o": [
+    "a pharmacopoeia",
+    "pharmacy",
+    "a medicine",
+    "pharmacovigilance"
+   ],
+   "a": 3,
+   "s": "pharmacovigilance: the monitoring of medicines in use to detect and prevent adverse effects.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a licensed seller of a limited range of prepackaged medicines in Nigeria” is the definition of",
+   "o": [
+    "drug abuse in Nigeria",
+    "a drug",
+    "a patent medicine vendor",
+    "a registered pharmacy premises"
+   ],
+   "a": 2,
+   "s": "a patent medicine vendor: a licensed seller of a limited range of prepackaged medicines in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a drug prepared with other substances in a form suitable for use by patients” describes which of the following?",
+   "o": [
+    "a drug",
+    "pharmaceutical care",
+    "a medicine",
+    "the scope of pharmacy practice"
+   ],
+   "a": 2,
+   "s": "a medicine: a drug prepared with other substances in a form suitable for use by patients.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the early official list of drug standards that began the regulation of medicines” describes which of the following?",
+   "o": [
+    "the first pharmacopoeia",
+    "the apothecary",
+    "materia medica",
+    "the pharmacy guild tradition"
+   ],
+   "a": 0,
+   "s": "the first pharmacopoeia: the early official list of drug standards that began the regulation of medicines.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “practice in a retail pharmacy serving the public directly” describes which of the following?",
+   "o": [
+    "internship in pharmacy",
+    "hospital pharmacy practice",
+    "community pharmacy practice",
+    "academia in pharmacy"
+   ],
+   "a": 2,
+   "s": "community pharmacy practice: practice in a retail pharmacy serving the public directly.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the range of work from compounding and dispensing to clinical services and regulation.",
+   "o": [
+    "pharmacy",
+    "pharmacovigilance",
+    "the scope of pharmacy practice",
+    "pharmaceutical care"
+   ],
+   "a": 2,
+   "s": "the scope of pharmacy practice: the range of work from compounding and dispensing to clinical services and regulation.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a medicine made entirely by chemical synthesis” is the definition of",
+   "o": [
+    "biotechnology in drug production",
+    "a synthetic drug",
+    "a tablet",
+    "a syrup"
+   ],
+   "a": 1,
+   "s": "a synthetic drug: a medicine made entirely by chemical synthesis.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a concentrated sugar solution used to carry a drug for oral use.",
+   "o": [
+    "a capsule",
+    "a syrup",
+    "a tablet",
+    "a semisynthetic drug"
+   ],
+   "a": 1,
+   "s": "a syrup: a concentrated sugar solution used to carry a drug for oral use.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the advanced professional degree now required for pharmacy practice in many countries?",
+   "o": [
+    "community pharmacy practice",
+    "the Doctor of Pharmacy degree",
+    "the Bachelor of Pharmacy degree",
+    "internship in pharmacy"
+   ],
+   "a": 1,
+   "s": "the Doctor of Pharmacy degree: the advanced professional degree now required for pharmacy practice in many countries.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the registered health professional responsible for medicines and their safe use”",
+   "o": [
+    "rational drug use",
+    "the pharmacist",
+    "antimicrobial stewardship",
+    "patient counselling"
+   ],
+   "a": 1,
+   "s": "the pharmacist: the registered health professional responsible for medicines and their safe use.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “any substance used in the diagnosis, treatment or prevention of disease” describes which of the following?",
+   "o": [
+    "a drug",
+    "pharmacovigilance",
+    "the scope of pharmacy practice",
+    "a pharmacopoeia"
+   ],
+   "a": 0,
+   "s": "a drug: any substance used in the diagnosis, treatment or prevention of disease.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a concentrated sugar solution used to carry a drug for oral use?",
+   "o": [
+    "biotechnology in drug production",
+    "a synthetic drug",
+    "a natural drug source",
+    "a syrup"
+   ],
+   "a": 3,
+   "s": "a syrup: a concentrated sugar solution used to carry a drug for oral use.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an inactive substance added to a medicine to give it form, stability or flavour”",
+   "o": [
+    "a semisynthetic drug",
+    "a synthetic drug",
+    "a capsule",
+    "an excipient"
+   ],
+   "a": 3,
+   "s": "an excipient: an inactive substance added to a medicine to give it form, stability or flavour.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the advanced professional degree now required for pharmacy practice in many countries” is the definition of",
+   "o": [
+    "the Doctor of Pharmacy degree",
+    "the Bachelor of Pharmacy degree",
+    "academia in pharmacy",
+    "internship in pharmacy"
+   ],
+   "a": 0,
+   "s": "the Doctor of Pharmacy degree: the advanced professional degree now required for pharmacy practice in many countries.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a medicine obtained from plants, animals, minerals or micro organisms”",
+   "o": [
+    "a synthetic drug",
+    "a tablet",
+    "biotechnology in drug production",
+    "a natural drug source"
+   ],
+   "a": 3,
+   "s": "a natural drug source: a medicine obtained from plants, animals, minerals or micro organisms.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the group of professionals such as doctors, nurses and pharmacists who care for patients together” is the definition of",
+   "o": [
+    "patient counselling",
+    "medication review",
+    "the health team",
+    "antimicrobial stewardship"
+   ],
+   "a": 2,
+   "s": "the health team: the group of professionals such as doctors, nurses and pharmacists who care for patients together.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the early official list of drug standards that began the regulation of medicines” is the definition of",
+   "o": [
+    "the first pharmacopoeia",
+    "the development of synthetic drugs",
+    "materia medica",
+    "pharmacy"
+   ],
+   "a": 0,
+   "s": "the first pharmacopoeia: the early official list of drug standards that began the regulation of medicines.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a solid dosage form inserted into the rectum or vagina where it melts or dissolves” is the definition of",
+   "o": [
+    "biotechnology in drug production",
+    "a synthetic drug",
+    "a capsule",
+    "a suppository"
+   ],
+   "a": 3,
+   "s": "a suppository: a solid dosage form inserted into the rectum or vagina where it melts or dissolves.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the responsible provision of drug therapy to improve a patient's quality of life” describes which of the following?",
+   "o": [
+    "a medicine",
+    "pharmaceutical care",
+    "a pharmacopoeia",
+    "pharmacovigilance"
+   ],
+   "a": 1,
+   "s": "pharmaceutical care: the responsible provision of drug therapy to improve a patient's quality of life.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the monitoring of medicines in use to detect and prevent adverse effects”",
+   "o": [
+    "a pharmacopoeia",
+    "pharmacy",
+    "pharmacovigilance",
+    "the scope of pharmacy practice"
+   ],
+   "a": 2,
+   "s": "pharmacovigilance: the monitoring of medicines in use to detect and prevent adverse effects.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the use of living cells to produce medicines such as insulin and vaccines.",
+   "o": [
+    "biotechnology in drug production",
+    "a tablet",
+    "a semisynthetic drug",
+    "a synthetic drug"
+   ],
+   "a": 0,
+   "s": "biotechnology in drug production: the use of living cells to produce medicines such as insulin and vaccines.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the extent to which a patient takes a medicine as prescribed.",
+   "o": [
+    "antimicrobial stewardship",
+    "adherence to therapy",
+    "patient counselling",
+    "medication review"
+   ],
+   "a": 1,
+   "s": "adherence to therapy: the extent to which a patient takes a medicine as prescribed.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a solid dosage form inserted into the rectum or vagina where it melts or dissolves” describes which of the following?",
+   "o": [
+    "a tablet",
+    "a natural drug source",
+    "a synthetic drug",
+    "a suppository"
+   ],
+   "a": 3,
+   "s": "a suppository: a solid dosage form inserted into the rectum or vagina where it melts or dissolves.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a semi solid preparation applied to the skin”",
+   "o": [
+    "a natural drug source",
+    "an ointment",
+    "a synthetic drug",
+    "biotechnology in drug production"
+   ],
+   "a": 1,
+   "s": "an ointment: a semi solid preparation applied to the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the structured check of a patient's medicines for safety, effectiveness and adherence” is the definition of",
+   "o": [
+    "rational drug use",
+    "patient counselling",
+    "medication review",
+    "the health team"
+   ],
+   "a": 2,
+   "s": "medication review: the structured check of a patient's medicines for safety, effectiveness and adherence.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the structured check of a patient's medicines for safety, effectiveness and adherence” describes which of the following?",
+   "o": [
+    "rational drug use",
+    "the health team",
+    "the pharmacist",
+    "medication review"
+   ],
+   "a": 3,
+   "s": "medication review: the structured check of a patient's medicines for safety, effectiveness and adherence.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the monitoring of medicines in use to detect and prevent adverse effects?",
+   "o": [
+    "pharmacovigilance",
+    "pharmaceutical care",
+    "a pharmacopoeia",
+    "pharmacy"
+   ],
+   "a": 0,
+   "s": "pharmacovigilance: the monitoring of medicines in use to detect and prevent adverse effects.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a natural substance chemically modified to improve its properties” describes which of the following?",
+   "o": [
+    "a capsule",
+    "a semisynthetic drug",
+    "biotechnology in drug production",
+    "a natural drug source"
+   ],
+   "a": 1,
+   "s": "a semisynthetic drug: a natural substance chemically modified to improve its properties.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a licensed seller of a limited range of prepackaged medicines in Nigeria.",
+   "o": [
+    "the Pharmacists Council of Nigeria",
+    "drug abuse in Nigeria",
+    "the National Agency for Food and Drug Administration and Control",
+    "a patent medicine vendor"
+   ],
+   "a": 3,
+   "s": "a patent medicine vendor: a licensed seller of a limited range of prepackaged medicines in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a solid dosage form made by compressing a drug with excipients”",
+   "o": [
+    "a tablet",
+    "biotechnology in drug production",
+    "a synthetic drug",
+    "a syrup"
+   ],
+   "a": 0,
+   "s": "a tablet: a solid dosage form made by compressing a drug with excipients.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the responsible provision of drug therapy to improve a patient's quality of life”",
+   "o": [
+    "a medicine",
+    "pharmaceutical care",
+    "pharmacovigilance",
+    "a pharmacopoeia"
+   ],
+   "a": 1,
+   "s": "pharmaceutical care: the responsible provision of drug therapy to improve a patient's quality of life.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a licensed seller of a limited range of prepackaged medicines in Nigeria”",
+   "o": [
+    "pharmacy",
+    "drug abuse in Nigeria",
+    "the Pharmacists Council of Nigeria",
+    "a patent medicine vendor"
+   ],
+   "a": 3,
+   "s": "a patent medicine vendor: a licensed seller of a limited range of prepackaged medicines in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a shop or department approved and inspected for the sale of medicines” describes which of the following?",
+   "o": [
+    "drug abuse in Nigeria",
+    "a registered pharmacy premises",
+    "the Pharmacists Council of Nigeria",
+    "pharmacy"
+   ],
+   "a": 1,
+   "s": "a registered pharmacy premises: a shop or department approved and inspected for the sale of medicines.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the group of professionals such as doctors, nurses and pharmacists who care for patients together?",
+   "o": [
+    "adherence to therapy",
+    "the pharmacist",
+    "the health team",
+    "patient counselling"
+   ],
+   "a": 2,
+   "s": "the health team: the group of professionals such as doctors, nurses and pharmacists who care for patients together.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the shift from plant remedies to medicines made by chemical synthesis in the modern era?",
+   "o": [
+    "the development of synthetic drugs",
+    "the first pharmacopoeia",
+    "the Ebers papyrus",
+    "materia medica"
+   ],
+   "a": 0,
+   "s": "the development of synthetic drugs: the shift from plant remedies to medicines made by chemical synthesis in the modern era.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a solid dosage form made by compressing a drug with excipients” describes which of the following?",
+   "o": [
+    "a tablet",
+    "a natural drug source",
+    "a semisynthetic drug",
+    "biotechnology in drug production"
+   ],
+   "a": 0,
+   "s": "a tablet: a solid dosage form made by compressing a drug with excipients.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “practice in the manufacture and quality control of medicines” describes which of the following?",
+   "o": [
+    "academia in pharmacy",
+    "the Doctor of Pharmacy degree",
+    "industrial pharmacy",
+    "internship in pharmacy"
+   ],
+   "a": 2,
+   "s": "industrial pharmacy: practice in the manufacture and quality control of medicines.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the advice given to a patient on how to take and store a medicine correctly”",
+   "o": [
+    "the health team",
+    "the pharmacist",
+    "patient counselling",
+    "adherence to therapy"
+   ],
+   "a": 2,
+   "s": "patient counselling: the advice given to a patient on how to take and store a medicine correctly.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the official book of standards for the identity, purity and strength of medicines?",
+   "o": [
+    "the scope of pharmacy practice",
+    "pharmacovigilance",
+    "a pharmacopoeia",
+    "pharmacy"
+   ],
+   "a": 2,
+   "s": "a pharmacopoeia: the official book of standards for the identity, purity and strength of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the prescribing and taking of medicines appropriate to the patient's clinical need.",
+   "o": [
+    "antimicrobial stewardship",
+    "the health team",
+    "adherence to therapy",
+    "rational drug use"
+   ],
+   "a": 3,
+   "s": "rational drug use: the prescribing and taking of medicines appropriate to the patient's clinical need.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a liquid form in which solid drug particles are dispersed but not dissolved.",
+   "o": [
+    "biotechnology in drug production",
+    "a natural drug source",
+    "a suspension",
+    "a semisynthetic drug"
+   ],
+   "a": 2,
+   "s": "a suspension: a liquid form in which solid drug particles are dispersed but not dissolved.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the health profession concerned with the preparation, dispensing and safe use of medicines” describes which of the following?",
+   "o": [
+    "a medicine",
+    "pharmacy",
+    "pharmacovigilance",
+    "pharmaceutical care"
+   ],
+   "a": 1,
+   "s": "pharmacy: the health profession concerned with the preparation, dispensing and safe use of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an inactive substance added to a medicine to give it form, stability or flavour” describes which of the following?",
+   "o": [
+    "a semisynthetic drug",
+    "a tablet",
+    "an excipient",
+    "a synthetic drug"
+   ],
+   "a": 2,
+   "s": "an excipient: an inactive substance added to a medicine to give it form, stability or flavour.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the medieval organisation of apothecaries that set standards for the trade?",
+   "o": [
+    "the apothecary",
+    "materia medica",
+    "the pharmacy guild tradition",
+    "the development of synthetic drugs"
+   ],
+   "a": 2,
+   "s": "the pharmacy guild tradition: the medieval organisation of apothecaries that set standards for the trade.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the coordinated effort to use antibiotics wisely and slow resistance.",
+   "o": [
+    "medication review",
+    "antimicrobial stewardship",
+    "adherence to therapy",
+    "rational drug use"
+   ],
+   "a": 1,
+   "s": "antimicrobial stewardship: the coordinated effort to use antibiotics wisely and slow resistance.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the first professional degree that leads to registration as a pharmacist” describes which of the following?",
+   "o": [
+    "the Doctor of Pharmacy degree",
+    "hospital pharmacy practice",
+    "industrial pharmacy",
+    "the Bachelor of Pharmacy degree"
+   ],
+   "a": 3,
+   "s": "the Bachelor of Pharmacy degree: the first professional degree that leads to registration as a pharmacist.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ancient Egyptian record of medicinal remedies”",
+   "o": [
+    "materia medica",
+    "the development of synthetic drugs",
+    "the Ebers papyrus",
+    "the first pharmacopoeia"
+   ],
+   "a": 2,
+   "s": "the Ebers papyrus: the ancient Egyptian record of medicinal remedies.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as practice in a retail pharmacy serving the public directly.",
+   "o": [
+    "internship in pharmacy",
+    "industrial pharmacy",
+    "community pharmacy practice",
+    "academia in pharmacy"
+   ],
+   "a": 2,
+   "s": "community pharmacy practice: practice in a retail pharmacy serving the public directly.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of living cells to produce medicines such as insulin and vaccines”",
+   "o": [
+    "a capsule",
+    "biotechnology in drug production",
+    "a synthetic drug",
+    "a syrup"
+   ],
+   "a": 1,
+   "s": "biotechnology in drug production: the use of living cells to produce medicines such as insulin and vaccines.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the supervised practical training served before full registration.",
+   "o": [
+    "the Bachelor of Pharmacy degree",
+    "community pharmacy practice",
+    "hospital pharmacy practice",
+    "internship in pharmacy"
+   ],
+   "a": 3,
+   "s": "internship in pharmacy: the supervised practical training served before full registration.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the advice given to a patient on how to take and store a medicine correctly?",
+   "o": [
+    "patient counselling",
+    "rational drug use",
+    "adherence to therapy",
+    "antimicrobial stewardship"
+   ],
+   "a": 0,
+   "s": "patient counselling: the advice given to a patient on how to take and store a medicine correctly.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the official book of standards for the identity, purity and strength of medicines” is the definition of",
+   "o": [
+    "a pharmacopoeia",
+    "a drug",
+    "a medicine",
+    "the scope of pharmacy practice"
+   ],
+   "a": 0,
+   "s": "a pharmacopoeia: the official book of standards for the identity, purity and strength of medicines.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ancient Egyptian record of medicinal remedies” describes which of the following?",
+   "o": [
+    "pharmacy",
+    "materia medica",
+    "the Ebers papyrus",
+    "the first pharmacopoeia"
+   ],
+   "a": 2,
+   "s": "the Ebers papyrus: the ancient Egyptian record of medicinal remedies.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the body that registers pharmacists and regulates pharmacy practice in Nigeria” describes which of the following?",
+   "o": [
+    "the National Agency for Food and Drug Administration and Control",
+    "drug abuse in Nigeria",
+    "the Pharmacists Council of Nigeria",
+    "a registered pharmacy premises"
+   ],
+   "a": 2,
+   "s": "the Pharmacists Council of Nigeria: the body that registers pharmacists and regulates pharmacy practice in Nigeria.",
+   "t": "Pharmacy practice in Nigeria",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of living cells to produce medicines such as insulin and vaccines?",
+   "o": [
+    "a tablet",
+    "biotechnology in drug production",
+    "a syrup",
+    "a semisynthetic drug"
+   ],
+   "a": 1,
+   "s": "biotechnology in drug production: the use of living cells to produce medicines such as insulin and vaccines.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a solid dosage form made by compressing a drug with excipients.",
+   "o": [
+    "a tablet",
+    "a semisynthetic drug",
+    "a synthetic drug",
+    "biotechnology in drug production"
+   ],
+   "a": 0,
+   "s": "a tablet: a solid dosage form made by compressing a drug with excipients.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the advice given to a patient on how to take and store a medicine correctly” is the definition of",
+   "o": [
+    "antimicrobial stewardship",
+    "rational drug use",
+    "adherence to therapy",
+    "patient counselling"
+   ],
+   "a": 3,
+   "s": "patient counselling: the advice given to a patient on how to take and store a medicine correctly.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the historical keeper and compounder of medicines before modern pharmacy.",
+   "o": [
+    "the first pharmacopoeia",
+    "the pharmacy guild tradition",
+    "the apothecary",
+    "the development of synthetic drugs"
+   ],
+   "a": 2,
+   "s": "the apothecary: the historical keeper and compounder of medicines before modern pharmacy.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a medicine made entirely by chemical synthesis”",
+   "o": [
+    "a synthetic drug",
+    "a tablet",
+    "a semisynthetic drug",
+    "biotechnology in drug production"
+   ],
+   "a": 0,
+   "s": "a synthetic drug: a medicine made entirely by chemical synthesis.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a drug prepared with other substances in a form suitable for use by patients.",
+   "o": [
+    "a medicine",
+    "a pharmacopoeia",
+    "the scope of pharmacy practice",
+    "pharmacovigilance"
+   ],
+   "a": 0,
+   "s": "a medicine: a drug prepared with other substances in a form suitable for use by patients.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the range of work from compounding and dispensing to clinical services and regulation” is the definition of",
+   "o": [
+    "pharmacovigilance",
+    "pharmacy",
+    "the scope of pharmacy practice",
+    "a drug"
+   ],
+   "a": 2,
+   "s": "the scope of pharmacy practice: the range of work from compounding and dispensing to clinical services and regulation.",
+   "t": "Meaning and scope of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a medicine made entirely by chemical synthesis?",
+   "o": [
+    "biotechnology in drug production",
+    "a synthetic drug",
+    "a tablet",
+    "a capsule"
+   ],
+   "a": 1,
+   "s": "a synthetic drug: a medicine made entirely by chemical synthesis.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the coordinated effort to use antibiotics wisely and slow resistance” is the definition of",
+   "o": [
+    "adherence to therapy",
+    "the pharmacist",
+    "patient counselling",
+    "antimicrobial stewardship"
+   ],
+   "a": 3,
+   "s": "antimicrobial stewardship: the coordinated effort to use antibiotics wisely and slow resistance.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a natural substance chemically modified to improve its properties” is the definition of",
+   "o": [
+    "biotechnology in drug production",
+    "a capsule",
+    "a syrup",
+    "a semisynthetic drug"
+   ],
+   "a": 3,
+   "s": "a semisynthetic drug: a natural substance chemically modified to improve its properties.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the registered health professional responsible for medicines and their safe use” describes which of the following?",
+   "o": [
+    "the pharmacist",
+    "rational drug use",
+    "adherence to therapy",
+    "patient counselling"
+   ],
+   "a": 0,
+   "s": "the pharmacist: the registered health professional responsible for medicines and their safe use.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the medieval organisation of apothecaries that set standards for the trade”",
+   "o": [
+    "materia medica",
+    "the pharmacy guild tradition",
+    "pharmacy",
+    "the apothecary"
+   ],
+   "a": 1,
+   "s": "the pharmacy guild tradition: the medieval organisation of apothecaries that set standards for the trade.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the historical body of knowledge about the substances used as medicines” describes which of the following?",
+   "o": [
+    "the development of synthetic drugs",
+    "materia medica",
+    "pharmacy",
+    "the Ebers papyrus"
+   ],
+   "a": 1,
+   "s": "materia medica: the historical body of knowledge about the substances used as medicines.",
+   "t": "History and development of pharmacy",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a dosage form in which the drug is enclosed in a gelatine or starch shell” describes which of the following?",
+   "o": [
+    "a syrup",
+    "a synthetic drug",
+    "a capsule",
+    "a tablet"
+   ],
+   "a": 2,
+   "s": "a capsule: a dosage form in which the drug is enclosed in a gelatine or starch shell.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a liquid form in which solid drug particles are dispersed but not dissolved?",
+   "o": [
+    "a suspension",
+    "a natural drug source",
+    "biotechnology in drug production",
+    "a synthetic drug"
+   ],
+   "a": 0,
+   "s": "a suspension: a liquid form in which solid drug particles are dispersed but not dissolved.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means practice in a retail pharmacy serving the public directly?",
+   "o": [
+    "internship in pharmacy",
+    "community pharmacy practice",
+    "the Bachelor of Pharmacy degree",
+    "the Doctor of Pharmacy degree"
+   ],
+   "a": 1,
+   "s": "community pharmacy practice: practice in a retail pharmacy serving the public directly.",
+   "t": "Pharmacy education and career paths",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a sterile preparation introduced into the body through the skin” describes which of the following?",
+   "o": [
+    "biotechnology in drug production",
+    "a semisynthetic drug",
+    "an injection",
+    "a natural drug source"
+   ],
+   "a": 2,
+   "s": "an injection: a sterile preparation introduced into the body through the skin.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of living cells to produce medicines such as insulin and vaccines” describes which of the following?",
+   "o": [
+    "a natural drug source",
+    "a capsule",
+    "biotechnology in drug production",
+    "a tablet"
+   ],
+   "a": 2,
+   "s": "biotechnology in drug production: the use of living cells to produce medicines such as insulin and vaccines.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an inactive substance added to a medicine to give it form, stability or flavour.",
+   "o": [
+    "a synthetic drug",
+    "biotechnology in drug production",
+    "a semisynthetic drug",
+    "an excipient"
+   ],
+   "a": 3,
+   "s": "an excipient: an inactive substance added to a medicine to give it form, stability or flavour.",
+   "t": "Drug sources and dosage forms",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the registered health professional responsible for medicines and their safe use” is the definition of",
+   "o": [
+    "the health team",
+    "the pharmacist",
+    "medication review",
+    "antimicrobial stewardship"
+   ],
+   "a": 1,
+   "s": "the pharmacist: the registered health professional responsible for medicines and their safe use.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the extent to which a patient takes a medicine as prescribed?",
+   "o": [
+    "patient counselling",
+    "rational drug use",
+    "adherence to therapy",
+    "the health team"
+   ],
+   "a": 2,
+   "s": "adherence to therapy: the extent to which a patient takes a medicine as prescribed.",
+   "t": "The pharmacist and the health team",
+   "d": "very difficult"
+  }
+ ]
+}
