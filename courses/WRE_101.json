@@ -1,0 +1,4701 @@
+{
+ "code": "WRE 101",
+ "title": "Introduction to Water Resources Engineering",
+ "count": 360,
+ "tiers": {
+  "simple": 90,
+  "medium": 90,
+  "difficult": 90,
+  "very difficult": 90
+ },
+ "topics": [
+  "Meaning and scope of water resources engineering",
+  "The hydrological cycle",
+  "Precipitation and its measurement",
+  "Evaporation, infiltration and runoff",
+  "Groundwater occurrence and aquifers",
+  "Water demand and supply planning"
+ ],
+ "items": [
+  {
+   "q": "a water resources project, as used in engineering drawing, means",
+   "o": [
+    "the coordinated management of water, land and related resources across sectors",
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the whole area drained by a river and its tributaries",
+    "the branch of civil engineering concerned with the development, control and use of water"
+   ],
+   "a": 1,
+   "s": "a water resources project: a scheme such as a dam, canal or borehole built to control or supply water. The other options describe water resources engineering, integrated water resources management, a drainage basin.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "permeability, as used in engineering drawing, means",
+   "o": [
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "a formation that holds water but will not transmit it",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "the ability of a material to allow water to pass through it"
+   ],
+   "a": 3,
+   "s": "permeability: the ability of a material to allow water to pass through it. The other options describe an aquiclude, an unconfined aquifer, a confined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a drainage basin.",
+   "o": [
+    "the whole area drained by a river and its tributaries",
+    "the coordinated management of water, land and related resources across sectors",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the branch of civil engineering concerned with the development, control and use of water"
+   ],
+   "a": 0,
+   "s": "a drainage basin: the whole area drained by a river and its tributaries. The other options describe integrated water resources management, the hydrological cycle, water resources engineering.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "a borehole is best described as",
+   "o": [
+    "a geological formation that can store and transmit useful quantities of water",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "a formation that holds water but will not transmit it",
+    "a narrow well drilled to reach groundwater"
+   ],
+   "a": 3,
+   "s": "a borehole: a narrow well drilled to reach groundwater. The other options describe an aquiclude, an aquifer, an unconfined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "potential evapotranspiration, as used in engineering drawing, means",
+   "o": [
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "water that flows over the ground to streams instead of soaking in",
+    "the water loss that would occur if water were always freely available",
+    "a graph of stream discharge against time"
+   ],
+   "a": 2,
+   "s": "potential evapotranspiration: the water loss that would occur if water were always freely available. The other options describe a hydrograph, a pan evaporimeter, surface runoff.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "a reservoir is best described as",
+   "o": [
+    "the average daily water use per person in a community",
+    "the system of sources, treatment works, pumps and pipes that delivers water",
+    "an artificial or natural store of water used to regulate supply",
+    "the quantity of water required for domestic, industrial and agricultural use"
+   ],
+   "a": 2,
+   "s": "a reservoir: an artificial or natural store of water used to regulate supply. The other options describe water demand, per capita water demand, a water supply scheme.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "infiltration capacity, as used in engineering drawing, means",
+   "o": [
+    "water that flows over the ground to streams instead of soaking in",
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the maximum rate at which soil can absorb water",
+    "a graph of stream discharge against time"
+   ],
+   "a": 2,
+   "s": "infiltration capacity: the maximum rate at which soil can absorb water. The other options describe evapotranspiration, a hydrograph, surface runoff.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines base flow.",
+   "o": [
+    "the entry of water from the surface into the soil",
+    "the part of stream flow fed by groundwater rather than by immediate rainfall",
+    "water that flows over the ground to streams instead of soaking in",
+    "the open pan used to measure the rate of evaporation from a water surface"
+   ],
+   "a": 1,
+   "s": "base flow: the part of stream flow fed by groundwater rather than by immediate rainfall. The other options describe infiltration, surface runoff, a pan evaporimeter.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the unit hydrograph.",
+   "o": [
+    "the runoff hydrograph produced by one unit of rainfall over a catchment",
+    "the entry of water from the surface into the soil",
+    "water that flows over the ground to streams instead of soaking in",
+    "the combined loss of water by evaporation from the soil and transpiration from plants"
+   ],
+   "a": 0,
+   "s": "the unit hydrograph: the runoff hydrograph produced by one unit of rainfall over a catchment. The other options describe evapotranspiration, infiltration, surface runoff.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Groundwater occurrence and aquifers, groundwater refers to",
+   "o": [
+    "the upper surface of the saturated zone in the ground",
+    "water held below the ground surface in the pores and cracks of rock",
+    "a geological formation that can store and transmit useful quantities of water",
+    "the proportion of a material's volume that is open space"
+   ],
+   "a": 1,
+   "s": "groundwater: water held below the ground surface in the pores and cracks of rock. The other options describe the water table, an aquifer, porosity.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a confined aquifer.",
+   "o": [
+    "a geological formation that can store and transmit useful quantities of water",
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "the proportion of a material's volume that is open space",
+    "water held below the ground surface in the pores and cracks of rock"
+   ],
+   "a": 1,
+   "s": "a confined aquifer: an aquifer trapped between impermeable layers and held under pressure. The other options describe groundwater, an aquifer, porosity.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "a drainage basin is best described as",
+   "o": [
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the whole area drained by a river and its tributaries",
+    "the land area from which all rain drains to a common outlet"
+   ],
+   "a": 2,
+   "s": "a drainage basin: the whole area drained by a river and its tributaries. The other options describe a water resources project, a catchment area, the hydrological cycle.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains porosity.",
+   "o": [
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "water held below the ground surface in the pores and cracks of rock",
+    "the proportion of a material's volume that is open space",
+    "a formation that holds water but will not transmit it"
+   ],
+   "a": 2,
+   "s": "porosity: the proportion of a material's volume that is open space. The other options describe an unconfined aquifer, an aquiclude, groundwater.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a reservoir.",
+   "o": [
+    "an artificial or natural store of water used to regulate supply",
+    "the process of removing impurities so water is safe for use",
+    "the ratio of maximum to average demand over a period",
+    "the system of sources, treatment works, pumps and pipes that delivers water"
+   ],
+   "a": 0,
+   "s": "a reservoir: an artificial or natural store of water used to regulate supply. The other options describe peak factor, water treatment, a water supply scheme.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a hydrograph?",
+   "o": [
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "the entry of water from the surface into the soil",
+    "a graph of stream discharge against time"
+   ],
+   "a": 3,
+   "s": "a hydrograph: a graph of stream discharge against time. The other options describe infiltration, evapotranspiration, a pan evaporimeter.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The hydrological cycle, interception refers to",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle",
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea"
+   ],
+   "a": 0,
+   "s": "interception: rain caught by leaves and roofs that never reaches the ground. The other options describe the hydrological cycle, condensation, precipitation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of water resources engineering, integrated water resources management refers to",
+   "o": [
+    "the coordinated management of water, land and related resources across sectors",
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "the planned use and protection of water so that present and future needs are met"
+   ],
+   "a": 0,
+   "s": "integrated water resources management: the coordinated management of water, land and related resources across sectors. The other options describe a water resources project, water resources engineering, water resources management.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "a catchment area, as used in engineering drawing, means",
+   "o": [
+    "the land area from which all rain drains to a common outlet",
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the whole area drained by a river and its tributaries"
+   ],
+   "a": 0,
+   "s": "a catchment area: the land area from which all rain drains to a common outlet. The other options describe a drainage basin, a water resources project, water resources engineering.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of water resources engineering, a catchment area refers to",
+   "o": [
+    "the land area from which all rain drains to a common outlet",
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "a scheme such as a dam, canal or borehole built to control or supply water"
+   ],
+   "a": 0,
+   "s": "a catchment area: the land area from which all rain drains to a common outlet. The other options describe water resources engineering, a water resources project, the hydrological cycle.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "an isohyet is best described as",
+   "o": [
+    "a graph of rainfall intensity against time for a single storm",
+    "a gauge that produces a continuous trace of rainfall against time",
+    "a line on a map joining points of equal rainfall",
+    "the depth of rain falling per unit of time"
+   ],
+   "a": 2,
+   "s": "an isohyet: a line on a map joining points of equal rainfall. The other options describe rainfall intensity, a storm hyetograph, a recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes evapotranspiration?",
+   "o": [
+    "the maximum rate at which soil can absorb water",
+    "water that flows over the ground to streams instead of soaking in",
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the open pan used to measure the rate of evaporation from a water surface"
+   ],
+   "a": 2,
+   "s": "evapotranspiration: the combined loss of water by evaporation from the soil and transpiration from plants. The other options describe a pan evaporimeter, surface runoff, infiltration capacity.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the thiessen polygon method?",
+   "o": [
+    "a graph of rainfall intensity against time for a single storm",
+    "a line on a map joining points of equal rainfall",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "the instrument that collects and measures the depth of rainfall"
+   ],
+   "a": 2,
+   "s": "the thiessen polygon method: a way of averaging rainfall over a catchment by weighting each gauge by the area it represents. The other options describe a storm hyetograph, a rain gauge, an isohyet.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "a recording rain gauge is best described as",
+   "o": [
+    "the depth of rain falling per unit of time",
+    "a gauge that produces a continuous trace of rainfall against time",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "a line on a map joining points of equal rainfall"
+   ],
+   "a": 1,
+   "s": "a recording rain gauge: a gauge that produces a continuous trace of rainfall against time. The other options describe an isohyet, rainfall intensity, the thiessen polygon method.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a storm hyetograph?",
+   "o": [
+    "a graph of rainfall intensity against time for a single storm",
+    "the depth of rain falling per unit of time",
+    "the instrument that collects and measures the depth of rainfall",
+    "a line on a map joining points of equal rainfall"
+   ],
+   "a": 0,
+   "s": "a storm hyetograph: a graph of rainfall intensity against time for a single storm. The other options describe rainfall intensity, a rain gauge, an isohyet.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a borehole?",
+   "o": [
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "water held below the ground surface in the pores and cracks of rock",
+    "a geological formation that can store and transmit useful quantities of water",
+    "a narrow well drilled to reach groundwater"
+   ],
+   "a": 3,
+   "s": "a borehole: a narrow well drilled to reach groundwater. The other options describe groundwater, an aquifer, a confined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the water table.",
+   "o": [
+    "the proportion of a material's volume that is open space",
+    "water held below the ground surface in the pores and cracks of rock",
+    "the upper surface of the saturated zone in the ground",
+    "a formation that holds water but will not transmit it"
+   ],
+   "a": 2,
+   "s": "the water table: the upper surface of the saturated zone in the ground. The other options describe groundwater, an aquiclude, porosity.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Water demand and supply planning, peak factor refers to",
+   "o": [
+    "an artificial or natural store of water used to regulate supply",
+    "the ratio of maximum to average demand over a period",
+    "the system of sources, treatment works, pumps and pipes that delivers water",
+    "the quantity of water required for domestic, industrial and agricultural use"
+   ],
+   "a": 1,
+   "s": "peak factor: the ratio of maximum to average demand over a period. The other options describe water demand, a water supply scheme, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes water demand?",
+   "o": [
+    "the average daily water use per person in a community",
+    "an artificial or natural store of water used to regulate supply",
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "the ratio of maximum to average demand over a period"
+   ],
+   "a": 2,
+   "s": "water demand: the quantity of water required for domestic, industrial and agricultural use. The other options describe per capita water demand, a reservoir, peak factor.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an unconfined aquifer.",
+   "o": [
+    "a formation that holds water but will not transmit it",
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "water held below the ground surface in the pores and cracks of rock",
+    "an aquifer open to the surface whose water table rises and falls freely"
+   ],
+   "a": 3,
+   "s": "an unconfined aquifer: an aquifer open to the surface whose water table rises and falls freely. The other options describe groundwater, a confined aquifer, an aquiclude.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes condensation?",
+   "o": [
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "rain caught by leaves and roofs that never reaches the ground",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle",
+    "the statement that rainfall equals runoff plus evapotranspiration plus change in storage"
+   ],
+   "a": 0,
+   "s": "condensation: the change of water vapour into liquid droplets in the atmosphere. The other options describe interception, the water balance equation, precipitation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the water balance equation.",
+   "o": [
+    "the change of water from liquid to vapour at a water or land surface",
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "the statement that rainfall equals runoff plus evapotranspiration plus change in storage",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle"
+   ],
+   "a": 2,
+   "s": "the water balance equation: the statement that rainfall equals runoff plus evapotranspiration plus change in storage. The other options describe evaporation, condensation, precipitation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a confined aquifer?",
+   "o": [
+    "the proportion of a material's volume that is open space",
+    "water held below the ground surface in the pores and cracks of rock",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "an aquifer trapped between impermeable layers and held under pressure"
+   ],
+   "a": 3,
+   "s": "a confined aquifer: an aquifer trapped between impermeable layers and held under pressure. The other options describe porosity, groundwater, an unconfined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains surface runoff.",
+   "o": [
+    "the maximum rate at which soil can absorb water",
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "water that flows over the ground to streams instead of soaking in",
+    "the open pan used to measure the rate of evaporation from a water surface"
+   ],
+   "a": 2,
+   "s": "surface runoff: water that flows over the ground to streams instead of soaking in. The other options describe a pan evaporimeter, evapotranspiration, infiltration capacity.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a non recording rain gauge?",
+   "o": [
+    "the instrument that collects and measures the depth of rainfall",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "a simple gauge read manually once or twice a day",
+    "a gauge that produces a continuous trace of rainfall against time"
+   ],
+   "a": 2,
+   "s": "a non recording rain gauge: a simple gauge read manually once or twice a day. The other options describe a rain gauge, the thiessen polygon method, a recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the thiessen polygon method.",
+   "o": [
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "the instrument that collects and measures the depth of rainfall",
+    "a simple gauge read manually once or twice a day",
+    "a gauge that produces a continuous trace of rainfall against time"
+   ],
+   "a": 0,
+   "s": "the thiessen polygon method: a way of averaging rainfall over a catchment by weighting each gauge by the area it represents. The other options describe a rain gauge, a non recording rain gauge, a recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "the water balance equation, as used in engineering drawing, means",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "the statement that rainfall equals runoff plus evapotranspiration plus change in storage",
+    "the loss of water vapour from plants into the atmosphere"
+   ],
+   "a": 2,
+   "s": "the water balance equation: the statement that rainfall equals runoff plus evapotranspiration plus change in storage. The other options describe condensation, transpiration, interception.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an aquifer.",
+   "o": [
+    "a geological formation that can store and transmit useful quantities of water",
+    "the upper surface of the saturated zone in the ground",
+    "the proportion of a material's volume that is open space",
+    "a formation that holds water but will not transmit it"
+   ],
+   "a": 0,
+   "s": "an aquifer: a geological formation that can store and transmit useful quantities of water. The other options describe an aquiclude, the water table, porosity.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "transpiration, as used in engineering drawing, means",
+   "o": [
+    "the loss of water vapour from plants into the atmosphere",
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the change of water from liquid to vapour at a water or land surface"
+   ],
+   "a": 0,
+   "s": "transpiration: the loss of water vapour from plants into the atmosphere. The other options describe evaporation, condensation, interception.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The hydrological cycle, condensation refers to",
+   "o": [
+    "the loss of water vapour from plants into the atmosphere",
+    "the change of water from liquid to vapour at a water or land surface",
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the change of water vapour into liquid droplets in the atmosphere"
+   ],
+   "a": 3,
+   "s": "condensation: the change of water vapour into liquid droplets in the atmosphere. The other options describe transpiration, interception, evaporation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Groundwater occurrence and aquifers, a borehole refers to",
+   "o": [
+    "a geological formation that can store and transmit useful quantities of water",
+    "a narrow well drilled to reach groundwater",
+    "a formation that holds water but will not transmit it",
+    "water held below the ground surface in the pores and cracks of rock"
+   ],
+   "a": 1,
+   "s": "a borehole: a narrow well drilled to reach groundwater. The other options describe an aquifer, an aquiclude, groundwater.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines groundwater.",
+   "o": [
+    "a formation that holds water but will not transmit it",
+    "the upper surface of the saturated zone in the ground",
+    "water held below the ground surface in the pores and cracks of rock",
+    "an aquifer trapped between impermeable layers and held under pressure"
+   ],
+   "a": 2,
+   "s": "groundwater: water held below the ground surface in the pores and cracks of rock. The other options describe an aquiclude, the water table, a confined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines infiltration.",
+   "o": [
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "a graph of stream discharge against time",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "the entry of water from the surface into the soil"
+   ],
+   "a": 3,
+   "s": "infiltration: the entry of water from the surface into the soil. The other options describe evapotranspiration, a hydrograph, a pan evaporimeter.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "water resources management is best described as",
+   "o": [
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the whole area drained by a river and its tributaries",
+    "the planned use and protection of water so that present and future needs are met",
+    "the land area from which all rain drains to a common outlet"
+   ],
+   "a": 2,
+   "s": "water resources management: the planned use and protection of water so that present and future needs are met. The other options describe the hydrological cycle, a drainage basin, a catchment area.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "interception, as used in engineering drawing, means",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the change of water from liquid to vapour at a water or land surface",
+    "the change of water vapour into liquid droplets in the atmosphere"
+   ],
+   "a": 0,
+   "s": "interception: rain caught by leaves and roofs that never reaches the ground. The other options describe condensation, the hydrological cycle, evaporation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Evaporation, infiltration and runoff, a hydrograph refers to",
+   "o": [
+    "the maximum rate at which soil can absorb water",
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "a graph of stream discharge against time",
+    "the water loss that would occur if water were always freely available"
+   ],
+   "a": 2,
+   "s": "a hydrograph: a graph of stream discharge against time. The other options describe infiltration capacity, potential evapotranspiration, evapotranspiration.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains water treatment.",
+   "o": [
+    "the process of removing impurities so water is safe for use",
+    "the ratio of maximum to average demand over a period",
+    "an artificial or natural store of water used to regulate supply",
+    "water lost through leaks, waste and unbilled use in a supply system"
+   ],
+   "a": 0,
+   "s": "water treatment: the process of removing impurities so water is safe for use. The other options describe peak factor, unaccounted for water, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "the water balance equation is best described as",
+   "o": [
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "the statement that rainfall equals runoff plus evapotranspiration plus change in storage",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle"
+   ],
+   "a": 1,
+   "s": "the water balance equation: the statement that rainfall equals runoff plus evapotranspiration plus change in storage. The other options describe the hydrological cycle, condensation, precipitation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes infiltration capacity?",
+   "o": [
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the water loss that would occur if water were always freely available",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "the maximum rate at which soil can absorb water"
+   ],
+   "a": 3,
+   "s": "infiltration capacity: the maximum rate at which soil can absorb water. The other options describe potential evapotranspiration, evapotranspiration, a pan evaporimeter.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Groundwater occurrence and aquifers, the water table refers to",
+   "o": [
+    "the upper surface of the saturated zone in the ground",
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "the proportion of a material's volume that is open space",
+    "an aquifer open to the surface whose water table rises and falls freely"
+   ],
+   "a": 0,
+   "s": "the water table: the upper surface of the saturated zone in the ground. The other options describe porosity, an unconfined aquifer, a confined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "peak factor is best described as",
+   "o": [
+    "water lost through leaks, waste and unbilled use in a supply system",
+    "the ratio of maximum to average demand over a period",
+    "the average daily water use per person in a community",
+    "an artificial or natural store of water used to regulate supply"
+   ],
+   "a": 1,
+   "s": "peak factor: the ratio of maximum to average demand over a period. The other options describe per capita water demand, unaccounted for water, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "potential evapotranspiration is best described as",
+   "o": [
+    "the entry of water from the surface into the soil",
+    "a graph of stream discharge against time",
+    "the water loss that would occur if water were always freely available",
+    "the open pan used to measure the rate of evaporation from a water surface"
+   ],
+   "a": 2,
+   "s": "potential evapotranspiration: the water loss that would occur if water were always freely available. The other options describe infiltration, a hydrograph, a pan evaporimeter.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a water resources project?",
+   "o": [
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "the whole area drained by a river and its tributaries",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "a scheme such as a dam, canal or borehole built to control or supply water"
+   ],
+   "a": 3,
+   "s": "a water resources project: a scheme such as a dam, canal or borehole built to control or supply water. The other options describe a drainage basin, the hydrological cycle, water resources engineering.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the thiessen polygon method.",
+   "o": [
+    "a line on a map joining points of equal rainfall",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "the instrument that collects and measures the depth of rainfall",
+    "a gauge that produces a continuous trace of rainfall against time"
+   ],
+   "a": 1,
+   "s": "the thiessen polygon method: a way of averaging rainfall over a catchment by weighting each gauge by the area it represents. The other options describe a recording rain gauge, a rain gauge, an isohyet.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The hydrological cycle, evaporation refers to",
+   "o": [
+    "the loss of water vapour from plants into the atmosphere",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle",
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the change of water from liquid to vapour at a water or land surface"
+   ],
+   "a": 3,
+   "s": "evaporation: the change of water from liquid to vapour at a water or land surface. The other options describe interception, transpiration, precipitation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "per capita water demand, as used in engineering drawing, means",
+   "o": [
+    "water lost through leaks, waste and unbilled use in a supply system",
+    "the ratio of maximum to average demand over a period",
+    "an artificial or natural store of water used to regulate supply",
+    "the average daily water use per person in a community"
+   ],
+   "a": 3,
+   "s": "per capita water demand: the average daily water use per person in a community. The other options describe peak factor, unaccounted for water, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "an isohyet, as used in engineering drawing, means",
+   "o": [
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "a line on a map joining points of equal rainfall",
+    "a simple gauge read manually once or twice a day",
+    "the depth of rain falling per unit of time"
+   ],
+   "a": 1,
+   "s": "an isohyet: a line on a map joining points of equal rainfall. The other options describe rainfall intensity, the thiessen polygon method, a non recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Groundwater occurrence and aquifers, an aquiclude refers to",
+   "o": [
+    "a formation that holds water but will not transmit it",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "the proportion of a material's volume that is open space",
+    "an aquifer trapped between impermeable layers and held under pressure"
+   ],
+   "a": 0,
+   "s": "an aquiclude: a formation that holds water but will not transmit it. The other options describe porosity, an unconfined aquifer, a confined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "a rain gauge, as used in engineering drawing, means",
+   "o": [
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "the depth of rain falling per unit of time",
+    "a line on a map joining points of equal rainfall",
+    "the instrument that collects and measures the depth of rainfall"
+   ],
+   "a": 3,
+   "s": "a rain gauge: the instrument that collects and measures the depth of rainfall. The other options describe an isohyet, rainfall intensity, the thiessen polygon method.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of water resources engineering, water resources engineering refers to",
+   "o": [
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the planned use and protection of water so that present and future needs are met",
+    "the coordinated management of water, land and related resources across sectors",
+    "the branch of civil engineering concerned with the development, control and use of water"
+   ],
+   "a": 3,
+   "s": "water resources engineering: the branch of civil engineering concerned with the development, control and use of water. The other options describe integrated water resources management, water resources management, a water resources project.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains condensation.",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the change of water from liquid to vapour at a water or land surface",
+    "the loss of water vapour from plants into the atmosphere",
+    "the change of water vapour into liquid droplets in the atmosphere"
+   ],
+   "a": 3,
+   "s": "condensation: the change of water vapour into liquid droplets in the atmosphere. The other options describe evaporation, transpiration, interception.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "a confined aquifer, as used in engineering drawing, means",
+   "o": [
+    "a formation that holds water but will not transmit it",
+    "water held below the ground surface in the pores and cracks of rock",
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "the proportion of a material's volume that is open space"
+   ],
+   "a": 2,
+   "s": "a confined aquifer: an aquifer trapped between impermeable layers and held under pressure. The other options describe an aquiclude, groundwater, porosity.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an aquiclude?",
+   "o": [
+    "a formation that holds water but will not transmit it",
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "a geological formation that can store and transmit useful quantities of water",
+    "water held below the ground surface in the pores and cracks of rock"
+   ],
+   "a": 0,
+   "s": "an aquiclude: a formation that holds water but will not transmit it. The other options describe a confined aquifer, groundwater, an aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "per capita water demand is best described as",
+   "o": [
+    "the system of sources, treatment works, pumps and pipes that delivers water",
+    "the ratio of maximum to average demand over a period",
+    "the average daily water use per person in a community",
+    "an artificial or natural store of water used to regulate supply"
+   ],
+   "a": 2,
+   "s": "per capita water demand: the average daily water use per person in a community. The other options describe a reservoir, a water supply scheme, peak factor.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "a rain gauge is best described as",
+   "o": [
+    "the instrument that collects and measures the depth of rainfall",
+    "a line on a map joining points of equal rainfall",
+    "a simple gauge read manually once or twice a day",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents"
+   ],
+   "a": 0,
+   "s": "a rain gauge: the instrument that collects and measures the depth of rainfall. The other options describe a non recording rain gauge, an isohyet, the thiessen polygon method.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes potential evapotranspiration?",
+   "o": [
+    "the water loss that would occur if water were always freely available",
+    "the entry of water from the surface into the soil",
+    "water that flows over the ground to streams instead of soaking in",
+    "the open pan used to measure the rate of evaporation from a water surface"
+   ],
+   "a": 0,
+   "s": "potential evapotranspiration: the water loss that would occur if water were always freely available. The other options describe surface runoff, a pan evaporimeter, infiltration.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, rainfall intensity refers to",
+   "o": [
+    "a line on a map joining points of equal rainfall",
+    "a gauge that produces a continuous trace of rainfall against time",
+    "the depth of rain falling per unit of time",
+    "the instrument that collects and measures the depth of rainfall"
+   ],
+   "a": 2,
+   "s": "rainfall intensity: the depth of rain falling per unit of time. The other options describe a recording rain gauge, an isohyet, a rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains precipitation.",
+   "o": [
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle",
+    "the change of water from liquid to vapour at a water or land surface",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the statement that rainfall equals runoff plus evapotranspiration plus change in storage"
+   ],
+   "a": 0,
+   "s": "precipitation: water falling from the atmosphere to the earth as rain, hail, snow or drizzle. The other options describe the hydrological cycle, the water balance equation, evaporation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes transpiration?",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the change of water from liquid to vapour at a water or land surface",
+    "the loss of water vapour from plants into the atmosphere"
+   ],
+   "a": 3,
+   "s": "transpiration: the loss of water vapour from plants into the atmosphere. The other options describe the hydrological cycle, evaporation, interception.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The hydrological cycle, precipitation refers to",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the change of water from liquid to vapour at a water or land surface",
+    "the statement that rainfall equals runoff plus evapotranspiration plus change in storage",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle"
+   ],
+   "a": 3,
+   "s": "precipitation: water falling from the atmosphere to the earth as rain, hail, snow or drizzle. The other options describe the water balance equation, interception, evaporation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a pan evaporimeter.",
+   "o": [
+    "the water loss that would occur if water were always freely available",
+    "water that flows over the ground to streams instead of soaking in",
+    "the maximum rate at which soil can absorb water",
+    "the open pan used to measure the rate of evaporation from a water surface"
+   ],
+   "a": 3,
+   "s": "a pan evaporimeter: the open pan used to measure the rate of evaporation from a water surface. The other options describe infiltration capacity, potential evapotranspiration, surface runoff.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "water treatment is best described as",
+   "o": [
+    "water lost through leaks, waste and unbilled use in a supply system",
+    "the process of removing impurities so water is safe for use",
+    "the ratio of maximum to average demand over a period",
+    "the average daily water use per person in a community"
+   ],
+   "a": 1,
+   "s": "water treatment: the process of removing impurities so water is safe for use. The other options describe peak factor, unaccounted for water, per capita water demand.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "infiltration is best described as",
+   "o": [
+    "water that flows over the ground to streams instead of soaking in",
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the entry of water from the surface into the soil",
+    "the maximum rate at which soil can absorb water"
+   ],
+   "a": 2,
+   "s": "infiltration: the entry of water from the surface into the soil. The other options describe infiltration capacity, evapotranspiration, surface runoff.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a reservoir?",
+   "o": [
+    "the process of removing impurities so water is safe for use",
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "an artificial or natural store of water used to regulate supply",
+    "the ratio of maximum to average demand over a period"
+   ],
+   "a": 2,
+   "s": "a reservoir: an artificial or natural store of water used to regulate supply. The other options describe water treatment, peak factor, water demand.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the hydrological cycle?",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the loss of water vapour from plants into the atmosphere",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle"
+   ],
+   "a": 2,
+   "s": "the hydrological cycle: the continuous movement of water from the sea to the atmosphere and back to land and sea. The other options describe precipitation, interception, transpiration.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "a recording rain gauge, as used in engineering drawing, means",
+   "o": [
+    "the depth of rain falling per unit of time",
+    "a line on a map joining points of equal rainfall",
+    "a simple gauge read manually once or twice a day",
+    "a gauge that produces a continuous trace of rainfall against time"
+   ],
+   "a": 3,
+   "s": "a recording rain gauge: a gauge that produces a continuous trace of rainfall against time. The other options describe an isohyet, rainfall intensity, a non recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the unit hydrograph.",
+   "o": [
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "the runoff hydrograph produced by one unit of rainfall over a catchment",
+    "the water loss that would occur if water were always freely available",
+    "the combined loss of water by evaporation from the soil and transpiration from plants"
+   ],
+   "a": 1,
+   "s": "the unit hydrograph: the runoff hydrograph produced by one unit of rainfall over a catchment. The other options describe evapotranspiration, potential evapotranspiration, a pan evaporimeter.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "an aquiclude is best described as",
+   "o": [
+    "the proportion of a material's volume that is open space",
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "a formation that holds water but will not transmit it",
+    "the upper surface of the saturated zone in the ground"
+   ],
+   "a": 2,
+   "s": "an aquiclude: a formation that holds water but will not transmit it. The other options describe a confined aquifer, the water table, porosity.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines water resources management.",
+   "o": [
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the planned use and protection of water so that present and future needs are met",
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "the whole area drained by a river and its tributaries"
+   ],
+   "a": 1,
+   "s": "water resources management: the planned use and protection of water so that present and future needs are met. The other options describe water resources engineering, a drainage basin, a water resources project.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes precipitation?",
+   "o": [
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the loss of water vapour from plants into the atmosphere",
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle"
+   ],
+   "a": 3,
+   "s": "precipitation: water falling from the atmosphere to the earth as rain, hail, snow or drizzle. The other options describe the hydrological cycle, condensation, transpiration.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines permeability.",
+   "o": [
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "water held below the ground surface in the pores and cracks of rock",
+    "a formation that holds water but will not transmit it",
+    "the ability of a material to allow water to pass through it"
+   ],
+   "a": 3,
+   "s": "permeability: the ability of a material to allow water to pass through it. The other options describe groundwater, an aquiclude, a confined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes groundwater?",
+   "o": [
+    "water held below the ground surface in the pores and cracks of rock",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "a geological formation that can store and transmit useful quantities of water",
+    "a formation that holds water but will not transmit it"
+   ],
+   "a": 0,
+   "s": "groundwater: water held below the ground surface in the pores and cracks of rock. The other options describe an aquiclude, an unconfined aquifer, an aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a water supply scheme?",
+   "o": [
+    "the average daily water use per person in a community",
+    "an artificial or natural store of water used to regulate supply",
+    "the process of removing impurities so water is safe for use",
+    "the system of sources, treatment works, pumps and pipes that delivers water"
+   ],
+   "a": 3,
+   "s": "a water supply scheme: the system of sources, treatment works, pumps and pipes that delivers water. The other options describe water treatment, per capita water demand, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "rainfall intensity is best described as",
+   "o": [
+    "a graph of rainfall intensity against time for a single storm",
+    "the depth of rain falling per unit of time",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "a simple gauge read manually once or twice a day"
+   ],
+   "a": 1,
+   "s": "rainfall intensity: the depth of rain falling per unit of time. The other options describe the thiessen polygon method, a non recording rain gauge, a storm hyetograph.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains peak factor.",
+   "o": [
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "the ratio of maximum to average demand over a period",
+    "the system of sources, treatment works, pumps and pipes that delivers water",
+    "water lost through leaks, waste and unbilled use in a supply system"
+   ],
+   "a": 1,
+   "s": "peak factor: the ratio of maximum to average demand over a period. The other options describe water demand, unaccounted for water, a water supply scheme.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains integrated water resources management.",
+   "o": [
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the coordinated management of water, land and related resources across sectors",
+    "the whole area drained by a river and its tributaries"
+   ],
+   "a": 2,
+   "s": "integrated water resources management: the coordinated management of water, land and related resources across sectors. The other options describe a drainage basin, water resources engineering, a water resources project.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The hydrological cycle, the hydrological cycle refers to",
+   "o": [
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the change of water from liquid to vapour at a water or land surface",
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "the loss of water vapour from plants into the atmosphere"
+   ],
+   "a": 0,
+   "s": "the hydrological cycle: the continuous movement of water from the sea to the atmosphere and back to land and sea. The other options describe transpiration, condensation, evaporation.",
+   "t": "The hydrological cycle",
+   "d": "simple"
+  },
+  {
+   "q": "an unconfined aquifer, as used in engineering drawing, means",
+   "o": [
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "the proportion of a material's volume that is open space",
+    "a formation that holds water but will not transmit it"
+   ],
+   "a": 1,
+   "s": "an unconfined aquifer: an aquifer open to the surface whose water table rises and falls freely. The other options describe an aquiclude, porosity, a confined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a non recording rain gauge.",
+   "o": [
+    "a line on a map joining points of equal rainfall",
+    "the instrument that collects and measures the depth of rainfall",
+    "a simple gauge read manually once or twice a day",
+    "a gauge that produces a continuous trace of rainfall against time"
+   ],
+   "a": 2,
+   "s": "a non recording rain gauge: a simple gauge read manually once or twice a day. The other options describe an isohyet, a rain gauge, a recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "simple"
+  },
+  {
+   "q": "the unit hydrograph is best described as",
+   "o": [
+    "the water loss that would occur if water were always freely available",
+    "the maximum rate at which soil can absorb water",
+    "the runoff hydrograph produced by one unit of rainfall over a catchment",
+    "the combined loss of water by evaporation from the soil and transpiration from plants"
+   ],
+   "a": 2,
+   "s": "the unit hydrograph: the runoff hydrograph produced by one unit of rainfall over a catchment. The other options describe evapotranspiration, potential evapotranspiration, infiltration capacity.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "simple"
+  },
+  {
+   "q": "a water supply scheme, as used in engineering drawing, means",
+   "o": [
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "water lost through leaks, waste and unbilled use in a supply system",
+    "the system of sources, treatment works, pumps and pipes that delivers water",
+    "the average daily water use per person in a community"
+   ],
+   "a": 2,
+   "s": "a water supply scheme: the system of sources, treatment works, pumps and pipes that delivers water. The other options describe unaccounted for water, per capita water demand, water demand.",
+   "t": "Water demand and supply planning",
+   "d": "simple"
+  },
+  {
+   "q": "water resources engineering, as used in engineering drawing, means",
+   "o": [
+    "the planned use and protection of water so that present and future needs are met",
+    "the coordinated management of water, land and related resources across sectors",
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "a scheme such as a dam, canal or borehole built to control or supply water"
+   ],
+   "a": 2,
+   "s": "water resources engineering: the branch of civil engineering concerned with the development, control and use of water. The other options describe water resources management, integrated water resources management, a water resources project.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "water resources management, as used in engineering drawing, means",
+   "o": [
+    "the coordinated management of water, land and related resources across sectors",
+    "the planned use and protection of water so that present and future needs are met",
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the branch of civil engineering concerned with the development, control and use of water"
+   ],
+   "a": 1,
+   "s": "water resources management: the planned use and protection of water so that present and future needs are met. The other options describe water resources engineering, a water resources project, integrated water resources management.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "rainfall intensity, as used in engineering drawing, means",
+   "o": [
+    "a simple gauge read manually once or twice a day",
+    "the depth of rain falling per unit of time",
+    "a graph of rainfall intensity against time for a single storm",
+    "the instrument that collects and measures the depth of rainfall"
+   ],
+   "a": 1,
+   "s": "rainfall intensity: the depth of rain falling per unit of time. The other options describe a rain gauge, a storm hyetograph, a non recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "a pan evaporimeter, as used in engineering drawing, means",
+   "o": [
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the entry of water from the surface into the soil",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "the maximum rate at which soil can absorb water"
+   ],
+   "a": 2,
+   "s": "a pan evaporimeter: the open pan used to measure the rate of evaporation from a water surface. The other options describe infiltration capacity, infiltration, evapotranspiration.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines an isohyet.",
+   "o": [
+    "a simple gauge read manually once or twice a day",
+    "a graph of rainfall intensity against time for a single storm",
+    "a line on a map joining points of equal rainfall",
+    "the instrument that collects and measures the depth of rainfall"
+   ],
+   "a": 2,
+   "s": "an isohyet: a line on a map joining points of equal rainfall. The other options describe a rain gauge, a non recording rain gauge, a storm hyetograph.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "unaccounted for water is best described as",
+   "o": [
+    "the system of sources, treatment works, pumps and pipes that delivers water",
+    "the ratio of maximum to average demand over a period",
+    "the process of removing impurities so water is safe for use",
+    "water lost through leaks, waste and unbilled use in a supply system"
+   ],
+   "a": 3,
+   "s": "unaccounted for water: water lost through leaks, waste and unbilled use in a supply system. The other options describe peak factor, water treatment, a water supply scheme.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Groundwater occurrence and aquifers, an unconfined aquifer refers to",
+   "o": [
+    "the proportion of a material's volume that is open space",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "a formation that holds water but will not transmit it",
+    "water held below the ground surface in the pores and cracks of rock"
+   ],
+   "a": 1,
+   "s": "an unconfined aquifer: an aquifer open to the surface whose water table rises and falls freely. The other options describe groundwater, porosity, an aquiclude.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Groundwater occurrence and aquifers, an aquifer refers to",
+   "o": [
+    "the upper surface of the saturated zone in the ground",
+    "a geological formation that can store and transmit useful quantities of water",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "water held below the ground surface in the pores and cracks of rock"
+   ],
+   "a": 1,
+   "s": "an aquifer: a geological formation that can store and transmit useful quantities of water. The other options describe the water table, groundwater, an unconfined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a pan evaporimeter.",
+   "o": [
+    "a graph of stream discharge against time",
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "water that flows over the ground to streams instead of soaking in"
+   ],
+   "a": 2,
+   "s": "a pan evaporimeter: the open pan used to measure the rate of evaporation from a water surface. The other options describe evapotranspiration, surface runoff, a hydrograph.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Evaporation, infiltration and runoff, base flow refers to",
+   "o": [
+    "the water loss that would occur if water were always freely available",
+    "the part of stream flow fed by groundwater rather than by immediate rainfall",
+    "water that flows over the ground to streams instead of soaking in",
+    "the open pan used to measure the rate of evaporation from a water surface"
+   ],
+   "a": 1,
+   "s": "base flow: the part of stream flow fed by groundwater rather than by immediate rainfall. The other options describe surface runoff, potential evapotranspiration, a pan evaporimeter.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, a recording rain gauge refers to",
+   "o": [
+    "a gauge that produces a continuous trace of rainfall against time",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "a simple gauge read manually once or twice a day",
+    "the instrument that collects and measures the depth of rainfall"
+   ],
+   "a": 0,
+   "s": "a recording rain gauge: a gauge that produces a continuous trace of rainfall against time. The other options describe the thiessen polygon method, a non recording rain gauge, a rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "an aquifer is best described as",
+   "o": [
+    "the upper surface of the saturated zone in the ground",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "a formation that holds water but will not transmit it",
+    "a geological formation that can store and transmit useful quantities of water"
+   ],
+   "a": 3,
+   "s": "an aquifer: a geological formation that can store and transmit useful quantities of water. The other options describe the water table, an aquiclude, an unconfined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Evaporation, infiltration and runoff, infiltration refers to",
+   "o": [
+    "the entry of water from the surface into the soil",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "a graph of stream discharge against time",
+    "the water loss that would occur if water were always freely available"
+   ],
+   "a": 0,
+   "s": "infiltration: the entry of water from the surface into the soil. The other options describe a pan evaporimeter, a hydrograph, potential evapotranspiration.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes porosity?",
+   "o": [
+    "the upper surface of the saturated zone in the ground",
+    "the proportion of a material's volume that is open space",
+    "an aquifer open to the surface whose water table rises and falls freely",
+    "an aquifer trapped between impermeable layers and held under pressure"
+   ],
+   "a": 1,
+   "s": "porosity: the proportion of a material's volume that is open space. The other options describe an unconfined aquifer, a confined aquifer, the water table.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines transpiration.",
+   "o": [
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle",
+    "the change of water from liquid to vapour at a water or land surface",
+    "the loss of water vapour from plants into the atmosphere"
+   ],
+   "a": 3,
+   "s": "transpiration: the loss of water vapour from plants into the atmosphere. The other options describe precipitation, evaporation, the hydrological cycle.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a rain gauge.",
+   "o": [
+    "the depth of rain falling per unit of time",
+    "a simple gauge read manually once or twice a day",
+    "the instrument that collects and measures the depth of rainfall",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents"
+   ],
+   "a": 2,
+   "s": "a rain gauge: the instrument that collects and measures the depth of rainfall. The other options describe the thiessen polygon method, rainfall intensity, a non recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Evaporation, infiltration and runoff, evapotranspiration refers to",
+   "o": [
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the water loss that would occur if water were always freely available",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "a graph of stream discharge against time"
+   ],
+   "a": 0,
+   "s": "evapotranspiration: the combined loss of water by evaporation from the soil and transpiration from plants. The other options describe potential evapotranspiration, a hydrograph, a pan evaporimeter.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines surface runoff.",
+   "o": [
+    "water that flows over the ground to streams instead of soaking in",
+    "the water loss that would occur if water were always freely available",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "the combined loss of water by evaporation from the soil and transpiration from plants"
+   ],
+   "a": 0,
+   "s": "surface runoff: water that flows over the ground to streams instead of soaking in. The other options describe a pan evaporimeter, evapotranspiration, potential evapotranspiration.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a catchment area.",
+   "o": [
+    "the land area from which all rain drains to a common outlet",
+    "the whole area drained by a river and its tributaries",
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "the coordinated management of water, land and related resources across sectors"
+   ],
+   "a": 0,
+   "s": "a catchment area: the land area from which all rain drains to a common outlet. The other options describe water resources engineering, a drainage basin, integrated water resources management.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains base flow.",
+   "o": [
+    "the part of stream flow fed by groundwater rather than by immediate rainfall",
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "water that flows over the ground to streams instead of soaking in",
+    "the entry of water from the surface into the soil"
+   ],
+   "a": 0,
+   "s": "base flow: the part of stream flow fed by groundwater rather than by immediate rainfall. The other options describe infiltration, evapotranspiration, surface runoff.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "a drainage basin, as used in engineering drawing, means",
+   "o": [
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the whole area drained by a river and its tributaries",
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "the coordinated management of water, land and related resources across sectors"
+   ],
+   "a": 1,
+   "s": "a drainage basin: the whole area drained by a river and its tributaries. The other options describe the hydrological cycle, water resources engineering, integrated water resources management.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes water treatment?",
+   "o": [
+    "the ratio of maximum to average demand over a period",
+    "the process of removing impurities so water is safe for use",
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "an artificial or natural store of water used to regulate supply"
+   ],
+   "a": 1,
+   "s": "water treatment: the process of removing impurities so water is safe for use. The other options describe peak factor, water demand, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "evaporation is best described as",
+   "o": [
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the change of water from liquid to vapour at a water or land surface",
+    "rain caught by leaves and roofs that never reaches the ground"
+   ],
+   "a": 2,
+   "s": "evaporation: the change of water from liquid to vapour at a water or land surface. The other options describe the hydrological cycle, condensation, interception.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a water supply scheme.",
+   "o": [
+    "an artificial or natural store of water used to regulate supply",
+    "the process of removing impurities so water is safe for use",
+    "the ratio of maximum to average demand over a period",
+    "the system of sources, treatment works, pumps and pipes that delivers water"
+   ],
+   "a": 3,
+   "s": "a water supply scheme: the system of sources, treatment works, pumps and pipes that delivers water. The other options describe a reservoir, water treatment, peak factor.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains per capita water demand.",
+   "o": [
+    "an artificial or natural store of water used to regulate supply",
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "the process of removing impurities so water is safe for use",
+    "the average daily water use per person in a community"
+   ],
+   "a": 3,
+   "s": "per capita water demand: the average daily water use per person in a community. The other options describe water demand, water treatment, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "unaccounted for water, as used in engineering drawing, means",
+   "o": [
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "an artificial or natural store of water used to regulate supply",
+    "water lost through leaks, waste and unbilled use in a supply system",
+    "the ratio of maximum to average demand over a period"
+   ],
+   "a": 2,
+   "s": "unaccounted for water: water lost through leaks, waste and unbilled use in a supply system. The other options describe peak factor, water demand, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "interception is best described as",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the loss of water vapour from plants into the atmosphere",
+    "water falling from the atmosphere to the earth as rain, hail, snow or drizzle",
+    "the statement that rainfall equals runoff plus evapotranspiration plus change in storage"
+   ],
+   "a": 0,
+   "s": "interception: rain caught by leaves and roofs that never reaches the ground. The other options describe transpiration, the water balance equation, precipitation.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a water resources project.",
+   "o": [
+    "the land area from which all rain drains to a common outlet",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the whole area drained by a river and its tributaries"
+   ],
+   "a": 2,
+   "s": "a water resources project: a scheme such as a dam, canal or borehole built to control or supply water. The other options describe a catchment area, the hydrological cycle, a drainage basin.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Water demand and supply planning, water demand refers to",
+   "o": [
+    "an artificial or natural store of water used to regulate supply",
+    "water lost through leaks, waste and unbilled use in a supply system",
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "the system of sources, treatment works, pumps and pipes that delivers water"
+   ],
+   "a": 2,
+   "s": "water demand: the quantity of water required for domestic, industrial and agricultural use. The other options describe unaccounted for water, a water supply scheme, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains infiltration capacity.",
+   "o": [
+    "the maximum rate at which soil can absorb water",
+    "the water loss that would occur if water were always freely available",
+    "water that flows over the ground to streams instead of soaking in",
+    "the combined loss of water by evaporation from the soil and transpiration from plants"
+   ],
+   "a": 0,
+   "s": "infiltration capacity: the maximum rate at which soil can absorb water. The other options describe potential evapotranspiration, surface runoff, evapotranspiration.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, a storm hyetograph refers to",
+   "o": [
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "a gauge that produces a continuous trace of rainfall against time",
+    "the depth of rain falling per unit of time",
+    "a graph of rainfall intensity against time for a single storm"
+   ],
+   "a": 3,
+   "s": "a storm hyetograph: a graph of rainfall intensity against time for a single storm. The other options describe rainfall intensity, the thiessen polygon method, a recording rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Precipitation and its measurement, a non recording rain gauge refers to",
+   "o": [
+    "a gauge that produces a continuous trace of rainfall against time",
+    "a simple gauge read manually once or twice a day",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents",
+    "a line on a map joining points of equal rainfall"
+   ],
+   "a": 1,
+   "s": "a non recording rain gauge: a simple gauge read manually once or twice a day. The other options describe a recording rain gauge, an isohyet, the thiessen polygon method.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "a storm hyetograph is best described as",
+   "o": [
+    "the depth of rain falling per unit of time",
+    "a graph of rainfall intensity against time for a single storm",
+    "the instrument that collects and measures the depth of rainfall",
+    "a way of averaging rainfall over a catchment by weighting each gauge by the area it represents"
+   ],
+   "a": 1,
+   "s": "a storm hyetograph: a graph of rainfall intensity against time for a single storm. The other options describe rainfall intensity, the thiessen polygon method, a rain gauge.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "the water table is best described as",
+   "o": [
+    "the proportion of a material's volume that is open space",
+    "the upper surface of the saturated zone in the ground",
+    "a geological formation that can store and transmit useful quantities of water",
+    "water held below the ground surface in the pores and cracks of rock"
+   ],
+   "a": 1,
+   "s": "the water table: the upper surface of the saturated zone in the ground. The other options describe porosity, groundwater, an aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes evaporation?",
+   "o": [
+    "rain caught by leaves and roofs that never reaches the ground",
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the change of water from liquid to vapour at a water or land surface"
+   ],
+   "a": 3,
+   "s": "evaporation: the change of water from liquid to vapour at a water or land surface. The other options describe interception, the hydrological cycle, condensation.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "integrated water resources management, as used in engineering drawing, means",
+   "o": [
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "the whole area drained by a river and its tributaries",
+    "the coordinated management of water, land and related resources across sectors"
+   ],
+   "a": 3,
+   "s": "integrated water resources management: the coordinated management of water, land and related resources across sectors. The other options describe a drainage basin, a water resources project, the hydrological cycle.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes unaccounted for water?",
+   "o": [
+    "an artificial or natural store of water used to regulate supply",
+    "the ratio of maximum to average demand over a period",
+    "water lost through leaks, waste and unbilled use in a supply system",
+    "the system of sources, treatment works, pumps and pipes that delivers water"
+   ],
+   "a": 2,
+   "s": "unaccounted for water: water lost through leaks, waste and unbilled use in a supply system. The other options describe a water supply scheme, a reservoir, peak factor.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines evapotranspiration.",
+   "o": [
+    "the combined loss of water by evaporation from the soil and transpiration from plants",
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "the water loss that would occur if water were always freely available",
+    "water that flows over the ground to streams instead of soaking in"
+   ],
+   "a": 0,
+   "s": "evapotranspiration: the combined loss of water by evaporation from the soil and transpiration from plants. The other options describe surface runoff, a pan evaporimeter, potential evapotranspiration.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes surface runoff?",
+   "o": [
+    "the open pan used to measure the rate of evaporation from a water surface",
+    "a graph of stream discharge against time",
+    "water that flows over the ground to streams instead of soaking in",
+    "the water loss that would occur if water were always freely available"
+   ],
+   "a": 2,
+   "s": "surface runoff: water that flows over the ground to streams instead of soaking in. The other options describe a pan evaporimeter, a hydrograph, potential evapotranspiration.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Groundwater occurrence and aquifers, permeability refers to",
+   "o": [
+    "water held below the ground surface in the pores and cracks of rock",
+    "the ability of a material to allow water to pass through it",
+    "the upper surface of the saturated zone in the ground",
+    "a formation that holds water but will not transmit it"
+   ],
+   "a": 1,
+   "s": "permeability: the ability of a material to allow water to pass through it. The other options describe groundwater, an aquiclude, the water table.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "water demand, as used in engineering drawing, means",
+   "o": [
+    "the system of sources, treatment works, pumps and pipes that delivers water",
+    "an artificial or natural store of water used to regulate supply",
+    "the quantity of water required for domestic, industrial and agricultural use",
+    "the ratio of maximum to average demand over a period"
+   ],
+   "a": 2,
+   "s": "water demand: the quantity of water required for domestic, industrial and agricultural use. The other options describe a water supply scheme, peak factor, a reservoir.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "a hydrograph, as used in engineering drawing, means",
+   "o": [
+    "the maximum rate at which soil can absorb water",
+    "the water loss that would occur if water were always freely available",
+    "water that flows over the ground to streams instead of soaking in",
+    "a graph of stream discharge against time"
+   ],
+   "a": 3,
+   "s": "a hydrograph: a graph of stream discharge against time. The other options describe surface runoff, potential evapotranspiration, infiltration capacity.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the hydrological cycle.",
+   "o": [
+    "the loss of water vapour from plants into the atmosphere",
+    "the change of water vapour into liquid droplets in the atmosphere",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea",
+    "rain caught by leaves and roofs that never reaches the ground"
+   ],
+   "a": 2,
+   "s": "the hydrological cycle: the continuous movement of water from the sea to the atmosphere and back to land and sea. The other options describe transpiration, condensation, interception.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "porosity, as used in engineering drawing, means",
+   "o": [
+    "a formation that holds water but will not transmit it",
+    "a geological formation that can store and transmit useful quantities of water",
+    "an aquifer trapped between impermeable layers and held under pressure",
+    "the proportion of a material's volume that is open space"
+   ],
+   "a": 3,
+   "s": "porosity: the proportion of a material's volume that is open space. The other options describe an aquifer, an aquiclude, a confined aquifer.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "water resources engineering is best described as",
+   "o": [
+    "a scheme such as a dam, canal or borehole built to control or supply water",
+    "the planned use and protection of water so that present and future needs are met",
+    "the branch of civil engineering concerned with the development, control and use of water",
+    "the continuous movement of water from the sea to the atmosphere and back to land and sea"
+   ],
+   "a": 2,
+   "s": "water resources engineering: the branch of civil engineering concerned with the development, control and use of water. The other options describe a water resources project, water resources management, the hydrological cycle.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the entry of water from the surface into the soil.",
+   "o": [
+    "a pan evaporimeter",
+    "infiltration",
+    "potential evapotranspiration",
+    "a hydrograph"
+   ],
+   "a": 1,
+   "s": "infiltration: the entry of water from the surface into the soil.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "“an artificial or natural store of water used to regulate supply” is the definition of",
+   "o": [
+    "peak factor",
+    "water treatment",
+    "a water supply scheme",
+    "a reservoir"
+   ],
+   "a": 3,
+   "s": "a reservoir: an artificial or natural store of water used to regulate supply.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a formation that holds water but will not transmit it.",
+   "o": [
+    "an unconfined aquifer",
+    "groundwater",
+    "an aquiclude",
+    "an aquifer"
+   ],
+   "a": 2,
+   "s": "an aquiclude: a formation that holds water but will not transmit it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "“a graph of rainfall intensity against time for a single storm” is the definition of",
+   "o": [
+    "the thiessen polygon method",
+    "a storm hyetograph",
+    "a rain gauge",
+    "rainfall intensity"
+   ],
+   "a": 1,
+   "s": "a storm hyetograph: a graph of rainfall intensity against time for a single storm.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the statement that rainfall equals runoff plus evapotranspiration plus change in storage?",
+   "o": [
+    "the hydrological cycle",
+    "transpiration",
+    "the water balance equation",
+    "precipitation"
+   ],
+   "a": 2,
+   "s": "the water balance equation: the statement that rainfall equals runoff plus evapotranspiration plus change in storage.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the combined loss of water by evaporation from the soil and transpiration from plants?",
+   "o": [
+    "a hydrograph",
+    "a pan evaporimeter",
+    "evapotranspiration",
+    "infiltration"
+   ],
+   "a": 2,
+   "s": "evapotranspiration: the combined loss of water by evaporation from the soil and transpiration from plants.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the combined loss of water by evaporation from the soil and transpiration from plants.",
+   "o": [
+    "surface runoff",
+    "evapotranspiration",
+    "potential evapotranspiration",
+    "infiltration capacity"
+   ],
+   "a": 1,
+   "s": "evapotranspiration: the combined loss of water by evaporation from the soil and transpiration from plants.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the average daily water use per person in a community.",
+   "o": [
+    "a water supply scheme",
+    "water treatment",
+    "per capita water demand",
+    "water demand"
+   ],
+   "a": 2,
+   "s": "per capita water demand: the average daily water use per person in a community.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "“the branch of civil engineering concerned with the development, control and use of water” is the definition of",
+   "o": [
+    "water resources management",
+    "water resources engineering",
+    "a water resources project",
+    "integrated water resources management"
+   ],
+   "a": 1,
+   "s": "water resources engineering: the branch of civil engineering concerned with the development, control and use of water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the continuous movement of water from the sea to the atmosphere and back to land and sea?",
+   "o": [
+    "the hydrological cycle",
+    "precipitation",
+    "interception",
+    "evaporation"
+   ],
+   "a": 0,
+   "s": "the hydrological cycle: the continuous movement of water from the sea to the atmosphere and back to land and sea.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the maximum rate at which soil can absorb water”",
+   "o": [
+    "surface runoff",
+    "infiltration capacity",
+    "potential evapotranspiration",
+    "evapotranspiration"
+   ],
+   "a": 1,
+   "s": "infiltration capacity: the maximum rate at which soil can absorb water.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "“the coordinated management of water, land and related resources across sectors” is the definition of",
+   "o": [
+    "integrated water resources management",
+    "a water resources project",
+    "water resources management",
+    "a drainage basin"
+   ],
+   "a": 0,
+   "s": "integrated water resources management: the coordinated management of water, land and related resources across sectors.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “water falling from the atmosphere to the earth as rain, hail, snow or drizzle” describes which of the following?",
+   "o": [
+    "precipitation",
+    "the hydrological cycle",
+    "transpiration",
+    "condensation"
+   ],
+   "a": 0,
+   "s": "precipitation: water falling from the atmosphere to the earth as rain, hail, snow or drizzle.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a line on a map joining points of equal rainfall?",
+   "o": [
+    "the thiessen polygon method",
+    "a non recording rain gauge",
+    "a recording rain gauge",
+    "an isohyet"
+   ],
+   "a": 3,
+   "s": "an isohyet: a line on a map joining points of equal rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a formation that holds water but will not transmit it?",
+   "o": [
+    "an aquiclude",
+    "groundwater",
+    "an unconfined aquifer",
+    "the water table"
+   ],
+   "a": 0,
+   "s": "an aquiclude: a formation that holds water but will not transmit it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ratio of maximum to average demand over a period”",
+   "o": [
+    "water treatment",
+    "a water supply scheme",
+    "water demand",
+    "peak factor"
+   ],
+   "a": 3,
+   "s": "peak factor: the ratio of maximum to average demand over a period.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the depth of rain falling per unit of time” describes which of the following?",
+   "o": [
+    "a non recording rain gauge",
+    "an isohyet",
+    "rainfall intensity",
+    "a storm hyetograph"
+   ],
+   "a": 2,
+   "s": "rainfall intensity: the depth of rain falling per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means water that flows over the ground to streams instead of soaking in?",
+   "o": [
+    "a hydrograph",
+    "surface runoff",
+    "potential evapotranspiration",
+    "a pan evaporimeter"
+   ],
+   "a": 1,
+   "s": "surface runoff: water that flows over the ground to streams instead of soaking in.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the proportion of a material's volume that is open space” describes which of the following?",
+   "o": [
+    "an unconfined aquifer",
+    "an aquifer",
+    "porosity",
+    "groundwater"
+   ],
+   "a": 2,
+   "s": "porosity: the proportion of a material's volume that is open space.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the maximum rate at which soil can absorb water?",
+   "o": [
+    "a pan evaporimeter",
+    "evapotranspiration",
+    "infiltration capacity",
+    "surface runoff"
+   ],
+   "a": 2,
+   "s": "infiltration capacity: the maximum rate at which soil can absorb water.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an aquifer trapped between impermeable layers and held under pressure.",
+   "o": [
+    "porosity",
+    "a confined aquifer",
+    "an aquiclude",
+    "an aquifer"
+   ],
+   "a": 1,
+   "s": "a confined aquifer: an aquifer trapped between impermeable layers and held under pressure.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an aquifer open to the surface whose water table rises and falls freely.",
+   "o": [
+    "groundwater",
+    "an unconfined aquifer",
+    "the water table",
+    "porosity"
+   ],
+   "a": 1,
+   "s": "an unconfined aquifer: an aquifer open to the surface whose water table rises and falls freely.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the change of water vapour into liquid droplets in the atmosphere.",
+   "o": [
+    "the water balance equation",
+    "precipitation",
+    "the hydrological cycle",
+    "condensation"
+   ],
+   "a": 3,
+   "s": "condensation: the change of water vapour into liquid droplets in the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the planned use and protection of water so that present and future needs are met?",
+   "o": [
+    "a drainage basin",
+    "the hydrological cycle",
+    "a water resources project",
+    "water resources management"
+   ],
+   "a": 3,
+   "s": "water resources management: the planned use and protection of water so that present and future needs are met.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "“a simple gauge read manually once or twice a day” is the definition of",
+   "o": [
+    "a recording rain gauge",
+    "rainfall intensity",
+    "a non recording rain gauge",
+    "a rain gauge"
+   ],
+   "a": 2,
+   "s": "a non recording rain gauge: a simple gauge read manually once or twice a day.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "“water falling from the atmosphere to the earth as rain, hail, snow or drizzle” is the definition of",
+   "o": [
+    "precipitation",
+    "the water balance equation",
+    "transpiration",
+    "interception"
+   ],
+   "a": 0,
+   "s": "precipitation: water falling from the atmosphere to the earth as rain, hail, snow or drizzle.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the runoff hydrograph produced by one unit of rainfall over a catchment.",
+   "o": [
+    "surface runoff",
+    "the unit hydrograph",
+    "infiltration capacity",
+    "infiltration"
+   ],
+   "a": 1,
+   "s": "the unit hydrograph: the runoff hydrograph produced by one unit of rainfall over a catchment.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means rain caught by leaves and roofs that never reaches the ground?",
+   "o": [
+    "interception",
+    "condensation",
+    "evaporation",
+    "transpiration"
+   ],
+   "a": 0,
+   "s": "interception: rain caught by leaves and roofs that never reaches the ground.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means water held below the ground surface in the pores and cracks of rock?",
+   "o": [
+    "an unconfined aquifer",
+    "groundwater",
+    "a confined aquifer",
+    "an aquiclude"
+   ],
+   "a": 1,
+   "s": "groundwater: water held below the ground surface in the pores and cracks of rock.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "“the statement that rainfall equals runoff plus evapotranspiration plus change in storage” is the definition of",
+   "o": [
+    "interception",
+    "the hydrological cycle",
+    "transpiration",
+    "the water balance equation"
+   ],
+   "a": 3,
+   "s": "the water balance equation: the statement that rainfall equals runoff plus evapotranspiration plus change in storage.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the planned use and protection of water so that present and future needs are met”",
+   "o": [
+    "the hydrological cycle",
+    "a water resources project",
+    "water resources engineering",
+    "water resources management"
+   ],
+   "a": 3,
+   "s": "water resources management: the planned use and protection of water so that present and future needs are met.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as rain caught by leaves and roofs that never reaches the ground.",
+   "o": [
+    "the hydrological cycle",
+    "transpiration",
+    "interception",
+    "precipitation"
+   ],
+   "a": 2,
+   "s": "interception: rain caught by leaves and roofs that never reaches the ground.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "“the combined loss of water by evaporation from the soil and transpiration from plants” is the definition of",
+   "o": [
+    "infiltration",
+    "potential evapotranspiration",
+    "evapotranspiration",
+    "surface runoff"
+   ],
+   "a": 2,
+   "s": "evapotranspiration: the combined loss of water by evaporation from the soil and transpiration from plants.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the ratio of maximum to average demand over a period.",
+   "o": [
+    "water demand",
+    "a water supply scheme",
+    "per capita water demand",
+    "peak factor"
+   ],
+   "a": 3,
+   "s": "peak factor: the ratio of maximum to average demand over a period.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “water lost through leaks, waste and unbilled use in a supply system” describes which of the following?",
+   "o": [
+    "peak factor",
+    "unaccounted for water",
+    "a reservoir",
+    "water treatment"
+   ],
+   "a": 1,
+   "s": "unaccounted for water: water lost through leaks, waste and unbilled use in a supply system.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "“a formation that holds water but will not transmit it” is the definition of",
+   "o": [
+    "an aquifer",
+    "an aquiclude",
+    "an unconfined aquifer",
+    "a confined aquifer"
+   ],
+   "a": 1,
+   "s": "an aquiclude: a formation that holds water but will not transmit it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the whole area drained by a river and its tributaries” describes which of the following?",
+   "o": [
+    "a water resources project",
+    "water resources management",
+    "a drainage basin",
+    "the hydrological cycle"
+   ],
+   "a": 2,
+   "s": "a drainage basin: the whole area drained by a river and its tributaries.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the land area from which all rain drains to a common outlet?",
+   "o": [
+    "a water resources project",
+    "a catchment area",
+    "water resources engineering",
+    "integrated water resources management"
+   ],
+   "a": 1,
+   "s": "a catchment area: the land area from which all rain drains to a common outlet.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the depth of rain falling per unit of time?",
+   "o": [
+    "a non recording rain gauge",
+    "rainfall intensity",
+    "a rain gauge",
+    "a recording rain gauge"
+   ],
+   "a": 1,
+   "s": "rainfall intensity: the depth of rain falling per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the water loss that would occur if water were always freely available”",
+   "o": [
+    "a hydrograph",
+    "surface runoff",
+    "infiltration",
+    "potential evapotranspiration"
+   ],
+   "a": 3,
+   "s": "potential evapotranspiration: the water loss that would occur if water were always freely available.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the open pan used to measure the rate of evaporation from a water surface.",
+   "o": [
+    "a pan evaporimeter",
+    "potential evapotranspiration",
+    "evapotranspiration",
+    "a hydrograph"
+   ],
+   "a": 0,
+   "s": "a pan evaporimeter: the open pan used to measure the rate of evaporation from a water surface.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the quantity of water required for domestic, industrial and agricultural use?",
+   "o": [
+    "a water supply scheme",
+    "unaccounted for water",
+    "water treatment",
+    "water demand"
+   ],
+   "a": 3,
+   "s": "water demand: the quantity of water required for domestic, industrial and agricultural use.",
+   "t": "Water demand and supply planning",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a narrow well drilled to reach groundwater.",
+   "o": [
+    "an aquifer",
+    "a borehole",
+    "an unconfined aquifer",
+    "the water table"
+   ],
+   "a": 1,
+   "s": "a borehole: a narrow well drilled to reach groundwater.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "“the change of water vapour into liquid droplets in the atmosphere” is the definition of",
+   "o": [
+    "interception",
+    "evaporation",
+    "the water balance equation",
+    "condensation"
+   ],
+   "a": 3,
+   "s": "condensation: the change of water vapour into liquid droplets in the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the proportion of a material's volume that is open space?",
+   "o": [
+    "porosity",
+    "an aquifer",
+    "a confined aquifer",
+    "an unconfined aquifer"
+   ],
+   "a": 0,
+   "s": "porosity: the proportion of a material's volume that is open space.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “an artificial or natural store of water used to regulate supply” describes which of the following?",
+   "o": [
+    "a reservoir",
+    "water treatment",
+    "a water supply scheme",
+    "unaccounted for water"
+   ],
+   "a": 0,
+   "s": "a reservoir: an artificial or natural store of water used to regulate supply.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a scheme such as a dam, canal or borehole built to control or supply water”",
+   "o": [
+    "a catchment area",
+    "a water resources project",
+    "the hydrological cycle",
+    "water resources engineering"
+   ],
+   "a": 1,
+   "s": "a water resources project: a scheme such as a dam, canal or borehole built to control or supply water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "“an aquifer trapped between impermeable layers and held under pressure” is the definition of",
+   "o": [
+    "an aquifer",
+    "the water table",
+    "groundwater",
+    "a confined aquifer"
+   ],
+   "a": 3,
+   "s": "a confined aquifer: an aquifer trapped between impermeable layers and held under pressure.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the combined loss of water by evaporation from the soil and transpiration from plants” describes which of the following?",
+   "o": [
+    "a hydrograph",
+    "evapotranspiration",
+    "a pan evaporimeter",
+    "surface runoff"
+   ],
+   "a": 1,
+   "s": "evapotranspiration: the combined loss of water by evaporation from the soil and transpiration from plants.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "“water held below the ground surface in the pores and cracks of rock” is the definition of",
+   "o": [
+    "an unconfined aquifer",
+    "groundwater",
+    "a confined aquifer",
+    "porosity"
+   ],
+   "a": 1,
+   "s": "groundwater: water held below the ground surface in the pores and cracks of rock.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the instrument that collects and measures the depth of rainfall” describes which of the following?",
+   "o": [
+    "a recording rain gauge",
+    "an isohyet",
+    "the thiessen polygon method",
+    "a rain gauge"
+   ],
+   "a": 3,
+   "s": "a rain gauge: the instrument that collects and measures the depth of rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the loss of water vapour from plants into the atmosphere”",
+   "o": [
+    "evaporation",
+    "the water balance equation",
+    "transpiration",
+    "condensation"
+   ],
+   "a": 2,
+   "s": "transpiration: the loss of water vapour from plants into the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the instrument that collects and measures the depth of rainfall?",
+   "o": [
+    "the thiessen polygon method",
+    "a recording rain gauge",
+    "a non recording rain gauge",
+    "a rain gauge"
+   ],
+   "a": 3,
+   "s": "a rain gauge: the instrument that collects and measures the depth of rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the average daily water use per person in a community” is the definition of",
+   "o": [
+    "water demand",
+    "water treatment",
+    "per capita water demand",
+    "a reservoir"
+   ],
+   "a": 2,
+   "s": "per capita water demand: the average daily water use per person in a community.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a geological formation that can store and transmit useful quantities of water?",
+   "o": [
+    "a confined aquifer",
+    "an aquifer",
+    "porosity",
+    "the water table"
+   ],
+   "a": 1,
+   "s": "an aquifer: a geological formation that can store and transmit useful quantities of water.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the maximum rate at which soil can absorb water.",
+   "o": [
+    "surface runoff",
+    "evapotranspiration",
+    "a hydrograph",
+    "infiltration capacity"
+   ],
+   "a": 3,
+   "s": "infiltration capacity: the maximum rate at which soil can absorb water.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “water falling from the atmosphere to the earth as rain, hail, snow or drizzle”",
+   "o": [
+    "evaporation",
+    "condensation",
+    "precipitation",
+    "transpiration"
+   ],
+   "a": 2,
+   "s": "precipitation: water falling from the atmosphere to the earth as rain, hail, snow or drizzle.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a gauge that produces a continuous trace of rainfall against time” describes which of the following?",
+   "o": [
+    "rainfall intensity",
+    "a recording rain gauge",
+    "a storm hyetograph",
+    "a non recording rain gauge"
+   ],
+   "a": 1,
+   "s": "a recording rain gauge: a gauge that produces a continuous trace of rainfall against time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the open pan used to measure the rate of evaporation from a water surface”",
+   "o": [
+    "infiltration capacity",
+    "a pan evaporimeter",
+    "surface runoff",
+    "infiltration"
+   ],
+   "a": 1,
+   "s": "a pan evaporimeter: the open pan used to measure the rate of evaporation from a water surface.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the continuous movement of water from the sea to the atmosphere and back to land and sea.",
+   "o": [
+    "interception",
+    "evaporation",
+    "condensation",
+    "the hydrological cycle"
+   ],
+   "a": 3,
+   "s": "the hydrological cycle: the continuous movement of water from the sea to the atmosphere and back to land and sea.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ability of a material to allow water to pass through it” is the definition of",
+   "o": [
+    "an unconfined aquifer",
+    "the water table",
+    "an aquiclude",
+    "permeability"
+   ],
+   "a": 3,
+   "s": "permeability: the ability of a material to allow water to pass through it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "“a gauge that produces a continuous trace of rainfall against time” is the definition of",
+   "o": [
+    "a recording rain gauge",
+    "a rain gauge",
+    "a storm hyetograph",
+    "a non recording rain gauge"
+   ],
+   "a": 0,
+   "s": "a recording rain gauge: a gauge that produces a continuous trace of rainfall against time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the part of stream flow fed by groundwater rather than by immediate rainfall” describes which of the following?",
+   "o": [
+    "infiltration capacity",
+    "base flow",
+    "potential evapotranspiration",
+    "a pan evaporimeter"
+   ],
+   "a": 1,
+   "s": "base flow: the part of stream flow fed by groundwater rather than by immediate rainfall.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "“the whole area drained by a river and its tributaries” is the definition of",
+   "o": [
+    "the hydrological cycle",
+    "water resources engineering",
+    "a drainage basin",
+    "a water resources project"
+   ],
+   "a": 2,
+   "s": "a drainage basin: the whole area drained by a river and its tributaries.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a simple gauge read manually once or twice a day”",
+   "o": [
+    "a non recording rain gauge",
+    "an isohyet",
+    "a rain gauge",
+    "rainfall intensity"
+   ],
+   "a": 0,
+   "s": "a non recording rain gauge: a simple gauge read manually once or twice a day.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a graph of rainfall intensity against time for a single storm.",
+   "o": [
+    "rainfall intensity",
+    "a recording rain gauge",
+    "an isohyet",
+    "a storm hyetograph"
+   ],
+   "a": 3,
+   "s": "a storm hyetograph: a graph of rainfall intensity against time for a single storm.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an aquifer trapped between impermeable layers and held under pressure” describes which of the following?",
+   "o": [
+    "the water table",
+    "a confined aquifer",
+    "an aquiclude",
+    "an aquifer"
+   ],
+   "a": 1,
+   "s": "a confined aquifer: an aquifer trapped between impermeable layers and held under pressure.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a way of averaging rainfall over a catchment by weighting each gauge by the area it represents”",
+   "o": [
+    "a recording rain gauge",
+    "an isohyet",
+    "a rain gauge",
+    "the thiessen polygon method"
+   ],
+   "a": 3,
+   "s": "the thiessen polygon method: a way of averaging rainfall over a catchment by weighting each gauge by the area it represents.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“an aquifer open to the surface whose water table rises and falls freely” is the definition of",
+   "o": [
+    "groundwater",
+    "an aquiclude",
+    "a confined aquifer",
+    "an unconfined aquifer"
+   ],
+   "a": 3,
+   "s": "an unconfined aquifer: an aquifer open to the surface whose water table rises and falls freely.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the change of water vapour into liquid droplets in the atmosphere”",
+   "o": [
+    "the hydrological cycle",
+    "the water balance equation",
+    "precipitation",
+    "condensation"
+   ],
+   "a": 3,
+   "s": "condensation: the change of water vapour into liquid droplets in the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “water lost through leaks, waste and unbilled use in a supply system”",
+   "o": [
+    "a reservoir",
+    "per capita water demand",
+    "unaccounted for water",
+    "a water supply scheme"
+   ],
+   "a": 2,
+   "s": "unaccounted for water: water lost through leaks, waste and unbilled use in a supply system.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a narrow well drilled to reach groundwater” describes which of the following?",
+   "o": [
+    "an aquiclude",
+    "a borehole",
+    "groundwater",
+    "an aquifer"
+   ],
+   "a": 1,
+   "s": "a borehole: a narrow well drilled to reach groundwater.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a line on a map joining points of equal rainfall” describes which of the following?",
+   "o": [
+    "a storm hyetograph",
+    "a recording rain gauge",
+    "an isohyet",
+    "a non recording rain gauge"
+   ],
+   "a": 2,
+   "s": "an isohyet: a line on a map joining points of equal rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the change of water from liquid to vapour at a water or land surface.",
+   "o": [
+    "condensation",
+    "precipitation",
+    "evaporation",
+    "the water balance equation"
+   ],
+   "a": 2,
+   "s": "evaporation: the change of water from liquid to vapour at a water or land surface.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the branch of civil engineering concerned with the development, control and use of water.",
+   "o": [
+    "water resources engineering",
+    "the hydrological cycle",
+    "a drainage basin",
+    "integrated water resources management"
+   ],
+   "a": 0,
+   "s": "water resources engineering: the branch of civil engineering concerned with the development, control and use of water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the loss of water vapour from plants into the atmosphere” describes which of the following?",
+   "o": [
+    "interception",
+    "evaporation",
+    "transpiration",
+    "condensation"
+   ],
+   "a": 2,
+   "s": "transpiration: the loss of water vapour from plants into the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as water held below the ground surface in the pores and cracks of rock.",
+   "o": [
+    "groundwater",
+    "an aquiclude",
+    "an unconfined aquifer",
+    "porosity"
+   ],
+   "a": 0,
+   "s": "groundwater: water held below the ground surface in the pores and cracks of rock.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the depth of rain falling per unit of time.",
+   "o": [
+    "a non recording rain gauge",
+    "the thiessen polygon method",
+    "rainfall intensity",
+    "a storm hyetograph"
+   ],
+   "a": 2,
+   "s": "rainfall intensity: the depth of rain falling per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the water loss that would occur if water were always freely available.",
+   "o": [
+    "surface runoff",
+    "a hydrograph",
+    "potential evapotranspiration",
+    "infiltration capacity"
+   ],
+   "a": 2,
+   "s": "potential evapotranspiration: the water loss that would occur if water were always freely available.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the whole area drained by a river and its tributaries”",
+   "o": [
+    "the hydrological cycle",
+    "a catchment area",
+    "a drainage basin",
+    "a water resources project"
+   ],
+   "a": 2,
+   "s": "a drainage basin: the whole area drained by a river and its tributaries.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the quantity of water required for domestic, industrial and agricultural use” describes which of the following?",
+   "o": [
+    "a water supply scheme",
+    "water treatment",
+    "water demand",
+    "peak factor"
+   ],
+   "a": 2,
+   "s": "water demand: the quantity of water required for domestic, industrial and agricultural use.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the upper surface of the saturated zone in the ground?",
+   "o": [
+    "an unconfined aquifer",
+    "porosity",
+    "an aquifer",
+    "the water table"
+   ],
+   "a": 3,
+   "s": "the water table: the upper surface of the saturated zone in the ground.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "“the process of removing impurities so water is safe for use” is the definition of",
+   "o": [
+    "water demand",
+    "water treatment",
+    "a reservoir",
+    "per capita water demand"
+   ],
+   "a": 1,
+   "s": "water treatment: the process of removing impurities so water is safe for use.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the statement that rainfall equals runoff plus evapotranspiration plus change in storage” describes which of the following?",
+   "o": [
+    "the water balance equation",
+    "the hydrological cycle",
+    "condensation",
+    "interception"
+   ],
+   "a": 0,
+   "s": "the water balance equation: the statement that rainfall equals runoff plus evapotranspiration plus change in storage.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as water lost through leaks, waste and unbilled use in a supply system.",
+   "o": [
+    "peak factor",
+    "per capita water demand",
+    "unaccounted for water",
+    "a reservoir"
+   ],
+   "a": 2,
+   "s": "unaccounted for water: water lost through leaks, waste and unbilled use in a supply system.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the coordinated management of water, land and related resources across sectors” describes which of the following?",
+   "o": [
+    "integrated water resources management",
+    "a drainage basin",
+    "the hydrological cycle",
+    "water resources engineering"
+   ],
+   "a": 0,
+   "s": "integrated water resources management: the coordinated management of water, land and related resources across sectors.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the entry of water from the surface into the soil?",
+   "o": [
+    "infiltration",
+    "infiltration capacity",
+    "a hydrograph",
+    "surface runoff"
+   ],
+   "a": 0,
+   "s": "infiltration: the entry of water from the surface into the soil.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means water falling from the atmosphere to the earth as rain, hail, snow or drizzle?",
+   "o": [
+    "condensation",
+    "the hydrological cycle",
+    "transpiration",
+    "precipitation"
+   ],
+   "a": 3,
+   "s": "precipitation: water falling from the atmosphere to the earth as rain, hail, snow or drizzle.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a graph of rainfall intensity against time for a single storm?",
+   "o": [
+    "rainfall intensity",
+    "a recording rain gauge",
+    "a storm hyetograph",
+    "a rain gauge"
+   ],
+   "a": 2,
+   "s": "a storm hyetograph: a graph of rainfall intensity against time for a single storm.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a geological formation that can store and transmit useful quantities of water” describes which of the following?",
+   "o": [
+    "groundwater",
+    "an aquiclude",
+    "an aquifer",
+    "a confined aquifer"
+   ],
+   "a": 2,
+   "s": "an aquifer: a geological formation that can store and transmit useful quantities of water.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "“the open pan used to measure the rate of evaporation from a water surface” is the definition of",
+   "o": [
+    "evapotranspiration",
+    "a pan evaporimeter",
+    "potential evapotranspiration",
+    "surface runoff"
+   ],
+   "a": 1,
+   "s": "a pan evaporimeter: the open pan used to measure the rate of evaporation from a water surface.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the whole area drained by a river and its tributaries?",
+   "o": [
+    "a drainage basin",
+    "a catchment area",
+    "a water resources project",
+    "water resources engineering"
+   ],
+   "a": 0,
+   "s": "a drainage basin: the whole area drained by a river and its tributaries.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “water held below the ground surface in the pores and cracks of rock” describes which of the following?",
+   "o": [
+    "an unconfined aquifer",
+    "groundwater",
+    "the water table",
+    "a confined aquifer"
+   ],
+   "a": 1,
+   "s": "groundwater: water held below the ground surface in the pores and cracks of rock.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a line on a map joining points of equal rainfall.",
+   "o": [
+    "an isohyet",
+    "a storm hyetograph",
+    "a non recording rain gauge",
+    "the thiessen polygon method"
+   ],
+   "a": 0,
+   "s": "an isohyet: a line on a map joining points of equal rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a gauge that produces a continuous trace of rainfall against time.",
+   "o": [
+    "a rain gauge",
+    "a non recording rain gauge",
+    "rainfall intensity",
+    "a recording rain gauge"
+   ],
+   "a": 3,
+   "s": "a recording rain gauge: a gauge that produces a continuous trace of rainfall against time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the average daily water use per person in a community?",
+   "o": [
+    "water treatment",
+    "per capita water demand",
+    "unaccounted for water",
+    "water demand"
+   ],
+   "a": 1,
+   "s": "per capita water demand: the average daily water use per person in a community.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the coordinated management of water, land and related resources across sectors”",
+   "o": [
+    "the hydrological cycle",
+    "water resources engineering",
+    "a catchment area",
+    "integrated water resources management"
+   ],
+   "a": 3,
+   "s": "integrated water resources management: the coordinated management of water, land and related resources across sectors.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the depth of rain falling per unit of time”",
+   "o": [
+    "rainfall intensity",
+    "a rain gauge",
+    "a recording rain gauge",
+    "a storm hyetograph"
+   ],
+   "a": 0,
+   "s": "rainfall intensity: the depth of rain falling per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“water that flows over the ground to streams instead of soaking in” is the definition of",
+   "o": [
+    "a hydrograph",
+    "a pan evaporimeter",
+    "infiltration",
+    "surface runoff"
+   ],
+   "a": 3,
+   "s": "surface runoff: water that flows over the ground to streams instead of soaking in.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a way of averaging rainfall over a catchment by weighting each gauge by the area it represents” describes which of the following?",
+   "o": [
+    "a storm hyetograph",
+    "a recording rain gauge",
+    "the thiessen polygon method",
+    "a non recording rain gauge"
+   ],
+   "a": 2,
+   "s": "the thiessen polygon method: a way of averaging rainfall over a catchment by weighting each gauge by the area it represents.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the planned use and protection of water so that present and future needs are met” is the definition of",
+   "o": [
+    "water resources engineering",
+    "a drainage basin",
+    "integrated water resources management",
+    "water resources management"
+   ],
+   "a": 3,
+   "s": "water resources management: the planned use and protection of water so that present and future needs are met.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the branch of civil engineering concerned with the development, control and use of water?",
+   "o": [
+    "a catchment area",
+    "a water resources project",
+    "water resources engineering",
+    "integrated water resources management"
+   ],
+   "a": 2,
+   "s": "water resources engineering: the branch of civil engineering concerned with the development, control and use of water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “water held below the ground surface in the pores and cracks of rock”",
+   "o": [
+    "groundwater",
+    "a confined aquifer",
+    "the water table",
+    "an unconfined aquifer"
+   ],
+   "a": 0,
+   "s": "groundwater: water held below the ground surface in the pores and cracks of rock.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the process of removing impurities so water is safe for use.",
+   "o": [
+    "water treatment",
+    "a reservoir",
+    "a water supply scheme",
+    "per capita water demand"
+   ],
+   "a": 0,
+   "s": "water treatment: the process of removing impurities so water is safe for use.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a graph of stream discharge against time” describes which of the following?",
+   "o": [
+    "a pan evaporimeter",
+    "infiltration",
+    "surface runoff",
+    "a hydrograph"
+   ],
+   "a": 3,
+   "s": "a hydrograph: a graph of stream discharge against time.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the runoff hydrograph produced by one unit of rainfall over a catchment” describes which of the following?",
+   "o": [
+    "potential evapotranspiration",
+    "evapotranspiration",
+    "the unit hydrograph",
+    "infiltration"
+   ],
+   "a": 2,
+   "s": "the unit hydrograph: the runoff hydrograph produced by one unit of rainfall over a catchment.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the proportion of a material's volume that is open space”",
+   "o": [
+    "the water table",
+    "an aquiclude",
+    "groundwater",
+    "porosity"
+   ],
+   "a": 3,
+   "s": "porosity: the proportion of a material's volume that is open space.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the process of removing impurities so water is safe for use?",
+   "o": [
+    "a water supply scheme",
+    "per capita water demand",
+    "peak factor",
+    "water treatment"
+   ],
+   "a": 3,
+   "s": "water treatment: the process of removing impurities so water is safe for use.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "“water lost through leaks, waste and unbilled use in a supply system” is the definition of",
+   "o": [
+    "unaccounted for water",
+    "a reservoir",
+    "water demand",
+    "per capita water demand"
+   ],
+   "a": 0,
+   "s": "unaccounted for water: water lost through leaks, waste and unbilled use in a supply system.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ratio of maximum to average demand over a period” describes which of the following?",
+   "o": [
+    "water demand",
+    "a reservoir",
+    "peak factor",
+    "per capita water demand"
+   ],
+   "a": 2,
+   "s": "peak factor: the ratio of maximum to average demand over a period.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “rain caught by leaves and roofs that never reaches the ground” describes which of the following?",
+   "o": [
+    "evaporation",
+    "the hydrological cycle",
+    "precipitation",
+    "interception"
+   ],
+   "a": 3,
+   "s": "interception: rain caught by leaves and roofs that never reaches the ground.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "“a geological formation that can store and transmit useful quantities of water” is the definition of",
+   "o": [
+    "an aquiclude",
+    "a confined aquifer",
+    "groundwater",
+    "an aquifer"
+   ],
+   "a": 3,
+   "s": "an aquifer: a geological formation that can store and transmit useful quantities of water.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an aquifer trapped between impermeable layers and held under pressure”",
+   "o": [
+    "a confined aquifer",
+    "an aquiclude",
+    "groundwater",
+    "porosity"
+   ],
+   "a": 0,
+   "s": "a confined aquifer: an aquifer trapped between impermeable layers and held under pressure.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the coordinated management of water, land and related resources across sectors?",
+   "o": [
+    "a drainage basin",
+    "the hydrological cycle",
+    "integrated water resources management",
+    "water resources engineering"
+   ],
+   "a": 2,
+   "s": "integrated water resources management: the coordinated management of water, land and related resources across sectors.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an aquifer open to the surface whose water table rises and falls freely”",
+   "o": [
+    "a confined aquifer",
+    "groundwater",
+    "an unconfined aquifer",
+    "an aquifer"
+   ],
+   "a": 2,
+   "s": "an unconfined aquifer: an aquifer open to the surface whose water table rises and falls freely.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "“the loss of water vapour from plants into the atmosphere” is the definition of",
+   "o": [
+    "interception",
+    "condensation",
+    "evaporation",
+    "transpiration"
+   ],
+   "a": 3,
+   "s": "transpiration: the loss of water vapour from plants into the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the proportion of a material's volume that is open space.",
+   "o": [
+    "an unconfined aquifer",
+    "porosity",
+    "groundwater",
+    "an aquiclude"
+   ],
+   "a": 1,
+   "s": "porosity: the proportion of a material's volume that is open space.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "“the system of sources, treatment works, pumps and pipes that delivers water” is the definition of",
+   "o": [
+    "a water supply scheme",
+    "peak factor",
+    "per capita water demand",
+    "a reservoir"
+   ],
+   "a": 0,
+   "s": "a water supply scheme: the system of sources, treatment works, pumps and pipes that delivers water.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the change of water from liquid to vapour at a water or land surface” describes which of the following?",
+   "o": [
+    "condensation",
+    "the hydrological cycle",
+    "evaporation",
+    "interception"
+   ],
+   "a": 2,
+   "s": "evaporation: the change of water from liquid to vapour at a water or land surface.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a scheme such as a dam, canal or borehole built to control or supply water?",
+   "o": [
+    "water resources engineering",
+    "integrated water resources management",
+    "a drainage basin",
+    "a water resources project"
+   ],
+   "a": 3,
+   "s": "a water resources project: a scheme such as a dam, canal or borehole built to control or supply water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the system of sources, treatment works, pumps and pipes that delivers water”",
+   "o": [
+    "peak factor",
+    "a reservoir",
+    "water treatment",
+    "a water supply scheme"
+   ],
+   "a": 3,
+   "s": "a water supply scheme: the system of sources, treatment works, pumps and pipes that delivers water.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "“a line on a map joining points of equal rainfall” is the definition of",
+   "o": [
+    "a storm hyetograph",
+    "rainfall intensity",
+    "an isohyet",
+    "a recording rain gauge"
+   ],
+   "a": 2,
+   "s": "an isohyet: a line on a map joining points of equal rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the instrument that collects and measures the depth of rainfall.",
+   "o": [
+    "the thiessen polygon method",
+    "an isohyet",
+    "a recording rain gauge",
+    "a rain gauge"
+   ],
+   "a": 3,
+   "s": "a rain gauge: the instrument that collects and measures the depth of rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "“the runoff hydrograph produced by one unit of rainfall over a catchment” is the definition of",
+   "o": [
+    "evapotranspiration",
+    "the unit hydrograph",
+    "infiltration",
+    "surface runoff"
+   ],
+   "a": 1,
+   "s": "the unit hydrograph: the runoff hydrograph produced by one unit of rainfall over a catchment.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a simple gauge read manually once or twice a day?",
+   "o": [
+    "a non recording rain gauge",
+    "an isohyet",
+    "a rain gauge",
+    "rainfall intensity"
+   ],
+   "a": 0,
+   "s": "a non recording rain gauge: a simple gauge read manually once or twice a day.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the process of removing impurities so water is safe for use” describes which of the following?",
+   "o": [
+    "peak factor",
+    "water treatment",
+    "water demand",
+    "a reservoir"
+   ],
+   "a": 1,
+   "s": "water treatment: the process of removing impurities so water is safe for use.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a geological formation that can store and transmit useful quantities of water”",
+   "o": [
+    "an aquiclude",
+    "an aquifer",
+    "an unconfined aquifer",
+    "porosity"
+   ],
+   "a": 1,
+   "s": "an aquifer: a geological formation that can store and transmit useful quantities of water.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the land area from which all rain drains to a common outlet” describes which of the following?",
+   "o": [
+    "water resources management",
+    "a catchment area",
+    "integrated water resources management",
+    "the hydrological cycle"
+   ],
+   "a": 1,
+   "s": "a catchment area: the land area from which all rain drains to a common outlet.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a simple gauge read manually once or twice a day” describes which of the following?",
+   "o": [
+    "a rain gauge",
+    "the thiessen polygon method",
+    "a recording rain gauge",
+    "a non recording rain gauge"
+   ],
+   "a": 3,
+   "s": "a non recording rain gauge: a simple gauge read manually once or twice a day.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the part of stream flow fed by groundwater rather than by immediate rainfall?",
+   "o": [
+    "base flow",
+    "surface runoff",
+    "a pan evaporimeter",
+    "infiltration"
+   ],
+   "a": 0,
+   "s": "base flow: the part of stream flow fed by groundwater rather than by immediate rainfall.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "difficult"
+  },
+  {
+   "q": "“the upper surface of the saturated zone in the ground” is the definition of",
+   "o": [
+    "the water table",
+    "groundwater",
+    "a confined aquifer",
+    "an unconfined aquifer"
+   ],
+   "a": 0,
+   "s": "the water table: the upper surface of the saturated zone in the ground.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the average daily water use per person in a community”",
+   "o": [
+    "peak factor",
+    "a water supply scheme",
+    "water demand",
+    "per capita water demand"
+   ],
+   "a": 3,
+   "s": "per capita water demand: the average daily water use per person in a community.",
+   "t": "Water demand and supply planning",
+   "d": "difficult"
+  },
+  {
+   "q": "“a scheme such as a dam, canal or borehole built to control or supply water” is the definition of",
+   "o": [
+    "the hydrological cycle",
+    "a water resources project",
+    "water resources management",
+    "a drainage basin"
+   ],
+   "a": 1,
+   "s": "a water resources project: a scheme such as a dam, canal or borehole built to control or supply water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the change of water vapour into liquid droplets in the atmosphere” describes which of the following?",
+   "o": [
+    "the water balance equation",
+    "condensation",
+    "interception",
+    "evaporation"
+   ],
+   "a": 1,
+   "s": "condensation: the change of water vapour into liquid droplets in the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a line on a map joining points of equal rainfall”",
+   "o": [
+    "a recording rain gauge",
+    "the thiessen polygon method",
+    "rainfall intensity",
+    "an isohyet"
+   ],
+   "a": 3,
+   "s": "an isohyet: a line on a map joining points of equal rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the upper surface of the saturated zone in the ground” describes which of the following?",
+   "o": [
+    "the water table",
+    "groundwater",
+    "an aquifer",
+    "a confined aquifer"
+   ],
+   "a": 0,
+   "s": "the water table: the upper surface of the saturated zone in the ground.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means water lost through leaks, waste and unbilled use in a supply system?",
+   "o": [
+    "a reservoir",
+    "unaccounted for water",
+    "per capita water demand",
+    "peak factor"
+   ],
+   "a": 1,
+   "s": "unaccounted for water: water lost through leaks, waste and unbilled use in a supply system.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the proportion of a material's volume that is open space” is the definition of",
+   "o": [
+    "the water table",
+    "porosity",
+    "a confined aquifer",
+    "an aquiclude"
+   ],
+   "a": 1,
+   "s": "porosity: the proportion of a material's volume that is open space.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the water loss that would occur if water were always freely available” is the definition of",
+   "o": [
+    "infiltration capacity",
+    "infiltration",
+    "potential evapotranspiration",
+    "evapotranspiration"
+   ],
+   "a": 2,
+   "s": "potential evapotranspiration: the water loss that would occur if water were always freely available.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the planned use and protection of water so that present and future needs are met.",
+   "o": [
+    "water resources management",
+    "integrated water resources management",
+    "a drainage basin",
+    "the hydrological cycle"
+   ],
+   "a": 0,
+   "s": "water resources management: the planned use and protection of water so that present and future needs are met.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a scheme such as a dam, canal or borehole built to control or supply water.",
+   "o": [
+    "water resources engineering",
+    "a catchment area",
+    "a drainage basin",
+    "a water resources project"
+   ],
+   "a": 3,
+   "s": "a water resources project: a scheme such as a dam, canal or borehole built to control or supply water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a gauge that produces a continuous trace of rainfall against time”",
+   "o": [
+    "a recording rain gauge",
+    "a rain gauge",
+    "an isohyet",
+    "rainfall intensity"
+   ],
+   "a": 0,
+   "s": "a recording rain gauge: a gauge that produces a continuous trace of rainfall against time.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the change of water from liquid to vapour at a water or land surface?",
+   "o": [
+    "the hydrological cycle",
+    "transpiration",
+    "condensation",
+    "evaporation"
+   ],
+   "a": 3,
+   "s": "evaporation: the change of water from liquid to vapour at a water or land surface.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the maximum rate at which soil can absorb water” describes which of the following?",
+   "o": [
+    "surface runoff",
+    "a pan evaporimeter",
+    "infiltration",
+    "infiltration capacity"
+   ],
+   "a": 3,
+   "s": "infiltration capacity: the maximum rate at which soil can absorb water.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the land area from which all rain drains to a common outlet.",
+   "o": [
+    "a catchment area",
+    "the hydrological cycle",
+    "a drainage basin",
+    "a water resources project"
+   ],
+   "a": 0,
+   "s": "a catchment area: the land area from which all rain drains to a common outlet.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the continuous movement of water from the sea to the atmosphere and back to land and sea” is the definition of",
+   "o": [
+    "precipitation",
+    "the water balance equation",
+    "the hydrological cycle",
+    "condensation"
+   ],
+   "a": 2,
+   "s": "the hydrological cycle: the continuous movement of water from the sea to the atmosphere and back to land and sea.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability of a material to allow water to pass through it?",
+   "o": [
+    "an aquifer",
+    "a confined aquifer",
+    "permeability",
+    "the water table"
+   ],
+   "a": 2,
+   "s": "permeability: the ability of a material to allow water to pass through it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the open pan used to measure the rate of evaporation from a water surface?",
+   "o": [
+    "a pan evaporimeter",
+    "surface runoff",
+    "a hydrograph",
+    "infiltration capacity"
+   ],
+   "a": 0,
+   "s": "a pan evaporimeter: the open pan used to measure the rate of evaporation from a water surface.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the part of stream flow fed by groundwater rather than by immediate rainfall” is the definition of",
+   "o": [
+    "potential evapotranspiration",
+    "infiltration capacity",
+    "surface runoff",
+    "base flow"
+   ],
+   "a": 3,
+   "s": "base flow: the part of stream flow fed by groundwater rather than by immediate rainfall.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a narrow well drilled to reach groundwater?",
+   "o": [
+    "the water table",
+    "a borehole",
+    "an aquifer",
+    "groundwater"
+   ],
+   "a": 1,
+   "s": "a borehole: a narrow well drilled to reach groundwater.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the water loss that would occur if water were always freely available” describes which of the following?",
+   "o": [
+    "infiltration capacity",
+    "evapotranspiration",
+    "a pan evaporimeter",
+    "potential evapotranspiration"
+   ],
+   "a": 3,
+   "s": "potential evapotranspiration: the water loss that would occur if water were always freely available.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the ability of a material to allow water to pass through it.",
+   "o": [
+    "groundwater",
+    "permeability",
+    "an unconfined aquifer",
+    "an aquiclude"
+   ],
+   "a": 1,
+   "s": "permeability: the ability of a material to allow water to pass through it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability of a material to allow water to pass through it”",
+   "o": [
+    "groundwater",
+    "an aquifer",
+    "permeability",
+    "an aquiclude"
+   ],
+   "a": 2,
+   "s": "permeability: the ability of a material to allow water to pass through it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the process of removing impurities so water is safe for use”",
+   "o": [
+    "water treatment",
+    "a water supply scheme",
+    "unaccounted for water",
+    "peak factor"
+   ],
+   "a": 0,
+   "s": "water treatment: the process of removing impurities so water is safe for use.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a graph of rainfall intensity against time for a single storm” describes which of the following?",
+   "o": [
+    "the thiessen polygon method",
+    "a rain gauge",
+    "a storm hyetograph",
+    "rainfall intensity"
+   ],
+   "a": 2,
+   "s": "a storm hyetograph: a graph of rainfall intensity against time for a single storm.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the statement that rainfall equals runoff plus evapotranspiration plus change in storage”",
+   "o": [
+    "transpiration",
+    "the water balance equation",
+    "interception",
+    "the hydrological cycle"
+   ],
+   "a": 1,
+   "s": "the water balance equation: the statement that rainfall equals runoff plus evapotranspiration plus change in storage.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a scheme such as a dam, canal or borehole built to control or supply water” describes which of the following?",
+   "o": [
+    "a water resources project",
+    "the hydrological cycle",
+    "a drainage basin",
+    "integrated water resources management"
+   ],
+   "a": 0,
+   "s": "a water resources project: a scheme such as a dam, canal or borehole built to control or supply water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a graph of rainfall intensity against time for a single storm”",
+   "o": [
+    "an isohyet",
+    "a storm hyetograph",
+    "a non recording rain gauge",
+    "a recording rain gauge"
+   ],
+   "a": 1,
+   "s": "a storm hyetograph: a graph of rainfall intensity against time for a single storm.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the entry of water from the surface into the soil” describes which of the following?",
+   "o": [
+    "surface runoff",
+    "infiltration",
+    "evapotranspiration",
+    "a pan evaporimeter"
+   ],
+   "a": 1,
+   "s": "infiltration: the entry of water from the surface into the soil.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ratio of maximum to average demand over a period?",
+   "o": [
+    "water demand",
+    "a reservoir",
+    "peak factor",
+    "per capita water demand"
+   ],
+   "a": 2,
+   "s": "peak factor: the ratio of maximum to average demand over a period.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the branch of civil engineering concerned with the development, control and use of water” describes which of the following?",
+   "o": [
+    "water resources management",
+    "water resources engineering",
+    "the hydrological cycle",
+    "a catchment area"
+   ],
+   "a": 1,
+   "s": "water resources engineering: the branch of civil engineering concerned with the development, control and use of water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a graph of stream discharge against time” is the definition of",
+   "o": [
+    "a hydrograph",
+    "infiltration",
+    "a pan evaporimeter",
+    "evapotranspiration"
+   ],
+   "a": 0,
+   "s": "a hydrograph: a graph of stream discharge against time.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as water that flows over the ground to streams instead of soaking in.",
+   "o": [
+    "potential evapotranspiration",
+    "surface runoff",
+    "a hydrograph",
+    "infiltration capacity"
+   ],
+   "a": 1,
+   "s": "surface runoff: water that flows over the ground to streams instead of soaking in.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the runoff hydrograph produced by one unit of rainfall over a catchment?",
+   "o": [
+    "infiltration",
+    "evapotranspiration",
+    "potential evapotranspiration",
+    "the unit hydrograph"
+   ],
+   "a": 3,
+   "s": "the unit hydrograph: the runoff hydrograph produced by one unit of rainfall over a catchment.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an aquifer trapped between impermeable layers and held under pressure?",
+   "o": [
+    "an unconfined aquifer",
+    "the water table",
+    "groundwater",
+    "a confined aquifer"
+   ],
+   "a": 3,
+   "s": "a confined aquifer: an aquifer trapped between impermeable layers and held under pressure.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the system of sources, treatment works, pumps and pipes that delivers water?",
+   "o": [
+    "per capita water demand",
+    "water treatment",
+    "a water supply scheme",
+    "a reservoir"
+   ],
+   "a": 2,
+   "s": "a water supply scheme: the system of sources, treatment works, pumps and pipes that delivers water.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the statement that rainfall equals runoff plus evapotranspiration plus change in storage.",
+   "o": [
+    "the water balance equation",
+    "precipitation",
+    "interception",
+    "evaporation"
+   ],
+   "a": 0,
+   "s": "the water balance equation: the statement that rainfall equals runoff plus evapotranspiration plus change in storage.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the combined loss of water by evaporation from the soil and transpiration from plants”",
+   "o": [
+    "infiltration",
+    "potential evapotranspiration",
+    "evapotranspiration",
+    "surface runoff"
+   ],
+   "a": 2,
+   "s": "evapotranspiration: the combined loss of water by evaporation from the soil and transpiration from plants.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the whole area drained by a river and its tributaries.",
+   "o": [
+    "water resources engineering",
+    "the hydrological cycle",
+    "a drainage basin",
+    "a catchment area"
+   ],
+   "a": 2,
+   "s": "a drainage basin: the whole area drained by a river and its tributaries.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a way of averaging rainfall over a catchment by weighting each gauge by the area it represents.",
+   "o": [
+    "a storm hyetograph",
+    "a non recording rain gauge",
+    "a recording rain gauge",
+    "the thiessen polygon method"
+   ],
+   "a": 3,
+   "s": "the thiessen polygon method: a way of averaging rainfall over a catchment by weighting each gauge by the area it represents.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an artificial or natural store of water used to regulate supply.",
+   "o": [
+    "per capita water demand",
+    "a water supply scheme",
+    "water demand",
+    "a reservoir"
+   ],
+   "a": 3,
+   "s": "a reservoir: an artificial or natural store of water used to regulate supply.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a graph of stream discharge against time?",
+   "o": [
+    "infiltration",
+    "infiltration capacity",
+    "a hydrograph",
+    "evapotranspiration"
+   ],
+   "a": 2,
+   "s": "a hydrograph: a graph of stream discharge against time.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the quantity of water required for domestic, industrial and agricultural use.",
+   "o": [
+    "peak factor",
+    "a reservoir",
+    "a water supply scheme",
+    "water demand"
+   ],
+   "a": 3,
+   "s": "water demand: the quantity of water required for domestic, industrial and agricultural use.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “water that flows over the ground to streams instead of soaking in” describes which of the following?",
+   "o": [
+    "evapotranspiration",
+    "a hydrograph",
+    "a pan evaporimeter",
+    "surface runoff"
+   ],
+   "a": 3,
+   "s": "surface runoff: water that flows over the ground to streams instead of soaking in.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a formation that holds water but will not transmit it”",
+   "o": [
+    "a confined aquifer",
+    "porosity",
+    "an aquiclude",
+    "an unconfined aquifer"
+   ],
+   "a": 2,
+   "s": "an aquiclude: a formation that holds water but will not transmit it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the upper surface of the saturated zone in the ground”",
+   "o": [
+    "the water table",
+    "a confined aquifer",
+    "an unconfined aquifer",
+    "porosity"
+   ],
+   "a": 0,
+   "s": "the water table: the upper surface of the saturated zone in the ground.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an aquifer open to the surface whose water table rises and falls freely?",
+   "o": [
+    "a confined aquifer",
+    "porosity",
+    "groundwater",
+    "an unconfined aquifer"
+   ],
+   "a": 3,
+   "s": "an unconfined aquifer: an aquifer open to the surface whose water table rises and falls freely.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a simple gauge read manually once or twice a day.",
+   "o": [
+    "a rain gauge",
+    "rainfall intensity",
+    "an isohyet",
+    "a non recording rain gauge"
+   ],
+   "a": 3,
+   "s": "a non recording rain gauge: a simple gauge read manually once or twice a day.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a narrow well drilled to reach groundwater” is the definition of",
+   "o": [
+    "an unconfined aquifer",
+    "a borehole",
+    "an aquiclude",
+    "groundwater"
+   ],
+   "a": 1,
+   "s": "a borehole: a narrow well drilled to reach groundwater.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a way of averaging rainfall over a catchment by weighting each gauge by the area it represents?",
+   "o": [
+    "rainfall intensity",
+    "a recording rain gauge",
+    "an isohyet",
+    "the thiessen polygon method"
+   ],
+   "a": 3,
+   "s": "the thiessen polygon method: a way of averaging rainfall over a catchment by weighting each gauge by the area it represents.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the entry of water from the surface into the soil”",
+   "o": [
+    "evapotranspiration",
+    "a pan evaporimeter",
+    "infiltration",
+    "a hydrograph"
+   ],
+   "a": 2,
+   "s": "infiltration: the entry of water from the surface into the soil.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the quantity of water required for domestic, industrial and agricultural use”",
+   "o": [
+    "a water supply scheme",
+    "peak factor",
+    "unaccounted for water",
+    "water demand"
+   ],
+   "a": 3,
+   "s": "water demand: the quantity of water required for domestic, industrial and agricultural use.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the branch of civil engineering concerned with the development, control and use of water”",
+   "o": [
+    "a catchment area",
+    "integrated water resources management",
+    "a water resources project",
+    "water resources engineering"
+   ],
+   "a": 3,
+   "s": "water resources engineering: the branch of civil engineering concerned with the development, control and use of water.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the maximum rate at which soil can absorb water” is the definition of",
+   "o": [
+    "a pan evaporimeter",
+    "evapotranspiration",
+    "a hydrograph",
+    "infiltration capacity"
+   ],
+   "a": 3,
+   "s": "infiltration capacity: the maximum rate at which soil can absorb water.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the loss of water vapour from plants into the atmosphere.",
+   "o": [
+    "condensation",
+    "precipitation",
+    "transpiration",
+    "the hydrological cycle"
+   ],
+   "a": 2,
+   "s": "transpiration: the loss of water vapour from plants into the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “rain caught by leaves and roofs that never reaches the ground”",
+   "o": [
+    "the water balance equation",
+    "precipitation",
+    "interception",
+    "evaporation"
+   ],
+   "a": 2,
+   "s": "interception: rain caught by leaves and roofs that never reaches the ground.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the part of stream flow fed by groundwater rather than by immediate rainfall”",
+   "o": [
+    "evapotranspiration",
+    "base flow",
+    "potential evapotranspiration",
+    "a pan evaporimeter"
+   ],
+   "a": 1,
+   "s": "base flow: the part of stream flow fed by groundwater rather than by immediate rainfall.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the land area from which all rain drains to a common outlet” is the definition of",
+   "o": [
+    "a catchment area",
+    "integrated water resources management",
+    "water resources management",
+    "water resources engineering"
+   ],
+   "a": 0,
+   "s": "a catchment area: the land area from which all rain drains to a common outlet.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the upper surface of the saturated zone in the ground.",
+   "o": [
+    "the water table",
+    "an aquifer",
+    "an unconfined aquifer",
+    "a confined aquifer"
+   ],
+   "a": 0,
+   "s": "the water table: the upper surface of the saturated zone in the ground.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the land area from which all rain drains to a common outlet”",
+   "o": [
+    "water resources management",
+    "a catchment area",
+    "the hydrological cycle",
+    "integrated water resources management"
+   ],
+   "a": 1,
+   "s": "a catchment area: the land area from which all rain drains to a common outlet.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as water falling from the atmosphere to the earth as rain, hail, snow or drizzle.",
+   "o": [
+    "evaporation",
+    "the hydrological cycle",
+    "precipitation",
+    "the water balance equation"
+   ],
+   "a": 2,
+   "s": "precipitation: water falling from the atmosphere to the earth as rain, hail, snow or drizzle.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “water that flows over the ground to streams instead of soaking in”",
+   "o": [
+    "infiltration",
+    "surface runoff",
+    "a pan evaporimeter",
+    "evapotranspiration"
+   ],
+   "a": 1,
+   "s": "surface runoff: water that flows over the ground to streams instead of soaking in.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a graph of stream discharge against time”",
+   "o": [
+    "a hydrograph",
+    "potential evapotranspiration",
+    "evapotranspiration",
+    "infiltration"
+   ],
+   "a": 0,
+   "s": "a hydrograph: a graph of stream discharge against time.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the quantity of water required for domestic, industrial and agricultural use” is the definition of",
+   "o": [
+    "a reservoir",
+    "water treatment",
+    "a water supply scheme",
+    "water demand"
+   ],
+   "a": 3,
+   "s": "water demand: the quantity of water required for domestic, industrial and agricultural use.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an aquifer open to the surface whose water table rises and falls freely” describes which of the following?",
+   "o": [
+    "porosity",
+    "the water table",
+    "an unconfined aquifer",
+    "an aquiclude"
+   ],
+   "a": 2,
+   "s": "an unconfined aquifer: an aquifer open to the surface whose water table rises and falls freely.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the average daily water use per person in a community” describes which of the following?",
+   "o": [
+    "water demand",
+    "peak factor",
+    "per capita water demand",
+    "a reservoir"
+   ],
+   "a": 2,
+   "s": "per capita water demand: the average daily water use per person in a community.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the entry of water from the surface into the soil” is the definition of",
+   "o": [
+    "surface runoff",
+    "infiltration capacity",
+    "a hydrograph",
+    "infiltration"
+   ],
+   "a": 3,
+   "s": "infiltration: the entry of water from the surface into the soil.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "“rain caught by leaves and roofs that never reaches the ground” is the definition of",
+   "o": [
+    "interception",
+    "condensation",
+    "precipitation",
+    "evaporation"
+   ],
+   "a": 0,
+   "s": "interception: rain caught by leaves and roofs that never reaches the ground.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the water loss that would occur if water were always freely available?",
+   "o": [
+    "surface runoff",
+    "potential evapotranspiration",
+    "infiltration capacity",
+    "evapotranspiration"
+   ],
+   "a": 1,
+   "s": "potential evapotranspiration: the water loss that would occur if water were always freely available.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a narrow well drilled to reach groundwater”",
+   "o": [
+    "groundwater",
+    "a borehole",
+    "the water table",
+    "an unconfined aquifer"
+   ],
+   "a": 1,
+   "s": "a borehole: a narrow well drilled to reach groundwater.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an artificial or natural store of water used to regulate supply”",
+   "o": [
+    "water demand",
+    "a reservoir",
+    "a water supply scheme",
+    "peak factor"
+   ],
+   "a": 1,
+   "s": "a reservoir: an artificial or natural store of water used to regulate supply.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the open pan used to measure the rate of evaporation from a water surface” describes which of the following?",
+   "o": [
+    "a pan evaporimeter",
+    "infiltration capacity",
+    "a hydrograph",
+    "infiltration"
+   ],
+   "a": 0,
+   "s": "a pan evaporimeter: the open pan used to measure the rate of evaporation from a water surface.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the depth of rain falling per unit of time” is the definition of",
+   "o": [
+    "a non recording rain gauge",
+    "rainfall intensity",
+    "an isohyet",
+    "a storm hyetograph"
+   ],
+   "a": 1,
+   "s": "rainfall intensity: the depth of rain falling per unit of time.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the continuous movement of water from the sea to the atmosphere and back to land and sea” describes which of the following?",
+   "o": [
+    "interception",
+    "the hydrological cycle",
+    "evaporation",
+    "condensation"
+   ],
+   "a": 1,
+   "s": "the hydrological cycle: the continuous movement of water from the sea to the atmosphere and back to land and sea.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an artificial or natural store of water used to regulate supply?",
+   "o": [
+    "water treatment",
+    "a reservoir",
+    "a water supply scheme",
+    "peak factor"
+   ],
+   "a": 1,
+   "s": "a reservoir: an artificial or natural store of water used to regulate supply.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the loss of water vapour from plants into the atmosphere?",
+   "o": [
+    "interception",
+    "the water balance equation",
+    "transpiration",
+    "condensation"
+   ],
+   "a": 2,
+   "s": "transpiration: the loss of water vapour from plants into the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the coordinated management of water, land and related resources across sectors.",
+   "o": [
+    "a water resources project",
+    "integrated water resources management",
+    "water resources management",
+    "a drainage basin"
+   ],
+   "a": 1,
+   "s": "integrated water resources management: the coordinated management of water, land and related resources across sectors.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a gauge that produces a continuous trace of rainfall against time?",
+   "o": [
+    "rainfall intensity",
+    "a recording rain gauge",
+    "a rain gauge",
+    "a non recording rain gauge"
+   ],
+   "a": 1,
+   "s": "a recording rain gauge: a gauge that produces a continuous trace of rainfall against time.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the system of sources, treatment works, pumps and pipes that delivers water.",
+   "o": [
+    "per capita water demand",
+    "unaccounted for water",
+    "a reservoir",
+    "a water supply scheme"
+   ],
+   "a": 3,
+   "s": "a water supply scheme: the system of sources, treatment works, pumps and pipes that delivers water.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a way of averaging rainfall over a catchment by weighting each gauge by the area it represents” is the definition of",
+   "o": [
+    "rainfall intensity",
+    "an isohyet",
+    "a rain gauge",
+    "the thiessen polygon method"
+   ],
+   "a": 3,
+   "s": "the thiessen polygon method: a way of averaging rainfall over a catchment by weighting each gauge by the area it represents.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the runoff hydrograph produced by one unit of rainfall over a catchment”",
+   "o": [
+    "evapotranspiration",
+    "infiltration",
+    "potential evapotranspiration",
+    "the unit hydrograph"
+   ],
+   "a": 3,
+   "s": "the unit hydrograph: the runoff hydrograph produced by one unit of rainfall over a catchment.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a graph of stream discharge against time.",
+   "o": [
+    "surface runoff",
+    "a hydrograph",
+    "infiltration",
+    "potential evapotranspiration"
+   ],
+   "a": 1,
+   "s": "a hydrograph: a graph of stream discharge against time.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the continuous movement of water from the sea to the atmosphere and back to land and sea”",
+   "o": [
+    "interception",
+    "evaporation",
+    "the hydrological cycle",
+    "the water balance equation"
+   ],
+   "a": 2,
+   "s": "the hydrological cycle: the continuous movement of water from the sea to the atmosphere and back to land and sea.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ability of a material to allow water to pass through it” describes which of the following?",
+   "o": [
+    "a confined aquifer",
+    "groundwater",
+    "the water table",
+    "permeability"
+   ],
+   "a": 3,
+   "s": "permeability: the ability of a material to allow water to pass through it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a geological formation that can store and transmit useful quantities of water.",
+   "o": [
+    "an aquifer",
+    "a confined aquifer",
+    "the water table",
+    "an unconfined aquifer"
+   ],
+   "a": 0,
+   "s": "an aquifer: a geological formation that can store and transmit useful quantities of water.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the system of sources, treatment works, pumps and pipes that delivers water” describes which of the following?",
+   "o": [
+    "a reservoir",
+    "unaccounted for water",
+    "a water supply scheme",
+    "water demand"
+   ],
+   "a": 2,
+   "s": "a water supply scheme: the system of sources, treatment works, pumps and pipes that delivers water.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the change of water from liquid to vapour at a water or land surface” is the definition of",
+   "o": [
+    "the water balance equation",
+    "the hydrological cycle",
+    "evaporation",
+    "transpiration"
+   ],
+   "a": 2,
+   "s": "evaporation: the change of water from liquid to vapour at a water or land surface.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the instrument that collects and measures the depth of rainfall” is the definition of",
+   "o": [
+    "a recording rain gauge",
+    "a non recording rain gauge",
+    "a rain gauge",
+    "an isohyet"
+   ],
+   "a": 2,
+   "s": "a rain gauge: the instrument that collects and measures the depth of rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the instrument that collects and measures the depth of rainfall”",
+   "o": [
+    "a rain gauge",
+    "a recording rain gauge",
+    "a non recording rain gauge",
+    "a storm hyetograph"
+   ],
+   "a": 0,
+   "s": "a rain gauge: the instrument that collects and measures the depth of rainfall.",
+   "t": "Precipitation and its measurement",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the change of water from liquid to vapour at a water or land surface”",
+   "o": [
+    "transpiration",
+    "evaporation",
+    "condensation",
+    "interception"
+   ],
+   "a": 1,
+   "s": "evaporation: the change of water from liquid to vapour at a water or land surface.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the part of stream flow fed by groundwater rather than by immediate rainfall.",
+   "o": [
+    "surface runoff",
+    "base flow",
+    "evapotranspiration",
+    "infiltration"
+   ],
+   "a": 1,
+   "s": "base flow: the part of stream flow fed by groundwater rather than by immediate rainfall.",
+   "t": "Evaporation, infiltration and runoff",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the ratio of maximum to average demand over a period” is the definition of",
+   "o": [
+    "a water supply scheme",
+    "unaccounted for water",
+    "peak factor",
+    "a reservoir"
+   ],
+   "a": 2,
+   "s": "peak factor: the ratio of maximum to average demand over a period.",
+   "t": "Water demand and supply planning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the change of water vapour into liquid droplets in the atmosphere?",
+   "o": [
+    "condensation",
+    "the water balance equation",
+    "interception",
+    "the hydrological cycle"
+   ],
+   "a": 0,
+   "s": "condensation: the change of water vapour into liquid droplets in the atmosphere.",
+   "t": "The hydrological cycle",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a formation that holds water but will not transmit it” describes which of the following?",
+   "o": [
+    "the water table",
+    "an aquiclude",
+    "an unconfined aquifer",
+    "a confined aquifer"
+   ],
+   "a": 1,
+   "s": "an aquiclude: a formation that holds water but will not transmit it.",
+   "t": "Groundwater occurrence and aquifers",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the planned use and protection of water so that present and future needs are met” describes which of the following?",
+   "o": [
+    "a water resources project",
+    "a catchment area",
+    "water resources management",
+    "a drainage basin"
+   ],
+   "a": 2,
+   "s": "water resources management: the planned use and protection of water so that present and future needs are met.",
+   "t": "Meaning and scope of water resources engineering",
+   "d": "very difficult"
+  }
+ ]
+}
