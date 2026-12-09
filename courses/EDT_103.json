@@ -1,0 +1,4389 @@
+{
+ "code": "EDT 103",
+ "title": "ICT Application in Education",
+ "count": 336,
+ "tiers": {
+  "simple": 84,
+  "medium": 84,
+  "difficult": 84,
+  "very difficult": 84
+ },
+ "topics": [
+  "Meaning and scope of ICT in education",
+  "Computer hardware and software in schools",
+  "Internet and web resources for learning",
+  "Digital content and multimedia authoring",
+  "ICT tools for assessment and record keeping",
+  "Challenges of ICT integration in Nigerian schools"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines screen capture.",
+   "o": [
+    "the recording of what happens on a computer screen for demonstration",
+    "a lesson in which the learner's choices affect what happens next",
+    "material stored and used in electronic form for teaching",
+    "the creation of material that combines text, sound, pictures and video"
+   ],
+   "a": 0,
+   "s": "screen capture: the recording of what happens on a computer screen for demonstration. The other options describe digital content, multimedia authoring, an interactive lesson.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "accessibility of digital content is best described as",
+   "o": [
+    "a lesson in which the learner's choices affect what happens next",
+    "the recording of what happens on a computer screen for demonstration",
+    "the design of material so that learners with disabilities can use it",
+    "the creation of material that combines text, sound, pictures and video"
+   ],
+   "a": 2,
+   "s": "accessibility of digital content: the design of material so that learners with disabilities can use it. The other options describe multimedia authoring, an interactive lesson, screen capture.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the digital divide?",
+   "o": [
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the gap between those who have access to technology and those who do not",
+    "the level of skill teachers have in using technology for teaching"
+   ],
+   "a": 2,
+   "s": "the digital divide: the gap between those who have access to technology and those who do not. The other options describe the electricity challenge, curriculum alignment with ICT, teacher ICT competence.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes automated feedback?",
+   "o": [
+    "the immediate response a system gives to a learner's answer",
+    "the software that keeps student, staff and school records together",
+    "software that creates tests which are scored automatically",
+    "the use of computers to set, take and score tests"
+   ],
+   "a": 0,
+   "s": "automated feedback: the immediate response a system gives to a learner's answer. The other options describe a school management information system, computer based assessment, an online quiz tool.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Digital content and multimedia authoring, an interactive lesson refers to",
+   "o": [
+    "a lesson in which the learner's choices affect what happens next",
+    "material stored and used in electronic form for teaching",
+    "the design of material so that learners with disabilities can use it",
+    "software used to prepare and show slides to a class"
+   ],
+   "a": 0,
+   "s": "an interactive lesson: a lesson in which the learner's choices affect what happens next. The other options describe digital content, accessibility of digital content, a presentation tool.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "a computer laboratory in a school is best described as",
+   "o": [
+    "the room equipped with computers for teaching and practice",
+    "programs written to carry out specific user tasks such as word processing",
+    "the programs and instructions that tell the hardware what to do",
+    "equipment such as a keyboard or mouse used to put data into a computer"
+   ],
+   "a": 0,
+   "s": "a computer laboratory in a school: the room equipped with computers for teaching and practice. The other options describe computer software, application software, an input device.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "a learning management system, as used in engineering drawing, means",
+   "o": [
+    "the software platform that delivers, tracks and manages online courses",
+    "the technologies used to create, store, process and exchange information",
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "its use in teaching, assessment, records, communication and school administration"
+   ],
+   "a": 0,
+   "s": "a learning management system: the software platform that delivers, tracks and manages online courses. The other options describe the scope of ICT in education, ICT in education, information and communication technology.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes file format for media?",
+   "o": [
+    "the creation of material that combines text, sound, pictures and video",
+    "material stored and used in electronic form for teaching",
+    "software used to prepare and show slides to a class",
+    "the structure in which a picture, sound or video file is stored"
+   ],
+   "a": 3,
+   "s": "file format for media: the structure in which a picture, sound or video file is stored. The other options describe a presentation tool, multimedia authoring, digital content.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Internet and web resources for learning, a search engine refers to",
+   "o": [
+    "a free online course open to unlimited participants",
+    "the system of linked pages and resources accessed over the internet",
+    "the service that finds web pages matching a user's query",
+    "the worldwide network of connected computers that share information"
+   ],
+   "a": 2,
+   "s": "a search engine: the service that finds web pages matching a user's query. The other options describe the world wide web, a massive open online course, the internet.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains accessibility of digital content.",
+   "o": [
+    "the design of material so that learners with disabilities can use it",
+    "software used to prepare and show slides to a class",
+    "the structure in which a picture, sound or video file is stored",
+    "the creation of material that combines text, sound, pictures and video"
+   ],
+   "a": 0,
+   "s": "accessibility of digital content: the design of material so that learners with disabilities can use it. The other options describe multimedia authoring, a presentation tool, file format for media.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Challenges of ICT integration in Nigerian schools, the funding challenge refers to",
+   "o": [
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the gap between those who have access to technology and those who do not",
+    "the protection of equipment from theft and damage"
+   ],
+   "a": 1,
+   "s": "the funding challenge: the shortage of money to buy, maintain and replace ICT facilities. The other options describe the electricity challenge, security of ICT facilities, the digital divide.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains curriculum alignment with ICT.",
+   "o": [
+    "the gap between those who have access to technology and those who do not",
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the habit of caring for and repairing equipment so that it keeps working",
+    "the fitting of technology use to the official curriculum and examination needs"
+   ],
+   "a": 3,
+   "s": "curriculum alignment with ICT: the fitting of technology use to the official curriculum and examination needs. The other options describe the electricity challenge, maintenance culture, the digital divide.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Computer hardware and software in schools, computer hardware refers to",
+   "o": [
+    "the programs that run and manage the computer itself, such as the operating system",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "the room equipped with computers for teaching and practice",
+    "the physical parts of a computer system"
+   ],
+   "a": 3,
+   "s": "computer hardware: the physical parts of a computer system. The other options describe a computer laboratory in a school, system software, an input device.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a massive open online course.",
+   "o": [
+    "a free online course open to unlimited participants",
+    "the worldwide network of connected computers that share information",
+    "the service that finds web pages matching a user's query",
+    "the system of linked pages and resources accessed over the internet"
+   ],
+   "a": 0,
+   "s": "a massive open online course: a free online course open to unlimited participants. The other options describe the internet, a search engine, the world wide web.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines computer software.",
+   "o": [
+    "the physical parts of a computer system",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "the programs that run and manage the computer itself, such as the operating system",
+    "the programs and instructions that tell the hardware what to do"
+   ],
+   "a": 3,
+   "s": "computer software: the programs and instructions that tell the hardware what to do. The other options describe an input device, system software, computer hardware.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of ICT tools for assessment and record keeping, a spreadsheet for records refers to",
+   "o": [
+    "software that creates tests which are scored automatically",
+    "the software used to store, calculate and present learners' results",
+    "the study of test questions to see how well each one performed",
+    "the use of computers to set, take and score tests"
+   ],
+   "a": 1,
+   "s": "a spreadsheet for records: the software used to store, calculate and present learners' results. The other options describe an online quiz tool, computer based assessment, item analysis.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains open educational resources.",
+   "o": [
+    "the technologies used to create, store, process and exchange information",
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "freely available teaching and learning materials that may be reused and adapted",
+    "its use in teaching, assessment, records, communication and school administration"
+   ],
+   "a": 2,
+   "s": "open educational resources: freely available teaching and learning materials that may be reused and adapted. The other options describe the scope of ICT in education, information and communication technology, ICT in education.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes digital content?",
+   "o": [
+    "the recording of what happens on a computer screen for demonstration",
+    "the structure in which a picture, sound or video file is stored",
+    "material stored and used in electronic form for teaching",
+    "the creation of material that combines text, sound, pictures and video"
+   ],
+   "a": 2,
+   "s": "digital content: material stored and used in electronic form for teaching. The other options describe multimedia authoring, file format for media, screen capture.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains maintenance culture.",
+   "o": [
+    "the gap between those who have access to technology and those who do not",
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the level of skill teachers have in using technology for teaching",
+    "the habit of caring for and repairing equipment so that it keeps working"
+   ],
+   "a": 3,
+   "s": "maintenance culture: the habit of caring for and repairing equipment so that it keeps working. The other options describe the digital divide, curriculum alignment with ICT, teacher ICT competence.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes screen capture?",
+   "o": [
+    "material stored and used in electronic form for teaching",
+    "the design of material so that learners with disabilities can use it",
+    "the recording of what happens on a computer screen for demonstration",
+    "a lesson in which the learner's choices affect what happens next"
+   ],
+   "a": 2,
+   "s": "screen capture: the recording of what happens on a computer screen for demonstration. The other options describe digital content, accessibility of digital content, an interactive lesson.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "a search engine is best described as",
+   "o": [
+    "the amount of data a connection can carry in a given time",
+    "the service that finds web pages matching a user's query",
+    "the practice of protecting learners from harm and misuse while online",
+    "a site that provides instructional content and activities"
+   ],
+   "a": 1,
+   "s": "a search engine: the service that finds web pages matching a user's query. The other options describe digital safety for learners, a learning website, bandwidth.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "the electricity challenge, as used in engineering drawing, means",
+   "o": [
+    "the protection of equipment from theft and damage",
+    "the level of skill teachers have in using technology for teaching",
+    "the habit of caring for and repairing equipment so that it keeps working",
+    "the unreliable power supply that prevents regular use of ICT equipment"
+   ],
+   "a": 3,
+   "s": "the electricity challenge: the unreliable power supply that prevents regular use of ICT equipment. The other options describe teacher ICT competence, security of ICT facilities, maintenance culture.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the funding challenge.",
+   "o": [
+    "the habit of caring for and repairing equipment so that it keeps working",
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the protection of equipment from theft and damage",
+    "the shortage of money to buy, maintain and replace ICT facilities"
+   ],
+   "a": 3,
+   "s": "the funding challenge: the shortage of money to buy, maintain and replace ICT facilities. The other options describe the electricity challenge, security of ICT facilities, maintenance culture.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a spreadsheet for records.",
+   "o": [
+    "the software used to store, calculate and present learners' results",
+    "software that creates tests which are scored automatically",
+    "the immediate response a system gives to a learner's answer",
+    "the duty to keep learners' personal information safe and private"
+   ],
+   "a": 0,
+   "s": "a spreadsheet for records: the software used to store, calculate and present learners' results. The other options describe data protection in school records, an online quiz tool, automated feedback.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a school management information system.",
+   "o": [
+    "the duty to keep learners' personal information safe and private",
+    "the study of test questions to see how well each one performed",
+    "the use of computers to set, take and score tests",
+    "the software that keeps student, staff and school records together"
+   ],
+   "a": 3,
+   "s": "a school management information system: the software that keeps student, staff and school records together. The other options describe computer based assessment, item analysis, data protection in school records.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of ICT in education, a learning management system refers to",
+   "o": [
+    "the software platform that delivers, tracks and manages online courses",
+    "the technologies used to create, store, process and exchange information",
+    "the ability to use digital devices and information confidently and critically",
+    "the use of information and communication technologies to support teaching, learning and administration"
+   ],
+   "a": 0,
+   "s": "a learning management system: the software platform that delivers, tracks and manages online courses. The other options describe information and communication technology, ICT in education, digital literacy.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines item analysis.",
+   "o": [
+    "the immediate response a system gives to a learner's answer",
+    "the use of computers to set, take and score tests",
+    "the study of test questions to see how well each one performed",
+    "the duty to keep learners' personal information safe and private"
+   ],
+   "a": 2,
+   "s": "item analysis: the study of test questions to see how well each one performed. The other options describe computer based assessment, data protection in school records, automated feedback.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a presentation tool?",
+   "o": [
+    "the creation of material that combines text, sound, pictures and video",
+    "a lesson in which the learner's choices affect what happens next",
+    "material stored and used in electronic form for teaching",
+    "software used to prepare and show slides to a class"
+   ],
+   "a": 3,
+   "s": "a presentation tool: software used to prepare and show slides to a class. The other options describe an interactive lesson, multimedia authoring, digital content.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Challenges of ICT integration in Nigerian schools, security of ICT facilities refers to",
+   "o": [
+    "the gap between those who have access to technology and those who do not",
+    "the protection of equipment from theft and damage",
+    "the level of skill teachers have in using technology for teaching",
+    "the unreliable power supply that prevents regular use of ICT equipment"
+   ],
+   "a": 1,
+   "s": "security of ICT facilities: the protection of equipment from theft and damage. The other options describe the electricity challenge, teacher ICT competence, the digital divide.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the electricity challenge?",
+   "o": [
+    "the gap between those who have access to technology and those who do not",
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the habit of caring for and repairing equipment so that it keeps working"
+   ],
+   "a": 1,
+   "s": "the electricity challenge: the unreliable power supply that prevents regular use of ICT equipment. The other options describe curriculum alignment with ICT, maintenance culture, the digital divide.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of ICT tools for assessment and record keeping, item analysis refers to",
+   "o": [
+    "the study of test questions to see how well each one performed",
+    "the software that keeps student, staff and school records together",
+    "the immediate response a system gives to a learner's answer",
+    "the software used to store, calculate and present learners' results"
+   ],
+   "a": 0,
+   "s": "item analysis: the study of test questions to see how well each one performed. The other options describe automated feedback, a spreadsheet for records, a school management information system.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "a spreadsheet for records is best described as",
+   "o": [
+    "software that creates tests which are scored automatically",
+    "the study of test questions to see how well each one performed",
+    "the duty to keep learners' personal information safe and private",
+    "the software used to store, calculate and present learners' results"
+   ],
+   "a": 3,
+   "s": "a spreadsheet for records: the software used to store, calculate and present learners' results. The other options describe an online quiz tool, data protection in school records, item analysis.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "an input device is best described as",
+   "o": [
+    "programs written to carry out specific user tasks such as word processing",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "the physical parts of a computer system",
+    "equipment such as a monitor or printer that presents the results of processing"
+   ],
+   "a": 1,
+   "s": "an input device: equipment such as a keyboard or mouse used to put data into a computer. The other options describe computer hardware, application software, an output device.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "curriculum alignment with ICT is best described as",
+   "o": [
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the level of skill teachers have in using technology for teaching",
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the gap between those who have access to technology and those who do not"
+   ],
+   "a": 2,
+   "s": "curriculum alignment with ICT: the fitting of technology use to the official curriculum and examination needs. The other options describe the digital divide, the funding challenge, teacher ICT competence.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "computer software, as used in engineering drawing, means",
+   "o": [
+    "the programs and instructions that tell the hardware what to do",
+    "programs written to carry out specific user tasks such as word processing",
+    "the room equipped with computers for teaching and practice",
+    "the programs that run and manage the computer itself, such as the operating system"
+   ],
+   "a": 0,
+   "s": "computer software: the programs and instructions that tell the hardware what to do. The other options describe system software, application software, a computer laboratory in a school.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "information and communication technology is best described as",
+   "o": [
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "learning carried out through electronic media and networks",
+    "the technologies used to create, store, process and exchange information",
+    "the ability to use digital devices and information confidently and critically"
+   ],
+   "a": 2,
+   "s": "information and communication technology: the technologies used to create, store, process and exchange information. The other options describe ICT in education, e-learning, digital literacy.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "curriculum alignment with ICT, as used in engineering drawing, means",
+   "o": [
+    "the protection of equipment from theft and damage",
+    "the level of skill teachers have in using technology for teaching",
+    "the gap between those who have access to technology and those who do not",
+    "the fitting of technology use to the official curriculum and examination needs"
+   ],
+   "a": 3,
+   "s": "curriculum alignment with ICT: the fitting of technology use to the official curriculum and examination needs. The other options describe teacher ICT competence, security of ICT facilities, the digital divide.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "an output device, as used in engineering drawing, means",
+   "o": [
+    "equipment such as a monitor or printer that presents the results of processing",
+    "the physical parts of a computer system",
+    "the programs and instructions that tell the hardware what to do",
+    "programs written to carry out specific user tasks such as word processing"
+   ],
+   "a": 0,
+   "s": "an output device: equipment such as a monitor or printer that presents the results of processing. The other options describe application software, computer hardware, computer software.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes ICT in education?",
+   "o": [
+    "the technologies used to create, store, process and exchange information",
+    "its use in teaching, assessment, records, communication and school administration",
+    "the ability to use digital devices and information confidently and critically",
+    "the use of information and communication technologies to support teaching, learning and administration"
+   ],
+   "a": 3,
+   "s": "ICT in education: the use of information and communication technologies to support teaching, learning and administration. The other options describe the scope of ICT in education, digital literacy, information and communication technology.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "a search engine, as used in engineering drawing, means",
+   "o": [
+    "a site that provides instructional content and activities",
+    "the service that finds web pages matching a user's query",
+    "the amount of data a connection can carry in a given time",
+    "the worldwide network of connected computers that share information"
+   ],
+   "a": 1,
+   "s": "a search engine: the service that finds web pages matching a user's query. The other options describe the internet, bandwidth, a learning website.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "an input device, as used in engineering drawing, means",
+   "o": [
+    "the room equipped with computers for teaching and practice",
+    "programs written to carry out specific user tasks such as word processing",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "the programs that run and manage the computer itself, such as the operating system"
+   ],
+   "a": 2,
+   "s": "an input device: equipment such as a keyboard or mouse used to put data into a computer. The other options describe application software, system software, a computer laboratory in a school.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines computer based assessment.",
+   "o": [
+    "the software that keeps student, staff and school records together",
+    "the use of computers to set, take and score tests",
+    "the immediate response a system gives to a learner's answer",
+    "software that creates tests which are scored automatically"
+   ],
+   "a": 1,
+   "s": "computer based assessment: the use of computers to set, take and score tests. The other options describe a school management information system, automated feedback, an online quiz tool.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "the scope of ICT in education, as used in engineering drawing, means",
+   "o": [
+    "the ability to use digital devices and information confidently and critically",
+    "its use in teaching, assessment, records, communication and school administration",
+    "the technologies used to create, store, process and exchange information",
+    "freely available teaching and learning materials that may be reused and adapted"
+   ],
+   "a": 1,
+   "s": "the scope of ICT in education: its use in teaching, assessment, records, communication and school administration. The other options describe digital literacy, information and communication technology, open educational resources.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains computer based assessment.",
+   "o": [
+    "the use of computers to set, take and score tests",
+    "the software used to store, calculate and present learners' results",
+    "the immediate response a system gives to a learner's answer",
+    "the software that keeps student, staff and school records together"
+   ],
+   "a": 0,
+   "s": "computer based assessment: the use of computers to set, take and score tests. The other options describe a school management information system, a spreadsheet for records, automated feedback.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "item analysis is best described as",
+   "o": [
+    "the immediate response a system gives to a learner's answer",
+    "the study of test questions to see how well each one performed",
+    "software that creates tests which are scored automatically",
+    "the use of computers to set, take and score tests"
+   ],
+   "a": 1,
+   "s": "item analysis: the study of test questions to see how well each one performed. The other options describe automated feedback, computer based assessment, an online quiz tool.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an online quiz tool.",
+   "o": [
+    "the duty to keep learners' personal information safe and private",
+    "the software used to store, calculate and present learners' results",
+    "software that creates tests which are scored automatically",
+    "the software that keeps student, staff and school records together"
+   ],
+   "a": 2,
+   "s": "an online quiz tool: software that creates tests which are scored automatically. The other options describe data protection in school records, a spreadsheet for records, a school management information system.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "a presentation tool, as used in engineering drawing, means",
+   "o": [
+    "the structure in which a picture, sound or video file is stored",
+    "the creation of material that combines text, sound, pictures and video",
+    "software used to prepare and show slides to a class",
+    "the design of material so that learners with disabilities can use it"
+   ],
+   "a": 2,
+   "s": "a presentation tool: software used to prepare and show slides to a class. The other options describe multimedia authoring, accessibility of digital content, file format for media.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "e-learning, as used in engineering drawing, means",
+   "o": [
+    "freely available teaching and learning materials that may be reused and adapted",
+    "learning carried out through electronic media and networks",
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "the technologies used to create, store, process and exchange information"
+   ],
+   "a": 1,
+   "s": "e-learning: learning carried out through electronic media and networks. The other options describe information and communication technology, ICT in education, open educational resources.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes data protection in school records?",
+   "o": [
+    "the immediate response a system gives to a learner's answer",
+    "the use of computers to set, take and score tests",
+    "the study of test questions to see how well each one performed",
+    "the duty to keep learners' personal information safe and private"
+   ],
+   "a": 3,
+   "s": "data protection in school records: the duty to keep learners' personal information safe and private. The other options describe automated feedback, computer based assessment, item analysis.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "the internet, as used in engineering drawing, means",
+   "o": [
+    "a site that provides instructional content and activities",
+    "a free online course open to unlimited participants",
+    "the service that finds web pages matching a user's query",
+    "the worldwide network of connected computers that share information"
+   ],
+   "a": 3,
+   "s": "the internet: the worldwide network of connected computers that share information. The other options describe a massive open online course, a learning website, a search engine.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes computer hardware?",
+   "o": [
+    "the room equipped with computers for teaching and practice",
+    "programs written to carry out specific user tasks such as word processing",
+    "the programs and instructions that tell the hardware what to do",
+    "the physical parts of a computer system"
+   ],
+   "a": 3,
+   "s": "computer hardware: the physical parts of a computer system. The other options describe a computer laboratory in a school, computer software, application software.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of ICT in education, open educational resources refers to",
+   "o": [
+    "freely available teaching and learning materials that may be reused and adapted",
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "the technologies used to create, store, process and exchange information",
+    "learning carried out through electronic media and networks"
+   ],
+   "a": 0,
+   "s": "open educational resources: freely available teaching and learning materials that may be reused and adapted. The other options describe ICT in education, information and communication technology, e-learning.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "a computer laboratory in a school, as used in engineering drawing, means",
+   "o": [
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "the programs that run and manage the computer itself, such as the operating system",
+    "programs written to carry out specific user tasks such as word processing",
+    "the room equipped with computers for teaching and practice"
+   ],
+   "a": 3,
+   "s": "a computer laboratory in a school: the room equipped with computers for teaching and practice. The other options describe application software, system software, an input device.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "multimedia authoring is best described as",
+   "o": [
+    "software used to prepare and show slides to a class",
+    "the design of material so that learners with disabilities can use it",
+    "the creation of material that combines text, sound, pictures and video",
+    "material stored and used in electronic form for teaching"
+   ],
+   "a": 2,
+   "s": "multimedia authoring: the creation of material that combines text, sound, pictures and video. The other options describe a presentation tool, accessibility of digital content, digital content.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes maintenance culture?",
+   "o": [
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the gap between those who have access to technology and those who do not",
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the habit of caring for and repairing equipment so that it keeps working"
+   ],
+   "a": 3,
+   "s": "maintenance culture: the habit of caring for and repairing equipment so that it keeps working. The other options describe curriculum alignment with ICT, the funding challenge, the digital divide.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Computer hardware and software in schools, application software refers to",
+   "o": [
+    "the room equipped with computers for teaching and practice",
+    "the programs and instructions that tell the hardware what to do",
+    "equipment such as a monitor or printer that presents the results of processing",
+    "programs written to carry out specific user tasks such as word processing"
+   ],
+   "a": 3,
+   "s": "application software: programs written to carry out specific user tasks such as word processing. The other options describe an output device, a computer laboratory in a school, computer software.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "information and communication technology, as used in engineering drawing, means",
+   "o": [
+    "learning carried out through electronic media and networks",
+    "freely available teaching and learning materials that may be reused and adapted",
+    "the technologies used to create, store, process and exchange information",
+    "the use of information and communication technologies to support teaching, learning and administration"
+   ],
+   "a": 2,
+   "s": "information and communication technology: the technologies used to create, store, process and exchange information. The other options describe e-learning, open educational resources, ICT in education.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a computer laboratory in a school.",
+   "o": [
+    "the programs that run and manage the computer itself, such as the operating system",
+    "the programs and instructions that tell the hardware what to do",
+    "the room equipped with computers for teaching and practice",
+    "equipment such as a keyboard or mouse used to put data into a computer"
+   ],
+   "a": 2,
+   "s": "a computer laboratory in a school: the room equipped with computers for teaching and practice. The other options describe an input device, system software, computer software.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Challenges of ICT integration in Nigerian schools, teacher ICT competence refers to",
+   "o": [
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the level of skill teachers have in using technology for teaching",
+    "the protection of equipment from theft and damage",
+    "the unreliable power supply that prevents regular use of ICT equipment"
+   ],
+   "a": 1,
+   "s": "teacher ICT competence: the level of skill teachers have in using technology for teaching. The other options describe the funding challenge, security of ICT facilities, the electricity challenge.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of ICT tools for assessment and record keeping, an online quiz tool refers to",
+   "o": [
+    "the software used to store, calculate and present learners' results",
+    "software that creates tests which are scored automatically",
+    "the use of computers to set, take and score tests",
+    "the immediate response a system gives to a learner's answer"
+   ],
+   "a": 1,
+   "s": "an online quiz tool: software that creates tests which are scored automatically. The other options describe a spreadsheet for records, computer based assessment, automated feedback.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains ICT in education.",
+   "o": [
+    "the software platform that delivers, tracks and manages online courses",
+    "the ability to use digital devices and information confidently and critically",
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "its use in teaching, assessment, records, communication and school administration"
+   ],
+   "a": 2,
+   "s": "ICT in education: the use of information and communication technologies to support teaching, learning and administration. The other options describe a learning management system, digital literacy, the scope of ICT in education.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "security of ICT facilities is best described as",
+   "o": [
+    "the habit of caring for and repairing equipment so that it keeps working",
+    "the protection of equipment from theft and damage",
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the gap between those who have access to technology and those who do not"
+   ],
+   "a": 1,
+   "s": "security of ICT facilities: the protection of equipment from theft and damage. The other options describe the funding challenge, maintenance culture, the digital divide.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "the internet is best described as",
+   "o": [
+    "a site that provides instructional content and activities",
+    "the worldwide network of connected computers that share information",
+    "the practice of protecting learners from harm and misuse while online",
+    "a free online course open to unlimited participants"
+   ],
+   "a": 1,
+   "s": "the internet: the worldwide network of connected computers that share information. The other options describe a massive open online course, a learning website, digital safety for learners.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Digital content and multimedia authoring, digital content refers to",
+   "o": [
+    "material stored and used in electronic form for teaching",
+    "a lesson in which the learner's choices affect what happens next",
+    "the creation of material that combines text, sound, pictures and video",
+    "the design of material so that learners with disabilities can use it"
+   ],
+   "a": 0,
+   "s": "digital content: material stored and used in electronic form for teaching. The other options describe an interactive lesson, accessibility of digital content, multimedia authoring.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines data protection in school records.",
+   "o": [
+    "software that creates tests which are scored automatically",
+    "the duty to keep learners' personal information safe and private",
+    "the immediate response a system gives to a learner's answer",
+    "the use of computers to set, take and score tests"
+   ],
+   "a": 1,
+   "s": "data protection in school records: the duty to keep learners' personal information safe and private. The other options describe computer based assessment, an online quiz tool, automated feedback.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "the scope of ICT in education is best described as",
+   "o": [
+    "the ability to use digital devices and information confidently and critically",
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "its use in teaching, assessment, records, communication and school administration",
+    "the software platform that delivers, tracks and manages online courses"
+   ],
+   "a": 2,
+   "s": "the scope of ICT in education: its use in teaching, assessment, records, communication and school administration. The other options describe ICT in education, a learning management system, digital literacy.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines digital content.",
+   "o": [
+    "material stored and used in electronic form for teaching",
+    "the creation of material that combines text, sound, pictures and video",
+    "a lesson in which the learner's choices affect what happens next",
+    "the structure in which a picture, sound or video file is stored"
+   ],
+   "a": 0,
+   "s": "digital content: material stored and used in electronic form for teaching. The other options describe file format for media, multimedia authoring, an interactive lesson.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains security of ICT facilities.",
+   "o": [
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the protection of equipment from theft and damage",
+    "the level of skill teachers have in using technology for teaching",
+    "the habit of caring for and repairing equipment so that it keeps working"
+   ],
+   "a": 1,
+   "s": "security of ICT facilities: the protection of equipment from theft and damage. The other options describe the electricity challenge, maintenance culture, teacher ICT competence.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "simple"
+  },
+  {
+   "q": "a learning website is best described as",
+   "o": [
+    "the amount of data a connection can carry in a given time",
+    "the system of linked pages and resources accessed over the internet",
+    "a site that provides instructional content and activities",
+    "a free online course open to unlimited participants"
+   ],
+   "a": 2,
+   "s": "a learning website: a site that provides instructional content and activities. The other options describe a massive open online course, bandwidth, the world wide web.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Computer hardware and software in schools, system software refers to",
+   "o": [
+    "programs written to carry out specific user tasks such as word processing",
+    "the programs and instructions that tell the hardware what to do",
+    "the room equipped with computers for teaching and practice",
+    "the programs that run and manage the computer itself, such as the operating system"
+   ],
+   "a": 3,
+   "s": "system software: the programs that run and manage the computer itself, such as the operating system. The other options describe application software, a computer laboratory in a school, computer software.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "data protection in school records, as used in engineering drawing, means",
+   "o": [
+    "the software that keeps student, staff and school records together",
+    "the use of computers to set, take and score tests",
+    "the duty to keep learners' personal information safe and private",
+    "the immediate response a system gives to a learner's answer"
+   ],
+   "a": 2,
+   "s": "data protection in school records: the duty to keep learners' personal information safe and private. The other options describe a school management information system, computer based assessment, automated feedback.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "an output device is best described as",
+   "o": [
+    "equipment such as a monitor or printer that presents the results of processing",
+    "the programs that run and manage the computer itself, such as the operating system",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "the room equipped with computers for teaching and practice"
+   ],
+   "a": 0,
+   "s": "an output device: equipment such as a monitor or printer that presents the results of processing. The other options describe system software, a computer laboratory in a school, an input device.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes application software?",
+   "o": [
+    "the physical parts of a computer system",
+    "the programs that run and manage the computer itself, such as the operating system",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "programs written to carry out specific user tasks such as word processing"
+   ],
+   "a": 3,
+   "s": "application software: programs written to carry out specific user tasks such as word processing. The other options describe computer hardware, an input device, system software.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "computer hardware is best described as",
+   "o": [
+    "programs written to carry out specific user tasks such as word processing",
+    "the programs and instructions that tell the hardware what to do",
+    "the physical parts of a computer system",
+    "the room equipped with computers for teaching and practice"
+   ],
+   "a": 2,
+   "s": "computer hardware: the physical parts of a computer system. The other options describe computer software, application software, a computer laboratory in a school.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Internet and web resources for learning, digital safety for learners refers to",
+   "o": [
+    "the amount of data a connection can carry in a given time",
+    "the system of linked pages and resources accessed over the internet",
+    "a site that provides instructional content and activities",
+    "the practice of protecting learners from harm and misuse while online"
+   ],
+   "a": 3,
+   "s": "digital safety for learners: the practice of protecting learners from harm and misuse while online. The other options describe a learning website, bandwidth, the world wide web.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an online quiz tool?",
+   "o": [
+    "software that creates tests which are scored automatically",
+    "the study of test questions to see how well each one performed",
+    "the use of computers to set, take and score tests",
+    "the duty to keep learners' personal information safe and private"
+   ],
+   "a": 0,
+   "s": "an online quiz tool: software that creates tests which are scored automatically. The other options describe data protection in school records, item analysis, computer based assessment.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a massive open online course.",
+   "o": [
+    "the practice of protecting learners from harm and misuse while online",
+    "a free online course open to unlimited participants",
+    "the worldwide network of connected computers that share information",
+    "the system of linked pages and resources accessed over the internet"
+   ],
+   "a": 1,
+   "s": "a massive open online course: a free online course open to unlimited participants. The other options describe the world wide web, the internet, digital safety for learners.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "bandwidth, as used in engineering drawing, means",
+   "o": [
+    "the worldwide network of connected computers that share information",
+    "the service that finds web pages matching a user's query",
+    "the amount of data a connection can carry in a given time",
+    "a site that provides instructional content and activities"
+   ],
+   "a": 2,
+   "s": "bandwidth: the amount of data a connection can carry in a given time. The other options describe a learning website, a search engine, the internet.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a massive open online course?",
+   "o": [
+    "the amount of data a connection can carry in a given time",
+    "the practice of protecting learners from harm and misuse while online",
+    "a free online course open to unlimited participants",
+    "the worldwide network of connected computers that share information"
+   ],
+   "a": 2,
+   "s": "a massive open online course: a free online course open to unlimited participants. The other options describe bandwidth, the internet, digital safety for learners.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains screen capture.",
+   "o": [
+    "the structure in which a picture, sound or video file is stored",
+    "the creation of material that combines text, sound, pictures and video",
+    "the recording of what happens on a computer screen for demonstration",
+    "material stored and used in electronic form for teaching"
+   ],
+   "a": 2,
+   "s": "screen capture: the recording of what happens on a computer screen for demonstration. The other options describe digital content, multimedia authoring, file format for media.",
+   "t": "Digital content and multimedia authoring",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Internet and web resources for learning, the world wide web refers to",
+   "o": [
+    "the service that finds web pages matching a user's query",
+    "the system of linked pages and resources accessed over the internet",
+    "the practice of protecting learners from harm and misuse while online",
+    "a free online course open to unlimited participants"
+   ],
+   "a": 1,
+   "s": "the world wide web: the system of linked pages and resources accessed over the internet. The other options describe a search engine, a massive open online course, digital safety for learners.",
+   "t": "Internet and web resources for learning",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes system software?",
+   "o": [
+    "the programs that run and manage the computer itself, such as the operating system",
+    "the room equipped with computers for teaching and practice",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "equipment such as a monitor or printer that presents the results of processing"
+   ],
+   "a": 0,
+   "s": "system software: the programs that run and manage the computer itself, such as the operating system. The other options describe a computer laboratory in a school, an output device, an input device.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains an input device.",
+   "o": [
+    "the programs and instructions that tell the hardware what to do",
+    "programs written to carry out specific user tasks such as word processing",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "equipment such as a monitor or printer that presents the results of processing"
+   ],
+   "a": 2,
+   "s": "an input device: equipment such as a keyboard or mouse used to put data into a computer. The other options describe computer software, application software, an output device.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes computer software?",
+   "o": [
+    "the room equipped with computers for teaching and practice",
+    "the physical parts of a computer system",
+    "the programs that run and manage the computer itself, such as the operating system",
+    "the programs and instructions that tell the hardware what to do"
+   ],
+   "a": 3,
+   "s": "computer software: the programs and instructions that tell the hardware what to do. The other options describe computer hardware, system software, a computer laboratory in a school.",
+   "t": "Computer hardware and software in schools",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes teacher ICT competence?",
+   "o": [
+    "the habit of caring for and repairing equipment so that it keeps working",
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the level of skill teachers have in using technology for teaching"
+   ],
+   "a": 3,
+   "s": "teacher ICT competence: the level of skill teachers have in using technology for teaching. The other options describe the electricity challenge, the funding challenge, maintenance culture.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "teacher ICT competence is best described as",
+   "o": [
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the protection of equipment from theft and damage",
+    "the level of skill teachers have in using technology for teaching"
+   ],
+   "a": 3,
+   "s": "teacher ICT competence: the level of skill teachers have in using technology for teaching. The other options describe security of ICT facilities, the funding challenge, curriculum alignment with ICT.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines an interactive lesson.",
+   "o": [
+    "the creation of material that combines text, sound, pictures and video",
+    "the design of material so that learners with disabilities can use it",
+    "material stored and used in electronic form for teaching",
+    "a lesson in which the learner's choices affect what happens next"
+   ],
+   "a": 3,
+   "s": "an interactive lesson: a lesson in which the learner's choices affect what happens next. The other options describe multimedia authoring, accessibility of digital content, digital content.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a learning website.",
+   "o": [
+    "the service that finds web pages matching a user's query",
+    "the amount of data a connection can carry in a given time",
+    "a site that provides instructional content and activities",
+    "the worldwide network of connected computers that share information"
+   ],
+   "a": 2,
+   "s": "a learning website: a site that provides instructional content and activities. The other options describe the internet, a search engine, bandwidth.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains system software.",
+   "o": [
+    "the room equipped with computers for teaching and practice",
+    "the programs and instructions that tell the hardware what to do",
+    "programs written to carry out specific user tasks such as word processing",
+    "the programs that run and manage the computer itself, such as the operating system"
+   ],
+   "a": 3,
+   "s": "system software: the programs that run and manage the computer itself, such as the operating system. The other options describe computer software, application software, a computer laboratory in a school.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Internet and web resources for learning, the internet refers to",
+   "o": [
+    "the worldwide network of connected computers that share information",
+    "the practice of protecting learners from harm and misuse while online",
+    "the service that finds web pages matching a user's query",
+    "the system of linked pages and resources accessed over the internet"
+   ],
+   "a": 0,
+   "s": "the internet: the worldwide network of connected computers that share information. The other options describe digital safety for learners, a search engine, the world wide web.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "multimedia authoring, as used in engineering drawing, means",
+   "o": [
+    "material stored and used in electronic form for teaching",
+    "the structure in which a picture, sound or video file is stored",
+    "the creation of material that combines text, sound, pictures and video",
+    "the design of material so that learners with disabilities can use it"
+   ],
+   "a": 2,
+   "s": "multimedia authoring: the creation of material that combines text, sound, pictures and video. The other options describe accessibility of digital content, digital content, file format for media.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "open educational resources, as used in engineering drawing, means",
+   "o": [
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "the ability to use digital devices and information confidently and critically",
+    "its use in teaching, assessment, records, communication and school administration",
+    "freely available teaching and learning materials that may be reused and adapted"
+   ],
+   "a": 3,
+   "s": "open educational resources: freely available teaching and learning materials that may be reused and adapted. The other options describe the scope of ICT in education, ICT in education, digital literacy.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "a school management information system, as used in engineering drawing, means",
+   "o": [
+    "the study of test questions to see how well each one performed",
+    "the software that keeps student, staff and school records together",
+    "the immediate response a system gives to a learner's answer",
+    "the duty to keep learners' personal information safe and private"
+   ],
+   "a": 1,
+   "s": "a school management information system: the software that keeps student, staff and school records together. The other options describe data protection in school records, automated feedback, item analysis.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "file format for media, as used in engineering drawing, means",
+   "o": [
+    "the recording of what happens on a computer screen for demonstration",
+    "a lesson in which the learner's choices affect what happens next",
+    "the design of material so that learners with disabilities can use it",
+    "the structure in which a picture, sound or video file is stored"
+   ],
+   "a": 3,
+   "s": "file format for media: the structure in which a picture, sound or video file is stored. The other options describe accessibility of digital content, an interactive lesson, screen capture.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Challenges of ICT integration in Nigerian schools, the digital divide refers to",
+   "o": [
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the protection of equipment from theft and damage",
+    "the gap between those who have access to technology and those who do not",
+    "the shortage of money to buy, maintain and replace ICT facilities"
+   ],
+   "a": 2,
+   "s": "the digital divide: the gap between those who have access to technology and those who do not. The other options describe security of ICT facilities, the funding challenge, curriculum alignment with ICT.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "digital safety for learners is best described as",
+   "o": [
+    "a site that provides instructional content and activities",
+    "the practice of protecting learners from harm and misuse while online",
+    "the worldwide network of connected computers that share information",
+    "the amount of data a connection can carry in a given time"
+   ],
+   "a": 1,
+   "s": "digital safety for learners: the practice of protecting learners from harm and misuse while online. The other options describe a learning website, bandwidth, the internet.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "the funding challenge, as used in engineering drawing, means",
+   "o": [
+    "the habit of caring for and repairing equipment so that it keeps working",
+    "the protection of equipment from theft and damage",
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the shortage of money to buy, maintain and replace ICT facilities"
+   ],
+   "a": 3,
+   "s": "the funding challenge: the shortage of money to buy, maintain and replace ICT facilities. The other options describe security of ICT facilities, curriculum alignment with ICT, maintenance culture.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of ICT tools for assessment and record keeping, automated feedback refers to",
+   "o": [
+    "the immediate response a system gives to a learner's answer",
+    "the study of test questions to see how well each one performed",
+    "the duty to keep learners' personal information safe and private",
+    "the software that keeps student, staff and school records together"
+   ],
+   "a": 0,
+   "s": "automated feedback: the immediate response a system gives to a learner's answer. The other options describe data protection in school records, item analysis, a school management information system.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of ICT in education, information and communication technology refers to",
+   "o": [
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "learning carried out through electronic media and networks",
+    "freely available teaching and learning materials that may be reused and adapted",
+    "the technologies used to create, store, process and exchange information"
+   ],
+   "a": 3,
+   "s": "information and communication technology: the technologies used to create, store, process and exchange information. The other options describe open educational resources, e-learning, ICT in education.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "maintenance culture, as used in engineering drawing, means",
+   "o": [
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the protection of equipment from theft and damage",
+    "the habit of caring for and repairing equipment so that it keeps working",
+    "the shortage of money to buy, maintain and replace ICT facilities"
+   ],
+   "a": 2,
+   "s": "maintenance culture: the habit of caring for and repairing equipment so that it keeps working. The other options describe security of ICT facilities, the funding challenge, the electricity challenge.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a presentation tool.",
+   "o": [
+    "software used to prepare and show slides to a class",
+    "a lesson in which the learner's choices affect what happens next",
+    "the structure in which a picture, sound or video file is stored",
+    "the creation of material that combines text, sound, pictures and video"
+   ],
+   "a": 0,
+   "s": "a presentation tool: software used to prepare and show slides to a class. The other options describe an interactive lesson, file format for media, multimedia authoring.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "automated feedback is best described as",
+   "o": [
+    "the duty to keep learners' personal information safe and private",
+    "the software that keeps student, staff and school records together",
+    "the immediate response a system gives to a learner's answer",
+    "the software used to store, calculate and present learners' results"
+   ],
+   "a": 2,
+   "s": "automated feedback: the immediate response a system gives to a learner's answer. The other options describe a school management information system, a spreadsheet for records, data protection in school records.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the world wide web.",
+   "o": [
+    "a free online course open to unlimited participants",
+    "the worldwide network of connected computers that share information",
+    "the system of linked pages and resources accessed over the internet",
+    "the service that finds web pages matching a user's query"
+   ],
+   "a": 2,
+   "s": "the world wide web: the system of linked pages and resources accessed over the internet. The other options describe a massive open online course, the internet, a search engine.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains bandwidth.",
+   "o": [
+    "the system of linked pages and resources accessed over the internet",
+    "a free online course open to unlimited participants",
+    "a site that provides instructional content and activities",
+    "the amount of data a connection can carry in a given time"
+   ],
+   "a": 3,
+   "s": "bandwidth: the amount of data a connection can carry in a given time. The other options describe a learning website, the world wide web, a massive open online course.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the electricity challenge.",
+   "o": [
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the unreliable power supply that prevents regular use of ICT equipment",
+    "the protection of equipment from theft and damage"
+   ],
+   "a": 2,
+   "s": "the electricity challenge: the unreliable power supply that prevents regular use of ICT equipment. The other options describe curriculum alignment with ICT, security of ICT facilities, the funding challenge.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes multimedia authoring?",
+   "o": [
+    "the creation of material that combines text, sound, pictures and video",
+    "software used to prepare and show slides to a class",
+    "the structure in which a picture, sound or video file is stored",
+    "material stored and used in electronic form for teaching"
+   ],
+   "a": 0,
+   "s": "multimedia authoring: the creation of material that combines text, sound, pictures and video. The other options describe file format for media, digital content, a presentation tool.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains application software.",
+   "o": [
+    "programs written to carry out specific user tasks such as word processing",
+    "the programs and instructions that tell the hardware what to do",
+    "the physical parts of a computer system",
+    "equipment such as a monitor or printer that presents the results of processing"
+   ],
+   "a": 0,
+   "s": "application software: programs written to carry out specific user tasks such as word processing. The other options describe computer hardware, an output device, computer software.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the scope of ICT in education.",
+   "o": [
+    "its use in teaching, assessment, records, communication and school administration",
+    "freely available teaching and learning materials that may be reused and adapted",
+    "the ability to use digital devices and information confidently and critically",
+    "the technologies used to create, store, process and exchange information"
+   ],
+   "a": 0,
+   "s": "the scope of ICT in education: its use in teaching, assessment, records, communication and school administration. The other options describe open educational resources, digital literacy, information and communication technology.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of ICT in education, digital literacy refers to",
+   "o": [
+    "the ability to use digital devices and information confidently and critically",
+    "the technologies used to create, store, process and exchange information",
+    "learning carried out through electronic media and networks",
+    "the use of information and communication technologies to support teaching, learning and administration"
+   ],
+   "a": 0,
+   "s": "digital literacy: the ability to use digital devices and information confidently and critically. The other options describe ICT in education, e-learning, information and communication technology.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of ICT tools for assessment and record keeping, a school management information system refers to",
+   "o": [
+    "the immediate response a system gives to a learner's answer",
+    "the software that keeps student, staff and school records together",
+    "the duty to keep learners' personal information safe and private",
+    "the use of computers to set, take and score tests"
+   ],
+   "a": 1,
+   "s": "a school management information system: the software that keeps student, staff and school records together. The other options describe computer based assessment, automated feedback, data protection in school records.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "an interactive lesson is best described as",
+   "o": [
+    "the structure in which a picture, sound or video file is stored",
+    "the creation of material that combines text, sound, pictures and video",
+    "a lesson in which the learner's choices affect what happens next",
+    "the recording of what happens on a computer screen for demonstration"
+   ],
+   "a": 2,
+   "s": "an interactive lesson: a lesson in which the learner's choices affect what happens next. The other options describe screen capture, multimedia authoring, file format for media.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines accessibility of digital content.",
+   "o": [
+    "material stored and used in electronic form for teaching",
+    "the design of material so that learners with disabilities can use it",
+    "a lesson in which the learner's choices affect what happens next",
+    "the creation of material that combines text, sound, pictures and video"
+   ],
+   "a": 1,
+   "s": "accessibility of digital content: the design of material so that learners with disabilities can use it. The other options describe multimedia authoring, an interactive lesson, digital content.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines bandwidth.",
+   "o": [
+    "the practice of protecting learners from harm and misuse while online",
+    "the worldwide network of connected computers that share information",
+    "the amount of data a connection can carry in a given time",
+    "a free online course open to unlimited participants"
+   ],
+   "a": 2,
+   "s": "bandwidth: the amount of data a connection can carry in a given time. The other options describe the internet, a massive open online course, digital safety for learners.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of ICT tools for assessment and record keeping, computer based assessment refers to",
+   "o": [
+    "the study of test questions to see how well each one performed",
+    "the use of computers to set, take and score tests",
+    "the immediate response a system gives to a learner's answer",
+    "software that creates tests which are scored automatically"
+   ],
+   "a": 1,
+   "s": "computer based assessment: the use of computers to set, take and score tests. The other options describe automated feedback, item analysis, an online quiz tool.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a learning management system.",
+   "o": [
+    "the software platform that delivers, tracks and manages online courses",
+    "its use in teaching, assessment, records, communication and school administration",
+    "the technologies used to create, store, process and exchange information",
+    "freely available teaching and learning materials that may be reused and adapted"
+   ],
+   "a": 0,
+   "s": "a learning management system: the software platform that delivers, tracks and manages online courses. The other options describe information and communication technology, the scope of ICT in education, open educational resources.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "ICT in education, as used in engineering drawing, means",
+   "o": [
+    "freely available teaching and learning materials that may be reused and adapted",
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "its use in teaching, assessment, records, communication and school administration",
+    "the technologies used to create, store, process and exchange information"
+   ],
+   "a": 1,
+   "s": "ICT in education: the use of information and communication technologies to support teaching, learning and administration. The other options describe information and communication technology, open educational resources, the scope of ICT in education.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Computer hardware and software in schools, an output device refers to",
+   "o": [
+    "equipment such as a monitor or printer that presents the results of processing",
+    "equipment such as a keyboard or mouse used to put data into a computer",
+    "programs written to carry out specific user tasks such as word processing",
+    "the physical parts of a computer system"
+   ],
+   "a": 0,
+   "s": "an output device: equipment such as a monitor or printer that presents the results of processing. The other options describe computer hardware, application software, an input device.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "the digital divide, as used in engineering drawing, means",
+   "o": [
+    "the shortage of money to buy, maintain and replace ICT facilities",
+    "the fitting of technology use to the official curriculum and examination needs",
+    "the gap between those who have access to technology and those who do not",
+    "the level of skill teachers have in using technology for teaching"
+   ],
+   "a": 2,
+   "s": "the digital divide: the gap between those who have access to technology and those who do not. The other options describe the funding challenge, teacher ICT competence, curriculum alignment with ICT.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the world wide web?",
+   "o": [
+    "the worldwide network of connected computers that share information",
+    "the practice of protecting learners from harm and misuse while online",
+    "the system of linked pages and resources accessed over the internet",
+    "the service that finds web pages matching a user's query"
+   ],
+   "a": 2,
+   "s": "the world wide web: the system of linked pages and resources accessed over the internet. The other options describe the internet, digital safety for learners, a search engine.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes digital safety for learners?",
+   "o": [
+    "the practice of protecting learners from harm and misuse while online",
+    "a site that provides instructional content and activities",
+    "the worldwide network of connected computers that share information",
+    "a free online course open to unlimited participants"
+   ],
+   "a": 0,
+   "s": "digital safety for learners: the practice of protecting learners from harm and misuse while online. The other options describe a learning website, the internet, a massive open online course.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines digital literacy.",
+   "o": [
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "learning carried out through electronic media and networks",
+    "the ability to use digital devices and information confidently and critically",
+    "freely available teaching and learning materials that may be reused and adapted"
+   ],
+   "a": 2,
+   "s": "digital literacy: the ability to use digital devices and information confidently and critically. The other options describe ICT in education, e-learning, open educational resources.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines e-learning.",
+   "o": [
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "learning carried out through electronic media and networks",
+    "the technologies used to create, store, process and exchange information",
+    "its use in teaching, assessment, records, communication and school administration"
+   ],
+   "a": 1,
+   "s": "e-learning: learning carried out through electronic media and networks. The other options describe information and communication technology, the scope of ICT in education, ICT in education.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "e-learning is best described as",
+   "o": [
+    "the ability to use digital devices and information confidently and critically",
+    "its use in teaching, assessment, records, communication and school administration",
+    "learning carried out through electronic media and networks",
+    "the software platform that delivers, tracks and manages online courses"
+   ],
+   "a": 2,
+   "s": "e-learning: learning carried out through electronic media and networks. The other options describe digital literacy, the scope of ICT in education, a learning management system.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "a learning website, as used in engineering drawing, means",
+   "o": [
+    "the practice of protecting learners from harm and misuse while online",
+    "a site that provides instructional content and activities",
+    "the service that finds web pages matching a user's query",
+    "a free online course open to unlimited participants"
+   ],
+   "a": 1,
+   "s": "a learning website: a site that provides instructional content and activities. The other options describe a massive open online course, digital safety for learners, a search engine.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Digital content and multimedia authoring, file format for media refers to",
+   "o": [
+    "the recording of what happens on a computer screen for demonstration",
+    "the creation of material that combines text, sound, pictures and video",
+    "the structure in which a picture, sound or video file is stored",
+    "a lesson in which the learner's choices affect what happens next"
+   ],
+   "a": 2,
+   "s": "file format for media: the structure in which a picture, sound or video file is stored. The other options describe screen capture, an interactive lesson, multimedia authoring.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes digital literacy?",
+   "o": [
+    "freely available teaching and learning materials that may be reused and adapted",
+    "the use of information and communication technologies to support teaching, learning and administration",
+    "the ability to use digital devices and information confidently and critically",
+    "the software platform that delivers, tracks and manages online courses"
+   ],
+   "a": 2,
+   "s": "digital literacy: the ability to use digital devices and information confidently and critically. The other options describe a learning management system, open educational resources, ICT in education.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a free online course open to unlimited participants?",
+   "o": [
+    "a learning website",
+    "the world wide web",
+    "digital safety for learners",
+    "a massive open online course"
+   ],
+   "a": 3,
+   "s": "a massive open online course: a free online course open to unlimited participants.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "“the programs that run and manage the computer itself, such as the operating system” is the definition of",
+   "o": [
+    "a computer laboratory in a school",
+    "computer software",
+    "an output device",
+    "system software"
+   ],
+   "a": 3,
+   "s": "system software: the programs that run and manage the computer itself, such as the operating system.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "“the design of material so that learners with disabilities can use it” is the definition of",
+   "o": [
+    "multimedia authoring",
+    "accessibility of digital content",
+    "a presentation tool",
+    "file format for media"
+   ],
+   "a": 1,
+   "s": "accessibility of digital content: the design of material so that learners with disabilities can use it.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "“the room equipped with computers for teaching and practice” is the definition of",
+   "o": [
+    "computer hardware",
+    "computer software",
+    "a computer laboratory in a school",
+    "application software"
+   ],
+   "a": 2,
+   "s": "a computer laboratory in a school: the room equipped with computers for teaching and practice.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "“a free online course open to unlimited participants” is the definition of",
+   "o": [
+    "a learning website",
+    "digital safety for learners",
+    "the internet",
+    "a massive open online course"
+   ],
+   "a": 3,
+   "s": "a massive open online course: a free online course open to unlimited participants.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the immediate response a system gives to a learner's answer.",
+   "o": [
+    "item analysis",
+    "computer based assessment",
+    "automated feedback",
+    "an online quiz tool"
+   ],
+   "a": 2,
+   "s": "automated feedback: the immediate response a system gives to a learner's answer.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the practice of protecting learners from harm and misuse while online”",
+   "o": [
+    "a massive open online course",
+    "digital safety for learners",
+    "a search engine",
+    "the world wide web"
+   ],
+   "a": 1,
+   "s": "digital safety for learners: the practice of protecting learners from harm and misuse while online.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a lesson in which the learner's choices affect what happens next”",
+   "o": [
+    "multimedia authoring",
+    "digital content",
+    "an interactive lesson",
+    "accessibility of digital content"
+   ],
+   "a": 2,
+   "s": "an interactive lesson: a lesson in which the learner's choices affect what happens next.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the software platform that delivers, tracks and manages online courses?",
+   "o": [
+    "ICT in education",
+    "a learning management system",
+    "information and communication technology",
+    "open educational resources"
+   ],
+   "a": 1,
+   "s": "a learning management system: the software platform that delivers, tracks and manages online courses.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as software that creates tests which are scored automatically.",
+   "o": [
+    "an online quiz tool",
+    "data protection in school records",
+    "item analysis",
+    "automated feedback"
+   ],
+   "a": 0,
+   "s": "an online quiz tool: software that creates tests which are scored automatically.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "“equipment such as a keyboard or mouse used to put data into a computer” is the definition of",
+   "o": [
+    "a computer laboratory in a school",
+    "computer hardware",
+    "system software",
+    "an input device"
+   ],
+   "a": 3,
+   "s": "an input device: equipment such as a keyboard or mouse used to put data into a computer.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “material stored and used in electronic form for teaching”",
+   "o": [
+    "a presentation tool",
+    "an interactive lesson",
+    "digital content",
+    "file format for media"
+   ],
+   "a": 2,
+   "s": "digital content: material stored and used in electronic form for teaching.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the practice of protecting learners from harm and misuse while online” describes which of the following?",
+   "o": [
+    "bandwidth",
+    "the internet",
+    "digital safety for learners",
+    "a learning website"
+   ],
+   "a": 2,
+   "s": "digital safety for learners: the practice of protecting learners from harm and misuse while online.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the use of information and communication technologies to support teaching, learning and administration” describes which of the following?",
+   "o": [
+    "ICT in education",
+    "digital literacy",
+    "the scope of ICT in education",
+    "open educational resources"
+   ],
+   "a": 0,
+   "s": "ICT in education: the use of information and communication technologies to support teaching, learning and administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “software used to prepare and show slides to a class” describes which of the following?",
+   "o": [
+    "file format for media",
+    "digital content",
+    "screen capture",
+    "a presentation tool"
+   ],
+   "a": 3,
+   "s": "a presentation tool: software used to prepare and show slides to a class.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “software used to prepare and show slides to a class”",
+   "o": [
+    "file format for media",
+    "a presentation tool",
+    "an interactive lesson",
+    "multimedia authoring"
+   ],
+   "a": 1,
+   "s": "a presentation tool: software used to prepare and show slides to a class.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a site that provides instructional content and activities?",
+   "o": [
+    "digital safety for learners",
+    "a search engine",
+    "the world wide web",
+    "a learning website"
+   ],
+   "a": 3,
+   "s": "a learning website: a site that provides instructional content and activities.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a lesson in which the learner's choices affect what happens next?",
+   "o": [
+    "an interactive lesson",
+    "screen capture",
+    "accessibility of digital content",
+    "file format for media"
+   ],
+   "a": 0,
+   "s": "an interactive lesson: a lesson in which the learner's choices affect what happens next.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the unreliable power supply that prevents regular use of ICT equipment” describes which of the following?",
+   "o": [
+    "curriculum alignment with ICT",
+    "teacher ICT competence",
+    "the electricity challenge",
+    "the funding challenge"
+   ],
+   "a": 2,
+   "s": "the electricity challenge: the unreliable power supply that prevents regular use of ICT equipment.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the room equipped with computers for teaching and practice.",
+   "o": [
+    "an input device",
+    "application software",
+    "computer hardware",
+    "a computer laboratory in a school"
+   ],
+   "a": 3,
+   "s": "a computer laboratory in a school: the room equipped with computers for teaching and practice.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as material stored and used in electronic form for teaching.",
+   "o": [
+    "file format for media",
+    "digital content",
+    "an interactive lesson",
+    "screen capture"
+   ],
+   "a": 1,
+   "s": "digital content: material stored and used in electronic form for teaching.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the duty to keep learners' personal information safe and private”",
+   "o": [
+    "data protection in school records",
+    "a school management information system",
+    "computer based assessment",
+    "automated feedback"
+   ],
+   "a": 0,
+   "s": "data protection in school records: the duty to keep learners' personal information safe and private.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the system of linked pages and resources accessed over the internet” describes which of the following?",
+   "o": [
+    "the internet",
+    "digital safety for learners",
+    "a search engine",
+    "the world wide web"
+   ],
+   "a": 3,
+   "s": "the world wide web: the system of linked pages and resources accessed over the internet.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as freely available teaching and learning materials that may be reused and adapted.",
+   "o": [
+    "ICT in education",
+    "open educational resources",
+    "e-learning",
+    "the scope of ICT in education"
+   ],
+   "a": 1,
+   "s": "open educational resources: freely available teaching and learning materials that may be reused and adapted.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "“the practice of protecting learners from harm and misuse while online” is the definition of",
+   "o": [
+    "bandwidth",
+    "digital safety for learners",
+    "the internet",
+    "a learning website"
+   ],
+   "a": 1,
+   "s": "digital safety for learners: the practice of protecting learners from harm and misuse while online.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "“the protection of equipment from theft and damage” is the definition of",
+   "o": [
+    "teacher ICT competence",
+    "maintenance culture",
+    "security of ICT facilities",
+    "the digital divide"
+   ],
+   "a": 2,
+   "s": "security of ICT facilities: the protection of equipment from theft and damage.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the physical parts of a computer system.",
+   "o": [
+    "application software",
+    "an input device",
+    "computer hardware",
+    "an output device"
+   ],
+   "a": 2,
+   "s": "computer hardware: the physical parts of a computer system.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the duty to keep learners' personal information safe and private” describes which of the following?",
+   "o": [
+    "a spreadsheet for records",
+    "data protection in school records",
+    "a school management information system",
+    "an online quiz tool"
+   ],
+   "a": 1,
+   "s": "data protection in school records: the duty to keep learners' personal information safe and private.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "“the amount of data a connection can carry in a given time” is the definition of",
+   "o": [
+    "the internet",
+    "bandwidth",
+    "the world wide web",
+    "a massive open online course"
+   ],
+   "a": 1,
+   "s": "bandwidth: the amount of data a connection can carry in a given time.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the creation of material that combines text, sound, pictures and video”",
+   "o": [
+    "accessibility of digital content",
+    "file format for media",
+    "a presentation tool",
+    "multimedia authoring"
+   ],
+   "a": 3,
+   "s": "multimedia authoring: the creation of material that combines text, sound, pictures and video.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the immediate response a system gives to a learner's answer?",
+   "o": [
+    "automated feedback",
+    "computer based assessment",
+    "item analysis",
+    "a spreadsheet for records"
+   ],
+   "a": 0,
+   "s": "automated feedback: the immediate response a system gives to a learner's answer.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the physical parts of a computer system” describes which of the following?",
+   "o": [
+    "application software",
+    "computer software",
+    "computer hardware",
+    "a computer laboratory in a school"
+   ],
+   "a": 2,
+   "s": "computer hardware: the physical parts of a computer system.",
+   "t": "Computer hardware and software in schools",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the worldwide network of connected computers that share information?",
+   "o": [
+    "a learning website",
+    "the internet",
+    "the world wide web",
+    "a search engine"
+   ],
+   "a": 1,
+   "s": "the internet: the worldwide network of connected computers that share information.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "“software used to prepare and show slides to a class” is the definition of",
+   "o": [
+    "digital content",
+    "multimedia authoring",
+    "accessibility of digital content",
+    "a presentation tool"
+   ],
+   "a": 3,
+   "s": "a presentation tool: software used to prepare and show slides to a class.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “learning carried out through electronic media and networks” describes which of the following?",
+   "o": [
+    "ICT in education",
+    "a learning management system",
+    "e-learning",
+    "the scope of ICT in education"
+   ],
+   "a": 2,
+   "s": "e-learning: learning carried out through electronic media and networks.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the design of material so that learners with disabilities can use it?",
+   "o": [
+    "a presentation tool",
+    "multimedia authoring",
+    "an interactive lesson",
+    "accessibility of digital content"
+   ],
+   "a": 3,
+   "s": "accessibility of digital content: the design of material so that learners with disabilities can use it.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the practice of protecting learners from harm and misuse while online?",
+   "o": [
+    "a learning website",
+    "the world wide web",
+    "digital safety for learners",
+    "the internet"
+   ],
+   "a": 2,
+   "s": "digital safety for learners: the practice of protecting learners from harm and misuse while online.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the level of skill teachers have in using technology for teaching” describes which of the following?",
+   "o": [
+    "security of ICT facilities",
+    "teacher ICT competence",
+    "the electricity challenge",
+    "the funding challenge"
+   ],
+   "a": 1,
+   "s": "teacher ICT competence: the level of skill teachers have in using technology for teaching.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the worldwide network of connected computers that share information”",
+   "o": [
+    "the internet",
+    "the world wide web",
+    "a massive open online course",
+    "a learning website"
+   ],
+   "a": 0,
+   "s": "the internet: the worldwide network of connected computers that share information.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the use of information and communication technologies to support teaching, learning and administration?",
+   "o": [
+    "information and communication technology",
+    "open educational resources",
+    "the scope of ICT in education",
+    "ICT in education"
+   ],
+   "a": 3,
+   "s": "ICT in education: the use of information and communication technologies to support teaching, learning and administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a lesson in which the learner's choices affect what happens next.",
+   "o": [
+    "digital content",
+    "an interactive lesson",
+    "a presentation tool",
+    "accessibility of digital content"
+   ],
+   "a": 1,
+   "s": "an interactive lesson: a lesson in which the learner's choices affect what happens next.",
+   "t": "Digital content and multimedia authoring",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the amount of data a connection can carry in a given time?",
+   "o": [
+    "bandwidth",
+    "a massive open online course",
+    "digital safety for learners",
+    "a learning website"
+   ],
+   "a": 0,
+   "s": "bandwidth: the amount of data a connection can carry in a given time.",
+   "t": "Internet and web resources for learning",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “freely available teaching and learning materials that may be reused and adapted” describes which of the following?",
+   "o": [
+    "open educational resources",
+    "the scope of ICT in education",
+    "digital literacy",
+    "information and communication technology"
+   ],
+   "a": 0,
+   "s": "open educational resources: freely available teaching and learning materials that may be reused and adapted.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a site that provides instructional content and activities.",
+   "o": [
+    "a learning website",
+    "bandwidth",
+    "a search engine",
+    "digital safety for learners"
+   ],
+   "a": 0,
+   "s": "a learning website: a site that provides instructional content and activities.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the fitting of technology use to the official curriculum and examination needs?",
+   "o": [
+    "maintenance culture",
+    "curriculum alignment with ICT",
+    "security of ICT facilities",
+    "the electricity challenge"
+   ],
+   "a": 1,
+   "s": "curriculum alignment with ICT: the fitting of technology use to the official curriculum and examination needs.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the technologies used to create, store, process and exchange information?",
+   "o": [
+    "a learning management system",
+    "ICT in education",
+    "information and communication technology",
+    "open educational resources"
+   ],
+   "a": 2,
+   "s": "information and communication technology: the technologies used to create, store, process and exchange information.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means software used to prepare and show slides to a class?",
+   "o": [
+    "digital content",
+    "multimedia authoring",
+    "a presentation tool",
+    "file format for media"
+   ],
+   "a": 2,
+   "s": "a presentation tool: software used to prepare and show slides to a class.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the room equipped with computers for teaching and practice?",
+   "o": [
+    "an input device",
+    "computer hardware",
+    "computer software",
+    "a computer laboratory in a school"
+   ],
+   "a": 3,
+   "s": "a computer laboratory in a school: the room equipped with computers for teaching and practice.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "“programs written to carry out specific user tasks such as word processing” is the definition of",
+   "o": [
+    "application software",
+    "an output device",
+    "system software",
+    "a computer laboratory in a school"
+   ],
+   "a": 0,
+   "s": "application software: programs written to carry out specific user tasks such as word processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the creation of material that combines text, sound, pictures and video?",
+   "o": [
+    "file format for media",
+    "multimedia authoring",
+    "screen capture",
+    "an interactive lesson"
+   ],
+   "a": 1,
+   "s": "multimedia authoring: the creation of material that combines text, sound, pictures and video.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as software used to prepare and show slides to a class.",
+   "o": [
+    "file format for media",
+    "multimedia authoring",
+    "accessibility of digital content",
+    "a presentation tool"
+   ],
+   "a": 3,
+   "s": "a presentation tool: software used to prepare and show slides to a class.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the recording of what happens on a computer screen for demonstration” describes which of the following?",
+   "o": [
+    "multimedia authoring",
+    "accessibility of digital content",
+    "digital content",
+    "screen capture"
+   ],
+   "a": 3,
+   "s": "screen capture: the recording of what happens on a computer screen for demonstration.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as equipment such as a keyboard or mouse used to put data into a computer.",
+   "o": [
+    "an input device",
+    "an output device",
+    "a computer laboratory in a school",
+    "computer software"
+   ],
+   "a": 0,
+   "s": "an input device: equipment such as a keyboard or mouse used to put data into a computer.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "“the ability to use digital devices and information confidently and critically” is the definition of",
+   "o": [
+    "a learning management system",
+    "the scope of ICT in education",
+    "digital literacy",
+    "e-learning"
+   ],
+   "a": 2,
+   "s": "digital literacy: the ability to use digital devices and information confidently and critically.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “learning carried out through electronic media and networks”",
+   "o": [
+    "digital literacy",
+    "ICT in education",
+    "information and communication technology",
+    "e-learning"
+   ],
+   "a": 3,
+   "s": "e-learning: learning carried out through electronic media and networks.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "“the creation of material that combines text, sound, pictures and video” is the definition of",
+   "o": [
+    "screen capture",
+    "a presentation tool",
+    "multimedia authoring",
+    "an interactive lesson"
+   ],
+   "a": 2,
+   "s": "multimedia authoring: the creation of material that combines text, sound, pictures and video.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “freely available teaching and learning materials that may be reused and adapted”",
+   "o": [
+    "digital literacy",
+    "information and communication technology",
+    "a learning management system",
+    "open educational resources"
+   ],
+   "a": 3,
+   "s": "open educational resources: freely available teaching and learning materials that may be reused and adapted.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "“software that creates tests which are scored automatically” is the definition of",
+   "o": [
+    "item analysis",
+    "an online quiz tool",
+    "a school management information system",
+    "automated feedback"
+   ],
+   "a": 1,
+   "s": "an online quiz tool: software that creates tests which are scored automatically.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the programs and instructions that tell the hardware what to do?",
+   "o": [
+    "a computer laboratory in a school",
+    "an output device",
+    "computer software",
+    "application software"
+   ],
+   "a": 2,
+   "s": "computer software: the programs and instructions that tell the hardware what to do.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the shortage of money to buy, maintain and replace ICT facilities.",
+   "o": [
+    "the electricity challenge",
+    "the funding challenge",
+    "curriculum alignment with ICT",
+    "security of ICT facilities"
+   ],
+   "a": 1,
+   "s": "the funding challenge: the shortage of money to buy, maintain and replace ICT facilities.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the service that finds web pages matching a user's query”",
+   "o": [
+    "a search engine",
+    "the internet",
+    "the world wide web",
+    "bandwidth"
+   ],
+   "a": 0,
+   "s": "a search engine: the service that finds web pages matching a user's query.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "“the study of test questions to see how well each one performed” is the definition of",
+   "o": [
+    "item analysis",
+    "computer based assessment",
+    "a school management information system",
+    "a spreadsheet for records"
+   ],
+   "a": 0,
+   "s": "item analysis: the study of test questions to see how well each one performed.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the programs that run and manage the computer itself, such as the operating system.",
+   "o": [
+    "an output device",
+    "an input device",
+    "computer hardware",
+    "system software"
+   ],
+   "a": 3,
+   "s": "system software: the programs that run and manage the computer itself, such as the operating system.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means equipment such as a monitor or printer that presents the results of processing?",
+   "o": [
+    "an output device",
+    "application software",
+    "computer software",
+    "system software"
+   ],
+   "a": 0,
+   "s": "an output device: equipment such as a monitor or printer that presents the results of processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "“learning carried out through electronic media and networks” is the definition of",
+   "o": [
+    "information and communication technology",
+    "the scope of ICT in education",
+    "open educational resources",
+    "e-learning"
+   ],
+   "a": 3,
+   "s": "e-learning: learning carried out through electronic media and networks.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means learning carried out through electronic media and networks?",
+   "o": [
+    "the scope of ICT in education",
+    "digital literacy",
+    "ICT in education",
+    "e-learning"
+   ],
+   "a": 3,
+   "s": "e-learning: learning carried out through electronic media and networks.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means programs written to carry out specific user tasks such as word processing?",
+   "o": [
+    "an input device",
+    "computer hardware",
+    "system software",
+    "application software"
+   ],
+   "a": 3,
+   "s": "application software: programs written to carry out specific user tasks such as word processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of information and communication technologies to support teaching, learning and administration”",
+   "o": [
+    "a learning management system",
+    "ICT in education",
+    "digital literacy",
+    "information and communication technology"
+   ],
+   "a": 1,
+   "s": "ICT in education: the use of information and communication technologies to support teaching, learning and administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of computers to set, take and score tests”",
+   "o": [
+    "a spreadsheet for records",
+    "computer based assessment",
+    "item analysis",
+    "an online quiz tool"
+   ],
+   "a": 1,
+   "s": "computer based assessment: the use of computers to set, take and score tests.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the service that finds web pages matching a user's query” describes which of the following?",
+   "o": [
+    "a learning website",
+    "a massive open online course",
+    "a search engine",
+    "bandwidth"
+   ],
+   "a": 2,
+   "s": "a search engine: the service that finds web pages matching a user's query.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “software that creates tests which are scored automatically” describes which of the following?",
+   "o": [
+    "item analysis",
+    "an online quiz tool",
+    "a spreadsheet for records",
+    "a school management information system"
+   ],
+   "a": 1,
+   "s": "an online quiz tool: software that creates tests which are scored automatically.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the software platform that delivers, tracks and manages online courses.",
+   "o": [
+    "a learning management system",
+    "digital literacy",
+    "the scope of ICT in education",
+    "ICT in education"
+   ],
+   "a": 0,
+   "s": "a learning management system: the software platform that delivers, tracks and manages online courses.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "“the programs and instructions that tell the hardware what to do” is the definition of",
+   "o": [
+    "a computer laboratory in a school",
+    "application software",
+    "system software",
+    "computer software"
+   ],
+   "a": 3,
+   "s": "computer software: the programs and instructions that tell the hardware what to do.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the programs and instructions that tell the hardware what to do.",
+   "o": [
+    "application software",
+    "an input device",
+    "computer software",
+    "computer hardware"
+   ],
+   "a": 2,
+   "s": "computer software: the programs and instructions that tell the hardware what to do.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the shortage of money to buy, maintain and replace ICT facilities”",
+   "o": [
+    "the electricity challenge",
+    "teacher ICT competence",
+    "the funding challenge",
+    "security of ICT facilities"
+   ],
+   "a": 2,
+   "s": "the funding challenge: the shortage of money to buy, maintain and replace ICT facilities.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the system of linked pages and resources accessed over the internet”",
+   "o": [
+    "the world wide web",
+    "a massive open online course",
+    "the internet",
+    "a learning website"
+   ],
+   "a": 0,
+   "s": "the world wide web: the system of linked pages and resources accessed over the internet.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the level of skill teachers have in using technology for teaching.",
+   "o": [
+    "the funding challenge",
+    "teacher ICT competence",
+    "curriculum alignment with ICT",
+    "the digital divide"
+   ],
+   "a": 1,
+   "s": "teacher ICT competence: the level of skill teachers have in using technology for teaching.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the system of linked pages and resources accessed over the internet.",
+   "o": [
+    "the internet",
+    "a learning website",
+    "a massive open online course",
+    "the world wide web"
+   ],
+   "a": 3,
+   "s": "the world wide web: the system of linked pages and resources accessed over the internet.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the technologies used to create, store, process and exchange information” describes which of the following?",
+   "o": [
+    "e-learning",
+    "information and communication technology",
+    "digital literacy",
+    "a learning management system"
+   ],
+   "a": 1,
+   "s": "information and communication technology: the technologies used to create, store, process and exchange information.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “programs written to carry out specific user tasks such as word processing” describes which of the following?",
+   "o": [
+    "application software",
+    "computer hardware",
+    "system software",
+    "an input device"
+   ],
+   "a": 0,
+   "s": "application software: programs written to carry out specific user tasks such as word processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the design of material so that learners with disabilities can use it” describes which of the following?",
+   "o": [
+    "an interactive lesson",
+    "multimedia authoring",
+    "accessibility of digital content",
+    "a presentation tool"
+   ],
+   "a": 2,
+   "s": "accessibility of digital content: the design of material so that learners with disabilities can use it.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the programs that run and manage the computer itself, such as the operating system” describes which of the following?",
+   "o": [
+    "an output device",
+    "system software",
+    "a computer laboratory in a school",
+    "computer software"
+   ],
+   "a": 1,
+   "s": "system software: the programs that run and manage the computer itself, such as the operating system.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the technologies used to create, store, process and exchange information”",
+   "o": [
+    "a learning management system",
+    "open educational resources",
+    "ICT in education",
+    "information and communication technology"
+   ],
+   "a": 3,
+   "s": "information and communication technology: the technologies used to create, store, process and exchange information.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the design of material so that learners with disabilities can use it.",
+   "o": [
+    "file format for media",
+    "accessibility of digital content",
+    "screen capture",
+    "a presentation tool"
+   ],
+   "a": 1,
+   "s": "accessibility of digital content: the design of material so that learners with disabilities can use it.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the physical parts of a computer system?",
+   "o": [
+    "computer software",
+    "system software",
+    "application software",
+    "computer hardware"
+   ],
+   "a": 3,
+   "s": "computer hardware: the physical parts of a computer system.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the practice of protecting learners from harm and misuse while online.",
+   "o": [
+    "a learning website",
+    "the world wide web",
+    "a massive open online course",
+    "digital safety for learners"
+   ],
+   "a": 3,
+   "s": "digital safety for learners: the practice of protecting learners from harm and misuse while online.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the structure in which a picture, sound or video file is stored?",
+   "o": [
+    "a presentation tool",
+    "screen capture",
+    "file format for media",
+    "multimedia authoring"
+   ],
+   "a": 2,
+   "s": "file format for media: the structure in which a picture, sound or video file is stored.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the shortage of money to buy, maintain and replace ICT facilities” describes which of the following?",
+   "o": [
+    "maintenance culture",
+    "the electricity challenge",
+    "the digital divide",
+    "the funding challenge"
+   ],
+   "a": 3,
+   "s": "the funding challenge: the shortage of money to buy, maintain and replace ICT facilities.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the gap between those who have access to technology and those who do not” describes which of the following?",
+   "o": [
+    "the funding challenge",
+    "maintenance culture",
+    "the digital divide",
+    "teacher ICT competence"
+   ],
+   "a": 2,
+   "s": "the digital divide: the gap between those who have access to technology and those who do not.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the worldwide network of connected computers that share information” describes which of the following?",
+   "o": [
+    "a learning website",
+    "the internet",
+    "bandwidth",
+    "a search engine"
+   ],
+   "a": 1,
+   "s": "the internet: the worldwide network of connected computers that share information.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "“the fitting of technology use to the official curriculum and examination needs” is the definition of",
+   "o": [
+    "the electricity challenge",
+    "maintenance culture",
+    "curriculum alignment with ICT",
+    "the digital divide"
+   ],
+   "a": 2,
+   "s": "curriculum alignment with ICT: the fitting of technology use to the official curriculum and examination needs.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the study of test questions to see how well each one performed” describes which of the following?",
+   "o": [
+    "item analysis",
+    "computer based assessment",
+    "an online quiz tool",
+    "a school management information system"
+   ],
+   "a": 0,
+   "s": "item analysis: the study of test questions to see how well each one performed.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a site that provides instructional content and activities” describes which of the following?",
+   "o": [
+    "bandwidth",
+    "the world wide web",
+    "a learning website",
+    "a search engine"
+   ],
+   "a": 2,
+   "s": "a learning website: a site that provides instructional content and activities.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ability to use digital devices and information confidently and critically” describes which of the following?",
+   "o": [
+    "open educational resources",
+    "digital literacy",
+    "information and communication technology",
+    "e-learning"
+   ],
+   "a": 1,
+   "s": "digital literacy: the ability to use digital devices and information confidently and critically.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "“the structure in which a picture, sound or video file is stored” is the definition of",
+   "o": [
+    "file format for media",
+    "a presentation tool",
+    "digital content",
+    "multimedia authoring"
+   ],
+   "a": 0,
+   "s": "file format for media: the structure in which a picture, sound or video file is stored.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "“the recording of what happens on a computer screen for demonstration” is the definition of",
+   "o": [
+    "accessibility of digital content",
+    "digital content",
+    "a presentation tool",
+    "screen capture"
+   ],
+   "a": 3,
+   "s": "screen capture: the recording of what happens on a computer screen for demonstration.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the worldwide network of connected computers that share information.",
+   "o": [
+    "the world wide web",
+    "a search engine",
+    "a learning website",
+    "the internet"
+   ],
+   "a": 3,
+   "s": "the internet: the worldwide network of connected computers that share information.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the use of computers to set, take and score tests.",
+   "o": [
+    "automated feedback",
+    "computer based assessment",
+    "a spreadsheet for records",
+    "a school management information system"
+   ],
+   "a": 1,
+   "s": "computer based assessment: the use of computers to set, take and score tests.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “software that creates tests which are scored automatically”",
+   "o": [
+    "an online quiz tool",
+    "a school management information system",
+    "a spreadsheet for records",
+    "item analysis"
+   ],
+   "a": 0,
+   "s": "an online quiz tool: software that creates tests which are scored automatically.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "“equipment such as a monitor or printer that presents the results of processing” is the definition of",
+   "o": [
+    "an output device",
+    "application software",
+    "an input device",
+    "computer software"
+   ],
+   "a": 0,
+   "s": "an output device: equipment such as a monitor or printer that presents the results of processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the software that keeps student, staff and school records together.",
+   "o": [
+    "computer based assessment",
+    "a school management information system",
+    "a spreadsheet for records",
+    "automated feedback"
+   ],
+   "a": 1,
+   "s": "a school management information system: the software that keeps student, staff and school records together.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the room equipped with computers for teaching and practice” describes which of the following?",
+   "o": [
+    "computer hardware",
+    "application software",
+    "an input device",
+    "a computer laboratory in a school"
+   ],
+   "a": 3,
+   "s": "a computer laboratory in a school: the room equipped with computers for teaching and practice.",
+   "t": "Computer hardware and software in schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the recording of what happens on a computer screen for demonstration.",
+   "o": [
+    "an interactive lesson",
+    "screen capture",
+    "accessibility of digital content",
+    "file format for media"
+   ],
+   "a": 1,
+   "s": "screen capture: the recording of what happens on a computer screen for demonstration.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "“the gap between those who have access to technology and those who do not” is the definition of",
+   "o": [
+    "curriculum alignment with ICT",
+    "maintenance culture",
+    "the funding challenge",
+    "the digital divide"
+   ],
+   "a": 3,
+   "s": "the digital divide: the gap between those who have access to technology and those who do not.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the software used to store, calculate and present learners' results.",
+   "o": [
+    "a spreadsheet for records",
+    "a school management information system",
+    "an online quiz tool",
+    "item analysis"
+   ],
+   "a": 0,
+   "s": "a spreadsheet for records: the software used to store, calculate and present learners' results.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “material stored and used in electronic form for teaching” describes which of the following?",
+   "o": [
+    "accessibility of digital content",
+    "digital content",
+    "multimedia authoring",
+    "file format for media"
+   ],
+   "a": 1,
+   "s": "digital content: material stored and used in electronic form for teaching.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the study of test questions to see how well each one performed”",
+   "o": [
+    "item analysis",
+    "a school management information system",
+    "a spreadsheet for records",
+    "automated feedback"
+   ],
+   "a": 0,
+   "s": "item analysis: the study of test questions to see how well each one performed.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "“material stored and used in electronic form for teaching” is the definition of",
+   "o": [
+    "a presentation tool",
+    "an interactive lesson",
+    "digital content",
+    "file format for media"
+   ],
+   "a": 2,
+   "s": "digital content: material stored and used in electronic form for teaching.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "“the service that finds web pages matching a user's query” is the definition of",
+   "o": [
+    "a learning website",
+    "a search engine",
+    "a massive open online course",
+    "bandwidth"
+   ],
+   "a": 1,
+   "s": "a search engine: the service that finds web pages matching a user's query.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the amount of data a connection can carry in a given time” describes which of the following?",
+   "o": [
+    "bandwidth",
+    "a learning website",
+    "digital safety for learners",
+    "a search engine"
+   ],
+   "a": 0,
+   "s": "bandwidth: the amount of data a connection can carry in a given time.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as its use in teaching, assessment, records, communication and school administration.",
+   "o": [
+    "information and communication technology",
+    "digital literacy",
+    "the scope of ICT in education",
+    "a learning management system"
+   ],
+   "a": 2,
+   "s": "the scope of ICT in education: its use in teaching, assessment, records, communication and school administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the software used to store, calculate and present learners' results?",
+   "o": [
+    "a school management information system",
+    "a spreadsheet for records",
+    "automated feedback",
+    "an online quiz tool"
+   ],
+   "a": 1,
+   "s": "a spreadsheet for records: the software used to store, calculate and present learners' results.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "“the use of information and communication technologies to support teaching, learning and administration” is the definition of",
+   "o": [
+    "digital literacy",
+    "ICT in education",
+    "e-learning",
+    "the scope of ICT in education"
+   ],
+   "a": 1,
+   "s": "ICT in education: the use of information and communication technologies to support teaching, learning and administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the technologies used to create, store, process and exchange information.",
+   "o": [
+    "information and communication technology",
+    "digital literacy",
+    "the scope of ICT in education",
+    "open educational resources"
+   ],
+   "a": 0,
+   "s": "information and communication technology: the technologies used to create, store, process and exchange information.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the software platform that delivers, tracks and manages online courses” describes which of the following?",
+   "o": [
+    "e-learning",
+    "a learning management system",
+    "open educational resources",
+    "digital literacy"
+   ],
+   "a": 1,
+   "s": "a learning management system: the software platform that delivers, tracks and manages online courses.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the habit of caring for and repairing equipment so that it keeps working.",
+   "o": [
+    "the funding challenge",
+    "security of ICT facilities",
+    "the digital divide",
+    "maintenance culture"
+   ],
+   "a": 3,
+   "s": "maintenance culture: the habit of caring for and repairing equipment so that it keeps working.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "“the software used to store, calculate and present learners' results” is the definition of",
+   "o": [
+    "data protection in school records",
+    "a school management information system",
+    "computer based assessment",
+    "a spreadsheet for records"
+   ],
+   "a": 3,
+   "s": "a spreadsheet for records: the software used to store, calculate and present learners' results.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the habit of caring for and repairing equipment so that it keeps working”",
+   "o": [
+    "teacher ICT competence",
+    "the digital divide",
+    "curriculum alignment with ICT",
+    "maintenance culture"
+   ],
+   "a": 3,
+   "s": "maintenance culture: the habit of caring for and repairing equipment so that it keeps working.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the protection of equipment from theft and damage.",
+   "o": [
+    "the electricity challenge",
+    "teacher ICT competence",
+    "the funding challenge",
+    "security of ICT facilities"
+   ],
+   "a": 3,
+   "s": "security of ICT facilities: the protection of equipment from theft and damage.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the creation of material that combines text, sound, pictures and video” describes which of the following?",
+   "o": [
+    "screen capture",
+    "an interactive lesson",
+    "digital content",
+    "multimedia authoring"
+   ],
+   "a": 3,
+   "s": "multimedia authoring: the creation of material that combines text, sound, pictures and video.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the study of test questions to see how well each one performed.",
+   "o": [
+    "item analysis",
+    "an online quiz tool",
+    "a spreadsheet for records",
+    "a school management information system"
+   ],
+   "a": 0,
+   "s": "item analysis: the study of test questions to see how well each one performed.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the structure in which a picture, sound or video file is stored.",
+   "o": [
+    "accessibility of digital content",
+    "file format for media",
+    "a presentation tool",
+    "an interactive lesson"
+   ],
+   "a": 1,
+   "s": "file format for media: the structure in which a picture, sound or video file is stored.",
+   "t": "Digital content and multimedia authoring",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the software that keeps student, staff and school records together” describes which of the following?",
+   "o": [
+    "automated feedback",
+    "a spreadsheet for records",
+    "a school management information system",
+    "data protection in school records"
+   ],
+   "a": 2,
+   "s": "a school management information system: the software that keeps student, staff and school records together.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the amount of data a connection can carry in a given time.",
+   "o": [
+    "bandwidth",
+    "the world wide web",
+    "the internet",
+    "digital safety for learners"
+   ],
+   "a": 0,
+   "s": "bandwidth: the amount of data a connection can carry in a given time.",
+   "t": "Internet and web resources for learning",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the software platform that delivers, tracks and manages online courses”",
+   "o": [
+    "e-learning",
+    "a learning management system",
+    "digital literacy",
+    "open educational resources"
+   ],
+   "a": 1,
+   "s": "a learning management system: the software platform that delivers, tracks and manages online courses.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the fitting of technology use to the official curriculum and examination needs.",
+   "o": [
+    "the funding challenge",
+    "maintenance culture",
+    "curriculum alignment with ICT",
+    "the electricity challenge"
+   ],
+   "a": 2,
+   "s": "curriculum alignment with ICT: the fitting of technology use to the official curriculum and examination needs.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the fitting of technology use to the official curriculum and examination needs”",
+   "o": [
+    "teacher ICT competence",
+    "the funding challenge",
+    "the electricity challenge",
+    "curriculum alignment with ICT"
+   ],
+   "a": 3,
+   "s": "curriculum alignment with ICT: the fitting of technology use to the official curriculum and examination needs.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means freely available teaching and learning materials that may be reused and adapted?",
+   "o": [
+    "the scope of ICT in education",
+    "digital literacy",
+    "open educational resources",
+    "information and communication technology"
+   ],
+   "a": 2,
+   "s": "open educational resources: freely available teaching and learning materials that may be reused and adapted.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “equipment such as a monitor or printer that presents the results of processing” describes which of the following?",
+   "o": [
+    "computer software",
+    "computer hardware",
+    "an input device",
+    "an output device"
+   ],
+   "a": 3,
+   "s": "an output device: equipment such as a monitor or printer that presents the results of processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a lesson in which the learner's choices affect what happens next” is the definition of",
+   "o": [
+    "file format for media",
+    "screen capture",
+    "accessibility of digital content",
+    "an interactive lesson"
+   ],
+   "a": 3,
+   "s": "an interactive lesson: a lesson in which the learner's choices affect what happens next.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the study of test questions to see how well each one performed?",
+   "o": [
+    "a spreadsheet for records",
+    "automated feedback",
+    "an online quiz tool",
+    "item analysis"
+   ],
+   "a": 3,
+   "s": "item analysis: the study of test questions to see how well each one performed.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the habit of caring for and repairing equipment so that it keeps working” describes which of the following?",
+   "o": [
+    "the digital divide",
+    "security of ICT facilities",
+    "maintenance culture",
+    "the electricity challenge"
+   ],
+   "a": 2,
+   "s": "maintenance culture: the habit of caring for and repairing equipment so that it keeps working.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the ability to use digital devices and information confidently and critically.",
+   "o": [
+    "open educational resources",
+    "information and communication technology",
+    "e-learning",
+    "digital literacy"
+   ],
+   "a": 3,
+   "s": "digital literacy: the ability to use digital devices and information confidently and critically.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a free online course open to unlimited participants.",
+   "o": [
+    "bandwidth",
+    "a search engine",
+    "the world wide web",
+    "a massive open online course"
+   ],
+   "a": 3,
+   "s": "a massive open online course: a free online course open to unlimited participants.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability to use digital devices and information confidently and critically?",
+   "o": [
+    "digital literacy",
+    "a learning management system",
+    "open educational resources",
+    "information and communication technology"
+   ],
+   "a": 0,
+   "s": "digital literacy: the ability to use digital devices and information confidently and critically.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of computers to set, take and score tests” describes which of the following?",
+   "o": [
+    "data protection in school records",
+    "computer based assessment",
+    "item analysis",
+    "an online quiz tool"
+   ],
+   "a": 1,
+   "s": "computer based assessment: the use of computers to set, take and score tests.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the service that finds web pages matching a user's query.",
+   "o": [
+    "a learning website",
+    "digital safety for learners",
+    "a search engine",
+    "bandwidth"
+   ],
+   "a": 2,
+   "s": "a search engine: the service that finds web pages matching a user's query.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the software platform that delivers, tracks and manages online courses” is the definition of",
+   "o": [
+    "a learning management system",
+    "open educational resources",
+    "e-learning",
+    "information and communication technology"
+   ],
+   "a": 0,
+   "s": "a learning management system: the software platform that delivers, tracks and manages online courses.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the protection of equipment from theft and damage?",
+   "o": [
+    "the electricity challenge",
+    "the digital divide",
+    "security of ICT facilities",
+    "the funding challenge"
+   ],
+   "a": 2,
+   "s": "security of ICT facilities: the protection of equipment from theft and damage.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the structure in which a picture, sound or video file is stored” describes which of the following?",
+   "o": [
+    "digital content",
+    "a presentation tool",
+    "accessibility of digital content",
+    "file format for media"
+   ],
+   "a": 3,
+   "s": "file format for media: the structure in which a picture, sound or video file is stored.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the room equipped with computers for teaching and practice”",
+   "o": [
+    "a computer laboratory in a school",
+    "computer hardware",
+    "computer software",
+    "an output device"
+   ],
+   "a": 0,
+   "s": "a computer laboratory in a school: the room equipped with computers for teaching and practice.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the fitting of technology use to the official curriculum and examination needs” describes which of the following?",
+   "o": [
+    "the electricity challenge",
+    "teacher ICT competence",
+    "curriculum alignment with ICT",
+    "the digital divide"
+   ],
+   "a": 2,
+   "s": "curriculum alignment with ICT: the fitting of technology use to the official curriculum and examination needs.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “its use in teaching, assessment, records, communication and school administration” describes which of the following?",
+   "o": [
+    "ICT in education",
+    "e-learning",
+    "the scope of ICT in education",
+    "digital literacy"
+   ],
+   "a": 2,
+   "s": "the scope of ICT in education: its use in teaching, assessment, records, communication and school administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the duty to keep learners' personal information safe and private?",
+   "o": [
+    "item analysis",
+    "a spreadsheet for records",
+    "computer based assessment",
+    "data protection in school records"
+   ],
+   "a": 3,
+   "s": "data protection in school records: the duty to keep learners' personal information safe and private.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the creation of material that combines text, sound, pictures and video.",
+   "o": [
+    "file format for media",
+    "accessibility of digital content",
+    "multimedia authoring",
+    "screen capture"
+   ],
+   "a": 2,
+   "s": "multimedia authoring: the creation of material that combines text, sound, pictures and video.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the system of linked pages and resources accessed over the internet” is the definition of",
+   "o": [
+    "a search engine",
+    "a learning website",
+    "the world wide web",
+    "the internet"
+   ],
+   "a": 2,
+   "s": "the world wide web: the system of linked pages and resources accessed over the internet.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a free online course open to unlimited participants” describes which of the following?",
+   "o": [
+    "bandwidth",
+    "the world wide web",
+    "a massive open online course",
+    "a search engine"
+   ],
+   "a": 2,
+   "s": "a massive open online course: a free online course open to unlimited participants.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the programs and instructions that tell the hardware what to do” describes which of the following?",
+   "o": [
+    "a computer laboratory in a school",
+    "system software",
+    "computer software",
+    "application software"
+   ],
+   "a": 2,
+   "s": "computer software: the programs and instructions that tell the hardware what to do.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the immediate response a system gives to a learner's answer”",
+   "o": [
+    "a school management information system",
+    "data protection in school records",
+    "automated feedback",
+    "item analysis"
+   ],
+   "a": 2,
+   "s": "automated feedback: the immediate response a system gives to a learner's answer.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the technologies used to create, store, process and exchange information” is the definition of",
+   "o": [
+    "e-learning",
+    "information and communication technology",
+    "ICT in education",
+    "open educational resources"
+   ],
+   "a": 1,
+   "s": "information and communication technology: the technologies used to create, store, process and exchange information.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability to use digital devices and information confidently and critically”",
+   "o": [
+    "open educational resources",
+    "information and communication technology",
+    "digital literacy",
+    "the scope of ICT in education"
+   ],
+   "a": 2,
+   "s": "digital literacy: the ability to use digital devices and information confidently and critically.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the gap between those who have access to technology and those who do not”",
+   "o": [
+    "the funding challenge",
+    "teacher ICT competence",
+    "security of ICT facilities",
+    "the digital divide"
+   ],
+   "a": 3,
+   "s": "the digital divide: the gap between those who have access to technology and those who do not.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the immediate response a system gives to a learner's answer” describes which of the following?",
+   "o": [
+    "a spreadsheet for records",
+    "automated feedback",
+    "item analysis",
+    "a school management information system"
+   ],
+   "a": 1,
+   "s": "automated feedback: the immediate response a system gives to a learner's answer.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the structure in which a picture, sound or video file is stored”",
+   "o": [
+    "file format for media",
+    "an interactive lesson",
+    "multimedia authoring",
+    "a presentation tool"
+   ],
+   "a": 0,
+   "s": "file format for media: the structure in which a picture, sound or video file is stored.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the immediate response a system gives to a learner's answer” is the definition of",
+   "o": [
+    "an online quiz tool",
+    "automated feedback",
+    "item analysis",
+    "a school management information system"
+   ],
+   "a": 1,
+   "s": "automated feedback: the immediate response a system gives to a learner's answer.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a free online course open to unlimited participants”",
+   "o": [
+    "the world wide web",
+    "digital safety for learners",
+    "the internet",
+    "a massive open online course"
+   ],
+   "a": 3,
+   "s": "a massive open online course: a free online course open to unlimited participants.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as equipment such as a monitor or printer that presents the results of processing.",
+   "o": [
+    "computer hardware",
+    "system software",
+    "an output device",
+    "an input device"
+   ],
+   "a": 2,
+   "s": "an output device: equipment such as a monitor or printer that presents the results of processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the habit of caring for and repairing equipment so that it keeps working?",
+   "o": [
+    "the funding challenge",
+    "curriculum alignment with ICT",
+    "maintenance culture",
+    "the digital divide"
+   ],
+   "a": 2,
+   "s": "maintenance culture: the habit of caring for and repairing equipment so that it keeps working.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the programs that run and manage the computer itself, such as the operating system?",
+   "o": [
+    "system software",
+    "an output device",
+    "a computer laboratory in a school",
+    "computer hardware"
+   ],
+   "a": 0,
+   "s": "system software: the programs that run and manage the computer itself, such as the operating system.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the system of linked pages and resources accessed over the internet?",
+   "o": [
+    "the world wide web",
+    "a massive open online course",
+    "the internet",
+    "a learning website"
+   ],
+   "a": 0,
+   "s": "the world wide web: the system of linked pages and resources accessed over the internet.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the duty to keep learners' personal information safe and private” is the definition of",
+   "o": [
+    "an online quiz tool",
+    "a spreadsheet for records",
+    "computer based assessment",
+    "data protection in school records"
+   ],
+   "a": 3,
+   "s": "data protection in school records: the duty to keep learners' personal information safe and private.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the unreliable power supply that prevents regular use of ICT equipment?",
+   "o": [
+    "the electricity challenge",
+    "teacher ICT competence",
+    "maintenance culture",
+    "curriculum alignment with ICT"
+   ],
+   "a": 0,
+   "s": "the electricity challenge: the unreliable power supply that prevents regular use of ICT equipment.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “its use in teaching, assessment, records, communication and school administration”",
+   "o": [
+    "digital literacy",
+    "a learning management system",
+    "the scope of ICT in education",
+    "ICT in education"
+   ],
+   "a": 2,
+   "s": "the scope of ICT in education: its use in teaching, assessment, records, communication and school administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the software used to store, calculate and present learners' results”",
+   "o": [
+    "data protection in school records",
+    "a spreadsheet for records",
+    "item analysis",
+    "automated feedback"
+   ],
+   "a": 1,
+   "s": "a spreadsheet for records: the software used to store, calculate and present learners' results.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the software used to store, calculate and present learners' results” describes which of the following?",
+   "o": [
+    "computer based assessment",
+    "data protection in school records",
+    "a spreadsheet for records",
+    "a school management information system"
+   ],
+   "a": 2,
+   "s": "a spreadsheet for records: the software used to store, calculate and present learners' results.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the level of skill teachers have in using technology for teaching?",
+   "o": [
+    "the digital divide",
+    "teacher ICT competence",
+    "the funding challenge",
+    "the electricity challenge"
+   ],
+   "a": 1,
+   "s": "teacher ICT competence: the level of skill teachers have in using technology for teaching.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means software that creates tests which are scored automatically?",
+   "o": [
+    "item analysis",
+    "an online quiz tool",
+    "a school management information system",
+    "data protection in school records"
+   ],
+   "a": 1,
+   "s": "an online quiz tool: software that creates tests which are scored automatically.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unreliable power supply that prevents regular use of ICT equipment”",
+   "o": [
+    "the digital divide",
+    "security of ICT facilities",
+    "the funding challenge",
+    "the electricity challenge"
+   ],
+   "a": 3,
+   "s": "the electricity challenge: the unreliable power supply that prevents regular use of ICT equipment.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a site that provides instructional content and activities”",
+   "o": [
+    "the world wide web",
+    "digital safety for learners",
+    "a massive open online course",
+    "a learning website"
+   ],
+   "a": 3,
+   "s": "a learning website: a site that provides instructional content and activities.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the shortage of money to buy, maintain and replace ICT facilities?",
+   "o": [
+    "teacher ICT competence",
+    "maintenance culture",
+    "the funding challenge",
+    "the digital divide"
+   ],
+   "a": 2,
+   "s": "the funding challenge: the shortage of money to buy, maintain and replace ICT facilities.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the use of information and communication technologies to support teaching, learning and administration.",
+   "o": [
+    "information and communication technology",
+    "a learning management system",
+    "the scope of ICT in education",
+    "ICT in education"
+   ],
+   "a": 3,
+   "s": "ICT in education: the use of information and communication technologies to support teaching, learning and administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as programs written to carry out specific user tasks such as word processing.",
+   "o": [
+    "computer software",
+    "computer hardware",
+    "application software",
+    "an output device"
+   ],
+   "a": 2,
+   "s": "application software: programs written to carry out specific user tasks such as word processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “equipment such as a monitor or printer that presents the results of processing”",
+   "o": [
+    "a computer laboratory in a school",
+    "an input device",
+    "an output device",
+    "computer software"
+   ],
+   "a": 2,
+   "s": "an output device: equipment such as a monitor or printer that presents the results of processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“freely available teaching and learning materials that may be reused and adapted” is the definition of",
+   "o": [
+    "open educational resources",
+    "ICT in education",
+    "e-learning",
+    "the scope of ICT in education"
+   ],
+   "a": 0,
+   "s": "open educational resources: freely available teaching and learning materials that may be reused and adapted.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the shortage of money to buy, maintain and replace ICT facilities” is the definition of",
+   "o": [
+    "curriculum alignment with ICT",
+    "the digital divide",
+    "security of ICT facilities",
+    "the funding challenge"
+   ],
+   "a": 3,
+   "s": "the funding challenge: the shortage of money to buy, maintain and replace ICT facilities.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the physical parts of a computer system” is the definition of",
+   "o": [
+    "an output device",
+    "computer software",
+    "computer hardware",
+    "system software"
+   ],
+   "a": 2,
+   "s": "computer hardware: the physical parts of a computer system.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the programs and instructions that tell the hardware what to do”",
+   "o": [
+    "system software",
+    "an output device",
+    "computer software",
+    "application software"
+   ],
+   "a": 2,
+   "s": "computer software: the programs and instructions that tell the hardware what to do.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the duty to keep learners' personal information safe and private.",
+   "o": [
+    "automated feedback",
+    "data protection in school records",
+    "a school management information system",
+    "an online quiz tool"
+   ],
+   "a": 1,
+   "s": "data protection in school records: the duty to keep learners' personal information safe and private.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the level of skill teachers have in using technology for teaching” is the definition of",
+   "o": [
+    "curriculum alignment with ICT",
+    "teacher ICT competence",
+    "security of ICT facilities",
+    "the electricity challenge"
+   ],
+   "a": 1,
+   "s": "teacher ICT competence: the level of skill teachers have in using technology for teaching.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the recording of what happens on a computer screen for demonstration?",
+   "o": [
+    "accessibility of digital content",
+    "screen capture",
+    "an interactive lesson",
+    "digital content"
+   ],
+   "a": 1,
+   "s": "screen capture: the recording of what happens on a computer screen for demonstration.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the design of material so that learners with disabilities can use it”",
+   "o": [
+    "multimedia authoring",
+    "a presentation tool",
+    "an interactive lesson",
+    "accessibility of digital content"
+   ],
+   "a": 3,
+   "s": "accessibility of digital content: the design of material so that learners with disabilities can use it.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the recording of what happens on a computer screen for demonstration”",
+   "o": [
+    "a presentation tool",
+    "screen capture",
+    "digital content",
+    "multimedia authoring"
+   ],
+   "a": 1,
+   "s": "screen capture: the recording of what happens on a computer screen for demonstration.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “equipment such as a keyboard or mouse used to put data into a computer”",
+   "o": [
+    "system software",
+    "an input device",
+    "a computer laboratory in a school",
+    "computer hardware"
+   ],
+   "a": 1,
+   "s": "an input device: equipment such as a keyboard or mouse used to put data into a computer.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the unreliable power supply that prevents regular use of ICT equipment” is the definition of",
+   "o": [
+    "the digital divide",
+    "the electricity challenge",
+    "maintenance culture",
+    "security of ICT facilities"
+   ],
+   "a": 1,
+   "s": "the electricity challenge: the unreliable power supply that prevents regular use of ICT equipment.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a site that provides instructional content and activities” is the definition of",
+   "o": [
+    "bandwidth",
+    "a massive open online course",
+    "a learning website",
+    "the world wide web"
+   ],
+   "a": 2,
+   "s": "a learning website: a site that provides instructional content and activities.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the amount of data a connection can carry in a given time”",
+   "o": [
+    "a learning website",
+    "bandwidth",
+    "a massive open online course",
+    "a search engine"
+   ],
+   "a": 1,
+   "s": "bandwidth: the amount of data a connection can carry in a given time.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the gap between those who have access to technology and those who do not?",
+   "o": [
+    "the funding challenge",
+    "security of ICT facilities",
+    "maintenance culture",
+    "the digital divide"
+   ],
+   "a": 3,
+   "s": "the digital divide: the gap between those who have access to technology and those who do not.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of computers to set, take and score tests” is the definition of",
+   "o": [
+    "item analysis",
+    "data protection in school records",
+    "automated feedback",
+    "computer based assessment"
+   ],
+   "a": 3,
+   "s": "computer based assessment: the use of computers to set, take and score tests.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the unreliable power supply that prevents regular use of ICT equipment.",
+   "o": [
+    "curriculum alignment with ICT",
+    "the electricity challenge",
+    "the funding challenge",
+    "security of ICT facilities"
+   ],
+   "a": 1,
+   "s": "the electricity challenge: the unreliable power supply that prevents regular use of ICT equipment.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the protection of equipment from theft and damage”",
+   "o": [
+    "curriculum alignment with ICT",
+    "teacher ICT competence",
+    "the electricity challenge",
+    "security of ICT facilities"
+   ],
+   "a": 3,
+   "s": "security of ICT facilities: the protection of equipment from theft and damage.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the worldwide network of connected computers that share information” is the definition of",
+   "o": [
+    "the internet",
+    "the world wide web",
+    "bandwidth",
+    "a search engine"
+   ],
+   "a": 0,
+   "s": "the internet: the worldwide network of connected computers that share information.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "“its use in teaching, assessment, records, communication and school administration” is the definition of",
+   "o": [
+    "digital literacy",
+    "information and communication technology",
+    "the scope of ICT in education",
+    "ICT in education"
+   ],
+   "a": 2,
+   "s": "the scope of ICT in education: its use in teaching, assessment, records, communication and school administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the service that finds web pages matching a user's query?",
+   "o": [
+    "a learning website",
+    "a search engine",
+    "the internet",
+    "the world wide web"
+   ],
+   "a": 1,
+   "s": "a search engine: the service that finds web pages matching a user's query.",
+   "t": "Internet and web resources for learning",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the protection of equipment from theft and damage” describes which of the following?",
+   "o": [
+    "the electricity challenge",
+    "the digital divide",
+    "security of ICT facilities",
+    "the funding challenge"
+   ],
+   "a": 2,
+   "s": "security of ICT facilities: the protection of equipment from theft and damage.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the level of skill teachers have in using technology for teaching”",
+   "o": [
+    "the electricity challenge",
+    "teacher ICT competence",
+    "the digital divide",
+    "curriculum alignment with ICT"
+   ],
+   "a": 1,
+   "s": "teacher ICT competence: the level of skill teachers have in using technology for teaching.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the habit of caring for and repairing equipment so that it keeps working” is the definition of",
+   "o": [
+    "maintenance culture",
+    "teacher ICT competence",
+    "the funding challenge",
+    "the digital divide"
+   ],
+   "a": 0,
+   "s": "maintenance culture: the habit of caring for and repairing equipment so that it keeps working.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the software that keeps student, staff and school records together”",
+   "o": [
+    "item analysis",
+    "computer based assessment",
+    "a school management information system",
+    "an online quiz tool"
+   ],
+   "a": 2,
+   "s": "a school management information system: the software that keeps student, staff and school records together.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a lesson in which the learner's choices affect what happens next” describes which of the following?",
+   "o": [
+    "file format for media",
+    "an interactive lesson",
+    "multimedia authoring",
+    "digital content"
+   ],
+   "a": 1,
+   "s": "an interactive lesson: a lesson in which the learner's choices affect what happens next.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means material stored and used in electronic form for teaching?",
+   "o": [
+    "accessibility of digital content",
+    "multimedia authoring",
+    "digital content",
+    "a presentation tool"
+   ],
+   "a": 2,
+   "s": "digital content: material stored and used in electronic form for teaching.",
+   "t": "Digital content and multimedia authoring",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as learning carried out through electronic media and networks.",
+   "o": [
+    "e-learning",
+    "open educational resources",
+    "the scope of ICT in education",
+    "digital literacy"
+   ],
+   "a": 0,
+   "s": "e-learning: learning carried out through electronic media and networks.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “equipment such as a keyboard or mouse used to put data into a computer” describes which of the following?",
+   "o": [
+    "an input device",
+    "computer hardware",
+    "application software",
+    "a computer laboratory in a school"
+   ],
+   "a": 0,
+   "s": "an input device: equipment such as a keyboard or mouse used to put data into a computer.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of computers to set, take and score tests?",
+   "o": [
+    "computer based assessment",
+    "automated feedback",
+    "an online quiz tool",
+    "a school management information system"
+   ],
+   "a": 0,
+   "s": "computer based assessment: the use of computers to set, take and score tests.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “programs written to carry out specific user tasks such as word processing”",
+   "o": [
+    "computer software",
+    "an input device",
+    "application software",
+    "system software"
+   ],
+   "a": 2,
+   "s": "application software: programs written to carry out specific user tasks such as word processing.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means equipment such as a keyboard or mouse used to put data into a computer?",
+   "o": [
+    "computer hardware",
+    "system software",
+    "an input device",
+    "an output device"
+   ],
+   "a": 2,
+   "s": "an input device: equipment such as a keyboard or mouse used to put data into a computer.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means its use in teaching, assessment, records, communication and school administration?",
+   "o": [
+    "the scope of ICT in education",
+    "a learning management system",
+    "ICT in education",
+    "information and communication technology"
+   ],
+   "a": 0,
+   "s": "the scope of ICT in education: its use in teaching, assessment, records, communication and school administration.",
+   "t": "Meaning and scope of ICT in education",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the programs that run and manage the computer itself, such as the operating system”",
+   "o": [
+    "computer hardware",
+    "an output device",
+    "an input device",
+    "system software"
+   ],
+   "a": 3,
+   "s": "system software: the programs that run and manage the computer itself, such as the operating system.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the software that keeps student, staff and school records together” is the definition of",
+   "o": [
+    "computer based assessment",
+    "data protection in school records",
+    "item analysis",
+    "a school management information system"
+   ],
+   "a": 3,
+   "s": "a school management information system: the software that keeps student, staff and school records together.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the physical parts of a computer system”",
+   "o": [
+    "system software",
+    "computer hardware",
+    "application software",
+    "a computer laboratory in a school"
+   ],
+   "a": 1,
+   "s": "computer hardware: the physical parts of a computer system.",
+   "t": "Computer hardware and software in schools",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the software that keeps student, staff and school records together?",
+   "o": [
+    "item analysis",
+    "automated feedback",
+    "computer based assessment",
+    "a school management information system"
+   ],
+   "a": 3,
+   "s": "a school management information system: the software that keeps student, staff and school records together.",
+   "t": "ICT tools for assessment and record keeping",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the gap between those who have access to technology and those who do not.",
+   "o": [
+    "teacher ICT competence",
+    "curriculum alignment with ICT",
+    "the funding challenge",
+    "the digital divide"
+   ],
+   "a": 3,
+   "s": "the digital divide: the gap between those who have access to technology and those who do not.",
+   "t": "Challenges of ICT integration in Nigerian schools",
+   "d": "very difficult"
+  }
+ ]
+}
