@@ -1,0 +1,4285 @@
+{
+ "code": "IAD 103",
+ "title": "Introduction to Interior Architecture and Design",
+ "count": 328,
+ "tiers": {
+  "simple": 82,
+  "medium": 82,
+  "difficult": 82,
+  "very difficult": 82
+ },
+ "topics": [
+  "Meaning and scope of interior architecture",
+  "Elements and principles of interior design",
+  "Space planning and circulation",
+  "Interior materials and finishes",
+  "Furniture and fittings",
+  "Interior design process and brief"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines moisture resistance.",
+   "o": [
+    "the ability of a material to withstand damp without damage",
+    "the finish or suspended system used on the underside of a floor above",
+    "the material laid on a floor such as tile, timber or screed",
+    "the surface applied to a wall such as paint, plaster or panel"
+   ],
+   "a": 0,
+   "s": "moisture resistance: the ability of a material to withstand damp without damage. The other options describe a floor finish, a wall finish, a ceiling treatment.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains space planning.",
+   "o": [
+    "the division of a space into areas for different activities",
+    "the drawing that shows movement routes and their width",
+    "the arrangement of zones and furniture to suit how a space is used",
+    "the arrangement of a space without full internal walls"
+   ],
+   "a": 2,
+   "s": "space planning: the arrangement of zones and furniture to suit how a space is used. The other options describe open plan design, a zoning plan, a circulation diagram.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines proportion in interior design.",
+   "o": [
+    "the direction given by edges, joints and mouldings in a room",
+    "the focal point that draws attention in a room",
+    "the size of an element relative to the room and the people in it",
+    "the pleasing relation of the dimensions of a space and its parts"
+   ],
+   "a": 3,
+   "s": "proportion in interior design: the pleasing relation of the dimensions of a space and its parts. The other options describe emphasis in interior design, scale in interior design, line in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains interior design.",
+   "o": [
+    "the conversion of an existing building to a new use",
+    "the direction given by edges, joints and mouldings in a room",
+    "the planning and furnishing of interior space for use and beauty",
+    "the guiding idea that gives an interior its character"
+   ],
+   "a": 2,
+   "s": "interior design: the planning and furnishing of interior space for use and beauty. The other options describe adaptive reuse, line in interior design, a design concept.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "a fitting in interior work is best described as",
+   "o": [
+    "furniture fixed to the building, such as fitted wardrobes",
+    "a chair shaped to support the body comfortably during work",
+    "the timber work such as doors, cabinets and panelling",
+    "an item fixed to the building such as a basin, light or handle"
+   ],
+   "a": 3,
+   "s": "a fitting in interior work: an item fixed to the building such as a basin, light or handle. The other options describe built in furniture, joinery in interiors, an ergonomic chair.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes emphasis in interior design?",
+   "o": [
+    "the direction given by edges, joints and mouldings in a room",
+    "the pleasing relation of the dimensions of a space and its parts",
+    "the repetition of elements that leads the eye through a space",
+    "the focal point that draws attention in a room"
+   ],
+   "a": 3,
+   "s": "emphasis in interior design: the focal point that draws attention in a room. The other options describe line in interior design, rhythm in interior design, proportion in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Furniture and fittings, built in furniture refers to",
+   "o": [
+    "an item fixed to the building such as a basin, light or handle",
+    "furniture fixed to the building, such as fitted wardrobes",
+    "the fitting that holds and controls a lamp",
+    "furniture that can be moved freely within a space"
+   ],
+   "a": 1,
+   "s": "built in furniture: furniture fixed to the building, such as fitted wardrobes. The other options describe a lighting fixture, a fitting in interior work, loose furniture.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Elements and principles of interior design, line in interior design refers to",
+   "o": [
+    "the direction given by edges, joints and mouldings in a room",
+    "the size of an element relative to the room and the people in it",
+    "the repetition of elements that leads the eye through a space",
+    "the pleasing relation of the dimensions of a space and its parts"
+   ],
+   "a": 0,
+   "s": "line in interior design: the direction given by edges, joints and mouldings in a room. The other options describe proportion in interior design, rhythm in interior design, scale in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Interior design process and brief, a measured drawing refers to",
+   "o": [
+    "the written statement of what a client needs a space to do",
+    "the accurate drawing of existing conditions to scale",
+    "the collection of images and samples that expresses the design direction",
+    "the formal passing of the finished space to the client"
+   ],
+   "a": 1,
+   "s": "a measured drawing: the accurate drawing of existing conditions to scale. The other options describe a design brief, handover of a project, a concept board.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a floor finish.",
+   "o": [
+    "the finish or suspended system used on the underside of a floor above",
+    "the ability of a material to withstand damp without damage",
+    "the use of materials to control sound within a space",
+    "the material laid on a floor such as tile, timber or screed"
+   ],
+   "a": 3,
+   "s": "a floor finish: the material laid on a floor such as tile, timber or screed. The other options describe acoustic treatment, a ceiling treatment, moisture resistance.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Furniture and fittings, an ergonomic chair refers to",
+   "o": [
+    "furniture fixed to the building, such as fitted wardrobes",
+    "a chair shaped to support the body comfortably during work",
+    "furniture that can be moved freely within a space",
+    "the fitting that holds and controls a lamp"
+   ],
+   "a": 1,
+   "s": "an ergonomic chair: a chair shaped to support the body comfortably during work. The other options describe built in furniture, loose furniture, a lighting fixture.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "a design brief is best described as",
+   "o": [
+    "the formal passing of the finished space to the client",
+    "the itemised list of materials and work with their quantities",
+    "the written statement of what a client needs a space to do",
+    "the collection of images and samples that expresses the design direction"
+   ],
+   "a": 2,
+   "s": "a design brief: the written statement of what a client needs a space to do. The other options describe a bill of quantities for interiors, a concept board, handover of a project.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "a design concept, as used in engineering drawing, means",
+   "o": [
+    "the direction given by edges, joints and mouldings in a room",
+    "the guiding idea that gives an interior its character",
+    "the design of interior space, including its structure, services and finish",
+    "design that reduces waste, energy use and harm to health"
+   ],
+   "a": 1,
+   "s": "a design concept: the guiding idea that gives an interior its character. The other options describe line in interior design, interior architecture, sustainable interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "loose furniture is best described as",
+   "o": [
+    "an item fixed to the building such as a basin, light or handle",
+    "the timber work such as doors, cabinets and panelling",
+    "furniture that can be moved freely within a space",
+    "a chair shaped to support the body comfortably during work"
+   ],
+   "a": 2,
+   "s": "loose furniture: furniture that can be moved freely within a space. The other options describe an ergonomic chair, a fitting in interior work, joinery in interiors.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains sustainable interior design.",
+   "o": [
+    "the design of interior space, including its structure, services and finish",
+    "the planning and furnishing of interior space for use and beauty",
+    "design that reduces waste, energy use and harm to health",
+    "the guiding idea that gives an interior its character"
+   ],
+   "a": 2,
+   "s": "sustainable interior design: design that reduces waste, energy use and harm to health. The other options describe a design concept, interior architecture, interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "a zoning plan is best described as",
+   "o": [
+    "design that lets people of all abilities use a space",
+    "the division of a space into areas for different activities",
+    "the arrangement of a space without full internal walls",
+    "the drawing that shows movement routes and their width"
+   ],
+   "a": 1,
+   "s": "a zoning plan: the division of a space into areas for different activities. The other options describe open plan design, a circulation diagram, universal access.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "sustainable interior design, as used in engineering drawing, means",
+   "o": [
+    "the planning and furnishing of interior space for use and beauty",
+    "the direction given by edges, joints and mouldings in a room",
+    "the guiding idea that gives an interior its character",
+    "design that reduces waste, energy use and harm to health"
+   ],
+   "a": 3,
+   "s": "sustainable interior design: design that reduces waste, energy use and harm to health. The other options describe a design concept, interior design, line in interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains harmony in interior design.",
+   "o": [
+    "the size of an element relative to the room and the people in it",
+    "the repetition of elements that leads the eye through a space",
+    "the agreement of colour, texture and form in a scheme",
+    "the focal point that draws attention in a room"
+   ],
+   "a": 2,
+   "s": "harmony in interior design: the agreement of colour, texture and form in a scheme. The other options describe scale in interior design, rhythm in interior design, emphasis in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a measured drawing.",
+   "o": [
+    "the itemised list of materials and work with their quantities",
+    "the written statement of what a client needs a space to do",
+    "the formal passing of the finished space to the client",
+    "the accurate drawing of existing conditions to scale"
+   ],
+   "a": 3,
+   "s": "a measured drawing: the accurate drawing of existing conditions to scale. The other options describe a design brief, handover of a project, a bill of quantities for interiors.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "durability of a finish is best described as",
+   "o": [
+    "the ability of a material to withstand damp without damage",
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the ability of a surface to resist wear in its location",
+    "the use of materials to control sound within a space"
+   ],
+   "a": 2,
+   "s": "durability of a finish: the ability of a surface to resist wear in its location. The other options describe acoustic treatment, a wall finish, moisture resistance.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines loose furniture.",
+   "o": [
+    "furniture fixed to the building, such as fitted wardrobes",
+    "furniture that can be moved freely within a space",
+    "an item fixed to the building such as a basin, light or handle",
+    "a chair shaped to support the body comfortably during work"
+   ],
+   "a": 1,
+   "s": "loose furniture: furniture that can be moved freely within a space. The other options describe an ergonomic chair, a fitting in interior work, built in furniture.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a concept board?",
+   "o": [
+    "the itemised list of materials and work with their quantities",
+    "the written statement of what a client needs a space to do",
+    "the measured inspection of a space before design begins",
+    "the collection of images and samples that expresses the design direction"
+   ],
+   "a": 3,
+   "s": "a concept board: the collection of images and samples that expresses the design direction. The other options describe a design brief, site survey, a bill of quantities for interiors.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an ergonomic chair?",
+   "o": [
+    "a chair shaped to support the body comfortably during work",
+    "an item fixed to the building such as a basin, light or handle",
+    "furniture that can be moved freely within a space",
+    "the timber work such as doors, cabinets and panelling"
+   ],
+   "a": 0,
+   "s": "an ergonomic chair: a chair shaped to support the body comfortably during work. The other options describe joinery in interiors, a fitting in interior work, loose furniture.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Space planning and circulation, a zoning plan refers to",
+   "o": [
+    "the unobstructed width of a route or doorway",
+    "the routes by which people move through and between spaces",
+    "the division of a space into areas for different activities",
+    "the arrangement of zones and furniture to suit how a space is used"
+   ],
+   "a": 2,
+   "s": "a zoning plan: the division of a space into areas for different activities. The other options describe circulation in a building, clear width, space planning.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "site survey, as used in engineering drawing, means",
+   "o": [
+    "the formal passing of the finished space to the client",
+    "the accurate drawing of existing conditions to scale",
+    "the itemised list of materials and work with their quantities",
+    "the measured inspection of a space before design begins"
+   ],
+   "a": 3,
+   "s": "site survey: the measured inspection of a space before design begins. The other options describe a measured drawing, handover of a project, a bill of quantities for interiors.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "a client presentation, as used in engineering drawing, means",
+   "o": [
+    "the measured inspection of a space before design begins",
+    "the collection of images and samples that expresses the design direction",
+    "the meeting at which the design is shown and explained to the client",
+    "the accurate drawing of existing conditions to scale"
+   ],
+   "a": 2,
+   "s": "a client presentation: the meeting at which the design is shown and explained to the client. The other options describe site survey, a measured drawing, a concept board.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "joinery in interiors, as used in engineering drawing, means",
+   "o": [
+    "an item fixed to the building such as a basin, light or handle",
+    "the timber work such as doors, cabinets and panelling",
+    "the fitting that holds and controls a lamp",
+    "the arrangement of furniture to serve the activities of a room"
+   ],
+   "a": 1,
+   "s": "joinery in interiors: the timber work such as doors, cabinets and panelling. The other options describe furniture layout, a lighting fixture, a fitting in interior work.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a lighting fixture.",
+   "o": [
+    "furniture fixed to the building, such as fitted wardrobes",
+    "the fitting that holds and controls a lamp",
+    "the timber work such as doors, cabinets and panelling",
+    "furniture that can be moved freely within a space"
+   ],
+   "a": 1,
+   "s": "a lighting fixture: the fitting that holds and controls a lamp. The other options describe loose furniture, built in furniture, joinery in interiors.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes site survey?",
+   "o": [
+    "the collection of images and samples that expresses the design direction",
+    "the measured inspection of a space before design begins",
+    "the meeting at which the design is shown and explained to the client",
+    "the itemised list of materials and work with their quantities"
+   ],
+   "a": 1,
+   "s": "site survey: the measured inspection of a space before design begins. The other options describe a client presentation, a bill of quantities for interiors, a concept board.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "a bill of quantities for interiors, as used in engineering drawing, means",
+   "o": [
+    "the formal passing of the finished space to the client",
+    "the accurate drawing of existing conditions to scale",
+    "the collection of images and samples that expresses the design direction",
+    "the itemised list of materials and work with their quantities"
+   ],
+   "a": 3,
+   "s": "a bill of quantities for interiors: the itemised list of materials and work with their quantities. The other options describe a measured drawing, handover of a project, a concept board.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "interior architecture, as used in engineering drawing, means",
+   "o": [
+    "the range of work from space planning to finishes, furniture and lighting",
+    "design that reduces waste, energy use and harm to health",
+    "the design of interior space, including its structure, services and finish",
+    "the planning and furnishing of interior space for use and beauty"
+   ],
+   "a": 2,
+   "s": "interior architecture: the design of interior space, including its structure, services and finish. The other options describe the scope of interior design, sustainable interior design, interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "a finish schedule, as used in engineering drawing, means",
+   "o": [
+    "the use of materials to control sound within a space",
+    "the finish or suspended system used on the underside of a floor above",
+    "the ability of a material to withstand damp without damage",
+    "the list recording the material chosen for each surface in a project"
+   ],
+   "a": 3,
+   "s": "a finish schedule: the list recording the material chosen for each surface in a project. The other options describe moisture resistance, a ceiling treatment, acoustic treatment.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an ergonomic chair.",
+   "o": [
+    "the timber work such as doors, cabinets and panelling",
+    "furniture fixed to the building, such as fitted wardrobes",
+    "a chair shaped to support the body comfortably during work",
+    "the arrangement of furniture to serve the activities of a room"
+   ],
+   "a": 2,
+   "s": "an ergonomic chair: a chair shaped to support the body comfortably during work. The other options describe joinery in interiors, built in furniture, furniture layout.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes handover of a project?",
+   "o": [
+    "the measured inspection of a space before design begins",
+    "the collection of images and samples that expresses the design direction",
+    "the meeting at which the design is shown and explained to the client",
+    "the formal passing of the finished space to the client"
+   ],
+   "a": 3,
+   "s": "handover of a project: the formal passing of the finished space to the client. The other options describe a client presentation, site survey, a concept board.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Elements and principles of interior design, rhythm in interior design refers to",
+   "o": [
+    "the pleasing relation of the dimensions of a space and its parts",
+    "the size of an element relative to the room and the people in it",
+    "the surface quality of walls, floors and furnishings",
+    "the repetition of elements that leads the eye through a space"
+   ],
+   "a": 3,
+   "s": "rhythm in interior design: the repetition of elements that leads the eye through a space. The other options describe proportion in interior design, texture in interior design, scale in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains rhythm in interior design.",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the size of an element relative to the room and the people in it",
+    "the pleasing relation of the dimensions of a space and its parts",
+    "the repetition of elements that leads the eye through a space"
+   ],
+   "a": 3,
+   "s": "rhythm in interior design: the repetition of elements that leads the eye through a space. The other options describe scale in interior design, proportion in interior design, texture in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "a zoning plan, as used in engineering drawing, means",
+   "o": [
+    "the drawing that shows movement routes and their width",
+    "the division of a space into areas for different activities",
+    "design that lets people of all abilities use a space",
+    "the arrangement of zones and furniture to suit how a space is used"
+   ],
+   "a": 1,
+   "s": "a zoning plan: the division of a space into areas for different activities. The other options describe space planning, universal access, a circulation diagram.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "a design concept is best described as",
+   "o": [
+    "the direction given by edges, joints and mouldings in a room",
+    "the planning and furnishing of interior space for use and beauty",
+    "the guiding idea that gives an interior its character",
+    "the conversion of an existing building to a new use"
+   ],
+   "a": 2,
+   "s": "a design concept: the guiding idea that gives an interior its character. The other options describe interior design, adaptive reuse, line in interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains moisture resistance.",
+   "o": [
+    "the use of materials to control sound within a space",
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the ability of a material to withstand damp without damage",
+    "the material laid on a floor such as tile, timber or screed"
+   ],
+   "a": 2,
+   "s": "moisture resistance: the ability of a material to withstand damp without damage. The other options describe a floor finish, a wall finish, acoustic treatment.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines furniture layout.",
+   "o": [
+    "the fitting that holds and controls a lamp",
+    "furniture that can be moved freely within a space",
+    "the arrangement of furniture to serve the activities of a room",
+    "the timber work such as doors, cabinets and panelling"
+   ],
+   "a": 2,
+   "s": "furniture layout: the arrangement of furniture to serve the activities of a room. The other options describe loose furniture, joinery in interiors, a lighting fixture.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "harmony in interior design is best described as",
+   "o": [
+    "the repetition of elements that leads the eye through a space",
+    "the agreement of colour, texture and form in a scheme",
+    "the direction given by edges, joints and mouldings in a room",
+    "the focal point that draws attention in a room"
+   ],
+   "a": 1,
+   "s": "harmony in interior design: the agreement of colour, texture and form in a scheme. The other options describe line in interior design, rhythm in interior design, emphasis in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains site survey.",
+   "o": [
+    "the meeting at which the design is shown and explained to the client",
+    "the written statement of what a client needs a space to do",
+    "the measured inspection of a space before design begins",
+    "the formal passing of the finished space to the client"
+   ],
+   "a": 2,
+   "s": "site survey: the measured inspection of a space before design begins. The other options describe a client presentation, handover of a project, a design brief.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "harmony in interior design, as used in engineering drawing, means",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the repetition of elements that leads the eye through a space",
+    "the agreement of colour, texture and form in a scheme",
+    "the pleasing relation of the dimensions of a space and its parts"
+   ],
+   "a": 2,
+   "s": "harmony in interior design: the agreement of colour, texture and form in a scheme. The other options describe rhythm in interior design, proportion in interior design, texture in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "a concept board is best described as",
+   "o": [
+    "the measured inspection of a space before design begins",
+    "the meeting at which the design is shown and explained to the client",
+    "the formal passing of the finished space to the client",
+    "the collection of images and samples that expresses the design direction"
+   ],
+   "a": 3,
+   "s": "a concept board: the collection of images and samples that expresses the design direction. The other options describe handover of a project, site survey, a client presentation.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains acoustic treatment.",
+   "o": [
+    "the use of materials to control sound within a space",
+    "the finish or suspended system used on the underside of a floor above",
+    "the ability of a material to withstand damp without damage",
+    "the surface applied to a wall such as paint, plaster or panel"
+   ],
+   "a": 0,
+   "s": "acoustic treatment: the use of materials to control sound within a space. The other options describe a ceiling treatment, moisture resistance, a wall finish.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes universal access?",
+   "o": [
+    "design that lets people of all abilities use a space",
+    "the division of a space into areas for different activities",
+    "the arrangement of zones and furniture to suit how a space is used",
+    "the unobstructed width of a route or doorway"
+   ],
+   "a": 0,
+   "s": "universal access: design that lets people of all abilities use a space. The other options describe a zoning plan, space planning, clear width.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a bill of quantities for interiors.",
+   "o": [
+    "the collection of images and samples that expresses the design direction",
+    "the written statement of what a client needs a space to do",
+    "the meeting at which the design is shown and explained to the client",
+    "the itemised list of materials and work with their quantities"
+   ],
+   "a": 3,
+   "s": "a bill of quantities for interiors: the itemised list of materials and work with their quantities. The other options describe a design brief, a client presentation, a concept board.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "a floor finish, as used in engineering drawing, means",
+   "o": [
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the ability of a surface to resist wear in its location",
+    "the material laid on a floor such as tile, timber or screed",
+    "the use of materials to control sound within a space"
+   ],
+   "a": 2,
+   "s": "a floor finish: the material laid on a floor such as tile, timber or screed. The other options describe acoustic treatment, durability of a finish, a wall finish.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "proportion in interior design, as used in engineering drawing, means",
+   "o": [
+    "the pleasing relation of the dimensions of a space and its parts",
+    "the repetition of elements that leads the eye through a space",
+    "the surface quality of walls, floors and furnishings",
+    "the size of an element relative to the room and the people in it"
+   ],
+   "a": 0,
+   "s": "proportion in interior design: the pleasing relation of the dimensions of a space and its parts. The other options describe scale in interior design, rhythm in interior design, texture in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Space planning and circulation, a circulation diagram refers to",
+   "o": [
+    "the routes by which people move through and between spaces",
+    "the drawing that shows movement routes and their width",
+    "the arrangement of a space without full internal walls",
+    "the unobstructed width of a route or doorway"
+   ],
+   "a": 1,
+   "s": "a circulation diagram: the drawing that shows movement routes and their width. The other options describe circulation in a building, clear width, open plan design.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains handover of a project.",
+   "o": [
+    "the collection of images and samples that expresses the design direction",
+    "the meeting at which the design is shown and explained to the client",
+    "the accurate drawing of existing conditions to scale",
+    "the formal passing of the finished space to the client"
+   ],
+   "a": 3,
+   "s": "handover of a project: the formal passing of the finished space to the client. The other options describe a concept board, a client presentation, a measured drawing.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains emphasis in interior design.",
+   "o": [
+    "the focal point that draws attention in a room",
+    "the size of an element relative to the room and the people in it",
+    "the direction given by edges, joints and mouldings in a room",
+    "the agreement of colour, texture and form in a scheme"
+   ],
+   "a": 0,
+   "s": "emphasis in interior design: the focal point that draws attention in a room. The other options describe line in interior design, harmony in interior design, scale in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Space planning and circulation, universal access refers to",
+   "o": [
+    "the arrangement of a space without full internal walls",
+    "the routes by which people move through and between spaces",
+    "the division of a space into areas for different activities",
+    "design that lets people of all abilities use a space"
+   ],
+   "a": 3,
+   "s": "universal access: design that lets people of all abilities use a space. The other options describe a zoning plan, open plan design, circulation in a building.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a circulation diagram.",
+   "o": [
+    "the unobstructed width of a route or doorway",
+    "the arrangement of zones and furniture to suit how a space is used",
+    "the drawing that shows movement routes and their width",
+    "the routes by which people move through and between spaces"
+   ],
+   "a": 2,
+   "s": "a circulation diagram: the drawing that shows movement routes and their width. The other options describe clear width, space planning, circulation in a building.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a floor finish.",
+   "o": [
+    "the list recording the material chosen for each surface in a project",
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the material laid on a floor such as tile, timber or screed",
+    "the ability of a material to withstand damp without damage"
+   ],
+   "a": 2,
+   "s": "a floor finish: the material laid on a floor such as tile, timber or screed. The other options describe a wall finish, moisture resistance, a finish schedule.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines durability of a finish.",
+   "o": [
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the list recording the material chosen for each surface in a project",
+    "the material laid on a floor such as tile, timber or screed",
+    "the ability of a surface to resist wear in its location"
+   ],
+   "a": 3,
+   "s": "durability of a finish: the ability of a surface to resist wear in its location. The other options describe a wall finish, a finish schedule, a floor finish.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "interior design, as used in engineering drawing, means",
+   "o": [
+    "design that reduces waste, energy use and harm to health",
+    "the planning and furnishing of interior space for use and beauty",
+    "the guiding idea that gives an interior its character",
+    "the design of interior space, including its structure, services and finish"
+   ],
+   "a": 1,
+   "s": "interior design: the planning and furnishing of interior space for use and beauty. The other options describe interior architecture, sustainable interior design, a design concept.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Elements and principles of interior design, emphasis in interior design refers to",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the size of an element relative to the room and the people in it",
+    "the agreement of colour, texture and form in a scheme",
+    "the focal point that draws attention in a room"
+   ],
+   "a": 3,
+   "s": "emphasis in interior design: the focal point that draws attention in a room. The other options describe harmony in interior design, texture in interior design, scale in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a wall finish?",
+   "o": [
+    "the use of materials to control sound within a space",
+    "the ability of a material to withstand damp without damage",
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the material laid on a floor such as tile, timber or screed"
+   ],
+   "a": 2,
+   "s": "a wall finish: the surface applied to a wall such as paint, plaster or panel. The other options describe a floor finish, moisture resistance, acoustic treatment.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a client presentation?",
+   "o": [
+    "the written statement of what a client needs a space to do",
+    "the collection of images and samples that expresses the design direction",
+    "the meeting at which the design is shown and explained to the client",
+    "the accurate drawing of existing conditions to scale"
+   ],
+   "a": 2,
+   "s": "a client presentation: the meeting at which the design is shown and explained to the client. The other options describe a design brief, a concept board, a measured drawing.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Elements and principles of interior design, scale in interior design refers to",
+   "o": [
+    "the pleasing relation of the dimensions of a space and its parts",
+    "the focal point that draws attention in a room",
+    "the surface quality of walls, floors and furnishings",
+    "the size of an element relative to the room and the people in it"
+   ],
+   "a": 3,
+   "s": "scale in interior design: the size of an element relative to the room and the people in it. The other options describe texture in interior design, proportion in interior design, emphasis in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "a lighting fixture, as used in engineering drawing, means",
+   "o": [
+    "the arrangement of furniture to serve the activities of a room",
+    "furniture that can be moved freely within a space",
+    "the fitting that holds and controls a lamp",
+    "the timber work such as doors, cabinets and panelling"
+   ],
+   "a": 2,
+   "s": "a lighting fixture: the fitting that holds and controls a lamp. The other options describe furniture layout, loose furniture, joinery in interiors.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines joinery in interiors.",
+   "o": [
+    "the arrangement of furniture to serve the activities of a room",
+    "an item fixed to the building such as a basin, light or handle",
+    "furniture that can be moved freely within a space",
+    "the timber work such as doors, cabinets and panelling"
+   ],
+   "a": 3,
+   "s": "joinery in interiors: the timber work such as doors, cabinets and panelling. The other options describe loose furniture, a fitting in interior work, furniture layout.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains open plan design.",
+   "o": [
+    "the arrangement of a space without full internal walls",
+    "the arrangement of zones and furniture to suit how a space is used",
+    "the drawing that shows movement routes and their width",
+    "the routes by which people move through and between spaces"
+   ],
+   "a": 0,
+   "s": "open plan design: the arrangement of a space without full internal walls. The other options describe space planning, a circulation diagram, circulation in a building.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Interior materials and finishes, a finish schedule refers to",
+   "o": [
+    "the use of materials to control sound within a space",
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the list recording the material chosen for each surface in a project",
+    "the finish or suspended system used on the underside of a floor above"
+   ],
+   "a": 2,
+   "s": "a finish schedule: the list recording the material chosen for each surface in a project. The other options describe acoustic treatment, a ceiling treatment, a wall finish.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes interior design?",
+   "o": [
+    "the design of interior space, including its structure, services and finish",
+    "the guiding idea that gives an interior its character",
+    "the direction given by edges, joints and mouldings in a room",
+    "the planning and furnishing of interior space for use and beauty"
+   ],
+   "a": 3,
+   "s": "interior design: the planning and furnishing of interior space for use and beauty. The other options describe a design concept, line in interior design, interior architecture.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Interior design process and brief, a client presentation refers to",
+   "o": [
+    "the collection of images and samples that expresses the design direction",
+    "the formal passing of the finished space to the client",
+    "the meeting at which the design is shown and explained to the client",
+    "the measured inspection of a space before design begins"
+   ],
+   "a": 2,
+   "s": "a client presentation: the meeting at which the design is shown and explained to the client. The other options describe handover of a project, site survey, a concept board.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "a ceiling treatment, as used in engineering drawing, means",
+   "o": [
+    "the material laid on a floor such as tile, timber or screed",
+    "the ability of a material to withstand damp without damage",
+    "the finish or suspended system used on the underside of a floor above",
+    "the list recording the material chosen for each surface in a project"
+   ],
+   "a": 2,
+   "s": "a ceiling treatment: the finish or suspended system used on the underside of a floor above. The other options describe a finish schedule, a floor finish, moisture resistance.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a design brief?",
+   "o": [
+    "the written statement of what a client needs a space to do",
+    "the itemised list of materials and work with their quantities",
+    "the accurate drawing of existing conditions to scale",
+    "the measured inspection of a space before design begins"
+   ],
+   "a": 0,
+   "s": "a design brief: the written statement of what a client needs a space to do. The other options describe a bill of quantities for interiors, site survey, a measured drawing.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of interior architecture, sustainable interior design refers to",
+   "o": [
+    "design that reduces waste, energy use and harm to health",
+    "the planning and furnishing of interior space for use and beauty",
+    "the design of interior space, including its structure, services and finish",
+    "the range of work from space planning to finishes, furniture and lighting"
+   ],
+   "a": 0,
+   "s": "sustainable interior design: design that reduces waste, energy use and harm to health. The other options describe interior design, interior architecture, the scope of interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines adaptive reuse.",
+   "o": [
+    "the conversion of an existing building to a new use",
+    "the guiding idea that gives an interior its character",
+    "the design of interior space, including its structure, services and finish",
+    "design that reduces waste, energy use and harm to health"
+   ],
+   "a": 0,
+   "s": "adaptive reuse: the conversion of an existing building to a new use. The other options describe interior architecture, a design concept, sustainable interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines line in interior design.",
+   "o": [
+    "the pleasing relation of the dimensions of a space and its parts",
+    "the repetition of elements that leads the eye through a space",
+    "the direction given by edges, joints and mouldings in a room",
+    "the surface quality of walls, floors and furnishings"
+   ],
+   "a": 2,
+   "s": "line in interior design: the direction given by edges, joints and mouldings in a room. The other options describe proportion in interior design, rhythm in interior design, texture in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes scale in interior design?",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the repetition of elements that leads the eye through a space",
+    "the direction given by edges, joints and mouldings in a room",
+    "the size of an element relative to the room and the people in it"
+   ],
+   "a": 3,
+   "s": "scale in interior design: the size of an element relative to the room and the people in it. The other options describe texture in interior design, line in interior design, rhythm in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a finish schedule?",
+   "o": [
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the material laid on a floor such as tile, timber or screed",
+    "the ability of a surface to resist wear in its location",
+    "the list recording the material chosen for each surface in a project"
+   ],
+   "a": 3,
+   "s": "a finish schedule: the list recording the material chosen for each surface in a project. The other options describe durability of a finish, a wall finish, a floor finish.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a circulation diagram?",
+   "o": [
+    "the arrangement of zones and furniture to suit how a space is used",
+    "the arrangement of a space without full internal walls",
+    "the drawing that shows movement routes and their width",
+    "the routes by which people move through and between spaces"
+   ],
+   "a": 2,
+   "s": "a circulation diagram: the drawing that shows movement routes and their width. The other options describe space planning, open plan design, circulation in a building.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Interior design process and brief, a design brief refers to",
+   "o": [
+    "the written statement of what a client needs a space to do",
+    "the meeting at which the design is shown and explained to the client",
+    "the formal passing of the finished space to the client",
+    "the itemised list of materials and work with their quantities"
+   ],
+   "a": 0,
+   "s": "a design brief: the written statement of what a client needs a space to do. The other options describe handover of a project, a client presentation, a bill of quantities for interiors.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines open plan design.",
+   "o": [
+    "the unobstructed width of a route or doorway",
+    "the arrangement of a space without full internal walls",
+    "the arrangement of zones and furniture to suit how a space is used",
+    "the routes by which people move through and between spaces"
+   ],
+   "a": 1,
+   "s": "open plan design: the arrangement of a space without full internal walls. The other options describe circulation in a building, space planning, clear width.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a fitting in interior work.",
+   "o": [
+    "an item fixed to the building such as a basin, light or handle",
+    "furniture fixed to the building, such as fitted wardrobes",
+    "the fitting that holds and controls a lamp",
+    "the timber work such as doors, cabinets and panelling"
+   ],
+   "a": 0,
+   "s": "a fitting in interior work: an item fixed to the building such as a basin, light or handle. The other options describe joinery in interiors, built in furniture, a lighting fixture.",
+   "t": "Furniture and fittings",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes proportion in interior design?",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the direction given by edges, joints and mouldings in a room",
+    "the size of an element relative to the room and the people in it",
+    "the pleasing relation of the dimensions of a space and its parts"
+   ],
+   "a": 3,
+   "s": "proportion in interior design: the pleasing relation of the dimensions of a space and its parts. The other options describe line in interior design, scale in interior design, texture in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "simple"
+  },
+  {
+   "q": "acoustic treatment, as used in engineering drawing, means",
+   "o": [
+    "the ability of a material to withstand damp without damage",
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the use of materials to control sound within a space",
+    "the list recording the material chosen for each surface in a project"
+   ],
+   "a": 2,
+   "s": "acoustic treatment: the use of materials to control sound within a space. The other options describe a wall finish, a finish schedule, moisture resistance.",
+   "t": "Interior materials and finishes",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Space planning and circulation, circulation in a building refers to",
+   "o": [
+    "the routes by which people move through and between spaces",
+    "the arrangement of a space without full internal walls",
+    "the drawing that shows movement routes and their width",
+    "the arrangement of zones and furniture to suit how a space is used"
+   ],
+   "a": 0,
+   "s": "circulation in a building: the routes by which people move through and between spaces. The other options describe open plan design, a circulation diagram, space planning.",
+   "t": "Space planning and circulation",
+   "d": "simple"
+  },
+  {
+   "q": "a bill of quantities for interiors is best described as",
+   "o": [
+    "the measured inspection of a space before design begins",
+    "the accurate drawing of existing conditions to scale",
+    "the itemised list of materials and work with their quantities",
+    "the collection of images and samples that expresses the design direction"
+   ],
+   "a": 2,
+   "s": "a bill of quantities for interiors: the itemised list of materials and work with their quantities. The other options describe a concept board, site survey, a measured drawing.",
+   "t": "Interior design process and brief",
+   "d": "simple"
+  },
+  {
+   "q": "scale in interior design is best described as",
+   "o": [
+    "the repetition of elements that leads the eye through a space",
+    "the direction given by edges, joints and mouldings in a room",
+    "the size of an element relative to the room and the people in it",
+    "the surface quality of walls, floors and furnishings"
+   ],
+   "a": 2,
+   "s": "scale in interior design: the size of an element relative to the room and the people in it. The other options describe line in interior design, rhythm in interior design, texture in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains built in furniture.",
+   "o": [
+    "furniture fixed to the building, such as fitted wardrobes",
+    "a chair shaped to support the body comfortably during work",
+    "the fitting that holds and controls a lamp",
+    "the arrangement of furniture to serve the activities of a room"
+   ],
+   "a": 0,
+   "s": "built in furniture: furniture fixed to the building, such as fitted wardrobes. The other options describe furniture layout, an ergonomic chair, a lighting fixture.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "adaptive reuse, as used in engineering drawing, means",
+   "o": [
+    "the conversion of an existing building to a new use",
+    "the design of interior space, including its structure, services and finish",
+    "the planning and furnishing of interior space for use and beauty",
+    "the guiding idea that gives an interior its character"
+   ],
+   "a": 0,
+   "s": "adaptive reuse: the conversion of an existing building to a new use. The other options describe a design concept, interior design, interior architecture.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a wall finish.",
+   "o": [
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the material laid on a floor such as tile, timber or screed",
+    "the finish or suspended system used on the underside of a floor above",
+    "the ability of a material to withstand damp without damage"
+   ],
+   "a": 0,
+   "s": "a wall finish: the surface applied to a wall such as paint, plaster or panel. The other options describe moisture resistance, a floor finish, a ceiling treatment.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes acoustic treatment?",
+   "o": [
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the finish or suspended system used on the underside of a floor above",
+    "the material laid on a floor such as tile, timber or screed",
+    "the use of materials to control sound within a space"
+   ],
+   "a": 3,
+   "s": "acoustic treatment: the use of materials to control sound within a space. The other options describe a ceiling treatment, a wall finish, a floor finish.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a design concept.",
+   "o": [
+    "the guiding idea that gives an interior its character",
+    "design that reduces waste, energy use and harm to health",
+    "the direction given by edges, joints and mouldings in a room",
+    "the design of interior space, including its structure, services and finish"
+   ],
+   "a": 0,
+   "s": "a design concept: the guiding idea that gives an interior its character. The other options describe sustainable interior design, line in interior design, interior architecture.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "universal access is best described as",
+   "o": [
+    "the division of a space into areas for different activities",
+    "design that lets people of all abilities use a space",
+    "the arrangement of zones and furniture to suit how a space is used",
+    "the arrangement of a space without full internal walls"
+   ],
+   "a": 1,
+   "s": "universal access: design that lets people of all abilities use a space. The other options describe a zoning plan, open plan design, space planning.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes moisture resistance?",
+   "o": [
+    "the material laid on a floor such as tile, timber or screed",
+    "the list recording the material chosen for each surface in a project",
+    "the ability of a material to withstand damp without damage",
+    "the finish or suspended system used on the underside of a floor above"
+   ],
+   "a": 2,
+   "s": "moisture resistance: the ability of a material to withstand damp without damage. The other options describe a floor finish, a finish schedule, a ceiling treatment.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "a measured drawing, as used in engineering drawing, means",
+   "o": [
+    "the itemised list of materials and work with their quantities",
+    "the formal passing of the finished space to the client",
+    "the meeting at which the design is shown and explained to the client",
+    "the accurate drawing of existing conditions to scale"
+   ],
+   "a": 3,
+   "s": "a measured drawing: the accurate drawing of existing conditions to scale. The other options describe handover of a project, a client presentation, a bill of quantities for interiors.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Elements and principles of interior design, texture in interior design refers to",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the focal point that draws attention in a room",
+    "the repetition of elements that leads the eye through a space",
+    "the direction given by edges, joints and mouldings in a room"
+   ],
+   "a": 0,
+   "s": "texture in interior design: the surface quality of walls, floors and furnishings. The other options describe line in interior design, rhythm in interior design, emphasis in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "texture in interior design, as used in engineering drawing, means",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the direction given by edges, joints and mouldings in a room",
+    "the size of an element relative to the room and the people in it",
+    "the repetition of elements that leads the eye through a space"
+   ],
+   "a": 0,
+   "s": "texture in interior design: the surface quality of walls, floors and furnishings. The other options describe rhythm in interior design, line in interior design, scale in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains loose furniture.",
+   "o": [
+    "furniture that can be moved freely within a space",
+    "the arrangement of furniture to serve the activities of a room",
+    "the fitting that holds and controls a lamp",
+    "a chair shaped to support the body comfortably during work"
+   ],
+   "a": 0,
+   "s": "loose furniture: furniture that can be moved freely within a space. The other options describe an ergonomic chair, furniture layout, a lighting fixture.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "texture in interior design is best described as",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the pleasing relation of the dimensions of a space and its parts",
+    "the focal point that draws attention in a room",
+    "the agreement of colour, texture and form in a scheme"
+   ],
+   "a": 0,
+   "s": "texture in interior design: the surface quality of walls, floors and furnishings. The other options describe proportion in interior design, harmony in interior design, emphasis in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "space planning is best described as",
+   "o": [
+    "the arrangement of zones and furniture to suit how a space is used",
+    "the unobstructed width of a route or doorway",
+    "the drawing that shows movement routes and their width",
+    "the arrangement of a space without full internal walls"
+   ],
+   "a": 0,
+   "s": "space planning: the arrangement of zones and furniture to suit how a space is used. The other options describe a circulation diagram, clear width, open plan design.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "handover of a project, as used in engineering drawing, means",
+   "o": [
+    "the written statement of what a client needs a space to do",
+    "the itemised list of materials and work with their quantities",
+    "the formal passing of the finished space to the client",
+    "the measured inspection of a space before design begins"
+   ],
+   "a": 2,
+   "s": "handover of a project: the formal passing of the finished space to the client. The other options describe a bill of quantities for interiors, site survey, a design brief.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "circulation in a building, as used in engineering drawing, means",
+   "o": [
+    "the division of a space into areas for different activities",
+    "the unobstructed width of a route or doorway",
+    "the drawing that shows movement routes and their width",
+    "the routes by which people move through and between spaces"
+   ],
+   "a": 3,
+   "s": "circulation in a building: the routes by which people move through and between spaces. The other options describe clear width, a zoning plan, a circulation diagram.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a lighting fixture?",
+   "o": [
+    "the timber work such as doors, cabinets and panelling",
+    "furniture that can be moved freely within a space",
+    "an item fixed to the building such as a basin, light or handle",
+    "the fitting that holds and controls a lamp"
+   ],
+   "a": 3,
+   "s": "a lighting fixture: the fitting that holds and controls a lamp. The other options describe joinery in interiors, loose furniture, a fitting in interior work.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Interior design process and brief, a concept board refers to",
+   "o": [
+    "the measured inspection of a space before design begins",
+    "the collection of images and samples that expresses the design direction",
+    "the formal passing of the finished space to the client",
+    "the written statement of what a client needs a space to do"
+   ],
+   "a": 1,
+   "s": "a concept board: the collection of images and samples that expresses the design direction. The other options describe site survey, handover of a project, a design brief.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines built in furniture.",
+   "o": [
+    "the arrangement of furniture to serve the activities of a room",
+    "furniture fixed to the building, such as fitted wardrobes",
+    "the fitting that holds and controls a lamp",
+    "furniture that can be moved freely within a space"
+   ],
+   "a": 1,
+   "s": "built in furniture: furniture fixed to the building, such as fitted wardrobes. The other options describe furniture layout, a lighting fixture, loose furniture.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "the scope of interior design is best described as",
+   "o": [
+    "the direction given by edges, joints and mouldings in a room",
+    "the guiding idea that gives an interior its character",
+    "the range of work from space planning to finishes, furniture and lighting",
+    "the conversion of an existing building to a new use"
+   ],
+   "a": 2,
+   "s": "the scope of interior design: the range of work from space planning to finishes, furniture and lighting. The other options describe line in interior design, a design concept, adaptive reuse.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a ceiling treatment?",
+   "o": [
+    "the finish or suspended system used on the underside of a floor above",
+    "the ability of a surface to resist wear in its location",
+    "the ability of a material to withstand damp without damage",
+    "the material laid on a floor such as tile, timber or screed"
+   ],
+   "a": 0,
+   "s": "a ceiling treatment: the finish or suspended system used on the underside of a floor above. The other options describe moisture resistance, a floor finish, durability of a finish.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines clear width.",
+   "o": [
+    "the drawing that shows movement routes and their width",
+    "design that lets people of all abilities use a space",
+    "the unobstructed width of a route or doorway",
+    "the arrangement of zones and furniture to suit how a space is used"
+   ],
+   "a": 2,
+   "s": "clear width: the unobstructed width of a route or doorway. The other options describe space planning, a circulation diagram, universal access.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes line in interior design?",
+   "o": [
+    "the surface quality of walls, floors and furnishings",
+    "the pleasing relation of the dimensions of a space and its parts",
+    "the direction given by edges, joints and mouldings in a room",
+    "the focal point that draws attention in a room"
+   ],
+   "a": 2,
+   "s": "line in interior design: the direction given by edges, joints and mouldings in a room. The other options describe emphasis in interior design, texture in interior design, proportion in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "clear width, as used in engineering drawing, means",
+   "o": [
+    "the arrangement of a space without full internal walls",
+    "the unobstructed width of a route or doorway",
+    "the drawing that shows movement routes and their width",
+    "the division of a space into areas for different activities"
+   ],
+   "a": 1,
+   "s": "clear width: the unobstructed width of a route or doorway. The other options describe a zoning plan, open plan design, a circulation diagram.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "furniture layout is best described as",
+   "o": [
+    "the fitting that holds and controls a lamp",
+    "the arrangement of furniture to serve the activities of a room",
+    "furniture fixed to the building, such as fitted wardrobes",
+    "furniture that can be moved freely within a space"
+   ],
+   "a": 1,
+   "s": "furniture layout: the arrangement of furniture to serve the activities of a room. The other options describe a lighting fixture, loose furniture, built in furniture.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "space planning, as used in engineering drawing, means",
+   "o": [
+    "the arrangement of a space without full internal walls",
+    "the division of a space into areas for different activities",
+    "the unobstructed width of a route or doorway",
+    "the arrangement of zones and furniture to suit how a space is used"
+   ],
+   "a": 3,
+   "s": "space planning: the arrangement of zones and furniture to suit how a space is used. The other options describe clear width, a zoning plan, open plan design.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "circulation in a building is best described as",
+   "o": [
+    "the division of a space into areas for different activities",
+    "the routes by which people move through and between spaces",
+    "the arrangement of a space without full internal walls",
+    "the unobstructed width of a route or doorway"
+   ],
+   "a": 1,
+   "s": "circulation in a building: the routes by which people move through and between spaces. The other options describe clear width, a zoning plan, open plan design.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "the scope of interior design, as used in engineering drawing, means",
+   "o": [
+    "design that reduces waste, energy use and harm to health",
+    "the range of work from space planning to finishes, furniture and lighting",
+    "the planning and furnishing of interior space for use and beauty",
+    "the design of interior space, including its structure, services and finish"
+   ],
+   "a": 1,
+   "s": "the scope of interior design: the range of work from space planning to finishes, furniture and lighting. The other options describe interior architecture, interior design, sustainable interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the scope of interior design.",
+   "o": [
+    "the planning and furnishing of interior space for use and beauty",
+    "the range of work from space planning to finishes, furniture and lighting",
+    "the design of interior space, including its structure, services and finish",
+    "the guiding idea that gives an interior its character"
+   ],
+   "a": 1,
+   "s": "the scope of interior design: the range of work from space planning to finishes, furniture and lighting. The other options describe interior architecture, a design concept, interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Interior materials and finishes, durability of a finish refers to",
+   "o": [
+    "the ability of a surface to resist wear in its location",
+    "the material laid on a floor such as tile, timber or screed",
+    "the list recording the material chosen for each surface in a project",
+    "the finish or suspended system used on the underside of a floor above"
+   ],
+   "a": 0,
+   "s": "durability of a finish: the ability of a surface to resist wear in its location. The other options describe a floor finish, a finish schedule, a ceiling treatment.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Furniture and fittings, a fitting in interior work refers to",
+   "o": [
+    "furniture fixed to the building, such as fitted wardrobes",
+    "an item fixed to the building such as a basin, light or handle",
+    "a chair shaped to support the body comfortably during work",
+    "furniture that can be moved freely within a space"
+   ],
+   "a": 1,
+   "s": "a fitting in interior work: an item fixed to the building such as a basin, light or handle. The other options describe built in furniture, loose furniture, an ergonomic chair.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes open plan design?",
+   "o": [
+    "design that lets people of all abilities use a space",
+    "the unobstructed width of a route or doorway",
+    "the arrangement of a space without full internal walls",
+    "the arrangement of zones and furniture to suit how a space is used"
+   ],
+   "a": 2,
+   "s": "open plan design: the arrangement of a space without full internal walls. The other options describe universal access, space planning, clear width.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of interior architecture, adaptive reuse refers to",
+   "o": [
+    "the conversion of an existing building to a new use",
+    "the design of interior space, including its structure, services and finish",
+    "the direction given by edges, joints and mouldings in a room",
+    "the planning and furnishing of interior space for use and beauty"
+   ],
+   "a": 0,
+   "s": "adaptive reuse: the conversion of an existing building to a new use. The other options describe interior architecture, interior design, line in interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Furniture and fittings, furniture layout refers to",
+   "o": [
+    "the arrangement of furniture to serve the activities of a room",
+    "an item fixed to the building such as a basin, light or handle",
+    "the fitting that holds and controls a lamp",
+    "a chair shaped to support the body comfortably during work"
+   ],
+   "a": 0,
+   "s": "furniture layout: the arrangement of furniture to serve the activities of a room. The other options describe a lighting fixture, an ergonomic chair, a fitting in interior work.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "interior architecture is best described as",
+   "o": [
+    "the planning and furnishing of interior space for use and beauty",
+    "the range of work from space planning to finishes, furniture and lighting",
+    "the design of interior space, including its structure, services and finish",
+    "the direction given by edges, joints and mouldings in a room"
+   ],
+   "a": 2,
+   "s": "interior architecture: the design of interior space, including its structure, services and finish. The other options describe interior design, the scope of interior design, line in interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Furniture and fittings, joinery in interiors refers to",
+   "o": [
+    "the fitting that holds and controls a lamp",
+    "the timber work such as doors, cabinets and panelling",
+    "the arrangement of furniture to serve the activities of a room",
+    "furniture that can be moved freely within a space"
+   ],
+   "a": 1,
+   "s": "joinery in interiors: the timber work such as doors, cabinets and panelling. The other options describe loose furniture, a lighting fixture, furniture layout.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Meaning and scope of interior architecture, interior architecture refers to",
+   "o": [
+    "the planning and furnishing of interior space for use and beauty",
+    "the range of work from space planning to finishes, furniture and lighting",
+    "design that reduces waste, energy use and harm to health",
+    "the design of interior space, including its structure, services and finish"
+   ],
+   "a": 3,
+   "s": "interior architecture: the design of interior space, including its structure, services and finish. The other options describe sustainable interior design, the scope of interior design, interior design.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "clear width is best described as",
+   "o": [
+    "design that lets people of all abilities use a space",
+    "the routes by which people move through and between spaces",
+    "the unobstructed width of a route or doorway",
+    "the division of a space into areas for different activities"
+   ],
+   "a": 2,
+   "s": "clear width: the unobstructed width of a route or doorway. The other options describe a zoning plan, universal access, circulation in a building.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "a ceiling treatment is best described as",
+   "o": [
+    "the ability of a surface to resist wear in its location",
+    "the list recording the material chosen for each surface in a project",
+    "the finish or suspended system used on the underside of a floor above",
+    "the material laid on a floor such as tile, timber or screed"
+   ],
+   "a": 2,
+   "s": "a ceiling treatment: the finish or suspended system used on the underside of a floor above. The other options describe durability of a finish, a finish schedule, a floor finish.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes rhythm in interior design?",
+   "o": [
+    "the repetition of elements that leads the eye through a space",
+    "the surface quality of walls, floors and furnishings",
+    "the focal point that draws attention in a room",
+    "the agreement of colour, texture and form in a scheme"
+   ],
+   "a": 0,
+   "s": "rhythm in interior design: the repetition of elements that leads the eye through a space. The other options describe texture in interior design, harmony in interior design, emphasis in interior design.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Interior materials and finishes, a wall finish refers to",
+   "o": [
+    "the surface applied to a wall such as paint, plaster or panel",
+    "the finish or suspended system used on the underside of a floor above",
+    "the material laid on a floor such as tile, timber or screed",
+    "the list recording the material chosen for each surface in a project"
+   ],
+   "a": 0,
+   "s": "a wall finish: the surface applied to a wall such as paint, plaster or panel. The other options describe a ceiling treatment, a finish schedule, a floor finish.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the unobstructed width of a route or doorway” describes which of the following?",
+   "o": [
+    "universal access",
+    "circulation in a building",
+    "clear width",
+    "a circulation diagram"
+   ],
+   "a": 2,
+   "s": "clear width: the unobstructed width of a route or doorway.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “furniture fixed to the building, such as fitted wardrobes”",
+   "o": [
+    "an ergonomic chair",
+    "built in furniture",
+    "a fitting in interior work",
+    "loose furniture"
+   ],
+   "a": 1,
+   "s": "built in furniture: furniture fixed to the building, such as fitted wardrobes.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the range of work from space planning to finishes, furniture and lighting” describes which of the following?",
+   "o": [
+    "interior design",
+    "adaptive reuse",
+    "the scope of interior design",
+    "a design concept"
+   ],
+   "a": 2,
+   "s": "the scope of interior design: the range of work from space planning to finishes, furniture and lighting.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the measured inspection of a space before design begins.",
+   "o": [
+    "a client presentation",
+    "site survey",
+    "a design brief",
+    "handover of a project"
+   ],
+   "a": 1,
+   "s": "site survey: the measured inspection of a space before design begins.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the use of materials to control sound within a space.",
+   "o": [
+    "moisture resistance",
+    "a wall finish",
+    "a finish schedule",
+    "acoustic treatment"
+   ],
+   "a": 3,
+   "s": "acoustic treatment: the use of materials to control sound within a space.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “an item fixed to the building such as a basin, light or handle” describes which of the following?",
+   "o": [
+    "loose furniture",
+    "joinery in interiors",
+    "a fitting in interior work",
+    "furniture layout"
+   ],
+   "a": 2,
+   "s": "a fitting in interior work: an item fixed to the building such as a basin, light or handle.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the unobstructed width of a route or doorway?",
+   "o": [
+    "open plan design",
+    "a circulation diagram",
+    "circulation in a building",
+    "clear width"
+   ],
+   "a": 3,
+   "s": "clear width: the unobstructed width of a route or doorway.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the written statement of what a client needs a space to do.",
+   "o": [
+    "a client presentation",
+    "site survey",
+    "a design brief",
+    "a measured drawing"
+   ],
+   "a": 2,
+   "s": "a design brief: the written statement of what a client needs a space to do.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the repetition of elements that leads the eye through a space”",
+   "o": [
+    "line in interior design",
+    "harmony in interior design",
+    "emphasis in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 3,
+   "s": "rhythm in interior design: the repetition of elements that leads the eye through a space.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the design of interior space, including its structure, services and finish” describes which of the following?",
+   "o": [
+    "the scope of interior design",
+    "interior architecture",
+    "line in interior design",
+    "adaptive reuse"
+   ],
+   "a": 1,
+   "s": "interior architecture: the design of interior space, including its structure, services and finish.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the formal passing of the finished space to the client”",
+   "o": [
+    "a measured drawing",
+    "a concept board",
+    "a client presentation",
+    "handover of a project"
+   ],
+   "a": 3,
+   "s": "handover of a project: the formal passing of the finished space to the client.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the division of a space into areas for different activities” describes which of the following?",
+   "o": [
+    "a circulation diagram",
+    "clear width",
+    "a zoning plan",
+    "universal access"
+   ],
+   "a": 2,
+   "s": "a zoning plan: the division of a space into areas for different activities.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “furniture that can be moved freely within a space” describes which of the following?",
+   "o": [
+    "a fitting in interior work",
+    "an ergonomic chair",
+    "loose furniture",
+    "furniture layout"
+   ],
+   "a": 2,
+   "s": "loose furniture: furniture that can be moved freely within a space.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means furniture that can be moved freely within a space?",
+   "o": [
+    "furniture layout",
+    "an ergonomic chair",
+    "a fitting in interior work",
+    "loose furniture"
+   ],
+   "a": 3,
+   "s": "loose furniture: furniture that can be moved freely within a space.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "“the focal point that draws attention in a room” is the definition of",
+   "o": [
+    "emphasis in interior design",
+    "harmony in interior design",
+    "proportion in interior design",
+    "texture in interior design"
+   ],
+   "a": 0,
+   "s": "emphasis in interior design: the focal point that draws attention in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the finish or suspended system used on the underside of a floor above.",
+   "o": [
+    "moisture resistance",
+    "a finish schedule",
+    "a ceiling treatment",
+    "acoustic treatment"
+   ],
+   "a": 2,
+   "s": "a ceiling treatment: the finish or suspended system used on the underside of a floor above.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the itemised list of materials and work with their quantities” describes which of the following?",
+   "o": [
+    "a design brief",
+    "a measured drawing",
+    "a bill of quantities for interiors",
+    "a concept board"
+   ],
+   "a": 2,
+   "s": "a bill of quantities for interiors: the itemised list of materials and work with their quantities.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the written statement of what a client needs a space to do” describes which of the following?",
+   "o": [
+    "a concept board",
+    "a design brief",
+    "a client presentation",
+    "a bill of quantities for interiors"
+   ],
+   "a": 1,
+   "s": "a design brief: the written statement of what a client needs a space to do.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the surface quality of walls, floors and furnishings.",
+   "o": [
+    "line in interior design",
+    "proportion in interior design",
+    "texture in interior design",
+    "emphasis in interior design"
+   ],
+   "a": 2,
+   "s": "texture in interior design: the surface quality of walls, floors and furnishings.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the accurate drawing of existing conditions to scale” describes which of the following?",
+   "o": [
+    "a bill of quantities for interiors",
+    "a design brief",
+    "a concept board",
+    "a measured drawing"
+   ],
+   "a": 3,
+   "s": "a measured drawing: the accurate drawing of existing conditions to scale.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the meeting at which the design is shown and explained to the client”",
+   "o": [
+    "site survey",
+    "a measured drawing",
+    "handover of a project",
+    "a client presentation"
+   ],
+   "a": 3,
+   "s": "a client presentation: the meeting at which the design is shown and explained to the client.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “design that reduces waste, energy use and harm to health” describes which of the following?",
+   "o": [
+    "sustainable interior design",
+    "a design concept",
+    "line in interior design",
+    "interior architecture"
+   ],
+   "a": 0,
+   "s": "sustainable interior design: design that reduces waste, energy use and harm to health.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the planning and furnishing of interior space for use and beauty.",
+   "o": [
+    "interior architecture",
+    "adaptive reuse",
+    "a design concept",
+    "interior design"
+   ],
+   "a": 3,
+   "s": "interior design: the planning and furnishing of interior space for use and beauty.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the repetition of elements that leads the eye through a space?",
+   "o": [
+    "rhythm in interior design",
+    "harmony in interior design",
+    "texture in interior design",
+    "line in interior design"
+   ],
+   "a": 0,
+   "s": "rhythm in interior design: the repetition of elements that leads the eye through a space.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "“furniture that can be moved freely within a space” is the definition of",
+   "o": [
+    "an ergonomic chair",
+    "loose furniture",
+    "furniture layout",
+    "a lighting fixture"
+   ],
+   "a": 1,
+   "s": "loose furniture: furniture that can be moved freely within a space.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "“the surface applied to a wall such as paint, plaster or panel” is the definition of",
+   "o": [
+    "durability of a finish",
+    "a ceiling treatment",
+    "a wall finish",
+    "moisture resistance"
+   ],
+   "a": 2,
+   "s": "a wall finish: the surface applied to a wall such as paint, plaster or panel.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the fitting that holds and controls a lamp” describes which of the following?",
+   "o": [
+    "an ergonomic chair",
+    "a lighting fixture",
+    "furniture layout",
+    "built in furniture"
+   ],
+   "a": 1,
+   "s": "a lighting fixture: the fitting that holds and controls a lamp.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability of a surface to resist wear in its location”",
+   "o": [
+    "a wall finish",
+    "a floor finish",
+    "durability of a finish",
+    "a finish schedule"
+   ],
+   "a": 2,
+   "s": "durability of a finish: the ability of a surface to resist wear in its location.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the fitting that holds and controls a lamp?",
+   "o": [
+    "a fitting in interior work",
+    "an ergonomic chair",
+    "loose furniture",
+    "a lighting fixture"
+   ],
+   "a": 3,
+   "s": "a lighting fixture: the fitting that holds and controls a lamp.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "“the ability of a surface to resist wear in its location” is the definition of",
+   "o": [
+    "moisture resistance",
+    "acoustic treatment",
+    "a finish schedule",
+    "durability of a finish"
+   ],
+   "a": 3,
+   "s": "durability of a finish: the ability of a surface to resist wear in its location.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the ability of a material to withstand damp without damage”",
+   "o": [
+    "durability of a finish",
+    "moisture resistance",
+    "a floor finish",
+    "a wall finish"
+   ],
+   "a": 1,
+   "s": "moisture resistance: the ability of a material to withstand damp without damage.",
+   "t": "Interior materials and finishes",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the direction given by edges, joints and mouldings in a room”",
+   "o": [
+    "texture in interior design",
+    "scale in interior design",
+    "line in interior design",
+    "harmony in interior design"
+   ],
+   "a": 2,
+   "s": "line in interior design: the direction given by edges, joints and mouldings in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unobstructed width of a route or doorway”",
+   "o": [
+    "circulation in a building",
+    "open plan design",
+    "a zoning plan",
+    "clear width"
+   ],
+   "a": 3,
+   "s": "clear width: the unobstructed width of a route or doorway.",
+   "t": "Space planning and circulation",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the collection of images and samples that expresses the design direction.",
+   "o": [
+    "site survey",
+    "a concept board",
+    "a client presentation",
+    "a measured drawing"
+   ],
+   "a": 1,
+   "s": "a concept board: the collection of images and samples that expresses the design direction.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the itemised list of materials and work with their quantities”",
+   "o": [
+    "a measured drawing",
+    "site survey",
+    "a design brief",
+    "a bill of quantities for interiors"
+   ],
+   "a": 3,
+   "s": "a bill of quantities for interiors: the itemised list of materials and work with their quantities.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the timber work such as doors, cabinets and panelling” describes which of the following?",
+   "o": [
+    "a lighting fixture",
+    "an ergonomic chair",
+    "joinery in interiors",
+    "furniture layout"
+   ],
+   "a": 2,
+   "s": "joinery in interiors: the timber work such as doors, cabinets and panelling.",
+   "t": "Furniture and fittings",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the size of an element relative to the room and the people in it” describes which of the following?",
+   "o": [
+    "rhythm in interior design",
+    "line in interior design",
+    "scale in interior design",
+    "texture in interior design"
+   ],
+   "a": 2,
+   "s": "scale in interior design: the size of an element relative to the room and the people in it.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the focal point that draws attention in a room.",
+   "o": [
+    "scale in interior design",
+    "line in interior design",
+    "emphasis in interior design",
+    "harmony in interior design"
+   ],
+   "a": 2,
+   "s": "emphasis in interior design: the focal point that draws attention in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the measured inspection of a space before design begins” describes which of the following?",
+   "o": [
+    "a client presentation",
+    "a measured drawing",
+    "site survey",
+    "a design brief"
+   ],
+   "a": 2,
+   "s": "site survey: the measured inspection of a space before design begins.",
+   "t": "Interior design process and brief",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the pleasing relation of the dimensions of a space and its parts?",
+   "o": [
+    "texture in interior design",
+    "harmony in interior design",
+    "proportion in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 2,
+   "s": "proportion in interior design: the pleasing relation of the dimensions of a space and its parts.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the size of an element relative to the room and the people in it”",
+   "o": [
+    "proportion in interior design",
+    "scale in interior design",
+    "rhythm in interior design",
+    "texture in interior design"
+   ],
+   "a": 1,
+   "s": "scale in interior design: the size of an element relative to the room and the people in it.",
+   "t": "Elements and principles of interior design",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as design that reduces waste, energy use and harm to health.",
+   "o": [
+    "interior design",
+    "sustainable interior design",
+    "the scope of interior design",
+    "a design concept"
+   ],
+   "a": 1,
+   "s": "sustainable interior design: design that reduces waste, energy use and harm to health.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as an item fixed to the building such as a basin, light or handle.",
+   "o": [
+    "a fitting in interior work",
+    "furniture layout",
+    "built in furniture",
+    "an ergonomic chair"
+   ],
+   "a": 0,
+   "s": "a fitting in interior work: an item fixed to the building such as a basin, light or handle.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the conversion of an existing building to a new use?",
+   "o": [
+    "interior design",
+    "adaptive reuse",
+    "interior architecture",
+    "sustainable interior design"
+   ],
+   "a": 1,
+   "s": "adaptive reuse: the conversion of an existing building to a new use.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the meeting at which the design is shown and explained to the client.",
+   "o": [
+    "a measured drawing",
+    "a concept board",
+    "site survey",
+    "a client presentation"
+   ],
+   "a": 3,
+   "s": "a client presentation: the meeting at which the design is shown and explained to the client.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "“the range of work from space planning to finishes, furniture and lighting” is the definition of",
+   "o": [
+    "interior architecture",
+    "a design concept",
+    "sustainable interior design",
+    "the scope of interior design"
+   ],
+   "a": 3,
+   "s": "the scope of interior design: the range of work from space planning to finishes, furniture and lighting.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the guiding idea that gives an interior its character” describes which of the following?",
+   "o": [
+    "interior design",
+    "the scope of interior design",
+    "a design concept",
+    "line in interior design"
+   ],
+   "a": 2,
+   "s": "a design concept: the guiding idea that gives an interior its character.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the accurate drawing of existing conditions to scale.",
+   "o": [
+    "a design brief",
+    "a measured drawing",
+    "a client presentation",
+    "handover of a project"
+   ],
+   "a": 1,
+   "s": "a measured drawing: the accurate drawing of existing conditions to scale.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the range of work from space planning to finishes, furniture and lighting”",
+   "o": [
+    "line in interior design",
+    "interior design",
+    "interior architecture",
+    "the scope of interior design"
+   ],
+   "a": 3,
+   "s": "the scope of interior design: the range of work from space planning to finishes, furniture and lighting.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "“the measured inspection of a space before design begins” is the definition of",
+   "o": [
+    "a concept board",
+    "site survey",
+    "a bill of quantities for interiors",
+    "handover of a project"
+   ],
+   "a": 1,
+   "s": "site survey: the measured inspection of a space before design begins.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "“the conversion of an existing building to a new use” is the definition of",
+   "o": [
+    "adaptive reuse",
+    "sustainable interior design",
+    "the scope of interior design",
+    "interior architecture"
+   ],
+   "a": 0,
+   "s": "adaptive reuse: the conversion of an existing building to a new use.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "“design that reduces waste, energy use and harm to health” is the definition of",
+   "o": [
+    "sustainable interior design",
+    "interior design",
+    "the scope of interior design",
+    "a design concept"
+   ],
+   "a": 0,
+   "s": "sustainable interior design: design that reduces waste, energy use and harm to health.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the ability of a surface to resist wear in its location” describes which of the following?",
+   "o": [
+    "moisture resistance",
+    "durability of a finish",
+    "a wall finish",
+    "a floor finish"
+   ],
+   "a": 1,
+   "s": "durability of a finish: the ability of a surface to resist wear in its location.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the fitting that holds and controls a lamp.",
+   "o": [
+    "joinery in interiors",
+    "a lighting fixture",
+    "furniture layout",
+    "built in furniture"
+   ],
+   "a": 1,
+   "s": "a lighting fixture: the fitting that holds and controls a lamp.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the routes by which people move through and between spaces” describes which of the following?",
+   "o": [
+    "a zoning plan",
+    "circulation in a building",
+    "universal access",
+    "a circulation diagram"
+   ],
+   "a": 1,
+   "s": "circulation in a building: the routes by which people move through and between spaces.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means design that reduces waste, energy use and harm to health?",
+   "o": [
+    "a design concept",
+    "line in interior design",
+    "sustainable interior design",
+    "interior architecture"
+   ],
+   "a": 2,
+   "s": "sustainable interior design: design that reduces waste, energy use and harm to health.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement of furniture to serve the activities of a room.",
+   "o": [
+    "furniture layout",
+    "built in furniture",
+    "an ergonomic chair",
+    "a fitting in interior work"
+   ],
+   "a": 0,
+   "s": "furniture layout: the arrangement of furniture to serve the activities of a room.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability of a material to withstand damp without damage?",
+   "o": [
+    "a finish schedule",
+    "moisture resistance",
+    "a ceiling treatment",
+    "a floor finish"
+   ],
+   "a": 1,
+   "s": "moisture resistance: the ability of a material to withstand damp without damage.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the timber work such as doors, cabinets and panelling.",
+   "o": [
+    "loose furniture",
+    "joinery in interiors",
+    "an ergonomic chair",
+    "a lighting fixture"
+   ],
+   "a": 1,
+   "s": "joinery in interiors: the timber work such as doors, cabinets and panelling.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the size of an element relative to the room and the people in it?",
+   "o": [
+    "line in interior design",
+    "proportion in interior design",
+    "rhythm in interior design",
+    "scale in interior design"
+   ],
+   "a": 3,
+   "s": "scale in interior design: the size of an element relative to the room and the people in it.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the formal passing of the finished space to the client” describes which of the following?",
+   "o": [
+    "a concept board",
+    "a bill of quantities for interiors",
+    "handover of a project",
+    "a design brief"
+   ],
+   "a": 2,
+   "s": "handover of a project: the formal passing of the finished space to the client.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the surface applied to a wall such as paint, plaster or panel” describes which of the following?",
+   "o": [
+    "a finish schedule",
+    "a wall finish",
+    "a floor finish",
+    "moisture resistance"
+   ],
+   "a": 1,
+   "s": "a wall finish: the surface applied to a wall such as paint, plaster or panel.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the drawing that shows movement routes and their width” is the definition of",
+   "o": [
+    "circulation in a building",
+    "a zoning plan",
+    "a circulation diagram",
+    "space planning"
+   ],
+   "a": 2,
+   "s": "a circulation diagram: the drawing that shows movement routes and their width.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means furniture fixed to the building, such as fitted wardrobes?",
+   "o": [
+    "built in furniture",
+    "a lighting fixture",
+    "loose furniture",
+    "furniture layout"
+   ],
+   "a": 0,
+   "s": "built in furniture: furniture fixed to the building, such as fitted wardrobes.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "“the division of a space into areas for different activities” is the definition of",
+   "o": [
+    "a circulation diagram",
+    "a zoning plan",
+    "clear width",
+    "universal access"
+   ],
+   "a": 1,
+   "s": "a zoning plan: the division of a space into areas for different activities.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the measured inspection of a space before design begins?",
+   "o": [
+    "site survey",
+    "a measured drawing",
+    "a bill of quantities for interiors",
+    "a client presentation"
+   ],
+   "a": 0,
+   "s": "site survey: the measured inspection of a space before design begins.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the surface applied to a wall such as paint, plaster or panel”",
+   "o": [
+    "durability of a finish",
+    "a ceiling treatment",
+    "a wall finish",
+    "moisture resistance"
+   ],
+   "a": 2,
+   "s": "a wall finish: the surface applied to a wall such as paint, plaster or panel.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "“a chair shaped to support the body comfortably during work” is the definition of",
+   "o": [
+    "a fitting in interior work",
+    "an ergonomic chair",
+    "furniture layout",
+    "a lighting fixture"
+   ],
+   "a": 1,
+   "s": "an ergonomic chair: a chair shaped to support the body comfortably during work.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "“design that lets people of all abilities use a space” is the definition of",
+   "o": [
+    "open plan design",
+    "universal access",
+    "space planning",
+    "a zoning plan"
+   ],
+   "a": 1,
+   "s": "universal access: design that lets people of all abilities use a space.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the pleasing relation of the dimensions of a space and its parts”",
+   "o": [
+    "scale in interior design",
+    "harmony in interior design",
+    "proportion in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 2,
+   "s": "proportion in interior design: the pleasing relation of the dimensions of a space and its parts.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "“furniture fixed to the building, such as fitted wardrobes” is the definition of",
+   "o": [
+    "a fitting in interior work",
+    "joinery in interiors",
+    "a lighting fixture",
+    "built in furniture"
+   ],
+   "a": 3,
+   "s": "built in furniture: furniture fixed to the building, such as fitted wardrobes.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "“the fitting that holds and controls a lamp” is the definition of",
+   "o": [
+    "built in furniture",
+    "an ergonomic chair",
+    "loose furniture",
+    "a lighting fixture"
+   ],
+   "a": 3,
+   "s": "a lighting fixture: the fitting that holds and controls a lamp.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the design of interior space, including its structure, services and finish”",
+   "o": [
+    "adaptive reuse",
+    "sustainable interior design",
+    "interior design",
+    "interior architecture"
+   ],
+   "a": 3,
+   "s": "interior architecture: the design of interior space, including its structure, services and finish.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the collection of images and samples that expresses the design direction”",
+   "o": [
+    "a design brief",
+    "a concept board",
+    "a measured drawing",
+    "a client presentation"
+   ],
+   "a": 1,
+   "s": "a concept board: the collection of images and samples that expresses the design direction.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "“the routes by which people move through and between spaces” is the definition of",
+   "o": [
+    "circulation in a building",
+    "space planning",
+    "universal access",
+    "a circulation diagram"
+   ],
+   "a": 0,
+   "s": "circulation in a building: the routes by which people move through and between spaces.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the written statement of what a client needs a space to do” is the definition of",
+   "o": [
+    "a measured drawing",
+    "a design brief",
+    "a client presentation",
+    "a bill of quantities for interiors"
+   ],
+   "a": 1,
+   "s": "a design brief: the written statement of what a client needs a space to do.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a chair shaped to support the body comfortably during work?",
+   "o": [
+    "a fitting in interior work",
+    "an ergonomic chair",
+    "furniture layout",
+    "joinery in interiors"
+   ],
+   "a": 1,
+   "s": "an ergonomic chair: a chair shaped to support the body comfortably during work.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the timber work such as doors, cabinets and panelling”",
+   "o": [
+    "a fitting in interior work",
+    "loose furniture",
+    "joinery in interiors",
+    "built in furniture"
+   ],
+   "a": 2,
+   "s": "joinery in interiors: the timber work such as doors, cabinets and panelling.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "“the formal passing of the finished space to the client” is the definition of",
+   "o": [
+    "handover of a project",
+    "a measured drawing",
+    "site survey",
+    "a concept board"
+   ],
+   "a": 0,
+   "s": "handover of a project: the formal passing of the finished space to the client.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the written statement of what a client needs a space to do?",
+   "o": [
+    "a design brief",
+    "site survey",
+    "a client presentation",
+    "a concept board"
+   ],
+   "a": 0,
+   "s": "a design brief: the written statement of what a client needs a space to do.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “design that reduces waste, energy use and harm to health”",
+   "o": [
+    "line in interior design",
+    "interior architecture",
+    "adaptive reuse",
+    "sustainable interior design"
+   ],
+   "a": 3,
+   "s": "sustainable interior design: design that reduces waste, energy use and harm to health.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the list recording the material chosen for each surface in a project”",
+   "o": [
+    "a finish schedule",
+    "a ceiling treatment",
+    "a wall finish",
+    "durability of a finish"
+   ],
+   "a": 0,
+   "s": "a finish schedule: the list recording the material chosen for each surface in a project.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of materials to control sound within a space?",
+   "o": [
+    "a floor finish",
+    "a wall finish",
+    "acoustic treatment",
+    "moisture resistance"
+   ],
+   "a": 2,
+   "s": "acoustic treatment: the use of materials to control sound within a space.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of zones and furniture to suit how a space is used?",
+   "o": [
+    "open plan design",
+    "circulation in a building",
+    "a circulation diagram",
+    "space planning"
+   ],
+   "a": 3,
+   "s": "space planning: the arrangement of zones and furniture to suit how a space is used.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the design of interior space, including its structure, services and finish” is the definition of",
+   "o": [
+    "the scope of interior design",
+    "interior architecture",
+    "interior design",
+    "sustainable interior design"
+   ],
+   "a": 1,
+   "s": "interior architecture: the design of interior space, including its structure, services and finish.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the unobstructed width of a route or doorway.",
+   "o": [
+    "clear width",
+    "universal access",
+    "a circulation diagram",
+    "open plan design"
+   ],
+   "a": 0,
+   "s": "clear width: the unobstructed width of a route or doorway.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the conversion of an existing building to a new use”",
+   "o": [
+    "the scope of interior design",
+    "adaptive reuse",
+    "line in interior design",
+    "sustainable interior design"
+   ],
+   "a": 1,
+   "s": "adaptive reuse: the conversion of an existing building to a new use.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an item fixed to the building such as a basin, light or handle”",
+   "o": [
+    "joinery in interiors",
+    "a fitting in interior work",
+    "an ergonomic chair",
+    "a lighting fixture"
+   ],
+   "a": 1,
+   "s": "a fitting in interior work: an item fixed to the building such as a basin, light or handle.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the repetition of elements that leads the eye through a space.",
+   "o": [
+    "harmony in interior design",
+    "emphasis in interior design",
+    "line in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 3,
+   "s": "rhythm in interior design: the repetition of elements that leads the eye through a space.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the accurate drawing of existing conditions to scale”",
+   "o": [
+    "a design brief",
+    "site survey",
+    "a measured drawing",
+    "handover of a project"
+   ],
+   "a": 2,
+   "s": "a measured drawing: the accurate drawing of existing conditions to scale.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the drawing that shows movement routes and their width.",
+   "o": [
+    "space planning",
+    "a zoning plan",
+    "clear width",
+    "a circulation diagram"
+   ],
+   "a": 3,
+   "s": "a circulation diagram: the drawing that shows movement routes and their width.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a chair shaped to support the body comfortably during work.",
+   "o": [
+    "an ergonomic chair",
+    "joinery in interiors",
+    "a fitting in interior work",
+    "a lighting fixture"
+   ],
+   "a": 0,
+   "s": "an ergonomic chair: a chair shaped to support the body comfortably during work.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the routes by which people move through and between spaces?",
+   "o": [
+    "a zoning plan",
+    "circulation in a building",
+    "space planning",
+    "a circulation diagram"
+   ],
+   "a": 1,
+   "s": "circulation in a building: the routes by which people move through and between spaces.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the routes by which people move through and between spaces”",
+   "o": [
+    "circulation in a building",
+    "space planning",
+    "clear width",
+    "a zoning plan"
+   ],
+   "a": 0,
+   "s": "circulation in a building: the routes by which people move through and between spaces.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the guiding idea that gives an interior its character” is the definition of",
+   "o": [
+    "line in interior design",
+    "interior architecture",
+    "a design concept",
+    "interior design"
+   ],
+   "a": 2,
+   "s": "a design concept: the guiding idea that gives an interior its character.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the size of an element relative to the room and the people in it.",
+   "o": [
+    "rhythm in interior design",
+    "emphasis in interior design",
+    "scale in interior design",
+    "harmony in interior design"
+   ],
+   "a": 2,
+   "s": "scale in interior design: the size of an element relative to the room and the people in it.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the surface quality of walls, floors and furnishings?",
+   "o": [
+    "texture in interior design",
+    "rhythm in interior design",
+    "scale in interior design",
+    "proportion in interior design"
+   ],
+   "a": 0,
+   "s": "texture in interior design: the surface quality of walls, floors and furnishings.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the material laid on a floor such as tile, timber or screed.",
+   "o": [
+    "a floor finish",
+    "a ceiling treatment",
+    "a wall finish",
+    "a finish schedule"
+   ],
+   "a": 0,
+   "s": "a floor finish: the material laid on a floor such as tile, timber or screed.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the pleasing relation of the dimensions of a space and its parts.",
+   "o": [
+    "rhythm in interior design",
+    "emphasis in interior design",
+    "proportion in interior design",
+    "line in interior design"
+   ],
+   "a": 2,
+   "s": "proportion in interior design: the pleasing relation of the dimensions of a space and its parts.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the arrangement of zones and furniture to suit how a space is used” describes which of the following?",
+   "o": [
+    "circulation in a building",
+    "clear width",
+    "open plan design",
+    "space planning"
+   ],
+   "a": 3,
+   "s": "space planning: the arrangement of zones and furniture to suit how a space is used.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the drawing that shows movement routes and their width”",
+   "o": [
+    "a circulation diagram",
+    "clear width",
+    "space planning",
+    "a zoning plan"
+   ],
+   "a": 0,
+   "s": "a circulation diagram: the drawing that shows movement routes and their width.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the ability of a surface to resist wear in its location.",
+   "o": [
+    "a floor finish",
+    "durability of a finish",
+    "a ceiling treatment",
+    "a finish schedule"
+   ],
+   "a": 1,
+   "s": "durability of a finish: the ability of a surface to resist wear in its location.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the ability of a surface to resist wear in its location?",
+   "o": [
+    "durability of a finish",
+    "acoustic treatment",
+    "a finish schedule",
+    "moisture resistance"
+   ],
+   "a": 0,
+   "s": "durability of a finish: the ability of a surface to resist wear in its location.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "“the size of an element relative to the room and the people in it” is the definition of",
+   "o": [
+    "harmony in interior design",
+    "line in interior design",
+    "scale in interior design",
+    "proportion in interior design"
+   ],
+   "a": 2,
+   "s": "scale in interior design: the size of an element relative to the room and the people in it.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "“the itemised list of materials and work with their quantities” is the definition of",
+   "o": [
+    "a design brief",
+    "a client presentation",
+    "a bill of quantities for interiors",
+    "a concept board"
+   ],
+   "a": 2,
+   "s": "a bill of quantities for interiors: the itemised list of materials and work with their quantities.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the guiding idea that gives an interior its character?",
+   "o": [
+    "a design concept",
+    "adaptive reuse",
+    "interior design",
+    "interior architecture"
+   ],
+   "a": 0,
+   "s": "a design concept: the guiding idea that gives an interior its character.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of a space without full internal walls?",
+   "o": [
+    "a zoning plan",
+    "circulation in a building",
+    "clear width",
+    "open plan design"
+   ],
+   "a": 3,
+   "s": "open plan design: the arrangement of a space without full internal walls.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "“the arrangement of a space without full internal walls” is the definition of",
+   "o": [
+    "a zoning plan",
+    "clear width",
+    "space planning",
+    "open plan design"
+   ],
+   "a": 3,
+   "s": "open plan design: the arrangement of a space without full internal walls.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the agreement of colour, texture and form in a scheme.",
+   "o": [
+    "harmony in interior design",
+    "emphasis in interior design",
+    "texture in interior design",
+    "scale in interior design"
+   ],
+   "a": 0,
+   "s": "harmony in interior design: the agreement of colour, texture and form in a scheme.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the conversion of an existing building to a new use” describes which of the following?",
+   "o": [
+    "the scope of interior design",
+    "adaptive reuse",
+    "sustainable interior design",
+    "line in interior design"
+   ],
+   "a": 1,
+   "s": "adaptive reuse: the conversion of an existing building to a new use.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “furniture that can be moved freely within a space”",
+   "o": [
+    "an ergonomic chair",
+    "furniture layout",
+    "a fitting in interior work",
+    "loose furniture"
+   ],
+   "a": 3,
+   "s": "loose furniture: furniture that can be moved freely within a space.",
+   "t": "Furniture and fittings",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means design that lets people of all abilities use a space?",
+   "o": [
+    "a zoning plan",
+    "circulation in a building",
+    "universal access",
+    "space planning"
+   ],
+   "a": 2,
+   "s": "universal access: design that lets people of all abilities use a space.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the surface applied to a wall such as paint, plaster or panel.",
+   "o": [
+    "moisture resistance",
+    "a wall finish",
+    "a ceiling treatment",
+    "acoustic treatment"
+   ],
+   "a": 1,
+   "s": "a wall finish: the surface applied to a wall such as paint, plaster or panel.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the design of interior space, including its structure, services and finish.",
+   "o": [
+    "interior architecture",
+    "line in interior design",
+    "a design concept",
+    "sustainable interior design"
+   ],
+   "a": 0,
+   "s": "interior architecture: the design of interior space, including its structure, services and finish.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the list recording the material chosen for each surface in a project.",
+   "o": [
+    "moisture resistance",
+    "a finish schedule",
+    "durability of a finish",
+    "a ceiling treatment"
+   ],
+   "a": 1,
+   "s": "a finish schedule: the list recording the material chosen for each surface in a project.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of a space without full internal walls”",
+   "o": [
+    "circulation in a building",
+    "clear width",
+    "space planning",
+    "open plan design"
+   ],
+   "a": 3,
+   "s": "open plan design: the arrangement of a space without full internal walls.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the itemised list of materials and work with their quantities.",
+   "o": [
+    "site survey",
+    "a client presentation",
+    "a bill of quantities for interiors",
+    "a design brief"
+   ],
+   "a": 2,
+   "s": "a bill of quantities for interiors: the itemised list of materials and work with their quantities.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "“the pleasing relation of the dimensions of a space and its parts” is the definition of",
+   "o": [
+    "texture in interior design",
+    "rhythm in interior design",
+    "scale in interior design",
+    "proportion in interior design"
+   ],
+   "a": 3,
+   "s": "proportion in interior design: the pleasing relation of the dimensions of a space and its parts.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the material laid on a floor such as tile, timber or screed”",
+   "o": [
+    "acoustic treatment",
+    "a floor finish",
+    "moisture resistance",
+    "durability of a finish"
+   ],
+   "a": 1,
+   "s": "a floor finish: the material laid on a floor such as tile, timber or screed.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the formal passing of the finished space to the client.",
+   "o": [
+    "site survey",
+    "a bill of quantities for interiors",
+    "a concept board",
+    "handover of a project"
+   ],
+   "a": 3,
+   "s": "handover of a project: the formal passing of the finished space to the client.",
+   "t": "Interior design process and brief",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the direction given by edges, joints and mouldings in a room.",
+   "o": [
+    "texture in interior design",
+    "scale in interior design",
+    "rhythm in interior design",
+    "line in interior design"
+   ],
+   "a": 3,
+   "s": "line in interior design: the direction given by edges, joints and mouldings in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement of zones and furniture to suit how a space is used.",
+   "o": [
+    "open plan design",
+    "clear width",
+    "circulation in a building",
+    "space planning"
+   ],
+   "a": 3,
+   "s": "space planning: the arrangement of zones and furniture to suit how a space is used.",
+   "t": "Space planning and circulation",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the material laid on a floor such as tile, timber or screed” describes which of the following?",
+   "o": [
+    "a floor finish",
+    "acoustic treatment",
+    "a finish schedule",
+    "durability of a finish"
+   ],
+   "a": 0,
+   "s": "a floor finish: the material laid on a floor such as tile, timber or screed.",
+   "t": "Interior materials and finishes",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the list recording the material chosen for each surface in a project?",
+   "o": [
+    "durability of a finish",
+    "acoustic treatment",
+    "a finish schedule",
+    "a wall finish"
+   ],
+   "a": 2,
+   "s": "a finish schedule: the list recording the material chosen for each surface in a project.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the division of a space into areas for different activities.",
+   "o": [
+    "a circulation diagram",
+    "open plan design",
+    "a zoning plan",
+    "universal access"
+   ],
+   "a": 2,
+   "s": "a zoning plan: the division of a space into areas for different activities.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the division of a space into areas for different activities”",
+   "o": [
+    "a zoning plan",
+    "space planning",
+    "circulation in a building",
+    "universal access"
+   ],
+   "a": 0,
+   "s": "a zoning plan: the division of a space into areas for different activities.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a chair shaped to support the body comfortably during work”",
+   "o": [
+    "an ergonomic chair",
+    "furniture layout",
+    "built in furniture",
+    "a fitting in interior work"
+   ],
+   "a": 0,
+   "s": "an ergonomic chair: a chair shaped to support the body comfortably during work.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of zones and furniture to suit how a space is used”",
+   "o": [
+    "space planning",
+    "circulation in a building",
+    "a circulation diagram",
+    "universal access"
+   ],
+   "a": 0,
+   "s": "space planning: the arrangement of zones and furniture to suit how a space is used.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the ability of a material to withstand damp without damage” is the definition of",
+   "o": [
+    "a finish schedule",
+    "a floor finish",
+    "durability of a finish",
+    "moisture resistance"
+   ],
+   "a": 3,
+   "s": "moisture resistance: the ability of a material to withstand damp without damage.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the meeting at which the design is shown and explained to the client?",
+   "o": [
+    "site survey",
+    "handover of a project",
+    "a bill of quantities for interiors",
+    "a client presentation"
+   ],
+   "a": 3,
+   "s": "a client presentation: the meeting at which the design is shown and explained to the client.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the guiding idea that gives an interior its character”",
+   "o": [
+    "line in interior design",
+    "adaptive reuse",
+    "a design concept",
+    "interior design"
+   ],
+   "a": 2,
+   "s": "a design concept: the guiding idea that gives an interior its character.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as design that lets people of all abilities use a space.",
+   "o": [
+    "a zoning plan",
+    "circulation in a building",
+    "clear width",
+    "universal access"
+   ],
+   "a": 3,
+   "s": "universal access: design that lets people of all abilities use a space.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the arrangement of furniture to serve the activities of a room” is the definition of",
+   "o": [
+    "furniture layout",
+    "loose furniture",
+    "a fitting in interior work",
+    "an ergonomic chair"
+   ],
+   "a": 0,
+   "s": "furniture layout: the arrangement of furniture to serve the activities of a room.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the direction given by edges, joints and mouldings in a room” is the definition of",
+   "o": [
+    "emphasis in interior design",
+    "harmony in interior design",
+    "line in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 2,
+   "s": "line in interior design: the direction given by edges, joints and mouldings in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the agreement of colour, texture and form in a scheme”",
+   "o": [
+    "proportion in interior design",
+    "harmony in interior design",
+    "texture in interior design",
+    "line in interior design"
+   ],
+   "a": 1,
+   "s": "harmony in interior design: the agreement of colour, texture and form in a scheme.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "“an item fixed to the building such as a basin, light or handle” is the definition of",
+   "o": [
+    "joinery in interiors",
+    "furniture layout",
+    "loose furniture",
+    "a fitting in interior work"
+   ],
+   "a": 3,
+   "s": "a fitting in interior work: an item fixed to the building such as a basin, light or handle.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the design of interior space, including its structure, services and finish?",
+   "o": [
+    "adaptive reuse",
+    "interior design",
+    "interior architecture",
+    "sustainable interior design"
+   ],
+   "a": 2,
+   "s": "interior architecture: the design of interior space, including its structure, services and finish.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the planning and furnishing of interior space for use and beauty” is the definition of",
+   "o": [
+    "line in interior design",
+    "interior design",
+    "the scope of interior design",
+    "a design concept"
+   ],
+   "a": 1,
+   "s": "interior design: the planning and furnishing of interior space for use and beauty.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of materials to control sound within a space”",
+   "o": [
+    "moisture resistance",
+    "acoustic treatment",
+    "a ceiling treatment",
+    "a wall finish"
+   ],
+   "a": 1,
+   "s": "acoustic treatment: the use of materials to control sound within a space.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the range of work from space planning to finishes, furniture and lighting.",
+   "o": [
+    "the scope of interior design",
+    "sustainable interior design",
+    "a design concept",
+    "line in interior design"
+   ],
+   "a": 0,
+   "s": "the scope of interior design: the range of work from space planning to finishes, furniture and lighting.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the list recording the material chosen for each surface in a project” describes which of the following?",
+   "o": [
+    "a floor finish",
+    "durability of a finish",
+    "moisture resistance",
+    "a finish schedule"
+   ],
+   "a": 3,
+   "s": "a finish schedule: the list recording the material chosen for each surface in a project.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the direction given by edges, joints and mouldings in a room?",
+   "o": [
+    "line in interior design",
+    "emphasis in interior design",
+    "texture in interior design",
+    "scale in interior design"
+   ],
+   "a": 0,
+   "s": "line in interior design: the direction given by edges, joints and mouldings in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the formal passing of the finished space to the client?",
+   "o": [
+    "site survey",
+    "a client presentation",
+    "handover of a project",
+    "a concept board"
+   ],
+   "a": 2,
+   "s": "handover of a project: the formal passing of the finished space to the client.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the measured inspection of a space before design begins”",
+   "o": [
+    "a concept board",
+    "handover of a project",
+    "a design brief",
+    "site survey"
+   ],
+   "a": 3,
+   "s": "site survey: the measured inspection of a space before design begins.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the ability of a material to withstand damp without damage” describes which of the following?",
+   "o": [
+    "a wall finish",
+    "a finish schedule",
+    "a floor finish",
+    "moisture resistance"
+   ],
+   "a": 3,
+   "s": "moisture resistance: the ability of a material to withstand damp without damage.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the agreement of colour, texture and form in a scheme?",
+   "o": [
+    "line in interior design",
+    "proportion in interior design",
+    "harmony in interior design",
+    "emphasis in interior design"
+   ],
+   "a": 2,
+   "s": "harmony in interior design: the agreement of colour, texture and form in a scheme.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “design that lets people of all abilities use a space” describes which of the following?",
+   "o": [
+    "open plan design",
+    "space planning",
+    "universal access",
+    "a zoning plan"
+   ],
+   "a": 2,
+   "s": "universal access: design that lets people of all abilities use a space.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the range of work from space planning to finishes, furniture and lighting?",
+   "o": [
+    "a design concept",
+    "line in interior design",
+    "interior design",
+    "the scope of interior design"
+   ],
+   "a": 3,
+   "s": "the scope of interior design: the range of work from space planning to finishes, furniture and lighting.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the finish or suspended system used on the underside of a floor above”",
+   "o": [
+    "a finish schedule",
+    "moisture resistance",
+    "durability of a finish",
+    "a ceiling treatment"
+   ],
+   "a": 3,
+   "s": "a ceiling treatment: the finish or suspended system used on the underside of a floor above.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the meeting at which the design is shown and explained to the client” is the definition of",
+   "o": [
+    "a concept board",
+    "a bill of quantities for interiors",
+    "site survey",
+    "a client presentation"
+   ],
+   "a": 3,
+   "s": "a client presentation: the meeting at which the design is shown and explained to the client.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the surface quality of walls, floors and furnishings” is the definition of",
+   "o": [
+    "texture in interior design",
+    "rhythm in interior design",
+    "emphasis in interior design",
+    "scale in interior design"
+   ],
+   "a": 0,
+   "s": "texture in interior design: the surface quality of walls, floors and furnishings.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the direction given by edges, joints and mouldings in a room” describes which of the following?",
+   "o": [
+    "texture in interior design",
+    "line in interior design",
+    "scale in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 1,
+   "s": "line in interior design: the direction given by edges, joints and mouldings in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as furniture fixed to the building, such as fitted wardrobes.",
+   "o": [
+    "a lighting fixture",
+    "built in furniture",
+    "an ergonomic chair",
+    "furniture layout"
+   ],
+   "a": 1,
+   "s": "built in furniture: furniture fixed to the building, such as fitted wardrobes.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the timber work such as doors, cabinets and panelling?",
+   "o": [
+    "a fitting in interior work",
+    "a lighting fixture",
+    "loose furniture",
+    "joinery in interiors"
+   ],
+   "a": 3,
+   "s": "joinery in interiors: the timber work such as doors, cabinets and panelling.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the collection of images and samples that expresses the design direction” is the definition of",
+   "o": [
+    "a client presentation",
+    "a concept board",
+    "handover of a project",
+    "a design brief"
+   ],
+   "a": 1,
+   "s": "a concept board: the collection of images and samples that expresses the design direction.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the routes by which people move through and between spaces.",
+   "o": [
+    "space planning",
+    "a circulation diagram",
+    "a zoning plan",
+    "circulation in a building"
+   ],
+   "a": 3,
+   "s": "circulation in a building: the routes by which people move through and between spaces.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the focal point that draws attention in a room” describes which of the following?",
+   "o": [
+    "emphasis in interior design",
+    "line in interior design",
+    "proportion in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 0,
+   "s": "emphasis in interior design: the focal point that draws attention in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the focal point that draws attention in a room”",
+   "o": [
+    "scale in interior design",
+    "rhythm in interior design",
+    "emphasis in interior design",
+    "proportion in interior design"
+   ],
+   "a": 2,
+   "s": "emphasis in interior design: the focal point that draws attention in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “furniture fixed to the building, such as fitted wardrobes” describes which of the following?",
+   "o": [
+    "joinery in interiors",
+    "built in furniture",
+    "a fitting in interior work",
+    "loose furniture"
+   ],
+   "a": 1,
+   "s": "built in furniture: furniture fixed to the building, such as fitted wardrobes.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the repetition of elements that leads the eye through a space” is the definition of",
+   "o": [
+    "texture in interior design",
+    "scale in interior design",
+    "harmony in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 3,
+   "s": "rhythm in interior design: the repetition of elements that leads the eye through a space.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the arrangement of a space without full internal walls.",
+   "o": [
+    "universal access",
+    "a circulation diagram",
+    "circulation in a building",
+    "open plan design"
+   ],
+   "a": 3,
+   "s": "open plan design: the arrangement of a space without full internal walls.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the planning and furnishing of interior space for use and beauty”",
+   "o": [
+    "adaptive reuse",
+    "interior design",
+    "line in interior design",
+    "interior architecture"
+   ],
+   "a": 1,
+   "s": "interior design: the planning and furnishing of interior space for use and beauty.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the surface quality of walls, floors and furnishings” describes which of the following?",
+   "o": [
+    "scale in interior design",
+    "line in interior design",
+    "emphasis in interior design",
+    "texture in interior design"
+   ],
+   "a": 3,
+   "s": "texture in interior design: the surface quality of walls, floors and furnishings.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the drawing that shows movement routes and their width?",
+   "o": [
+    "a circulation diagram",
+    "clear width",
+    "space planning",
+    "a zoning plan"
+   ],
+   "a": 0,
+   "s": "a circulation diagram: the drawing that shows movement routes and their width.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the use of materials to control sound within a space” is the definition of",
+   "o": [
+    "a floor finish",
+    "a wall finish",
+    "a finish schedule",
+    "acoustic treatment"
+   ],
+   "a": 3,
+   "s": "acoustic treatment: the use of materials to control sound within a space.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the surface applied to a wall such as paint, plaster or panel?",
+   "o": [
+    "a finish schedule",
+    "a floor finish",
+    "a wall finish",
+    "durability of a finish"
+   ],
+   "a": 2,
+   "s": "a wall finish: the surface applied to a wall such as paint, plaster or panel.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the arrangement of furniture to serve the activities of a room?",
+   "o": [
+    "an ergonomic chair",
+    "a lighting fixture",
+    "built in furniture",
+    "furniture layout"
+   ],
+   "a": 3,
+   "s": "furniture layout: the arrangement of furniture to serve the activities of a room.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the finish or suspended system used on the underside of a floor above?",
+   "o": [
+    "moisture resistance",
+    "a ceiling treatment",
+    "acoustic treatment",
+    "a wall finish"
+   ],
+   "a": 1,
+   "s": "a ceiling treatment: the finish or suspended system used on the underside of a floor above.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the agreement of colour, texture and form in a scheme” is the definition of",
+   "o": [
+    "texture in interior design",
+    "line in interior design",
+    "proportion in interior design",
+    "harmony in interior design"
+   ],
+   "a": 3,
+   "s": "harmony in interior design: the agreement of colour, texture and form in a scheme.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as furniture that can be moved freely within a space.",
+   "o": [
+    "a lighting fixture",
+    "loose furniture",
+    "joinery in interiors",
+    "furniture layout"
+   ],
+   "a": 1,
+   "s": "loose furniture: furniture that can be moved freely within a space.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the written statement of what a client needs a space to do”",
+   "o": [
+    "a bill of quantities for interiors",
+    "handover of a project",
+    "a design brief",
+    "a client presentation"
+   ],
+   "a": 2,
+   "s": "a design brief: the written statement of what a client needs a space to do.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the accurate drawing of existing conditions to scale?",
+   "o": [
+    "site survey",
+    "a bill of quantities for interiors",
+    "a measured drawing",
+    "a concept board"
+   ],
+   "a": 2,
+   "s": "a measured drawing: the accurate drawing of existing conditions to scale.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the accurate drawing of existing conditions to scale” is the definition of",
+   "o": [
+    "a client presentation",
+    "a concept board",
+    "handover of a project",
+    "a measured drawing"
+   ],
+   "a": 3,
+   "s": "a measured drawing: the accurate drawing of existing conditions to scale.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the ability of a material to withstand damp without damage.",
+   "o": [
+    "a ceiling treatment",
+    "moisture resistance",
+    "a finish schedule",
+    "acoustic treatment"
+   ],
+   "a": 1,
+   "s": "moisture resistance: the ability of a material to withstand damp without damage.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the drawing that shows movement routes and their width” describes which of the following?",
+   "o": [
+    "space planning",
+    "open plan design",
+    "circulation in a building",
+    "a circulation diagram"
+   ],
+   "a": 3,
+   "s": "a circulation diagram: the drawing that shows movement routes and their width.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the agreement of colour, texture and form in a scheme” describes which of the following?",
+   "o": [
+    "harmony in interior design",
+    "line in interior design",
+    "rhythm in interior design",
+    "texture in interior design"
+   ],
+   "a": 0,
+   "s": "harmony in interior design: the agreement of colour, texture and form in a scheme.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the pleasing relation of the dimensions of a space and its parts” describes which of the following?",
+   "o": [
+    "texture in interior design",
+    "scale in interior design",
+    "proportion in interior design",
+    "rhythm in interior design"
+   ],
+   "a": 2,
+   "s": "proportion in interior design: the pleasing relation of the dimensions of a space and its parts.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the repetition of elements that leads the eye through a space” describes which of the following?",
+   "o": [
+    "harmony in interior design",
+    "rhythm in interior design",
+    "texture in interior design",
+    "scale in interior design"
+   ],
+   "a": 1,
+   "s": "rhythm in interior design: the repetition of elements that leads the eye through a space.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the itemised list of materials and work with their quantities?",
+   "o": [
+    "a client presentation",
+    "a bill of quantities for interiors",
+    "handover of a project",
+    "a design brief"
+   ],
+   "a": 1,
+   "s": "a bill of quantities for interiors: the itemised list of materials and work with their quantities.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the timber work such as doors, cabinets and panelling” is the definition of",
+   "o": [
+    "loose furniture",
+    "furniture layout",
+    "a fitting in interior work",
+    "joinery in interiors"
+   ],
+   "a": 3,
+   "s": "joinery in interiors: the timber work such as doors, cabinets and panelling.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the material laid on a floor such as tile, timber or screed” is the definition of",
+   "o": [
+    "a wall finish",
+    "a floor finish",
+    "a ceiling treatment",
+    "moisture resistance"
+   ],
+   "a": 1,
+   "s": "a floor finish: the material laid on a floor such as tile, timber or screed.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the finish or suspended system used on the underside of a floor above” describes which of the following?",
+   "o": [
+    "acoustic treatment",
+    "a wall finish",
+    "a floor finish",
+    "a ceiling treatment"
+   ],
+   "a": 3,
+   "s": "a ceiling treatment: the finish or suspended system used on the underside of a floor above.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the arrangement of furniture to serve the activities of a room” describes which of the following?",
+   "o": [
+    "furniture layout",
+    "loose furniture",
+    "built in furniture",
+    "a fitting in interior work"
+   ],
+   "a": 0,
+   "s": "furniture layout: the arrangement of furniture to serve the activities of a room.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the meeting at which the design is shown and explained to the client” describes which of the following?",
+   "o": [
+    "site survey",
+    "a bill of quantities for interiors",
+    "a client presentation",
+    "a measured drawing"
+   ],
+   "a": 2,
+   "s": "a client presentation: the meeting at which the design is shown and explained to the client.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a chair shaped to support the body comfortably during work” describes which of the following?",
+   "o": [
+    "a fitting in interior work",
+    "an ergonomic chair",
+    "built in furniture",
+    "furniture layout"
+   ],
+   "a": 1,
+   "s": "an ergonomic chair: a chair shaped to support the body comfortably during work.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the unobstructed width of a route or doorway” is the definition of",
+   "o": [
+    "universal access",
+    "a zoning plan",
+    "clear width",
+    "circulation in a building"
+   ],
+   "a": 2,
+   "s": "clear width: the unobstructed width of a route or doorway.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the surface quality of walls, floors and furnishings”",
+   "o": [
+    "harmony in interior design",
+    "emphasis in interior design",
+    "texture in interior design",
+    "scale in interior design"
+   ],
+   "a": 2,
+   "s": "texture in interior design: the surface quality of walls, floors and furnishings.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the division of a space into areas for different activities?",
+   "o": [
+    "a circulation diagram",
+    "a zoning plan",
+    "space planning",
+    "circulation in a building"
+   ],
+   "a": 1,
+   "s": "a zoning plan: the division of a space into areas for different activities.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the planning and furnishing of interior space for use and beauty?",
+   "o": [
+    "interior architecture",
+    "sustainable interior design",
+    "a design concept",
+    "interior design"
+   ],
+   "a": 3,
+   "s": "interior design: the planning and furnishing of interior space for use and beauty.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “design that lets people of all abilities use a space”",
+   "o": [
+    "clear width",
+    "universal access",
+    "a circulation diagram",
+    "circulation in a building"
+   ],
+   "a": 1,
+   "s": "universal access: design that lets people of all abilities use a space.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the conversion of an existing building to a new use.",
+   "o": [
+    "adaptive reuse",
+    "line in interior design",
+    "a design concept",
+    "interior design"
+   ],
+   "a": 0,
+   "s": "adaptive reuse: the conversion of an existing building to a new use.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the collection of images and samples that expresses the design direction?",
+   "o": [
+    "a measured drawing",
+    "a concept board",
+    "site survey",
+    "a design brief"
+   ],
+   "a": 1,
+   "s": "a concept board: the collection of images and samples that expresses the design direction.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the guiding idea that gives an interior its character.",
+   "o": [
+    "interior architecture",
+    "line in interior design",
+    "a design concept",
+    "adaptive reuse"
+   ],
+   "a": 2,
+   "s": "a design concept: the guiding idea that gives an interior its character.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the collection of images and samples that expresses the design direction” describes which of the following?",
+   "o": [
+    "handover of a project",
+    "a concept board",
+    "a design brief",
+    "site survey"
+   ],
+   "a": 1,
+   "s": "a concept board: the collection of images and samples that expresses the design direction.",
+   "t": "Interior design process and brief",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the focal point that draws attention in a room?",
+   "o": [
+    "rhythm in interior design",
+    "line in interior design",
+    "proportion in interior design",
+    "emphasis in interior design"
+   ],
+   "a": 3,
+   "s": "emphasis in interior design: the focal point that draws attention in a room.",
+   "t": "Elements and principles of interior design",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means an item fixed to the building such as a basin, light or handle?",
+   "o": [
+    "furniture layout",
+    "a fitting in interior work",
+    "a lighting fixture",
+    "built in furniture"
+   ],
+   "a": 1,
+   "s": "a fitting in interior work: an item fixed to the building such as a basin, light or handle.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the arrangement of furniture to serve the activities of a room”",
+   "o": [
+    "furniture layout",
+    "a fitting in interior work",
+    "an ergonomic chair",
+    "a lighting fixture"
+   ],
+   "a": 0,
+   "s": "furniture layout: the arrangement of furniture to serve the activities of a room.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the arrangement of zones and furniture to suit how a space is used” is the definition of",
+   "o": [
+    "circulation in a building",
+    "a circulation diagram",
+    "space planning",
+    "clear width"
+   ],
+   "a": 2,
+   "s": "space planning: the arrangement of zones and furniture to suit how a space is used.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the material laid on a floor such as tile, timber or screed?",
+   "o": [
+    "a floor finish",
+    "moisture resistance",
+    "a finish schedule",
+    "acoustic treatment"
+   ],
+   "a": 0,
+   "s": "a floor finish: the material laid on a floor such as tile, timber or screed.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the planning and furnishing of interior space for use and beauty” describes which of the following?",
+   "o": [
+    "interior design",
+    "line in interior design",
+    "a design concept",
+    "sustainable interior design"
+   ],
+   "a": 0,
+   "s": "interior design: the planning and furnishing of interior space for use and beauty.",
+   "t": "Meaning and scope of interior architecture",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the fitting that holds and controls a lamp”",
+   "o": [
+    "a lighting fixture",
+    "furniture layout",
+    "loose furniture",
+    "joinery in interiors"
+   ],
+   "a": 0,
+   "s": "a lighting fixture: the fitting that holds and controls a lamp.",
+   "t": "Furniture and fittings",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the finish or suspended system used on the underside of a floor above” is the definition of",
+   "o": [
+    "acoustic treatment",
+    "durability of a finish",
+    "a ceiling treatment",
+    "a wall finish"
+   ],
+   "a": 2,
+   "s": "a ceiling treatment: the finish or suspended system used on the underside of a floor above.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of materials to control sound within a space” describes which of the following?",
+   "o": [
+    "moisture resistance",
+    "a floor finish",
+    "durability of a finish",
+    "acoustic treatment"
+   ],
+   "a": 3,
+   "s": "acoustic treatment: the use of materials to control sound within a space.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the list recording the material chosen for each surface in a project” is the definition of",
+   "o": [
+    "a finish schedule",
+    "durability of a finish",
+    "a floor finish",
+    "a wall finish"
+   ],
+   "a": 0,
+   "s": "a finish schedule: the list recording the material chosen for each surface in a project.",
+   "t": "Interior materials and finishes",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the arrangement of a space without full internal walls” describes which of the following?",
+   "o": [
+    "universal access",
+    "circulation in a building",
+    "open plan design",
+    "a circulation diagram"
+   ],
+   "a": 2,
+   "s": "open plan design: the arrangement of a space without full internal walls.",
+   "t": "Space planning and circulation",
+   "d": "very difficult"
+  }
+ ]
+}
