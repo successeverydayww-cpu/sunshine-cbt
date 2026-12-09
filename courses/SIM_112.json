@@ -1,0 +1,4493 @@
+{
+ "code": "SIM 112",
+ "title": "Banking Technology",
+ "count": 344,
+ "tiers": {
+  "simple": 86,
+  "medium": 86,
+  "difficult": 86,
+  "very difficult": 86
+ },
+ "topics": [
+  "Meaning and scope of banking technology",
+  "Core banking systems",
+  "Electronic funds transfer and payments",
+  "Automated teller machines and self-service channels",
+  "Mobile and internet banking",
+  "Security and fraud control in banking technology"
+ ],
+ "items": [
+  {
+   "q": "Which of the following best describes the scope of banking technology?",
+   "o": [
+    "the delivery of banking services without a physical branch, often through agents and mobile phones",
+    "the provision of banking services through electronic channels rather than at a counter",
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "the handling of a transaction by systems from start to finish without manual re-entry"
+   ],
+   "a": 2,
+   "s": "the scope of banking technology: the range of systems from core processing to payments, channels, analytics and security. The other options describe straight through processing, branchless banking, electronic banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "a one time password, as used in engineering drawing, means",
+   "o": [
+    "the requirement of a second proof of identity such as a one time code",
+    "a code valid for a single transaction, sent to the customer to confirm identity",
+    "an account number created for a specific customer or purpose without a physical branch",
+    "a stored value account on a phone used to send and receive money"
+   ],
+   "a": 1,
+   "s": "a one time password: a code valid for a single transaction, sent to the customer to confirm identity. The other options describe a mobile wallet, a virtual account, two factor authentication.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "cash recycling in an ATM, as used in engineering drawing, means",
+   "o": [
+    "the proportion of time a terminal is available and working",
+    "the bank that deploys the terminal and drives the transaction",
+    "the reuse of notes deposited by one customer to pay another",
+    "the application of computing and communication systems to the delivery of banking services"
+   ],
+   "a": 2,
+   "s": "cash recycling in an ATM: the reuse of notes deposited by one customer to pay another. The other options describe an acquirer in ATM operations, banking technology, ATM uptime.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains fraud in banking technology.",
+   "o": [
+    "the software that flags unusual transactions for review",
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the maximum amounts a channel allows per transaction or per day"
+   ],
+   "a": 2,
+   "s": "fraud in banking technology: the use of systems or deception to obtain money or data unlawfully. The other options describe a fraud monitoring system, transaction limits, phishing.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a virtual account?",
+   "o": [
+    "an account number created for a specific customer or purpose without a physical branch",
+    "a code valid for a single transaction, sent to the customer to confirm identity",
+    "the conduct of banking transactions through a secure website",
+    "the conduct of banking transactions through an application or short code on a phone"
+   ],
+   "a": 0,
+   "s": "a virtual account: an account number created for a specific customer or purpose without a physical branch. The other options describe a one time password, mobile banking, internet banking.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains disaster recovery in banking.",
+   "o": [
+    "the record of all financial entries that keeps the books of the bank balanced",
+    "the master record of each customer's details held in the core system",
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the batch run that completes interest, charges and reports after banking hours"
+   ],
+   "a": 2,
+   "s": "disaster recovery in banking: the plan and backup site that let a bank resume service after a system failure. The other options describe end of day processing, the general ledger in a bank, the customer information file.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "card skimming is best described as",
+   "o": [
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the software that flags unusual transactions for review",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the secret copying of card data at a terminal to create a duplicate"
+   ],
+   "a": 3,
+   "s": "card skimming: the secret copying of card data at a terminal to create a duplicate. The other options describe transaction limits, phishing, a fraud monitoring system.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the know your customer requirement?",
+   "o": [
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the encoding of data so that only authorised systems can read it",
+    "the software that flags unusual transactions for review",
+    "the rule that a bank must identify and verify its customers"
+   ],
+   "a": 3,
+   "s": "the know your customer requirement: the rule that a bank must identify and verify its customers. The other options describe a fraud monitoring system, phishing, encryption in banking.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a chargeback.",
+   "o": [
+    "the reversal of a card transaction at the request of the cardholder's bank",
+    "the software that flags unusual transactions for review",
+    "the encoding of data so that only authorised systems can read it",
+    "the secret copying of card data at a terminal to create a duplicate"
+   ],
+   "a": 0,
+   "s": "a chargeback: the reversal of a card transaction at the request of the cardholder's bank. The other options describe encryption in banking, a fraud monitoring system, card skimming.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an acquirer in ATM operations.",
+   "o": [
+    "the reuse of notes deposited by one customer to pay another",
+    "the application of computing and communication systems to the delivery of banking services",
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "the bank that deploys the terminal and drives the transaction"
+   ],
+   "a": 3,
+   "s": "an acquirer in ATM operations: the bank that deploys the terminal and drives the transaction. The other options describe cash recycling in an ATM, banking technology, an automated teller machine.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "encryption in banking, as used in engineering drawing, means",
+   "o": [
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the software that flags unusual transactions for review",
+    "the encoding of data so that only authorised systems can read it",
+    "the secret copying of card data at a terminal to create a duplicate"
+   ],
+   "a": 2,
+   "s": "encryption in banking: the encoding of data so that only authorised systems can read it. The other options describe phishing, card skimming, a fraud monitoring system.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "branchless banking, as used in engineering drawing, means",
+   "o": [
+    "the provision of banking services through electronic channels rather than at a counter",
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "technology driven innovation in the delivery of financial services",
+    "the delivery of banking services without a physical branch, often through agents and mobile phones"
+   ],
+   "a": 3,
+   "s": "branchless banking: the delivery of banking services without a physical branch, often through agents and mobile phones. The other options describe financial technology, electronic banking, the scope of banking technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Electronic funds transfer and payments, the NIP instant payment rail refers to",
+   "o": [
+    "the system that routes a transaction between the acquirer, the issuer and the network",
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the Nigerian system that moves funds between banks within seconds",
+    "the movement of money between accounts by electronic means without cash"
+   ],
+   "a": 2,
+   "s": "the NIP instant payment rail: the Nigerian system that moves funds between banks within seconds. The other options describe the Nigeria Inter-Bank Settlement System, a payment switch, electronic funds transfer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "a USSD banking code is best described as",
+   "o": [
+    "the conduct of banking transactions through a secure website",
+    "the requirement of a second proof of identity such as a one time code",
+    "a stored value account on a phone used to send and receive money",
+    "the short dialled string that lets a customer bank without internet data"
+   ],
+   "a": 3,
+   "s": "a USSD banking code: the short dialled string that lets a customer bank without internet data. The other options describe internet banking, a mobile wallet, two factor authentication.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines mobile banking.",
+   "o": [
+    "a code valid for a single transaction, sent to the customer to confirm identity",
+    "the conduct of banking transactions through an application or short code on a phone",
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the conduct of banking transactions through a secure website"
+   ],
+   "a": 1,
+   "s": "mobile banking: the conduct of banking transactions through an application or short code on a phone. The other options describe a one time password, a virtual account, internet banking.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "an acquirer in ATM operations is best described as",
+   "o": [
+    "the proportion of time a terminal is available and working",
+    "the reuse of notes deposited by one customer to pay another",
+    "the bank that deploys the terminal and drives the transaction",
+    "the provision of basic banking services through appointed agents with terminals in communities"
+   ],
+   "a": 2,
+   "s": "an acquirer in ATM operations: the bank that deploys the terminal and drives the transaction. The other options describe agent banking, cash recycling in an ATM, ATM uptime.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mobile and internet banking, two factor authentication refers to",
+   "o": [
+    "the requirement of a second proof of identity such as a one time code",
+    "a code valid for a single transaction, sent to the customer to confirm identity",
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the short dialled string that lets a customer bank without internet data"
+   ],
+   "a": 0,
+   "s": "two factor authentication: the requirement of a second proof of identity such as a one time code. The other options describe a virtual account, a USSD banking code, a one time password.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a self service kiosk?",
+   "o": [
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "the application of computing and communication systems to the delivery of banking services",
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "the reuse of notes deposited by one customer to pay another"
+   ],
+   "a": 2,
+   "s": "a self service kiosk: a terminal that lets customers open accounts, update details or print statements without a teller. The other options describe an automated teller machine, banking technology, cash recycling in an ATM.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a one time password.",
+   "o": [
+    "a stored value account on a phone used to send and receive money",
+    "the requirement of a second proof of identity such as a one time code",
+    "the conduct of banking transactions through an application or short code on a phone",
+    "a code valid for a single transaction, sent to the customer to confirm identity"
+   ],
+   "a": 3,
+   "s": "a one time password: a code valid for a single transaction, sent to the customer to confirm identity. The other options describe mobile banking, two factor authentication, a mobile wallet.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "the NIP instant payment rail, as used in engineering drawing, means",
+   "o": [
+    "the device that accepts card payment at a merchant location",
+    "the Nigerian system that moves funds between banks within seconds",
+    "the final transfer of value between banks to complete payments",
+    "the movement of money between accounts by electronic means without cash"
+   ],
+   "a": 1,
+   "s": "the NIP instant payment rail: the Nigerian system that moves funds between banks within seconds. The other options describe electronic funds transfer, settlement, a point of sale terminal.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Core banking systems, real time posting refers to",
+   "o": [
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the master record of each customer's details held in the core system",
+    "the secure facility that houses the servers and networks of a bank",
+    "the immediate recording of a transaction in the account balance"
+   ],
+   "a": 3,
+   "s": "real time posting: the immediate recording of a transaction in the account balance. The other options describe a data centre for banking, disaster recovery in banking, the customer information file.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes an automated teller machine?",
+   "o": [
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "the proportion of time a terminal is available and working",
+    "the bank that deploys the terminal and drives the transaction"
+   ],
+   "a": 0,
+   "s": "an automated teller machine: a self service terminal that dispenses cash and carries out simple account transactions. The other options describe ATM uptime, an acquirer in ATM operations, a self service kiosk.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "a data centre for banking is best described as",
+   "o": [
+    "the secure facility that houses the servers and networks of a bank",
+    "the record of all financial entries that keeps the books of the bank balanced",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the plan and backup site that let a bank resume service after a system failure"
+   ],
+   "a": 0,
+   "s": "a data centre for banking: the secure facility that houses the servers and networks of a bank. The other options describe the general ledger in a bank, disaster recovery in banking, end of day processing.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "agent banking, as used in engineering drawing, means",
+   "o": [
+    "the proportion of time a terminal is available and working",
+    "the reuse of notes deposited by one customer to pay another",
+    "the application of computing and communication systems to the delivery of banking services",
+    "the provision of basic banking services through appointed agents with terminals in communities"
+   ],
+   "a": 3,
+   "s": "agent banking: the provision of basic banking services through appointed agents with terminals in communities. The other options describe banking technology, cash recycling in an ATM, ATM uptime.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a direct debit.",
+   "o": [
+    "a standing instruction that lets a payee collect an agreed amount from an account",
+    "the movement of money between accounts by electronic means without cash",
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the system that routes a transaction between the acquirer, the issuer and the network"
+   ],
+   "a": 0,
+   "s": "a direct debit: a standing instruction that lets a payee collect an agreed amount from an account. The other options describe a payment switch, electronic funds transfer, the Nigeria Inter-Bank Settlement System.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes cash recycling in an ATM?",
+   "o": [
+    "the bank that deploys the terminal and drives the transaction",
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "the reuse of notes deposited by one customer to pay another"
+   ],
+   "a": 3,
+   "s": "cash recycling in an ATM: the reuse of notes deposited by one customer to pay another. The other options describe a self service kiosk, an acquirer in ATM operations, an automated teller machine.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a mobile wallet?",
+   "o": [
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the conduct of banking transactions through an application or short code on a phone",
+    "the requirement of a second proof of identity such as a one time code",
+    "a stored value account on a phone used to send and receive money"
+   ],
+   "a": 3,
+   "s": "a mobile wallet: a stored value account on a phone used to send and receive money. The other options describe a virtual account, mobile banking, two factor authentication.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a card issuer?",
+   "o": [
+    "the bank that issued the card and holds the customer's account",
+    "the device that accepts card payment at a merchant location",
+    "the movement of money between accounts by electronic means without cash",
+    "the system that routes a transaction between the acquirer, the issuer and the network"
+   ],
+   "a": 0,
+   "s": "a card issuer: the bank that issued the card and holds the customer's account. The other options describe a point of sale terminal, electronic funds transfer, a payment switch.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines ATM uptime.",
+   "o": [
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "the proportion of time a terminal is available and working",
+    "the reuse of notes deposited by one customer to pay another",
+    "the bank that deploys the terminal and drives the transaction"
+   ],
+   "a": 1,
+   "s": "ATM uptime: the proportion of time a terminal is available and working. The other options describe an acquirer in ATM operations, cash recycling in an ATM, an automated teller machine.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains transaction limits.",
+   "o": [
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the secret copying of card data at a terminal to create a duplicate",
+    "the rule that a bank must identify and verify its customers"
+   ],
+   "a": 1,
+   "s": "transaction limits: the maximum amounts a channel allows per transaction or per day. The other options describe fraud in banking technology, the know your customer requirement, card skimming.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mobile and internet banking, a one time password refers to",
+   "o": [
+    "an account number created for a specific customer or purpose without a physical branch",
+    "a code valid for a single transaction, sent to the customer to confirm identity",
+    "a stored value account on a phone used to send and receive money",
+    "the conduct of banking transactions through an application or short code on a phone"
+   ],
+   "a": 1,
+   "s": "a one time password: a code valid for a single transaction, sent to the customer to confirm identity. The other options describe mobile banking, a virtual account, a mobile wallet.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines two factor authentication.",
+   "o": [
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the conduct of banking transactions through an application or short code on a phone",
+    "the requirement of a second proof of identity such as a one time code",
+    "a stored value account on a phone used to send and receive money"
+   ],
+   "a": 2,
+   "s": "two factor authentication: the requirement of a second proof of identity such as a one time code. The other options describe mobile banking, a mobile wallet, a virtual account.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "settlement, as used in engineering drawing, means",
+   "o": [
+    "the movement of money between accounts by electronic means without cash",
+    "the Nigerian system that moves funds between banks within seconds",
+    "the final transfer of value between banks to complete payments",
+    "the device that accepts card payment at a merchant location"
+   ],
+   "a": 2,
+   "s": "settlement: the final transfer of value between banks to complete payments. The other options describe a point of sale terminal, the NIP instant payment rail, electronic funds transfer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Electronic funds transfer and payments, a direct debit refers to",
+   "o": [
+    "a standing instruction that lets a payee collect an agreed amount from an account",
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the movement of money between accounts by electronic means without cash",
+    "the bank that issued the card and holds the customer's account"
+   ],
+   "a": 0,
+   "s": "a direct debit: a standing instruction that lets a payee collect an agreed amount from an account. The other options describe the Nigeria Inter-Bank Settlement System, a card issuer, electronic funds transfer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines internet banking.",
+   "o": [
+    "a stored value account on a phone used to send and receive money",
+    "the short dialled string that lets a customer bank without internet data",
+    "the conduct of banking transactions through a secure website",
+    "a code valid for a single transaction, sent to the customer to confirm identity"
+   ],
+   "a": 2,
+   "s": "internet banking: the conduct of banking transactions through a secure website. The other options describe a mobile wallet, a USSD banking code, a one time password.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes fraud in banking technology?",
+   "o": [
+    "the encoding of data so that only authorised systems can read it",
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the software that flags unusual transactions for review",
+    "the rule that a bank must identify and verify its customers"
+   ],
+   "a": 1,
+   "s": "fraud in banking technology: the use of systems or deception to obtain money or data unlawfully. The other options describe a fraud monitoring system, the know your customer requirement, encryption in banking.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a point of sale terminal.",
+   "o": [
+    "the Nigerian system that moves funds between banks within seconds",
+    "the final transfer of value between banks to complete payments",
+    "the device that accepts card payment at a merchant location",
+    "the movement of money between accounts by electronic means without cash"
+   ],
+   "a": 2,
+   "s": "a point of sale terminal: the device that accepts card payment at a merchant location. The other options describe electronic funds transfer, the NIP instant payment rail, settlement.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a payment switch.",
+   "o": [
+    "the system that routes a transaction between the acquirer, the issuer and the network",
+    "the movement of money between accounts by electronic means without cash",
+    "the Nigerian system that moves funds between banks within seconds",
+    "the national infrastructure that settles inter-bank payments in Nigeria"
+   ],
+   "a": 0,
+   "s": "a payment switch: the system that routes a transaction between the acquirer, the issuer and the network. The other options describe electronic funds transfer, the NIP instant payment rail, the Nigeria Inter-Bank Settlement System.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Security and fraud control in banking technology, phishing refers to",
+   "o": [
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the encoding of data so that only authorised systems can read it",
+    "the maximum amounts a channel allows per transaction or per day"
+   ],
+   "a": 1,
+   "s": "phishing: the tricking of a customer into revealing details through a fake message or site. The other options describe fraud in banking technology, transaction limits, encryption in banking.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "the customer information file, as used in engineering drawing, means",
+   "o": [
+    "the master record of each customer's details held in the core system",
+    "the immediate recording of a transaction in the account balance",
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the record of all financial entries that keeps the books of the bank balanced"
+   ],
+   "a": 0,
+   "s": "the customer information file: the master record of each customer's details held in the core system. The other options describe the general ledger in a bank, real time posting, disaster recovery in banking.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "a chargeback is best described as",
+   "o": [
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the secret copying of card data at a terminal to create a duplicate",
+    "the reversal of a card transaction at the request of the cardholder's bank",
+    "the use of systems or deception to obtain money or data unlawfully"
+   ],
+   "a": 2,
+   "s": "a chargeback: the reversal of a card transaction at the request of the cardholder's bank. The other options describe fraud in banking technology, phishing, card skimming.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "an automated teller machine is best described as",
+   "o": [
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "the application of computing and communication systems to the delivery of banking services",
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "the bank that deploys the terminal and drives the transaction"
+   ],
+   "a": 2,
+   "s": "an automated teller machine: a self service terminal that dispenses cash and carries out simple account transactions. The other options describe a self service kiosk, banking technology, an acquirer in ATM operations.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains a USSD banking code.",
+   "o": [
+    "the short dialled string that lets a customer bank without internet data",
+    "the conduct of banking transactions through a secure website",
+    "an account number created for a specific customer or purpose without a physical branch",
+    "a stored value account on a phone used to send and receive money"
+   ],
+   "a": 0,
+   "s": "a USSD banking code: the short dialled string that lets a customer bank without internet data. The other options describe a mobile wallet, internet banking, a virtual account.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Automated teller machines and self-service channels, agent banking refers to",
+   "o": [
+    "the proportion of time a terminal is available and working",
+    "the bank that deploys the terminal and drives the transaction",
+    "the provision of basic banking services through appointed agents with terminals in communities",
+    "the reuse of notes deposited by one customer to pay another"
+   ],
+   "a": 2,
+   "s": "agent banking: the provision of basic banking services through appointed agents with terminals in communities. The other options describe ATM uptime, cash recycling in an ATM, an acquirer in ATM operations.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mobile and internet banking, internet banking refers to",
+   "o": [
+    "the short dialled string that lets a customer bank without internet data",
+    "the conduct of banking transactions through a secure website",
+    "the conduct of banking transactions through an application or short code on a phone",
+    "an account number created for a specific customer or purpose without a physical branch"
+   ],
+   "a": 1,
+   "s": "internet banking: the conduct of banking transactions through a secure website. The other options describe a USSD banking code, mobile banking, a virtual account.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Automated teller machines and self-service channels, an acquirer in ATM operations refers to",
+   "o": [
+    "the bank that deploys the terminal and drives the transaction",
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "the application of computing and communication systems to the delivery of banking services",
+    "a terminal that lets customers open accounts, update details or print statements without a teller"
+   ],
+   "a": 0,
+   "s": "an acquirer in ATM operations: the bank that deploys the terminal and drives the transaction. The other options describe an automated teller machine, banking technology, a self service kiosk.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "disaster recovery in banking is best described as",
+   "o": [
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the immediate recording of a transaction in the account balance",
+    "the master record of each customer's details held in the core system",
+    "the batch run that completes interest, charges and reports after banking hours"
+   ],
+   "a": 0,
+   "s": "disaster recovery in banking: the plan and backup site that let a bank resume service after a system failure. The other options describe the customer information file, real time posting, end of day processing.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a chargeback?",
+   "o": [
+    "the software that flags unusual transactions for review",
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the reversal of a card transaction at the request of the cardholder's bank",
+    "the encoding of data so that only authorised systems can read it"
+   ],
+   "a": 2,
+   "s": "a chargeback: the reversal of a card transaction at the request of the cardholder's bank. The other options describe a fraud monitoring system, encryption in banking, fraud in banking technology.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "a fraud monitoring system, as used in engineering drawing, means",
+   "o": [
+    "the maximum amounts a channel allows per transaction or per day",
+    "the secret copying of card data at a terminal to create a duplicate",
+    "the encoding of data so that only authorised systems can read it",
+    "the software that flags unusual transactions for review"
+   ],
+   "a": 3,
+   "s": "a fraud monitoring system: the software that flags unusual transactions for review. The other options describe card skimming, transaction limits, encryption in banking.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of banking technology, the scope of banking technology refers to",
+   "o": [
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "the application of computing and communication systems to the delivery of banking services",
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile",
+    "the provision of banking services through electronic channels rather than at a counter"
+   ],
+   "a": 0,
+   "s": "the scope of banking technology: the range of systems from core processing to payments, channels, analytics and security. The other options describe electronic banking, a banking channel, banking technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the know your customer requirement.",
+   "o": [
+    "the encoding of data so that only authorised systems can read it",
+    "the software that flags unusual transactions for review",
+    "the secret copying of card data at a terminal to create a duplicate",
+    "the rule that a bank must identify and verify its customers"
+   ],
+   "a": 3,
+   "s": "the know your customer requirement: the rule that a bank must identify and verify its customers. The other options describe encryption in banking, a fraud monitoring system, card skimming.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines phishing.",
+   "o": [
+    "the rule that a bank must identify and verify its customers",
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the tricking of a customer into revealing details through a fake message or site"
+   ],
+   "a": 3,
+   "s": "phishing: the tricking of a customer into revealing details through a fake message or site. The other options describe fraud in banking technology, transaction limits, the know your customer requirement.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "a card issuer is best described as",
+   "o": [
+    "the device that accepts card payment at a merchant location",
+    "the bank that issued the card and holds the customer's account",
+    "the movement of money between accounts by electronic means without cash",
+    "the final transfer of value between banks to complete payments"
+   ],
+   "a": 1,
+   "s": "a card issuer: the bank that issued the card and holds the customer's account. The other options describe a point of sale terminal, settlement, electronic funds transfer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a self service kiosk.",
+   "o": [
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "the reuse of notes deposited by one customer to pay another",
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "the bank that deploys the terminal and drives the transaction"
+   ],
+   "a": 0,
+   "s": "a self service kiosk: a terminal that lets customers open accounts, update details or print statements without a teller. The other options describe an automated teller machine, an acquirer in ATM operations, cash recycling in an ATM.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a payment switch?",
+   "o": [
+    "the final transfer of value between banks to complete payments",
+    "the bank that issued the card and holds the customer's account",
+    "the system that routes a transaction between the acquirer, the issuer and the network",
+    "the movement of money between accounts by electronic means without cash"
+   ],
+   "a": 2,
+   "s": "a payment switch: the system that routes a transaction between the acquirer, the issuer and the network. The other options describe settlement, electronic funds transfer, a card issuer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines straight through processing.",
+   "o": [
+    "the handling of a transaction by systems from start to finish without manual re-entry",
+    "technology driven innovation in the delivery of financial services",
+    "the application of computing and communication systems to the delivery of banking services",
+    "the delivery of banking services without a physical branch, often through agents and mobile phones"
+   ],
+   "a": 0,
+   "s": "straight through processing: the handling of a transaction by systems from start to finish without manual re-entry. The other options describe banking technology, financial technology, branchless banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of banking technology, straight through processing refers to",
+   "o": [
+    "the handling of a transaction by systems from start to finish without manual re-entry",
+    "the application of computing and communication systems to the delivery of banking services",
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "the provision of banking services through electronic channels rather than at a counter"
+   ],
+   "a": 0,
+   "s": "straight through processing: the handling of a transaction by systems from start to finish without manual re-entry. The other options describe banking technology, electronic banking, the scope of banking technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "a banking channel is best described as",
+   "o": [
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "technology driven innovation in the delivery of financial services",
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile",
+    "the handling of a transaction by systems from start to finish without manual re-entry"
+   ],
+   "a": 2,
+   "s": "a banking channel: a route through which a customer reaches bank services, such as branch, ATM or mobile. The other options describe the scope of banking technology, financial technology, straight through processing.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "financial technology, as used in engineering drawing, means",
+   "o": [
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "technology driven innovation in the delivery of financial services",
+    "the application of computing and communication systems to the delivery of banking services",
+    "the delivery of banking services without a physical branch, often through agents and mobile phones"
+   ],
+   "a": 1,
+   "s": "financial technology: technology driven innovation in the delivery of financial services. The other options describe the scope of banking technology, banking technology, branchless banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "a data centre for banking, as used in engineering drawing, means",
+   "o": [
+    "the secure facility that houses the servers and networks of a bank",
+    "the central software that holds customer accounts and processes transactions for a bank",
+    "the master record of each customer's details held in the core system",
+    "the immediate recording of a transaction in the account balance"
+   ],
+   "a": 0,
+   "s": "a data centre for banking: the secure facility that houses the servers and networks of a bank. The other options describe real time posting, a core banking system, the customer information file.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Core banking systems, a data centre for banking refers to",
+   "o": [
+    "the secure facility that houses the servers and networks of a bank",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the immediate recording of a transaction in the account balance",
+    "the central software that holds customer accounts and processes transactions for a bank"
+   ],
+   "a": 0,
+   "s": "a data centre for banking: the secure facility that houses the servers and networks of a bank. The other options describe a core banking system, real time posting, end of day processing.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mobile and internet banking, mobile banking refers to",
+   "o": [
+    "the requirement of a second proof of identity such as a one time code",
+    "the conduct of banking transactions through an application or short code on a phone",
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the conduct of banking transactions through a secure website"
+   ],
+   "a": 1,
+   "s": "mobile banking: the conduct of banking transactions through an application or short code on a phone. The other options describe a virtual account, two factor authentication, internet banking.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "a core banking system is best described as",
+   "o": [
+    "the immediate recording of a transaction in the account balance",
+    "the master record of each customer's details held in the core system",
+    "the central software that holds customer accounts and processes transactions for a bank",
+    "the plan and backup site that let a bank resume service after a system failure"
+   ],
+   "a": 2,
+   "s": "a core banking system: the central software that holds customer accounts and processes transactions for a bank. The other options describe the customer information file, real time posting, disaster recovery in banking.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "the NIP instant payment rail is best described as",
+   "o": [
+    "the final transfer of value between banks to complete payments",
+    "the Nigerian system that moves funds between banks within seconds",
+    "the bank that issued the card and holds the customer's account",
+    "the device that accepts card payment at a merchant location"
+   ],
+   "a": 1,
+   "s": "the NIP instant payment rail: the Nigerian system that moves funds between banks within seconds. The other options describe a card issuer, a point of sale terminal, settlement.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes real time posting?",
+   "o": [
+    "the central software that holds customer accounts and processes transactions for a bank",
+    "the record of all financial entries that keeps the books of the bank balanced",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the immediate recording of a transaction in the account balance"
+   ],
+   "a": 3,
+   "s": "real time posting: the immediate recording of a transaction in the account balance. The other options describe a core banking system, end of day processing, the general ledger in a bank.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the Nigeria Inter-Bank Settlement System.",
+   "o": [
+    "the system that routes a transaction between the acquirer, the issuer and the network",
+    "the movement of money between accounts by electronic means without cash",
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the Nigerian system that moves funds between banks within seconds"
+   ],
+   "a": 2,
+   "s": "the Nigeria Inter-Bank Settlement System: the national infrastructure that settles inter-bank payments in Nigeria. The other options describe a payment switch, electronic funds transfer, the NIP instant payment rail.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Core banking systems, a core banking system refers to",
+   "o": [
+    "the record of all financial entries that keeps the books of the bank balanced",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the central software that holds customer accounts and processes transactions for a bank"
+   ],
+   "a": 3,
+   "s": "a core banking system: the central software that holds customer accounts and processes transactions for a bank. The other options describe disaster recovery in banking, the general ledger in a bank, end of day processing.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Mobile and internet banking, a USSD banking code refers to",
+   "o": [
+    "the conduct of banking transactions through a secure website",
+    "the short dialled string that lets a customer bank without internet data",
+    "the requirement of a second proof of identity such as a one time code",
+    "the conduct of banking transactions through an application or short code on a phone"
+   ],
+   "a": 1,
+   "s": "a USSD banking code: the short dialled string that lets a customer bank without internet data. The other options describe internet banking, mobile banking, two factor authentication.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes internet banking?",
+   "o": [
+    "the conduct of banking transactions through a secure website",
+    "the requirement of a second proof of identity such as a one time code",
+    "the conduct of banking transactions through an application or short code on a phone",
+    "a stored value account on a phone used to send and receive money"
+   ],
+   "a": 0,
+   "s": "internet banking: the conduct of banking transactions through a secure website. The other options describe a mobile wallet, two factor authentication, mobile banking.",
+   "t": "Mobile and internet banking",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a banking channel.",
+   "o": [
+    "the provision of banking services through electronic channels rather than at a counter",
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile",
+    "the application of computing and communication systems to the delivery of banking services",
+    "technology driven innovation in the delivery of financial services"
+   ],
+   "a": 1,
+   "s": "a banking channel: a route through which a customer reaches bank services, such as branch, ATM or mobile. The other options describe banking technology, financial technology, electronic banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Core banking systems, the general ledger in a bank refers to",
+   "o": [
+    "the immediate recording of a transaction in the account balance",
+    "the master record of each customer's details held in the core system",
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the record of all financial entries that keeps the books of the bank balanced"
+   ],
+   "a": 3,
+   "s": "the general ledger in a bank: the record of all financial entries that keeps the books of the bank balanced. The other options describe real time posting, disaster recovery in banking, the customer information file.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Electronic funds transfer and payments, the Nigeria Inter-Bank Settlement System refers to",
+   "o": [
+    "the Nigerian system that moves funds between banks within seconds",
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the bank that issued the card and holds the customer's account",
+    "the system that routes a transaction between the acquirer, the issuer and the network"
+   ],
+   "a": 1,
+   "s": "the Nigeria Inter-Bank Settlement System: the national infrastructure that settles inter-bank payments in Nigeria. The other options describe the NIP instant payment rail, a payment switch, a card issuer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of banking technology, branchless banking refers to",
+   "o": [
+    "the delivery of banking services without a physical branch, often through agents and mobile phones",
+    "the provision of banking services through electronic channels rather than at a counter",
+    "the application of computing and communication systems to the delivery of banking services",
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile"
+   ],
+   "a": 0,
+   "s": "branchless banking: the delivery of banking services without a physical branch, often through agents and mobile phones. The other options describe electronic banking, banking technology, a banking channel.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a payment switch.",
+   "o": [
+    "the bank that issued the card and holds the customer's account",
+    "the system that routes a transaction between the acquirer, the issuer and the network",
+    "the movement of money between accounts by electronic means without cash",
+    "the national infrastructure that settles inter-bank payments in Nigeria"
+   ],
+   "a": 1,
+   "s": "a payment switch: the system that routes a transaction between the acquirer, the issuer and the network. The other options describe the Nigeria Inter-Bank Settlement System, electronic funds transfer, a card issuer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "electronic funds transfer is best described as",
+   "o": [
+    "the device that accepts card payment at a merchant location",
+    "the movement of money between accounts by electronic means without cash",
+    "the bank that issued the card and holds the customer's account",
+    "the system that routes a transaction between the acquirer, the issuer and the network"
+   ],
+   "a": 1,
+   "s": "electronic funds transfer: the movement of money between accounts by electronic means without cash. The other options describe a payment switch, a point of sale terminal, a card issuer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines settlement.",
+   "o": [
+    "the bank that issued the card and holds the customer's account",
+    "the movement of money between accounts by electronic means without cash",
+    "the final transfer of value between banks to complete payments",
+    "the system that routes a transaction between the acquirer, the issuer and the network"
+   ],
+   "a": 2,
+   "s": "settlement: the final transfer of value between banks to complete payments. The other options describe electronic funds transfer, a payment switch, a card issuer.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes card skimming?",
+   "o": [
+    "the rule that a bank must identify and verify its customers",
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the secret copying of card data at a terminal to create a duplicate"
+   ],
+   "a": 3,
+   "s": "card skimming: the secret copying of card data at a terminal to create a duplicate. The other options describe fraud in banking technology, phishing, the know your customer requirement.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Meaning and scope of banking technology, banking technology refers to",
+   "o": [
+    "the provision of banking services through electronic channels rather than at a counter",
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile",
+    "the delivery of banking services without a physical branch, often through agents and mobile phones",
+    "the application of computing and communication systems to the delivery of banking services"
+   ],
+   "a": 3,
+   "s": "banking technology: the application of computing and communication systems to the delivery of banking services. The other options describe branchless banking, a banking channel, electronic banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Electronic funds transfer and payments, a card issuer refers to",
+   "o": [
+    "the final transfer of value between banks to complete payments",
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the device that accepts card payment at a merchant location",
+    "the bank that issued the card and holds the customer's account"
+   ],
+   "a": 3,
+   "s": "a card issuer: the bank that issued the card and holds the customer's account. The other options describe a point of sale terminal, settlement, the Nigeria Inter-Bank Settlement System.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "disaster recovery in banking, as used in engineering drawing, means",
+   "o": [
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the record of all financial entries that keeps the books of the bank balanced",
+    "the immediate recording of a transaction in the account balance",
+    "the plan and backup site that let a bank resume service after a system failure"
+   ],
+   "a": 3,
+   "s": "disaster recovery in banking: the plan and backup site that let a bank resume service after a system failure. The other options describe real time posting, the general ledger in a bank, end of day processing.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "fraud in banking technology, as used in engineering drawing, means",
+   "o": [
+    "the maximum amounts a channel allows per transaction or per day",
+    "the secret copying of card data at a terminal to create a duplicate",
+    "the rule that a bank must identify and verify its customers",
+    "the use of systems or deception to obtain money or data unlawfully"
+   ],
+   "a": 3,
+   "s": "fraud in banking technology: the use of systems or deception to obtain money or data unlawfully. The other options describe card skimming, transaction limits, the know your customer requirement.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains cash recycling in an ATM.",
+   "o": [
+    "the reuse of notes deposited by one customer to pay another",
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "the proportion of time a terminal is available and working",
+    "the bank that deploys the terminal and drives the transaction"
+   ],
+   "a": 0,
+   "s": "cash recycling in an ATM: the reuse of notes deposited by one customer to pay another. The other options describe a self service kiosk, ATM uptime, an acquirer in ATM operations.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Electronic funds transfer and payments, electronic funds transfer refers to",
+   "o": [
+    "the movement of money between accounts by electronic means without cash",
+    "the bank that issued the card and holds the customer's account",
+    "the Nigerian system that moves funds between banks within seconds",
+    "the national infrastructure that settles inter-bank payments in Nigeria"
+   ],
+   "a": 0,
+   "s": "electronic funds transfer: the movement of money between accounts by electronic means without cash. The other options describe a card issuer, the NIP instant payment rail, the Nigeria Inter-Bank Settlement System.",
+   "t": "Electronic funds transfer and payments",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the customer information file.",
+   "o": [
+    "the central software that holds customer accounts and processes transactions for a bank",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the record of all financial entries that keeps the books of the bank balanced",
+    "the master record of each customer's details held in the core system"
+   ],
+   "a": 3,
+   "s": "the customer information file: the master record of each customer's details held in the core system. The other options describe end of day processing, the general ledger in a bank, a core banking system.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "phishing, as used in engineering drawing, means",
+   "o": [
+    "the rule that a bank must identify and verify its customers",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the software that flags unusual transactions for review",
+    "the tricking of a customer into revealing details through a fake message or site"
+   ],
+   "a": 3,
+   "s": "phishing: the tricking of a customer into revealing details through a fake message or site. The other options describe transaction limits, a fraud monitoring system, the know your customer requirement.",
+   "t": "Security and fraud control in banking technology",
+   "d": "simple"
+  },
+  {
+   "q": "end of day processing is best described as",
+   "o": [
+    "the immediate recording of a transaction in the account balance",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the central software that holds customer accounts and processes transactions for a bank",
+    "the secure facility that houses the servers and networks of a bank"
+   ],
+   "a": 1,
+   "s": "end of day processing: the batch run that completes interest, charges and reports after banking hours. The other options describe a core banking system, real time posting, a data centre for banking.",
+   "t": "Core banking systems",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes encryption in banking?",
+   "o": [
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the software that flags unusual transactions for review",
+    "the encoding of data so that only authorised systems can read it",
+    "the secret copying of card data at a terminal to create a duplicate"
+   ],
+   "a": 2,
+   "s": "encryption in banking: the encoding of data so that only authorised systems can read it. The other options describe fraud in banking technology, a fraud monitoring system, card skimming.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "the know your customer requirement, as used in engineering drawing, means",
+   "o": [
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the rule that a bank must identify and verify its customers",
+    "the tricking of a customer into revealing details through a fake message or site"
+   ],
+   "a": 2,
+   "s": "the know your customer requirement: the rule that a bank must identify and verify its customers. The other options describe transaction limits, phishing, fraud in banking technology.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "a mobile wallet, as used in engineering drawing, means",
+   "o": [
+    "a code valid for a single transaction, sent to the customer to confirm identity",
+    "the conduct of banking transactions through an application or short code on a phone",
+    "a stored value account on a phone used to send and receive money",
+    "an account number created for a specific customer or purpose without a physical branch"
+   ],
+   "a": 2,
+   "s": "a mobile wallet: a stored value account on a phone used to send and receive money. The other options describe a one time password, mobile banking, a virtual account.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Security and fraud control in banking technology, transaction limits refers to",
+   "o": [
+    "the encoding of data so that only authorised systems can read it",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the secret copying of card data at a terminal to create a duplicate",
+    "the use of systems or deception to obtain money or data unlawfully"
+   ],
+   "a": 1,
+   "s": "transaction limits: the maximum amounts a channel allows per transaction or per day. The other options describe fraud in banking technology, card skimming, encryption in banking.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "ATM uptime is best described as",
+   "o": [
+    "the reuse of notes deposited by one customer to pay another",
+    "the provision of basic banking services through appointed agents with terminals in communities",
+    "the proportion of time a terminal is available and working",
+    "the bank that deploys the terminal and drives the transaction"
+   ],
+   "a": 2,
+   "s": "ATM uptime: the proportion of time a terminal is available and working. The other options describe an acquirer in ATM operations, cash recycling in an ATM, agent banking.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes electronic banking?",
+   "o": [
+    "the application of computing and communication systems to the delivery of banking services",
+    "technology driven innovation in the delivery of financial services",
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "the provision of banking services through electronic channels rather than at a counter"
+   ],
+   "a": 3,
+   "s": "electronic banking: the provision of banking services through electronic channels rather than at a counter. The other options describe financial technology, the scope of banking technology, banking technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "a virtual account is best described as",
+   "o": [
+    "a stored value account on a phone used to send and receive money",
+    "a code valid for a single transaction, sent to the customer to confirm identity",
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the short dialled string that lets a customer bank without internet data"
+   ],
+   "a": 2,
+   "s": "a virtual account: an account number created for a specific customer or purpose without a physical branch. The other options describe a one time password, a USSD banking code, a mobile wallet.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "a point of sale terminal is best described as",
+   "o": [
+    "the final transfer of value between banks to complete payments",
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the device that accepts card payment at a merchant location",
+    "the system that routes a transaction between the acquirer, the issuer and the network"
+   ],
+   "a": 2,
+   "s": "a point of sale terminal: the device that accepts card payment at a merchant location. The other options describe a payment switch, settlement, the Nigeria Inter-Bank Settlement System.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "two factor authentication is best described as",
+   "o": [
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the requirement of a second proof of identity such as a one time code",
+    "the conduct of banking transactions through a secure website",
+    "the conduct of banking transactions through an application or short code on a phone"
+   ],
+   "a": 1,
+   "s": "two factor authentication: the requirement of a second proof of identity such as a one time code. The other options describe a virtual account, mobile banking, internet banking.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a direct debit?",
+   "o": [
+    "the device that accepts card payment at a merchant location",
+    "the system that routes a transaction between the acquirer, the issuer and the network",
+    "a standing instruction that lets a payee collect an agreed amount from an account",
+    "the movement of money between accounts by electronic means without cash"
+   ],
+   "a": 2,
+   "s": "a direct debit: a standing instruction that lets a payee collect an agreed amount from an account. The other options describe electronic funds transfer, a payment switch, a point of sale terminal.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "straight through processing, as used in engineering drawing, means",
+   "o": [
+    "the handling of a transaction by systems from start to finish without manual re-entry",
+    "the application of computing and communication systems to the delivery of banking services",
+    "the provision of banking services through electronic channels rather than at a counter",
+    "technology driven innovation in the delivery of financial services"
+   ],
+   "a": 0,
+   "s": "straight through processing: the handling of a transaction by systems from start to finish without manual re-entry. The other options describe financial technology, electronic banking, banking technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Mobile and internet banking, a virtual account refers to",
+   "o": [
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the requirement of a second proof of identity such as a one time code",
+    "a stored value account on a phone used to send and receive money",
+    "a code valid for a single transaction, sent to the customer to confirm identity"
+   ],
+   "a": 0,
+   "s": "a virtual account: an account number created for a specific customer or purpose without a physical branch. The other options describe a mobile wallet, two factor authentication, a one time password.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Security and fraud control in banking technology, encryption in banking refers to",
+   "o": [
+    "the software that flags unusual transactions for review",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the encoding of data so that only authorised systems can read it",
+    "the tricking of a customer into revealing details through a fake message or site"
+   ],
+   "a": 2,
+   "s": "encryption in banking: the encoding of data so that only authorised systems can read it. The other options describe transaction limits, phishing, a fraud monitoring system.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "a point of sale terminal, as used in engineering drawing, means",
+   "o": [
+    "the bank that issued the card and holds the customer's account",
+    "the device that accepts card payment at a merchant location",
+    "the Nigerian system that moves funds between banks within seconds",
+    "the system that routes a transaction between the acquirer, the issuer and the network"
+   ],
+   "a": 1,
+   "s": "a point of sale terminal: the device that accepts card payment at a merchant location. The other options describe a payment switch, a card issuer, the NIP instant payment rail.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "electronic banking, as used in engineering drawing, means",
+   "o": [
+    "the delivery of banking services without a physical branch, often through agents and mobile phones",
+    "the provision of banking services through electronic channels rather than at a counter",
+    "technology driven innovation in the delivery of financial services",
+    "the application of computing and communication systems to the delivery of banking services"
+   ],
+   "a": 1,
+   "s": "electronic banking: the provision of banking services through electronic channels rather than at a counter. The other options describe banking technology, branchless banking, financial technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "financial technology is best described as",
+   "o": [
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "the provision of banking services through electronic channels rather than at a counter",
+    "technology driven innovation in the delivery of financial services",
+    "the handling of a transaction by systems from start to finish without manual re-entry"
+   ],
+   "a": 2,
+   "s": "financial technology: technology driven innovation in the delivery of financial services. The other options describe electronic banking, straight through processing, the scope of banking technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "transaction limits is best described as",
+   "o": [
+    "the rule that a bank must identify and verify its customers",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the encoding of data so that only authorised systems can read it"
+   ],
+   "a": 1,
+   "s": "transaction limits: the maximum amounts a channel allows per transaction or per day. The other options describe phishing, the know your customer requirement, encryption in banking.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains real time posting.",
+   "o": [
+    "the immediate recording of a transaction in the account balance",
+    "the master record of each customer's details held in the core system",
+    "the central software that holds customer accounts and processes transactions for a bank",
+    "the secure facility that houses the servers and networks of a bank"
+   ],
+   "a": 0,
+   "s": "real time posting: the immediate recording of a transaction in the account balance. The other options describe a core banking system, a data centre for banking, the customer information file.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains settlement.",
+   "o": [
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the system that routes a transaction between the acquirer, the issuer and the network",
+    "the device that accepts card payment at a merchant location",
+    "the final transfer of value between banks to complete payments"
+   ],
+   "a": 3,
+   "s": "settlement: the final transfer of value between banks to complete payments. The other options describe a point of sale terminal, the Nigeria Inter-Bank Settlement System, a payment switch.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "end of day processing, as used in engineering drawing, means",
+   "o": [
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the immediate recording of a transaction in the account balance",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the record of all financial entries that keeps the books of the bank balanced"
+   ],
+   "a": 2,
+   "s": "end of day processing: the batch run that completes interest, charges and reports after banking hours. The other options describe real time posting, the general ledger in a bank, disaster recovery in banking.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "banking technology, as used in engineering drawing, means",
+   "o": [
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile",
+    "the delivery of banking services without a physical branch, often through agents and mobile phones",
+    "the application of computing and communication systems to the delivery of banking services",
+    "the provision of banking services through electronic channels rather than at a counter"
+   ],
+   "a": 2,
+   "s": "banking technology: the application of computing and communication systems to the delivery of banking services. The other options describe a banking channel, branchless banking, electronic banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a self service kiosk.",
+   "o": [
+    "the proportion of time a terminal is available and working",
+    "the bank that deploys the terminal and drives the transaction",
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "a self service terminal that dispenses cash and carries out simple account transactions"
+   ],
+   "a": 2,
+   "s": "a self service kiosk: a terminal that lets customers open accounts, update details or print statements without a teller. The other options describe an automated teller machine, an acquirer in ATM operations, ATM uptime.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "electronic funds transfer, as used in engineering drawing, means",
+   "o": [
+    "the device that accepts card payment at a merchant location",
+    "the system that routes a transaction between the acquirer, the issuer and the network",
+    "the Nigerian system that moves funds between banks within seconds",
+    "the movement of money between accounts by electronic means without cash"
+   ],
+   "a": 3,
+   "s": "electronic funds transfer: the movement of money between accounts by electronic means without cash. The other options describe a payment switch, a point of sale terminal, the NIP instant payment rail.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a mobile wallet.",
+   "o": [
+    "the conduct of banking transactions through a secure website",
+    "a stored value account on a phone used to send and receive money",
+    "an account number created for a specific customer or purpose without a physical branch",
+    "the conduct of banking transactions through an application or short code on a phone"
+   ],
+   "a": 1,
+   "s": "a mobile wallet: a stored value account on a phone used to send and receive money. The other options describe mobile banking, internet banking, a virtual account.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains financial technology.",
+   "o": [
+    "technology driven innovation in the delivery of financial services",
+    "the delivery of banking services without a physical branch, often through agents and mobile phones",
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "the application of computing and communication systems to the delivery of banking services"
+   ],
+   "a": 0,
+   "s": "financial technology: technology driven innovation in the delivery of financial services. The other options describe branchless banking, the scope of banking technology, banking technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "banking technology is best described as",
+   "o": [
+    "the provision of banking services through electronic channels rather than at a counter",
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile",
+    "the application of computing and communication systems to the delivery of banking services",
+    "the range of systems from core processing to payments, channels, analytics and security"
+   ],
+   "a": 2,
+   "s": "banking technology: the application of computing and communication systems to the delivery of banking services. The other options describe electronic banking, a banking channel, the scope of banking technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Security and fraud control in banking technology, card skimming refers to",
+   "o": [
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the secret copying of card data at a terminal to create a duplicate",
+    "the maximum amounts a channel allows per transaction or per day",
+    "the use of systems or deception to obtain money or data unlawfully"
+   ],
+   "a": 1,
+   "s": "card skimming: the secret copying of card data at a terminal to create a duplicate. The other options describe phishing, transaction limits, fraud in banking technology.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains mobile banking.",
+   "o": [
+    "the conduct of banking transactions through an application or short code on a phone",
+    "the short dialled string that lets a customer bank without internet data",
+    "an account number created for a specific customer or purpose without a physical branch",
+    "a code valid for a single transaction, sent to the customer to confirm identity"
+   ],
+   "a": 0,
+   "s": "mobile banking: the conduct of banking transactions through an application or short code on a phone. The other options describe a one time password, a USSD banking code, a virtual account.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the general ledger in a bank?",
+   "o": [
+    "the record of all financial entries that keeps the books of the bank balanced",
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the secure facility that houses the servers and networks of a bank"
+   ],
+   "a": 0,
+   "s": "the general ledger in a bank: the record of all financial entries that keeps the books of the bank balanced. The other options describe disaster recovery in banking, a data centre for banking, end of day processing.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains end of day processing.",
+   "o": [
+    "the master record of each customer's details held in the core system",
+    "the immediate recording of a transaction in the account balance",
+    "the batch run that completes interest, charges and reports after banking hours",
+    "the secure facility that houses the servers and networks of a bank"
+   ],
+   "a": 2,
+   "s": "end of day processing: the batch run that completes interest, charges and reports after banking hours. The other options describe the customer information file, real time posting, a data centre for banking.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains ATM uptime.",
+   "o": [
+    "the proportion of time a terminal is available and working",
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "the application of computing and communication systems to the delivery of banking services",
+    "the bank that deploys the terminal and drives the transaction"
+   ],
+   "a": 0,
+   "s": "ATM uptime: the proportion of time a terminal is available and working. The other options describe an acquirer in ATM operations, a self service kiosk, banking technology.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the scope of banking technology.",
+   "o": [
+    "the provision of banking services through electronic channels rather than at a counter",
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile",
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "the delivery of banking services without a physical branch, often through agents and mobile phones"
+   ],
+   "a": 2,
+   "s": "the scope of banking technology: the range of systems from core processing to payments, channels, analytics and security. The other options describe electronic banking, a banking channel, branchless banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains electronic banking.",
+   "o": [
+    "the handling of a transaction by systems from start to finish without manual re-entry",
+    "the range of systems from core processing to payments, channels, analytics and security",
+    "the provision of banking services through electronic channels rather than at a counter",
+    "technology driven innovation in the delivery of financial services"
+   ],
+   "a": 2,
+   "s": "electronic banking: the provision of banking services through electronic channels rather than at a counter. The other options describe straight through processing, the scope of banking technology, financial technology.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains branchless banking.",
+   "o": [
+    "the application of computing and communication systems to the delivery of banking services",
+    "the provision of banking services through electronic channels rather than at a counter",
+    "the delivery of banking services without a physical branch, often through agents and mobile phones",
+    "technology driven innovation in the delivery of financial services"
+   ],
+   "a": 2,
+   "s": "branchless banking: the delivery of banking services without a physical branch, often through agents and mobile phones. The other options describe financial technology, banking technology, electronic banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "a fraud monitoring system is best described as",
+   "o": [
+    "the tricking of a customer into revealing details through a fake message or site",
+    "the secret copying of card data at a terminal to create a duplicate",
+    "the software that flags unusual transactions for review",
+    "the encoding of data so that only authorised systems can read it"
+   ],
+   "a": 2,
+   "s": "a fraud monitoring system: the software that flags unusual transactions for review. The other options describe encryption in banking, phishing, card skimming.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a fraud monitoring system.",
+   "o": [
+    "the encoding of data so that only authorised systems can read it",
+    "the use of systems or deception to obtain money or data unlawfully",
+    "the rule that a bank must identify and verify its customers",
+    "the software that flags unusual transactions for review"
+   ],
+   "a": 3,
+   "s": "a fraud monitoring system: the software that flags unusual transactions for review. The other options describe fraud in banking technology, the know your customer requirement, encryption in banking.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the customer information file?",
+   "o": [
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the central software that holds customer accounts and processes transactions for a bank",
+    "the record of all financial entries that keeps the books of the bank balanced",
+    "the master record of each customer's details held in the core system"
+   ],
+   "a": 3,
+   "s": "the customer information file: the master record of each customer's details held in the core system. The other options describe a core banking system, the general ledger in a bank, disaster recovery in banking.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes agent banking?",
+   "o": [
+    "the bank that deploys the terminal and drives the transaction",
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "a terminal that lets customers open accounts, update details or print statements without a teller",
+    "the provision of basic banking services through appointed agents with terminals in communities"
+   ],
+   "a": 3,
+   "s": "agent banking: the provision of basic banking services through appointed agents with terminals in communities. The other options describe a self service kiosk, an acquirer in ATM operations, an automated teller machine.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "a banking channel, as used in engineering drawing, means",
+   "o": [
+    "the delivery of banking services without a physical branch, often through agents and mobile phones",
+    "a route through which a customer reaches bank services, such as branch, ATM or mobile",
+    "the provision of banking services through electronic channels rather than at a counter",
+    "the application of computing and communication systems to the delivery of banking services"
+   ],
+   "a": 1,
+   "s": "a banking channel: a route through which a customer reaches bank services, such as branch, ATM or mobile. The other options describe banking technology, electronic banking, branchless banking.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the general ledger in a bank.",
+   "o": [
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the master record of each customer's details held in the core system",
+    "the immediate recording of a transaction in the account balance",
+    "the record of all financial entries that keeps the books of the bank balanced"
+   ],
+   "a": 3,
+   "s": "the general ledger in a bank: the record of all financial entries that keeps the books of the bank balanced. The other options describe the customer information file, real time posting, disaster recovery in banking.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "an automated teller machine, as used in engineering drawing, means",
+   "o": [
+    "the bank that deploys the terminal and drives the transaction",
+    "the proportion of time a terminal is available and working",
+    "a self service terminal that dispenses cash and carries out simple account transactions",
+    "the application of computing and communication systems to the delivery of banking services"
+   ],
+   "a": 2,
+   "s": "an automated teller machine: a self service terminal that dispenses cash and carries out simple account transactions. The other options describe banking technology, an acquirer in ATM operations, ATM uptime.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the Nigeria Inter-Bank Settlement System?",
+   "o": [
+    "the movement of money between accounts by electronic means without cash",
+    "the bank that issued the card and holds the customer's account",
+    "the national infrastructure that settles inter-bank payments in Nigeria",
+    "the Nigerian system that moves funds between banks within seconds"
+   ],
+   "a": 2,
+   "s": "the Nigeria Inter-Bank Settlement System: the national infrastructure that settles inter-bank payments in Nigeria. The other options describe electronic funds transfer, a card issuer, the NIP instant payment rail.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes a core banking system?",
+   "o": [
+    "the plan and backup site that let a bank resume service after a system failure",
+    "the immediate recording of a transaction in the account balance",
+    "the master record of each customer's details held in the core system",
+    "the central software that holds customer accounts and processes transactions for a bank"
+   ],
+   "a": 3,
+   "s": "a core banking system: the central software that holds customer accounts and processes transactions for a bank. The other options describe disaster recovery in banking, the customer information file, real time posting.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the tricking of a customer into revealing details through a fake message or site.",
+   "o": [
+    "fraud in banking technology",
+    "phishing",
+    "a fraud monitoring system",
+    "transaction limits"
+   ],
+   "a": 1,
+   "s": "phishing: the tricking of a customer into revealing details through a fake message or site.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the plan and backup site that let a bank resume service after a system failure.",
+   "o": [
+    "end of day processing",
+    "real time posting",
+    "a core banking system",
+    "disaster recovery in banking"
+   ],
+   "a": 3,
+   "s": "disaster recovery in banking: the plan and backup site that let a bank resume service after a system failure.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the provision of banking services through electronic channels rather than at a counter”",
+   "o": [
+    "straight through processing",
+    "electronic banking",
+    "the scope of banking technology",
+    "banking technology"
+   ],
+   "a": 1,
+   "s": "electronic banking: the provision of banking services through electronic channels rather than at a counter.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "“the Nigerian system that moves funds between banks within seconds” is the definition of",
+   "o": [
+    "a point of sale terminal",
+    "the NIP instant payment rail",
+    "a payment switch",
+    "settlement"
+   ],
+   "a": 1,
+   "s": "the NIP instant payment rail: the Nigerian system that moves funds between banks within seconds.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "“an account number created for a specific customer or purpose without a physical branch” is the definition of",
+   "o": [
+    "internet banking",
+    "a virtual account",
+    "two factor authentication",
+    "a one time password"
+   ],
+   "a": 1,
+   "s": "a virtual account: an account number created for a specific customer or purpose without a physical branch.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "“the tricking of a customer into revealing details through a fake message or site” is the definition of",
+   "o": [
+    "a fraud monitoring system",
+    "encryption in banking",
+    "transaction limits",
+    "phishing"
+   ],
+   "a": 3,
+   "s": "phishing: the tricking of a customer into revealing details through a fake message or site.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the rule that a bank must identify and verify its customers”",
+   "o": [
+    "card skimming",
+    "encryption in banking",
+    "a fraud monitoring system",
+    "the know your customer requirement"
+   ],
+   "a": 3,
+   "s": "the know your customer requirement: the rule that a bank must identify and verify its customers.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the bank that issued the card and holds the customer's account.",
+   "o": [
+    "a point of sale terminal",
+    "the Nigeria Inter-Bank Settlement System",
+    "a payment switch",
+    "a card issuer"
+   ],
+   "a": 3,
+   "s": "a card issuer: the bank that issued the card and holds the customer's account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "“the range of systems from core processing to payments, channels, analytics and security” is the definition of",
+   "o": [
+    "straight through processing",
+    "financial technology",
+    "the scope of banking technology",
+    "a banking channel"
+   ],
+   "a": 2,
+   "s": "the scope of banking technology: the range of systems from core processing to payments, channels, analytics and security.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the system that routes a transaction between the acquirer, the issuer and the network”",
+   "o": [
+    "the Nigeria Inter-Bank Settlement System",
+    "a card issuer",
+    "electronic funds transfer",
+    "a payment switch"
+   ],
+   "a": 3,
+   "s": "a payment switch: the system that routes a transaction between the acquirer, the issuer and the network.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the Nigerian system that moves funds between banks within seconds?",
+   "o": [
+    "a point of sale terminal",
+    "the NIP instant payment rail",
+    "electronic funds transfer",
+    "the Nigeria Inter-Bank Settlement System"
+   ],
+   "a": 1,
+   "s": "the NIP instant payment rail: the Nigerian system that moves funds between banks within seconds.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "“the short dialled string that lets a customer bank without internet data” is the definition of",
+   "o": [
+    "a mobile wallet",
+    "a one time password",
+    "mobile banking",
+    "a USSD banking code"
+   ],
+   "a": 3,
+   "s": "a USSD banking code: the short dialled string that lets a customer bank without internet data.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the conduct of banking transactions through a secure website” describes which of the following?",
+   "o": [
+    "two factor authentication",
+    "internet banking",
+    "a USSD banking code",
+    "a one time password"
+   ],
+   "a": 1,
+   "s": "internet banking: the conduct of banking transactions through a secure website.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the encoding of data so that only authorised systems can read it?",
+   "o": [
+    "phishing",
+    "transaction limits",
+    "the know your customer requirement",
+    "encryption in banking"
+   ],
+   "a": 3,
+   "s": "encryption in banking: the encoding of data so that only authorised systems can read it.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the reuse of notes deposited by one customer to pay another?",
+   "o": [
+    "an automated teller machine",
+    "an acquirer in ATM operations",
+    "cash recycling in an ATM",
+    "ATM uptime"
+   ],
+   "a": 2,
+   "s": "cash recycling in an ATM: the reuse of notes deposited by one customer to pay another.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the master record of each customer's details held in the core system” describes which of the following?",
+   "o": [
+    "disaster recovery in banking",
+    "the general ledger in a bank",
+    "the customer information file",
+    "real time posting"
+   ],
+   "a": 2,
+   "s": "the customer information file: the master record of each customer's details held in the core system.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the device that accepts card payment at a merchant location” describes which of the following?",
+   "o": [
+    "settlement",
+    "the Nigeria Inter-Bank Settlement System",
+    "a point of sale terminal",
+    "the NIP instant payment rail"
+   ],
+   "a": 2,
+   "s": "a point of sale terminal: the device that accepts card payment at a merchant location.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the national infrastructure that settles inter-bank payments in Nigeria.",
+   "o": [
+    "electronic funds transfer",
+    "a point of sale terminal",
+    "a payment switch",
+    "the Nigeria Inter-Bank Settlement System"
+   ],
+   "a": 3,
+   "s": "the Nigeria Inter-Bank Settlement System: the national infrastructure that settles inter-bank payments in Nigeria.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the immediate recording of a transaction in the account balance”",
+   "o": [
+    "the customer information file",
+    "end of day processing",
+    "real time posting",
+    "the general ledger in a bank"
+   ],
+   "a": 2,
+   "s": "real time posting: the immediate recording of a transaction in the account balance.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the secret copying of card data at a terminal to create a duplicate”",
+   "o": [
+    "fraud in banking technology",
+    "card skimming",
+    "encryption in banking",
+    "a fraud monitoring system"
+   ],
+   "a": 1,
+   "s": "card skimming: the secret copying of card data at a terminal to create a duplicate.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a self service terminal that dispenses cash and carries out simple account transactions”",
+   "o": [
+    "banking technology",
+    "ATM uptime",
+    "a self service kiosk",
+    "an automated teller machine"
+   ],
+   "a": 3,
+   "s": "an automated teller machine: a self service terminal that dispenses cash and carries out simple account transactions.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a stored value account on a phone used to send and receive money”",
+   "o": [
+    "a mobile wallet",
+    "a one time password",
+    "mobile banking",
+    "a virtual account"
+   ],
+   "a": 0,
+   "s": "a mobile wallet: a stored value account on a phone used to send and receive money.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the national infrastructure that settles inter-bank payments in Nigeria?",
+   "o": [
+    "the Nigeria Inter-Bank Settlement System",
+    "a payment switch",
+    "electronic funds transfer",
+    "a point of sale terminal"
+   ],
+   "a": 0,
+   "s": "the Nigeria Inter-Bank Settlement System: the national infrastructure that settles inter-bank payments in Nigeria.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the provision of banking services through electronic channels rather than at a counter.",
+   "o": [
+    "banking technology",
+    "straight through processing",
+    "financial technology",
+    "electronic banking"
+   ],
+   "a": 3,
+   "s": "electronic banking: the provision of banking services through electronic channels rather than at a counter.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the rule that a bank must identify and verify its customers” describes which of the following?",
+   "o": [
+    "encryption in banking",
+    "transaction limits",
+    "the know your customer requirement",
+    "fraud in banking technology"
+   ],
+   "a": 2,
+   "s": "the know your customer requirement: the rule that a bank must identify and verify its customers.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the provision of basic banking services through appointed agents with terminals in communities”",
+   "o": [
+    "agent banking",
+    "cash recycling in an ATM",
+    "an acquirer in ATM operations",
+    "a self service kiosk"
+   ],
+   "a": 0,
+   "s": "agent banking: the provision of basic banking services through appointed agents with terminals in communities.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "“the reversal of a card transaction at the request of the cardholder's bank” is the definition of",
+   "o": [
+    "encryption in banking",
+    "a fraud monitoring system",
+    "card skimming",
+    "a chargeback"
+   ],
+   "a": 3,
+   "s": "a chargeback: the reversal of a card transaction at the request of the cardholder's bank.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “technology driven innovation in the delivery of financial services” describes which of the following?",
+   "o": [
+    "electronic banking",
+    "a banking channel",
+    "financial technology",
+    "the scope of banking technology"
+   ],
+   "a": 2,
+   "s": "financial technology: technology driven innovation in the delivery of financial services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reuse of notes deposited by one customer to pay another”",
+   "o": [
+    "ATM uptime",
+    "cash recycling in an ATM",
+    "a self service kiosk",
+    "an acquirer in ATM operations"
+   ],
+   "a": 1,
+   "s": "cash recycling in an ATM: the reuse of notes deposited by one customer to pay another.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "“the batch run that completes interest, charges and reports after banking hours” is the definition of",
+   "o": [
+    "disaster recovery in banking",
+    "a core banking system",
+    "the general ledger in a bank",
+    "end of day processing"
+   ],
+   "a": 3,
+   "s": "end of day processing: the batch run that completes interest, charges and reports after banking hours.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the national infrastructure that settles inter-bank payments in Nigeria” describes which of the following?",
+   "o": [
+    "electronic funds transfer",
+    "a card issuer",
+    "the NIP instant payment rail",
+    "the Nigeria Inter-Bank Settlement System"
+   ],
+   "a": 3,
+   "s": "the Nigeria Inter-Bank Settlement System: the national infrastructure that settles inter-bank payments in Nigeria.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "“a terminal that lets customers open accounts, update details or print statements without a teller” is the definition of",
+   "o": [
+    "banking technology",
+    "an automated teller machine",
+    "agent banking",
+    "a self service kiosk"
+   ],
+   "a": 3,
+   "s": "a self service kiosk: a terminal that lets customers open accounts, update details or print statements without a teller.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means an account number created for a specific customer or purpose without a physical branch?",
+   "o": [
+    "a virtual account",
+    "mobile banking",
+    "two factor authentication",
+    "a USSD banking code"
+   ],
+   "a": 0,
+   "s": "a virtual account: an account number created for a specific customer or purpose without a physical branch.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the device that accepts card payment at a merchant location.",
+   "o": [
+    "a point of sale terminal",
+    "settlement",
+    "the NIP instant payment rail",
+    "a card issuer"
+   ],
+   "a": 0,
+   "s": "a point of sale terminal: the device that accepts card payment at a merchant location.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a standing instruction that lets a payee collect an agreed amount from an account” describes which of the following?",
+   "o": [
+    "a card issuer",
+    "a direct debit",
+    "electronic funds transfer",
+    "a payment switch"
+   ],
+   "a": 1,
+   "s": "a direct debit: a standing instruction that lets a payee collect an agreed amount from an account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the conduct of banking transactions through a secure website”",
+   "o": [
+    "internet banking",
+    "a one time password",
+    "a USSD banking code",
+    "two factor authentication"
+   ],
+   "a": 0,
+   "s": "internet banking: the conduct of banking transactions through a secure website.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "“the use of systems or deception to obtain money or data unlawfully” is the definition of",
+   "o": [
+    "encryption in banking",
+    "fraud in banking technology",
+    "the know your customer requirement",
+    "transaction limits"
+   ],
+   "a": 1,
+   "s": "fraud in banking technology: the use of systems or deception to obtain money or data unlawfully.",
+   "t": "Security and fraud control in banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a stored value account on a phone used to send and receive money?",
+   "o": [
+    "two factor authentication",
+    "a USSD banking code",
+    "mobile banking",
+    "a mobile wallet"
+   ],
+   "a": 3,
+   "s": "a mobile wallet: a stored value account on a phone used to send and receive money.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the secure facility that houses the servers and networks of a bank?",
+   "o": [
+    "a data centre for banking",
+    "real time posting",
+    "the customer information file",
+    "the general ledger in a bank"
+   ],
+   "a": 0,
+   "s": "a data centre for banking: the secure facility that houses the servers and networks of a bank.",
+   "t": "Core banking systems",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as technology driven innovation in the delivery of financial services.",
+   "o": [
+    "banking technology",
+    "the scope of banking technology",
+    "financial technology",
+    "straight through processing"
+   ],
+   "a": 2,
+   "s": "financial technology: technology driven innovation in the delivery of financial services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "medium"
+  },
+  {
+   "q": "“the bank that deploys the terminal and drives the transaction” is the definition of",
+   "o": [
+    "ATM uptime",
+    "agent banking",
+    "banking technology",
+    "an acquirer in ATM operations"
+   ],
+   "a": 3,
+   "s": "an acquirer in ATM operations: the bank that deploys the terminal and drives the transaction.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "medium"
+  },
+  {
+   "q": "“the movement of money between accounts by electronic means without cash” is the definition of",
+   "o": [
+    "electronic funds transfer",
+    "the Nigeria Inter-Bank Settlement System",
+    "settlement",
+    "the NIP instant payment rail"
+   ],
+   "a": 0,
+   "s": "electronic funds transfer: the movement of money between accounts by electronic means without cash.",
+   "t": "Electronic funds transfer and payments",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as an account number created for a specific customer or purpose without a physical branch.",
+   "o": [
+    "two factor authentication",
+    "mobile banking",
+    "a virtual account",
+    "internet banking"
+   ],
+   "a": 2,
+   "s": "a virtual account: an account number created for a specific customer or purpose without a physical branch.",
+   "t": "Mobile and internet banking",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the reversal of a card transaction at the request of the cardholder's bank” describes which of the following?",
+   "o": [
+    "a chargeback",
+    "a fraud monitoring system",
+    "card skimming",
+    "the know your customer requirement"
+   ],
+   "a": 0,
+   "s": "a chargeback: the reversal of a card transaction at the request of the cardholder's bank.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the delivery of banking services without a physical branch, often through agents and mobile phones.",
+   "o": [
+    "electronic banking",
+    "branchless banking",
+    "a banking channel",
+    "financial technology"
+   ],
+   "a": 1,
+   "s": "branchless banking: the delivery of banking services without a physical branch, often through agents and mobile phones.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the secret copying of card data at a terminal to create a duplicate.",
+   "o": [
+    "phishing",
+    "card skimming",
+    "a fraud monitoring system",
+    "encryption in banking"
+   ],
+   "a": 1,
+   "s": "card skimming: the secret copying of card data at a terminal to create a duplicate.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the proportion of time a terminal is available and working.",
+   "o": [
+    "banking technology",
+    "ATM uptime",
+    "agent banking",
+    "a self service kiosk"
+   ],
+   "a": 1,
+   "s": "ATM uptime: the proportion of time a terminal is available and working.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the short dialled string that lets a customer bank without internet data” describes which of the following?",
+   "o": [
+    "mobile banking",
+    "a mobile wallet",
+    "a USSD banking code",
+    "a one time password"
+   ],
+   "a": 2,
+   "s": "a USSD banking code: the short dialled string that lets a customer bank without internet data.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "“the provision of basic banking services through appointed agents with terminals in communities” is the definition of",
+   "o": [
+    "agent banking",
+    "a self service kiosk",
+    "an automated teller machine",
+    "an acquirer in ATM operations"
+   ],
+   "a": 0,
+   "s": "agent banking: the provision of basic banking services through appointed agents with terminals in communities.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the final transfer of value between banks to complete payments?",
+   "o": [
+    "settlement",
+    "a payment switch",
+    "a card issuer",
+    "a point of sale terminal"
+   ],
+   "a": 0,
+   "s": "settlement: the final transfer of value between banks to complete payments.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "“a standing instruction that lets a payee collect an agreed amount from an account” is the definition of",
+   "o": [
+    "the NIP instant payment rail",
+    "the Nigeria Inter-Bank Settlement System",
+    "a direct debit",
+    "a payment switch"
+   ],
+   "a": 2,
+   "s": "a direct debit: a standing instruction that lets a payee collect an agreed amount from an account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "“the secret copying of card data at a terminal to create a duplicate” is the definition of",
+   "o": [
+    "a fraud monitoring system",
+    "card skimming",
+    "transaction limits",
+    "fraud in banking technology"
+   ],
+   "a": 1,
+   "s": "card skimming: the secret copying of card data at a terminal to create a duplicate.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the bank that deploys the terminal and drives the transaction.",
+   "o": [
+    "an automated teller machine",
+    "an acquirer in ATM operations",
+    "a self service kiosk",
+    "banking technology"
+   ],
+   "a": 1,
+   "s": "an acquirer in ATM operations: the bank that deploys the terminal and drives the transaction.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "“the proportion of time a terminal is available and working” is the definition of",
+   "o": [
+    "an acquirer in ATM operations",
+    "ATM uptime",
+    "a self service kiosk",
+    "banking technology"
+   ],
+   "a": 1,
+   "s": "ATM uptime: the proportion of time a terminal is available and working.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "“the maximum amounts a channel allows per transaction or per day” is the definition of",
+   "o": [
+    "card skimming",
+    "the know your customer requirement",
+    "transaction limits",
+    "encryption in banking"
+   ],
+   "a": 2,
+   "s": "transaction limits: the maximum amounts a channel allows per transaction or per day.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the use of systems or deception to obtain money or data unlawfully?",
+   "o": [
+    "fraud in banking technology",
+    "card skimming",
+    "the know your customer requirement",
+    "a fraud monitoring system"
+   ],
+   "a": 0,
+   "s": "fraud in banking technology: the use of systems or deception to obtain money or data unlawfully.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the movement of money between accounts by electronic means without cash.",
+   "o": [
+    "the Nigeria Inter-Bank Settlement System",
+    "the NIP instant payment rail",
+    "a point of sale terminal",
+    "electronic funds transfer"
+   ],
+   "a": 3,
+   "s": "electronic funds transfer: the movement of money between accounts by electronic means without cash.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "“the device that accepts card payment at a merchant location” is the definition of",
+   "o": [
+    "settlement",
+    "a payment switch",
+    "a point of sale terminal",
+    "the Nigeria Inter-Bank Settlement System"
+   ],
+   "a": 2,
+   "s": "a point of sale terminal: the device that accepts card payment at a merchant location.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "“the reuse of notes deposited by one customer to pay another” is the definition of",
+   "o": [
+    "an automated teller machine",
+    "an acquirer in ATM operations",
+    "banking technology",
+    "cash recycling in an ATM"
+   ],
+   "a": 3,
+   "s": "cash recycling in an ATM: the reuse of notes deposited by one customer to pay another.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the conduct of banking transactions through an application or short code on a phone” describes which of the following?",
+   "o": [
+    "a mobile wallet",
+    "mobile banking",
+    "two factor authentication",
+    "internet banking"
+   ],
+   "a": 1,
+   "s": "mobile banking: the conduct of banking transactions through an application or short code on a phone.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the encoding of data so that only authorised systems can read it” describes which of the following?",
+   "o": [
+    "phishing",
+    "the know your customer requirement",
+    "encryption in banking",
+    "card skimming"
+   ],
+   "a": 2,
+   "s": "encryption in banking: the encoding of data so that only authorised systems can read it.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the bank that deploys the terminal and drives the transaction”",
+   "o": [
+    "cash recycling in an ATM",
+    "an automated teller machine",
+    "an acquirer in ATM operations",
+    "banking technology"
+   ],
+   "a": 2,
+   "s": "an acquirer in ATM operations: the bank that deploys the terminal and drives the transaction.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the tricking of a customer into revealing details through a fake message or site”",
+   "o": [
+    "fraud in banking technology",
+    "card skimming",
+    "phishing",
+    "transaction limits"
+   ],
+   "a": 2,
+   "s": "phishing: the tricking of a customer into revealing details through a fake message or site.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the batch run that completes interest, charges and reports after banking hours.",
+   "o": [
+    "end of day processing",
+    "a data centre for banking",
+    "disaster recovery in banking",
+    "the customer information file"
+   ],
+   "a": 0,
+   "s": "end of day processing: the batch run that completes interest, charges and reports after banking hours.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a self service terminal that dispenses cash and carries out simple account transactions.",
+   "o": [
+    "ATM uptime",
+    "banking technology",
+    "an automated teller machine",
+    "agent banking"
+   ],
+   "a": 2,
+   "s": "an automated teller machine: a self service terminal that dispenses cash and carries out simple account transactions.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the handling of a transaction by systems from start to finish without manual re-entry?",
+   "o": [
+    "electronic banking",
+    "straight through processing",
+    "banking technology",
+    "branchless banking"
+   ],
+   "a": 1,
+   "s": "straight through processing: the handling of a transaction by systems from start to finish without manual re-entry.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the short dialled string that lets a customer bank without internet data”",
+   "o": [
+    "a mobile wallet",
+    "a USSD banking code",
+    "two factor authentication",
+    "a virtual account"
+   ],
+   "a": 1,
+   "s": "a USSD banking code: the short dialled string that lets a customer bank without internet data.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “an account number created for a specific customer or purpose without a physical branch” describes which of the following?",
+   "o": [
+    "a USSD banking code",
+    "a virtual account",
+    "two factor authentication",
+    "a one time password"
+   ],
+   "a": 1,
+   "s": "a virtual account: an account number created for a specific customer or purpose without a physical branch.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means technology driven innovation in the delivery of financial services?",
+   "o": [
+    "financial technology",
+    "straight through processing",
+    "electronic banking",
+    "banking technology"
+   ],
+   "a": 0,
+   "s": "financial technology: technology driven innovation in the delivery of financial services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the plan and backup site that let a bank resume service after a system failure?",
+   "o": [
+    "end of day processing",
+    "a core banking system",
+    "the customer information file",
+    "disaster recovery in banking"
+   ],
+   "a": 3,
+   "s": "disaster recovery in banking: the plan and backup site that let a bank resume service after a system failure.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the plan and backup site that let a bank resume service after a system failure” describes which of the following?",
+   "o": [
+    "a core banking system",
+    "real time posting",
+    "end of day processing",
+    "disaster recovery in banking"
+   ],
+   "a": 3,
+   "s": "disaster recovery in banking: the plan and backup site that let a bank resume service after a system failure.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the reversal of a card transaction at the request of the cardholder's bank.",
+   "o": [
+    "phishing",
+    "card skimming",
+    "fraud in banking technology",
+    "a chargeback"
+   ],
+   "a": 3,
+   "s": "a chargeback: the reversal of a card transaction at the request of the cardholder's bank.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the short dialled string that lets a customer bank without internet data.",
+   "o": [
+    "a USSD banking code",
+    "a one time password",
+    "internet banking",
+    "two factor authentication"
+   ],
+   "a": 0,
+   "s": "a USSD banking code: the short dialled string that lets a customer bank without internet data.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the bank that issued the card and holds the customer's account” describes which of the following?",
+   "o": [
+    "settlement",
+    "electronic funds transfer",
+    "a card issuer",
+    "a point of sale terminal"
+   ],
+   "a": 2,
+   "s": "a card issuer: the bank that issued the card and holds the customer's account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the immediate recording of a transaction in the account balance” describes which of the following?",
+   "o": [
+    "real time posting",
+    "a core banking system",
+    "the general ledger in a bank",
+    "end of day processing"
+   ],
+   "a": 0,
+   "s": "real time posting: the immediate recording of a transaction in the account balance.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the conduct of banking transactions through a secure website.",
+   "o": [
+    "internet banking",
+    "a mobile wallet",
+    "two factor authentication",
+    "a virtual account"
+   ],
+   "a": 0,
+   "s": "internet banking: the conduct of banking transactions through a secure website.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "“the handling of a transaction by systems from start to finish without manual re-entry” is the definition of",
+   "o": [
+    "straight through processing",
+    "branchless banking",
+    "a banking channel",
+    "banking technology"
+   ],
+   "a": 0,
+   "s": "straight through processing: the handling of a transaction by systems from start to finish without manual re-entry.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the delivery of banking services without a physical branch, often through agents and mobile phones” describes which of the following?",
+   "o": [
+    "branchless banking",
+    "financial technology",
+    "the scope of banking technology",
+    "banking technology"
+   ],
+   "a": 0,
+   "s": "branchless banking: the delivery of banking services without a physical branch, often through agents and mobile phones.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the reuse of notes deposited by one customer to pay another” describes which of the following?",
+   "o": [
+    "ATM uptime",
+    "an automated teller machine",
+    "agent banking",
+    "cash recycling in an ATM"
+   ],
+   "a": 3,
+   "s": "cash recycling in an ATM: the reuse of notes deposited by one customer to pay another.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the record of all financial entries that keeps the books of the bank balanced.",
+   "o": [
+    "a data centre for banking",
+    "end of day processing",
+    "a core banking system",
+    "the general ledger in a bank"
+   ],
+   "a": 3,
+   "s": "the general ledger in a bank: the record of all financial entries that keeps the books of the bank balanced.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the bank that deploys the terminal and drives the transaction?",
+   "o": [
+    "an acquirer in ATM operations",
+    "agent banking",
+    "banking technology",
+    "ATM uptime"
+   ],
+   "a": 0,
+   "s": "an acquirer in ATM operations: the bank that deploys the terminal and drives the transaction.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a code valid for a single transaction, sent to the customer to confirm identity” describes which of the following?",
+   "o": [
+    "a virtual account",
+    "a USSD banking code",
+    "a one time password",
+    "a mobile wallet"
+   ],
+   "a": 2,
+   "s": "a one time password: a code valid for a single transaction, sent to the customer to confirm identity.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a stored value account on a phone used to send and receive money” describes which of the following?",
+   "o": [
+    "a USSD banking code",
+    "a mobile wallet",
+    "a one time password",
+    "internet banking"
+   ],
+   "a": 1,
+   "s": "a mobile wallet: a stored value account on a phone used to send and receive money.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a terminal that lets customers open accounts, update details or print statements without a teller” describes which of the following?",
+   "o": [
+    "an acquirer in ATM operations",
+    "banking technology",
+    "an automated teller machine",
+    "a self service kiosk"
+   ],
+   "a": 3,
+   "s": "a self service kiosk: a terminal that lets customers open accounts, update details or print statements without a teller.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the secure facility that houses the servers and networks of a bank”",
+   "o": [
+    "disaster recovery in banking",
+    "end of day processing",
+    "a data centre for banking",
+    "the customer information file"
+   ],
+   "a": 2,
+   "s": "a data centre for banking: the secure facility that houses the servers and networks of a bank.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the device that accepts card payment at a merchant location”",
+   "o": [
+    "the Nigeria Inter-Bank Settlement System",
+    "a card issuer",
+    "a payment switch",
+    "a point of sale terminal"
+   ],
+   "a": 3,
+   "s": "a point of sale terminal: the device that accepts card payment at a merchant location.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the central software that holds customer accounts and processes transactions for a bank” describes which of the following?",
+   "o": [
+    "real time posting",
+    "the customer information file",
+    "a core banking system",
+    "disaster recovery in banking"
+   ],
+   "a": 2,
+   "s": "a core banking system: the central software that holds customer accounts and processes transactions for a bank.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the proportion of time a terminal is available and working” describes which of the following?",
+   "o": [
+    "cash recycling in an ATM",
+    "an acquirer in ATM operations",
+    "ATM uptime",
+    "a self service kiosk"
+   ],
+   "a": 2,
+   "s": "ATM uptime: the proportion of time a terminal is available and working.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the master record of each customer's details held in the core system?",
+   "o": [
+    "disaster recovery in banking",
+    "a data centre for banking",
+    "the customer information file",
+    "real time posting"
+   ],
+   "a": 2,
+   "s": "the customer information file: the master record of each customer's details held in the core system.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a route through which a customer reaches bank services, such as branch, ATM or mobile”",
+   "o": [
+    "the scope of banking technology",
+    "electronic banking",
+    "banking technology",
+    "a banking channel"
+   ],
+   "a": 3,
+   "s": "a banking channel: a route through which a customer reaches bank services, such as branch, ATM or mobile.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an account number created for a specific customer or purpose without a physical branch”",
+   "o": [
+    "a one time password",
+    "a mobile wallet",
+    "a virtual account",
+    "two factor authentication"
+   ],
+   "a": 2,
+   "s": "a virtual account: an account number created for a specific customer or purpose without a physical branch.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the handling of a transaction by systems from start to finish without manual re-entry.",
+   "o": [
+    "straight through processing",
+    "the scope of banking technology",
+    "financial technology",
+    "electronic banking"
+   ],
+   "a": 0,
+   "s": "straight through processing: the handling of a transaction by systems from start to finish without manual re-entry.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the conduct of banking transactions through an application or short code on a phone.",
+   "o": [
+    "a virtual account",
+    "mobile banking",
+    "a USSD banking code",
+    "a one time password"
+   ],
+   "a": 1,
+   "s": "mobile banking: the conduct of banking transactions through an application or short code on a phone.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "“a self service terminal that dispenses cash and carries out simple account transactions” is the definition of",
+   "o": [
+    "agent banking",
+    "a self service kiosk",
+    "an automated teller machine",
+    "cash recycling in an ATM"
+   ],
+   "a": 2,
+   "s": "an automated teller machine: a self service terminal that dispenses cash and carries out simple account transactions.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the system that routes a transaction between the acquirer, the issuer and the network.",
+   "o": [
+    "settlement",
+    "the NIP instant payment rail",
+    "the Nigeria Inter-Bank Settlement System",
+    "a payment switch"
+   ],
+   "a": 3,
+   "s": "a payment switch: the system that routes a transaction between the acquirer, the issuer and the network.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the central software that holds customer accounts and processes transactions for a bank”",
+   "o": [
+    "the general ledger in a bank",
+    "a core banking system",
+    "real time posting",
+    "disaster recovery in banking"
+   ],
+   "a": 1,
+   "s": "a core banking system: the central software that holds customer accounts and processes transactions for a bank.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the final transfer of value between banks to complete payments.",
+   "o": [
+    "settlement",
+    "the Nigeria Inter-Bank Settlement System",
+    "electronic funds transfer",
+    "a card issuer"
+   ],
+   "a": 0,
+   "s": "settlement: the final transfer of value between banks to complete payments.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the handling of a transaction by systems from start to finish without manual re-entry” describes which of the following?",
+   "o": [
+    "a banking channel",
+    "straight through processing",
+    "branchless banking",
+    "the scope of banking technology"
+   ],
+   "a": 1,
+   "s": "straight through processing: the handling of a transaction by systems from start to finish without manual re-entry.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the encoding of data so that only authorised systems can read it”",
+   "o": [
+    "phishing",
+    "card skimming",
+    "transaction limits",
+    "encryption in banking"
+   ],
+   "a": 3,
+   "s": "encryption in banking: the encoding of data so that only authorised systems can read it.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "“the master record of each customer's details held in the core system” is the definition of",
+   "o": [
+    "disaster recovery in banking",
+    "real time posting",
+    "the general ledger in a bank",
+    "the customer information file"
+   ],
+   "a": 3,
+   "s": "the customer information file: the master record of each customer's details held in the core system.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the requirement of a second proof of identity such as a one time code” describes which of the following?",
+   "o": [
+    "two factor authentication",
+    "mobile banking",
+    "internet banking",
+    "a one time password"
+   ],
+   "a": 0,
+   "s": "two factor authentication: the requirement of a second proof of identity such as a one time code.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "“the national infrastructure that settles inter-bank payments in Nigeria” is the definition of",
+   "o": [
+    "the NIP instant payment rail",
+    "a point of sale terminal",
+    "the Nigeria Inter-Bank Settlement System",
+    "electronic funds transfer"
+   ],
+   "a": 2,
+   "s": "the Nigeria Inter-Bank Settlement System: the national infrastructure that settles inter-bank payments in Nigeria.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a code valid for a single transaction, sent to the customer to confirm identity.",
+   "o": [
+    "mobile banking",
+    "a one time password",
+    "a USSD banking code",
+    "a virtual account"
+   ],
+   "a": 1,
+   "s": "a one time password: a code valid for a single transaction, sent to the customer to confirm identity.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a route through which a customer reaches bank services, such as branch, ATM or mobile” describes which of the following?",
+   "o": [
+    "electronic banking",
+    "straight through processing",
+    "a banking channel",
+    "financial technology"
+   ],
+   "a": 2,
+   "s": "a banking channel: a route through which a customer reaches bank services, such as branch, ATM or mobile.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the batch run that completes interest, charges and reports after banking hours” describes which of the following?",
+   "o": [
+    "end of day processing",
+    "a core banking system",
+    "real time posting",
+    "disaster recovery in banking"
+   ],
+   "a": 0,
+   "s": "end of day processing: the batch run that completes interest, charges and reports after banking hours.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the record of all financial entries that keeps the books of the bank balanced?",
+   "o": [
+    "the general ledger in a bank",
+    "a data centre for banking",
+    "disaster recovery in banking",
+    "a core banking system"
+   ],
+   "a": 0,
+   "s": "the general ledger in a bank: the record of all financial entries that keeps the books of the bank balanced.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “technology driven innovation in the delivery of financial services”",
+   "o": [
+    "the scope of banking technology",
+    "straight through processing",
+    "financial technology",
+    "electronic banking"
+   ],
+   "a": 2,
+   "s": "financial technology: technology driven innovation in the delivery of financial services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the provision of basic banking services through appointed agents with terminals in communities?",
+   "o": [
+    "a self service kiosk",
+    "ATM uptime",
+    "agent banking",
+    "an acquirer in ATM operations"
+   ],
+   "a": 2,
+   "s": "agent banking: the provision of basic banking services through appointed agents with terminals in communities.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the software that flags unusual transactions for review.",
+   "o": [
+    "phishing",
+    "the know your customer requirement",
+    "a fraud monitoring system",
+    "fraud in banking technology"
+   ],
+   "a": 2,
+   "s": "a fraud monitoring system: the software that flags unusual transactions for review.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the application of computing and communication systems to the delivery of banking services” describes which of the following?",
+   "o": [
+    "a banking channel",
+    "banking technology",
+    "the scope of banking technology",
+    "straight through processing"
+   ],
+   "a": 1,
+   "s": "banking technology: the application of computing and communication systems to the delivery of banking services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a standing instruction that lets a payee collect an agreed amount from an account.",
+   "o": [
+    "a payment switch",
+    "a direct debit",
+    "the Nigeria Inter-Bank Settlement System",
+    "a point of sale terminal"
+   ],
+   "a": 1,
+   "s": "a direct debit: a standing instruction that lets a payee collect an agreed amount from an account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "“the record of all financial entries that keeps the books of the bank balanced” is the definition of",
+   "o": [
+    "disaster recovery in banking",
+    "the customer information file",
+    "a data centre for banking",
+    "the general ledger in a bank"
+   ],
+   "a": 3,
+   "s": "the general ledger in a bank: the record of all financial entries that keeps the books of the bank balanced.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the final transfer of value between banks to complete payments” describes which of the following?",
+   "o": [
+    "settlement",
+    "a point of sale terminal",
+    "a card issuer",
+    "the NIP instant payment rail"
+   ],
+   "a": 0,
+   "s": "settlement: the final transfer of value between banks to complete payments.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the range of systems from core processing to payments, channels, analytics and security?",
+   "o": [
+    "the scope of banking technology",
+    "straight through processing",
+    "branchless banking",
+    "banking technology"
+   ],
+   "a": 0,
+   "s": "the scope of banking technology: the range of systems from core processing to payments, channels, analytics and security.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the movement of money between accounts by electronic means without cash?",
+   "o": [
+    "a point of sale terminal",
+    "electronic funds transfer",
+    "the Nigeria Inter-Bank Settlement System",
+    "the NIP instant payment rail"
+   ],
+   "a": 1,
+   "s": "electronic funds transfer: the movement of money between accounts by electronic means without cash.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the short dialled string that lets a customer bank without internet data?",
+   "o": [
+    "a one time password",
+    "a USSD banking code",
+    "a virtual account",
+    "internet banking"
+   ],
+   "a": 1,
+   "s": "a USSD banking code: the short dialled string that lets a customer bank without internet data.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the provision of basic banking services through appointed agents with terminals in communities.",
+   "o": [
+    "banking technology",
+    "agent banking",
+    "a self service kiosk",
+    "cash recycling in an ATM"
+   ],
+   "a": 1,
+   "s": "agent banking: the provision of basic banking services through appointed agents with terminals in communities.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the rule that a bank must identify and verify its customers?",
+   "o": [
+    "phishing",
+    "a fraud monitoring system",
+    "the know your customer requirement",
+    "encryption in banking"
+   ],
+   "a": 2,
+   "s": "the know your customer requirement: the rule that a bank must identify and verify its customers.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the immediate recording of a transaction in the account balance?",
+   "o": [
+    "end of day processing",
+    "a core banking system",
+    "the general ledger in a bank",
+    "real time posting"
+   ],
+   "a": 3,
+   "s": "real time posting: the immediate recording of a transaction in the account balance.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the central software that holds customer accounts and processes transactions for a bank.",
+   "o": [
+    "real time posting",
+    "end of day processing",
+    "a core banking system",
+    "a data centre for banking"
+   ],
+   "a": 2,
+   "s": "a core banking system: the central software that holds customer accounts and processes transactions for a bank.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "“the application of computing and communication systems to the delivery of banking services” is the definition of",
+   "o": [
+    "a banking channel",
+    "banking technology",
+    "electronic banking",
+    "branchless banking"
+   ],
+   "a": 1,
+   "s": "banking technology: the application of computing and communication systems to the delivery of banking services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the master record of each customer's details held in the core system”",
+   "o": [
+    "the general ledger in a bank",
+    "a data centre for banking",
+    "the customer information file",
+    "real time posting"
+   ],
+   "a": 2,
+   "s": "the customer information file: the master record of each customer's details held in the core system.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a self service terminal that dispenses cash and carries out simple account transactions?",
+   "o": [
+    "ATM uptime",
+    "an automated teller machine",
+    "agent banking",
+    "cash recycling in an ATM"
+   ],
+   "a": 1,
+   "s": "an automated teller machine: a self service terminal that dispenses cash and carries out simple account transactions.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the conduct of banking transactions through an application or short code on a phone”",
+   "o": [
+    "a USSD banking code",
+    "mobile banking",
+    "two factor authentication",
+    "internet banking"
+   ],
+   "a": 1,
+   "s": "mobile banking: the conduct of banking transactions through an application or short code on a phone.",
+   "t": "Mobile and internet banking",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the maximum amounts a channel allows per transaction or per day” describes which of the following?",
+   "o": [
+    "fraud in banking technology",
+    "encryption in banking",
+    "transaction limits",
+    "phishing"
+   ],
+   "a": 2,
+   "s": "transaction limits: the maximum amounts a channel allows per transaction or per day.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the maximum amounts a channel allows per transaction or per day”",
+   "o": [
+    "a fraud monitoring system",
+    "card skimming",
+    "fraud in banking technology",
+    "transaction limits"
+   ],
+   "a": 3,
+   "s": "transaction limits: the maximum amounts a channel allows per transaction or per day.",
+   "t": "Security and fraud control in banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the movement of money between accounts by electronic means without cash”",
+   "o": [
+    "electronic funds transfer",
+    "the Nigeria Inter-Bank Settlement System",
+    "a payment switch",
+    "a point of sale terminal"
+   ],
+   "a": 0,
+   "s": "electronic funds transfer: the movement of money between accounts by electronic means without cash.",
+   "t": "Electronic funds transfer and payments",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the handling of a transaction by systems from start to finish without manual re-entry”",
+   "o": [
+    "a banking channel",
+    "straight through processing",
+    "the scope of banking technology",
+    "branchless banking"
+   ],
+   "a": 1,
+   "s": "straight through processing: the handling of a transaction by systems from start to finish without manual re-entry.",
+   "t": "Meaning and scope of banking technology",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the master record of each customer's details held in the core system.",
+   "o": [
+    "real time posting",
+    "end of day processing",
+    "the customer information file",
+    "a core banking system"
+   ],
+   "a": 2,
+   "s": "the customer information file: the master record of each customer's details held in the core system.",
+   "t": "Core banking systems",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a self service terminal that dispenses cash and carries out simple account transactions” describes which of the following?",
+   "o": [
+    "agent banking",
+    "cash recycling in an ATM",
+    "an acquirer in ATM operations",
+    "an automated teller machine"
+   ],
+   "a": 3,
+   "s": "an automated teller machine: a self service terminal that dispenses cash and carries out simple account transactions.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the range of systems from core processing to payments, channels, analytics and security.",
+   "o": [
+    "branchless banking",
+    "banking technology",
+    "a banking channel",
+    "the scope of banking technology"
+   ],
+   "a": 3,
+   "s": "the scope of banking technology: the range of systems from core processing to payments, channels, analytics and security.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the use of systems or deception to obtain money or data unlawfully.",
+   "o": [
+    "a fraud monitoring system",
+    "fraud in banking technology",
+    "phishing",
+    "transaction limits"
+   ],
+   "a": 1,
+   "s": "fraud in banking technology: the use of systems or deception to obtain money or data unlawfully.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“technology driven innovation in the delivery of financial services” is the definition of",
+   "o": [
+    "the scope of banking technology",
+    "banking technology",
+    "financial technology",
+    "electronic banking"
+   ],
+   "a": 2,
+   "s": "financial technology: technology driven innovation in the delivery of financial services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the system that routes a transaction between the acquirer, the issuer and the network” is the definition of",
+   "o": [
+    "a point of sale terminal",
+    "a card issuer",
+    "electronic funds transfer",
+    "a payment switch"
+   ],
+   "a": 3,
+   "s": "a payment switch: the system that routes a transaction between the acquirer, the issuer and the network.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the provision of banking services through electronic channels rather than at a counter” is the definition of",
+   "o": [
+    "the scope of banking technology",
+    "electronic banking",
+    "a banking channel",
+    "financial technology"
+   ],
+   "a": 1,
+   "s": "electronic banking: the provision of banking services through electronic channels rather than at a counter.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the proportion of time a terminal is available and working?",
+   "o": [
+    "a self service kiosk",
+    "an acquirer in ATM operations",
+    "cash recycling in an ATM",
+    "ATM uptime"
+   ],
+   "a": 3,
+   "s": "ATM uptime: the proportion of time a terminal is available and working.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the central software that holds customer accounts and processes transactions for a bank” is the definition of",
+   "o": [
+    "a data centre for banking",
+    "the customer information file",
+    "a core banking system",
+    "the general ledger in a bank"
+   ],
+   "a": 2,
+   "s": "a core banking system: the central software that holds customer accounts and processes transactions for a bank.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the secure facility that houses the servers and networks of a bank” is the definition of",
+   "o": [
+    "a data centre for banking",
+    "real time posting",
+    "end of day processing",
+    "the customer information file"
+   ],
+   "a": 0,
+   "s": "a data centre for banking: the secure facility that houses the servers and networks of a bank.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a route through which a customer reaches bank services, such as branch, ATM or mobile?",
+   "o": [
+    "financial technology",
+    "the scope of banking technology",
+    "electronic banking",
+    "a banking channel"
+   ],
+   "a": 3,
+   "s": "a banking channel: a route through which a customer reaches bank services, such as branch, ATM or mobile.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the proportion of time a terminal is available and working”",
+   "o": [
+    "an acquirer in ATM operations",
+    "a self service kiosk",
+    "cash recycling in an ATM",
+    "ATM uptime"
+   ],
+   "a": 3,
+   "s": "ATM uptime: the proportion of time a terminal is available and working.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the Nigerian system that moves funds between banks within seconds”",
+   "o": [
+    "the NIP instant payment rail",
+    "electronic funds transfer",
+    "the Nigeria Inter-Bank Settlement System",
+    "settlement"
+   ],
+   "a": 0,
+   "s": "the NIP instant payment rail: the Nigerian system that moves funds between banks within seconds.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the record of all financial entries that keeps the books of the bank balanced”",
+   "o": [
+    "a core banking system",
+    "a data centre for banking",
+    "end of day processing",
+    "the general ledger in a bank"
+   ],
+   "a": 3,
+   "s": "the general ledger in a bank: the record of all financial entries that keeps the books of the bank balanced.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the software that flags unusual transactions for review” is the definition of",
+   "o": [
+    "fraud in banking technology",
+    "the know your customer requirement",
+    "a fraud monitoring system",
+    "encryption in banking"
+   ],
+   "a": 2,
+   "s": "a fraud monitoring system: the software that flags unusual transactions for review.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a stored value account on a phone used to send and receive money” is the definition of",
+   "o": [
+    "internet banking",
+    "a USSD banking code",
+    "mobile banking",
+    "a mobile wallet"
+   ],
+   "a": 3,
+   "s": "a mobile wallet: a stored value account on a phone used to send and receive money.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the secure facility that houses the servers and networks of a bank” describes which of the following?",
+   "o": [
+    "the customer information file",
+    "a core banking system",
+    "end of day processing",
+    "a data centre for banking"
+   ],
+   "a": 3,
+   "s": "a data centre for banking: the secure facility that houses the servers and networks of a bank.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the maximum amounts a channel allows per transaction or per day.",
+   "o": [
+    "fraud in banking technology",
+    "card skimming",
+    "phishing",
+    "transaction limits"
+   ],
+   "a": 3,
+   "s": "transaction limits: the maximum amounts a channel allows per transaction or per day.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the movement of money between accounts by electronic means without cash” describes which of the following?",
+   "o": [
+    "a point of sale terminal",
+    "electronic funds transfer",
+    "settlement",
+    "the NIP instant payment rail"
+   ],
+   "a": 1,
+   "s": "electronic funds transfer: the movement of money between accounts by electronic means without cash.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the conduct of banking transactions through an application or short code on a phone” is the definition of",
+   "o": [
+    "two factor authentication",
+    "a mobile wallet",
+    "a virtual account",
+    "mobile banking"
+   ],
+   "a": 3,
+   "s": "mobile banking: the conduct of banking transactions through an application or short code on a phone.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a code valid for a single transaction, sent to the customer to confirm identity” is the definition of",
+   "o": [
+    "mobile banking",
+    "a mobile wallet",
+    "two factor authentication",
+    "a one time password"
+   ],
+   "a": 3,
+   "s": "a one time password: a code valid for a single transaction, sent to the customer to confirm identity.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the conduct of banking transactions through a secure website?",
+   "o": [
+    "two factor authentication",
+    "internet banking",
+    "a one time password",
+    "a mobile wallet"
+   ],
+   "a": 1,
+   "s": "internet banking: the conduct of banking transactions through a secure website.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a code valid for a single transaction, sent to the customer to confirm identity?",
+   "o": [
+    "two factor authentication",
+    "a virtual account",
+    "mobile banking",
+    "a one time password"
+   ],
+   "a": 3,
+   "s": "a one time password: a code valid for a single transaction, sent to the customer to confirm identity.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the reversal of a card transaction at the request of the cardholder's bank?",
+   "o": [
+    "a fraud monitoring system",
+    "a chargeback",
+    "card skimming",
+    "encryption in banking"
+   ],
+   "a": 1,
+   "s": "a chargeback: the reversal of a card transaction at the request of the cardholder's bank.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a code valid for a single transaction, sent to the customer to confirm identity”",
+   "o": [
+    "two factor authentication",
+    "mobile banking",
+    "a one time password",
+    "internet banking"
+   ],
+   "a": 2,
+   "s": "a one time password: a code valid for a single transaction, sent to the customer to confirm identity.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the central software that holds customer accounts and processes transactions for a bank?",
+   "o": [
+    "the customer information file",
+    "the general ledger in a bank",
+    "real time posting",
+    "a core banking system"
+   ],
+   "a": 3,
+   "s": "a core banking system: the central software that holds customer accounts and processes transactions for a bank.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the plan and backup site that let a bank resume service after a system failure” is the definition of",
+   "o": [
+    "a core banking system",
+    "the customer information file",
+    "disaster recovery in banking",
+    "real time posting"
+   ],
+   "a": 2,
+   "s": "disaster recovery in banking: the plan and backup site that let a bank resume service after a system failure.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the software that flags unusual transactions for review”",
+   "o": [
+    "card skimming",
+    "phishing",
+    "fraud in banking technology",
+    "a fraud monitoring system"
+   ],
+   "a": 3,
+   "s": "a fraud monitoring system: the software that flags unusual transactions for review.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the reuse of notes deposited by one customer to pay another.",
+   "o": [
+    "ATM uptime",
+    "an acquirer in ATM operations",
+    "banking technology",
+    "cash recycling in an ATM"
+   ],
+   "a": 3,
+   "s": "cash recycling in an ATM: the reuse of notes deposited by one customer to pay another.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the reversal of a card transaction at the request of the cardholder's bank”",
+   "o": [
+    "fraud in banking technology",
+    "a chargeback",
+    "card skimming",
+    "encryption in banking"
+   ],
+   "a": 1,
+   "s": "a chargeback: the reversal of a card transaction at the request of the cardholder's bank.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the use of systems or deception to obtain money or data unlawfully”",
+   "o": [
+    "encryption in banking",
+    "transaction limits",
+    "phishing",
+    "fraud in banking technology"
+   ],
+   "a": 3,
+   "s": "fraud in banking technology: the use of systems or deception to obtain money or data unlawfully.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a terminal that lets customers open accounts, update details or print statements without a teller”",
+   "o": [
+    "agent banking",
+    "a self service kiosk",
+    "an automated teller machine",
+    "an acquirer in ATM operations"
+   ],
+   "a": 1,
+   "s": "a self service kiosk: a terminal that lets customers open accounts, update details or print statements without a teller.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the software that flags unusual transactions for review?",
+   "o": [
+    "the know your customer requirement",
+    "a fraud monitoring system",
+    "transaction limits",
+    "fraud in banking technology"
+   ],
+   "a": 1,
+   "s": "a fraud monitoring system: the software that flags unusual transactions for review.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the application of computing and communication systems to the delivery of banking services?",
+   "o": [
+    "straight through processing",
+    "electronic banking",
+    "banking technology",
+    "branchless banking"
+   ],
+   "a": 2,
+   "s": "banking technology: the application of computing and communication systems to the delivery of banking services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the application of computing and communication systems to the delivery of banking services”",
+   "o": [
+    "straight through processing",
+    "branchless banking",
+    "electronic banking",
+    "banking technology"
+   ],
+   "a": 3,
+   "s": "banking technology: the application of computing and communication systems to the delivery of banking services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the encoding of data so that only authorised systems can read it” is the definition of",
+   "o": [
+    "a fraud monitoring system",
+    "the know your customer requirement",
+    "phishing",
+    "encryption in banking"
+   ],
+   "a": 3,
+   "s": "encryption in banking: the encoding of data so that only authorised systems can read it.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the national infrastructure that settles inter-bank payments in Nigeria”",
+   "o": [
+    "the Nigeria Inter-Bank Settlement System",
+    "a payment switch",
+    "electronic funds transfer",
+    "a point of sale terminal"
+   ],
+   "a": 0,
+   "s": "the Nigeria Inter-Bank Settlement System: the national infrastructure that settles inter-bank payments in Nigeria.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the application of computing and communication systems to the delivery of banking services.",
+   "o": [
+    "banking technology",
+    "the scope of banking technology",
+    "financial technology",
+    "branchless banking"
+   ],
+   "a": 0,
+   "s": "banking technology: the application of computing and communication systems to the delivery of banking services.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the rule that a bank must identify and verify its customers” is the definition of",
+   "o": [
+    "the know your customer requirement",
+    "card skimming",
+    "phishing",
+    "encryption in banking"
+   ],
+   "a": 0,
+   "s": "the know your customer requirement: the rule that a bank must identify and verify its customers.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the provision of banking services through electronic channels rather than at a counter?",
+   "o": [
+    "banking technology",
+    "branchless banking",
+    "financial technology",
+    "electronic banking"
+   ],
+   "a": 3,
+   "s": "electronic banking: the provision of banking services through electronic channels rather than at a counter.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the conduct of banking transactions through an application or short code on a phone?",
+   "o": [
+    "mobile banking",
+    "a virtual account",
+    "internet banking",
+    "a one time password"
+   ],
+   "a": 0,
+   "s": "mobile banking: the conduct of banking transactions through an application or short code on a phone.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the range of systems from core processing to payments, channels, analytics and security” describes which of the following?",
+   "o": [
+    "branchless banking",
+    "the scope of banking technology",
+    "banking technology",
+    "a banking channel"
+   ],
+   "a": 1,
+   "s": "the scope of banking technology: the range of systems from core processing to payments, channels, analytics and security.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the requirement of a second proof of identity such as a one time code.",
+   "o": [
+    "two factor authentication",
+    "internet banking",
+    "a USSD banking code",
+    "a one time password"
+   ],
+   "a": 0,
+   "s": "two factor authentication: the requirement of a second proof of identity such as a one time code.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the tricking of a customer into revealing details through a fake message or site” describes which of the following?",
+   "o": [
+    "the know your customer requirement",
+    "fraud in banking technology",
+    "encryption in banking",
+    "phishing"
+   ],
+   "a": 3,
+   "s": "phishing: the tricking of a customer into revealing details through a fake message or site.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a route through which a customer reaches bank services, such as branch, ATM or mobile.",
+   "o": [
+    "a banking channel",
+    "branchless banking",
+    "financial technology",
+    "the scope of banking technology"
+   ],
+   "a": 0,
+   "s": "a banking channel: a route through which a customer reaches bank services, such as branch, ATM or mobile.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the plan and backup site that let a bank resume service after a system failure”",
+   "o": [
+    "disaster recovery in banking",
+    "a core banking system",
+    "the customer information file",
+    "a data centre for banking"
+   ],
+   "a": 0,
+   "s": "disaster recovery in banking: the plan and backup site that let a bank resume service after a system failure.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the secret copying of card data at a terminal to create a duplicate” describes which of the following?",
+   "o": [
+    "transaction limits",
+    "card skimming",
+    "fraud in banking technology",
+    "phishing"
+   ],
+   "a": 1,
+   "s": "card skimming: the secret copying of card data at a terminal to create a duplicate.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a standing instruction that lets a payee collect an agreed amount from an account?",
+   "o": [
+    "a card issuer",
+    "electronic funds transfer",
+    "a direct debit",
+    "the NIP instant payment rail"
+   ],
+   "a": 2,
+   "s": "a direct debit: a standing instruction that lets a payee collect an agreed amount from an account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a terminal that lets customers open accounts, update details or print statements without a teller.",
+   "o": [
+    "cash recycling in an ATM",
+    "a self service kiosk",
+    "banking technology",
+    "ATM uptime"
+   ],
+   "a": 1,
+   "s": "a self service kiosk: a terminal that lets customers open accounts, update details or print statements without a teller.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the Nigerian system that moves funds between banks within seconds” describes which of the following?",
+   "o": [
+    "a point of sale terminal",
+    "a payment switch",
+    "the NIP instant payment rail",
+    "settlement"
+   ],
+   "a": 2,
+   "s": "the NIP instant payment rail: the Nigerian system that moves funds between banks within seconds.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the Nigerian system that moves funds between banks within seconds.",
+   "o": [
+    "a point of sale terminal",
+    "a card issuer",
+    "the NIP instant payment rail",
+    "settlement"
+   ],
+   "a": 2,
+   "s": "the NIP instant payment rail: the Nigerian system that moves funds between banks within seconds.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the bank that deploys the terminal and drives the transaction” describes which of the following?",
+   "o": [
+    "ATM uptime",
+    "an acquirer in ATM operations",
+    "cash recycling in an ATM",
+    "an automated teller machine"
+   ],
+   "a": 1,
+   "s": "an acquirer in ATM operations: the bank that deploys the terminal and drives the transaction.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the immediate recording of a transaction in the account balance.",
+   "o": [
+    "the customer information file",
+    "a core banking system",
+    "real time posting",
+    "a data centre for banking"
+   ],
+   "a": 2,
+   "s": "real time posting: the immediate recording of a transaction in the account balance.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the encoding of data so that only authorised systems can read it.",
+   "o": [
+    "card skimming",
+    "a fraud monitoring system",
+    "phishing",
+    "encryption in banking"
+   ],
+   "a": 3,
+   "s": "encryption in banking: the encoding of data so that only authorised systems can read it.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the software that flags unusual transactions for review” describes which of the following?",
+   "o": [
+    "fraud in banking technology",
+    "card skimming",
+    "a fraud monitoring system",
+    "encryption in banking"
+   ],
+   "a": 2,
+   "s": "a fraud monitoring system: the software that flags unusual transactions for review.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the tricking of a customer into revealing details through a fake message or site?",
+   "o": [
+    "card skimming",
+    "the know your customer requirement",
+    "phishing",
+    "encryption in banking"
+   ],
+   "a": 2,
+   "s": "phishing: the tricking of a customer into revealing details through a fake message or site.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a terminal that lets customers open accounts, update details or print statements without a teller?",
+   "o": [
+    "banking technology",
+    "a self service kiosk",
+    "cash recycling in an ATM",
+    "an automated teller machine"
+   ],
+   "a": 1,
+   "s": "a self service kiosk: a terminal that lets customers open accounts, update details or print statements without a teller.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the delivery of banking services without a physical branch, often through agents and mobile phones”",
+   "o": [
+    "the scope of banking technology",
+    "banking technology",
+    "straight through processing",
+    "branchless banking"
+   ],
+   "a": 3,
+   "s": "branchless banking: the delivery of banking services without a physical branch, often through agents and mobile phones.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the use of systems or deception to obtain money or data unlawfully” describes which of the following?",
+   "o": [
+    "a fraud monitoring system",
+    "card skimming",
+    "fraud in banking technology",
+    "phishing"
+   ],
+   "a": 2,
+   "s": "fraud in banking technology: the use of systems or deception to obtain money or data unlawfully.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the delivery of banking services without a physical branch, often through agents and mobile phones?",
+   "o": [
+    "financial technology",
+    "the scope of banking technology",
+    "branchless banking",
+    "banking technology"
+   ],
+   "a": 2,
+   "s": "branchless banking: the delivery of banking services without a physical branch, often through agents and mobile phones.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the conduct of banking transactions through a secure website” is the definition of",
+   "o": [
+    "two factor authentication",
+    "internet banking",
+    "a one time password",
+    "a virtual account"
+   ],
+   "a": 1,
+   "s": "internet banking: the conduct of banking transactions through a secure website.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the bank that issued the card and holds the customer's account”",
+   "o": [
+    "a payment switch",
+    "a card issuer",
+    "the NIP instant payment rail",
+    "the Nigeria Inter-Bank Settlement System"
+   ],
+   "a": 1,
+   "s": "a card issuer: the bank that issued the card and holds the customer's account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the requirement of a second proof of identity such as a one time code”",
+   "o": [
+    "two factor authentication",
+    "a one time password",
+    "a USSD banking code",
+    "a virtual account"
+   ],
+   "a": 0,
+   "s": "two factor authentication: the requirement of a second proof of identity such as a one time code.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the provision of banking services through electronic channels rather than at a counter” describes which of the following?",
+   "o": [
+    "electronic banking",
+    "the scope of banking technology",
+    "financial technology",
+    "branchless banking"
+   ],
+   "a": 0,
+   "s": "electronic banking: the provision of banking services through electronic channels rather than at a counter.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a route through which a customer reaches bank services, such as branch, ATM or mobile” is the definition of",
+   "o": [
+    "banking technology",
+    "financial technology",
+    "branchless banking",
+    "a banking channel"
+   ],
+   "a": 3,
+   "s": "a banking channel: a route through which a customer reaches bank services, such as branch, ATM or mobile.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a standing instruction that lets a payee collect an agreed amount from an account”",
+   "o": [
+    "the NIP instant payment rail",
+    "the Nigeria Inter-Bank Settlement System",
+    "a direct debit",
+    "a payment switch"
+   ],
+   "a": 2,
+   "s": "a direct debit: a standing instruction that lets a payee collect an agreed amount from an account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the requirement of a second proof of identity such as a one time code” is the definition of",
+   "o": [
+    "two factor authentication",
+    "mobile banking",
+    "a one time password",
+    "a USSD banking code"
+   ],
+   "a": 0,
+   "s": "two factor authentication: the requirement of a second proof of identity such as a one time code.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the batch run that completes interest, charges and reports after banking hours”",
+   "o": [
+    "the general ledger in a bank",
+    "end of day processing",
+    "disaster recovery in banking",
+    "a core banking system"
+   ],
+   "a": 1,
+   "s": "end of day processing: the batch run that completes interest, charges and reports after banking hours.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the system that routes a transaction between the acquirer, the issuer and the network” describes which of the following?",
+   "o": [
+    "settlement",
+    "the Nigeria Inter-Bank Settlement System",
+    "a payment switch",
+    "the NIP instant payment rail"
+   ],
+   "a": 2,
+   "s": "a payment switch: the system that routes a transaction between the acquirer, the issuer and the network.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the bank that issued the card and holds the customer's account?",
+   "o": [
+    "a point of sale terminal",
+    "the Nigeria Inter-Bank Settlement System",
+    "a card issuer",
+    "electronic funds transfer"
+   ],
+   "a": 2,
+   "s": "a card issuer: the bank that issued the card and holds the customer's account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the device that accepts card payment at a merchant location?",
+   "o": [
+    "a card issuer",
+    "the NIP instant payment rail",
+    "the Nigeria Inter-Bank Settlement System",
+    "a point of sale terminal"
+   ],
+   "a": 3,
+   "s": "a point of sale terminal: the device that accepts card payment at a merchant location.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the requirement of a second proof of identity such as a one time code?",
+   "o": [
+    "a USSD banking code",
+    "a virtual account",
+    "internet banking",
+    "two factor authentication"
+   ],
+   "a": 3,
+   "s": "two factor authentication: the requirement of a second proof of identity such as a one time code.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a stored value account on a phone used to send and receive money.",
+   "o": [
+    "a virtual account",
+    "a mobile wallet",
+    "a one time password",
+    "internet banking"
+   ],
+   "a": 1,
+   "s": "a mobile wallet: a stored value account on a phone used to send and receive money.",
+   "t": "Mobile and internet banking",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the secret copying of card data at a terminal to create a duplicate?",
+   "o": [
+    "encryption in banking",
+    "card skimming",
+    "phishing",
+    "fraud in banking technology"
+   ],
+   "a": 1,
+   "s": "card skimming: the secret copying of card data at a terminal to create a duplicate.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the range of systems from core processing to payments, channels, analytics and security”",
+   "o": [
+    "branchless banking",
+    "banking technology",
+    "the scope of banking technology",
+    "financial technology"
+   ],
+   "a": 2,
+   "s": "the scope of banking technology: the range of systems from core processing to payments, channels, analytics and security.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the rule that a bank must identify and verify its customers.",
+   "o": [
+    "phishing",
+    "transaction limits",
+    "encryption in banking",
+    "the know your customer requirement"
+   ],
+   "a": 3,
+   "s": "the know your customer requirement: the rule that a bank must identify and verify its customers.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the bank that issued the card and holds the customer's account” is the definition of",
+   "o": [
+    "settlement",
+    "a card issuer",
+    "electronic funds transfer",
+    "a point of sale terminal"
+   ],
+   "a": 1,
+   "s": "a card issuer: the bank that issued the card and holds the customer's account.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the final transfer of value between banks to complete payments” is the definition of",
+   "o": [
+    "electronic funds transfer",
+    "settlement",
+    "the Nigeria Inter-Bank Settlement System",
+    "a payment switch"
+   ],
+   "a": 1,
+   "s": "settlement: the final transfer of value between banks to complete payments.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the provision of basic banking services through appointed agents with terminals in communities” describes which of the following?",
+   "o": [
+    "an automated teller machine",
+    "a self service kiosk",
+    "banking technology",
+    "agent banking"
+   ],
+   "a": 3,
+   "s": "agent banking: the provision of basic banking services through appointed agents with terminals in communities.",
+   "t": "Automated teller machines and self-service channels",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the delivery of banking services without a physical branch, often through agents and mobile phones” is the definition of",
+   "o": [
+    "branchless banking",
+    "electronic banking",
+    "a banking channel",
+    "financial technology"
+   ],
+   "a": 0,
+   "s": "branchless banking: the delivery of banking services without a physical branch, often through agents and mobile phones.",
+   "t": "Meaning and scope of banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the system that routes a transaction between the acquirer, the issuer and the network?",
+   "o": [
+    "a point of sale terminal",
+    "the Nigeria Inter-Bank Settlement System",
+    "a card issuer",
+    "a payment switch"
+   ],
+   "a": 3,
+   "s": "a payment switch: the system that routes a transaction between the acquirer, the issuer and the network.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the final transfer of value between banks to complete payments”",
+   "o": [
+    "a point of sale terminal",
+    "settlement",
+    "a payment switch",
+    "the NIP instant payment rail"
+   ],
+   "a": 1,
+   "s": "settlement: the final transfer of value between banks to complete payments.",
+   "t": "Electronic funds transfer and payments",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the maximum amounts a channel allows per transaction or per day?",
+   "o": [
+    "fraud in banking technology",
+    "encryption in banking",
+    "transaction limits",
+    "phishing"
+   ],
+   "a": 2,
+   "s": "transaction limits: the maximum amounts a channel allows per transaction or per day.",
+   "t": "Security and fraud control in banking technology",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the immediate recording of a transaction in the account balance” is the definition of",
+   "o": [
+    "real time posting",
+    "a data centre for banking",
+    "the general ledger in a bank",
+    "disaster recovery in banking"
+   ],
+   "a": 0,
+   "s": "real time posting: the immediate recording of a transaction in the account balance.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the batch run that completes interest, charges and reports after banking hours?",
+   "o": [
+    "a core banking system",
+    "the general ledger in a bank",
+    "end of day processing",
+    "a data centre for banking"
+   ],
+   "a": 2,
+   "s": "end of day processing: the batch run that completes interest, charges and reports after banking hours.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the secure facility that houses the servers and networks of a bank.",
+   "o": [
+    "a core banking system",
+    "the general ledger in a bank",
+    "a data centre for banking",
+    "end of day processing"
+   ],
+   "a": 2,
+   "s": "a data centre for banking: the secure facility that houses the servers and networks of a bank.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the record of all financial entries that keeps the books of the bank balanced” describes which of the following?",
+   "o": [
+    "a data centre for banking",
+    "the general ledger in a bank",
+    "disaster recovery in banking",
+    "the customer information file"
+   ],
+   "a": 1,
+   "s": "the general ledger in a bank: the record of all financial entries that keeps the books of the bank balanced.",
+   "t": "Core banking systems",
+   "d": "very difficult"
+  }
+ ]
+}
