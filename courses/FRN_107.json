@@ -1,0 +1,3973 @@
+{
+ "code": "FRN 107",
+ "title": "Introduction to French Literary Genres-Prose",
+ "count": 304,
+ "tiers": {
+  "simple": 76,
+  "medium": 76,
+  "difficult": 76,
+  "very difficult": 76
+ },
+ "topics": [
+  "The nature of prose fiction",
+  "The novel: form and structure",
+  "The short story",
+  "Characterisation in prose",
+  "Narrative point of view",
+  "Studying a French prose text"
+ ],
+ "items": [
+  {
+   "q": "Choose the option that correctly defines a study plan for a text.",
+   "o": [
+    "the level of language a writer uses",
+    "the detailed study of the words and structure of a short extract",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the organised approach of reading, noting and writing about a work"
+   ],
+   "a": 3,
+   "s": "a study plan for a text: the organised approach of reading, noting and writing about a work. The other options describe close reading of a passage, prose, the register of a text.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "the bildungsroman, as used in engineering drawing, means",
+   "o": [
+    "a novel told through letters",
+    "the development of conflict towards its peak",
+    "a novel tracing the growth of its central character",
+    "the opening of a narrative that sets out setting and situation"
+   ],
+   "a": 2,
+   "s": "the bildungsroman: a novel tracing the growth of its central character. The other options describe rising action, exposition, the epistolary novel.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "a flat character is best described as",
+   "o": [
+    "the showing of a character through action and speech",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "a character with a single dominant trait",
+    "the means by which a writer creates a character"
+   ],
+   "a": 2,
+   "s": "a flat character: a character with a single dominant trait. The other options describe indirect characterisation, prose, characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the narrator.",
+   "o": [
+    "the voice that tells the story",
+    "the French word for a novel",
+    "a long work of prose fiction with a developed plot and characters",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 0,
+   "s": "the narrator: the voice that tells the story. The other options describe a roman, the novel, prose.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "direct characterisation, as used in engineering drawing, means",
+   "o": [
+    "the means by which a writer creates a character",
+    "a character with a single dominant trait",
+    "the telling of what a character is like",
+    "a character developed with complexity and change"
+   ],
+   "a": 2,
+   "s": "direct characterisation: the telling of what a character is like. The other options describe a round character, a flat character, characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Characterisation in prose, a round character refers to",
+   "o": [
+    "a character developed with complexity and change",
+    "the means by which a writer creates a character",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the showing of a character through action and speech"
+   ],
+   "a": 0,
+   "s": "a round character: a character developed with complexity and change. The other options describe characterisation, prose, indirect characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Narrative point of view, free indirect style refers to",
+   "o": [
+    "the telling of a story by a narrator within it",
+    "the blending of the narrator's voice with a character's thoughts",
+    "narration by a voice that knows all characters' thoughts",
+    "the position from which a story is told"
+   ],
+   "a": 1,
+   "s": "free indirect style: the blending of the narrator's voice with a character's thoughts. The other options describe first person narration, point of view, third person omniscient.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines close reading of a passage.",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the French exercise of explaining a passage line by line",
+    "the detailed study of the words and structure of a short extract",
+    "the organised approach of reading, noting and writing about a work"
+   ],
+   "a": 2,
+   "s": "close reading of a passage: the detailed study of the words and structure of a short extract. The other options describe an explication de texte, a study plan for a text, prose.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "prose is best described as",
+   "o": [
+    "narrative writing about imagined events and persons",
+    "the telling of a connected series of events",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "a long work of prose fiction with a developed plot and characters"
+   ],
+   "a": 2,
+   "s": "prose: writing in ordinary unmeasured sentences rather than verse. The other options describe fiction, narrative, the novel.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a flat character?",
+   "o": [
+    "a character with a single dominant trait",
+    "the showing of a character through action and speech",
+    "a character whose contrast highlights another",
+    "the means by which a writer creates a character"
+   ],
+   "a": 0,
+   "s": "a flat character: a character with a single dominant trait. The other options describe a foil, characterisation, indirect characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes exposition?",
+   "o": [
+    "a novel told through letters",
+    "a long work of prose fiction with a developed plot and characters",
+    "the divisions of a novel that organise its narrative",
+    "the opening of a narrative that sets out setting and situation"
+   ],
+   "a": 3,
+   "s": "exposition: the opening of a narrative that sets out setting and situation. The other options describe the novel, chapters, the epistolary novel.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains la nouvelle.",
+   "o": [
+    "a French short story form of moderate length and sharp focus",
+    "a brief work of fiction built around a single effect",
+    "an ending that reverses the reader's expectation",
+    "the unified impression a short story aims to create"
+   ],
+   "a": 0,
+   "s": "la nouvelle: a French short story form of moderate length and sharp focus. The other options describe the short story, the twist ending, the single effect.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines an explication de texte.",
+   "o": [
+    "the organised approach of reading, noting and writing about a work",
+    "the level of language a writer uses",
+    "the detailed study of the words and structure of a short extract",
+    "the French exercise of explaining a passage line by line"
+   ],
+   "a": 3,
+   "s": "an explication de texte: the French exercise of explaining a passage line by line. The other options describe close reading of a passage, the register of a text, a study plan for a text.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The novel: form and structure, the epistolary novel refers to",
+   "o": [
+    "a novel told through letters",
+    "the unravelling of the plot after the climax",
+    "the development of conflict towards its peak",
+    "a long work of prose fiction with a developed plot and characters"
+   ],
+   "a": 0,
+   "s": "the epistolary novel: a novel told through letters. The other options describe the novel, rising action, denouement.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The nature of prose fiction, a roman refers to",
+   "o": [
+    "the French word for a novel",
+    "narrative writing about imagined events and persons",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the telling of a connected series of events"
+   ],
+   "a": 0,
+   "s": "a roman: the French word for a novel. The other options describe fiction, prose, narrative.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "characterisation is best described as",
+   "o": [
+    "a character developed with complexity and change",
+    "the means by which a writer creates a character",
+    "the telling of what a character is like",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 1,
+   "s": "characterisation: the means by which a writer creates a character. The other options describe a round character, prose, direct characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Narrative point of view, first person narration refers to",
+   "o": [
+    "the blending of the narrator's voice with a character's thoughts",
+    "narration by a voice that knows all characters' thoughts",
+    "the telling of a story by a narrator within it",
+    "narration confined to what one character knows"
+   ],
+   "a": 2,
+   "s": "first person narration: the telling of a story by a narrator within it. The other options describe free indirect style, third person limited, third person omniscient.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the novel?",
+   "o": [
+    "a novel told through letters",
+    "the opening of a narrative that sets out setting and situation",
+    "a long work of prose fiction with a developed plot and characters",
+    "the unravelling of the plot after the climax"
+   ],
+   "a": 2,
+   "s": "the novel: a long work of prose fiction with a developed plot and characters. The other options describe denouement, the epistolary novel, exposition.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes characterisation?",
+   "o": [
+    "the means by which a writer creates a character",
+    "a character developed with complexity and change",
+    "the telling of what a character is like",
+    "a character whose contrast highlights another"
+   ],
+   "a": 0,
+   "s": "characterisation: the means by which a writer creates a character. The other options describe a round character, direct characterisation, a foil.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the twist ending?",
+   "o": [
+    "a brief work of fiction built around a single effect",
+    "a French short story form of moderate length and sharp focus",
+    "an ending that reverses the reader's expectation",
+    "the unified impression a short story aims to create"
+   ],
+   "a": 2,
+   "s": "the twist ending: an ending that reverses the reader's expectation. The other options describe the short story, la nouvelle, the single effect.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the twist ending.",
+   "o": [
+    "the French term for a short tale",
+    "a brief work of fiction built around a single effect",
+    "an ending that reverses the reader's expectation",
+    "the unified impression a short story aims to create"
+   ],
+   "a": 2,
+   "s": "the twist ending: an ending that reverses the reader's expectation. The other options describe a conte, the short story, the single effect.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "narrative, as used in engineering drawing, means",
+   "o": [
+    "the French word for a novel",
+    "the telling of a connected series of events",
+    "narrative writing about imagined events and persons",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 1,
+   "s": "narrative: the telling of a connected series of events. The other options describe prose, fiction, a roman.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "narrative is best described as",
+   "o": [
+    "a long work of prose fiction with a developed plot and characters",
+    "the voice that tells the story",
+    "the telling of a connected series of events",
+    "the appearance of truth that fiction creates"
+   ],
+   "a": 2,
+   "s": "narrative: the telling of a connected series of events. The other options describe the novel, the narrator, verisimilitude.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "a study plan for a text, as used in engineering drawing, means",
+   "o": [
+    "the level of language a writer uses",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the central ideas a text explores",
+    "the organised approach of reading, noting and writing about a work"
+   ],
+   "a": 3,
+   "s": "a study plan for a text: the organised approach of reading, noting and writing about a work. The other options describe prose, themes of a work, the register of a text.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The nature of prose fiction, prose refers to",
+   "o": [
+    "narrative writing about imagined events and persons",
+    "the telling of a connected series of events",
+    "the French word for a novel",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 3,
+   "s": "prose: writing in ordinary unmeasured sentences rather than verse. The other options describe a roman, narrative, fiction.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines third person omniscient.",
+   "o": [
+    "the position from which a story is told",
+    "narration by a voice that knows all characters' thoughts",
+    "narration confined to what one character knows",
+    "the telling of a story by a narrator within it"
+   ],
+   "a": 1,
+   "s": "third person omniscient: narration by a voice that knows all characters' thoughts. The other options describe first person narration, third person limited, point of view.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "the single effect, as used in engineering drawing, means",
+   "o": [
+    "the compression of detail that marks a good short story",
+    "the French term for a short tale",
+    "an ending that reverses the reader's expectation",
+    "the unified impression a short story aims to create"
+   ],
+   "a": 3,
+   "s": "the single effect: the unified impression a short story aims to create. The other options describe a conte, economy of means, the twist ending.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes a foil?",
+   "o": [
+    "the telling of what a character is like",
+    "the showing of a character through action and speech",
+    "the means by which a writer creates a character",
+    "a character whose contrast highlights another"
+   ],
+   "a": 3,
+   "s": "a foil: a character whose contrast highlights another. The other options describe indirect characterisation, direct characterisation, characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "an explication de texte, as used in engineering drawing, means",
+   "o": [
+    "the level of language a writer uses",
+    "the French exercise of explaining a passage line by line",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the organised approach of reading, noting and writing about a work"
+   ],
+   "a": 1,
+   "s": "an explication de texte: the French exercise of explaining a passage line by line. The other options describe a study plan for a text, prose, the register of a text.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "themes of a work is best described as",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the organised approach of reading, noting and writing about a work",
+    "the central ideas a text explores",
+    "the historical and social setting in which a text was written"
+   ],
+   "a": 2,
+   "s": "themes of a work: the central ideas a text explores. The other options describe a study plan for a text, the context of a work, prose.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "the epistolary novel, as used in engineering drawing, means",
+   "o": [
+    "a novel told through letters",
+    "a long work of prose fiction with a developed plot and characters",
+    "the divisions of a novel that organise its narrative",
+    "the development of conflict towards its peak"
+   ],
+   "a": 0,
+   "s": "the epistolary novel: a novel told through letters. The other options describe rising action, the novel, chapters.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Characterisation in prose, characterisation refers to",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the showing of a character through action and speech",
+    "a character developed with complexity and change",
+    "the means by which a writer creates a character"
+   ],
+   "a": 3,
+   "s": "characterisation: the means by which a writer creates a character. The other options describe a round character, prose, indirect characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines la nouvelle.",
+   "o": [
+    "the French term for a short tale",
+    "a French short story form of moderate length and sharp focus",
+    "a brief work of fiction built around a single effect",
+    "the unified impression a short story aims to create"
+   ],
+   "a": 1,
+   "s": "la nouvelle: a French short story form of moderate length and sharp focus. The other options describe the single effect, the short story, a conte.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "third person omniscient is best described as",
+   "o": [
+    "narration confined to what one character knows",
+    "the blending of the narrator's voice with a character's thoughts",
+    "narration by a voice that knows all characters' thoughts",
+    "the telling of a story by a narrator within it"
+   ],
+   "a": 2,
+   "s": "third person omniscient: narration by a voice that knows all characters' thoughts. The other options describe first person narration, third person limited, free indirect style.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the register of a text.",
+   "o": [
+    "the central ideas a text explores",
+    "the detailed study of the words and structure of a short extract",
+    "the level of language a writer uses",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 2,
+   "s": "the register of a text: the level of language a writer uses. The other options describe themes of a work, prose, close reading of a passage.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "a flat character, as used in engineering drawing, means",
+   "o": [
+    "the means by which a writer creates a character",
+    "a character whose contrast highlights another",
+    "a character with a single dominant trait",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 2,
+   "s": "a flat character: a character with a single dominant trait. The other options describe prose, characterisation, a foil.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "chapters is best described as",
+   "o": [
+    "the development of conflict towards its peak",
+    "a long work of prose fiction with a developed plot and characters",
+    "the divisions of a novel that organise its narrative",
+    "a novel told through letters"
+   ],
+   "a": 2,
+   "s": "chapters: the divisions of a novel that organise its narrative. The other options describe the novel, rising action, the epistolary novel.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains third person limited.",
+   "o": [
+    "narration confined to what one character knows",
+    "the telling of a story by a narrator within it",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "a narrator whose account cannot be fully trusted"
+   ],
+   "a": 0,
+   "s": "third person limited: narration confined to what one character knows. The other options describe the unreliable narrator, first person narration, prose.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "the context of a work, as used in engineering drawing, means",
+   "o": [
+    "the organised approach of reading, noting and writing about a work",
+    "the detailed study of the words and structure of a short extract",
+    "the historical and social setting in which a text was written",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 2,
+   "s": "the context of a work: the historical and social setting in which a text was written. The other options describe a study plan for a text, close reading of a passage, prose.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes the context of a work?",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the detailed study of the words and structure of a short extract",
+    "the level of language a writer uses",
+    "the historical and social setting in which a text was written"
+   ],
+   "a": 3,
+   "s": "the context of a work: the historical and social setting in which a text was written. The other options describe prose, close reading of a passage, the register of a text.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains rising action.",
+   "o": [
+    "a novel told through letters",
+    "the divisions of a novel that organise its narrative",
+    "the opening of a narrative that sets out setting and situation",
+    "the development of conflict towards its peak"
+   ],
+   "a": 3,
+   "s": "rising action: the development of conflict towards its peak. The other options describe chapters, exposition, the epistolary novel.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "the narrator is best described as",
+   "o": [
+    "a long work of prose fiction with a developed plot and characters",
+    "narrative writing about imagined events and persons",
+    "the voice that tells the story",
+    "the appearance of truth that fiction creates"
+   ],
+   "a": 2,
+   "s": "the narrator: the voice that tells the story. The other options describe fiction, verisimilitude, the novel.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes point of view?",
+   "o": [
+    "the telling of a story by a narrator within it",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the position from which a story is told",
+    "narration confined to what one character knows"
+   ],
+   "a": 2,
+   "s": "point of view: the position from which a story is told. The other options describe first person narration, prose, third person limited.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Studying a French prose text, themes of a work refers to",
+   "o": [
+    "the central ideas a text explores",
+    "the level of language a writer uses",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the organised approach of reading, noting and writing about a work"
+   ],
+   "a": 0,
+   "s": "themes of a work: the central ideas a text explores. The other options describe prose, the register of a text, a study plan for a text.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines narrative.",
+   "o": [
+    "narrative writing about imagined events and persons",
+    "the telling of a connected series of events",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the voice that tells the story"
+   ],
+   "a": 1,
+   "s": "narrative: the telling of a connected series of events. The other options describe prose, the narrator, fiction.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "the narrator, as used in engineering drawing, means",
+   "o": [
+    "a long work of prose fiction with a developed plot and characters",
+    "the voice that tells the story",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the French word for a novel"
+   ],
+   "a": 1,
+   "s": "the narrator: the voice that tells the story. The other options describe the novel, prose, a roman.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "close reading of a passage is best described as",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the detailed study of the words and structure of a short extract",
+    "the historical and social setting in which a text was written",
+    "the French exercise of explaining a passage line by line"
+   ],
+   "a": 1,
+   "s": "close reading of a passage: the detailed study of the words and structure of a short extract. The other options describe prose, an explication de texte, the context of a work.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Narrative point of view, the unreliable narrator refers to",
+   "o": [
+    "the telling of a story by a narrator within it",
+    "a narrator whose account cannot be fully trusted",
+    "the position from which a story is told",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 1,
+   "s": "the unreliable narrator: a narrator whose account cannot be fully trusted. The other options describe first person narration, point of view, prose.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "the frame narrative is best described as",
+   "o": [
+    "the divisions of a novel that organise its narrative",
+    "the development of conflict towards its peak",
+    "a novel tracing the growth of its central character",
+    "a story told within another story"
+   ],
+   "a": 3,
+   "s": "the frame narrative: a story told within another story. The other options describe the bildungsroman, chapters, rising action.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The nature of prose fiction, verisimilitude refers to",
+   "o": [
+    "the appearance of truth that fiction creates",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "a long work of prose fiction with a developed plot and characters",
+    "narrative writing about imagined events and persons"
+   ],
+   "a": 0,
+   "s": "verisimilitude: the appearance of truth that fiction creates. The other options describe prose, fiction, the novel.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "the bildungsroman is best described as",
+   "o": [
+    "the development of conflict towards its peak",
+    "a novel tracing the growth of its central character",
+    "a long work of prose fiction with a developed plot and characters",
+    "the unravelling of the plot after the climax"
+   ],
+   "a": 1,
+   "s": "the bildungsroman: a novel tracing the growth of its central character. The other options describe the novel, rising action, denouement.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains direct characterisation.",
+   "o": [
+    "the showing of a character through action and speech",
+    "a character whose contrast highlights another",
+    "a character developed with complexity and change",
+    "the telling of what a character is like"
+   ],
+   "a": 3,
+   "s": "direct characterisation: the telling of what a character is like. The other options describe a round character, indirect characterisation, a foil.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "prose, as used in engineering drawing, means",
+   "o": [
+    "the telling of a connected series of events",
+    "the French word for a novel",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "narrative writing about imagined events and persons"
+   ],
+   "a": 2,
+   "s": "prose: writing in ordinary unmeasured sentences rather than verse. The other options describe narrative, a roman, fiction.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "the short story is best described as",
+   "o": [
+    "a brief work of fiction built around a single effect",
+    "the French term for a short tale",
+    "an ending that reverses the reader's expectation",
+    "a French short story form of moderate length and sharp focus"
+   ],
+   "a": 0,
+   "s": "the short story: a brief work of fiction built around a single effect. The other options describe the twist ending, a conte, la nouvelle.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "the single effect is best described as",
+   "o": [
+    "the compression of detail that marks a good short story",
+    "the unified impression a short story aims to create",
+    "a French short story form of moderate length and sharp focus",
+    "the French term for a short tale"
+   ],
+   "a": 1,
+   "s": "the single effect: the unified impression a short story aims to create. The other options describe a conte, economy of means, la nouvelle.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "verisimilitude, as used in engineering drawing, means",
+   "o": [
+    "the appearance of truth that fiction creates",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "narrative writing about imagined events and persons",
+    "the voice that tells the story"
+   ],
+   "a": 0,
+   "s": "verisimilitude: the appearance of truth that fiction creates. The other options describe the narrator, fiction, prose.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of Narrative point of view, third person limited refers to",
+   "o": [
+    "narration by a voice that knows all characters' thoughts",
+    "narration confined to what one character knows",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the position from which a story is told"
+   ],
+   "a": 1,
+   "s": "third person limited: narration confined to what one character knows. The other options describe prose, third person omniscient, point of view.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes chapters?",
+   "o": [
+    "a novel told through letters",
+    "the development of conflict towards its peak",
+    "a long work of prose fiction with a developed plot and characters",
+    "the divisions of a novel that organise its narrative"
+   ],
+   "a": 3,
+   "s": "chapters: the divisions of a novel that organise its narrative. The other options describe the epistolary novel, the novel, rising action.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the context of a work.",
+   "o": [
+    "the French exercise of explaining a passage line by line",
+    "the historical and social setting in which a text was written",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the detailed study of the words and structure of a short extract"
+   ],
+   "a": 1,
+   "s": "the context of a work: the historical and social setting in which a text was written. The other options describe close reading of a passage, an explication de texte, prose.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes themes of a work?",
+   "o": [
+    "the central ideas a text explores",
+    "the organised approach of reading, noting and writing about a work",
+    "the French exercise of explaining a passage line by line",
+    "the detailed study of the words and structure of a short extract"
+   ],
+   "a": 0,
+   "s": "themes of a work: the central ideas a text explores. The other options describe a study plan for a text, close reading of a passage, an explication de texte.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes first person narration?",
+   "o": [
+    "narration by a voice that knows all characters' thoughts",
+    "the position from which a story is told",
+    "a narrator whose account cannot be fully trusted",
+    "the telling of a story by a narrator within it"
+   ],
+   "a": 3,
+   "s": "first person narration: the telling of a story by a narrator within it. The other options describe the unreliable narrator, third person omniscient, point of view.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains point of view.",
+   "o": [
+    "the blending of the narrator's voice with a character's thoughts",
+    "narration by a voice that knows all characters' thoughts",
+    "the position from which a story is told",
+    "the telling of a story by a narrator within it"
+   ],
+   "a": 2,
+   "s": "point of view: the position from which a story is told. The other options describe first person narration, third person omniscient, free indirect style.",
+   "t": "Narrative point of view",
+   "d": "simple"
+  },
+  {
+   "q": "the epistolary novel is best described as",
+   "o": [
+    "a novel told through letters",
+    "the opening of a narrative that sets out setting and situation",
+    "the unravelling of the plot after the climax",
+    "a novel tracing the growth of its central character"
+   ],
+   "a": 0,
+   "s": "the epistolary novel: a novel told through letters. The other options describe exposition, the bildungsroman, denouement.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes fiction?",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the voice that tells the story",
+    "a long work of prose fiction with a developed plot and characters",
+    "narrative writing about imagined events and persons"
+   ],
+   "a": 3,
+   "s": "fiction: narrative writing about imagined events and persons. The other options describe the narrator, the novel, prose.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The novel: form and structure, rising action refers to",
+   "o": [
+    "the opening of a narrative that sets out setting and situation",
+    "the divisions of a novel that organise its narrative",
+    "a novel told through letters",
+    "the development of conflict towards its peak"
+   ],
+   "a": 3,
+   "s": "rising action: the development of conflict towards its peak. The other options describe exposition, the epistolary novel, chapters.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "In the study of The short story, the single effect refers to",
+   "o": [
+    "the unified impression a short story aims to create",
+    "a French short story form of moderate length and sharp focus",
+    "an ending that reverses the reader's expectation",
+    "a brief work of fiction built around a single effect"
+   ],
+   "a": 0,
+   "s": "the single effect: the unified impression a short story aims to create. The other options describe la nouvelle, the twist ending, the short story.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines a round character.",
+   "o": [
+    "the telling of what a character is like",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the means by which a writer creates a character",
+    "a character developed with complexity and change"
+   ],
+   "a": 3,
+   "s": "a round character: a character developed with complexity and change. The other options describe direct characterisation, prose, characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "economy of means, as used in engineering drawing, means",
+   "o": [
+    "an ending that reverses the reader's expectation",
+    "the compression of detail that marks a good short story",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "a brief work of fiction built around a single effect"
+   ],
+   "a": 1,
+   "s": "economy of means: the compression of detail that marks a good short story. The other options describe the short story, prose, the twist ending.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "a roman, as used in engineering drawing, means",
+   "o": [
+    "narrative writing about imagined events and persons",
+    "a long work of prose fiction with a developed plot and characters",
+    "the voice that tells the story",
+    "the French word for a novel"
+   ],
+   "a": 3,
+   "s": "a roman: the French word for a novel. The other options describe the narrator, fiction, the novel.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "economy of means is best described as",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the compression of detail that marks a good short story",
+    "a French short story form of moderate length and sharp focus",
+    "an ending that reverses the reader's expectation"
+   ],
+   "a": 1,
+   "s": "economy of means: the compression of detail that marks a good short story. The other options describe la nouvelle, the twist ending, prose.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "the register of a text, as used in engineering drawing, means",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the French exercise of explaining a passage line by line",
+    "the organised approach of reading, noting and writing about a work",
+    "the level of language a writer uses"
+   ],
+   "a": 3,
+   "s": "the register of a text: the level of language a writer uses. The other options describe an explication de texte, prose, a study plan for a text.",
+   "t": "Studying a French prose text",
+   "d": "simple"
+  },
+  {
+   "q": "Which of the following best describes indirect characterisation?",
+   "o": [
+    "a character developed with complexity and change",
+    "a character whose contrast highlights another",
+    "the showing of a character through action and speech",
+    "the means by which a writer creates a character"
+   ],
+   "a": 2,
+   "s": "indirect characterisation: the showing of a character through action and speech. The other options describe characterisation, a foil, a round character.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines indirect characterisation.",
+   "o": [
+    "the showing of a character through action and speech",
+    "the means by which a writer creates a character",
+    "the telling of what a character is like",
+    "a character whose contrast highlights another"
+   ],
+   "a": 0,
+   "s": "indirect characterisation: the showing of a character through action and speech. The other options describe a foil, characterisation, direct characterisation.",
+   "t": "Characterisation in prose",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines the novel.",
+   "o": [
+    "the opening of a narrative that sets out setting and situation",
+    "the development of conflict towards its peak",
+    "a long work of prose fiction with a developed plot and characters",
+    "a novel told through letters"
+   ],
+   "a": 2,
+   "s": "the novel: a long work of prose fiction with a developed plot and characters. The other options describe exposition, rising action, the epistolary novel.",
+   "t": "The novel: form and structure",
+   "d": "simple"
+  },
+  {
+   "q": "Select the statement that correctly explains the short story.",
+   "o": [
+    "the compression of detail that marks a good short story",
+    "an ending that reverses the reader's expectation",
+    "a brief work of fiction built around a single effect",
+    "a French short story form of moderate length and sharp focus"
+   ],
+   "a": 2,
+   "s": "the short story: a brief work of fiction built around a single effect. The other options describe la nouvelle, economy of means, the twist ending.",
+   "t": "The short story",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines verisimilitude.",
+   "o": [
+    "the appearance of truth that fiction creates",
+    "the voice that tells the story",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the French word for a novel"
+   ],
+   "a": 0,
+   "s": "verisimilitude: the appearance of truth that fiction creates. The other options describe prose, the narrator, a roman.",
+   "t": "The nature of prose fiction",
+   "d": "simple"
+  },
+  {
+   "q": "Choose the option that correctly defines third person limited.",
+   "o": [
+    "a narrator whose account cannot be fully trusted",
+    "narration confined to what one character knows",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the position from which a story is told"
+   ],
+   "a": 1,
+   "s": "third person limited: narration confined to what one character knows. The other options describe the unreliable narrator, prose, point of view.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines exposition.",
+   "o": [
+    "a long work of prose fiction with a developed plot and characters",
+    "the unravelling of the plot after the climax",
+    "the divisions of a novel that organise its narrative",
+    "the opening of a narrative that sets out setting and situation"
+   ],
+   "a": 3,
+   "s": "exposition: the opening of a narrative that sets out setting and situation. The other options describe denouement, chapters, the novel.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The short story, the twist ending refers to",
+   "o": [
+    "the unified impression a short story aims to create",
+    "an ending that reverses the reader's expectation",
+    "a French short story form of moderate length and sharp focus",
+    "the French term for a short tale"
+   ],
+   "a": 1,
+   "s": "the twist ending: an ending that reverses the reader's expectation. The other options describe the single effect, a conte, la nouvelle.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The novel: form and structure, the novel refers to",
+   "o": [
+    "a long work of prose fiction with a developed plot and characters",
+    "the divisions of a novel that organise its narrative",
+    "the development of conflict towards its peak",
+    "the opening of a narrative that sets out setting and situation"
+   ],
+   "a": 0,
+   "s": "the novel: a long work of prose fiction with a developed plot and characters. The other options describe exposition, rising action, chapters.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the unreliable narrator?",
+   "o": [
+    "a narrator whose account cannot be fully trusted",
+    "narration by a voice that knows all characters' thoughts",
+    "the position from which a story is told",
+    "the blending of the narrator's voice with a character's thoughts"
+   ],
+   "a": 0,
+   "s": "the unreliable narrator: a narrator whose account cannot be fully trusted. The other options describe free indirect style, third person omniscient, point of view.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes la nouvelle?",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the French term for a short tale",
+    "a French short story form of moderate length and sharp focus",
+    "a brief work of fiction built around a single effect"
+   ],
+   "a": 2,
+   "s": "la nouvelle: a French short story form of moderate length and sharp focus. The other options describe prose, the short story, a conte.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The short story, economy of means refers to",
+   "o": [
+    "the French term for a short tale",
+    "the unified impression a short story aims to create",
+    "the compression of detail that marks a good short story",
+    "a brief work of fiction built around a single effect"
+   ],
+   "a": 2,
+   "s": "economy of means: the compression of detail that marks a good short story. The other options describe the single effect, a conte, the short story.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Studying a French prose text, close reading of a passage refers to",
+   "o": [
+    "the detailed study of the words and structure of a short extract",
+    "the level of language a writer uses",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the central ideas a text explores"
+   ],
+   "a": 0,
+   "s": "close reading of a passage: the detailed study of the words and structure of a short extract. The other options describe prose, themes of a work, the register of a text.",
+   "t": "Studying a French prose text",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines a conte.",
+   "o": [
+    "an ending that reverses the reader's expectation",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the French term for a short tale",
+    "a brief work of fiction built around a single effect"
+   ],
+   "a": 2,
+   "s": "a conte: the French term for a short tale. The other options describe the short story, the twist ending, prose.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the frame narrative?",
+   "o": [
+    "the unravelling of the plot after the climax",
+    "a long work of prose fiction with a developed plot and characters",
+    "the divisions of a novel that organise its narrative",
+    "a story told within another story"
+   ],
+   "a": 3,
+   "s": "the frame narrative: a story told within another story. The other options describe the novel, chapters, denouement.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains the bildungsroman.",
+   "o": [
+    "the divisions of a novel that organise its narrative",
+    "the development of conflict towards its peak",
+    "a novel tracing the growth of its central character",
+    "the unravelling of the plot after the climax"
+   ],
+   "a": 2,
+   "s": "the bildungsroman: a novel tracing the growth of its central character. The other options describe chapters, rising action, denouement.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "a foil, as used in engineering drawing, means",
+   "o": [
+    "a character developed with complexity and change",
+    "the telling of what a character is like",
+    "a character whose contrast highlights another",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 2,
+   "s": "a foil: a character whose contrast highlights another. The other options describe direct characterisation, prose, a round character.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a foil.",
+   "o": [
+    "a character whose contrast highlights another",
+    "the showing of a character through action and speech",
+    "a character developed with complexity and change",
+    "the telling of what a character is like"
+   ],
+   "a": 0,
+   "s": "a foil: a character whose contrast highlights another. The other options describe indirect characterisation, a round character, direct characterisation.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "exposition, as used in engineering drawing, means",
+   "o": [
+    "the opening of a narrative that sets out setting and situation",
+    "the development of conflict towards its peak",
+    "a novel told through letters",
+    "the divisions of a novel that organise its narrative"
+   ],
+   "a": 0,
+   "s": "exposition: the opening of a narrative that sets out setting and situation. The other options describe chapters, rising action, the epistolary novel.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The novel: form and structure, denouement refers to",
+   "o": [
+    "a novel told through letters",
+    "the divisions of a novel that organise its narrative",
+    "a novel tracing the growth of its central character",
+    "the unravelling of the plot after the climax"
+   ],
+   "a": 3,
+   "s": "denouement: the unravelling of the plot after the climax. The other options describe the bildungsroman, the epistolary novel, chapters.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Characterisation in prose, indirect characterisation refers to",
+   "o": [
+    "the showing of a character through action and speech",
+    "the telling of what a character is like",
+    "the means by which a writer creates a character",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 0,
+   "s": "indirect characterisation: the showing of a character through action and speech. The other options describe direct characterisation, prose, characterisation.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The novel: form and structure, the frame narrative refers to",
+   "o": [
+    "the divisions of a novel that organise its narrative",
+    "a story told within another story",
+    "a novel tracing the growth of its central character",
+    "a long work of prose fiction with a developed plot and characters"
+   ],
+   "a": 1,
+   "s": "the frame narrative: a story told within another story. The other options describe chapters, the bildungsroman, the novel.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains a roman.",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "narrative writing about imagined events and persons",
+    "the French word for a novel",
+    "the voice that tells the story"
+   ],
+   "a": 2,
+   "s": "a roman: the French word for a novel. The other options describe the narrator, prose, fiction.",
+   "t": "The nature of prose fiction",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes denouement?",
+   "o": [
+    "a long work of prose fiction with a developed plot and characters",
+    "the opening of a narrative that sets out setting and situation",
+    "the development of conflict towards its peak",
+    "the unravelling of the plot after the climax"
+   ],
+   "a": 3,
+   "s": "denouement: the unravelling of the plot after the climax. The other options describe the novel, rising action, exposition.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains fiction.",
+   "o": [
+    "the appearance of truth that fiction creates",
+    "a long work of prose fiction with a developed plot and characters",
+    "narrative writing about imagined events and persons",
+    "the voice that tells the story"
+   ],
+   "a": 2,
+   "s": "fiction: narrative writing about imagined events and persons. The other options describe verisimilitude, the novel, the narrator.",
+   "t": "The nature of prose fiction",
+   "d": "medium"
+  },
+  {
+   "q": "the short story, as used in engineering drawing, means",
+   "o": [
+    "a French short story form of moderate length and sharp focus",
+    "the compression of detail that marks a good short story",
+    "the French term for a short tale",
+    "a brief work of fiction built around a single effect"
+   ],
+   "a": 3,
+   "s": "the short story: a brief work of fiction built around a single effect. The other options describe a conte, economy of means, la nouvelle.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "a conte, as used in engineering drawing, means",
+   "o": [
+    "a French short story form of moderate length and sharp focus",
+    "the French term for a short tale",
+    "an ending that reverses the reader's expectation",
+    "the compression of detail that marks a good short story"
+   ],
+   "a": 1,
+   "s": "a conte: the French term for a short tale. The other options describe economy of means, la nouvelle, the twist ending.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "free indirect style is best described as",
+   "o": [
+    "the telling of a story by a narrator within it",
+    "narration by a voice that knows all characters' thoughts",
+    "a narrator whose account cannot be fully trusted",
+    "the blending of the narrator's voice with a character's thoughts"
+   ],
+   "a": 3,
+   "s": "free indirect style: the blending of the narrator's voice with a character's thoughts. The other options describe first person narration, the unreliable narrator, third person omniscient.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "a conte is best described as",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the unified impression a short story aims to create",
+    "the French term for a short tale",
+    "the compression of detail that marks a good short story"
+   ],
+   "a": 2,
+   "s": "a conte: the French term for a short tale. The other options describe economy of means, prose, the single effect.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Studying a French prose text, an explication de texte refers to",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the French exercise of explaining a passage line by line",
+    "the organised approach of reading, noting and writing about a work",
+    "the detailed study of the words and structure of a short extract"
+   ],
+   "a": 1,
+   "s": "an explication de texte: the French exercise of explaining a passage line by line. The other options describe close reading of a passage, prose, a study plan for a text.",
+   "t": "Studying a French prose text",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains free indirect style.",
+   "o": [
+    "the blending of the narrator's voice with a character's thoughts",
+    "the telling of a story by a narrator within it",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "a narrator whose account cannot be fully trusted"
+   ],
+   "a": 0,
+   "s": "free indirect style: the blending of the narrator's voice with a character's thoughts. The other options describe the unreliable narrator, first person narration, prose.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes rising action?",
+   "o": [
+    "the development of conflict towards its peak",
+    "a novel told through letters",
+    "the unravelling of the plot after the climax",
+    "a novel tracing the growth of its central character"
+   ],
+   "a": 0,
+   "s": "rising action: the development of conflict towards its peak. The other options describe the epistolary novel, the bildungsroman, denouement.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains third person omniscient.",
+   "o": [
+    "narration by a voice that knows all characters' thoughts",
+    "a narrator whose account cannot be fully trusted",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the telling of a story by a narrator within it"
+   ],
+   "a": 0,
+   "s": "third person omniscient: narration by a voice that knows all characters' thoughts. The other options describe first person narration, the unreliable narrator, prose.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines point of view.",
+   "o": [
+    "the position from which a story is told",
+    "narration confined to what one character knows",
+    "the telling of a story by a narrator within it",
+    "narration by a voice that knows all characters' thoughts"
+   ],
+   "a": 0,
+   "s": "point of view: the position from which a story is told. The other options describe first person narration, third person omniscient, third person limited.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of Studying a French prose text, a study plan for a text refers to",
+   "o": [
+    "the detailed study of the words and structure of a short extract",
+    "the organised approach of reading, noting and writing about a work",
+    "the historical and social setting in which a text was written",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 1,
+   "s": "a study plan for a text: the organised approach of reading, noting and writing about a work. The other options describe close reading of a passage, prose, the context of a work.",
+   "t": "Studying a French prose text",
+   "d": "medium"
+  },
+  {
+   "q": "Select the statement that correctly explains denouement.",
+   "o": [
+    "the unravelling of the plot after the climax",
+    "the divisions of a novel that organise its narrative",
+    "a long work of prose fiction with a developed plot and characters",
+    "a novel tracing the growth of its central character"
+   ],
+   "a": 0,
+   "s": "denouement: the unravelling of the plot after the climax. The other options describe the novel, the bildungsroman, chapters.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "In the study of The novel: form and structure, chapters refers to",
+   "o": [
+    "the opening of a narrative that sets out setting and situation",
+    "the unravelling of the plot after the climax",
+    "a novel told through letters",
+    "the divisions of a novel that organise its narrative"
+   ],
+   "a": 3,
+   "s": "chapters: the divisions of a novel that organise its narrative. The other options describe the epistolary novel, exposition, denouement.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "fiction, as used in engineering drawing, means",
+   "o": [
+    "the French word for a novel",
+    "narrative writing about imagined events and persons",
+    "the voice that tells the story",
+    "writing in ordinary unmeasured sentences rather than verse"
+   ],
+   "a": 1,
+   "s": "fiction: narrative writing about imagined events and persons. The other options describe prose, a roman, the narrator.",
+   "t": "The nature of prose fiction",
+   "d": "medium"
+  },
+  {
+   "q": "a round character is best described as",
+   "o": [
+    "a character whose contrast highlights another",
+    "the telling of what a character is like",
+    "a character developed with complexity and change",
+    "a character with a single dominant trait"
+   ],
+   "a": 2,
+   "s": "a round character: a character developed with complexity and change. The other options describe a flat character, direct characterisation, a foil.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines the unreliable narrator.",
+   "o": [
+    "the blending of the narrator's voice with a character's thoughts",
+    "the telling of a story by a narrator within it",
+    "a narrator whose account cannot be fully trusted",
+    "narration confined to what one character knows"
+   ],
+   "a": 2,
+   "s": "the unreliable narrator: a narrator whose account cannot be fully trusted. The other options describe free indirect style, first person narration, third person limited.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following best describes the register of a text?",
+   "o": [
+    "the historical and social setting in which a text was written",
+    "the level of language a writer uses",
+    "the central ideas a text explores",
+    "the organised approach of reading, noting and writing about a work"
+   ],
+   "a": 1,
+   "s": "the register of a text: the level of language a writer uses. The other options describe themes of a work, a study plan for a text, the context of a work.",
+   "t": "Studying a French prose text",
+   "d": "medium"
+  },
+  {
+   "q": "first person narration, as used in engineering drawing, means",
+   "o": [
+    "the blending of the narrator's voice with a character's thoughts",
+    "narration confined to what one character knows",
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the telling of a story by a narrator within it"
+   ],
+   "a": 3,
+   "s": "first person narration: the telling of a story by a narrator within it. The other options describe prose, third person limited, free indirect style.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Choose the option that correctly defines direct characterisation.",
+   "o": [
+    "writing in ordinary unmeasured sentences rather than verse",
+    "the means by which a writer creates a character",
+    "the telling of what a character is like",
+    "a character whose contrast highlights another"
+   ],
+   "a": 2,
+   "s": "direct characterisation: the telling of what a character is like. The other options describe characterisation, a foil, prose.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the historical and social setting in which a text was written?",
+   "o": [
+    "the register of a text",
+    "themes of a work",
+    "close reading of a passage",
+    "the context of a work"
+   ],
+   "a": 3,
+   "s": "the context of a work: the historical and social setting in which a text was written.",
+   "t": "Studying a French prose text",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a long work of prose fiction with a developed plot and characters.",
+   "o": [
+    "the epistolary novel",
+    "chapters",
+    "rising action",
+    "the novel"
+   ],
+   "a": 3,
+   "s": "the novel: a long work of prose fiction with a developed plot and characters.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a story told within another story?",
+   "o": [
+    "exposition",
+    "the frame narrative",
+    "chapters",
+    "the novel"
+   ],
+   "a": 1,
+   "s": "the frame narrative: a story told within another story.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "“a French short story form of moderate length and sharp focus” is the definition of",
+   "o": [
+    "economy of means",
+    "a conte",
+    "the short story",
+    "la nouvelle"
+   ],
+   "a": 3,
+   "s": "la nouvelle: a French short story form of moderate length and sharp focus.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "“the showing of a character through action and speech” is the definition of",
+   "o": [
+    "a flat character",
+    "direct characterisation",
+    "indirect characterisation",
+    "a foil"
+   ],
+   "a": 2,
+   "s": "indirect characterisation: the showing of a character through action and speech.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “an ending that reverses the reader's expectation”",
+   "o": [
+    "the twist ending",
+    "a conte",
+    "the short story",
+    "economy of means"
+   ],
+   "a": 0,
+   "s": "the twist ending: an ending that reverses the reader's expectation.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a novel told through letters” describes which of the following?",
+   "o": [
+    "chapters",
+    "the novel",
+    "denouement",
+    "the epistolary novel"
+   ],
+   "a": 3,
+   "s": "the epistolary novel: a novel told through letters.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "“narration by a voice that knows all characters' thoughts” is the definition of",
+   "o": [
+    "first person narration",
+    "third person omniscient",
+    "the unreliable narrator",
+    "prose"
+   ],
+   "a": 1,
+   "s": "third person omniscient: narration by a voice that knows all characters' thoughts.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the position from which a story is told” describes which of the following?",
+   "o": [
+    "third person omniscient",
+    "prose",
+    "first person narration",
+    "point of view"
+   ],
+   "a": 3,
+   "s": "point of view: the position from which a story is told.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the showing of a character through action and speech”",
+   "o": [
+    "a flat character",
+    "direct characterisation",
+    "indirect characterisation",
+    "a foil"
+   ],
+   "a": 2,
+   "s": "indirect characterisation: the showing of a character through action and speech.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the compression of detail that marks a good short story.",
+   "o": [
+    "the twist ending",
+    "la nouvelle",
+    "economy of means",
+    "prose"
+   ],
+   "a": 2,
+   "s": "economy of means: the compression of detail that marks a good short story.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "“the opening of a narrative that sets out setting and situation” is the definition of",
+   "o": [
+    "the epistolary novel",
+    "rising action",
+    "chapters",
+    "exposition"
+   ],
+   "a": 3,
+   "s": "exposition: the opening of a narrative that sets out setting and situation.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the telling of what a character is like” describes which of the following?",
+   "o": [
+    "direct characterisation",
+    "a round character",
+    "prose",
+    "a flat character"
+   ],
+   "a": 0,
+   "s": "direct characterisation: the telling of what a character is like.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a story told within another story”",
+   "o": [
+    "the novel",
+    "the frame narrative",
+    "exposition",
+    "rising action"
+   ],
+   "a": 1,
+   "s": "the frame narrative: a story told within another story.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the compression of detail that marks a good short story” describes which of the following?",
+   "o": [
+    "the twist ending",
+    "a conte",
+    "economy of means",
+    "prose"
+   ],
+   "a": 2,
+   "s": "economy of means: the compression of detail that marks a good short story.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “narration by a voice that knows all characters' thoughts” describes which of the following?",
+   "o": [
+    "third person limited",
+    "first person narration",
+    "third person omniscient",
+    "the unreliable narrator"
+   ],
+   "a": 2,
+   "s": "third person omniscient: narration by a voice that knows all characters' thoughts.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “a character with a single dominant trait” describes which of the following?",
+   "o": [
+    "a round character",
+    "direct characterisation",
+    "characterisation",
+    "a flat character"
+   ],
+   "a": 3,
+   "s": "a flat character: a character with a single dominant trait.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the development of conflict towards its peak”",
+   "o": [
+    "the novel",
+    "the bildungsroman",
+    "denouement",
+    "rising action"
+   ],
+   "a": 3,
+   "s": "rising action: the development of conflict towards its peak.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "“a novel tracing the growth of its central character” is the definition of",
+   "o": [
+    "the epistolary novel",
+    "the novel",
+    "exposition",
+    "the bildungsroman"
+   ],
+   "a": 3,
+   "s": "the bildungsroman: a novel tracing the growth of its central character.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "The statement “the divisions of a novel that organise its narrative” describes which of the following?",
+   "o": [
+    "rising action",
+    "the novel",
+    "chapters",
+    "the epistolary novel"
+   ],
+   "a": 2,
+   "s": "chapters: the divisions of a novel that organise its narrative.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a brief work of fiction built around a single effect.",
+   "o": [
+    "la nouvelle",
+    "a conte",
+    "the single effect",
+    "the short story"
+   ],
+   "a": 3,
+   "s": "the short story: a brief work of fiction built around a single effect.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the showing of a character through action and speech.",
+   "o": [
+    "a foil",
+    "indirect characterisation",
+    "direct characterisation",
+    "a round character"
+   ],
+   "a": 1,
+   "s": "indirect characterisation: the showing of a character through action and speech.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unravelling of the plot after the climax”",
+   "o": [
+    "chapters",
+    "rising action",
+    "denouement",
+    "exposition"
+   ],
+   "a": 2,
+   "s": "denouement: the unravelling of the plot after the climax.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means a French short story form of moderate length and sharp focus?",
+   "o": [
+    "economy of means",
+    "the single effect",
+    "a conte",
+    "la nouvelle"
+   ],
+   "a": 3,
+   "s": "la nouvelle: a French short story form of moderate length and sharp focus.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the unified impression a short story aims to create?",
+   "o": [
+    "economy of means",
+    "the single effect",
+    "the short story",
+    "the twist ending"
+   ],
+   "a": 1,
+   "s": "the single effect: the unified impression a short story aims to create.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the French exercise of explaining a passage line by line?",
+   "o": [
+    "the register of a text",
+    "prose",
+    "close reading of a passage",
+    "an explication de texte"
+   ],
+   "a": 3,
+   "s": "an explication de texte: the French exercise of explaining a passage line by line.",
+   "t": "Studying a French prose text",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the detailed study of the words and structure of a short extract.",
+   "o": [
+    "close reading of a passage",
+    "the context of a work",
+    "themes of a work",
+    "the register of a text"
+   ],
+   "a": 0,
+   "s": "close reading of a passage: the detailed study of the words and structure of a short extract.",
+   "t": "Studying a French prose text",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as narrative writing about imagined events and persons.",
+   "o": [
+    "prose",
+    "verisimilitude",
+    "the narrator",
+    "fiction"
+   ],
+   "a": 3,
+   "s": "fiction: narrative writing about imagined events and persons.",
+   "t": "The nature of prose fiction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the unified impression a short story aims to create”",
+   "o": [
+    "the single effect",
+    "the short story",
+    "a conte",
+    "economy of means"
+   ],
+   "a": 0,
+   "s": "the single effect: the unified impression a short story aims to create.",
+   "t": "The short story",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means the showing of a character through action and speech?",
+   "o": [
+    "prose",
+    "characterisation",
+    "indirect characterisation",
+    "a flat character"
+   ],
+   "a": 2,
+   "s": "indirect characterisation: the showing of a character through action and speech.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a novel tracing the growth of its central character”",
+   "o": [
+    "exposition",
+    "the bildungsroman",
+    "the epistolary novel",
+    "the novel"
+   ],
+   "a": 1,
+   "s": "the bildungsroman: a novel tracing the growth of its central character.",
+   "t": "The novel: form and structure",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the French word for a novel.",
+   "o": [
+    "fiction",
+    "a roman",
+    "narrative",
+    "the narrator"
+   ],
+   "a": 1,
+   "s": "a roman: the French word for a novel.",
+   "t": "The nature of prose fiction",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a narrator whose account cannot be fully trusted”",
+   "o": [
+    "the unreliable narrator",
+    "third person limited",
+    "first person narration",
+    "third person omniscient"
+   ],
+   "a": 0,
+   "s": "the unreliable narrator: a narrator whose account cannot be fully trusted.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the telling of a connected series of events”",
+   "o": [
+    "the novel",
+    "fiction",
+    "prose",
+    "narrative"
+   ],
+   "a": 3,
+   "s": "narrative: the telling of a connected series of events.",
+   "t": "The nature of prose fiction",
+   "d": "medium"
+  },
+  {
+   "q": "Which of the following terms means writing in ordinary unmeasured sentences rather than verse?",
+   "o": [
+    "verisimilitude",
+    "fiction",
+    "prose",
+    "a roman"
+   ],
+   "a": 2,
+   "s": "prose: writing in ordinary unmeasured sentences rather than verse.",
+   "t": "The nature of prose fiction",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as the telling of a connected series of events.",
+   "o": [
+    "narrative",
+    "a roman",
+    "the narrator",
+    "the novel"
+   ],
+   "a": 0,
+   "s": "narrative: the telling of a connected series of events.",
+   "t": "The nature of prose fiction",
+   "d": "medium"
+  },
+  {
+   "q": "“the telling of a story by a narrator within it” is the definition of",
+   "o": [
+    "first person narration",
+    "the unreliable narrator",
+    "point of view",
+    "third person omniscient"
+   ],
+   "a": 0,
+   "s": "first person narration: the telling of a story by a narrator within it.",
+   "t": "Narrative point of view",
+   "d": "medium"
+  },
+  {
+   "q": "Identify the term described as a character with a single dominant trait.",
+   "o": [
+    "a foil",
+    "prose",
+    "a flat character",
+    "a round character"
+   ],
+   "a": 2,
+   "s": "a flat character: a character with a single dominant trait.",
+   "t": "Characterisation in prose",
+   "d": "medium"
+  },
+  {
+   "q": "“the French word for a novel” is the definition of",
+   "o": [
+    "a roman",
+    "fiction",
+    "narrative",
+    "the narrator"
+   ],
+   "a": 0,
+   "s": "a roman: the French word for a novel.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a brief work of fiction built around a single effect?",
+   "o": [
+    "la nouvelle",
+    "the single effect",
+    "the twist ending",
+    "the short story"
+   ],
+   "a": 3,
+   "s": "the short story: a brief work of fiction built around a single effect.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the voice that tells the story.",
+   "o": [
+    "prose",
+    "the novel",
+    "the narrator",
+    "verisimilitude"
+   ],
+   "a": 2,
+   "s": "the narrator: the voice that tells the story.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "“a narrator whose account cannot be fully trusted” is the definition of",
+   "o": [
+    "third person omniscient",
+    "the unreliable narrator",
+    "third person limited",
+    "prose"
+   ],
+   "a": 1,
+   "s": "the unreliable narrator: a narrator whose account cannot be fully trusted.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means narration by a voice that knows all characters' thoughts?",
+   "o": [
+    "the unreliable narrator",
+    "first person narration",
+    "third person limited",
+    "third person omniscient"
+   ],
+   "a": 3,
+   "s": "third person omniscient: narration by a voice that knows all characters' thoughts.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a character whose contrast highlights another?",
+   "o": [
+    "characterisation",
+    "direct characterisation",
+    "a foil",
+    "a round character"
+   ],
+   "a": 2,
+   "s": "a foil: a character whose contrast highlights another.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "“the means by which a writer creates a character” is the definition of",
+   "o": [
+    "prose",
+    "characterisation",
+    "direct characterisation",
+    "a round character"
+   ],
+   "a": 1,
+   "s": "characterisation: the means by which a writer creates a character.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "“the voice that tells the story” is the definition of",
+   "o": [
+    "the novel",
+    "prose",
+    "the narrator",
+    "fiction"
+   ],
+   "a": 2,
+   "s": "the narrator: the voice that tells the story.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the central ideas a text explores” describes which of the following?",
+   "o": [
+    "the context of a work",
+    "themes of a work",
+    "the register of a text",
+    "a study plan for a text"
+   ],
+   "a": 1,
+   "s": "themes of a work: the central ideas a text explores.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the showing of a character through action and speech” describes which of the following?",
+   "o": [
+    "prose",
+    "indirect characterisation",
+    "characterisation",
+    "a foil"
+   ],
+   "a": 1,
+   "s": "indirect characterisation: the showing of a character through action and speech.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a brief work of fiction built around a single effect”",
+   "o": [
+    "the short story",
+    "the single effect",
+    "the twist ending",
+    "prose"
+   ],
+   "a": 0,
+   "s": "the short story: a brief work of fiction built around a single effect.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "“the level of language a writer uses” is the definition of",
+   "o": [
+    "the context of a work",
+    "the register of a text",
+    "a study plan for a text",
+    "prose"
+   ],
+   "a": 1,
+   "s": "the register of a text: the level of language a writer uses.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a novel tracing the growth of its central character” describes which of the following?",
+   "o": [
+    "the bildungsroman",
+    "the novel",
+    "rising action",
+    "the epistolary novel"
+   ],
+   "a": 0,
+   "s": "the bildungsroman: a novel tracing the growth of its central character.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the development of conflict towards its peak.",
+   "o": [
+    "the bildungsroman",
+    "denouement",
+    "the novel",
+    "rising action"
+   ],
+   "a": 3,
+   "s": "rising action: the development of conflict towards its peak.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the opening of a narrative that sets out setting and situation”",
+   "o": [
+    "chapters",
+    "the bildungsroman",
+    "exposition",
+    "rising action"
+   ],
+   "a": 2,
+   "s": "exposition: the opening of a narrative that sets out setting and situation.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a novel told through letters.",
+   "o": [
+    "the novel",
+    "exposition",
+    "the epistolary novel",
+    "denouement"
+   ],
+   "a": 2,
+   "s": "the epistolary novel: a novel told through letters.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "“narrative writing about imagined events and persons” is the definition of",
+   "o": [
+    "the novel",
+    "fiction",
+    "narrative",
+    "the narrator"
+   ],
+   "a": 1,
+   "s": "fiction: narrative writing about imagined events and persons.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "“the blending of the narrator's voice with a character's thoughts” is the definition of",
+   "o": [
+    "the unreliable narrator",
+    "third person limited",
+    "point of view",
+    "free indirect style"
+   ],
+   "a": 3,
+   "s": "free indirect style: the blending of the narrator's voice with a character's thoughts.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a narrator whose account cannot be fully trusted?",
+   "o": [
+    "third person omniscient",
+    "the unreliable narrator",
+    "third person limited",
+    "free indirect style"
+   ],
+   "a": 1,
+   "s": "the unreliable narrator: a narrator whose account cannot be fully trusted.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the voice that tells the story”",
+   "o": [
+    "the novel",
+    "verisimilitude",
+    "the narrator",
+    "fiction"
+   ],
+   "a": 2,
+   "s": "the narrator: the voice that tells the story.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the divisions of a novel that organise its narrative.",
+   "o": [
+    "rising action",
+    "denouement",
+    "chapters",
+    "the bildungsroman"
+   ],
+   "a": 2,
+   "s": "chapters: the divisions of a novel that organise its narrative.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "“the appearance of truth that fiction creates” is the definition of",
+   "o": [
+    "verisimilitude",
+    "a roman",
+    "narrative",
+    "prose"
+   ],
+   "a": 0,
+   "s": "verisimilitude: the appearance of truth that fiction creates.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a character whose contrast highlights another” describes which of the following?",
+   "o": [
+    "a round character",
+    "characterisation",
+    "a flat character",
+    "a foil"
+   ],
+   "a": 3,
+   "s": "a foil: a character whose contrast highlights another.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "“the French exercise of explaining a passage line by line” is the definition of",
+   "o": [
+    "close reading of a passage",
+    "a study plan for a text",
+    "the register of a text",
+    "an explication de texte"
+   ],
+   "a": 3,
+   "s": "an explication de texte: the French exercise of explaining a passage line by line.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the unravelling of the plot after the climax?",
+   "o": [
+    "rising action",
+    "the novel",
+    "exposition",
+    "denouement"
+   ],
+   "a": 3,
+   "s": "denouement: the unravelling of the plot after the climax.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the organised approach of reading, noting and writing about a work.",
+   "o": [
+    "close reading of a passage",
+    "a study plan for a text",
+    "themes of a work",
+    "prose"
+   ],
+   "a": 1,
+   "s": "a study plan for a text: the organised approach of reading, noting and writing about a work.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the position from which a story is told?",
+   "o": [
+    "prose",
+    "point of view",
+    "third person limited",
+    "first person narration"
+   ],
+   "a": 1,
+   "s": "point of view: the position from which a story is told.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "“a long work of prose fiction with a developed plot and characters” is the definition of",
+   "o": [
+    "denouement",
+    "the bildungsroman",
+    "the novel",
+    "rising action"
+   ],
+   "a": 2,
+   "s": "the novel: a long work of prose fiction with a developed plot and characters.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the organised approach of reading, noting and writing about a work” describes which of the following?",
+   "o": [
+    "the register of a text",
+    "close reading of a passage",
+    "the context of a work",
+    "a study plan for a text"
+   ],
+   "a": 3,
+   "s": "a study plan for a text: the organised approach of reading, noting and writing about a work.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "“the French term for a short tale” is the definition of",
+   "o": [
+    "prose",
+    "economy of means",
+    "a conte",
+    "the single effect"
+   ],
+   "a": 2,
+   "s": "a conte: the French term for a short tale.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the telling of a story by a narrator within it”",
+   "o": [
+    "first person narration",
+    "third person limited",
+    "third person omniscient",
+    "the unreliable narrator"
+   ],
+   "a": 0,
+   "s": "first person narration: the telling of a story by a narrator within it.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the level of language a writer uses” describes which of the following?",
+   "o": [
+    "themes of a work",
+    "an explication de texte",
+    "the register of a text",
+    "close reading of a passage"
+   ],
+   "a": 2,
+   "s": "the register of a text: the level of language a writer uses.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the position from which a story is told”",
+   "o": [
+    "the unreliable narrator",
+    "point of view",
+    "first person narration",
+    "third person omniscient"
+   ],
+   "a": 1,
+   "s": "point of view: the position from which a story is told.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "“a brief work of fiction built around a single effect” is the definition of",
+   "o": [
+    "the single effect",
+    "the twist ending",
+    "the short story",
+    "a conte"
+   ],
+   "a": 2,
+   "s": "the short story: a brief work of fiction built around a single effect.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a French short story form of moderate length and sharp focus.",
+   "o": [
+    "prose",
+    "the twist ending",
+    "the single effect",
+    "la nouvelle"
+   ],
+   "a": 3,
+   "s": "la nouvelle: a French short story form of moderate length and sharp focus.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “narration confined to what one character knows” describes which of the following?",
+   "o": [
+    "free indirect style",
+    "third person limited",
+    "third person omniscient",
+    "point of view"
+   ],
+   "a": 1,
+   "s": "third person limited: narration confined to what one character knows.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the development of conflict towards its peak” describes which of the following?",
+   "o": [
+    "the bildungsroman",
+    "rising action",
+    "the epistolary novel",
+    "chapters"
+   ],
+   "a": 1,
+   "s": "rising action: the development of conflict towards its peak.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the compression of detail that marks a good short story?",
+   "o": [
+    "the twist ending",
+    "economy of means",
+    "the short story",
+    "the single effect"
+   ],
+   "a": 1,
+   "s": "economy of means: the compression of detail that marks a good short story.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the central ideas a text explores.",
+   "o": [
+    "the register of a text",
+    "close reading of a passage",
+    "themes of a work",
+    "an explication de texte"
+   ],
+   "a": 2,
+   "s": "themes of a work: the central ideas a text explores.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "“a character whose contrast highlights another” is the definition of",
+   "o": [
+    "characterisation",
+    "direct characterisation",
+    "prose",
+    "a foil"
+   ],
+   "a": 3,
+   "s": "a foil: a character whose contrast highlights another.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the telling of a story by a narrator within it” describes which of the following?",
+   "o": [
+    "point of view",
+    "the unreliable narrator",
+    "prose",
+    "first person narration"
+   ],
+   "a": 3,
+   "s": "first person narration: the telling of a story by a narrator within it.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means an ending that reverses the reader's expectation?",
+   "o": [
+    "the twist ending",
+    "a conte",
+    "the short story",
+    "economy of means"
+   ],
+   "a": 0,
+   "s": "the twist ending: an ending that reverses the reader's expectation.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the means by which a writer creates a character” describes which of the following?",
+   "o": [
+    "prose",
+    "direct characterisation",
+    "characterisation",
+    "a round character"
+   ],
+   "a": 2,
+   "s": "characterisation: the means by which a writer creates a character.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "“the detailed study of the words and structure of a short extract” is the definition of",
+   "o": [
+    "close reading of a passage",
+    "an explication de texte",
+    "the register of a text",
+    "themes of a work"
+   ],
+   "a": 0,
+   "s": "close reading of a passage: the detailed study of the words and structure of a short extract.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the French term for a short tale” describes which of the following?",
+   "o": [
+    "prose",
+    "the single effect",
+    "a conte",
+    "the twist ending"
+   ],
+   "a": 2,
+   "s": "a conte: the French term for a short tale.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "“the compression of detail that marks a good short story” is the definition of",
+   "o": [
+    "the twist ending",
+    "economy of means",
+    "a conte",
+    "prose"
+   ],
+   "a": 1,
+   "s": "economy of means: the compression of detail that marks a good short story.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "“the divisions of a novel that organise its narrative” is the definition of",
+   "o": [
+    "the bildungsroman",
+    "the novel",
+    "chapters",
+    "exposition"
+   ],
+   "a": 2,
+   "s": "chapters: the divisions of a novel that organise its narrative.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the detailed study of the words and structure of a short extract” describes which of the following?",
+   "o": [
+    "close reading of a passage",
+    "an explication de texte",
+    "the context of a work",
+    "the register of a text"
+   ],
+   "a": 0,
+   "s": "close reading of a passage: the detailed study of the words and structure of a short extract.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the telling of a connected series of events” describes which of the following?",
+   "o": [
+    "fiction",
+    "verisimilitude",
+    "narrative",
+    "the narrator"
+   ],
+   "a": 2,
+   "s": "narrative: the telling of a connected series of events.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the means by which a writer creates a character”",
+   "o": [
+    "a foil",
+    "characterisation",
+    "a flat character",
+    "indirect characterisation"
+   ],
+   "a": 1,
+   "s": "characterisation: the means by which a writer creates a character.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means narrative writing about imagined events and persons?",
+   "o": [
+    "prose",
+    "a roman",
+    "the narrator",
+    "fiction"
+   ],
+   "a": 3,
+   "s": "fiction: narrative writing about imagined events and persons.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the central ideas a text explores?",
+   "o": [
+    "themes of a work",
+    "close reading of a passage",
+    "the register of a text",
+    "the context of a work"
+   ],
+   "a": 0,
+   "s": "themes of a work: the central ideas a text explores.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "“the organised approach of reading, noting and writing about a work” is the definition of",
+   "o": [
+    "themes of a work",
+    "the context of a work",
+    "prose",
+    "a study plan for a text"
+   ],
+   "a": 3,
+   "s": "a study plan for a text: the organised approach of reading, noting and writing about a work.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a character developed with complexity and change” describes which of the following?",
+   "o": [
+    "a foil",
+    "a round character",
+    "direct characterisation",
+    "characterisation"
+   ],
+   "a": 1,
+   "s": "a round character: a character developed with complexity and change.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the appearance of truth that fiction creates” describes which of the following?",
+   "o": [
+    "narrative",
+    "verisimilitude",
+    "a roman",
+    "the novel"
+   ],
+   "a": 1,
+   "s": "verisimilitude: the appearance of truth that fiction creates.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “a brief work of fiction built around a single effect” describes which of the following?",
+   "o": [
+    "the single effect",
+    "a conte",
+    "la nouvelle",
+    "the short story"
+   ],
+   "a": 3,
+   "s": "the short story: a brief work of fiction built around a single effect.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as a story told within another story.",
+   "o": [
+    "chapters",
+    "the frame narrative",
+    "rising action",
+    "exposition"
+   ],
+   "a": 1,
+   "s": "the frame narrative: a story told within another story.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a character whose contrast highlights another”",
+   "o": [
+    "a round character",
+    "a foil",
+    "indirect characterisation",
+    "direct characterisation"
+   ],
+   "a": 1,
+   "s": "a foil: a character whose contrast highlights another.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "“an ending that reverses the reader's expectation” is the definition of",
+   "o": [
+    "the single effect",
+    "economy of means",
+    "the twist ending",
+    "the short story"
+   ],
+   "a": 2,
+   "s": "the twist ending: an ending that reverses the reader's expectation.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "“a story told within another story” is the definition of",
+   "o": [
+    "rising action",
+    "the frame narrative",
+    "the bildungsroman",
+    "the novel"
+   ],
+   "a": 1,
+   "s": "the frame narrative: a story told within another story.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as the position from which a story is told.",
+   "o": [
+    "third person limited",
+    "point of view",
+    "prose",
+    "free indirect style"
+   ],
+   "a": 1,
+   "s": "point of view: the position from which a story is told.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "“writing in ordinary unmeasured sentences rather than verse” is the definition of",
+   "o": [
+    "narrative",
+    "prose",
+    "fiction",
+    "a roman"
+   ],
+   "a": 1,
+   "s": "prose: writing in ordinary unmeasured sentences rather than verse.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the appearance of truth that fiction creates?",
+   "o": [
+    "fiction",
+    "verisimilitude",
+    "prose",
+    "a roman"
+   ],
+   "a": 1,
+   "s": "verisimilitude: the appearance of truth that fiction creates.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means a character developed with complexity and change?",
+   "o": [
+    "a round character",
+    "a flat character",
+    "prose",
+    "a foil"
+   ],
+   "a": 0,
+   "s": "a round character: a character developed with complexity and change.",
+   "t": "Characterisation in prose",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “writing in ordinary unmeasured sentences rather than verse”",
+   "o": [
+    "verisimilitude",
+    "a roman",
+    "fiction",
+    "prose"
+   ],
+   "a": 3,
+   "s": "prose: writing in ordinary unmeasured sentences rather than verse.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a long work of prose fiction with a developed plot and characters”",
+   "o": [
+    "the epistolary novel",
+    "chapters",
+    "the novel",
+    "the bildungsroman"
+   ],
+   "a": 2,
+   "s": "the novel: a long work of prose fiction with a developed plot and characters.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Identify the term described as narration confined to what one character knows.",
+   "o": [
+    "prose",
+    "third person limited",
+    "first person narration",
+    "the unreliable narrator"
+   ],
+   "a": 1,
+   "s": "third person limited: narration confined to what one character knows.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the voice that tells the story” describes which of the following?",
+   "o": [
+    "fiction",
+    "narrative",
+    "the narrator",
+    "the novel"
+   ],
+   "a": 2,
+   "s": "the narrator: the voice that tells the story.",
+   "t": "The nature of prose fiction",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the organised approach of reading, noting and writing about a work?",
+   "o": [
+    "an explication de texte",
+    "the register of a text",
+    "a study plan for a text",
+    "the context of a work"
+   ],
+   "a": 2,
+   "s": "a study plan for a text: the organised approach of reading, noting and writing about a work.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the unified impression a short story aims to create” describes which of the following?",
+   "o": [
+    "economy of means",
+    "the single effect",
+    "prose",
+    "the twist ending"
+   ],
+   "a": 1,
+   "s": "the single effect: the unified impression a short story aims to create.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the detailed study of the words and structure of a short extract?",
+   "o": [
+    "themes of a work",
+    "prose",
+    "the context of a work",
+    "close reading of a passage"
+   ],
+   "a": 3,
+   "s": "close reading of a passage: the detailed study of the words and structure of a short extract.",
+   "t": "Studying a French prose text",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “narration by a voice that knows all characters' thoughts”",
+   "o": [
+    "first person narration",
+    "the unreliable narrator",
+    "third person limited",
+    "third person omniscient"
+   ],
+   "a": 3,
+   "s": "third person omniscient: narration by a voice that knows all characters' thoughts.",
+   "t": "Narrative point of view",
+   "d": "difficult"
+  },
+  {
+   "q": "Which of the following terms means the French term for a short tale?",
+   "o": [
+    "la nouvelle",
+    "the twist ending",
+    "the single effect",
+    "a conte"
+   ],
+   "a": 3,
+   "s": "a conte: the French term for a short tale.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "The statement “the opening of a narrative that sets out setting and situation” describes which of the following?",
+   "o": [
+    "the epistolary novel",
+    "chapters",
+    "exposition",
+    "rising action"
+   ],
+   "a": 2,
+   "s": "exposition: the opening of a narrative that sets out setting and situation.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the French term for a short tale”",
+   "o": [
+    "the single effect",
+    "la nouvelle",
+    "economy of means",
+    "a conte"
+   ],
+   "a": 3,
+   "s": "a conte: the French term for a short tale.",
+   "t": "The short story",
+   "d": "difficult"
+  },
+  {
+   "q": "“the unravelling of the plot after the climax” is the definition of",
+   "o": [
+    "denouement",
+    "the bildungsroman",
+    "exposition",
+    "the epistolary novel"
+   ],
+   "a": 0,
+   "s": "denouement: the unravelling of the plot after the climax.",
+   "t": "The novel: form and structure",
+   "d": "difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a character developed with complexity and change”",
+   "o": [
+    "direct characterisation",
+    "characterisation",
+    "a round character",
+    "prose"
+   ],
+   "a": 2,
+   "s": "a round character: a character developed with complexity and change.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the historical and social setting in which a text was written” describes which of the following?",
+   "o": [
+    "themes of a work",
+    "the context of a work",
+    "a study plan for a text",
+    "an explication de texte"
+   ],
+   "a": 1,
+   "s": "the context of a work: the historical and social setting in which a text was written.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as narration by a voice that knows all characters' thoughts.",
+   "o": [
+    "prose",
+    "third person omniscient",
+    "free indirect style",
+    "the unreliable narrator"
+   ],
+   "a": 1,
+   "s": "third person omniscient: narration by a voice that knows all characters' thoughts.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a narrator whose account cannot be fully trusted.",
+   "o": [
+    "the unreliable narrator",
+    "free indirect style",
+    "third person omniscient",
+    "prose"
+   ],
+   "a": 0,
+   "s": "the unreliable narrator: a narrator whose account cannot be fully trusted.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a novel tracing the growth of its central character.",
+   "o": [
+    "the bildungsroman",
+    "denouement",
+    "the epistolary novel",
+    "chapters"
+   ],
+   "a": 0,
+   "s": "the bildungsroman: a novel tracing the growth of its central character.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the organised approach of reading, noting and writing about a work”",
+   "o": [
+    "close reading of a passage",
+    "an explication de texte",
+    "a study plan for a text",
+    "prose"
+   ],
+   "a": 2,
+   "s": "a study plan for a text: the organised approach of reading, noting and writing about a work.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the telling of what a character is like?",
+   "o": [
+    "direct characterisation",
+    "a foil",
+    "prose",
+    "a round character"
+   ],
+   "a": 0,
+   "s": "direct characterisation: the telling of what a character is like.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the French exercise of explaining a passage line by line”",
+   "o": [
+    "the register of a text",
+    "close reading of a passage",
+    "an explication de texte",
+    "the context of a work"
+   ],
+   "a": 2,
+   "s": "an explication de texte: the French exercise of explaining a passage line by line.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the blending of the narrator's voice with a character's thoughts.",
+   "o": [
+    "free indirect style",
+    "third person limited",
+    "first person narration",
+    "third person omniscient"
+   ],
+   "a": 0,
+   "s": "free indirect style: the blending of the narrator's voice with a character's thoughts.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as writing in ordinary unmeasured sentences rather than verse.",
+   "o": [
+    "prose",
+    "the novel",
+    "the narrator",
+    "a roman"
+   ],
+   "a": 0,
+   "s": "prose: writing in ordinary unmeasured sentences rather than verse.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the blending of the narrator's voice with a character's thoughts” describes which of the following?",
+   "o": [
+    "point of view",
+    "the unreliable narrator",
+    "free indirect style",
+    "third person limited"
+   ],
+   "a": 2,
+   "s": "free indirect style: the blending of the narrator's voice with a character's thoughts.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as an ending that reverses the reader's expectation.",
+   "o": [
+    "the short story",
+    "economy of means",
+    "a conte",
+    "the twist ending"
+   ],
+   "a": 3,
+   "s": "the twist ending: an ending that reverses the reader's expectation.",
+   "t": "The short story",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the divisions of a novel that organise its narrative?",
+   "o": [
+    "the novel",
+    "exposition",
+    "rising action",
+    "chapters"
+   ],
+   "a": 3,
+   "s": "chapters: the divisions of a novel that organise its narrative.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the historical and social setting in which a text was written” is the definition of",
+   "o": [
+    "an explication de texte",
+    "themes of a work",
+    "close reading of a passage",
+    "the context of a work"
+   ],
+   "a": 3,
+   "s": "the context of a work: the historical and social setting in which a text was written.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a French short story form of moderate length and sharp focus” describes which of the following?",
+   "o": [
+    "prose",
+    "the single effect",
+    "la nouvelle",
+    "the twist ending"
+   ],
+   "a": 2,
+   "s": "la nouvelle: a French short story form of moderate length and sharp focus.",
+   "t": "The short story",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a narrator whose account cannot be fully trusted” describes which of the following?",
+   "o": [
+    "third person omniscient",
+    "the unreliable narrator",
+    "first person narration",
+    "third person limited"
+   ],
+   "a": 1,
+   "s": "the unreliable narrator: a narrator whose account cannot be fully trusted.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the means by which a writer creates a character.",
+   "o": [
+    "a round character",
+    "indirect characterisation",
+    "a foil",
+    "characterisation"
+   ],
+   "a": 3,
+   "s": "characterisation: the means by which a writer creates a character.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a story told within another story” describes which of the following?",
+   "o": [
+    "the bildungsroman",
+    "the frame narrative",
+    "the novel",
+    "chapters"
+   ],
+   "a": 1,
+   "s": "the frame narrative: a story told within another story.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a long work of prose fiction with a developed plot and characters?",
+   "o": [
+    "the novel",
+    "denouement",
+    "the epistolary novel",
+    "chapters"
+   ],
+   "a": 0,
+   "s": "the novel: a long work of prose fiction with a developed plot and characters.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the French exercise of explaining a passage line by line.",
+   "o": [
+    "close reading of a passage",
+    "an explication de texte",
+    "themes of a work",
+    "prose"
+   ],
+   "a": 1,
+   "s": "an explication de texte: the French exercise of explaining a passage line by line.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a character whose contrast highlights another.",
+   "o": [
+    "a round character",
+    "direct characterisation",
+    "prose",
+    "a foil"
+   ],
+   "a": 3,
+   "s": "a foil: a character whose contrast highlights another.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the opening of a narrative that sets out setting and situation.",
+   "o": [
+    "rising action",
+    "denouement",
+    "exposition",
+    "the novel"
+   ],
+   "a": 2,
+   "s": "exposition: the opening of a narrative that sets out setting and situation.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the French word for a novel?",
+   "o": [
+    "the narrator",
+    "the novel",
+    "a roman",
+    "prose"
+   ],
+   "a": 2,
+   "s": "a roman: the French word for a novel.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a novel told through letters”",
+   "o": [
+    "the bildungsroman",
+    "denouement",
+    "the epistolary novel",
+    "chapters"
+   ],
+   "a": 2,
+   "s": "the epistolary novel: a novel told through letters.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the historical and social setting in which a text was written”",
+   "o": [
+    "the context of a work",
+    "a study plan for a text",
+    "close reading of a passage",
+    "prose"
+   ],
+   "a": 0,
+   "s": "the context of a work: the historical and social setting in which a text was written.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “narrative writing about imagined events and persons” describes which of the following?",
+   "o": [
+    "fiction",
+    "the novel",
+    "the narrator",
+    "a roman"
+   ],
+   "a": 0,
+   "s": "fiction: narrative writing about imagined events and persons.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the French word for a novel”",
+   "o": [
+    "the novel",
+    "prose",
+    "verisimilitude",
+    "a roman"
+   ],
+   "a": 3,
+   "s": "a roman: the French word for a novel.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the unified impression a short story aims to create” is the definition of",
+   "o": [
+    "the single effect",
+    "the short story",
+    "prose",
+    "the twist ending"
+   ],
+   "a": 0,
+   "s": "the single effect: the unified impression a short story aims to create.",
+   "t": "The short story",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means narration confined to what one character knows?",
+   "o": [
+    "third person limited",
+    "prose",
+    "point of view",
+    "the unreliable narrator"
+   ],
+   "a": 0,
+   "s": "third person limited: narration confined to what one character knows.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “writing in ordinary unmeasured sentences rather than verse” describes which of the following?",
+   "o": [
+    "narrative",
+    "prose",
+    "the novel",
+    "verisimilitude"
+   ],
+   "a": 1,
+   "s": "prose: writing in ordinary unmeasured sentences rather than verse.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the appearance of truth that fiction creates”",
+   "o": [
+    "narrative",
+    "verisimilitude",
+    "the novel",
+    "a roman"
+   ],
+   "a": 1,
+   "s": "verisimilitude: the appearance of truth that fiction creates.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the central ideas a text explores” is the definition of",
+   "o": [
+    "an explication de texte",
+    "themes of a work",
+    "the register of a text",
+    "a study plan for a text"
+   ],
+   "a": 1,
+   "s": "themes of a work: the central ideas a text explores.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a novel tracing the growth of its central character?",
+   "o": [
+    "the novel",
+    "exposition",
+    "the bildungsroman",
+    "denouement"
+   ],
+   "a": 2,
+   "s": "the bildungsroman: a novel tracing the growth of its central character.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the position from which a story is told” is the definition of",
+   "o": [
+    "prose",
+    "first person narration",
+    "the unreliable narrator",
+    "point of view"
+   ],
+   "a": 3,
+   "s": "point of view: the position from which a story is told.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the central ideas a text explores”",
+   "o": [
+    "a study plan for a text",
+    "prose",
+    "themes of a work",
+    "the register of a text"
+   ],
+   "a": 2,
+   "s": "themes of a work: the central ideas a text explores.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the telling of a connected series of events” is the definition of",
+   "o": [
+    "prose",
+    "the narrator",
+    "a roman",
+    "narrative"
+   ],
+   "a": 3,
+   "s": "narrative: the telling of a connected series of events.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “narration confined to what one character knows”",
+   "o": [
+    "first person narration",
+    "third person limited",
+    "third person omniscient",
+    "point of view"
+   ],
+   "a": 1,
+   "s": "third person limited: narration confined to what one character knows.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “a long work of prose fiction with a developed plot and characters” describes which of the following?",
+   "o": [
+    "the epistolary novel",
+    "the novel",
+    "chapters",
+    "rising action"
+   ],
+   "a": 1,
+   "s": "the novel: a long work of prose fiction with a developed plot and characters.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the voice that tells the story?",
+   "o": [
+    "the narrator",
+    "verisimilitude",
+    "fiction",
+    "prose"
+   ],
+   "a": 0,
+   "s": "the narrator: the voice that tells the story.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the French exercise of explaining a passage line by line” describes which of the following?",
+   "o": [
+    "prose",
+    "themes of a work",
+    "an explication de texte",
+    "a study plan for a text"
+   ],
+   "a": 2,
+   "s": "an explication de texte: the French exercise of explaining a passage line by line.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the telling of what a character is like” is the definition of",
+   "o": [
+    "characterisation",
+    "direct characterisation",
+    "indirect characterisation",
+    "a foil"
+   ],
+   "a": 1,
+   "s": "direct characterisation: the telling of what a character is like.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the unravelling of the plot after the climax” describes which of the following?",
+   "o": [
+    "denouement",
+    "the novel",
+    "exposition",
+    "rising action"
+   ],
+   "a": 0,
+   "s": "denouement: the unravelling of the plot after the climax.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a French short story form of moderate length and sharp focus”",
+   "o": [
+    "the single effect",
+    "a conte",
+    "the short story",
+    "la nouvelle"
+   ],
+   "a": 3,
+   "s": "la nouvelle: a French short story form of moderate length and sharp focus.",
+   "t": "The short story",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the unified impression a short story aims to create.",
+   "o": [
+    "the short story",
+    "the twist ending",
+    "economy of means",
+    "the single effect"
+   ],
+   "a": 3,
+   "s": "the single effect: the unified impression a short story aims to create.",
+   "t": "The short story",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as a character developed with complexity and change.",
+   "o": [
+    "characterisation",
+    "a round character",
+    "indirect characterisation",
+    "prose"
+   ],
+   "a": 1,
+   "s": "a round character: a character developed with complexity and change.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “the French word for a novel” describes which of the following?",
+   "o": [
+    "a roman",
+    "the narrator",
+    "the novel",
+    "prose"
+   ],
+   "a": 0,
+   "s": "a roman: the French word for a novel.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the level of language a writer uses”",
+   "o": [
+    "the context of a work",
+    "prose",
+    "close reading of a passage",
+    "the register of a text"
+   ],
+   "a": 3,
+   "s": "the register of a text: the level of language a writer uses.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the unravelling of the plot after the climax.",
+   "o": [
+    "chapters",
+    "the novel",
+    "denouement",
+    "the bildungsroman"
+   ],
+   "a": 2,
+   "s": "denouement: the unravelling of the plot after the climax.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a character with a single dominant trait” is the definition of",
+   "o": [
+    "a round character",
+    "indirect characterisation",
+    "a flat character",
+    "direct characterisation"
+   ],
+   "a": 2,
+   "s": "a flat character: a character with a single dominant trait.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a character developed with complexity and change” is the definition of",
+   "o": [
+    "a foil",
+    "a flat character",
+    "prose",
+    "a round character"
+   ],
+   "a": 3,
+   "s": "a round character: a character developed with complexity and change.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the telling of what a character is like.",
+   "o": [
+    "direct characterisation",
+    "indirect characterisation",
+    "characterisation",
+    "prose"
+   ],
+   "a": 0,
+   "s": "direct characterisation: the telling of what a character is like.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a character with a single dominant trait?",
+   "o": [
+    "a foil",
+    "a flat character",
+    "a round character",
+    "direct characterisation"
+   ],
+   "a": 1,
+   "s": "a flat character: a character with a single dominant trait.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the blending of the narrator's voice with a character's thoughts?",
+   "o": [
+    "third person limited",
+    "free indirect style",
+    "prose",
+    "first person narration"
+   ],
+   "a": 1,
+   "s": "free indirect style: the blending of the narrator's voice with a character's thoughts.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the telling of a story by a narrator within it.",
+   "o": [
+    "prose",
+    "first person narration",
+    "the unreliable narrator",
+    "third person limited"
+   ],
+   "a": 1,
+   "s": "first person narration: the telling of a story by a narrator within it.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "“a novel told through letters” is the definition of",
+   "o": [
+    "the epistolary novel",
+    "rising action",
+    "denouement",
+    "chapters"
+   ],
+   "a": 0,
+   "s": "the epistolary novel: a novel told through letters.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "“the development of conflict towards its peak” is the definition of",
+   "o": [
+    "the epistolary novel",
+    "chapters",
+    "the bildungsroman",
+    "rising action"
+   ],
+   "a": 3,
+   "s": "rising action: the development of conflict towards its peak.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the appearance of truth that fiction creates.",
+   "o": [
+    "verisimilitude",
+    "the novel",
+    "the narrator",
+    "fiction"
+   ],
+   "a": 0,
+   "s": "verisimilitude: the appearance of truth that fiction creates.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the divisions of a novel that organise its narrative”",
+   "o": [
+    "exposition",
+    "chapters",
+    "rising action",
+    "the epistolary novel"
+   ],
+   "a": 1,
+   "s": "chapters: the divisions of a novel that organise its narrative.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "The statement “an ending that reverses the reader's expectation” describes which of the following?",
+   "o": [
+    "the short story",
+    "la nouvelle",
+    "the single effect",
+    "the twist ending"
+   ],
+   "a": 3,
+   "s": "the twist ending: an ending that reverses the reader's expectation.",
+   "t": "The short story",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the telling of a story by a narrator within it?",
+   "o": [
+    "the unreliable narrator",
+    "free indirect style",
+    "first person narration",
+    "third person omniscient"
+   ],
+   "a": 2,
+   "s": "first person narration: the telling of a story by a narrator within it.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means a novel told through letters?",
+   "o": [
+    "the epistolary novel",
+    "rising action",
+    "chapters",
+    "exposition"
+   ],
+   "a": 0,
+   "s": "the epistolary novel: a novel told through letters.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the level of language a writer uses?",
+   "o": [
+    "the register of a text",
+    "an explication de texte",
+    "a study plan for a text",
+    "themes of a work"
+   ],
+   "a": 0,
+   "s": "the register of a text: the level of language a writer uses.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “a character with a single dominant trait”",
+   "o": [
+    "prose",
+    "a foil",
+    "indirect characterisation",
+    "a flat character"
+   ],
+   "a": 3,
+   "s": "a flat character: a character with a single dominant trait.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the development of conflict towards its peak?",
+   "o": [
+    "rising action",
+    "the bildungsroman",
+    "the epistolary novel",
+    "the novel"
+   ],
+   "a": 0,
+   "s": "rising action: the development of conflict towards its peak.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the compression of detail that marks a good short story”",
+   "o": [
+    "economy of means",
+    "the short story",
+    "the single effect",
+    "prose"
+   ],
+   "a": 0,
+   "s": "economy of means: the compression of detail that marks a good short story.",
+   "t": "The short story",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “narrative writing about imagined events and persons”",
+   "o": [
+    "verisimilitude",
+    "fiction",
+    "the novel",
+    "prose"
+   ],
+   "a": 1,
+   "s": "fiction: narrative writing about imagined events and persons.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the level of language a writer uses.",
+   "o": [
+    "themes of a work",
+    "the register of a text",
+    "close reading of a passage",
+    "prose"
+   ],
+   "a": 1,
+   "s": "the register of a text: the level of language a writer uses.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the telling of what a character is like”",
+   "o": [
+    "a round character",
+    "direct characterisation",
+    "a foil",
+    "a flat character"
+   ],
+   "a": 1,
+   "s": "direct characterisation: the telling of what a character is like.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the telling of a connected series of events?",
+   "o": [
+    "the narrator",
+    "the novel",
+    "fiction",
+    "narrative"
+   ],
+   "a": 3,
+   "s": "narrative: the telling of a connected series of events.",
+   "t": "The nature of prose fiction",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the opening of a narrative that sets out setting and situation?",
+   "o": [
+    "the epistolary novel",
+    "the bildungsroman",
+    "exposition",
+    "rising action"
+   ],
+   "a": 2,
+   "s": "exposition: the opening of a narrative that sets out setting and situation.",
+   "t": "The novel: form and structure",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the French term for a short tale.",
+   "o": [
+    "a conte",
+    "prose",
+    "the twist ending",
+    "la nouvelle"
+   ],
+   "a": 0,
+   "s": "a conte: the French term for a short tale.",
+   "t": "The short story",
+   "d": "very difficult"
+  },
+  {
+   "q": "“narration confined to what one character knows” is the definition of",
+   "o": [
+    "third person omniscient",
+    "free indirect style",
+    "prose",
+    "third person limited"
+   ],
+   "a": 3,
+   "s": "third person limited: narration confined to what one character knows.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Identify the term described as the historical and social setting in which a text was written.",
+   "o": [
+    "prose",
+    "the context of a work",
+    "a study plan for a text",
+    "an explication de texte"
+   ],
+   "a": 1,
+   "s": "the context of a work: the historical and social setting in which a text was written.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the detailed study of the words and structure of a short extract”",
+   "o": [
+    "close reading of a passage",
+    "the register of a text",
+    "themes of a work",
+    "prose"
+   ],
+   "a": 0,
+   "s": "close reading of a passage: the detailed study of the words and structure of a short extract.",
+   "t": "Studying a French prose text",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which concept is defined by this statement? “the blending of the narrator's voice with a character's thoughts”",
+   "o": [
+    "the unreliable narrator",
+    "free indirect style",
+    "third person omniscient",
+    "prose"
+   ],
+   "a": 1,
+   "s": "free indirect style: the blending of the narrator's voice with a character's thoughts.",
+   "t": "Narrative point of view",
+   "d": "very difficult"
+  },
+  {
+   "q": "Which of the following terms means the means by which a writer creates a character?",
+   "o": [
+    "a round character",
+    "indirect characterisation",
+    "characterisation",
+    "direct characterisation"
+   ],
+   "a": 2,
+   "s": "characterisation: the means by which a writer creates a character.",
+   "t": "Characterisation in prose",
+   "d": "very difficult"
+  }
+ ]
+}
